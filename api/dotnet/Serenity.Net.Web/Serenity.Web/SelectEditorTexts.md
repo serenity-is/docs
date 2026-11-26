@@ -10,6 +10,9 @@ public static class SelectEditorTexts
 | name | description |
 | --- | --- |
 | static readonly [AjaxError](SelectEditorTexts/AjaxError.md) |  |
+| static readonly [ClearAll](SelectEditorTexts/ClearAll.md) |  |
+| static readonly [ClearAllMatching](SelectEditorTexts/ClearAllMatching.md) |  |
+| static readonly [ClearShown](SelectEditorTexts/ClearShown.md) |  |
 | static readonly [ClickToDefine](SelectEditorTexts/ClickToDefine.md) |  |
 | static readonly [EmptyItemText](SelectEditorTexts/EmptyItemText.md) |  |
 | static readonly [InplaceAdd](SelectEditorTexts/InplaceAdd.md) |  |
@@ -21,9 +24,13 @@ public static class SelectEditorTexts
 | static readonly [NoMatches](SelectEditorTexts/NoMatches.md) |  |
 | static readonly [NoResultsClickToDefine](SelectEditorTexts/NoResultsClickToDefine.md) |  |
 | static readonly [Searching](SelectEditorTexts/Searching.md) |  |
+| static readonly [SelectAll](SelectEditorTexts/SelectAll.md) |  |
+| static readonly [SelectAllMatching](SelectEditorTexts/SelectAllMatching.md) |  |
+| static readonly [SelectedItems](SelectEditorTexts/SelectedItems.md) |  |
 | static readonly [SelectionTooBig](SelectEditorTexts/SelectionTooBig.md) |  |
+| static readonly [SelectShown](SelectEditorTexts/SelectShown.md) |  |
 | static readonly [SingleMatch](SelectEditorTexts/SingleMatch.md) |  |
 
 ## See Also
 
-* **Source:** *[SelectEditorTexts.cs](https://github.com/serenity-is/Serenity/blob/4e69594410bda5abf3f500766d995a0d7373e6ce/src/web/texts/SelectEditorTexts.cs)*
+* **Source:** *[SelectEditorTexts.cs](https://github.com/serenity-is/Serenity/blob/61b462f9d5344e328f3fcad53ddbad67ffcc0ad0/src/web/texts/SelectEditorTexts.cs)*

@@ -112,6 +112,7 @@
     * [Reflection](framework/reflection.md)
   * Web Layer
     * [Navigation](framework/navigation.md)
+    * [Module Pages](framework/module-pages.md)
     * [Dynamic Scripts](framework/dynamic-scripts/readme.md)
       * [Lookups](framework/dynamic-scripts/lookups.md)
       * [Script Generation](framework/dynamic-scripts/script-generation.md)
@@ -222,6 +223,7 @@
   * [Serene to StartSharp (Inplace)](startsharp/serene-upgrade-inplace.md)
 
 * Release Notes
+  * [10.8.0 - 2026/11/26](release-notes/10.8.0.md)
   * [10.7.0 - 2026/11/17](release-notes/10.7.0.md)
   * [10.6.2 - 2026/10/25](release-notes/10.6.2.md)
   * [10.6.0 - 2026/10/11](release-notes/10.6.0.md)

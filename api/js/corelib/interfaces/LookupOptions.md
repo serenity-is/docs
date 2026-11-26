@@ -16,6 +16,16 @@ Type of the lookup items.
 
 ## Properties
 
+### cssClassField?
+
+> `optional` **cssClassField**: `string`
+
+Defined in: [src/base/lookup.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L17)
+
+Name of the field that holds the CSS class of an item, e.g. "text-danger".
+
+***
+
 ### iconField?
 
 > `optional` **iconField**: `string`
@@ -53,3 +63,13 @@ Name of the field that holds the parent identifier (for hierarchical lookups).
 Defined in: [src/base/lookup.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L11)
 
 Name of the field that holds the human-readable display text for an item.
+
+***
+
+### textKeyField?
+
+> `optional` **textKeyField**: `string`
+
+Defined in: [src/base/lookup.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L15)
+
+Name of the field that holds the local text key of an item, e.g. of a table that keeps its texts as keys.

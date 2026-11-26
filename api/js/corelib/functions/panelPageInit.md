@@ -6,9 +6,9 @@
 
 > **panelPageInit**\<`TGrid`, `P`\>(`panel`): `TGrid`
 
-Defined in: [src/compat/layout.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L86)
+Defined in: [src/compat/layout.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L90)
 
-Initializes a Serenity panel page without hash-router integration.
+Initializes a Serenity panel page. It resolves the hash route on load only when the panel has a route handler, e.g. an entity grid.
 Compat shim for the legacy `panelPageInit` / `Serenity.panelPageInit` API. Accepts either an existing panel instance or a widget class + props.
 
 ### Type Parameters
@@ -33,15 +33,15 @@ An existing panel widget instance (must expose `domNode`).
 
 `TGrid`
 
-The same panel widget after layout initialization (`noRoute: true`).
+The same panel widget after layout initialization.
 
 ## Call Signature
 
 > **panelPageInit**\<`TGrid`, `P`\>(`type`, `props?`): `TGrid`
 
-Defined in: [src/compat/layout.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L93)
+Defined in: [src/compat/layout.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L97)
 
-Initializes a Serenity panel page without hash-router integration.
+Initializes a Serenity panel page. It resolves the hash route on load only when the panel has a route handler, e.g. an entity grid.
 
 ### Type Parameters
 

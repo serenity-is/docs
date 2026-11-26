@@ -71,12 +71,31 @@ The `PropertyGrid` uses these interfaces to load entity values into editors and 
 
 | Editor | Description |
 | --- | --- |
-| [SelectEditor](../api/js/corelib/classes/SelectEditor.md) | Dropdown from a static list. |
+| [SelectEditor](../api/js/corelib/classes/SelectEditor.md) | Dropdown from a static list; `setItems(items)` replaces the items at runtime, keeping the value only while it is one of the new items. |
 | [EnumEditor](../api/js/corelib/classes/EnumEditor.md) | Dropdown from an enum or a `StringEnum`; the `flags` option stores the OR of the selected members. |
-| [ComboboxEditor](../api/js/corelib/classes/ComboboxEditor.md) | Combobox with search. |
+| [ComboboxEditor](../api/js/corelib/classes/ComboboxEditor.md) | Combobox with search, the base of the select, enum, lookup and service lookup editors. |
 | [RadioButtonEditor](../api/js/corelib/classes/RadioButtonEditor.md) | Radio button group. |
 | [BooleanEditor](../api/js/corelib/classes/BooleanEditor.md) | Checkbox; the `labelPosition` option places the caption after it (`start`, `end`, `endAligned`). |
 | [CheckTreeEditor](../api/js/corelib/classes/CheckTreeEditor.md) | Checkbox tree. |
+
+### Combobox Options
+
+The combobox based editors (select, enum, lookup and service lookup) share the options of
+[ComboboxCommonOptions](../api/js/corelib/interfaces/ComboboxCommonOptions.md):
+
+| Option | Meaning |
+| --- | --- |
+| `checkList` | Shows a multiple editor as a checklist instead of one choice per selected item: the results get check boxes, the first item selects all the shown results (or clears them, see `selectAll`), and the selection is a summary (`maxSummaryItems`). Implies `multiple`, see [Forms & Editors](../framework/forms-editors.md#checklists). |
+| `placeholderIcon` | The icon shown when nothing is selected. |
+| `textKeyField` | The field of an item that holds its local text key (or `"text"` when the text is its key), so the editor localizes it. |
+| `cssClassField` | The field of an item that holds its CSS class, e.g. `text-danger`. |
+| `dropdownAutoWidth` | Sizes the dropdown to its widest item, up to a `max-width` from the styles, instead of the control. On by default for a checklist, and for the comboboxes that quick filters create, so long results are not clipped. |
+| `maxSummaryItems` | How many of the selected items the summary of a checklist names: `-1` names them all with the count after them, a positive number names that many and counts the rest (`A, B, C +2`), and `0` shows only the count (`4 selected`). |
+| `itemFilter` | Narrows the items an editor with in-place items offers, e.g. by the value of another field (`editor.itemFilter = item => ...`). The current value keeps showing even when it does not pass, and it does not apply to editors that search on the server. |
+
+The defaults for a whole application are in `ComboboxEditor.defaults` (`emptyItemText`, `maxSummaryItems`, ...), which can be
+set once in its script initialization. The empty item of an editor no longer has a text by default, so a select shows only its
+placeholder icon unless the editor or the defaults give it a text.
 
 ### Lookup Editors
 

@@ -37,4 +37,4 @@ public abstract class AccountPasswordActionsPageBase<TUserRow> : MembershipPageB
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [IEmailRow](../../Serenity.Net.Services/Serenity.Data/IEmailRow.md)
 * interface [IPasswordRow](../../Serenity.Net.Services/Serenity.Data/IPasswordRow.md)
-* **Source:** *[AccountPasswordActionsPageBase.cs](https://github.com/serenity-is/Serenity/blob/c23ad0526a306b9ddfab6f55b122c219de50f57f/common-features/src/extensions/Modules/Membership/PasswordActions/AccountPasswordActionsPageBase.cs)*
+* **Source:** *[AccountPasswordActionsPageBase.cs](https://github.com/serenity-is/Serenity/blob/eb71ba785b3ea86b99e2b67c3d89264c68288471/common-features/src/extensions/Modules/Membership/PasswordActions/AccountPasswordActionsPageBase.cs)*

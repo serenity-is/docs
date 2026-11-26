@@ -14,8 +14,8 @@ public abstract class DynamicScript : IDynamicScript
 | [Expiration](DynamicScript/Expiration.md) { get; set; } |  |
 | [GroupKey](DynamicScript/GroupKey.md) { get; set; } |  |
 | [Permission](DynamicScript/Permission.md) { get; set; } |  |
-| virtual [CheckRights](DynamicScript/CheckRights.md)(…) |  |
 | abstract [GetScript](DynamicScript/GetScript.md)() |  |
+| virtual [HasPermission](DynamicScript/HasPermission.md)(…) | Returns true if the current user has the [`Permission`](./DynamicScript/Permission.md). Access is denied if no [`Permission`](./DynamicScript/Permission.md) is set. |
 
 ## Protected Members
 
@@ -26,4 +26,4 @@ public abstract class DynamicScript : IDynamicScript
 ## See Also
 
 * interface [IDynamicScript](../../Serenity.Net.Core/Serenity.Web/IDynamicScript.md)
-* **Source:** *[DynamicScript.cs](https://github.com/serenity-is/Serenity/blob/996e620854dd44715465a4898d52f11f4fdf110b/src/services/DynamicScript/DynamicScript.cs)*
+* **Source:** *[DynamicScript.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/services/DynamicScript/DynamicScript.cs)*

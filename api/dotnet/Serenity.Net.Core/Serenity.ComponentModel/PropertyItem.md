@@ -25,6 +25,7 @@ public class PropertyItem
 | [EditLinkCssClass](PropertyItem/EditLinkCssClass.md) { get; set; } | Gets or sets the edit link CSS class. |
 | [EditLinkIdField](PropertyItem/EditLinkIdField.md) { get; set; } | Gets or sets the edit link identifier (e.g. ID) field. If edit link is in CompanyName field, EditLinkId field might be CompanyId. |
 | [EditLinkItemType](PropertyItem/EditLinkItemType.md) { get; set; } | Gets or sets the type of the edit link item type if it is different than the item type of the grid. |
+| [EditLinkQuiet](PropertyItem/EditLinkQuiet.md) { get; set; } | Gets or sets whether the edit link is a quiet one (true), a full link (false), or as the grid decides (null). See [`Quiet`](./EditLinkAttribute/Quiet.md). |
 | [EditorAddons](PropertyItem/EditorAddons.md) { get; set; } | Gets or sets the editor addons that should be attached to the editor while it is being created. |
 | [EditorCssClass](PropertyItem/EditorCssClass.md) { get; set; } | Gets or sets the CSS class to apply to the editor element. |
 | [EditorParams](PropertyItem/EditorParams.md) { get; set; } | Gets or sets the editor parameters that should be passed to the editor while it is being created. |
@@ -57,10 +58,12 @@ public class PropertyItem
 | [QuickFilter](PropertyItem/QuickFilter.md) { get; set; } | Gets or sets the quick filter flag. Only used for columns. |
 | [QuickFilterCssClass](PropertyItem/QuickFilterCssClass.md) { get; set; } | Gets or sets the quick filter CSS class. |
 | [QuickFilterParams](PropertyItem/QuickFilterParams.md) { get; set; } | Gets or sets the quick filter parameters. |
+| [QuickFilterPinned](PropertyItem/QuickFilterPinned.md) { get; set; } | Gets or sets a value indicating whether the quick filter stays visible while the quick filter bar is collapsed, e.g. on a phone. |
 | [QuickFilterSeparator](PropertyItem/QuickFilterSeparator.md) { get; set; } | Gets or sets the quick filter separator flag. |
 | [ReadOnly](PropertyItem/ReadOnly.md) { get; set; } | Gets or sets the read only flag of the property in forms. |
 | [ReadOnlyWhen](PropertyItem/ReadOnlyWhen.md) { get; set; } | Gets or sets the conditions on other fields that make the property read only in forms when they are all met, see [`ReadOnlyWhenAttribute`](./ReadOnlyWhenAttribute.md). |
 | [ReadPermission](PropertyItem/ReadPermission.md) { get; set; } | Gets or sets the read permission. If user doesn't have this permission, they won't see it in grid / form. |
+| [RecordViews](PropertyItem/RecordViews.md) { get; set; } | Gets or sets the record views of the property, e.g. a hover card, see [`RecordViewTypeAttribute`](./RecordViewTypeAttribute.md). |
 | [Required](PropertyItem/Required.md) { get; set; } | Gets or sets the required flag of the property in forms. |
 | [RequiredWhen](PropertyItem/RequiredWhen.md) { get; set; } | Gets or sets the conditions on other fields that make the property required in forms when they are all met, see [`RequiredWhenAttribute`](./RequiredWhenAttribute.md). |
 | [Resizable](PropertyItem/Resizable.md) { get; set; } | Gets or sets the resizable flag of a column. |
@@ -90,4 +93,4 @@ public class PropertyItem
 
 ## See Also
 
-* **Source:** *[PropertyItem.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/PropertyGrid/PropertyItem.cs)*
+* **Source:** *[PropertyItem.cs](https://github.com/serenity-is/Serenity/blob/fe7652eca1aa5e441a755f989050d264af4967e9/src/core/ComponentModel/PropertyGrid/PropertyItem.cs)*

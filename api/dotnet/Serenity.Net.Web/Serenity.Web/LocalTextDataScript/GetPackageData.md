@@ -4,7 +4,8 @@ Gets a local text package as a dictionary.
 
 ```csharp
 public static IDictionary<string, string> GetPackageData(ILocalTextRegistry registry, 
-    string? includes, string languageId, bool isPending, string? packageId = null)
+    string? includes, string languageId, bool isPending, string? packageId = null, 
+    Func<string, bool>? keyFilter = null)
 ```
 
 | parameter | description |
@@ -14,6 +15,7 @@ public static IDictionary<string, string> GetPackageData(ILocalTextRegistry regi
 | languageId | The language ID. |
 | isPending | `true` to include pending texts. |
 | packageId | The package ID. |
+| keyFilter | Optional predicate that returns true for the keys to include, e.g. from [`GetKeyFilter`](../ILocalTextPermissionFilter/GetKeyFilter.md). |
 
 ## Return Value
 

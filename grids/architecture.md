@@ -22,6 +22,9 @@ Serenity grids are built from a layered stack. At the top is the `DataGrid` widg
 - **Wiring filters** — the advanced filter bar (`FilterDisplayBar` + `FilterStore`) and quick filters (`QuickFilterBar`).
 - **Paging** — the `SlickPager` widget, driven by the `RemoteView`.
 - **Persistence** — saving/restoring column widths, visibility, sort, and filters (see [Persisting Settings](persisting_settings.md)).
+- **Keyboard** — a protected `onKeyDown(e, row, cell)` is called for a key pressed in the grid before the grid handles it, so a
+grid class can handle a key by calling `preventDefault()` and `stopImmediatePropagation()` on the event (e.g. `EntityGrid`
+opens the dialog of the row on Enter in a grid with the row cursor).
 - **Data loading** — `prepareSubmit()` / `onViewSubmit()` prepare the request parameters, and the view loads data from the server.
 
 ## EntityGrid
@@ -58,6 +61,31 @@ class LanguageGrid<P = {}> extends EntityGrid<LanguageRow, P> {
 - **Grouping** — supports server-side grouping and group totals.
 
 The grid's `view` property holds the `RemoteView`. You can access it to read the current items, page info, or to trigger a refresh.
+
+A data view has a `destroy()` method that aborts its pending request and stops notifying, and `DataGrid.destroy()` calls it,
+so rows that arrive after a grid is destroyed no longer reach listeners that may be gone. A custom view should implement it the
+same way.
+
+## Grouping
+
+Grouping is rendered by SleekGrid's `GroupItemMetadataProvider`, which the view registers:
+
+- The provider gets the grid it is registered with, so a view can create it and still have it read the columns (e.g. to find
+  the group cell column), and it renders the rows again when the grid changes. `IDataView.setGroupItemMetadataProvider` and the
+  [IGroupItemMetadataProvider](../api/js/sleekgrid/interfaces/IGroupItemMetadataProvider.md) interface let a view accept it.
+- `indentDataRows` (on by default) indents the data rows under their group rows, through `slick-group-level-N` classes and the
+  `--sg-group-indent` variable instead of inline styles, so it works under a content security policy (up to 8 levels).
+- `displayTotalsRow` takes `boolean | "groupheader"` and replaces the `groupRowTotals` option: the totals of a group are shown
+  on a row of their own, on the group row in its summary columns, or not at all, per grouping level. The `displayTotalsRow` view
+  option (also in `DataGrid.defaultOptions`) sets the default of the levels that don't set it. The group cell of a row whose
+  totals are on the group row spans up to the first summary column, and the other cells of the group row keep the formatter of
+  their own column.
+- Space toggles the group of the focused row, and the left and right arrows collapse and expand it at the first and last cell
+  that can be focused, so a grouped grid can be navigated from the keyboard.
+- A column with the `skipGroupCell` flag (set on the selection columns) is left out of the group cell.
+
+> **Breaking change:** `GroupInfo.displayTotalsRow` changed its type to `boolean | "groupheader"` and replaced the
+> `groupRowTotals` option of `GroupItemMetadataProvider`.
 
 ## How a Grid Loads Data
 

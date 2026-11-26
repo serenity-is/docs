@@ -14,8 +14,9 @@ public sealed class NestedLocalTextsAttribute : Attribute
 | --- | --- |
 | [NestedLocalTextsAttribute](NestedLocalTextsAttribute/NestedLocalTextsAttribute.md)() | Initializes a new instance of the [`NestedLocalTextsAttribute`](./NestedLocalTextsAttribute.md) class. |
 | [LanguageID](NestedLocalTextsAttribute/LanguageID.md) { get; set; } | Gets or sets the optional language identifier. |
+| [Permission](NestedLocalTextsAttribute/Permission.md) { get; set; } | When set, and local texts sent to the client are filtered by permission (LocalTextPermissions:Enabled), the texts declared by this class are only sent to users with this permission, instead of the usual rules for their prefix. Use it to protect the texts of a module's pages (e.g. "Site.MyModule." texts), or to send a few row captions a profile page uses to users without access to the row. Use "*" for texts anonymous pages use. A text that a form or columns script the user can access uses is still sent. |
 | [Prefix](NestedLocalTextsAttribute/Prefix.md) { get; set; } | Gets or sets the optional local text prefix. |
 
 ## See Also
 
-* **Source:** *[NestedLocalTextsAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Extensibility/NestedLocalTextsAttribute.cs)*
+* **Source:** *[NestedLocalTextsAttribute.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/core/ComponentModel/Extensibility/NestedLocalTextsAttribute.cs)*

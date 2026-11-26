@@ -16,4 +16,4 @@ public class FormScriptRegistration
 
 ## See Also
 
-* **Source:** *[FormScriptRegistration.cs](https://github.com/serenity-is/Serenity/blob/1ae08f36779a1f22f8f4600e4e68d4a9c8a89382/src/web/DynamicScript/DynamicScript/FormScriptRegistration.cs)*
+* **Source:** *[FormScriptRegistration.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/web/DynamicScript/DynamicScript/FormScriptRegistration.cs)*

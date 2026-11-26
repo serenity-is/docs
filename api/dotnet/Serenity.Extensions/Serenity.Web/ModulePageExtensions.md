@@ -21,4 +21,4 @@ public static class ModulePageExtensions
 
 ## See Also
 
-* **Source:** *[ModulePageExtensions.cs](https://github.com/serenity-is/Serenity/blob/f681c4775d515f42ae248938da92305df66f5c02/common-features/src/extensions/Modules/ModulePage/ModulePageExtensions.cs)*
+* **Source:** *[ModulePageExtensions.cs](https://github.com/serenity-is/Serenity/blob/4d8638095d9d16228cf71f1be97105a4abc9e634/common-features/src/extensions/Modules/ModulePage/ModulePageExtensions.cs)*

@@ -12,7 +12,8 @@ public interface IHtmlReportPdfRenderer
 | name | description |
 | --- | --- |
 | [Render](IHtmlReportPdfRenderer/Render.md)(…) | Renders the specified report to PDF. |
+| [RenderAsync](IHtmlReportPdfRenderer/RenderAsync.md)(…) | Renders the specified report to PDF asynchronously. The default implementation calls [`Render`](./IHtmlReportPdfRenderer/Render.md). |
 
 ## See Also
 
-* **Source:** *[IHtmlReportPdfRenderer.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/services/Reporting/HtmlToPdf/IHtmlReportPdfRenderer.cs)*
+* **Source:** *[IHtmlReportPdfRenderer.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/src/services/Reporting/HtmlToPdf/IHtmlReportPdfRenderer.cs)*

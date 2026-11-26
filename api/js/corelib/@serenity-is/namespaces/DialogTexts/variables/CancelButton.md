@@ -4,6 +4,6 @@
 
 > `const` **CancelButton**: `string`
 
-Defined in: [src/base/dialogs.tsx:799](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L799)
+Defined in: [src/base/dialogs.tsx:813](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L813)
 
 Text for the cancel button in dialogs.

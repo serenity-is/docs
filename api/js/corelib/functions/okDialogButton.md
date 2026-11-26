@@ -4,7 +4,7 @@
 
 > **okDialogButton**(`opt?`): [`DialogButton`](../interfaces/DialogButton.md)
 
-Defined in: [src/base/dialogs.tsx:733](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L733)
+Defined in: [src/base/dialogs.tsx:747](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L747)
 
 Creates an "OK" dialog button.
 

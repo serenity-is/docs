@@ -379,10 +379,14 @@
 | interface [IReportRenderer](./Serenity.Reporting/IReportRenderer.md) | Abstraction for a report renderer that renders a report. |
 | interface [IReportRetrieveHandler](./Serenity.Reporting/IReportRetrieveHandler.md) | Abstraction for report info retriever |
 | interface [IReportWithAdditionalData](./Serenity.Reporting/IReportWithAdditionalData.md) | The interface for reports that return some type of additional data. For example, the system settings. This can be considered as additional datasets. |
+| interface [IStructuredReport](./Serenity.Reporting/IStructuredReport.md) | A report that returns a structured result, i.e. one or more tables with an optional set of KPIs and a chart, instead of a design to render or a URL to open. The same result can be shown on a page, exported to Excel with a sheet per table, or to CSV with its main table, so the report does not need a separate design for each. |
+| interface [IStructuredReportRenderer](./Serenity.Reporting/IStructuredReportRenderer.md) | Renders an [`IStructuredReport`](./Serenity.Reporting/IStructuredReport.md) to a file, e.g. an Excel workbook with a sheet for each of its tables. The default report renderer uses it, if one is registered, for the structured reports. |
 | interface [IWKHtmlToPdfConverter](./Serenity.Reporting/IWKHtmlToPdfConverter.md) | WKHTMLToPdf converter interface |
 | class [ReportAttribute](./Serenity.Reporting/ReportAttribute.md) | Marks a class as a report. |
+| class [ReportCategoryAttribute](./Serenity.Reporting/ReportCategoryAttribute.md) | Describes a report category, e.g. "Northwind/Sales", for a page that lists reports in groups. It is placed on an assembly, as a category has no type of its own. |
 | class [ReportColumn](./Serenity.Reporting/ReportColumn.md) | Information about a report column. |
 | static class [ReportColumnConverter](./Serenity.Reporting/ReportColumnConverter.md) | Contains methods to extract ReportColumns from other types. |
+| class [ReportColumnOptionsAttribute](./Serenity.Reporting/ReportColumnOptionsAttribute.md) | Sets the options of the report column of a property, e.g. the kind of its values and its total, which [`ReportColumnConverter`](./Serenity.Reporting/ReportColumnConverter.md) copies to the [`ReportColumn`](./Serenity.Reporting/ReportColumn.md) it creates. |
 | class [ReportDesignAttribute](./Serenity.Reporting/ReportDesignAttribute.md) | The attribute used to determine the location of the report design, which is usually a CSHTML file. |
 | static class [ReportFactoryExtensions](./Serenity.Reporting/ReportFactoryExtensions.md) | Contains extension methods for IReportFactory |
 | class [ReportRegistry](./Serenity.Reporting/ReportRegistry.md) | Default report registry implementation |
@@ -390,6 +394,14 @@
 | class [ReportRenderResult](./Serenity.Reporting/ReportRenderResult.md) | Render result for a report. |
 | class [ReportRetrieveRequest](./Serenity.Reporting/ReportRetrieveRequest.md) | Request model to retrieve a report by its key. This only returns the metadata, e.g. parameters of report etc. |
 | class [ReportRetrieveResponse](./Serenity.Reporting/ReportRetrieveResponse.md) | Response model for a report retrieve request. |
+| enum [ReportTotalKind](./Serenity.Reporting/ReportTotalKind.md) | How the total of a report column is computed. |
+| enum [ReportValueKind](./Serenity.Reporting/ReportValueKind.md) | The kind of a value in a report, which decides how it is formatted when its column has no format of its own. |
+| class [StructuredChart](./Serenity.Reporting/StructuredChart.md) | A chart of a [`StructuredReportResult`](./Serenity.Reporting/StructuredReportResult.md), which describes what to show and leaves how to draw it to the client. |
+| class [StructuredChartSeries](./Serenity.Reporting/StructuredChartSeries.md) | A series of a [`StructuredChart`](./Serenity.Reporting/StructuredChart.md), with a value for each of its labels. |
+| enum [StructuredChartType](./Serenity.Reporting/StructuredChartType.md) | The type of a [`StructuredChart`](./Serenity.Reporting/StructuredChart.md). |
+| class [StructuredKpi](./Serenity.Reporting/StructuredKpi.md) | A key figure of a [`StructuredReportResult`](./Serenity.Reporting/StructuredReportResult.md), e.g. the revenue in the period of a report. |
+| class [StructuredReportResult](./Serenity.Reporting/StructuredReportResult.md) | The result of an [`IStructuredReport`](./Serenity.Reporting/IStructuredReport.md). |
+| class [StructuredTable](./Serenity.Reporting/StructuredTable.md) | A table of a [`StructuredReportResult`](./Serenity.Reporting/StructuredReportResult.md). |
 | class [TabularDataReport](./Serenity.Reporting/TabularDataReport.md) | An implementation of a data only report which is used mainly for Excel export. |
 | class [UseWKHtmlToPdfAttribute](./Serenity.Reporting/UseWKHtmlToPdfAttribute.md) | Marks a report to determine if it should use WKHTML instead of another converter, e.g. Puppeteer etc. (only if configured in service provider). |
 
@@ -619,7 +631,8 @@
 | --- | --- |
 | class [ColumnsScript](./Serenity.Web/ColumnsScript.md) | Dynamic script type for columns (ColumnsScriptAttribute). |
 | class [CombinedUploadStorage](./Serenity.Web/CombinedUploadStorage.md) | A combined upload storage implementation that uses two upload storage instances, while serving one of them from a sub path like "/temporary/" |
-| class [ConcatenatedScript](./Serenity.Web/ConcatenatedScript.md) | A dynamic script that is formed from the concatenation of other scripts. |
+| class [ConcatenatedScript](./Serenity.Web/ConcatenatedScript.md) | A dynamic script that is formed from the concatenation of other scripts. Parts that the current user does not have permission for are not included, and the cache suffix varies based on which parts are included, so that a separate content is cached for each such combination. |
+| class [ConcatenatedScriptPart](./Serenity.Web/ConcatenatedScriptPart.md) | A part of a [`ConcatenatedScript`](./Serenity.Web/ConcatenatedScript.md), which may only be included when the current user has the permission for it. |
 | class [CopyTemporaryFileOptions](./Serenity.Web/CopyTemporaryFileOptions.md) | Options for copying a temporary file to its target |
 | class [CopyTemporaryFileResult](./Serenity.Web/CopyTemporaryFileResult.md) | Result of the copying of a temporary file to its target |
 | abstract class [DataScript&lt;TData&gt;](./Serenity.Web/DataScript-1.md) | Generic subclass of the [`DataScript`](./Serenity.Web/DataScript.md). |
@@ -650,6 +663,7 @@
 | enum [OverwriteOption](./Serenity.Web/OverwriteOption.md) | Enum that contains what to do when a file at desired path exists |
 | class [PhysicalDiskUploadFileSystem](./Serenity.Web/PhysicalDiskUploadFileSystem.md) | Implementation of the [`IDiskUploadFileSystem`](./Serenity.Web/IDiskUploadFileSystem.md) |
 | class [ProcessedUploadInfo](./Serenity.Web/ProcessedUploadInfo.md) | Information about a processed temporary upload |
+| class [PropertyItemsBundleScript](./Serenity.Web/PropertyItemsBundleScript.md) | A bundle of form and/or columns scripts in compact format, which only contains the scripts that the current user has permission for. A separate content is cached for each combination of accessible scripts via the cache suffix. |
 | abstract class [PropertyItemsScript](./Serenity.Web/PropertyItemsScript.md) | Abstract base class for [`ColumnsScript`](./Serenity.Web/ColumnsScript.md) and [`FormScript`](./Serenity.Web/FormScript.md). |
 | class [TempUploadStorage](./Serenity.Web/TempUploadStorage.md) | A subclass of [`DiskUploadStorage`](./Serenity.Web/DiskUploadStorage.md) specialized for the temporary upload folder, allowing to purge temporary files |
 | class [ThrowingImageProcessor](./Serenity.Web/ThrowingImageProcessor.md) | A placeholder implementation of [`IImageProcessor`](./Serenity.Web/IImageProcessor.md) that throws NotImplementedException for all methods. |

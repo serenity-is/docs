@@ -20,7 +20,7 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 | virtual [GetGranted](BasePermissionService/GetGranted.md)() |  |
 | virtual [Grant](BasePermissionService/Grant.md)(…) |  |
 | virtual [GrantAll](BasePermissionService/GrantAll.md)() |  |
-| virtual [HasPermission](BasePermissionService/HasPermission.md)(…) |  |
+| [HasPermission](BasePermissionService/HasPermission.md)(…) | Returns true if the current user has the permission. The permission may also be a logical expression with `!`, `&`, `|` and parentheses, e.g. "A&#x7C;B", in which case each permission key in it is checked separately with [`HasPermissionKey`](./BasePermissionService/HasPermissionKey.md). Override [`HasPermissionKey`](./BasePermissionService/HasPermissionKey.md) to change how a single permission key is checked, so that the checks apply to each key in an expression. |
 | virtual [IsAllGranted](BasePermissionService/IsAllGranted.md)() |  |
 | virtual [UndoGrant](BasePermissionService/UndoGrant.md)() |  |
 | static [GetImplicitPermissions](BasePermissionService/GetImplicitPermissions.md)(…) | Gets implicit permissions defined in the application. |
@@ -33,6 +33,7 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 | virtual [AnonymousUsersHavePermission](BasePermissionService/AnonymousUsersHavePermission.md)(…) | Checks if anonymous users have the specified permission. By default, they don't have any permission. |
 | abstract [GetUserRoles](BasePermissionService/GetUserRoles.md)(…) | Gets the roles of the specified user. |
 | virtual [HasImpersonationPermission](BasePermissionService/HasImpersonationPermission.md)(…) | Returns true if the provided user has the permission to impersonate as another user. Unless overridden, no user have this permission. |
+| virtual [HasPermissionKey](BasePermissionService/HasPermissionKey.md)(…) | Returns true if the current user has a single permission key, e.g. not an expression. |
 | virtual [IsAsterisk](BasePermissionService/IsAsterisk.md)(…) | Gets whether the specified permission is an asterisk, e.g. "*" that grants permission to all including anonymous users. |
 | virtual [IsDeny](BasePermissionService/IsDeny.md)(…) | Gets whether the specified permission is "DENY", which denies access to all users including super administrators. |
 | virtual [IsImpersonationPermission](BasePermissionService/IsImpersonationPermission.md)(…) | Gets whether the specified permission is an impersonation permission. By default, impersonation permissions are permissions that start with "ImpersonateAs". |
@@ -47,4 +48,4 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 
 * interface [IPermissionService](../../Serenity.Net.Core/Serenity.Abstractions/IPermissionService.md)
 * interface [ITransientGrantor](../../Serenity.Net.Core/Serenity.Abstractions/ITransientGrantor.md)
-* **Source:** *[BasePermissionService.cs](https://github.com/serenity-is/Serenity/blob/566b0b4392b57a4f23d4cdf6355e574804d4ea2c/common-features/src/extensions/Modules/Authorization/BasePermissionService.cs)*
+* **Source:** *[BasePermissionService.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/common-features/src/extensions/Modules/Authorization/BasePermissionService.cs)*

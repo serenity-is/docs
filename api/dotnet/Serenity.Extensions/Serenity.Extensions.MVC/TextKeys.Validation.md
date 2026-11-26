@@ -1,0 +1,25 @@
+# TextKeys.Validation class
+**namespace:** *[Serenity.Extensions.MVC](../README.md#serenity.extensions.mvc-namespace)*   **assembly**: *[Serenity.Extensions](../README.md)*
+
+The text keys under "Validation".
+
+```csharp
+public static class Validation
+```
+
+## Public Members
+
+| name | description |
+| --- | --- |
+| const [InvalidResetToken](TextKeys.Validation/InvalidResetToken.md) | Your token to reset your password is invalid or has expired! |
+| const [MinRequiredPasswordLength](TextKeys.Validation/MinRequiredPasswordLength.md) | Entered password doesn't have enough characters (min {0})! |
+| const [PasswordConfirmMismatch](TextKeys.Validation/PasswordConfirmMismatch.md) | The passwords entered doesn't match! |
+| const [PasswordStrengthRequireDigit](TextKeys.Validation/PasswordStrengthRequireDigit.md) | Password must contain a digit (0-9). |
+| const [PasswordStrengthRequireLowercase](TextKeys.Validation/PasswordStrengthRequireLowercase.md) | Password must contain a lowercase (a-z) letter. |
+| const [PasswordStrengthRequireNonAlphanumeric](TextKeys.Validation/PasswordStrengthRequireNonAlphanumeric.md) | Password must contain a non-alphanumeric character. |
+| const [PasswordStrengthRequireUppercase](TextKeys.Validation/PasswordStrengthRequireUppercase.md) | Password must contain an uppercase (A-Z) letter. |
+| const [TooManyRequests](TextKeys.Validation/TooManyRequests.md) | Too many attempts. Please wait a while and try again. |
+
+## See Also
+
+* class [TextKeys](./TextKeys.md)

@@ -4,7 +4,8 @@
 The default [`ILocalTextRegistry`](../Serenity.Abstractions/ILocalTextRegistry.md) implementation.
 
 ```csharp
-public class LocalTextRegistry : IGetAllTexts, ILanguageFallbacks, ILocalTextRegistry, IRemoveAll
+public class LocalTextRegistry : IBaseLanguage, IGetAllTexts, ILanguageFallbacks, 
+    ILocalTextRegistry, IRemoveAll
 ```
 
 ## Public Members
@@ -12,8 +13,11 @@ public class LocalTextRegistry : IGetAllTexts, ILanguageFallbacks, ILocalTextReg
 | name | description |
 | --- | --- |
 | [LocalTextRegistry](LocalTextRegistry/LocalTextRegistry.md)() | The default constructor. |
+| [BaseLanguageID](LocalTextRegistry/BaseLanguageID.md) { get; set; } |  |
+| [SourceLanguages](LocalTextRegistry/SourceLanguages.md) { get; } |  |
 | [Add](LocalTextRegistry/Add.md)(…) | Adds a local text entry to the registry. |
 | [AddPending](LocalTextRegistry/AddPending.md)(…) | Adds a pending approval local text entry to the registry. These texts can only be seen while moderators are browsing the site. You can determine which users are moderators by implementing the `ILocalTextContext` interface and registering it through the service locator. |
+| [AddSourceLanguage](LocalTextRegistry/AddSourceLanguage.md)(…) |  |
 | [GetAllAvailableTextsInLanguage](LocalTextRegistry/GetAllAvailableTextsInLanguage.md)(…) | Gets all available text keys (that have a translation in the language or any of its language fallbacks) and their local texts. |
 | [GetAllTextKeys](LocalTextRegistry/GetAllTextKeys.md)(…) | Gets all text keys that are currently registered in any language. |
 | [GetAllTexts](LocalTextRegistry/GetAllTexts.md)(…) |  |
@@ -30,6 +34,7 @@ This implementation also supports a "pending approval" mode. If your site needs 
 
 * interface [ILocalTextRegistry](../Serenity.Abstractions/ILocalTextRegistry.md)
 * interface [IRemoveAll](../Serenity.Abstractions/IRemoveAll.md)
+* interface [IBaseLanguage](./IBaseLanguage.md)
 * interface [IGetAllTexts](../Serenity.Abstractions/IGetAllTexts.md)
 * interface [ILanguageFallbacks](../Serenity.Abstractions/ILanguageFallbacks.md)
-* **Source:** *[LocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/Localization/LocalTextRegistry.cs)*
+* **Source:** *[LocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/LocalTextRegistry.cs)*

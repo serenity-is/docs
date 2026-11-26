@@ -10,6 +10,10 @@ Interface for an extension of IDataView that support remote data loading
 
 - `IDataView`\<`TItem`\>
 
+## Extended by
+
+- [`IGridBoundView`](IGridBoundView.md)
+
 ## Type Parameters
 
 ### TItem
@@ -22,7 +26,7 @@ Interface for an extension of IDataView that support remote data loading
 
 > **onAjaxCall**: [`RemoteViewAjaxCallback`](../type-aliases/RemoteViewAjaxCallback.md)\<`TItem`\>
 
-Defined in: [src/slick/iremoteview.ts:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L152)
+Defined in: [src/slick/iremoteview.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L164)
 
 Callback invoked before making AJAX calls
 
@@ -32,7 +36,7 @@ Callback invoked before making AJAX calls
 
 > `readonly` **onDataChanged**: `EventEmitter`\<[`ArgsRemoteView`](ArgsRemoteView.md)\>
 
-Defined in: [src/slick/iremoteview.ts:154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L154)
+Defined in: [src/slick/iremoteview.ts:166](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L166)
 
 Event fired when the underlying data changes
 
@@ -46,7 +50,7 @@ Event fired when the underlying data changes
 
 > `readonly` **onDataLoaded**: `EventEmitter`\<[`ArgsRemoteView`](ArgsRemoteView.md)\>
 
-Defined in: [src/slick/iremoteview.ts:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L156)
+Defined in: [src/slick/iremoteview.ts:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L168)
 
 Event fired when data loading completes
 
@@ -56,7 +60,7 @@ Event fired when data loading completes
 
 > `readonly` **onDataLoading**: `EventEmitter`\<[`ArgsRemoteView`](ArgsRemoteView.md)\>
 
-Defined in: [src/slick/iremoteview.ts:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L158)
+Defined in: [src/slick/iremoteview.ts:170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L170)
 
 Event fired when data loading begins
 
@@ -66,7 +70,7 @@ Event fired when data loading begins
 
 > `readonly` `optional` **onGroupCollapsed**: `EventEmitter`\<[`ArgsGroupToggle`](ArgsGroupToggle.md)\>
 
-Defined in: [src/slick/iremoteview.ts:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L160)
+Defined in: [src/slick/iremoteview.ts:172](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L172)
 
 Event fired when a group is collapsed
 
@@ -76,7 +80,7 @@ Event fired when a group is collapsed
 
 > `readonly` `optional` **onGroupExpanded**: `EventEmitter`\<[`ArgsGroupToggle`](ArgsGroupToggle.md)\>
 
-Defined in: [src/slick/iremoteview.ts:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L162)
+Defined in: [src/slick/iremoteview.ts:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L174)
 
 Event fired when a group is expanded
 
@@ -86,7 +90,7 @@ Event fired when a group is expanded
 
 > `readonly` **onPagingInfoChanged**: `EventEmitter`\<[`ArgsPagingInfo`](ArgsPagingInfo.md)\>
 
-Defined in: [src/slick/iremoteview.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L164)
+Defined in: [src/slick/iremoteview.ts:176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L176)
 
 Event fired when paging information changes
 
@@ -96,7 +100,7 @@ Event fired when paging information changes
 
 > **onProcessData**: [`RemoteViewProcessCallback`](../type-aliases/RemoteViewProcessCallback.md)\<`TItem`\>
 
-Defined in: [src/slick/iremoteview.ts:166](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L166)
+Defined in: [src/slick/iremoteview.ts:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L178)
 
 Callback invoked to process data received from the server
 
@@ -106,7 +110,7 @@ Callback invoked to process data received from the server
 
 > `readonly` **onRecalcRows**: `EventEmitter`\<[`ArgsRecalcRows`](ArgsRecalcRows.md)\>
 
-Defined in: [src/slick/iremoteview.ts:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L168)
+Defined in: [src/slick/iremoteview.ts:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L180)
 
 Event fired when rows need to be recalculated
 
@@ -116,7 +120,7 @@ Event fired when rows need to be recalculated
 
 > `readonly` **onRowCountChanged**: `EventEmitter`\<[`ArgsRowCountChanged`](ArgsRowCountChanged.md)\>
 
-Defined in: [src/slick/iremoteview.ts:170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L170)
+Defined in: [src/slick/iremoteview.ts:182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L182)
 
 Event fired when the row count changes
 
@@ -130,7 +134,7 @@ Event fired when the row count changes
 
 > `readonly` `optional` **onRowsChanged**: `EventEmitter`\<\{ `rows`: `number`[]; \}\>
 
-Defined in: [../sleekgrid/dist/index.d.ts:2501](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2501)
+Defined in: [../sleekgrid/dist/index.d.ts:2604](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2604)
 
 Event fired when specific view rows change (values or metadata).
 Payload is `{ rows }` with the list of affected view indices.
@@ -145,7 +149,7 @@ Payload is `{ rows }` with the list of affected view indices.
 
 > `readonly` `optional` **onRowsOrCountChanged**: `EventEmitter`\<[`ArgsRowsOrCountChanged`](ArgsRowsOrCountChanged.md)\>
 
-Defined in: [src/slick/iremoteview.ts:172](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L172)
+Defined in: [src/slick/iremoteview.ts:184](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L184)
 
 Event fired when rows or count change
 
@@ -155,7 +159,7 @@ Event fired when rows or count change
 
 > **onSubmit**: [`CancellableViewCallback`](../type-aliases/CancellableViewCallback.md)\<`TItem`\>
 
-Defined in: [src/slick/iremoteview.ts:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L174)
+Defined in: [src/slick/iremoteview.ts:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L186)
 
 Callback invoked before submitting a request, can cancel the operation
 
@@ -165,7 +169,7 @@ Callback invoked before submitting a request, can cancel the operation
 
 > **params**: `Record`\<`string`, `any`\>
 
-Defined in: [src/slick/iremoteview.ts:176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L176)
+Defined in: [src/slick/iremoteview.ts:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L188)
 
 Additional parameters to send with service requests
 
@@ -175,7 +179,7 @@ Additional parameters to send with service requests
 
 > **seekToPage**: `number`
 
-Defined in: [src/slick/iremoteview.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L202)
+Defined in: [src/slick/iremoteview.ts:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L214)
 
 The page number to seek to when loading data
 
@@ -185,7 +189,7 @@ The page number to seek to when loading data
 
 > **sortBy**: `string`[]
 
-Defined in: [src/slick/iremoteview.ts:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L262)
+Defined in: [src/slick/iremoteview.ts:274](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L274)
 
 Sort expressions for the data
 
@@ -195,7 +199,7 @@ Sort expressions for the data
 
 > **url**: `string`
 
-Defined in: [src/slick/iremoteview.ts:283](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L283)
+Defined in: [src/slick/iremoteview.ts:295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L295)
 
 The URL to fetch data from
 
@@ -328,6 +332,20 @@ The ID of the item to delete
 
 ***
 
+### destroy()?
+
+> `optional` **destroy**(): `void`
+
+Defined in: [src/slick/iremoteview.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L116)
+
+Stops the view when it is no longer used, e.g. with the grid of it, so the rows it asked for before are ignored.
+
+#### Returns
+
+`void`
+
+***
+
 ### endUpdate()
 
 > **endUpdate**(): `void`
@@ -425,7 +443,7 @@ Array of filtered items
 
 > **getGrandTotals**(): `IGroupTotals`
 
-Defined in: [../sleekgrid/dist/index.d.ts:2469](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2469)
+Defined in: [../sleekgrid/dist/index.d.ts:2552](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2552)
 
 Gets grand totals aggregated over the entire data set.
 
@@ -454,6 +472,10 @@ Gets the current grouping configuration.
 [`GroupInfo`](GroupInfo.md)\<`TItem`\>[]
 
 Array of grouping information
+
+#### Overrides
+
+`IDataView.getGrouping`
 
 ***
 
@@ -533,7 +555,7 @@ The index of the item, or undefined if not found
 
 > **getItem**(`row`): `IGroupTotals`\<`any`\> \| `TItem` \| `Group`\<`TItem`\>
 
-Defined in: [../sleekgrid/dist/index.d.ts:2480](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2480)
+Defined in: [../sleekgrid/dist/index.d.ts:2563](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2563)
 
 Gets the item at the specified view row.
 
@@ -609,7 +631,7 @@ The item at the specified index
 
 > `optional` **getItemMetadata**(`row`): `ItemMetadata`\<`TItem`\>
 
-Defined in: [../sleekgrid/dist/index.d.ts:2486](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2486)
+Defined in: [../sleekgrid/dist/index.d.ts:2569](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2569)
 
 Gets row metadata (CSS classes, per-column overrides) for the specified view row.
 
@@ -665,7 +687,7 @@ Gets a callback function to retrieve item metadata. This can be used to dynamica
 
 > **getItems**(): `TItem`[]
 
-Defined in: [src/slick/iremoteview.ts:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L117)
+Defined in: [src/slick/iremoteview.ts:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L121)
 
 Gets all items in the view.
 
@@ -681,7 +703,7 @@ Array of all items
 
 > **getLength**(): `number`
 
-Defined in: [../sleekgrid/dist/index.d.ts:2474](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2474)
+Defined in: [../sleekgrid/dist/index.d.ts:2557](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2557)
 
 Gets the total number of rows currently in the view (including group headers/totals).
 
@@ -701,7 +723,7 @@ Row count.
 
 > `optional` **getLocalSort**(): `boolean`
 
-Defined in: [src/slick/iremoteview.ts:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L122)
+Defined in: [src/slick/iremoteview.ts:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L126)
 
 Gets whether local sorting is enabled.
 
@@ -717,7 +739,7 @@ true if local sorting is enabled
 
 > **getPagingInfo**(): [`PagingInfo`](PagingInfo.md)
 
-Defined in: [src/slick/iremoteview.ts:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L127)
+Defined in: [src/slick/iremoteview.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L131)
 
 Gets the current paging information.
 
@@ -729,11 +751,30 @@ Object containing paging state information
 
 ***
 
+### getPagingInfoText()?
+
+> `optional` **getPagingInfoText**(): [`RenderableContent`](../type-aliases/RenderableContent.md)
+
+Defined in: [src/slick/iremoteview.ts:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L139)
+
+Gets the content a pager can show before its controls, e.g. the totals of the page and of all the
+rows. The pager calls it on every update, and shows nothing when it returns nothing, so a view
+without aggregates does not have to implement it. A string is shown as text, so anything with
+markup is returned as an element or a fragment instead.
+
+#### Returns
+
+[`RenderableContent`](../type-aliases/RenderableContent.md)
+
+The content to show, or nothing.
+
+***
+
 ### getRowById()?
 
 > `optional` **getRowById**(`id`): `number`
 
-Defined in: [src/slick/iremoteview.ts:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L133)
+Defined in: [src/slick/iremoteview.ts:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L145)
 
 Gets the row index for an item by its ID.
 
@@ -757,7 +798,7 @@ The row index of the item
 
 > `optional` **getRowByItem**(`item`): `number`
 
-Defined in: [src/slick/iremoteview.ts:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L139)
+Defined in: [src/slick/iremoteview.ts:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L151)
 
 Gets the row index for an item.
 
@@ -781,7 +822,7 @@ The row index of the item
 
 > **getRows**(): (`TItem` \| `Group`\<`any`\> \| `GroupTotals`\<`any`\>)[]
 
-Defined in: [src/slick/iremoteview.ts:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L144)
+Defined in: [src/slick/iremoteview.ts:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L156)
 
 Gets all rows in the view (including group rows and totals rows).
 
@@ -793,11 +834,41 @@ Array of all rows
 
 ***
 
+### getRowStripe()?
+
+> `optional` **getRowStripe**(`row`): `"odd"` \| `"even"`
+
+Defined in: [../sleekgrid/dist/index.d.ts:2577](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2577)
+
+Gets the stripe (odd / even row style) of the specified view row. When not implemented,
+rows are striped by their index. Grouping views use it to start each group with an odd
+row like the first row of the grid, and to leave group header and totals rows unstriped.
+
+#### Parameters
+
+##### row
+
+`number`
+
+Zero-based view index.
+
+#### Returns
+
+`"odd"` \| `"even"`
+
+`"odd"`, `"even"`, or `null` for a row that has neither class.
+
+#### Inherited from
+
+`IDataView.getRowStripe`
+
+***
+
 ### insertItem()?
 
 > `optional` **insertItem**(`insertBefore`, `item`): `void`
 
-Defined in: [src/slick/iremoteview.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L150)
+Defined in: [src/slick/iremoteview.ts:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L162)
 
 Inserts an item at the specified position.
 
@@ -825,7 +896,7 @@ The item to insert
 
 > **populate**(): `boolean`
 
-Defined in: [src/slick/iremoteview.ts:181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L181)
+Defined in: [src/slick/iremoteview.ts:193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L193)
 
 Loads data from the server using the configured URL and parameters.
 
@@ -841,7 +912,7 @@ false if the operation was cancelled or no URL is configured
 
 > **populateLock**(): `void`
 
-Defined in: [src/slick/iremoteview.ts:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L186)
+Defined in: [src/slick/iremoteview.ts:198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L198)
 
 Locks population to prevent automatic data loading.
 Use this when you want to make multiple changes without triggering loads.
@@ -856,7 +927,7 @@ Use this when you want to make multiple changes without triggering loads.
 
 > **populateUnlock**(): `void`
 
-Defined in: [src/slick/iremoteview.ts:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L190)
+Defined in: [src/slick/iremoteview.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L202)
 
 Unlocks population. If there were pending populate calls while locked, executes them.
 
@@ -870,7 +941,7 @@ Unlocks population. If there were pending populate calls while locked, executes 
 
 > **refresh**(): `void`
 
-Defined in: [src/slick/iremoteview.ts:196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L196)
+Defined in: [src/slick/iremoteview.ts:208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L208)
 
 Refresh the view by recalculating the rows and notifying changes.
 Note that this does not re-fetch the data from the server, use populate
@@ -886,7 +957,7 @@ method for that purpose.
 
 > **reSort**(): `void`
 
-Defined in: [src/slick/iremoteview.ts:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L200)
+Defined in: [src/slick/iremoteview.ts:212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L212)
 
 Re-sorts the items using the current sort settings.
 
@@ -900,7 +971,7 @@ Re-sorts the items using the current sort settings.
 
 > **setFilter**(`filterFn`): `void`
 
-Defined in: [src/slick/iremoteview.ts:207](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L207)
+Defined in: [src/slick/iremoteview.ts:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L219)
 
 Sets the filter function to apply to items.
 
@@ -922,7 +993,7 @@ The filter function to apply
 
 > `optional` **setGrouping**(`groupingInfo`): `void`
 
-Defined in: [src/slick/iremoteview.ts:212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L212)
+Defined in: [src/slick/iremoteview.ts:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L224)
 
 Sets the grouping configuration for the view.
 
@@ -944,7 +1015,7 @@ Grouping information or array of grouping information
 
 > `optional` **setGroupItemMetadataProvider**(`value`): `void`
 
-Defined in: [src/slick/iremoteview.ts:217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L217)
+Defined in: [src/slick/iremoteview.ts:229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L229)
 
 Sets the group item metadata provider.
 
@@ -960,13 +1031,17 @@ The metadata provider to set
 
 `void`
 
+#### Overrides
+
+`IDataView.setGroupItemMetadataProvider`
+
 ***
 
 ### setItemMetadataCallback()
 
 > **setItemMetadataCallback**(`value`): `void`
 
-Defined in: [src/slick/iremoteview.ts:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L228)
+Defined in: [src/slick/iremoteview.ts:240](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L240)
 
 Sets a callback function to retrieve item metadata. This can be used to dynamically assign CSS classes or other properties to items.
 
@@ -988,7 +1063,7 @@ The item metadata callback.
 
 > **setItems**(`data`, `newIdProperty?`): `void`
 
-Defined in: [src/slick/iremoteview.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L223)
+Defined in: [src/slick/iremoteview.ts:235](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L235)
 
 Sets the items in the view and optionally changes the ID property.
 
@@ -1016,7 +1091,7 @@ Optional new ID property name, or boolean to reset
 
 > `optional` **setLocalSort**(`value`): `void`
 
-Defined in: [src/slick/iremoteview.ts:233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L233)
+Defined in: [src/slick/iremoteview.ts:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L245)
 
 Sets whether to use local sorting. When enabled, sorting is done client-side.
 
@@ -1038,7 +1113,7 @@ Whether to enable local sorting
 
 > **setPagingOptions**(`args`): `void`
 
-Defined in: [src/slick/iremoteview.ts:238](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L238)
+Defined in: [src/slick/iremoteview.ts:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L250)
 
 Sets paging options and triggers a data reload if options changed.
 
@@ -1060,7 +1135,7 @@ The paging options to set
 
 > `optional` **setSummaryOptions**(`summary`): `void`
 
-Defined in: [src/slick/iremoteview.ts:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L243)
+Defined in: [src/slick/iremoteview.ts:255](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L255)
 
 Sets summary/aggregation options for the view.
 
@@ -1082,7 +1157,7 @@ Object containing aggregators and other summary options
 
 > `optional` **sort**(`comparer?`, `ascending?`): `void`
 
-Defined in: [src/slick/iremoteview.ts:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L249)
+Defined in: [src/slick/iremoteview.ts:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L261)
 
 Sorts the items using the specified comparer function.
 
@@ -1110,7 +1185,7 @@ Whether to sort in ascending order (default true)
 
 > `optional` **sortedAddItem**(`item`): `void`
 
-Defined in: [src/slick/iremoteview.ts:254](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L254)
+Defined in: [src/slick/iremoteview.ts:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L266)
 
 Adds an item in sorted order.
 
@@ -1132,7 +1207,7 @@ The item to add
 
 > `optional` **sortedUpdateItem**(`id`, `item`): `void`
 
-Defined in: [src/slick/iremoteview.ts:260](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L260)
+Defined in: [src/slick/iremoteview.ts:272](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L272)
 
 Updates an item while maintaining sorted order.
 
@@ -1160,7 +1235,7 @@ The new item data
 
 > `optional` **syncGridCellCssStyles**(`grid`, `key`): `void`
 
-Defined in: [src/slick/iremoteview.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L268)
+Defined in: [src/slick/iremoteview.ts:280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L280)
 
 Syncs cell CSS styles between the grid and the data view.
 
@@ -1188,7 +1263,7 @@ The CSS style key.
 
 > `optional` **syncGridSelection**(`grid`, `preserveHidden?`, `preserveHiddenOnSelectionChange?`): `EventEmitter`\<`any`, \{ \}\>
 
-Defined in: [src/slick/iremoteview.ts:275](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L275)
+Defined in: [src/slick/iremoteview.ts:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L287)
 
 Wires the grid and the DataView together to keep row selection tied to item ids.
 
@@ -1222,7 +1297,7 @@ Whether to keep hidden items selected when selection changes.
 
 > **updateItem**(`id`, `item`): `void`
 
-Defined in: [src/slick/iremoteview.ts:281](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L281)
+Defined in: [src/slick/iremoteview.ts:293](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L293)
 
 Updates an existing item in the view.
 

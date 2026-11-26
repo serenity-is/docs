@@ -2,7 +2,7 @@
 
 # Interface: GroupInfo\<TItem\>
 
-Defined in: [src/slick/slicktypes.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L28)
+Defined in: [src/slick/slicktypes.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L29)
 
 Configuration for a single grouping level.
 
@@ -18,7 +18,7 @@ Configuration for a single grouping level.
 
 > `optional` **aggregateChildGroups**: `boolean`
 
-Defined in: [src/slick/slicktypes.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L46)
+Defined in: [src/slick/slicktypes.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L47)
 
 Whether to aggregate child groups as well.
 
@@ -28,7 +28,7 @@ Whether to aggregate child groups as well.
 
 > `optional` **aggregateCollapsed**: `boolean`
 
-Defined in: [src/slick/slicktypes.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L48)
+Defined in: [src/slick/slicktypes.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L49)
 
 Whether collapsed groups still show aggregates.
 
@@ -38,7 +38,7 @@ Whether collapsed groups still show aggregates.
 
 > `optional` **aggregateEmpty**: `boolean`
 
-Defined in: [src/slick/slicktypes.ts:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L50)
+Defined in: [src/slick/slicktypes.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L51)
 
 Whether empty groups still show aggregates.
 
@@ -48,7 +48,7 @@ Whether empty groups still show aggregates.
 
 > `optional` **aggregators**: [`IAggregator`](IAggregator.md)[]
 
-Defined in: [src/slick/slicktypes.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L44)
+Defined in: [src/slick/slicktypes.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L45)
 
 Aggregators applied to this group level.
 
@@ -58,7 +58,7 @@ Aggregators applied to this group level.
 
 > `optional` **collapsed**: `boolean`
 
-Defined in: [src/slick/slicktypes.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L52)
+Defined in: [src/slick/slicktypes.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L53)
 
 True if groups start collapsed.
 
@@ -68,7 +68,7 @@ True if groups start collapsed.
 
 > `optional` **comparer**: (`a`, `b`) => `number`
 
-Defined in: [src/slick/slicktypes.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L42)
+Defined in: [src/slick/slicktypes.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L43)
 
 Comparator for group ordering.
 
@@ -96,11 +96,13 @@ Negative / zero / positive.
 
 ### displayTotalsRow?
 
-> `optional` **displayTotalsRow**: `boolean`
+> `optional` **displayTotalsRow**: `boolean` \| `"groupheader"`
 
-Defined in: [src/slick/slicktypes.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L54)
+Defined in: [src/slick/slicktypes.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L59)
 
-True to render a totals row for this level.
+Where the totals of a group of this level are shown, e.g. the aggregates of the summary columns:
+on a row of their own (`true`), on the row of the group itself (`"groupheader"`), or not at all
+(`false`). Defaults to `true`.
 
 ***
 
@@ -108,7 +110,7 @@ True to render a totals row for this level.
 
 > `optional` **format**: (`ctx`) => `FormatterResult`
 
-Defined in: [src/slick/slicktypes.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L38)
+Defined in: [src/slick/slicktypes.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L39)
 
 Formats the group header. Note: group value is in `ctx.item.value`, not `ctx.value`.
 
@@ -132,7 +134,7 @@ Formatter result.
 
 > `optional` **formatter**: (`group`) => `string`
 
-Defined in: [src/slick/slicktypes.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L40)
+Defined in: [src/slick/slicktypes.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L41)
 
 #### Parameters
 
@@ -158,7 +160,7 @@ Use `format` instead.
 
 > `optional` **getter**: `string` \| (`item`) => `any`
 
-Defined in: [src/slick/slicktypes.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L30)
+Defined in: [src/slick/slicktypes.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L31)
 
 Field name or getter for the group value.
 
@@ -168,7 +170,7 @@ Field name or getter for the group value.
 
 > `optional` **getterIsAFn**: `boolean`
 
-Defined in: [src/slick/slicktypes.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L32)
+Defined in: [src/slick/slicktypes.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L33)
 
 True if `getter` is a function.
 
@@ -178,7 +180,7 @@ True if `getter` is a function.
 
 > `optional` **lazyTotalsCalculation**: `boolean`
 
-Defined in: [src/slick/slicktypes.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L56)
+Defined in: [src/slick/slicktypes.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L61)
 
 True to calculate totals lazily.
 
@@ -188,6 +190,6 @@ True to calculate totals lazily.
 
 > `optional` **predefinedValues**: `any`[]
 
-Defined in: [src/slick/slicktypes.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L58)
+Defined in: [src/slick/slicktypes.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L63)
 
 Predefined group values to ensure groups exist even without data.

@@ -58,7 +58,9 @@ The editor can work with services that are not standard Serenity list handlers: 
 | `service` | Service endpoint to load items from. |
 | `idField` | Id field name. |
 | `textField` | Text field name. |
-| `pageSize` | Page size for paged searches. |
+| `textKeyField` | Field holding the local text key of an item, or `"text"` when the text is its key; the editor localizes only the items it is told about (it is inferred from a `TextKey` / `LocalTextKey` field). |
+| `cssClassField` | Field holding the CSS class of an item (inferred from `CssClass`, `CssClasses` or `CssClassName`). |
+| `pageSize` | Page size for paged searches (100 when not set). The `PageSize` of the attribute is an `int`, not an `int?`, since 10.8.0, as an attribute property cannot be nullable. |
 | `sort` | Sort order for results. |
 | `includeColumns` / `excludeColumns` | Columns to include/exclude. |
 | `includeDeleted` | Whether to include deleted rows. |
@@ -109,6 +111,29 @@ The `change` event raised by `setValue` is marked with a dataset flag, so listen
   unrelated option names are not matched, and unsupported ones are still removed.
 - `ComboboxOptions.formatResult` receives the result, the container and the `Select2QueryOptions`, like the Select2
   formatter, so a custom result renderer can use the query it belongs to.
+
+## Checklists
+
+A multiple lookup or service lookup can show its results as a **checklist** instead of one choice for each selected item:
+
+```cs
+[LookupEditor(typeof(ProductRow), Multiple = true, CheckList = true, SelectAll = false,
+    PlaceholderIcon = "fa-boxes", MaxSummaryItems = 2)]
+public List<int>? ProductIDs { get; set; }
+```
+
+- The results get check boxes and stay in the list once they are checked, and the first item selects every result that is
+  shown, or clears them (`SelectAll = false` leaves it out).
+- `PlaceholderIcon` gives the empty control an icon, and `MaxSummaryItems` decides how the selection is summarized
+  (`-1`/`SummaryNamesAll`, a positive number, or `0`/`SummaryCountOnly`).
+- A checklist implies `Multiple`; a property that cannot hold more than one value is reported as an error.
+
+The same options exist on the client ([ComboboxCommonOptions](../api/js/corelib/interfaces/ComboboxCommonOptions.md)),
+including `dropdownAutoWidth`, which sizes the dropdown to the names of its items, and `itemFilter`, which narrows the items
+an editor with in-place items offers, e.g. by the value of another field. The current value keeps showing even when it does not
+pass the filter, and a filter does not apply to an editor that searches on the server. `ServiceLookupEditor` asks its service
+for the page size it is given (100 when not set) instead of always asking for 100 rows, and a paged lookup loads the size it is
+given.
 
 ## Cascaded Editors
 

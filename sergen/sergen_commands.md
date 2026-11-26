@@ -29,6 +29,7 @@ Commands:
     c[lienttypes]     Imports editor, formatter types from TypeScript to CS
     m[vc]             Generates intellisense helpers for view locations
     s[ervertypings]   Imports row, form, service types from CS to TypeScript
+    te[xtkeys]        Writes the constants of the local text keys (TextKeys.g.cs)
     t[ransform]       Runs clienttypes, mvc and servertypings commands at once
 ```
 
@@ -81,6 +82,28 @@ Server Types are codes what generated on client side. It's will include grid col
 $ dotnet sergen servertypings
 Transforming ServerTypings at: /projects/Serene/Serene.Core/Imports/ServerTypings
 ```
+
+The generated local texts follow the `ServerTypings:TextsMode` option of `sergen.json`: `Compat` (the default) keeps
+`ServerTypes/Texts.ts` re-exporting every text, while `Remaining` generates the texts in the files of their modules (one file
+per `[NestedLocalTexts]` class, plus a `<Module>DbTexts` file for each module), and leaves only the keys that no other file
+covers in `Texts.ts`. `Remaining` lets the bundler put the texts into the chunks of the pages that use them; the
+`defaults@10.8.0` package of the templates selects it.
+
+### Generating Text Key Constants
+---
+
+The `textkeys` command (alias `te`) writes `TextKeys.g.cs`, a constant for each local text key of the project, so the code
+references keys without string literals:
+
+```sh
+$ dotnet sergen textkeys
+Transforming TextKeys at: /projects/Serene/Serene.Core/Imports/MVC
+```
+
+It is a part of the `mvc` command, which runs before the build, and the source generators of Pro.Coder write the file while
+the project builds. In that case the command reports that the file is generated on build and does nothing, unless it is run
+with `--force`. The generated files also add the `global using TextKeys = ...` (and `ESM`) aliases, so the project file does
+not need them.
 
 ### Generates intellisense helpers for view locations
 ---

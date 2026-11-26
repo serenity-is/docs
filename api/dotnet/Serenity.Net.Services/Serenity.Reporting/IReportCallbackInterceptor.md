@@ -12,7 +12,8 @@ public interface IReportCallbackInterceptor
 | name | description |
 | --- | --- |
 | [InterceptCallback](IReportCallbackInterceptor/InterceptCallback.md)(…) | Intercepts ReportController Render action callbacks. |
+| [InterceptCallbackAsync](IReportCallbackInterceptor/InterceptCallbackAsync.md)(…) | Intercepts ReportController Render action callbacks, whose action is asynchronous. The default implementation waits for the action in [`InterceptCallback`](./IReportCallbackInterceptor/InterceptCallback.md), an interceptor should override it to await it instead. |
 
 ## See Also
 
-* **Source:** *[IReportCallbackInterceptor.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/services/Reporting/IReportCallbackInterceptor.cs)*
+* **Source:** *[IReportCallbackInterceptor.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/src/services/Reporting/IReportCallbackInterceptor.cs)*

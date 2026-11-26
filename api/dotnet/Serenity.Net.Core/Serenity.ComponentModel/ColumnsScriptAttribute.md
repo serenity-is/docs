@@ -17,8 +17,10 @@ public sealed class ColumnsScriptAttribute : Attribute
 | [InferKey](ColumnsScriptAttribute/InferKey.md) { get; set; } | Indicates whether the key should be inferred automatically from the type name, module name and namespace. |
 | [Key](ColumnsScriptAttribute/Key.md) { get; } | Gets the key. If no key is set, and InferKey is true, the key will be inferred automatically from the type name, module name and namespace. If InferKey is false, the key is full type name of the type this attribute is placed on. |
 | [LocalTextPrefix](ColumnsScriptAttribute/LocalTextPrefix.md) { get; set; } | If set, modifies the local text prefix that should be used instead of the automatically calculated one from Key and Namespace |
+| [Permission](ColumnsScriptAttribute/Permission.md) { get; set; } | Permission required to access the columns script. If not set, the script is public, unless the PropertyItemsScripts:PublicByDefault option is false, in which case the ReadPermission of the row type in its BasedOnRow attribute is used (DENY if the row has none), or PropertyItemsScripts:FallbackPermission (DENY by default) if there is no BasedOnRow attribute. |
+| [Revision](ColumnsScriptAttribute/Revision.md) { get; set; } | Optional revision number for the columns layout. Changing this value resets persisted personal grid column layouts from different revisions on restore. 0 means no revision. |
 | static [AutoColumnsKeyFor](ColumnsScriptAttribute/AutoColumnsKeyFor.md)(…) | Gets the automatically inferred columns key for the specified type. |
 
 ## See Also
 
-* **Source:** *[ColumnsScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/1ae08f36779a1f22f8f4600e4e68d4a9c8a89382/src/core/ComponentModel/Extensibility/ColumnsScriptAttribute.cs)*
+* **Source:** *[ColumnsScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/core/ComponentModel/Extensibility/ColumnsScriptAttribute.cs)*

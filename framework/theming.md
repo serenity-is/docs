@@ -49,7 +49,7 @@ import "./MyWidget.css";
 
 ## CSS Variables
 
-Serenity themes are based on Bootstrap and use CSS variables. The StartSharp premium themes (Azure, Cosmos, Glassy) define variables like `--s-card-title`, `--s-category-title`, `--s-sidebar-band-bg`, etc.
+Serenity themes are based on Bootstrap and use CSS variables. The StartSharp premium themes (Azure, Carbon, Glassy, ...) define variables like `--s-card-title`, `--s-category-title`, `--s-sidebar-band-bg`, etc.
 
 You can create a custom theme by defining or overriding these variables:
 
@@ -65,6 +65,32 @@ You can create a custom theme by defining or overriding these variables:
 ```
 
 See [Premium Themes](../startsharp/features/premium-themes.md) for details.
+
+### Design Tokens
+
+Colors, fonts, sizes and spacing come from CSS variables (*tokens*) with the `--s-` prefix, plus Bootstrap's own `--bs-`
+ones. Their default values are in `tokens.css` of `Serenity.Extensions`, which is shared by Serene and StartSharp, and the
+theme files contain nothing but token values. A theme's tokens are set on `:root.theme-{id}`, and the dark scheme of a theme
+family on `:root.theme-{id}[data-bs-theme=dark]`, so an application can adjust a theme from its own site CSS (loaded after
+the theme) without copying its rules:
+
+```css
+:root.theme-carbon {
+    --bs-primary: #7c3aed;
+    --bs-primary-rgb: 124, 58, 237;
+}
+
+:root.theme-carbon[data-bs-theme=dark] {
+    --bs-primary: #a78bfa;
+    --bs-primary-rgb: 167, 139, 250;
+}
+```
+
+The comments in `tokens.css` (and in `_vars.css` of `Serenity.Pro.Extensions` for the StartSharp-only ones) describe every
+token, including the optional ones that have no default, e.g. `--s-sidebar-link-active-bg`, `--s-stat-card-body-bg`, or
+`--s-page-backdrop` and `--s-glass-filter` for a background behind blurred surfaces. See
+[Grid Appearance](../grids/appearance.md) for the grid tokens, and [Premium Themes](../startsharp/features/premium-themes.md)
+for the themes and their schemes.
 
 ## Icons
 

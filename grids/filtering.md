@@ -17,6 +17,7 @@ interface QuickFilter<TWidget, P> {
     options?: P & WidgetProps<{}>;     // editor options
     separator?: boolean;               // render a separator before
     cssClass?: string;
+    pinned?: boolean;                  // stay visible while the bar is collapsed
     loadState?: (w, state) => void;    // restore persisted state
     saveState?: (w) => any;            // persist state
     displayText?: (w, label) => string;
@@ -24,6 +25,47 @@ interface QuickFilter<TWidget, P> {
 ```
 
 The `QuickFilterBar` widget renders the filters and submits their values with list requests. When a filter changes, the grid reloads with the new criteria.
+
+### Bar Behavior
+
+A `QuickFilterBar` is a widget of its own, and applications tune it once through `QuickFilterBar.defaults`:
+
+| Default | Meaning |
+| --- | --- |
+| `clearButton` | Show a **Clear** button after the last filter while any filter is applied (default `true`). It clears the filters, including the stateful ones through `loadState`, and emits a single change event, so the grid reloads once. |
+| `collapsible` | Collapse the filters that are not pinned behind a **Filters** button while the bar is narrower than `collapseWidth` (default `true`), see below. |
+| `collapseWidth` | The width in pixels below which the bar collapses (default `768`, the width where `hidden-xs` filters used to disappear). |
+| `dateRangeFilter` | A factory for the date quick filter of a grid column, instead of `QuickFilterBar.dateRange`, e.g. an editor that edits the range in one input. It gets the quick filter params of the property as its third argument. |
+| `created` / `filterAdded` | Hooks called when a bar is created, and when a filter is added (after its widget is created), e.g. to give them classes. |
+
+The **Filters** button shows how many of the collapsed filters are applied and opens them one per row, so they stay usable on
+a phone. Filters can opt out of collapsing with `pinned: true`, which `[QuickFilter(Pinned = true)]` sets for a column
+(`PropertyItem.QuickFilterPinned`), so the one or two most used filters stay visible. Filters with the `hidden-xs` class are
+collapsed instead of hidden while the bar is narrow, so they can still be reached. The clear button stays after the last
+filter, or beside the toggle button while collapsed, instead of at the end of the bar, so a grid's view switch keeps its room.
+
+```cs
+[QuickFilter(Pinned = true)]
+public string? ShipCity { get; set; }
+```
+
+The combobox editors that the bar creates turn on `dropdownAutoWidth`, so a long result is not clipped to the narrow width of
+the filter widget. Pass `dropdownAutoWidth: false` in the filter options to opt out.
+
+### Date Filters
+
+A date column gets a date range editor by default. `[QuickFilter(Range = false)]` makes it edit a single date, which matches
+an exact value (e.g. the orders of a day): the attribute sends `range: false` in the quick filter params of the property, and
+the bar puts the value in the equality filter of the request instead of a range criteria.
+
+```cs
+[QuickFilter(Range = false)]
+public DateTime? OrderDate { get; set; }
+```
+
+`QuickFilterBar.dateRange(field, title, quickFilterParams)` returns the single date filter when `range` is false in the params,
+and `QuickFilterBar.dateEqual(field, title)` builds it in code. An application's own `QuickFilterBar.defaults.dateRangeFilter`
+should honor the same option.
 
 A quick filter's `type` can also be a **promise-like** widget type (a lazy import) when the editor is only loaded on
 demand: the bar renders a placeholder, and the saved state, value and handlers are kept until the real widget is ready
@@ -51,6 +93,9 @@ protected override getQuickFilters() {
     return filters;
 }
 ```
+
+A quick filter can also be a checklist (`CheckList` on the attribute, or a `checkList` editor), which is useful when a filter
+has many values, see [Forms & Editors](../framework/forms-editors.md#checklists).
 
 ## Advanced Filters
 

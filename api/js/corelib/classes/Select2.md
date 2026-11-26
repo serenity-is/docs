@@ -2,7 +2,7 @@
 
 # Class: Select2
 
-Defined in: [src/ui/editors/select2.tsx:583](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L583)
+Defined in: [src/ui/editors/select2.tsx:647](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L647)
 
 A searchable select widget ported from Select2.
 
@@ -12,7 +12,7 @@ A searchable select widget ported from Select2.
 
 > **new Select2**(`opts?`): `Select2`
 
-Defined in: [src/ui/editors/select2.tsx:591](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L591)
+Defined in: [src/ui/editors/select2.tsx:655](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L655)
 
 Creates a Select2 widget.
 
@@ -34,7 +34,7 @@ Select2 options.
 
 > `readonly` `static` **ajaxDefaults**: [`Select2AjaxOptions`](../interfaces/Select2AjaxOptions.md)
 
-Defined in: [src/ui/editors/select2.tsx:771](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L771)
+Defined in: [src/ui/editors/select2.tsx:835](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L835)
 
 Default ajax options.
 
@@ -44,7 +44,7 @@ Default ajax options.
 
 > `readonly` `static` **defaults**: [`Select2Options`](../interfaces/Select2Options.md)
 
-Defined in: [src/ui/editors/select2.tsx:780](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L780)
+Defined in: [src/ui/editors/select2.tsx:844](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L844)
 
 Default options for the Select2 widget.
 
@@ -56,7 +56,7 @@ Default options for the Select2 widget.
 
 > **get** **container**(): `HTMLElement`
 
-Defined in: [src/ui/editors/select2.tsx:635](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L635)
+Defined in: [src/ui/editors/select2.tsx:699](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L699)
 
 Returns the container element.
 
@@ -74,7 +74,7 @@ The container element.
 
 > **get** **data**(): [`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[]
 
-Defined in: [src/ui/editors/select2.tsx:658](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L658)
+Defined in: [src/ui/editors/select2.tsx:722](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L722)
 
 Returns the current data.
 
@@ -88,7 +88,7 @@ The selected item(s).
 
 > **set** **data**(`value`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:664](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L664)
+Defined in: [src/ui/editors/select2.tsx:728](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L728)
 
 Sets the current data.
 
@@ -112,7 +112,7 @@ The data to set.
 
 > **get** **dropdown**(): `HTMLElement`
 
-Defined in: [src/ui/editors/select2.tsx:643](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L643)
+Defined in: [src/ui/editors/select2.tsx:707](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L707)
 
 Returns the dropdown element.
 
@@ -130,7 +130,7 @@ The dropdown element.
 
 > **get** **isFocused**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:694](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L694)
+Defined in: [src/ui/editors/select2.tsx:758](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L758)
 
 Whether the widget is focused.
 
@@ -148,7 +148,7 @@ True when focused.
 
 > **get** **isMultiple**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:702](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L702)
+Defined in: [src/ui/editors/select2.tsx:766](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L766)
 
 Whether the widget allows multiple selection.
 
@@ -166,7 +166,7 @@ True when multiple.
 
 > **get** **opened**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:710](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L710)
+Defined in: [src/ui/editors/select2.tsx:774](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L774)
 
 Whether the dropdown is open.
 
@@ -184,7 +184,7 @@ True when open.
 
 > **get** **search**(): `HTMLInputElement`
 
-Defined in: [src/ui/editors/select2.tsx:741](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L741)
+Defined in: [src/ui/editors/select2.tsx:805](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L805)
 
 Returns the search input element.
 
@@ -202,7 +202,7 @@ The search input.
 
 > **get** **val**(): `string` \| `string`[]
 
-Defined in: [src/ui/editors/select2.tsx:749](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L749)
+Defined in: [src/ui/editors/select2.tsx:813](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L813)
 
 Returns the current value.
 
@@ -216,7 +216,7 @@ The value.
 
 > **set** **val**(`value`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:755](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L755)
+Defined in: [src/ui/editors/select2.tsx:819](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L819)
 
 Sets the current value.
 
@@ -238,7 +238,7 @@ The value to set.
 
 > **close**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:627](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L627)
+Defined in: [src/ui/editors/select2.tsx:691](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L691)
 
 Closes the dropdown.
 
@@ -252,7 +252,7 @@ Closes the dropdown.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:650](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L650)
+Defined in: [src/ui/editors/select2.tsx:714](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L714)
 
 Destroys the Select2 instance.
 
@@ -266,7 +266,7 @@ Destroys the Select2 instance.
 
 > **disable**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:671](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L671)
+Defined in: [src/ui/editors/select2.tsx:735](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L735)
 
 Disables the Select2 widget.
 
@@ -280,7 +280,7 @@ Disables the Select2 widget.
 
 > **enable**(`enabled?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:679](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L679)
+Defined in: [src/ui/editors/select2.tsx:743](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L743)
 
 Enables or disables the Select2 widget.
 
@@ -302,7 +302,7 @@ Whether to enable.
 
 > **focus**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:686](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L686)
+Defined in: [src/ui/editors/select2.tsx:750](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L750)
 
 Focuses the search input.
 
@@ -316,7 +316,7 @@ Focuses the search input.
 
 > **open**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:718](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L718)
+Defined in: [src/ui/editors/select2.tsx:782](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L782)
 
 Opens the dropdown.
 
@@ -332,7 +332,7 @@ True when opened.
 
 > **positionDropdown**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:725](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L725)
+Defined in: [src/ui/editors/select2.tsx:789](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L789)
 
 Repositions the dropdown.
 
@@ -346,7 +346,7 @@ Repositions the dropdown.
 
 > **readonly**(`value?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:733](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L733)
+Defined in: [src/ui/editors/select2.tsx:797](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L797)
 
 Sets the read-only state.
 
@@ -368,7 +368,7 @@ Whether to enable read-only mode.
 
 > `static` **getInstance**(`el`): `Select2`
 
-Defined in: [src/ui/editors/select2.tsx:764](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L764)
+Defined in: [src/ui/editors/select2.tsx:828](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L828)
 
 Returns the Select2 instance attached to an element, or null.
 
@@ -392,7 +392,7 @@ The Select2 instance, or null.
 
 > `static` **highlightMatch**(`text`, `term`): [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:847](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L847)
+Defined in: [src/ui/editors/select2.tsx:911](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L911)
 
 Highlights the matching portion of text for a search term.
 
@@ -422,7 +422,7 @@ The highlighted result.
 
 > `static` **stripDiacritics**(`str`): `string`
 
-Defined in: [src/ui/editors/select2.tsx:865](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L865)
+Defined in: [src/ui/editors/select2.tsx:929](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L929)
 
 Strips diacritics from a string for accent-insensitive matching.
 

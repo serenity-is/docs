@@ -74,9 +74,11 @@ Buttons rendered in the dialog footer.
 
 > `optional` **centered**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L65)
+Defined in: [src/base/dialogs.tsx:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L69)
 
-Vertically centers a Bootstrap modal via `modal-dialog-centered`.
+Vertically centers a Bootstrap modal via `modal-dialog-centered`. When `false`, the modal is anchored at the
+`--s-modal-top` theme token, so it grows downwards instead of moving as its content changes; combine with
+[scrollable](#scrollable) to scroll its body once it reaches the bottom of the viewport.
 
 #### Default Value
 
@@ -88,7 +90,7 @@ Vertically centers a Bootstrap modal via `modal-dialog-centered`.
 
 > `optional` **closeButton**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L67)
+Defined in: [src/base/dialogs.tsx:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L71)
 
 Whether to render the header close (`×` / `btn-close`) button.
 
@@ -102,7 +104,7 @@ Whether to render the header close (`×` / `btn-close`) button.
 
 > `optional` **closeOnEscape**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L69)
+Defined in: [src/base/dialogs.tsx:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L73)
 
 Whether pressing <kbd>Escape</kbd> closes the dialog. Message dialogs default to `true`.
 
@@ -112,7 +114,7 @@ Whether pressing <kbd>Escape</kbd> closes the dialog. Message dialogs default to
 
 > `optional` **dialogClass**: `string`
 
-Defined in: [src/base/dialogs.tsx:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L71)
+Defined in: [src/base/dialogs.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L75)
 
 Extra CSS class(es) added to the root dialog element (`.modal`, `.ui-dialog`, or `.s-Panel`).
 
@@ -122,7 +124,7 @@ Extra CSS class(es) added to the root dialog element (`.modal`, `.ui-dialog`, or
 
 > `optional` **element**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| (`element`) => `void`
 
-Defined in: [src/base/dialogs.tsx:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L73)
+Defined in: [src/base/dialogs.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L77)
 
 Body element or a callback that populates the freshly created body element. Array-like values are treated as the content node.
 
@@ -132,7 +134,7 @@ Body element or a callback that populates the freshly created body element. Arra
 
 > `optional` **fade**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L75)
+Defined in: [src/base/dialogs.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L79)
 
 Enables fade animation for Bootstrap modals.
 
@@ -146,9 +148,27 @@ Enables fade animation for Bootstrap modals.
 
 > `optional` **fullScreen**: `boolean` \| `"sm-down"` \| `"md-down"` \| `"lg-down"` \| `"xl-down"` \| `"xxl-down"`
 
-Defined in: [src/base/dialogs.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L77)
+Defined in: [src/base/dialogs.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L89)
 
 Applies a `modal-fullscreen[-{breakpoint}-down]` class. Only effective for Bootstrap modals.
+
+***
+
+### height?
+
+> `optional` **height**: `"auto"` \| `"md"` \| `"lg"` \| `"full"`
+
+Defined in: [src/base/dialogs.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L87)
+
+Fixed height of a Bootstrap modal: `"md"` and `"lg"` take the `--s-modal-height-md` and `--s-modal-height-lg`
+theme tokens, `"full"` the height of the viewport. A modal with a fixed height keeps its size and position
+while its content changes, and its body scrolls. The height is capped to the viewport, and a fullscreen modal
+keeps its full height. `"auto"`, or leaving it unset, sizes the modal to its content. Only effective for
+Bootstrap modals.
+
+#### Default Value
+
+`undefined` (auto)
 
 ***
 
@@ -156,7 +176,7 @@ Applies a `modal-fullscreen[-{breakpoint}-down]` class. Only effective for Boots
 
 > `optional` **modal**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L79)
+Defined in: [src/base/dialogs.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L91)
 
 jQuery UI `modal` flag. Retained for backward compatibility; does not affect Bootstrap modals.
 
@@ -166,7 +186,7 @@ jQuery UI `modal` flag. Retained for backward compatibility; does not affect Boo
 
 > `optional` **onClose**: (`result`, `e?`) => `void`
 
-Defined in: [src/base/dialogs.tsx:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L83)
+Defined in: [src/base/dialogs.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L95)
 
 Callback invoked after the dialog is closed, receiving the result code.
 
@@ -190,7 +210,7 @@ Callback invoked after the dialog is closed, receiving the result code.
 
 > `optional` **onOpen**: (`e?`) => `void`
 
-Defined in: [src/base/dialogs.tsx:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L81)
+Defined in: [src/base/dialogs.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L93)
 
 Callback invoked after the dialog is opened.
 
@@ -210,7 +230,7 @@ Callback invoked after the dialog is opened.
 
 > `optional` **preferBSModal**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L85)
+Defined in: [src/base/dialogs.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L97)
 
 When both providers are available, prefer Bootstrap modal over jQuery UI dialog.
 
@@ -224,7 +244,7 @@ When both providers are available, prefer Bootstrap modal over jQuery UI dialog.
 
 > `optional` **preferPanel**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L87)
+Defined in: [src/base/dialogs.tsx:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L99)
 
 Force inline panel mode even when modal / jQuery UI providers are available.
 
@@ -234,7 +254,7 @@ Force inline panel mode even when modal / jQuery UI providers are available.
 
 > `optional` **providerOptions**: (`type`, `opt`) => `any`
 
-Defined in: [src/base/dialogs.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L89)
+Defined in: [src/base/dialogs.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L101)
 
 Returns provider-specific options merged into the underlying call (Bootstrap modal options or jQuery UI dialog options).
 
@@ -264,7 +284,7 @@ Provider-specific options object.
 
 > `optional` **scrollable**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L91)
+Defined in: [src/base/dialogs.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L103)
 
 Makes the Bootstrap modal body scrollable via `modal-dialog-scrollable`.
 
@@ -272,9 +292,9 @@ Makes the Bootstrap modal body scrollable via `modal-dialog-scrollable`.
 
 ### size?
 
-> `optional` **size**: `"sm"` \| `"md"` \| `"lg"` \| `"xl"`
+> `optional` **size**: `"md"` \| `"lg"` \| `"sm"` \| `"xl"`
 
-Defined in: [src/base/dialogs.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L93)
+Defined in: [src/base/dialogs.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L105)
 
 Bootstrap modal size.
 
@@ -288,7 +308,7 @@ Bootstrap modal size.
 
 > `optional` **title**: `string`
 
-Defined in: [src/base/dialogs.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L95)
+Defined in: [src/base/dialogs.tsx:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L107)
 
 Title text shown in the dialog header.
 
@@ -298,6 +318,6 @@ Title text shown in the dialog header.
 
 > `optional` **width**: `number`
 
-Defined in: [src/base/dialogs.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L97)
+Defined in: [src/base/dialogs.tsx:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L109)
 
 Initial width in pixels; only used by the jQuery UI dialog provider.

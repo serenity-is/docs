@@ -129,6 +129,25 @@ protected override getSlickOptions() {
 }
 ```
 
+Some options are set globally (in a script init file) or in `getSlickOptions()`:
+
+- `autoHeight` in `getSlickOptions()` — makes a grid as tall as its rows instead of scrolling them. A grid with the
+  `responsive-height` class also gets it on a narrow screen; the layout only turns *that* off again, so an `autoHeight` the
+  grid asks for in its options is kept.
+- `DataGrid.defaultOptions.editLinks` — `"all"` (the default) makes each column with an `[EditLink]` a link to its record,
+  while `"primary"` makes only the first visible one a link and shows the others as *quiet* links, which look like the text of
+  their cell until the row is hovered or the link has the focus. A column's `EditLink` attribute can override it with
+  `Quiet`, and `getPrimaryEditLinkColumn(columns)` picks the primary one in code.
+- `enableCellNavigation: "row"` in `getSlickOptions()` — turns on the row cursor, for a list whose rows open a dialog, see
+  [Selection and Row Operations](selection.md#row-cursor).
+- `DataGrid.defaultOptions.indentDataRows` / `displayTotalsRow` — indent the data rows of a grouped grid under their group
+  rows, and choose whether the group totals are on a row of their own, on the group row, or not shown, see
+  [DataGrid Architecture](architecture.md#grouping).
+
+```ts
+DataGrid.defaultOptions.editLinks = "primary";
+```
+
 ## Refreshing the Grid
 
 - `this.view.populate()` — reloads data from the server.

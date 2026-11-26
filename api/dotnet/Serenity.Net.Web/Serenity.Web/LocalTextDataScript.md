@@ -12,6 +12,7 @@ public class LocalTextDataScript : DataScript<IDictionary<string, string>>, ICac
 | localTextRegistry | The local text registry. |
 | localTextPackages | The package list. |
 | httpContextAccessor | The HTTP context accessor. |
+| permissionFilter | Optional filter for texts by the permissions of the current user. |
 
 ## Public Members
 
@@ -40,5 +41,5 @@ Initializes a new instance of the [`LocalTextDataScript`](./LocalTextDataScript.
 ## See Also
 
 * class [DataScript&lt;TData&gt;](../../Serenity.Net.Services/Serenity.Web/DataScript-1.md)
-* interface [ICacheSuffix](./ICacheSuffix.md)
-* **Source:** *[LocalTextDataScript.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/web/DynamicScript/DynamicScriptTypes/LocalTextDataScript.cs)*
+* interface [ICacheSuffix](../../Serenity.Net.Core/Serenity.Web/ICacheSuffix.md)
+* **Source:** *[LocalTextDataScript.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/web/DynamicScript/DynamicScriptTypes/LocalTextDataScript.cs)*

@@ -14,11 +14,12 @@ public class DynamicScriptManager : IDynamicScriptManager
 | [DynamicScriptManager](DynamicScriptManager/DynamicScriptManager.md)(…) | Initializes a new instance of the [`DynamicScriptManager`](./DynamicScriptManager.md) class. |
 | event [ScriptChanged](DynamicScriptManager/ScriptChanged.md) |  |
 | [Changed](DynamicScriptManager/Changed.md)(…) |  |
-| [CheckScriptRights](DynamicScriptManager/CheckScriptRights.md)(…) |  |
 | [GetRegisteredScriptNames](DynamicScriptManager/GetRegisteredScriptNames.md)() |  |
 | [GetRegisteredScripts](DynamicScriptManager/GetRegisteredScripts.md)() |  |
+| [GetScriptCacheSuffix](DynamicScriptManager/GetScriptCacheSuffix.md)(…) |  |
 | [GetScriptInclude](DynamicScriptManager/GetScriptInclude.md)(…) |  |
 | [GetScriptText](DynamicScriptManager/GetScriptText.md)(…) |  |
+| [HasScriptPermission](DynamicScriptManager/HasScriptPermission.md)(…) |  |
 | [IfNotRegistered](DynamicScriptManager/IfNotRegistered.md)(…) |  |
 | [IsRegistered](DynamicScriptManager/IsRegistered.md)(…) |  |
 | [PeekScriptHash](DynamicScriptManager/PeekScriptHash.md)(…) | Peeks the script hash for a script without actually executing it. |
@@ -29,4 +30,4 @@ public class DynamicScriptManager : IDynamicScriptManager
 ## See Also
 
 * interface [IDynamicScriptManager](./IDynamicScriptManager.md)
-* **Source:** *[DynamicScriptManager.cs](https://github.com/serenity-is/Serenity/blob/401a8738b9bbcc8a73ab6d1df38c8572bbe252c4/src/web/DynamicScript/DynamicScript/DynamicScriptManager.cs)*
+* **Source:** *[DynamicScriptManager.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/web/DynamicScript/DynamicScript/DynamicScriptManager.cs)*

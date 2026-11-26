@@ -14,7 +14,7 @@ public class DescriptionTextAttribute : DescriptionAttribute, IHasTextKey
 | --- | --- |
 | [DescriptionTextAttribute](DescriptionTextAttribute/DescriptionTextAttribute.md)() | Initializes a new instance of the [`DescriptionTextAttribute`](./DescriptionTextAttribute.md) class with no Description text. |
 | [DescriptionTextAttribute](DescriptionTextAttribute/DescriptionTextAttribute.md)(…) | Initializes a new instance of the [`DescriptionTextAttribute`](./DescriptionTextAttribute.md) class with the specified Description text. |
-| [TextKey](DescriptionTextAttribute/TextKey.md) { get; set; } | Gets or sets the local text key for the Description text. |
+| [TextKey](DescriptionTextAttribute/TextKey.md) { get; set; } | Gets or sets the local text key for the Description text. An empty string can be used to mark the text as literal, and no inferred text key should be generated for the property this attribute is placed on. |
 
 ## Examples
 
@@ -23,4 +23,4 @@ public class DescriptionTextAttribute : DescriptionAttribute, IHasTextKey
 ## See Also
 
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[DescriptionTextAttribute.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/src/core/ComponentModel/Common/DescriptionTextAttribute.cs)*
+* **Source:** *[DescriptionTextAttribute.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/ComponentModel/Common/DescriptionTextAttribute.cs)*

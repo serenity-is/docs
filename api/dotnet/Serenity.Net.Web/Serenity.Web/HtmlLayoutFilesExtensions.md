@@ -16,4 +16,4 @@ public static class HtmlLayoutFilesExtensions
 
 ## See Also
 
-* **Source:** *[HtmlLayoutFilesExtensions.cs](https://github.com/serenity-is/Serenity/blob/3ee4ed336eca3c73bc3d291124715a793a825afd/src/web/Mvc/Html/HtmlLayoutFilesExtensions.cs)*
+* **Source:** *[HtmlLayoutFilesExtensions.cs](https://github.com/serenity-is/Serenity/blob/58a4ac92bb07648887fd898e518e8e0e5c846ac3/src/web/Mvc/Html/HtmlLayoutFilesExtensions.cs)*

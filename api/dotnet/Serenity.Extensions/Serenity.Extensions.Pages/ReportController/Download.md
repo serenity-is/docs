@@ -3,7 +3,7 @@
 Downloads a report with the specified key and options.
 
 ```csharp
-public ActionResult Download(string key, string opt, string ext)
+public Task<ActionResult> Download(string key, string opt, string ext)
 ```
 
 | parameter | description |

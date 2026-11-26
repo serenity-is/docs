@@ -42,6 +42,16 @@ You can also specify an explicit key:
 public class OrderColumns { }
 ```
 
+Other options of the attribute:
+
+- `Permission` — the permission required to load the columns script. When it is not set, the `PropertyItemsScripts`
+  settings decide (public by default, or the `ReadPermission` of the row when `PublicByDefault` is `false`), see
+  [Dynamic Scripts](dynamic-scripts/readme.md#permissions-of-form-and-columns-scripts).
+- `Revision` — a number that is sent to the client with the columns. When the current revision is positive and differs from
+  the one saved with the user's personal grid settings, a restore resets the saved column order, visibility, widths and
+  pinning to their initial values while keeping the saved sorting and filters. `0` disables the check, see
+  [Persisting Settings](../grids/persisting_settings.md#columns-revision).
+
 The generated dynamic script is registered under the key `Columns.<key>` (the `ColumnsScript` dynamic script type prefixes the name with `Columns.`). So for the example above the script name is `Columns.Northwind.Order`.
 
 ### What It Generates
@@ -99,7 +109,10 @@ These attributes apply to columns-class properties and set the corresponding `Pr
 | Attribute | `PropertyItem` property | Description |
 | --- | --- | --- |
 | [SortableAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/SortableAttribute.md) | `sortable` | Whether the column can be sorted |
-| [EditLinkAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/EditLinkAttribute.md) | `editLink` | Renders the value as a link that opens the edit dialog |
+| [EditLinkAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/EditLinkAttribute.md) | `editLink` | Renders the value as a link that opens the edit dialog. Its `Quiet` option (`editLinkQuiet`) makes the link look like plain text until the row is hovered or the link has the focus, and overrides the grid's `editLinks` option for that column |
+| [RowSelectionColumnAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/RowSelectionColumnAttribute.md) | `rowSelection` | Turns the property into the check box column of `GridRowSelectionMixin`; the property must be named `RowSelection`, and the grid creates the mixin itself |
+| [RowActionsColumnAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/RowActionsColumnAttribute.md) | `rowActions` | Turns the property into the row actions column of StartSharp's `RowActionsMixin` (the property must be named `RowActions`); the client turns it into the `__actions__` utility column, which the column picker cannot hide and the exports leave out |
+| [RecordViewTypeAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/RecordViewTypeAttribute.md) | `recordViews` | Adds a client side view of the record of the property, e.g. a card that opens when its value is hovered. `Placement` (`Trigger` or `Card`), `IdField`, `Default`, `Below`, `HideSwitch` and `SwitchPlacement` control where and how it is shown |
 | [ShowSelectionAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/ShowSelectionAttribute.md) | `showSelection` | Shows a selection checkbox in the column |
 | [PinToStartAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/PinToStartAttribute.md) / `PinToEnd` | `pinnedPosition` | Pins the column to the start/end of the grid |
 | `FocusableAttribute` / `TabbableAttribute` | `tabIndex` | Keyboard focus/tab behavior |
@@ -119,8 +132,21 @@ These attributes apply to columns-class properties and set the corresponding `Pr
 | --- | --- | --- |
 | `FilteringTypeAttribute` | `filteringType` | The filtering type for the column's quick filter |
 | `FilteringOptionAttribute` | `filteringParams` | Options for the filtering type |
-| `QuickFilterAttribute` | `quickFilter` | Shows a quick filter for the column |
+| `QuickFilterAttribute` | `quickFilter` | Shows a quick filter for the column. `Pinned` keeps it visible when the filter bar collapses behind its *Filters* button, and `Range = false` makes the quick filter of a date column edit a single date instead of a range |
 | `NotFilterableAttribute` | `filtering` | Disables filtering for the column |
+
+### Record Views
+
+A record view is a client side component that shows something about the record of a property, e.g. a card with the details of
+the customer of an order, when its value is hovered, focused or long pressed (`RecordViewPlacement.Trigger`). A view that is
+about the records of the whole grid, e.g. a card view the grid shows instead of its table, goes on the columns class itself
+(`RecordViewPlacement.Card`).
+
+The view classes generate their own attributes with their options, e.g. `[CustomerCardView(Below = "md", Default = true)]`,
+so a property may have more than one view. The id field of the view is the one the join of the property tells, as it is for
+an edit link, unless the attribute gives it. The views travel with the property items (`PropertyItem.RecordViews`) and with
+the columns scripts (`PropertyItemsData.RecordViews`, also in the compact scripts), and a grid shows the switches that choose
+between them unless `HideSwitch` is set.
 
 > The `PropertyItem` type is shared between columns and forms — see the [PropertyItem API reference](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/PropertyItem.md) for the full list of properties.
 

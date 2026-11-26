@@ -4,7 +4,7 @@
 
 > **getCustomAttributes**\<`TAttr`\>(`type`, `attrType`, `inherit`): `TAttr`[]
 
-Defined in: [src/base/system.ts:643](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L643)
+Defined in: [src/base/system.ts:686](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L686)
 
 Get all custom attributes of a type.
 

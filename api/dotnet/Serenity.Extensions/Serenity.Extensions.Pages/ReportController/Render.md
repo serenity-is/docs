@@ -3,7 +3,7 @@
 Renders a report with the specified key and options.
 
 ```csharp
-public ActionResult Render(string key, string opt, string ext, int? print = 0)
+public Task<ActionResult> Render(string key, string opt, string ext, int? print = 0)
 ```
 
 | parameter | description |

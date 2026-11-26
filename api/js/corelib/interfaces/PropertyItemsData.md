@@ -2,7 +2,7 @@
 
 # Interface: PropertyItemsData
 
-Defined in: [src/base/propertyitem.ts:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L224)
+Defined in: [src/base/propertyitem.ts:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L250)
 
 Metadata bundle for a form or columns set.
 
@@ -12,7 +12,7 @@ Metadata bundle for a form or columns set.
 
 > **additionalItems**: [`PropertyItem`](PropertyItem.md)[]
 
-Defined in: [src/base/propertyitem.ts:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L228)
+Defined in: [src/base/propertyitem.ts:254](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L254)
 
 Extra fields not shown by default but available via column picker or customization (e.g. audit fields).
 
@@ -22,6 +22,28 @@ Extra fields not shown by default but available via column picker or customizati
 
 > **items**: [`PropertyItem`](PropertyItem.md)[]
 
-Defined in: [src/base/propertyitem.ts:226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L226)
+Defined in: [src/base/propertyitem.ts:252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L252)
 
 Primary fields / columns in display order.
+
+***
+
+### recordViews?
+
+> `optional` **recordViews**: [`RecordViewInfo`](RecordViewInfo.md)[]
+
+Defined in: [src/base/propertyitem.ts:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L262)
+
+The record views of the columns class as a whole, e.g. a card view that is an alternate view of the rows of the
+grid, from the `RecordViewTypeAttribute`s on the class. The ones of a property are on its item, see
+[PropertyItem.recordViews](PropertyItem.md#recordviews).
+
+***
+
+### revision?
+
+> `optional` **revision**: `number`
+
+Defined in: [src/base/propertyitem.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L256)
+
+Optional revision number for the property items (0 or undefined means no revision).

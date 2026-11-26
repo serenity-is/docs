@@ -1,0 +1,10 @@
+# QuickFilterBarTexts.Filters field
+
+```csharp
+public static readonly LocalText Filters;
+```
+
+## See Also
+
+* class [LocalText](../../../Serenity.Net.Core/Serenity/LocalText.md)
+* class [QuickFilterBarTexts](../QuickFilterBarTexts.md)

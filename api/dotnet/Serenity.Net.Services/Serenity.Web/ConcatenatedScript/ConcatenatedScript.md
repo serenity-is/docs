@@ -1,17 +1,15 @@
-# ConcatenatedScript constructor
+# ConcatenatedScript constructor (1 of 2)
 
-A dynamic script that is formed from the concatenation of other scripts.
+A dynamic script that is formed from the concatenation of other scripts. Parts that the current user does not have permission for are not included, and the cache suffix varies based on which parts are included, so that a separate content is cached for each such combination.
 
 ```csharp
-public ConcatenatedScript(IEnumerable<Func<string>> scriptParts, string separator = "\r\n;\r\n", 
-    Action<IPermissionService, ITextLocalizer>? checkRights = null)
+public ConcatenatedScript(IEnumerable<ConcatenatedScriptPart> parts, string separator = "\r\n;\r\n")
 ```
 
 | parameter | description |
 | --- | --- |
-| scriptParts | The script parts. |
+| parts | The script parts. |
 | separator | The separator. |
-| checkRights | Callback to check permissions for individual scripts. |
 
 ## Exceptions
 
@@ -25,6 +23,24 @@ Creates a new instance of the class.
 
 ## See Also
 
-* interface [IPermissionService](../../../Serenity.Net.Core/Serenity.Abstractions/IPermissionService.md)
-* interface [ITextLocalizer](../../../Serenity.Net.Core/Serenity/ITextLocalizer.md)
+* class [ConcatenatedScriptPart](../ConcatenatedScriptPart.md)
+* class [ConcatenatedScript](../ConcatenatedScript.md)
+
+---
+
+# ConcatenatedScript constructor (2 of 2)
+
+Creates a new instance of the class with parts that are always included.
+
+```csharp
+public ConcatenatedScript(IEnumerable<Func<string>> scriptParts, string separator = "\r\n;\r\n")
+```
+
+| parameter | description |
+| --- | --- |
+| scriptParts | The script parts. |
+| separator | The separator. |
+
+## See Also
+
 * class [ConcatenatedScript](../ConcatenatedScript.md)

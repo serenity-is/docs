@@ -2,7 +2,7 @@
 
 # Interface: IGroupTotals\<TEntity\>
 
-Defined in: [src/core/group.ts:72](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L72)
+Defined in: [src/core/group.ts:101](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L101)
 
 Minimal totals information attached to a [Group](../classes/Group.md). Aggregators populate
 `sum`/`avg`/`min`/`max` and arbitrary data on this object.
@@ -21,7 +21,7 @@ Row item type.
 
 > `optional` **\_\_groupTotals**: `boolean`
 
-Defined in: [src/core/group.ts:76](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L76)
+Defined in: [src/core/group.ts:105](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L105)
 
 Marker identifying the row as a group-totals row.
 
@@ -31,7 +31,7 @@ Marker identifying the row as a group-totals row.
 
 > `optional` **\_\_nonDataRow**: `boolean`
 
-Defined in: [src/core/group.ts:74](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L74)
+Defined in: [src/core/group.ts:103](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L103)
 
 Whether the row is a non-data row (inherited from [NonDataRow](../classes/NonDataRow.md)).
 
@@ -41,7 +41,7 @@ Whether the row is a non-data row (inherited from [NonDataRow](../classes/NonDat
 
 > `optional` **avg**: `Record`\<`string`, `any`\>
 
-Defined in: [src/core/group.ts:84](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L84)
+Defined in: [src/core/group.ts:113](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L113)
 
 Per-field average values.
 
@@ -51,7 +51,7 @@ Per-field average values.
 
 > `optional` **group**: [`Group`](../classes/Group.md)\<`TEntity`\>
 
-Defined in: [src/core/group.ts:78](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L78)
+Defined in: [src/core/group.ts:107](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L107)
 
 Parent group this totals row belongs to.
 
@@ -61,7 +61,7 @@ Parent group this totals row belongs to.
 
 > `optional` **initialized**: `boolean`
 
-Defined in: [src/core/group.ts:80](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L80)
+Defined in: [src/core/group.ts:109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L109)
 
 Whether totals have been fully calculated; `false` for lazy totals.
 
@@ -71,7 +71,7 @@ Whether totals have been fully calculated; `false` for lazy totals.
 
 > `optional` **max**: `Record`\<`string`, `any`\>
 
-Defined in: [src/core/group.ts:88](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L88)
+Defined in: [src/core/group.ts:117](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L117)
 
 Per-field maximum values.
 
@@ -81,7 +81,7 @@ Per-field maximum values.
 
 > `optional` **min**: `Record`\<`string`, `any`\>
 
-Defined in: [src/core/group.ts:86](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L86)
+Defined in: [src/core/group.ts:115](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L115)
 
 Per-field minimum values.
 
@@ -91,6 +91,6 @@ Per-field minimum values.
 
 > `optional` **sum**: `Record`\<`string`, `any`\>
 
-Defined in: [src/core/group.ts:82](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L82)
+Defined in: [src/core/group.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/group.ts#L111)
 
 Per-field sum values.

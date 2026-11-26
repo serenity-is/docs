@@ -84,6 +84,118 @@ var report = reportFactory.Create<CustomerGrossSalesReport>(r => {
 
 [`IExcelExporter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IExcelExporter.md) exports data to an Excel file, deriving columns from a columns type via [`ReportColumnConverter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumnConverter.md). The [`GenerateCsvRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateCsvRequest.md) and [`GenerateExcelFileRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateExcelFileRequest.md) models are the request shapes for the CSV/Excel export endpoints.
 
+The report toolbar has a CSV export button next to Excel, and structured reports (see below) can be exported to CSV with
+their main table.
+
+## Structured Reports
+
+A structured report gives its result once, as data, and the same result is used for everything: it is shown on a page (KPIs,
+a chart, one or more tables), exported to Excel with a sheet per table, exported to CSV with its main table, and rendered to
+PDF, without a separate design for each.
+
+```cs
+[Report("Northwind.SalesByCategory"), CategoryName("Northwind/Sales"), DisplayText("Sales by category")]
+[RequiredPermission(PermissionKeys.General)]
+public class SalesByCategoryReport(IServiceProvider serviceProvider, ITextLocalizer localizer) : IStructuredReport
+{
+    [DisplayText("Start Date")]
+    public DateTime? StartDate { get; set; }
+
+    public object? GetData() => null;
+
+    public async Task<StructuredReportResult> GetResultAsync(CancellationToken cancellationToken = default)
+    {
+        var items = await GetItemsAsync(cancellationToken); // load the rows of the report
+        return new StructuredReportResult
+        {
+            Kpis = [new StructuredKpi { Label = "Revenue", Value = items.Sum(x => x.Total),
+                Kind = ReportValueKind.Money }],
+            Chart = new StructuredChart
+            {
+                Type = StructuredChartType.Bars,
+                Labels = [.. items.Select(x => x.CategoryName)],
+                Series = [new StructuredChartSeries { Name = "Sales",
+                    Values = [.. items.Select(x => (double?)x.Total)] }],
+                Kind = ReportValueKind.Money
+            },
+            Tables = [new StructuredTable
+            {
+                Key = "categories",
+                Title = "Categories",
+                Columns = ReportColumnConverter.ObjectTypeToList(typeof(Item), serviceProvider, localizer),
+                Rows = items
+            }]
+        };
+    }
+
+    public class Item
+    {
+        public string? CategoryName { get; set; }
+
+        [ReportColumnOptions(ReportValueKind.Money, Total = ReportTotalKind.Sum)]
+        public decimal Total { get; set; }
+    }
+}
+```
+
+- [IStructuredReport](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IStructuredReport.md) extends `IReport`: its
+  `GetResultAsync` returns a [StructuredReportResult](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/StructuredReportResult.md),
+  and its inherited `GetData`/`GetDataAsync` return that result too, so the rest of the report pipeline needs no special case.
+- A result has `Tables` (the first one is the main table, the others are details on their own Excel sheets), `Kpis`, an
+  optional `Chart` ([StructuredChart](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/StructuredChart.md) of type
+  `Columns`, `Bars`, `Line`, `Donut`, `Map` or `Segments`), and an `EmptyText` for a table without rows.
+- [StructuredTable](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/StructuredTable.md) has `Key`, `Title`,
+  `Columns` (a `ReportColumn` list, which `ReportColumnConverter.ObjectTypeToList` can build from a type), `Rows` and an
+  optional `Totals` dictionary for columns whose total is computed by the report, e.g. a ratio.
+- [StructuredKpi](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/StructuredKpi.md) has a `Label`, a `Value`, its
+  `Kind` (see `ReportValueKind`), a `Note` and a `Tone` (`ok`, `warn`, `danger`, `info`, `muted`).
+
+[`IStructuredReportRenderer`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IStructuredReportRenderer.md) renders a
+structured report to the format of the options (`xlsx`, `csv`, `pdf`, ...). `DefaultReportRenderer` routes a structured
+report to it, and the report metadata tells the client `IsStructuredReport`, so the print/PDF buttons stay with the reports
+that have a design while the structured ones get Excel and CSV. The open-source framework only defines the abstractions: in
+StartSharp, `services.AddStructuredReports()` registers the renderers and the `ReportsPage` of `Serenity.Pro.Extensions`
+lists and runs them.
+
+### Report Column Options
+
+The [ReportColumnOptionsAttribute](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumnOptionsAttribute.md) on a
+property of the row type tells how its column is shown, exported and totalled, and `ReportColumnConverter` copies the options
+to the `ReportColumn`:
+
+```cs
+public class Item
+{
+    [ReportColumnOptions(ReportValueKind.Money, Total = ReportTotalKind.Sum)]
+    public decimal Total { get; set; }
+
+    [ReportColumnOptions(Link = "~/Northwind/Customer#view/{CustomerID}")]
+    public string? CustomerName { get; set; }
+
+    [ReportColumnOptions(Tone = "StateTone")]
+    public string? State { get; set; }
+}
+```
+
+- `Kind` (`ReportValueKind`: `Text`, `Integer`, `Number`, `Money`, `Percent`, `Date`, `DateTime`) decides the formatting.
+- `Total` (`ReportTotalKind.Sum` or `Average`) computes the totals row.
+- `Link` makes the value a link, with the names of the row properties in braces.
+- `Tone` names the row property that holds the tone of the value (e.g. `ok`, `danger`), which shows it as a badge.
+
+### Report Categories
+
+[ReportCategoryAttribute](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportCategoryAttribute.md) is an assembly
+level attribute that describes a category of reports, for a page that lists them in groups:
+
+```cs
+[assembly: ReportCategory("Northwind/Sales", Description = "Revenue over time",
+    IconClass = "fa fa-chart-bar", Order = 1)]
+```
+
+Its `Title` defaults to the last segment of the key, its `Description` and `IconClass` are also the defaults of its reports
+that have none, and `Order` places it among its siblings. `Report.Category.{Key}` texts (with dots in place of the slashes)
+override the title and description.
+
 ## Cell Decorators
 
 [`ICellDecorator`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ICellDecorator.md) lets you style individual cells during Excel export (background, foreground, format). Derive from [`BaseCellDecorator`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/BaseCellDecorator.md) and attach it to a column with [`[CellDecorator]`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/CellDecoratorAttribute.md) — see the `AmountDecorator` example above. [`EnumDecorator`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/EnumDecorator.md) is a built-in decorator that displays enum values by their description.
@@ -103,10 +215,38 @@ var report = reportFactory.Create<CustomerGrossSalesReport>(r => {
 | Report type | Rendered as |
 | --- | --- |
 | `IDataOnlyReport` | Excel (`.xlsx`) via `IDataReportExcelRenderer` |
+| `IStructuredReport` | The format of the options (`xlsx`, `csv`, `pdf`, ...) via `IStructuredReportRenderer` |
 | `IExternalReport` | A redirect URI returned by the report's `GetData()` |
 | HTML report (`IReport`) | HTML or PDF depending on `options.ExportFormat` |
 
 For HTML reports, **preview mode** returns the view name and model so the page can render the report in the browser; **HTML export** renders the report's Razor view to a string via `TemplateHelper.RenderViewToString`; and **PDF export** delegates to `IHtmlReportPdfRenderer`. The view name comes from the report's `[ReportDesign]` attribute, and the renderer sets `Printing` and `AdditionalData` view data (from `IReportWithAdditionalData`) so the view can adapt.
+
+The generated file names include the minutes and the seconds (`yyyyMMdd_HHmmss`), so two reports rendered in the same hour do
+not collide.
+
+### Asynchronous Rendering
+
+Rendering a PDF, especially with a headless browser, takes long enough to block a request thread, and should stop when the
+user leaves the page. Every step has an asynchronous counterpart, whose default implementation calls the synchronous method,
+so existing implementations keep working:
+
+| Synchronous | Asynchronous |
+| --- | --- |
+| `IReport.GetData()` | `IReport.GetDataAsync(cancellationToken)` |
+| `IReportRenderer.Render(report, options)` | `IReportRenderer.RenderAsync(report, options, cancellationToken)` |
+| `IHtmlToPdfConverter.Convert(options)` | `IHtmlToPdfConverter.ConvertAsync(options, cancellationToken)` |
+| `IReportCallbackInterceptor.InterceptCallback(...)` | `IReportCallbackInterceptor.InterceptCallbackAsync(...)` |
+
+A report that gets its data asynchronously (e.g. from a database or a service) overrides `GetDataAsync` instead of
+`GetData`, and the renderer awaits it. `DefaultReportRenderer` and `HtmlReportPdfRenderer` render asynchronously, and so does the
+Puppeteer converter of StartSharp.
+
+> **Breaking change:** the `Render` and `Download` actions of `ReportController` (Serenity.Extensions) return
+> `Task<ActionResult>` and pass `RequestAborted` to the renderer, so a slow PDF is cancelled with its request. Code that calls
+> them directly, and tests that asserted on their result, have to await them.
+
+The callback ticket (impersonation and transient grants) is applied with `ApplyTicket` and reverted with `UndoTicket` around
+asynchronous callbacks too, so a report that renders in the background keeps the permissions of the user it belongs to.
 
 ## HTML → PDF
 

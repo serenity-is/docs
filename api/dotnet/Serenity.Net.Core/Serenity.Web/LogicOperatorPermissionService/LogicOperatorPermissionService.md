@@ -12,7 +12,7 @@ public LogicOperatorPermissionService(IPermissionService permissionService)
 
 ## Remarks
 
-Register this decorator at application startup to enable expressions such as `PermissionA & !PermissionB`.
+Permission services deriving from BasePermissionService support these expressions already. Register this decorator at application startup for a permission service that doesn't, to enable expressions such as `PermissionA & !PermissionB`.
 
 ```csharp
 registrar.RegisterInstance<IPermissionService>(new LogicOperatorPermissionService(new MyPermissionService()))

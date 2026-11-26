@@ -4,7 +4,7 @@
 
 > **setTypeNameProp**(`type`, `value`): `void`
 
-Defined in: [src/base/system-internal.ts:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts#L153)
+Defined in: [src/base/system-internal.ts:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts#L160)
 
 ## Parameters
 

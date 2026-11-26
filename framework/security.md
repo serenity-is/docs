@@ -90,9 +90,59 @@ It computes the SHA512 hash of a string and returns it as base64 with padding st
 
 Serenity's CSP support lives in `HtmlCspExtensions` — the `CspNonce()`, `AddCspDirective()`, and `GetCspDirective()` helpers that generate per-request nonces and build the CSP header/meta tag. These are documented with the layout helpers in [Script & CSS Bundling](script-bundling.md).
 
+## Account Rate Limiting
+
+The account actions (login, forgot and reset password, sign up, elevate) are the ones an attacker can hammer, so the
+Serenity.Extensions package can limit them per client IP address and path with ASP.NET Core's rate limiting:
+
+```cs
+services.AddAccountRateLimiter(); // in ConfigureServices
+// ...
+app.UseRateLimiter();             // in the pipeline, after UseRouting
+```
+
+They are configured in the `AccountRateLimit` section ([AccountRateLimitOptions](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountRateLimitOptions.md)):
+
+```json
+{
+  "AccountRateLimit": {
+    "Enabled": true,
+    "PermitLimit": 20,
+    "WindowSeconds": 60,
+    "Paths": {
+      "/Account/Login": { "PermitLimit": 10 },
+      "/Account/SignUp": { "PermitLimit": 0 }
+    }
+  }
+}
+```
+
+- `Paths` lists the request paths (without the path base) that are limited for POST requests. Each path has its own
+  limit, so failed logins do not use up the forgot password limit. Configuration is **merged** into the defaults (the five
+  account paths above), so you can override or add one without repeating the others.
+- `PermitLimit` / `WindowSeconds` are the defaults (20 requests per 60 seconds), overridable per path. `PermitLimit: 0`
+  turns a path off, and `Enabled: false` turns the limiter off altogether.
+- A rejected request gets a `429 Too Many Requests` response with a `Retry-After` header and a `ServiceResponse` whose error
+  has the `TooManyRequests` code and the localized `Validation.TooManyRequests` message, so the page shows it like any
+  other service error.
+
+Users behind the same proxy or NAT share an IP address, so keep the limits loose enough for a shared office network. If the
+application is behind a reverse proxy, configure forwarded headers (e.g. `UseForwardedHeaders`), otherwise every client shares
+the proxy's address and one. This limiter complements the per-username [Throttler](authorization.md#throttler) of the password
+validator; it stops the flood before any account logic runs.
+
+## ESM Access Control
+
+The JavaScript modules under the `esm` folders of the application and of the feature packages are served by static file
+middleware, so by default anyone can download every page module, and read the pages they cannot open from the code. The
+ESM access control serves a file only to users who may load an entry point (e.g. a page) that reaches it, using the
+`build.esm-manifest` that tsbuild writes next to the files. See
+[ESM Access Control](static-assets.md#esm-access-control) for the settings and the manifest.
+
 ## See Also
 
 - [Authentication & Authorization](authorization.md) — permissions, users, and the security service abstractions
 - [Script & CSS Bundling](script-bundling.md) — CSP helpers (`HtmlCspExtensions`), nonces, and layout rendering
+- [Static Assets](static-assets.md) — how the client files of packages are served, and the ESM access control
 - [Antivirus Scan](../av.md) — ClamAV upload scanning
 - [Feature Toggles](feature-toggles.md) — gating features behind toggles

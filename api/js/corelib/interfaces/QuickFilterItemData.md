@@ -2,7 +2,7 @@
 
 # Interface: QuickFilterItemData\<TWidget\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L28)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L87)
 
 Per-item data attached to a quick filter element for state persistence and display.
 
@@ -20,7 +20,7 @@ Widget type that backs the quick filter.
 
 > `optional` **displayText**: (`w`, `l`) => `string`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L30)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L89)
 
 Returns the human-readable text for the active filter display.
 
@@ -44,7 +44,7 @@ Returns the human-readable text for the active filter display.
 
 > `optional` **loadState**: (`w`, `state`) => `void`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L34)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L93)
 
 Restores persisted widget state.
 
@@ -68,7 +68,7 @@ Restores persisted widget state.
 
 > `optional` **saveState**: (`w`) => `any`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L32)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L91)
 
 Persists the widget state for grid settings.
 

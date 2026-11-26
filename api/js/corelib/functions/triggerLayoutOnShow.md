@@ -4,7 +4,7 @@
 
 > **triggerLayoutOnShow**(`element`): `void`
 
-Defined in: [src/compat/layout.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L216)
+Defined in: [src/compat/layout.ts:220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L220)
 
 Triggers a `layout` event each time the element becomes visible.
 Compat shim for `triggerLayoutOnShow`. Uses [executeEverytimeWhenVisible](executeEverytimeWhenVisible.md) to fire `Fluent.trigger(element, 'layout')` on visibility transitions.

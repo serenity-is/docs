@@ -18,8 +18,10 @@ public class LayoutScriptFileProvider : ILayoutScriptFileProvider
 | name | description |
 | --- | --- |
 | [LayoutScriptFileProvider](LayoutScriptFileProvider/LayoutScriptFileProvider.md)(…) | Default implementation of [`ILayoutScriptFileProvider`](./ILayoutScriptFileProvider.md), which discovers [`LayoutScriptFileAttribute`](./LayoutScriptFileAttribute.md)s from the type source, filters them by the registered IFeatureToggles and an optional filter, and returns them ordered with duplicates removed. |
+| [GetAllFiles](LayoutScriptFileProvider/GetAllFiles.md)(…) |  |
 | [GetFiles](LayoutScriptFileProvider/GetFiles.md)() |  |
 | [GetModuleFiles](LayoutScriptFileProvider/GetModuleFiles.md)() |  |
+| [GetPermission](LayoutScriptFileProvider/GetPermission.md)(…) |  |
 
 ## Exceptions
 
@@ -34,4 +36,4 @@ Initializes a new instance of the [`LayoutScriptFileProvider`](./LayoutScriptFil
 ## See Also
 
 * interface [ILayoutScriptFileProvider](./ILayoutScriptFileProvider.md)
-* **Source:** *[LayoutScriptFileProvider.cs](https://github.com/serenity-is/Serenity/blob/3ee4ed336eca3c73bc3d291124715a793a825afd/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileProvider.cs)*
+* **Source:** *[LayoutScriptFileProvider.cs](https://github.com/serenity-is/Serenity/blob/7ad755dabcded95ce7a7bf92731e81be0b506a07/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileProvider.cs)*

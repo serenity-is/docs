@@ -2,7 +2,7 @@
 
 # Interface: ComboboxOptions\<TSource\>
 
-Defined in: [src/ui/editors/combobox.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L62)
+Defined in: [src/ui/editors/combobox.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L71)
 
 Options for the [Combobox](../classes/Combobox.md).
 
@@ -20,7 +20,7 @@ The source item type.
 
 > `optional` **allowClear**: `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L64)
+Defined in: [src/ui/editors/combobox.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L73)
 
 Whether the selection can be cleared.
 
@@ -30,9 +30,29 @@ Whether the selection can be cleared.
 
 > `optional` **arbitraryValues**: `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L70)
+Defined in: [src/ui/editors/combobox.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L79)
 
 Allow arbitrary values for items.
+
+***
+
+### checkList?
+
+> `optional` **checkList**: `boolean`
+
+Defined in: [src/ui/editors/combobox.ts:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L105)
+
+See `Select2Options.checkList`.
+
+***
+
+### containerCssClass?
+
+> `optional` **containerCssClass**: `string`
+
+Defined in: [src/ui/editors/combobox.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L109)
+
+CSS class(es) of the control that wraps the element.
 
 ***
 
@@ -40,7 +60,7 @@ Allow arbitrary values for items.
 
 > `optional` **createSearchChoice**: (`s`) => [`ComboboxItem`](ComboboxItem.md)\<`TSource`\>
 
-Defined in: [src/ui/editors/combobox.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L66)
+Defined in: [src/ui/editors/combobox.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L75)
 
 Callback that creates a search choice for arbitrary values.
 
@@ -56,11 +76,31 @@ Callback that creates a search choice for arbitrary values.
 
 ***
 
+### dropdownAutoWidth?
+
+> `optional` **dropdownAutoWidth**: `boolean`
+
+Defined in: [src/ui/editors/combobox.ts:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L113)
+
+See `Select2Options.dropdownAutoWidth`.
+
+***
+
+### dropdownCssClass?
+
+> `optional` **dropdownCssClass**: `string`
+
+Defined in: [src/ui/editors/combobox.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L111)
+
+CSS class(es) of the dropdown, which is appended to the body, not to the control.
+
+***
+
 ### element?
 
 > `optional` **element**: `HTMLInputElement` \| `HTMLSelectElement` \| `Element`[]
 
-Defined in: [src/ui/editors/combobox.ts:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L68)
+Defined in: [src/ui/editors/combobox.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L77)
 
 The element to attach the combobox to.
 
@@ -70,7 +110,7 @@ The element to attach the combobox to.
 
 > `optional` **formatResult**: (`result`, `container`, `query`) => [`ComboboxFormatResult`](../type-aliases/ComboboxFormatResult.md)
 
-Defined in: [src/ui/editors/combobox.ts:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L74)
+Defined in: [src/ui/editors/combobox.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L83)
 
 Formatter for result items.
 
@@ -94,11 +134,59 @@ Formatter for result items.
 
 ***
 
+### formatResultCssClass()?
+
+> `optional` **formatResultCssClass**: (`item`) => `string`
+
+Defined in: [src/ui/editors/combobox.ts:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L115)
+
+Callback that returns the CSS class(es) of a result.
+
+#### Parameters
+
+##### item
+
+[`ComboboxItem`](ComboboxItem.md)\<`TSource`\>
+
+#### Returns
+
+`string`
+
+***
+
+### formatSelectAll()?
+
+> `optional` **formatSelectAll**: (`item`, `container`, `query`) => [`ComboboxFormatResult`](../type-aliases/ComboboxFormatResult.md)
+
+Defined in: [src/ui/editors/combobox.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L85)
+
+See `Select2Options.formatSelectAll`.
+
+#### Parameters
+
+##### item
+
+[`ComboboxItem`](ComboboxItem.md)\<`TSource`\>
+
+##### container
+
+`HTMLElement`
+
+##### query
+
+[`Select2QueryOptions`](Select2QueryOptions.md)
+
+#### Returns
+
+[`ComboboxFormatResult`](../type-aliases/ComboboxFormatResult.md)
+
+***
+
 ### formatSelection()?
 
 > `optional` **formatSelection**: (`item`) => [`ComboboxFormatResult`](../type-aliases/ComboboxFormatResult.md)
 
-Defined in: [src/ui/editors/combobox.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L72)
+Defined in: [src/ui/editors/combobox.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L81)
 
 Formatter for the selected item.
 
@@ -118,7 +206,7 @@ Formatter for the selected item.
 
 > `optional` **minimumResultsForSearch**: `number`
 
-Defined in: [src/ui/editors/combobox.ts:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L76)
+Defined in: [src/ui/editors/combobox.ts:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L87)
 
 Minimum results required to show the search box.
 
@@ -128,7 +216,7 @@ Minimum results required to show the search box.
 
 > `optional` **multiple**: `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L78)
+Defined in: [src/ui/editors/combobox.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L89)
 
 Whether multiple items can be selected.
 
@@ -138,7 +226,7 @@ Whether multiple items can be selected.
 
 > `optional` **pageSize**: `number`
 
-Defined in: [src/ui/editors/combobox.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L80)
+Defined in: [src/ui/editors/combobox.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L91)
 
 Page size to use while loading or displaying results.
 
@@ -148,9 +236,19 @@ Page size to use while loading or displaying results.
 
 > `optional` **placeholder**: `string`
 
-Defined in: [src/ui/editors/combobox.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L82)
+Defined in: [src/ui/editors/combobox.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L93)
 
 Placeholder text.
+
+***
+
+### placeholderIcon?
+
+> `optional` **placeholderIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+
+Defined in: [src/ui/editors/combobox.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L95)
+
+See `Select2Options.placeholderIcon`.
 
 ***
 
@@ -158,7 +256,7 @@ Placeholder text.
 
 > `optional` **providerOptions**: (`type`, `opt`) => `any`
 
-Defined in: [src/ui/editors/combobox.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L84)
+Defined in: [src/ui/editors/combobox.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L97)
 
 Callback to get options specific to the combobox provider type.
 
@@ -182,7 +280,7 @@ Callback to get options specific to the combobox provider type.
 
 > `optional` **search**: (`query`) => [`ComboboxSearchResult`](ComboboxSearchResult.md)\<[`ComboboxItem`](ComboboxItem.md)\<`TSource`\>\> \| `PromiseLike`\<[`ComboboxSearchResult`](ComboboxSearchResult.md)\<[`ComboboxItem`](ComboboxItem.md)\<`TSource`\>\>\>
 
-Defined in: [src/ui/editors/combobox.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L86)
+Defined in: [src/ui/editors/combobox.ts:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L99)
 
 Callback that performs the search.
 
@@ -198,10 +296,44 @@ Callback that performs the search.
 
 ***
 
+### selectAll?
+
+> `optional` **selectAll**: `boolean` \| [`SelectAllOptions`](SelectAllOptions.md)
+
+Defined in: [src/ui/editors/combobox.ts:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L103)
+
+See `Select2Options.selectAll`.
+
+***
+
+### selectionSummary()?
+
+> `optional` **selectionSummary**: (`items`, `container`) => `void`
+
+Defined in: [src/ui/editors/combobox.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L107)
+
+See `Select2Options.selectionSummary`.
+
+#### Parameters
+
+##### items
+
+[`ComboboxItem`](ComboboxItem.md)\<`TSource`\>[]
+
+##### container
+
+`HTMLElement`
+
+#### Returns
+
+`void`
+
+***
+
 ### typeDelay?
 
 > `optional` **typeDelay**: `number`
 
-Defined in: [src/ui/editors/combobox.ts:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L88)
+Defined in: [src/ui/editors/combobox.ts:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L101)
 
 Type delay for searching, default is 200.

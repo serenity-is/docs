@@ -4,4 +4,4 @@
 
 > `const` **CheckTreeEditorTexts**: *typeof* `CheckTreeEditor` = `textsProxy.Controls.CheckTreeEditor`
 
-Defined in: [src/base/texts/webtexts.ts:282](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L282)
+Defined in: [src/base/texts/webtexts.ts:303](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L303)

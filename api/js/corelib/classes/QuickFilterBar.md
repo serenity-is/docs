@@ -2,7 +2,7 @@
 
 # Class: QuickFilterBar\<P\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L42)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L101)
 
 A bar that renders quick filters for a grid, including date ranges, boolean
 toggles, and custom filter widgets, and submits their values with list requests.
@@ -25,7 +25,7 @@ Options type for the widget.
 
 > **new QuickFilterBar**\<`P`\>(`props`): `QuickFilterBar`\<`P`\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L50)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L116)
 
 Creates a quick filter bar and adds all configured filters.
 
@@ -79,7 +79,7 @@ The id prefix used for this widget's child element ids.
 
 > **onChange**: (`e`) => `void`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:467](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L467)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:745](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L745)
 
 Callback invoked when a quick filter value changes.
 
@@ -127,11 +127,21 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L44)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L103)
 
 #### Overrides
 
 [`Widget`](Widget.md).[`[typeInfo]`](Widget.md#typeinfo)
+
+***
+
+### defaults
+
+> `readonly` `static` **defaults**: [`QuickFilterBarDefaults`](../interfaces/QuickFilterBarDefaults.md)
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L106)
+
+The defaults of the quick filter bars, see [QuickFilterBarDefaults](../interfaces/QuickFilterBarDefaults.md).
 
 ***
 
@@ -191,7 +201,7 @@ Returns the widget's props/options.
 
 > **add**\<`TWidget`, `TOptions`\>(`opt`): `TWidget`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L87)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:326](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L326)
 
 Adds a quick filter widget to the bar and wires its submit handler.
 
@@ -225,7 +235,7 @@ The created widget instance, or a placeholder if the type of the widget has to b
 
 > **addBoolean**(`field`, `title?`, `yes?`, `no?`): [`SelectEditor`](SelectEditor.md)
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:423](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L423)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:701](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L701)
 
 Adds a boolean quick filter for the specified field.
 
@@ -285,7 +295,7 @@ Adds the widget's CSS class to its DOM node.
 
 > **addDateRange**(`field`, `title?`): [`DateEditor`](DateEditor.md)
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L236)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:492](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L492)
 
 Adds a date range quick filter for the specified field.
 
@@ -315,7 +325,7 @@ The created date editor.
 
 > **addDateTimeRange**(`field`, `title?`): [`DateTimeEditor`](DateTimeEditor.md)\<[`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:325](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L325)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:603](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L603)
 
 Adds a date-time range quick filter for the specified field.
 
@@ -345,7 +355,7 @@ The created date-time editor.
 
 > **addSeparator**(): `void`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L78)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L148)
 
 Adds a visual separator to the bar.
 
@@ -536,6 +546,22 @@ The change event handler.
 
 ***
 
+### clear()
+
+> **clear**(): `void`
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L175)
+
+Clears all the filters of the bar, as its clear button does, and tells the change once, e.g. to the grid, which
+reloads its rows, instead of once for each filter. A filter that saves its state, e.g. a date range, is cleared by
+loading an empty state, and any other one by an empty value.
+
+#### Returns
+
+`void`
+
+***
+
 ### deferRender()
 
 > `protected` **deferRender**(): `boolean`
@@ -561,7 +587,7 @@ True to defer rendering.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:474](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L474)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:752](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L752)
 
 Cleans up submit handlers and delegates to the base destroy.
 
@@ -579,7 +605,7 @@ Cleans up submit handlers and delegates to the base destroy.
 
 > **find**\<`TWidget`\>(`type`, `field`): `TWidget`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:493](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L493)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:777](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L777)
 
 Finds the widget instance for a quick filter by field name.
 
@@ -787,7 +813,7 @@ True if a legacy template was rendered.
 
 > **onSubmit**(`request`): `void`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:483](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L483)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:763](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L763)
 
 Invokes all registered submit handlers with the given list request.
 
@@ -845,6 +871,51 @@ The rendered contents.
 
 ***
 
+### setExpanded()
+
+> **setExpanded**(`expanded`): `void`
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L287)
+
+Opens or closes the filters while the bar is collapsed, as its "Filters" button does.
+
+#### Parameters
+
+##### expanded
+
+`boolean`
+
+Whether the filters are opened.
+
+#### Returns
+
+`void`
+
+***
+
+### setNarrow()
+
+> **setNarrow**(`narrow`): `void`
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L264)
+
+Sets whether the bar is narrow, when its filters, except the pinned ones, are collapsed behind its "Filters"
+button, which it does by itself as its width changes, see [QuickFilterBarOptions.collapsible](../interfaces/QuickFilterBarOptions.md#collapsible).
+
+#### Parameters
+
+##### narrow
+
+`boolean`
+
+Whether the bar is narrow.
+
+#### Returns
+
+`void`
+
+***
+
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
@@ -894,7 +965,7 @@ The continuation invoked with the result.
 
 > **tryFind**\<`TWidget`\>(`type`, `field`): `TWidget`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:505](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L505)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:789](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L789)
 
 Tries to find the widget instance for a quick filter by field name.
 
@@ -926,6 +997,35 @@ The widget instance, or null if not found.
 
 ***
 
+### updateClearButton()
+
+> `protected` **updateClearButton**(): `void`
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L203)
+
+Shows the clear button while any filter is applied, and keeps it after the last filter.
+
+#### Returns
+
+`void`
+
+***
+
+### updateToggleButton()
+
+> `protected` **updateToggleButton**(): `void`
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:297](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L297)
+
+Shows the "Filters" button while the bar is narrow and it has a filter to collapse, with how many of those
+filters are applied, and keeps it at the start of the bar.
+
+#### Returns
+
+`void`
+
+***
+
 ### useIdPrefix()
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
@@ -950,7 +1050,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `static` **boolean**(`field`, `title?`, `yes?`, `no?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`SelectEditor`](SelectEditor.md)\<[`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>, [`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:435](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L435)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:713](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L713)
 
 Creates a boolean quick filter definition for the specified field.
 
@@ -1047,13 +1147,16 @@ A new `div` element.
 
 ***
 
-### dateRange()
+### dateEqual()
 
-> `static` **dateRange**(`field`, `title?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
+> `static` **dateEqual**(`field`, `title?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L246)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:505](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L505)
 
-Creates a date range quick filter definition for the specified field.
+Creates a quick filter of a date field that matches a single date, e.g. the orders of a day. Its value goes to the
+equality filter of the request by default, so the field has to be equal to it. It is the filter of a date column
+that tells its quick filter not to edit a range, see [QuickFilterBar.dateRange](#daterange) and
+`QuickFilterAttribute.Range`.
 
 #### Parameters
 
@@ -1071,9 +1174,46 @@ Optional display title.
 
 #### Returns
 
+[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>
+
+A quick filter definition for a single date.
+
+***
+
+### dateRange()
+
+> `static` **dateRange**(`field`, `title?`, `quickFilterParams?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
+
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L521)
+
+Creates a date range quick filter definition for the specified field.
+
+#### Parameters
+
+##### field
+
+`string`
+
+Field name the filter is bound to.
+
+##### title?
+
+`string`
+
+Optional display title.
+
+##### quickFilterParams?
+
+`any`
+
+The quick filter params of the column of the field, if any. When `range` is false in
+them, e.g. for a column that has `[QuickFilter(Range = false)]`, the filter of a single date is returned instead.
+
+#### Returns
+
 [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
-A quick filter definition for a date range.
+A quick filter definition for a date range, or for a single date.
 
 ***
 
@@ -1081,7 +1221,7 @@ A quick filter definition for a date range.
 
 > `static` **dateTimeRange**(`field`, `title?`, `useUtc?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateTimeEditor`](DateTimeEditor.md)\<[`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:336](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L336)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:614](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L614)
 
 Creates a date-time range quick filter definition for the specified field.
 
@@ -1117,7 +1257,7 @@ A quick filter definition for a date-time range.
 
 > `static` **getItemData**\<`TWidget`\>(`filterItem`): [`QuickFilterItemData`](../interfaces/QuickFilterItemData.md)\<`TWidget`\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L71)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L141)
 
 Returns the per-item data attached to a quick filter element, if any.
 

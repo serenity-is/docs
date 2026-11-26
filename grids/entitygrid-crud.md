@@ -42,6 +42,9 @@ protected override editItem(entityOrId: any): void {
 
 The dialog type is resolved by `getDialogType()`, which looks it up in the `DialogTypeRegistry` (and can load it lazily).
 
+A grid with the row cursor (`enableCellNavigation: "row"`, see [Selection](selection.md#row-cursor)) opens the dialog of the
+row on Enter, like a click on its edit link, unless it is edited in place.
+
 ## Routing
 
 `EntityGrid` handles hash-based routing. When the URL hash is `#new` or `#edit/123`, the grid opens the corresponding dialog:
@@ -51,6 +54,30 @@ The dialog type is resolved by `getDialogType()`, which looks it up in the `Dial
 - `#SomeType/new` or `#SomeType/edit/123` — for polymorphic item types.
 
 This is wired in the constructor via the `handleroute` event, and `routeDialog()` keeps the hash in sync with the open dialog.
+
+### Page Routes
+
+A page that keeps its own state in the address (e.g. a card list beside the details of the selected card) registers a
+[PageRouteHandler](../api/js/corelib/interfaces/PageRouteHandler.md) with `Router.registerPageRoute(handler)`
+(`registerPageRoute` of `IClassicRouter`):
+
+```ts
+Router.registerPageRoute({
+    match: route => route.startsWith("view/"),
+    handle: route => this.showRecord(route.substring(5))
+});
+```
+
+The page owns the first segment of the hash (e.g. `#view/12`) and is told when it changes, while the routes of the dialogs
+opened on the page keep following it (`#view/12/+/!1`). Page routes are kept out of the `handleroute` event, so the
+`.route-handler` element of the page (e.g. its entity grid) only sees the dialog routes.
+
+A dialog that the user opens adds an entry to the history of the browser, which closing it goes back to, so it leaves nothing
+behind for the Back button. The router tells the hash changes it makes itself apart from the user's by their value, instead of
+ignoring the ones that follow it for a while.
+
+`panelPageInit` resolves the route of the address on load when the panel has a route handler, e.g. an entity grid, so
+refreshing `#edit/ALFKI` on a page that hosts an entity grid in a panel opens the dialog of that record.
 
 ## Permissions
 

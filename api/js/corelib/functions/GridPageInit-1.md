@@ -4,7 +4,7 @@
 
 > **GridPageInit**\<`TGrid`, `P`\>(`type`): `HTMLElement`
 
-Defined in: [src/compat/layout.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L46)
+Defined in: [src/compat/layout.ts:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L50)
 
 Initializes a full-height grid page from a widget class and props object.
 Compat shim for the legacy `GridPageInit` global; wraps initWidgetPage with `#GridDiv` as the default container.

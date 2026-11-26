@@ -12,9 +12,10 @@ public interface IReportRegistry
 | name | description |
 | --- | --- |
 | [GetAvailableReportsInCategory](IReportRegistry/GetAvailableReportsInCategory.md)(…) | Gets all available reports in category, for example "Northwind". This only returns reports that current user has access to, by checking their permissions if any. |
+| [GetCategory](IReportRegistry/GetCategory.md)(…) | Gets a category with its title, and its description, icon and order from its [`ReportCategoryAttribute`](./ReportCategoryAttribute.md), if any. |
 | [GetReport](IReportRegistry/GetReport.md)(…) | Gets a report by its key. |
 | [HasAvailableReportsInCategory](IReportRegistry/HasAvailableReportsInCategory.md)(…) | Returns true if there are reports in the category passed. |
 
 ## See Also
 
-* **Source:** *[IReportRegistry.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Reporting/Registry/IReportRegistry.cs)*
+* **Source:** *[IReportRegistry.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/src/services/Reporting/Registry/IReportRegistry.cs)*

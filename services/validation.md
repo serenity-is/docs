@@ -218,6 +218,10 @@ all under the `Validation.` local text prefix):
 | `RequiredError`, `InvalidValueError`, `InvalidIdError`, `InvalidDateRangeError`, `ReadOnlyError` | Build the corresponding `ValidationError` |
 | `EntityNotFoundError`, `EntityReadAccessError`, `EntityWriteAccessError`, `RelatedRecordExist`, `ParentRecordDeleted`, `RecordNotActive`, `UnexpectedError` | Build errors used by handlers/behaviors |
 
+[`AccountRateLimitTexts`](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountRateLimitTexts.md) adds the
+`Validation.TooManyRequests` text, which the account rate limiter returns to a rejected request, see
+[Account Rate Limiting](../framework/security.md#account-rate-limiting).
+
 ## Conditional fields (`[RequiredWhen]`)
 
 The conditions described in [Conditional Form Fields](../framework/forms-editors.md#conditional-fields)

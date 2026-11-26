@@ -24,6 +24,7 @@ public abstract class CustomEditorAttribute : EditorTypeAttribute
 | --- | --- |
 | [CustomEditorAttribute](CustomEditorAttribute/CustomEditorAttribute.md)(…) | Base attribute class that all other custom editor types derive from. |
 | [GetOption&lt;TType&gt;](CustomEditorAttribute/GetOption.md)(…) | Gets the editor option. |
+| [RemoveOption](CustomEditorAttribute/RemoveOption.md)(…) | Removes the editor option, so that the editor uses its default, e.g. for a property that unsets it with a value that means none, as an attribute property cannot be set to null. |
 | [SetOption](CustomEditorAttribute/SetOption.md)(…) | Sets the editor option. |
 
 ## Remarks
@@ -33,4 +34,4 @@ Initializes a new instance of the [`CustomEditorAttribute`](./CustomEditorAttrib
 ## See Also
 
 * class [EditorTypeAttribute](./EditorTypeAttribute.md)
-* **Source:** *[CustomEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/PropertyGrid/Editing/CustomEditorAttribute.cs)*
+* **Source:** *[CustomEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/ComponentModel/PropertyGrid/Editing/CustomEditorAttribute.cs)*

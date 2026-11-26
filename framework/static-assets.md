@@ -172,6 +172,68 @@ A library can also exclude its own files, e.g. Serenity features set
 `<CompressionExcludePatterns>**\*.map;**\*.txt</CompressionExcludePatterns>`, since source maps and text files are usually
 not needed in production.
 
+## ESM Access Control
+
+The files under the `esm` folders of the application and of the feature packages are ES modules, and a browser can request any
+of them by its address. Without a check, a visitor who cannot open a page can still download its module, and read the
+structure of the application (and any data the module carries) from the code.
+
+The ESM access control serves a file only to the users who may load an entry point (e.g. a page module) that imports it,
+using the `build.esm-manifest` that [tsbuild](node-script-runner.md) writes next to the files of an `esm` output folder.
+The manifest maps each output file to the entry points that reach it through their imports (and their shared chunks), and
+the build copies it to the publish output, so a published application uses it too. A folder without a manifest is served as
+before, and the manifest itself is not served, as its extension is unknown to the static file middleware.
+
+```cs
+// in Program.cs
+builder.WebHost.UseSerenityStaticAssets();
+
+// in the request pipeline, before the static files
+app.UseEsmAccessControl();
+app.UseStaticFiles();
+```
+
+It must run before `UseStaticFiles`, as it has to answer before the files are served.
+
+It is configured in the `EsmAccessControl` section
+([EsmAccessControlOptions](../api/dotnet/Serenity.Net.Web/Serenity.Web/EsmAccessControlOptions.md)):
+
+```json
+{
+  "EsmAccessControl": {
+    "Enabled": true,
+    "AnonymousPaths": "Modules/Common/ScriptInit.js;Modules/Membership/**;bundles/**",
+    "Permissions": {
+      "Modules/Administration/**": "Administration:General",
+      "Modules/Northwind/**": "Northwind:General"
+    },
+    "DefaultPermission": "?"
+  }
+}
+```
+
+The permission of an entry point is, in order:
+
+1. the `Permission` of its [layout file](script-bundling.md#layout-css-and-script-files) attribute, when it is a layout module,
+2. `"*"` (public) when it matches `AnonymousPaths`,
+3. the permission (or permission expression) of the longest matching pattern in `Permissions`,
+4. `DefaultPermission`, `"?"` (any logged-in user) by default.
+
+A file is served when the user has the permission of at least one entry point that reaches it, so anonymous users get the
+entry points of `AnonymousPaths` and the files they reach, and logged-in users get the files of every entry point they may
+load. Patterns are semicolon separated globs (`*`, `**`, `?`), case-insensitive, relative to the `esm` folder, or the full
+request path when they start with a slash (e.g. `/Serenity.Extensions/esm/Modules/Membership/**`).
+
+Denied files return `404 Not Found` rather than `403 Forbidden`, so a visitor does not learn the names of the modules they
+cannot have, and restricted responses are marked `Cache-Control: private, no-store`, so a shared proxy or CDN does not hand
+the file of one user to another. A page may load the modules of another page (e.g. to open a dialog of another module),
+which fails for a user without the permission of that module, so keep the `Permissions` patterns at the granularity of
+the pages a user can actually navigate between.
+
+The access control is off by default; the Serene and StartSharp templates turn it on. The layout bundles themselves are
+public but filtered per user (see [Script & CSS Bundling](script-bundling.md#layout-css-and-script-files)), so the files
+of a page the user cannot open never reach them either.
+
 ## Differences From Static Web Assets
 
 What you get is the same files at the same URLs, with less build overhead, and without the static web assets manifests,

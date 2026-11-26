@@ -4,7 +4,7 @@
 
 > `const` **Enum**: `object`
 
-Defined in: [src/base/system.ts:363](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L363)
+Defined in: [src/base/system.ts:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L381)
 
 Enum utilities
 
@@ -35,6 +35,61 @@ Enum value, numeric or string
 `string`
 
 Icon class name or undefined if not found
+
+### getText()
+
+> **getText**: (`enumType`, `value`) => `string`
+
+Returns the text that a member of an enum shows as it is, e.g. the one of a member that has no local text key, and
+which the generator sends with the enum. A member with a key gets its text from the local texts instead.
+
+#### Parameters
+
+##### enumType
+
+`any`
+
+Enum object.
+
+##### value
+
+The value of the member.
+
+`string` | `number`
+
+#### Returns
+
+`string`
+
+The literal text of the member, or `undefined` when it has a key.
+
+### getTextKey()
+
+> **getTextKey**: (`enumType`, `value`) => `string`
+
+Returns the local text key that a member of an enum declares, which is not the one that its enum implies, i.e.
+`Enums.<enumKey>.<Member>`, e.g. one that a text attribute of the member gives. An empty string means the member
+has no key, and its text is shown as it is, see [getText](#gettext).
+
+#### Parameters
+
+##### enumType
+
+`any`
+
+Enum object.
+
+##### value
+
+The value of the member.
+
+`string` | `number`
+
+#### Returns
+
+`string`
+
+The local text key of the member, or `undefined` when it uses the one its enum implies.
 
 ### getValues()
 

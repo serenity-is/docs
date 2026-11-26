@@ -4,7 +4,7 @@
 
 > **formatNumber**(`num`, `format?`, `decOrLoc?`, `grp?`): `string`
 
-Defined in: [src/base/formatting.ts:337](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L337)
+Defined in: [src/base/formatting.ts:345](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L345)
 
 Formats a number using .NET-style numeric format strings and locale settings.
 

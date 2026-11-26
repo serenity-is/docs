@@ -86,6 +86,7 @@ The editor for a field is set with an editor attribute. Serenity ships a large s
 | Int64 | `[Int64Editor]` | 64-bit integer input (preserves values beyond `Number.MAX_SAFE_INTEGER`) |
 | Date / DateTime | `[DateEditor]` / `[DateTimeEditor]` | Date/time pickers |
 | Enum | `[EnumEditor]` | Dropdown from an enum |
+| Select | [SelectEditorAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/SelectEditorAttribute.md) | Dropdown from a static list (see [Select Items](#select-items)) |
 | Lookup | [LookupEditorAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/LookupEditorAttribute.md) | Dropdown from a lookup script |
 | ServiceLookup | `[ServiceLookupEditor]` | Dropdown from a service lookup |
 | Password | `[PasswordEditor]` | Password input |
@@ -168,6 +169,70 @@ public bool? IsActive { get; set; }
 > The old `LabelOnEnd` / `labelOnEnd` option was replaced by this enum in 10.7.0.
 > An enum editor saves its value as text, so the option is parsed with `Number()`.
 
+### Select Items
+
+A field can give the items of a select editor without an editor of its own and without a list in code, with
+[SelectItemAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/SelectItemAttribute.md) attributes. The items
+imply the select editor, like a checklist implies a multiple editor:
+
+```cs
+[SelectItem("open", "Open", Icon = "fa-circle text-success"), SelectItem("closed", "Closed", Order = 1)]
+public string? State { get; set; }
+```
+
+- The items keep the order of their `Order`, as the order of the attributes of a property is not guaranteed.
+- An item has a `Value`, a `Text`, a `TextKey`, an `Icon` and a `CssClass`.
+- An item with a text but no key takes the key its form implies for it, e.g. `Forms.MyModule.MyForm.State_SelectItem_open`, and the
+text becomes its default, so the items are translated without a change to the form. `TextKey = LocalText.Literal` (an empty
+key) keeps the text as it is, which is what an item whose text is a name needs.
+- A property that has another editor is reported as an error, and so is a value that two items share.
+- Only what an attribute gives is passed to the editor, whose text for an item is its text, or the text of its key when it
+  has one. `[SelectEditor(TextKeyField = "textKey", CssClassField = "cssClass")]` tells the editor where those fields are
+  for object items.
+
+The client `SelectEditor` also takes object items (`{ id, text, textKey, icon }`) in addition to values and `[value, text]`
+pairs, and `SelectEditor.setItems(items)` replaces its items at runtime, keeping the value only while it is one of the new
+items and clearing it otherwise. `ComboboxEditor.itemFilter` narrows the items an editor with in-place items offers, e.g. by
+the value of another field, while the current value keeps showing even when it does not pass the filter.
+
+### Checklists
+
+A multiple lookup, select or enum editor can show its results as a **checklist** with the `CheckList` option of its
+attribute (`checkList` of the editor):
+
+```cs
+[LookupEditor(typeof(ProductRow), Multiple = true, CheckList = true,
+    MaxSummaryItems = LookupEditorBaseAttribute.SummaryCountOnly)]
+public List<int>? ProductIDs { get; set; }
+```
+
+- The results get check boxes and stay in the list once they are checked, and the first item selects every result that is
+  shown, or clears them (`SelectAll = false` leaves it out; a source that cannot know all of its results, e.g. a list
+  service, only selects the ones that are shown).
+- The selection is shown as one summary instead of one choice per item: `MaxSummaryItems` decides what it shows — `-1`
+  (`SummaryNamesAll`, the default) names every selected item with the count after them, e.g. `A, B, C, D (4)`, a positive
+  number names that many and counts the rest, e.g. `A, B, C +2`, and `0` (`SummaryCountOnly`) shows only `4 selected`.
+- `PlaceholderIcon` gives the empty control the icon of the field or of the filter, and `AllowClear` controls whether a
+  selection can be cleared (by default when the editor has a placeholder).
+- A checklist or a delimited value implies the `Multiple` option of the editor; a property that cannot hold more than one
+  value (e.g. a single enum) is reported as an error instead of being written a value it cannot take.
+
+The options are on `LookupEditorBaseAttribute`, `ServiceLookupEditorBaseAttribute` and `EnumEditorAttribute`. The defaults of
+the client editors are in `ComboboxEditor.defaults` (e.g. `emptyItemText`, `maxSummaryItems`), which an application can set
+once in its script initialization. The empty item of an editor no longer has a text by default, so a select looks like a
+regular select and shows only its placeholder icon unless the editor (or `ComboboxEditor.defaults.emptyItemText`) gives it one.
+
+### Text Keys and CSS Classes of Items
+
+The combobox editors localize an item only when they are told where its key is, as the texts of a lookup or list service are
+data and may look like keys:
+
+- `TextKeyField` (`textKeyField`) names the field of an item that holds its local text key, or is `"text"` when the text of
+  an item is its key. `LookupScript` and the lookup attributes carry it too, next to `IconField`, and an item type or row
+  infers it from a property or field named `TextKey` or `LocalTextKey`.
+- `CssClassField` (`cssClassField`) names the field of an item that holds its CSS class, e.g. "text-danger", which the editor
+  adds to the item in its results. It is inferred from `CssClass`, `CssClasses` or `CssClassName`, next to `IconField`.
+
 ## Form Field Attributes
 
 These attributes control how a form field behaves and is laid out.
@@ -179,7 +244,7 @@ These attributes control how a form field behaves and is laid out.
 | [RequiredAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/RequiredAttribute.md) | `required` | Marks the field as required |
 | [MaxLengthAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/MaxLengthAttribute.md) | `maxLength` | Maximum input length |
 | `[ValidateRange]`, `[ValidateLength]`, `[ValidatePattern]`, `[ValidateEmail]`, `[ValidateUrl]`, `[ValidateCompare]` | `validationRules` | Rules checked by the forms **and** the save handlers (see [Validation](../services/validation.md#the-validate-attributes)) |
-| [OneWayAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/OneWayAttribute.md) | `oneWay` | Value is sent to server but not loaded back |
+| `OneWayAttribute` | `oneWay` | Value is sent to server but not loaded back |
 | [InsertableAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/InsertableAttribute.md) / `[Updatable]` | `insertable` / `updatable` | Editable on new/edit record mode |
 | [HideOnInsertAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/HideOnInsertAttribute.md) / `[HideOnUpdate]` | `visible` | Hidden on new/edit record mode |
 

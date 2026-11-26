@@ -6,7 +6,7 @@ Serenity has a complete upload infrastructure for handling file and image upload
 
 Uploads follow a two-phase flow so that a file isn't committed to permanent storage until the row is actually saved:
 
-1. **Temporary upload.** The client-side upload editor posts the file to a temporary upload endpoint (`/File/TemporaryUpload`). The endpoint uses [IUploadProcessor](../api/dotnet/Serenity.Net.Services/Serenity.Web/IUploadProcessor.md) to validate the file and write it to the temporary folder, returning a temporary path (prefixed `temporary/`). The row field is set to this temporary path.
+1. **Temporary upload.** The client-side upload editor posts the file to a temporary upload endpoint (`/File/TemporaryUpload`). The endpoint uses [IUploadProcessor](../api/dotnet/Serenity.Net.Services/Serenity.Web/IUploadProcessor.md) to validate the file and write it to the temporary folder, returning a temporary path (prefixed `temporary/`). The row field is set to this temporary path. The template's `FilePage` checks `UploadSettings.TemporaryUploadPermission` (`?`, i.e. logged-in users, by default) before it accepts the file, so anonymous visitors cannot fill the disk. For a `CKEditor` request the check returns a JSON error instead of throwing, so the editor shows it.
 2. **Save.** When the row is saved, the [FileUploadBehavior](../api/dotnet/Serenity.Net.Web/Serenity.Services/FileUploadBehavior.md) moves the temporary file to its permanent location, writes the permanent path into the field, and deletes (or archives) the previous file. Old temporary files are purged periodically.
 
 Files are served back through [IUploadFileResponder](../api/dotnet/Serenity.Net.Web/Serenity.Web/IUploadFileResponder.md), which exposes files at `/upload/{path}`.
@@ -120,6 +120,7 @@ If anything fails, the partially written temporary file is cleaned up and the ex
   "UploadSettings": {
     "Path": "App_Data/upload/",
     "Url": "~/upload/",
+    "TemporaryUploadPermission": "?",
     "ExtensionBlacklistInclude": ".exe;.dll;",
     "ExtensionWhitelistExclude": ".zip;"
   }
@@ -128,6 +129,9 @@ If anything fails, the partially written temporary file is cleaned up and the ex
 
 - `Path` — the root folder for uploads (default `App_Data/upload/`).
 - `Url` — the public URL prefix (default `~/upload/`).
+- `TemporaryUploadPermission` — the permission (or permission expression) required to upload a temporary file (default
+  `"?"`, any logged-in user). Set it to `"*"` when anonymous visitors must be able to upload, e.g. on a public sign-up or
+  contact form with a file editor; the template's `FilePage` enforces it.
 - `ExtensionBlacklist` / `ExtensionWhitelist` (plus `*Include` / `*Exclude` variants) — control which file extensions are allowed.
 - `EditableMetadataKeys` — metadata keys clients are allowed to set.
 

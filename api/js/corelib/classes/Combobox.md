@@ -2,7 +2,7 @@
 
 # Class: Combobox\<TItem\>
 
-Defined in: [src/ui/editors/combobox.ts:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L103)
+Defined in: [src/ui/editors/combobox.ts:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L130)
 
 A combobox widget that provides searchable selection over a set of items.
 
@@ -20,7 +20,7 @@ The item type.
 
 > **new Combobox**\<`TItem`\>(`opt`): `Combobox`\<`TItem`\>
 
-Defined in: [src/ui/editors/combobox.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L116)
+Defined in: [src/ui/editors/combobox.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L143)
 
 Creates a combobox.
 
@@ -42,7 +42,7 @@ Combobox options.
 
 > `static` **defaults**: [`ComboboxOptions`](../interfaces/ComboboxOptions.md)
 
-Defined in: [src/ui/editors/combobox.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L107)
+Defined in: [src/ui/editors/combobox.ts:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L134)
 
 Default combobox options.
 
@@ -54,7 +54,7 @@ Default combobox options.
 
 > **get** **container**(): `HTMLElement`
 
-Defined in: [src/ui/editors/combobox.ts:429](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L429)
+Defined in: [src/ui/editors/combobox.ts:484](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L484)
 
 Returns the combobox container element.
 
@@ -72,7 +72,7 @@ The container element.
 
 > **get** **isMultiple**(): `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:453](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L453)
+Defined in: [src/ui/editors/combobox.ts:508](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L508)
 
 Whether the combobox allows multiple selection.
 
@@ -90,7 +90,7 @@ True when multiple.
 
 > **get** **selectionLoadState**(): `"error"` \| `"loading"` \| `"idle"`
 
-Defined in: [src/ui/editors/combobox.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L143)
+Defined in: [src/ui/editors/combobox.ts:170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L170)
 
 Returns the current state of the initial selection load.
 "idle" means there is no pending or failed load. It does not guarantee
@@ -108,7 +108,7 @@ that an item is currently selected.
 
 > **get** **type**(): `"select2"`
 
-Defined in: [src/ui/editors/combobox.ts:439](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L439)
+Defined in: [src/ui/editors/combobox.ts:494](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L494)
 
 Returns the combobox provider type.
 
@@ -124,7 +124,7 @@ The provider type, or null.
 
 > **abortInitSelection**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L390)
+Defined in: [src/ui/editors/combobox.ts:445](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L445)
 
 Aborts any pending initial selection query.
 
@@ -138,7 +138,7 @@ Aborts any pending initial selection query.
 
 > **abortPendingQuery**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L364)
+Defined in: [src/ui/editors/combobox.ts:419](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L419)
 
 Aborts any pending search query.
 
@@ -152,7 +152,7 @@ Aborts any pending search query.
 
 > **closeDropdown**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:602](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L602)
+Defined in: [src/ui/editors/combobox.ts:657](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L657)
 
 Closes the dropdown.
 
@@ -166,7 +166,7 @@ Closes the dropdown.
 
 > **dispose**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:415](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L415)
+Defined in: [src/ui/editors/combobox.ts:470](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L470)
 
 Disposes the combobox and cleans up its resources.
 
@@ -180,7 +180,7 @@ Disposes the combobox and cleans up its resources.
 
 > **ensureSelectionLoaded**(): `Promise`\<`void`\>
 
-Defined in: [src/ui/editors/combobox.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L159)
+Defined in: [src/ui/editors/combobox.ts:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L186)
 
 Waits for the initial selection to load, if necessary.
 
@@ -198,7 +198,7 @@ pending load.
 
 > **getSelectedItem**(): [`ComboboxItem`](../interfaces/ComboboxItem.md)
 
-Defined in: [src/ui/editors/combobox.ts:468](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L468)
+Defined in: [src/ui/editors/combobox.ts:523](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L523)
 
 Returns the first selected item.
 
@@ -214,7 +214,7 @@ The selected item.
 
 > **getSelectedItems**(): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
 
-Defined in: [src/ui/editors/combobox.ts:482](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L482)
+Defined in: [src/ui/editors/combobox.ts:537](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L537)
 
 Returns all selected items.
 
@@ -230,7 +230,7 @@ The selected items.
 
 > **getValue**(): `string`
 
-Defined in: [src/ui/editors/combobox.ts:502](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L502)
+Defined in: [src/ui/editors/combobox.ts:557](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L557)
 
 Returns the current value as a comma-separated string.
 
@@ -246,7 +246,7 @@ The value.
 
 > **getValues**(): `string`[]
 
-Defined in: [src/ui/editors/combobox.ts:522](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L522)
+Defined in: [src/ui/editors/combobox.ts:577](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L577)
 
 Returns the current values as an array.
 
@@ -262,7 +262,7 @@ The values.
 
 > **openDropdown**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:609](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L609)
+Defined in: [src/ui/editors/combobox.ts:664](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L664)
 
 Opens the dropdown.
 
@@ -276,7 +276,7 @@ Opens the dropdown.
 
 > **setValue**(`value`, `triggerChange`): `void`
 
-Defined in: [src/ui/editors/combobox.ts:547](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L547)
+Defined in: [src/ui/editors/combobox.ts:602](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L602)
 
 Sets the current value.
 
@@ -304,7 +304,7 @@ When true, triggers a change event.
 
 > **setValues**(`value`, `triggerChange`): `void`
 
-Defined in: [src/ui/editors/combobox.ts:590](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L590)
+Defined in: [src/ui/editors/combobox.ts:645](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L645)
 
 Sets the current values.
 
@@ -332,7 +332,7 @@ When true, triggers a change event.
 
 > `static` **getInstance**(`el`): `Combobox`
 
-Defined in: [src/ui/editors/combobox.ts:618](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L618)
+Defined in: [src/ui/editors/combobox.ts:673](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L673)
 
 Returns the combobox instance attached to an element, or null.
 

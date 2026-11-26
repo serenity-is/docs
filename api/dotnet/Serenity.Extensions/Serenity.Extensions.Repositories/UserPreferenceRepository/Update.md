@@ -1,6 +1,6 @@
 # UserPreferenceRepository.Update method
 
-Updates or deletes a user preference.
+Updates or deletes a user preference of the current user.
 
 ```csharp
 public SaveResponse Update(IUnitOfWork uow, UserPreferenceUpdateRequest request)
@@ -14,6 +14,12 @@ public SaveResponse Update(IUnitOfWork uow, UserPreferenceUpdateRequest request)
 ## Return Value
 
 The save response.
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ValidationError | The current user has no identifier, e.g. is not logged in, so the preference would be no one's. |
 
 ## See Also
 

@@ -4,7 +4,7 @@
 
 > **parseDate**(`s`, `dateOrder?`): `Date`
 
-Defined in: [src/base/formatting.ts:900](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L900)
+Defined in: [src/base/formatting.ts:920](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L920)
 
 Parses a date string in ISO 8601, locale, or JS date format.
 

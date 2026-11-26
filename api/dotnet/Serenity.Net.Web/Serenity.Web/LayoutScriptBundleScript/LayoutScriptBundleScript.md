@@ -4,13 +4,14 @@ A predefined dynamic script bundle that concatenates the layout JS files declare
 
 ```csharp
 public LayoutScriptBundleScript(ILayoutScriptFileProvider fileProvider, 
-    IScriptBundleBuilder bundleBuilder)
+    IScriptBundleBuilder bundleBuilder, Func<string, bool>? filter = null)
 ```
 
 | parameter | description |
 | --- | --- |
 | fileProvider | The layout script file provider. |
 | bundleBuilder | The script bundle builder. |
+| filter | An optional filter applied to the file urls, e.g. to exclude the files of an assembly. |
 
 ## Exceptions
 
@@ -20,7 +21,7 @@ public LayoutScriptBundleScript(ILayoutScriptFileProvider fileProvider,
 
 ## Remarks
 
-Unlike `Html.LayoutScriptFiles()`, the file set is resolved by [`GetFiles`](../ILayoutScriptFileProvider/GetFiles.md) the first time the script is generated and then cached, so it does not change dynamically when feature toggles change at runtime. Use `Html.LayoutScriptFiles()` when the file set should follow feature toggles per request. Initializes a new instance of the [`LayoutScriptBundleScript`](../LayoutScriptBundleScript.md) class.
+The files are the ones [`GetFiles`](../ILayoutScriptFileProvider/GetFiles.md) returns for the current request, e.g. filtered by feature toggles and the permissions of the current user. A hash of the file list is the [`CacheSuffix`](./CacheSuffix.md), so each distinct file set is generated and cached separately, and has its own content hash in urls. The bundle itself is public, as it only contains the files the requesting user may load. Initializes a new instance of the [`LayoutScriptBundleScript`](../LayoutScriptBundleScript.md) class.
 
 ## See Also
 

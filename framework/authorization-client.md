@@ -82,6 +82,22 @@ buttons.push({
 });
 ```
 
+## What the Client May Load
+
+Since 10.8.0 the permissions do not only hide UI: the server decides what the client can download.
+
+- **Form and columns scripts** can require a permission, and the form/columns bundles contain only the scripts the user can
+  access, so the metadata of a page the user cannot open does not reach them. This is why a form that anonymous pages need
+  declares `Permission = "*"` in its `[FormScript]` attribute, see
+  [Property item scripts](dynamic-scripts/readme.md#property-item-scripts-in-detail).
+- **Local texts** are filtered by permission, so a visitor does not learn the structure of the application from the texts,
+  see [Filtering Local Texts by Permission](localization.md#filtering-local-texts-by-permission).
+- **ES modules** under the `esm` folders are served only to users who may load an entry point that imports them, see
+  [ESM Access Control](static-assets.md#esm-access-control).
+
+A side effect is that `localText` may return a key for a text the user is not sent, and a type that the user cannot access may
+not be registered on the client. Both are intended: the UI of that page should not be reachable in the first place.
+
 ## Important: UI-Only Checks
 
 Client-side permission checks are **not security**. They only control what the user sees and can click. The server must always re-validate permissions, because a malicious client can bypass any client-side check.

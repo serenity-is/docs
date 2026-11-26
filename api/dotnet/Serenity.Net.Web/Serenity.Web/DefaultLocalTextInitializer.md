@@ -13,6 +13,7 @@ public class DefaultLocalTextInitializer : ILocalTextInitializer
 | rowTypeRegistry | The row type registry used to discover row texts. |
 | webHostEnvironment | The web host environment used to locate the texts folder. |
 | dynamicSources | The sources of the texts that are kept in data, if any. |
+| localizationSettings | The localization settings, which give the base language. |
 
 ## Public Members
 
@@ -31,4 +32,4 @@ public class DefaultLocalTextInitializer : ILocalTextInitializer
 ## See Also
 
 * interface [ILocalTextInitializer](../../Serenity.Net.Core/Serenity.Abstractions/ILocalTextInitializer.md)
-* **Source:** *[DefaultLocalTextInitializer.cs](https://github.com/serenity-is/Serenity/blob/c408b2557b683a0fb5b290cccdc6b5788b69e144/src/web/Common/DefaultLocalTextInitializer.cs)*
+* **Source:** *[DefaultLocalTextInitializer.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/web/Common/DefaultLocalTextInitializer.cs)*

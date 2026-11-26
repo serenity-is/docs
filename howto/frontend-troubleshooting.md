@@ -104,6 +104,39 @@ catch (e) {
 }
 ```
 
+### "TooManyRequests" on an account action
+
+The account rate limiter rejected the request (HTTP 429) because too many POST requests came from the same IP address to
+login, forgot/reset password, sign up or elevate. The page shows the localized `Validation.TooManyRequests` message, and the
+response has a `Retry-After` header. Raise `AccountRateLimit:PermitLimit` or `WindowSeconds`, or turn a path off with
+`PermitLimit: 0`, see [Account Rate Limiting](../framework/security.md#account-rate-limiting).
+
+## Scripts and Modules Not Loading
+
+### A form or grid is empty, with an access denied error
+
+Form and columns scripts can require a permission, so the client does not receive the metadata of the ones the user cannot
+open. A form that anonymous users need must declare `Permission = "*"`, and one that any logged-in user needs `"?"`; otherwise
+the script follows the `ReadPermission` of its `[BasedOnRow]` row when `PropertyItemsScripts:PublicByDefault` is `false` (the
+templates set it). A script the user cannot access is left out of the form/columns bundle, and reading it directly is denied.
+See [Property item scripts](../framework/dynamic-scripts/readme.md#property-item-scripts-in-detail).
+
+### A page module returns 404
+
+With the ESM access control on, the modules under the `esm` folders are served only to users allowed to load an entry point
+(e.g. a page) that imports them. A 404 means the user lacks the permission of the page that reaches the module, or the
+module is not in the `build.esm-manifest` (e.g. the build did not run tsbuild, or the file is not imported by any entry point).
+A page that loads the modules of another page (e.g. to open its dialog) also needs the permission of that module for the
+user. See [ESM Access Control](../framework/static-assets.md#esm-access-control).
+
+### Texts are missing from a page
+
+When `LocalTextPermissions:Enabled` is on, the client receives only the texts the current user may see: row texts follow the
+`ReadPermission` of the row, form and columns texts the permission of their script, enum texts the permission of the enum, and
+`Permission.` texts `PermissionTextsPermission`. A text that is missing for a user who should see it can be opted out with
+`AlwaysInclude`, or protected differently with `Restrict`, see
+[Filtering Local Texts by Permission](../framework/localization.md#filtering-local-texts-by-permission).
+
 ## See Also
 
 - [Frontend Patterns Cookbook](frontend-patterns-cookbook.md) — complete working examples.

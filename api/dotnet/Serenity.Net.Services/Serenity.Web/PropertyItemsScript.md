@@ -20,13 +20,15 @@ public abstract class PropertyItemsScript : IGetScriptData, INamedDynamicScript
 | --- | --- |
 | [Expiration](PropertyItemsScript/Expiration.md) { get; set; } |  |
 | [GroupKey](PropertyItemsScript/GroupKey.md) { get; set; } |  |
+| [Permission](PropertyItemsScript/Permission.md) { get; set; } | Permission required to access this script. When null, the script is public. |
 | [ScriptName](PropertyItemsScript/ScriptName.md) { get; } |  |
 | event [ScriptChanged](PropertyItemsScript/ScriptChanged.md) |  |
 | [Changed](PropertyItemsScript/Changed.md)() |  |
-| [CheckRights](PropertyItemsScript/CheckRights.md)(…) |  |
 | [GetScript](PropertyItemsScript/GetScript.md)() |  |
 | [GetScriptData](PropertyItemsScript/GetScriptData.md)() |  |
+| [HasPermission](PropertyItemsScript/HasPermission.md)(…) | Returns true if [`Permission`](./PropertyItemsScript/Permission.md) is null, or the current user has it. |
 | static [Compact](PropertyItemsScript/Compact.md)(…) | Generates a compact version of the scripts. |
+| static [GetDefaultPermission](PropertyItemsScript/GetDefaultPermission.md)(…) | Gets the default permission for a form or columns type, which is the ReadPermission attribute on the row type specified with the BasedOnRow attribute. As with rows, if the row has no ReadPermission, access is denied. |
 
 ## Protected Members
 
@@ -43,4 +45,4 @@ Creates a new instance of the class.
 
 * interface [IGetScriptData](../../Serenity.Net.Core/Serenity.Web/IGetScriptData.md)
 * interface [INamedDynamicScript](../../Serenity.Net.Core/Serenity.Web/INamedDynamicScript.md)
-* **Source:** *[PropertyItemsScript.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/services/DynamicScript/PropertyItemsScript.cs)*
+* **Source:** *[PropertyItemsScript.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/services/DynamicScript/PropertyItemsScript.cs)*

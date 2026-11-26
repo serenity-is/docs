@@ -10,7 +10,7 @@ These attributes mark a type so that a dynamic script is generated and registere
 
 ### `[ColumnsScript]`
 
-[ColumnsScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/ColumnsScriptAttribute.md) marks a class as a **columns script** — an array of `PropertyItem` objects describing the grid columns. It's accessed from the client with `Serenity.getColumns("Key")`.
+[ColumnsScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/ColumnsScriptAttribute.md) marks a class as a **columns script** — an array of `PropertyItem` objects describing the grid columns. It's loaded from the client with `getColumnsDataAsync("Key")`.
 
 ```cs
 [ColumnsScript]
@@ -27,10 +27,12 @@ public class OrderColumns
   the `.Columns` segment and the `Columns` suffix (`MovieDB.Movie.Columns.MovieColumns` → `Movie.Movie`). See
   [Forms & Editors](../forms-editors.md#form-keys-and-inferkey) for the rules.
 - `LocalTextPrefix` overrides the automatically calculated local text prefix.
+- `Permission` requires a permission to load the script, and `Revision` resets the saved personal column layout when it
+  differs from the saved one. See [Grid Columns](../grid-columns.md#columnsscript-in-detail).
 
 The registered key and the generated `columnsKey` are resolved the same way, so they always match.
 
-[FormScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/FormScriptAttribute.md) marks a class as a **form script** — an array of `PropertyItem` objects describing the form fields. It's accessed from the client with `Serenity.getForm("Key")`.
+[FormScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/FormScriptAttribute.md) marks a class as a **form script** — an array of `PropertyItem` objects describing the form fields. It's loaded from the client with `getFormDataAsync("Key")`.
 
 ```cs
 [FormScript]
@@ -64,7 +66,7 @@ See [Lookups](lookups.md) for details.
 
 ### `[DataScript]`
 
-[DataScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/DataScriptAttribute.md) marks a type as a **remote data script**, accessible from the client with `Serenity.getRemoteData("Key")`.
+[DataScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/DataScriptAttribute.md) marks a type as a **remote data script**, accessible from the client with `getRemoteDataAsync("Key")` (or the synchronous `getRemoteData`).
 
 ```cs
 [DataScript("MyData", Permission = SpecialPermissionKeys.LoggedIn)]

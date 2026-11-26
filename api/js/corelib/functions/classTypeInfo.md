@@ -4,7 +4,7 @@
 
 > **classTypeInfo**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/base/system.ts:705](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L705)
+Defined in: [src/base/system.ts:748](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L748)
 
 Creates [ClassTypeInfo](../type-aliases/ClassTypeInfo.md) for a class. Use as `static override [Symbol.typeInfo] = classTypeInfo("MyApp.MyClass")`.
 

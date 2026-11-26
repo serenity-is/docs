@@ -15,9 +15,10 @@ public class LayoutCssFileAttribute : Attribute
 | [LayoutCssFileAttribute](LayoutCssFileAttribute/LayoutCssFileAttribute.md)(…) | Creates a new instance of the attribute. |
 | [Order](LayoutCssFileAttribute/Order.md) { get; set; } | Gets or sets the order among the included files. Files with a lower order are included first. Defaults to `0`. |
 | [Path](LayoutCssFileAttribute/Path.md) { get; } | Gets the app relative (`~/`) CSS file path. |
+| [Permission](LayoutCssFileAttribute/Permission.md) { get; set; } | Permission (or permission expression) required to include the file. Default is "*", e.g. everyone including anonymous users, as layout styles are usually needed on pages like the login page too. The file is left out of the layout for users without it, and a bundle with such a file requires the permission too. |
 | [RequireAnyFeature](LayoutCssFileAttribute/RequireAnyFeature.md) { get; set; } | Gets or sets a value indicating whether any of the [`RequireFeatures`](./LayoutCssFileAttribute/RequireFeatures.md) should be enabled instead of all of them. |
 | [RequireFeatures](LayoutCssFileAttribute/RequireFeatures.md) { get; set; } | Gets or sets the set of feature toggles this file depends on. When set, the file is only included if all (or any, see [`RequireAnyFeature`](./LayoutCssFileAttribute/RequireAnyFeature.md)) of the features are enabled. |
 
 ## See Also
 
-* **Source:** *[LayoutCssFileAttribute.cs](https://github.com/serenity-is/Serenity/blob/b25593854f2e2d2560030f357d1bb7a1cbd85e65/src/web/Mvc/Bundling/LayoutCssFiles/LayoutCssFileAttribute.cs)*
+* **Source:** *[LayoutCssFileAttribute.cs](https://github.com/serenity-is/Serenity/blob/58a4ac92bb07648887fd898e518e8e0e5c846ac3/src/web/Mvc/Bundling/LayoutCssFiles/LayoutCssFileAttribute.cs)*

@@ -28,7 +28,7 @@ Alternative enum key or options for the enum registration, including alternative
 
 `string` |
 
-\{ `enumFlags?`: `boolean`; `enumIcons?`: `Record`\<`string` \| `number`, `string`\>; `enumKey?`: `string`; \}
+\{ `enumFlags?`: `boolean`; `enumIcons?`: `Record`\<`string` \| `number`, `string`\>; `enumKey?`: `string`; `enumTextKeys?`: `Record`\<`string` \| `number`, `string`\>; `enumTexts?`: `Record`\<`string` \| `number`, `string`\>; \}
 
 Alternative enum key or options for the enum registration, including alternative key and icon classes.
 
@@ -49,6 +49,20 @@ Icon classes for enum values, numeric or string
 `string`
 
 Enum key
+
+#### enumTextKeys?
+
+`Record`\<`string` \| `number`, `string`\>
+
+Local text keys of the members that do not use the one their enum implies, i.e. `Enums.<enumKey>.<Member>`, e.g.
+`{ '2': 'My.Read.Key' }`. An empty string means the member has no key, and its text is shown as it is.
+
+#### enumTexts?
+
+`Record`\<`string` \| `number`, `string`\>
+
+Texts of the members that are shown as they are, i.e. the ones that have no local text key, e.g.
+`{ '2': 'Read' }`. A member with a key does not need one, as its text comes from the local texts.
 
 ## Returns
 

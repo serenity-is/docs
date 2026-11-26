@@ -114,8 +114,45 @@ interface GridPersistenceFlags {
     quickFilterText?: boolean;
     quickSearch?: boolean;
     includeDeleted?: boolean;
+    restoreOptions?: {
+        newVisibleColumns?: boolean | null;
+        onRevisionMismatch?: "reset" | "merge" | null;
+    } | null;
 }
 ```
+
+`restoreOptions` is restore-only (it is not stored in the snapshot) and contains:
+
+- `newVisibleColumns` — whether newly added default-visible columns are shown, relative to their default neighbors, when a
+  complete snapshot does not mention them. The default is `true` for the personal settings restored from storage, and
+  `false` for the direct restores (e.g. saved views), which stay exact snapshots.
+- `onRevisionMismatch` — `"reset"` or `"merge"`: what to do with the saved column layout when the columns revision differs
+  from the saved one, see [Columns Revision](#columns-revision). The default is `"reset"` for the automatic restore and
+  `"merge"` for a direct one.
+
+## Columns Revision
+
+A columns script can have a `Revision` (`[ColumnsScript(Revision = 2)]`), which the client receives with the columns. When
+the current revision is positive and differs from the one saved with the user's settings (including an absent revision), a
+personal restore resets the saved column order, visibility, widths and pinning to their initial values, while keeping the
+saved sorting and filters. `0` disables the check. The "reset" default is what you want after a change that makes the old
+layout meaningless (e.g. columns moved to another type); `"merge"` keeps the saved layout and only adds the new columns.
+
+```cs
+[ColumnsScript(Revision = 2)]
+public class OrderColumns { /* ... */ }
+```
+
+The revision is sent in the normal and the compact property item scripts and recorded with the persisted columns, so a
+deployment that bumps it resets the layouts of the users once.
+
+## Persistence Events
+
+`DataGrid.onPersistence` runs before and after the settings are captured as well as restored, so a handler can adjust
+`flagsToUse` before the capture. Its arguments (`DataGridPersistenceEvent`) tell whether it is the after phase (`after`),
+whether the grid is `restoring` or `persisting`, whether it is an `automaticRestore`, and whether a `columnResized` triggered
+the save. A restore reports `columnLayoutReset` and `columnWidthsRestored` afterwards, so a handler can tell what the restore
+actually did.
 
 ## When Settings Are Saved / Restored
 
@@ -132,6 +169,11 @@ Settings are restored on first page load, just after grid creation.
 ## Persisting Settings to Database (User Preferences Table)
 
 Serene comes with a *UserPreferences* table that you may use as a persistance storage. To use this storage, you just need to set it as storage similar to other storage types.
+
+The server side `UserPreferenceRepository` converts the identifier of the current user to the type of the user ID field, so the
+preferences work when the user id is a `Guid`, a 64-bit integer or a string. An update without a user identifier (e.g. on an
+anonymous request) throws a `NotLoggedIn` validation error, and a retrieve returns an empty response, instead of saving or
+querying a preference that no user owns. A subclass can resolve the id in another way by overriding `GetUserId()`.
 
 In ScriptInit.ts
 
@@ -164,9 +206,11 @@ If you need to save / restore settings manually, you may use methods below:
 ```ts
 protected getCurrentSettings(flags?: GridPersistenceFlags): PersistedGridSettings;
 protected restoreSettings(settings?: PersistedGridSettings, flags?: GridPersistenceFlags): void;
+protected getColumnsRevision(): number;
 ```
 
-These are protected methods of DataGrid, so can only be called from subclasses.
+These are protected methods of DataGrid, so can only be called from subclasses. Pass `restoreOptions` in the flags of
+`restoreSettings` to restore a snapshot exactly (as saved views do) or to reset it on a revision mismatch.
 
 > The old misspelled type name `GridPersistanceFlags` (and the `gridPersistanceFlags` method that it types) is kept as a
 > deprecated alias for backwards compatibility; new code should use `GridPersistenceFlags`.

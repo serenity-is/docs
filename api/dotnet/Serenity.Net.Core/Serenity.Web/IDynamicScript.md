@@ -13,9 +13,9 @@ public interface IDynamicScript
 | --- | --- |
 | [Expiration](IDynamicScript/Expiration.md) { get; } | Cache expiration timespan |
 | [GroupKey](IDynamicScript/GroupKey.md) { get; } | Group key for cached items |
-| [CheckRights](IDynamicScript/CheckRights.md)(…) | Checks whether the current user has the permissions required to access this script, throwing an exception if access is not allowed. |
 | [GetScript](IDynamicScript/GetScript.md)() | Gets the script content |
+| [HasPermission](IDynamicScript/HasPermission.md)(…) | Returns true if the current user has the permissions required to access this script. |
 
 ## See Also
 
-* **Source:** *[IDynamicScript.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/core/DynamicScript/IDynamicScript.cs)*
+* **Source:** *[IDynamicScript.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/core/DynamicScript/IDynamicScript.cs)*

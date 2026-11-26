@@ -14,14 +14,13 @@ Even though we call them `Dynamic Script` due to historical reasons, it is more 
 
 ## The `IDynamicScript` Interface
 
-[IDynamicScript](../../api/dotnet/Serenity.Net.Web/Serenity.Web/IDynamicScript.md) is the abstraction that all the dynamic script (or content) objects should implement:
+[IDynamicScript](../../api/dotnet/Serenity.Net.Core/Serenity.Web/IDynamicScript.md) is the abstraction that all the dynamic script (or content) objects should implement:
 
 ```cs
 public interface IDynamicScript
 {
     string GetScript();
-    void CheckRights(IPermissionService permissions, 
-        ITextLocalizer localizer);
+    bool HasPermission(IPermissionService permissions);
     string GroupKey { get; }
     TimeSpan Expiration { get; }
 }
@@ -31,7 +30,15 @@ The dynamic script object should return its dynamically generated content via th
 
 The source for the dynamic content can be anything, from a database query; to some data generated from the application code itself via reflection.
 
-`CheckRights` is the method the dynamic script should implement to validate if the current user has access to this content. You may think of it as the `Authorize` attribute.
+`HasPermission` tells whether the current user may access this content, i.e. whether the script belongs in the set the user
+can load. It returns a `bool` instead of throwing, so the callers decide what to do with a script the user cannot access:
+the dynamic script manager leaves the denied scripts out of the listings and of the bundles, which contain only the scripts
+the user can access, and throws an access denied error only when the content of a denied script is read directly. You may
+think of it as the `Authorize` attribute, with the difference that a denied script is invisible rather than forbidden.
+
+> **Breaking change:** `CheckRights(IPermissionService, ITextLocalizer)` was replaced by `HasPermission` in 10.8.0. A custom
+dynamic script that implemented `CheckRights` should return `true`/`false` from `HasPermission` instead, or derive from
+`DynamicScript`, which implements it by checking its `Permission`.
 
 `GroupKey` is used for cache invalidation and is closely related to the `ITwoLevelCache` interface we mentioned in the [Caching](../caching.md) topic. So if for instance, this is a dynamic script that generates its content from a `Country` table, it should return its `GroupKey` so that when a new Country is added to that table via a `Create` handler, the dynamic script should reload its data.
 
@@ -93,7 +100,7 @@ string GetScriptText(string name, bool json = false);
 IScriptContent ReadScriptContent(string name, bool json = false);
 ```
 
-While `GetScriptText` directly returns the content as text, `ReadScriptContent` returns an [IScriptContent](../../api/dotnet/Serenity.Net.Web/Serenity.Web/IScriptContent.md) object which provides more details like the hash, last generation time, content as a byte array, Brotli/Gzip compressed versions of the content, etc.
+While `GetScriptText` directly returns the content as text, `ReadScriptContent` returns an [IScriptContent](../../api/dotnet/Serenity.Net.Core/Serenity.Web/IScriptContent.md) object which provides more details like the hash, last generation time, content as a byte array, Brotli/Gzip compressed versions of the content, etc.
 
 The default implementation for `IDynamicScriptManager` is registered in `Startup.cs` via the `services.AddDynamicScripts()` call.
 
@@ -104,10 +111,13 @@ The default implementation for `IDynamicScriptManager` is registered in `Startup
 Besides `Register`, `GetScriptText`, and `ReadScriptContent`, it provides:
 
 - `GetScriptInclude(name, extension)` — returns the `~/DynJS.axd/<name><extension>?v=<hash>` URL for a script, using a cached hash without executing the script.
-- `PeekScriptHash(name, script)` — returns the cached hash for a script (or a fresh one) without generating its content.
-- `GetRegisteredScripts()` / `GetRegisteredScriptNames()` — the registered script names and their hashes.
+- `PeekScriptHash(name, script)` — returns the cached hash for a script (or a fresh one) without generating its content. A
+  script whose content is not generated yet gets a unique hash, so a stale copy of it cannot be cached after a deployment.
+- `GetRegisteredScripts()` / `GetRegisteredScriptNames()` — the registered script names and their hashes, without the scripts
+  the current user can not access.
 - `IfNotRegistered(name, callback)` — registers a script only if it isn't already (used for lazily registered scripts like local texts).
-- `CheckScriptRights(name)` — runs a script's `CheckRights` against the current user.
+- `HasScriptPermission(name)` — tells whether the current user may access a script, and `GetScriptCacheSuffix(name)` — the
+  cache suffix of its content, e.g. the permission set it was generated for. They replace `CheckScriptRights`.
 - `Changed(name)` / `Reset()` — mark scripts as changed so their cached content is regenerated.
 
 The manager automatically registers a `RegisteredScripts` script on construction (see below).
@@ -120,7 +130,7 @@ The manager automatically registers a `RegisteredScripts` script on construction
 - `Hash` — an MD5 hash of the content, base64-url-encoded (used for the `?v=` version parameter).
 - `CanCompress` / `CompressedContent` / `BrotliContent` — lazily produced GZip and Brotli compressed versions, served when the client advertises the corresponding `Accept-Encoding`.
 
-[`ICacheSuffix`](../../api/dotnet/Serenity.Net.Web/Serenity.Web/ICacheSuffix.md) lets a script add a suffix to its cache key. This is how a script can produce different cached content per parameter without being re-executed on every request — for example, `LocalTextDataScript` uses `languageId:packageId` as its suffix so each language/package combination is cached separately.
+[`ICacheSuffix`](../../api/dotnet/Serenity.Net.Core/Serenity.Web/ICacheSuffix.md) lets a script add a suffix to its cache key. This is how a script can produce different cached content per parameter without being re-executed on every request — for example, `LocalTextDataScript` uses `languageId:packageId` as its suffix so each language/package combination is cached separately. It moved to `Serenity.Net.Core` in 10.8.0 (same `Serenity.Web` namespace), so the script and CSS bundle builders can use it for the per-user parts of a bundle.
 
 ## Dynamic Script Types
 
@@ -150,17 +160,17 @@ The framework ships several ready-made dynamic script classes you can use or der
 
 ### `DynamicScript` (base class)
 
-[`DynamicScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/DynamicScript.md) is the abstract base implementation of `IDynamicScript`. Besides `GetScript()`, it provides settable `GroupKey`, `Expiration`, and `Permission` properties. Its `CheckRights` fails closed: a missing or empty `Permission` denies access instead of skipping the check.
+[`DynamicScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/DynamicScript.md) is the abstract base implementation of `IDynamicScript`. Besides `GetScript()`, it provides settable `GroupKey`, `Expiration`, and `Permission` properties. Its `HasPermission` fails closed: a missing or empty `Permission` denies access instead of skipping the check.
 
 ```cs
 public abstract class DynamicScript : IDynamicScript
 {
     public abstract string GetScript();
-    public virtual void CheckRights(IPermissionService permissions, ITextLocalizer localizer)
+    public virtual bool HasPermission(IPermissionService permissions)
     {
         var permission = string.IsNullOrEmpty(Permission) ?
             SpecialPermissionKeys.Deny : Permission;
-        permissions.ValidatePermission(permission, localizer);
+        return permissions.HasPermission(permission);
     }
     public string? GroupKey { get; set; }
     public TimeSpan Expiration { get; set; }
@@ -189,9 +199,15 @@ public class MyDataScript : DataScript<MyData>
 
 ### `ConcatenatedScript`
 
-[`ConcatenatedScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/ConcatenatedScript.md) combines several other scripts into one, joining their outputs with a separator. It takes a list of `Func<string>` script parts (and an optional `checkRights` callback). This is how script bundles are assembled.
+[`ConcatenatedScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/ConcatenatedScript.md) combines several other scripts into one, joining their outputs with a separator. It takes a list of [`ConcatenatedScriptPart`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/ConcatenatedScriptPart.md)s, each with the content, an optional permission check (`Func<bool> checkRights`) and a cache suffix:
 
-### `ColumnsScript`, `FormScript`, and `PropertyItemsScript`
+- a part the current user cannot access is left out instead of failing the whole script, so a bundle gives each user the parts they can use;
+- the script implements `ICacheSuffix`, which encodes which parts are included, so each set of parts is cached separately;
+- the recursion check is kept, so a script that includes itself is still reported.
+
+This is how script bundles, CSS bundles and the form/columns bundles are assembled.
+
+### Property Item Scripts in Detail
 
 [`ColumnsScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/ColumnsScript.md) and [`FormScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/FormScript.md) are the dynamic scripts behind the `[ColumnsScript]` and `[FormScript]` attributes. They derive from [`PropertyItemsScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/PropertyItemsScript.md), which builds a `PropertyItemsData` object (the `PropertyItem[]` metadata for a columns or form type) via `IPropertyItemProvider` and emits it as `Serenity.setScriptData(...)`.
 
@@ -199,6 +215,37 @@ public class MyDataScript : DataScript<MyData>
 - `FormScript` registers under `Form.<name>`.
 
 `PropertyItemsScript.Compact` generates a compact, minified representation of the property items used by the client to reduce payload size.
+
+#### Permissions of Form and Columns Scripts
+
+Form and columns scripts can require a permission, so the client does not receive the metadata of the forms and grids the
+user cannot open:
+
+- `[FormScript(Permission = "...")]` and `[ColumnsScript(Permission = "...")]` set it explicitly, and it is always
+  honored.
+- Otherwise the `PropertyItemsScripts` settings ([PropertyItemsScriptOptions](../../api/dotnet/Serenity.Net.Web/Serenity.Web/PropertyItemsScriptOptions.md))
+  decide. With `PublicByDefault: true` (the default) they are public, as before. With `PublicByDefault: false` a script
+  requires the `ReadPermission` of the row type in its `[BasedOnRow]` attribute (denied when the row has none, as for a
+  lookup), or `FallbackPermission` (default `DENY`) when it has no `BasedOnRow`.
+
+```json
+{
+  "PropertyItemsScripts": {
+    "PublicByDefault": false,
+    "FallbackPermission": "DENY"
+  }
+}
+```
+
+A form that anonymous users need declares `SpecialPermissionKeys.Public` (`"*"`), e.g. the login, sign up, forgot and reset
+password forms, and one that any logged-in user needs declares `SpecialPermissionKeys.LoggedIn` (`"?"`), e.g. the change
+password, elevate and dashboard forms. The Serene and StartSharp templates turn `PublicByDefault` off and mark their own
+forms this way.
+
+The form and columns bundles (`FormBundle`, `ColumnsBundle`, and the server typings `ColumnAndFormBundle`) contain only the
+scripts the user can access, with a cache suffix per permission set, so two users with different permissions get their own
+bundle instead of an error or a shared, incomplete one. For the newer bundle that builds itself from the accessible scripts,
+see [`PropertyItemsBundleScript`](../../api/dotnet/Serenity.Net.Services/Serenity.Web/PropertyItemsBundleScript.md).
 
 ### `LookupScript` and `RowLookupScript`
 
@@ -222,6 +269,10 @@ This is the base class used by auto-generated row lookups and by custom lookups 
 [`LocalTextScript`](../../api/dotnet/Serenity.Net.Web/Serenity.Web/LocalTextScript.md) is the dynamic script behind the `@Html.LocalTextScript(package)` helper. It implements `INamedDynamicScript` and registers under `LocalText.<package>.<languageId>.<Public|Pending>`. It serializes the local texts matching a package's include pattern as a nested JSON object. `GetScriptName` and `GetLocalTextPackageScript` are static helpers for building the name/content.
 
 [`LocalTextDataScript`](../../api/dotnet/Serenity.Net.Web/Serenity.Web/LocalTextDataScript.md) is a `[DataScript("LocalText")]` that serves local texts as JSON via `~/DynamicData` for external clients (e.g. mobile apps). It implements `ICacheSuffix` with `languageId:packageId` so each language/package is cached separately, and reads the `lang` and `pack` query parameters (defaulting to the current UI culture and the `Site` package).
+
+When the local texts are filtered by permission (see [Filtering Local Texts by Permission](../localization.md#filtering-local-texts-by-permission)),
+both scripts pass the [ILocalTextPermissionFilter](../../api/dotnet/Serenity.Net.Web/Serenity.Web/ILocalTextPermissionFilter.md)
+and add the granted permissions to their cache suffix, so each permission set gets its own cached package.
 
 ### `RegisteredScripts`
 

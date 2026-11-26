@@ -56,7 +56,8 @@ Handles the core `IPermissionService.HasPermission` logic: valid-key and special
 - `SuperAdminHasPermission(ClaimsPrincipal user, string permission)` — virtual, defaults to `true`; controls whether a super admin has a *specific* permission (you can restrict super admins from certain keys).
 - `IsAsterisk` / `IsQuestionMark` / `IsDeny` / `IsValidKey` — virtual; customize how the special permission keys (`*`, `?`, `DENY`, empty) are treated.
 - `IsImpersonationPermission` / `HasImpersonationPermission` — virtual; control which permission keys are treated as impersonation permissions and who may impersonate.
-- `HasPermission(string permission)` — virtual; the whole entry point, in case you need custom logic before the default checks.
+- `HasPermission(string permission)` — the entry point, which accepts a permission expression and checks each key with `HasPermissionKey`. It is **not** virtual since 10.8.0, see [Permission Expressions](#permission-expressions).
+- `HasPermissionKey(string permission)` — protected virtual; checks a single permission key. Override it instead of `HasPermission` so an override applies to every key of an expression.
 
 Related caches you can tune on the generic base class: `GetUserPermissionsCacheKey`, `GetUserPermissionsCacheGroupKey`, `GetUserPermissionsCacheDuration`, and `LoadUserPermissions`.
 
@@ -90,6 +91,12 @@ services.AddUserProvider<AppServices.UserAccessor, AppServices.UserRetrieveServi
 ```
 
 `AddUserProvider` registers the `IUserAccessor` / `IUserRetrieveService` implementations you specify, tries to register a default `IUserClaimCreator` (`DefaultUserClaimCreator`), and registers the combination `IUserProvider` service.
+
+> The same permission system decides what the client may load: form and columns scripts, local texts and the ES modules
+> under the `esm` folders can require a permission, see [Dynamic Scripts](dynamic-scripts/readme.md#property-item-scripts-in-detail),
+> [Filtering Local Texts by Permission](localization.md#filtering-local-texts-by-permission) and
+> [ESM Access Control](static-assets.md#esm-access-control). Account actions are rate limited per client IP address, see
+> [Account Rate Limiting](security.md#account-rate-limiting).
 
 You may have a look at these sample implementations before trying to write your own.
 
@@ -470,23 +477,38 @@ There are also specialized versions of the `ServiceAuthorize` attribute that rea
 
 ## Permission Expressions
 
-By default a permission check (e.g. `IPermissionService.HasPermission`) takes a single permission key. When you need to require a combination of permissions, you can enable logical permission expressions with [LogicOperatorPermissionService](../api/dotnet/Serenity.Net.Core/Serenity.Web/LogicOperatorPermissionService.md), which decorates an `IPermissionService` in the DI container:
-
-```cs
-services.AddSingleton<IPermissionService>(serviceProvider =>
-    new LogicOperatorPermissionService(serviceProvider.GetRequiredService<BasePermissionService>()));
-```
-
-Once registered, `HasPermission` accepts logical expressions that support the operators `!` (not), `&` (and), `|` (or), and parentheses:
+A permission check (e.g. `IPermissionService.HasPermission`) normally takes a single permission key, but it can also take a
+logical expression with the operators `!` (not), `&` (and), `|` (or) and parentheses:
 
 - `"Administration:Security & Administration:Translation"` — the user must have **both**.
 - `"Administration:Security | Administration:Translation"` — the user must have **either**.
 - `"!Administration:Security"` — the user must **not** have the permission.
 - `"(Administration:Security & Administration:Translation) | Administration:User:Read"` — grouped expressions.
 
-The parsing and evaluation is handled by [PermissionExpressionParser](../api/dotnet/Serenity.Net.Core/Serenity.Services/PermissionExpressionParser.md), which tokenizes the expression, converts the tokens to Reverse Polish Notation (shunting-yard), and evaluates them against the wrapped permission service. The result is cached, so repeated checks of the same expression are cheap.
+[BasePermissionService](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BasePermissionService.md), which the templates'
+`PermissionService` derives from, supports them out of the box: `HasPermission` passes the expression to
+[PermissionExpressionParser.HasPermission](../api/dotnet/Serenity.Net.Core/Serenity.Services/PermissionExpressionParser.md),
+which tokenizes it, converts the tokens to Reverse Polish Notation (shunting-yard) and evaluates them by checking each key
+separately. The parsed form is cached, so repeated checks of the same expression are cheap, and a plain key is passed
+to the check as is.
 
-> When a permission string contains none of the operator characters, `LogicOperatorPermissionService` delegates directly to the inner service, so plain keys behave exactly as before.
+> **Breaking change:** `HasPermission` is no longer virtual in `BasePermissionService`. Override the new protected
+> `HasPermissionKey(string permission)` instead, which is called with single keys, so an override that checks something
+extra applies to each key of an expression. `HasPermissionKey` is also where the special keys (`*`, `?`, `DENY`), transient
+grants, impersonation permissions and super admin checks are handled.
+
+A malformed expression, e.g. `"A|"` or `"(A"`, throws an `InvalidOperationException` whose message names the offending
+expression, instead of an opaque parser failure. `PermissionExpressionParser.IsExpression(permission)` tells whether a
+string is an expression, e.g. to log or validate it.
+
+If your permission service does not derive from `BasePermissionService`, decorate it with
+[LogicOperatorPermissionService](../api/dotnet/Serenity.Net.Core/Serenity.Web/LogicOperatorPermissionService.md), which now
+only delegates each key to the wrapped service:
+
+```cs
+services.AddSingleton<IPermissionService>(serviceProvider =>
+    new LogicOperatorPermissionService(serviceProvider.GetRequiredService<MyPermissionService>()));
+```
 
 ## Impersonation
 
@@ -598,6 +620,10 @@ The feature is built on a few types in the Extensions packages:
 
 > **Note:** The elevation UI — the `AccountElevationPageBase` controller and the page where the user re-enters their password — is provided by **Serenity.Pro.Extensions**, a premium package. This means the elevation feature is available in **StartSharp** but **not in Serene** (the free, open-source template). The `RequiresElevationAttribute` / `IElevationHandler` / `DefaultElevationHandler` base types are available generally, but in a Serene app you'd need to provide your own elevation page to use them end-to-end.
 
+`DefaultElevationHandler` stores the identifier of the user in the elevation token as a string, so elevation works for the
+applications that configure `Guid`, 64-bit or string user ids with `UserEntityOptions` (a token issued by an earlier version
+with an integer id no longer validates, which does not matter as it expires in 15 minutes).
+
 To use elevation in a StartSharp application, see [Account Elevation](../startsharp/features/account-elevation.md).
 
 ## Throttler
@@ -620,3 +646,6 @@ if (!throttler.Check())
 - `Duration` and `Limit` are available as properties, and `CacheKey` exposes the combined cache key.
 
 StartSharp and Serene use this in their `UserPasswordValidator` to block brute-force login attempts (30-minute window, 50 attempts per username).
+
+`Throttler` counts per its key, which is usually a username. To limit the account endpoints themselves per client IP
+address, before any account logic runs, use the account rate limiter described in [Account Rate Limiting](security.md#account-rate-limiting).

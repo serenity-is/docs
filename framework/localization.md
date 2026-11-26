@@ -127,6 +127,53 @@ Unless specified otherwise, the local texts in your assemblies, e.g. the ones de
 
 Though it is usually considered to be English, you may assume your natural language as the invariant language.
 
+## The Base Language
+
+The *base language* of an application is the language its invariant texts are written in, and the last fallback of every
+other language. It is `en` by default, and configured in the `Localization` section of `appsettings.json`
+([LocalizationSettings](../api/dotnet/Serenity.Net.Core/Serenity.Localization/LocalizationSettings.md)):
+
+```json
+{
+  "Localization": {
+    "BaseLanguage": "tr",
+    "DefaultLanguage": "en"
+  }
+}
+```
+
+- `BaseLanguage` — the language of the invariant texts. Texts added for this language (e.g. the JSON files of it) are
+  stored as invariant ones, so a single set of texts serves as the source for translations.
+- `DefaultLanguage` — the language a user sees who has not chosen one, and whose browser asks for none of the supported
+  ones. It is the base language when not set. An application that keeps its languages in a table, like the templates,
+  resolves it from the enabled languages (`ISiteLanguages` / `SiteCultureProvider` in Serenity.Extensions).
+
+`DefaultLocalTextInitializer` applies `BaseLanguage` before it registers any text, so the rest of the system keeps working
+with the invariant language and does not have to know about it.
+
+### Texts in Code Written in Another Language
+
+The texts in the code of an assembly (display texts, `[NestedLocalTexts]` classes, enum descriptions, navigation titles,
+property item texts) are taken to be in the base language. An assembly whose code is written in another language declares
+it with the assembly level [LocalTextLanguageAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/LocalTextLanguageAttribute.md):
+
+```cs
+[assembly: LocalTextLanguage("tr")]
+```
+
+The Serenity packages and feature libraries declare `en` through the `LocalTextLanguage` MSBuild property, which stamps
+the attribute while they build. The registrations of nested, enum, implicit, property item, navigation and row texts use
+the language of their assembly ([LocalTextLanguages](../api/dotnet/Serenity.Net.Core/Serenity.Localization/LocalTextLanguages.md)),
+so the texts of a Turkish assembly are registered for `tr` instead of the invariant language, while the texts of an
+assembly without the attribute go to the base language.
+
+When the invariant language has no text for a key, the languages the code was written in are consulted before the lookup
+returns null, so a site whose base language is `en` can still show the texts of a library that ships them in Turkish.
+`ILocalTextRegistry` implements [IBaseLanguage](../api/dotnet/Serenity.Net.Core/Serenity.Localization/IBaseLanguage.md)
+to expose the base language, and the invariant texts an
+[IImplicitLocalTextRegistrar](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/IImplicitLocalTextRegistrar.md) adds are
+redirected to the language of the assembly.
+
 ## ILocalTextRegistry Interface
 
 As we mentioned before, the `ITextLocalizer` interface is the one we use to access translations but where can it retrieve these translations from? That is the responsibility of the class which implements the [ILocalTextRegistry](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/ILocalTextRegistry.md) interface:
@@ -392,10 +439,11 @@ public sealed class NestedLocalTextsAttribute : Attribute
 {
     public string? LanguageID { get; set; }
     public string? Prefix { get; set; }
+    public string? Permission { get; set; }
 }
 ```
 
-It has two optional properties named `LanguageID` and `Prefix`. 
+It has three optional properties named `LanguageID`, `Prefix` and `Permission`. 
 
 `LanguageID` allows you to define the language translations are in.
 
@@ -431,6 +479,11 @@ Key                                        |LanguageID|Text (Translation)
 -------------------------------------------|----------|-------------------------------
 APrefix.Site.Dashboard.WelcomeMessage      |en-US     |Welcome to Serenity
 APrefix.Validation.DeleteForeignKeyError   |en-US     |Can't delete record...
+
+The `Permission` property matters when the texts sent to the client are filtered by permission (see
+[Filtering Local Texts by Permission](#filtering-local-texts-by-permission)): the texts of the class are then only sent to
+users with that permission, instead of the rules that apply to their prefix. Use `"*"` for the texts that anonymous pages
+need, e.g. the texts of a marketing page that reuses a module's texts.
 
 NestedLocalTexts are automatically registered during application startup, via the `AddBaseTexts` call made by `DefaultLocalTextInitializer` (see `app.InitializeLocalTexts()`).
 
@@ -594,4 +647,93 @@ public enum MovieKind { /* ... */ }
 
 `[EnumKey]` also works on a `Serenity.StringEnum` class, whose member texts are registered under the same
 `Enums.<key>.<name>` keys.
+
+## Literal Texts
+
+An empty `TextKey` means the text is *literal*: it is shown as it is, and is neither used as a key nor registered under
+the key its type implies for it. Use `LocalText.Literal` instead of an empty string, so the intent is visible:
+
+```cs
+[DisplayText("Acme Corporation", TextKey = LocalText.Literal)]
+public string? CompanyName { get; set; }
+```
+
+A key that is *not* set is different: the text then takes the key its type implies, e.g. `Forms.MyForm.CompanyName`, and
+can be translated. The same applies to the members of an enum and the items of a select editor, so an empty `TextKey`
+keeps a name out of the translation tables.
+
+## Filtering Local Texts by Permission
+
+By default the client receives every local text of the application, which tells a visitor the structure of the
+application even from the pages they cannot open. The `LocalTextPermissions` settings
+([LocalTextPermissionOptions](../api/dotnet/Serenity.Net.Web/Serenity.Web/LocalTextPermissionOptions.md)) send only the
+texts the current user may see:
+
+```json
+{
+  "LocalTextPermissions": {
+    "Enabled": true,
+    "PermissionTextsPermission": "?",
+    "AlwaysInclude": [ "Db.Northwind." ],
+    "Restrict": { "Site.MyModule.": "MyModule:General" },
+    "UnfilteredPermission": "?"
+  }
+}
+```
+
+The [LocalTextPermissionFilter](../api/dotnet/Serenity.Net.Web/Serenity.Web/LocalTextPermissionFilter.md) builds a model
+of which permission each key requires, and drops the ones the user does not have:
+
+- `Db.<prefix>.` row texts require the `ReadPermission` of the row (`DENY` when it has none).
+- Form and columns texts require the permission of their script, so they follow a `[FormScript(Permission = ...)]`
+  (see [Property item scripts](dynamic-scripts/readme.md#property-item-scripts-in-detail)).
+- Enum texts require the `RequiredPermission` (or `ReadPermission`) of the enum, or, when it has none, are sent only when a
+  form or columns script the user can access uses that enum.
+- `Permission.` texts require `PermissionTextsPermission` (default `"?"`), as only permission editors need them.
+- The texts of a `[NestedLocalTexts]` class with a `Permission` require that permission.
+
+Texts used by the forms and columns the user can access are always sent, so a public page based on a protected row keeps
+working. Texts that belong to none of these groups (`Controls.`, `Dialogs.`, `Validation.`, `Site.`, ...) are sent as
+before. `AlwaysInclude` lists prefixes that are never filtered, `Restrict` maps prefixes of other texts (e.g. ones that
+only exist in JSON files) to permissions, and users with `UnfilteredPermission` get every text, which `"?"` limits to the
+logged-in users — the anonymous visitors still only get what they can use.
+
+The filter is passed to `LocalTextScript` and `LocalTextDataScript`, which derive a cache suffix from the granted
+permissions, so the filtered packages are cached per permission set instead of leaking between users. Filtering is off by
+default; the Serene and StartSharp templates turn it on, and require `Administration:Security` for the texts of the
+Administration pages this way.
+
+## Text Keys in Code
+
+The `textkeys` command of sergen (alias `te`) writes `TextKeys.g.cs`, a constant for each local text key of the project, so
+the code references keys without string literals:
+
+```sh
+$ dotnet sergen textkeys
+```
+
+```cs
+[DisplayText(TextKey = TextKeys.Db.Northwind.Customer.CompanyName)]
+```
+
+The generated files also add a `global using TextKeys = ...` (and the `ESM` alias), so the project file does not need
+them. The source generators of Pro.Coder write the file while the project builds, and the command tells you to use
+`dotnet build` instead unless it is run with `--force`.
+
+## Text Template Files
+
+Maintaining the `*.texts.__.json` template of a project by hand drifts from the code. The Serene and StartSharp templates
+run the `json-texts` command (`LocalTextJsonGenerator`) before the host starts, which rebuilds the template from the texts
+of the project's assembly and updates the language files from it:
+
+- existing translations are kept,
+- the ones that lost a placeholder (`{0}`, `{1}`, ...) are reset to the source text,
+- the translations of renamed keys are reused where they can be matched,
+- the keys that no longer exist are dropped, and the new ones are added,
+- the texts that are out of date are recorded in `*.texts.__.stale.json` for the translators.
+
+The generator derives from
+[BaseJsonTextsGenerator](../api/dotnet/Serenity.Extensions/Serenity.Localization/BaseJsonTextsGenerator.md), so an
+application can run the same logic from its own command or build step. The entity text key conventions live in
+`LocalTextKeyRules`, which the sergen transforms and the source generators share.
 

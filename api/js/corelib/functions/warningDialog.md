@@ -4,7 +4,7 @@
 
 > **warningDialog**(`message`, `options?`): `Partial`\<[`Dialog`](../classes/Dialog.md)\>
 
-Defined in: [src/base/dialogs.tsx:1216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1216)
+Defined in: [src/base/dialogs.tsx:1264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1264)
 
 Displays a warning dialog with a single OK button.
 

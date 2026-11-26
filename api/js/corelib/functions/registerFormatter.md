@@ -4,7 +4,7 @@
 
 > **registerFormatter**(`type`, `name`, `intfAndAttr?`): `void`
 
-Defined in: [src/base/system.ts:567](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L567)
+Defined in: [src/base/system.ts:610](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L610)
 
 Register a SleekGrid formatter.
 

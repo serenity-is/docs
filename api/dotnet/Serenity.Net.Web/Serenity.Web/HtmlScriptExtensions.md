@@ -24,4 +24,4 @@ public static class HtmlScriptExtensions
 
 ## See Also
 
-* **Source:** *[HtmlScriptExtensions.cs](https://github.com/serenity-is/Serenity/blob/b25593854f2e2d2560030f357d1bb7a1cbd85e65/src/web/Mvc/Html/HtmlScriptExtensions.cs)*
+* **Source:** *[HtmlScriptExtensions.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/web/Mvc/Html/HtmlScriptExtensions.cs)*

@@ -4,7 +4,7 @@
 
 > **toId**(`id`): `any`
 
-Defined in: [src/base/formatting.ts:650](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L650)
+Defined in: [src/base/formatting.ts:658](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L658)
 
 Normalizes a value to an ID suitable for entity keys.
 

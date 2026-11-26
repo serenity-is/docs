@@ -57,7 +57,10 @@ The request is sent to `view.url` (the service base URL) via `serviceCall`.
 
 ### Paging
 
-- `getPagingInfo()` — returns `{ rowsPerPage, actualRowsPerPage, page, totalCount, loading, error, dataView, indeterminate, hasMore }`.
+- `getPagingInfo()` — returns `{ rowsPerPage, actualRowsPerPage, page, totalCount, loading, error, dataView, indeterminate, hasMore, pagingMode, rowRange }`.
+- `pagingMode` — `"pages"` (the default) or `"rows"`, for a view that shows a range of the rows instead of a page of them,
+  e.g. the rows it has loaded or the ones in the viewport.
+- `rowRange` — the rows a pager tells of when `pagingMode` is `"rows"`, e.g. the loaded ones or the ones in the viewport.
 - `getTotalCount()` — the total number of records on the server (or the number of rows known so far when paging is indeterminate).
 - `seekToPage` — the page to seek to when loading.
 
@@ -137,6 +140,21 @@ const view = new RemoteView<MyRow>({ idField: "Id", url: MyService.listUrl, rows
   status uses the `PagerTexts.RangeStatus` text ("Showing {from} to {to} records") when the total is unknown.
 
 For infinite / virtual scrolling views built on the same paging hooks, see the StartSharp documentation.
+
+### Range Views and the Pager
+
+`SlickPager` serves both the views that show a page of the rows and the ones that show a range of them, so
+`InfiniteScrollView` and StartSharp's `VirtualScrollView` no longer need a pager of their own:
+
+- A view that pages by rows sets `pagingMode: "rows"` in its paging info and gives `rowRange`. Its pager shows no page
+  navigation, and a status that tells of its range, showing the total only when it is known.
+- A pager that is given a `grid` (`PagerOptions.grid`, which `DataGrid` sets) binds a view implementing
+  [IGridBoundView](../api/js/corelib/interfaces/IGridBoundView.md) to it with `bindToGrid(grid)`, so the view loads the next
+  rows as the grid is scrolled.
+- The `showReload` option (default `true`) leaves out the reload button of such a pager.
+
+> **Breaking change:** `InfiniteScrollPager`, `VirtualScrollPager` and the `ScrollLoadingView` interface of
+> `Serenity.Pro.Extensions` are removed. Use `SlickPager` with its `grid` option instead.
 
 ### Refreshing
 

@@ -27,6 +27,7 @@
 | static class [ApplicationPartsServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/ApplicationPartsServiceCollectionExtensions.md) | DI extension methods related to application parts and type source. |
 | static class [DynamicScriptServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/DynamicScriptServiceCollectionExtensions.md) | Contains DI extension methods related to dynamic script services. |
 | static class [EsBuildMinifierExtensions](./Serenity.Extensions.DependencyInjection/EsBuildMinifierExtensions.md) | Extensions for adding EsBuild minifiers to an IServiceCollection. |
+| static class [EsmAccessApplicationBuilderExtensions](./Serenity.Extensions.DependencyInjection/EsmAccessApplicationBuilderExtensions.md) | Contains the extension to add the ESM access control to the request pipeline |
 | static class [HttpContextServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/HttpContextServiceCollectionExtensions.md) | DI extension methods related to the HTTP context. |
 | static class [NodeScriptRunnerExtensions](./Serenity.Extensions.DependencyInjection/NodeScriptRunnerExtensions.md) | Contains extension methods for [`NodeScriptRunner`](./Serenity.Web/NodeScriptRunner.md). |
 | static class [ServiceCollectionConfigureExtensions](./Serenity.Extensions.DependencyInjection/ServiceCollectionConfigureExtensions.md) | DI extension methods related to configuration and options |
@@ -106,6 +107,12 @@
 | class [DynamicScriptManager](./Serenity.Web/DynamicScriptManager.md) | Default implementation of [`IDynamicScriptManager`](./Serenity.Web/IDynamicScriptManager.md). |
 | static class [EntityDialogTexts](./Serenity.Web/EntityDialogTexts.md) |  |
 | static class [EntityGridTexts](./Serenity.Web/EntityGridTexts.md) |  |
+| class [EsmAccessControlOptions](./Serenity.Web/EsmAccessControlOptions.md) | Options for the ESM access control (see `UseEsmAccessControl`), which serves the ES modules and chunks under an `esm` folder (e.g. `/esm/` or `/Serenity.Extensions/esm/`) only to users who may load an entry point (e.g. a page module) that needs them, using the `build.esm-manifest` that tsbuild writes next to them. |
+| class [EsmAccessPolicy](./Serenity.Web/EsmAccessPolicy.md) | Determines who can load the files under an `esm` folder from the `build.esm-manifest` in the folder and [`EsmAccessControlOptions`](./Serenity.Web/EsmAccessControlOptions.md). See [`EsmAccessControlOptions`](./Serenity.Web/EsmAccessControlOptions.md) for the rules. |
+| class [EsmFileAccess](./Serenity.Web/EsmFileAccess.md) | The access to a file that [`EsmAccessPolicy`](./Serenity.Web/EsmAccessPolicy.md) determines. |
+| enum [EsmFileAccessKind](./Serenity.Web/EsmFileAccessKind.md) | The kind of access to a file that [`EsmAccessPolicy`](./Serenity.Web/EsmAccessPolicy.md) determines. |
+| class [EsmManifest](./Serenity.Web/EsmManifest.md) | The contents of the `build.esm-manifest` file that tsbuild writes to an `esm` folder. |
+| class [EsmPathPattern](./Serenity.Web/EsmPathPattern.md) | A glob pattern for [`EsmAccessControlOptions`](./Serenity.Web/EsmAccessControlOptions.md), which matches a path relative to an `esm` folder, or the full request path if it starts with a slash. Supports `**` (any characters), `*` (any characters except a slash) and `?` (a single character except a slash). Matching is case-insensitive. |
 | static class [ExcelContentResult](./Serenity.Web/ExcelContentResult.md) | Excel content result helper methods. |
 | class [FeatureBarrierAttribute](./Serenity.Web/FeatureBarrierAttribute.md) | An attribute that can be placed on MVC controllers, controller actions, or Razor pages to require all or any of a set of features to be enabled. Note that if no IFeatureToggles service is registered, the feature barrier will always pass. |
 | class [FileWatcher](./Serenity.Web/FileWatcher.md) | Default file watcher implementation for the physical file system. |
@@ -122,7 +129,6 @@
 | class [HttpContextItemsAccessor](./Serenity.Web/HttpContextItemsAccessor.md) | Default implementation of IHttpContextItemsAccessor that reads the HttpContext items. |
 | class [HttpContextUserAccessor](./Serenity.Web/HttpContextUserAccessor.md) | Default implementation of IUserAccessor that reads the current user from the HTTP context. |
 | static class [HttpRequestExtensions](./Serenity.Web/HttpRequestExtensions.md) | Contains HTTP request related extensions. |
-| interface [ICacheSuffix](./Serenity.Web/ICacheSuffix.md) | Abstraction to get the cache suffix used while generating the key for a cached dynamic script. |
 | interface [IContentHashCache](./Serenity.Web/IContentHashCache.md) | An abstraction for a content hash cache, which contains hashes of web servable files. |
 | interface [ICssBundleBuilder](./Serenity.Web/ICssBundleBuilder.md) | Abstraction for building a CSS bundle from a list of source files. |
 | interface [ICssBundleManager](./Serenity.Web/ICssBundleManager.md) | Abstraction for a CSS bundling manager. |
@@ -132,6 +138,7 @@
 | interface [IFileWatcherFactory](./Serenity.Web/IFileWatcherFactory.md) | An abstract factory for creating file system watchers. |
 | interface [ILayoutCssFileProvider](./Serenity.Web/ILayoutCssFileProvider.md) | Abstraction for a provider of layout CSS files declared with [`LayoutCssFileAttribute`](./Serenity.Web/LayoutCssFileAttribute.md). |
 | interface [ILayoutScriptFileProvider](./Serenity.Web/ILayoutScriptFileProvider.md) | Abstraction for a provider of layout script files declared with [`LayoutScriptFileAttribute`](./Serenity.Web/LayoutScriptFileAttribute.md). |
+| interface [ILocalTextPermissionFilter](./Serenity.Web/ILocalTextPermissionFilter.md) | Filters the local texts sent to the client by the permissions of the current user. |
 | interface [IScriptBundleBuilder](./Serenity.Web/IScriptBundleBuilder.md) | Abstraction for building a script bundle from a list of source files. |
 | interface [IScriptBundleManager](./Serenity.Web/IScriptBundleManager.md) | Abstraction for a script bundling manager. |
 | interface [IScriptMinifier](./Serenity.Web/IScriptMinifier.md) | Abstraction for a script minifier. |
@@ -143,12 +150,17 @@
 | class [LayoutCssFileAttribute](./Serenity.Web/LayoutCssFileAttribute.md) | Declares a CSS file that should be included in the layout on every page, usually rendered with `@Html.LayoutCssFiles()`. This is intended for dynamically loaded libraries that need their navigation or layout styles to be available on all pages, without depending on a page specific entry point. The declared files are also exposed as a predefined dynamic bundle named [`ScriptName`](./Serenity.Web/LayoutCssBundleScript/ScriptName.md), which can be referenced from a bundle definition (e.g. `dynamic://CssBundle.LayoutCssFiles`). Note that the predefined bundle is generated once and cached, so it does not follow feature toggles dynamically; use `@Html.LayoutCssFiles()` for that. |
 | class [LayoutCssFileOptions](./Serenity.Web/LayoutCssFileOptions.md) | Options for layout CSS files declared with [`LayoutCssFileAttribute`](./Serenity.Web/LayoutCssFileAttribute.md). |
 | class [LayoutCssFileProvider](./Serenity.Web/LayoutCssFileProvider.md) | Default implementation of [`ILayoutCssFileProvider`](./Serenity.Web/ILayoutCssFileProvider.md), which discovers [`LayoutCssFileAttribute`](./Serenity.Web/LayoutCssFileAttribute.md)s from the type source, filters them by the registered IFeatureToggles and an optional filter, and returns them ordered with duplicates removed. |
+| static class [LayoutFileListHash](./Serenity.Web/LayoutFileListHash.md) | Computes a short hash of a list of layout files, used to tell the different file sets of the layout bundles apart, e.g. for users with different permissions. |
+| static class [LayoutFilePermissions](./Serenity.Web/LayoutFilePermissions.md) | Helpers for the permissions of [`LayoutScriptFileAttribute`](./Serenity.Web/LayoutScriptFileAttribute.md) and [`LayoutCssFileAttribute`](./Serenity.Web/LayoutCssFileAttribute.md). As elsewhere, a null or empty permission is invalid and denies access, it does not mean public. |
 | class [LayoutScriptBundleScript](./Serenity.Web/LayoutScriptBundleScript.md) | A predefined dynamic script bundle that concatenates the layout JS files declared with [`LayoutScriptFileAttribute`](./Serenity.Web/LayoutScriptFileAttribute.md). It is registered under [`ScriptName`](./Serenity.Web/LayoutScriptBundleScript/ScriptName.md) at startup, so it can be referenced from a bundle definition (e.g. `dynamic://Bundle.LayoutScriptFiles`) or rendered with `@Html.Script("dynamic://Bundle.LayoutScriptFiles")`. |
 | class [LayoutScriptFileAttribute](./Serenity.Web/LayoutScriptFileAttribute.md) | Declares a JS file that should be included in the layout on every page, usually rendered with `@Html.LayoutScriptFiles()`. This is intended for dynamically loaded libraries that need their scripts to be available on all pages, without depending on a page specific entry point. The declared files are also exposed as a predefined dynamic bundle named [`ScriptName`](./Serenity.Web/LayoutScriptBundleScript/ScriptName.md), which can be referenced from a bundle definition (e.g. `dynamic://Bundle.LayoutScriptFiles`). Note that the predefined bundle is generated once and cached, so it does not follow feature toggles dynamically; use `@Html.LayoutScriptFiles()` for that. |
 | class [LayoutScriptFileOptions](./Serenity.Web/LayoutScriptFileOptions.md) | Options for layout script files declared with [`LayoutScriptFileAttribute`](./Serenity.Web/LayoutScriptFileAttribute.md). |
 | class [LayoutScriptFileProvider](./Serenity.Web/LayoutScriptFileProvider.md) | Default implementation of [`ILayoutScriptFileProvider`](./Serenity.Web/ILayoutScriptFileProvider.md), which discovers [`LayoutScriptFileAttribute`](./Serenity.Web/LayoutScriptFileAttribute.md)s from the type source, filters them by the registered IFeatureToggles and an optional filter, and returns them ordered with duplicates removed. |
 | class [LazyLoadTypesAttribute](./Serenity.Web/LazyLoadTypesAttribute.md) | Declares the client side types implementing the `LazyLoadInclude` marker of corelib and the module that loads them, which is generated for a project that has such types. `Html.LazyTypes()` renders these for the default `Config.lazyTypeLoader`, which uses them to load a type when it is first requested from a type registry. |
 | class [LocalTextDataScript](./Serenity.Web/LocalTextDataScript.md) | Local text data script to access local texts from an external app like mobile. |
+| class [LocalTextPermissionFilter](./Serenity.Web/LocalTextPermissionFilter.md) | Default implementation of [`ILocalTextPermissionFilter`](./Serenity.Web/ILocalTextPermissionFilter.md), see [`Enabled`](./Serenity.Web/LocalTextPermissionOptions/Enabled.md) for the rules. |
+| class [LocalTextPermissionModel](./Serenity.Web/LocalTextPermissionModel.md) | Which permissions local text keys require, as determined once by [`LocalTextPermissionFilter`](./Serenity.Web/LocalTextPermissionFilter.md). Permissions are referred to by their index in [`Permissions`](./Serenity.Web/LocalTextPermissionModel/Permissions.md), so that the access of a user can be represented as a boolean per permission. |
+| class [LocalTextPermissionOptions](./Serenity.Web/LocalTextPermissionOptions.md) | Options for filtering the local texts sent to the client by the permissions of the current user. |
 | class [LocalTextScript](./Serenity.Web/LocalTextScript.md) | Local text dynamic script. |
 | abstract class [LookupScript](./Serenity.Web/LookupScript.md) | Dynamic script type for lookup scripts. |
 | class [LookupScriptRegistration](./Serenity.Web/LookupScriptRegistration.md) | Contains helper methods for lookup script registration. |
@@ -158,6 +170,8 @@
 | static class [PagerTexts](./Serenity.Web/PagerTexts.md) |  |
 | class [PrefixedFileProvider](./Serenity.Web/PrefixedFileProvider.md) | A file provider that exposes the contents of another file provider under a path prefix, e.g. files of a package's wwwroot under "/Serenity.Corelib". |
 | static class [PropertyGridTexts](./Serenity.Web/PropertyGridTexts.md) |  |
+| class [PropertyItemsScriptOptions](./Serenity.Web/PropertyItemsScriptOptions.md) | Options for form and columns scripts permissions. |
+| static class [QuickFilterBarTexts](./Serenity.Web/QuickFilterBarTexts.md) |  |
 | static class [QuickSearchTexts](./Serenity.Web/QuickSearchTexts.md) |  |
 | class [RecaptchaPropertyProcessor](./Serenity.Web/RecaptchaPropertyProcessor.md) | Property processor that passes the recaptcha site key to the client side. |
 | static class [RecaptchaValidation](./Serenity.Web/RecaptchaValidation.md) | Recaptcha validation extensions. This was written for a very old version of Google Recaptcha and might not work properly. |
@@ -183,6 +197,7 @@
 | public type | description |
 | --- | --- |
 | class [DynamicScriptMiddleware](./Serenity.Web.Middleware/DynamicScriptMiddleware.md) | Dynamic script middleware that handles `/DynJS.axd/` and `/DynamicData/` paths. |
+| class [EsmAccessMiddleware](./Serenity.Web.Middleware/EsmAccessMiddleware.md) | Middleware that serves the files under `esm` folders only to users who may load them, see [`EsmAccessControlOptions`](./Serenity.Web/EsmAccessControlOptions.md). It must be placed before the static files middleware. Denied files get a 404 response, so that it does not tell whether the file exists. |
 
 ## Serenity.Web.Providers namespace
 

@@ -14,7 +14,9 @@ public class PropertyItemsData
 | [PropertyItemsData](PropertyItemsData/PropertyItemsData.md)() | The default constructor. |
 | [AdditionalItems](PropertyItemsData/AdditionalItems.md) { get; set; } | List of additional items that are not directly included in the form / columns. These usually include join key fields. |
 | [Items](PropertyItemsData/Items.md) { get; set; } | List of items. |
+| [RecordViews](PropertyItemsData/RecordViews.md) { get; set; } | The record views of the columns class as a whole, e.g. a card view that is an alternate view of the rows of the grid, from the [`RecordViewTypeAttribute`](./RecordViewTypeAttribute.md)s on the class. The ones of a property are on its item. |
+| [Revision](PropertyItemsData/Revision.md) { get; set; } | Optional revision number for the property items (0 or null means no revision). |
 
 ## See Also
 
-* **Source:** *[PropertyItemsData.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/PropertyGrid/PropertyItemsData.cs)*
+* **Source:** *[PropertyItemsData.cs](https://github.com/serenity-is/Serenity/blob/fcc820fc59fe694cb25c00cd6fbcd0baa78dd9aa/src/core/ComponentModel/PropertyGrid/PropertyItemsData.cs)*

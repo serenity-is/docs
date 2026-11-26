@@ -2,7 +2,7 @@
 
 # Interface: Locale
 
-Defined in: [src/base/formatting.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L61)
+Defined in: [src/base/formatting.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L69)
 
 Combined locale settings, mirroring .NET `CultureInfo`.
 
@@ -196,6 +196,22 @@ Two-letter day names (e.g. `"Su"`, `"Mo"`). — 7 entries.
 
 ***
 
+### monthGenitiveNames?
+
+> `optional` **monthGenitiveNames**: `string`[]
+
+Defined in: [src/base/formatting.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L60)
+
+Full month names in the genitive case, used by [formatDate](../functions/formatDate.md) instead of [monthNames](DateFormat.md#monthnames) when the
+format also has a day number (`d` or `dd`), as .NET does, e.g. "17 listopada" instead of "17 listopad" in
+Polish. Not set when they are the same as the month names, which they are in most languages.
+
+#### Inherited from
+
+[`DateFormat`](DateFormat.md).[`monthGenitiveNames`](DateFormat.md#monthgenitivenames)
+
+***
+
 ### monthNames?
 
 > `optional` **monthNames**: `string`[]
@@ -310,6 +326,20 @@ Abbreviated day names (e.g. `"Sun"`, `"Mon"`). — 7 entries.
 
 ***
 
+### shortMonthGenitiveNames?
+
+> `optional` **shortMonthGenitiveNames**: `string`[]
+
+Defined in: [src/base/formatting.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L62)
+
+Abbreviated month names in the genitive case, see [monthGenitiveNames](DateFormat.md#monthgenitivenames). Not set when they are the same as [shortMonthNames](DateFormat.md#shortmonthnames).
+
+#### Inherited from
+
+[`DateFormat`](DateFormat.md).[`shortMonthGenitiveNames`](DateFormat.md#shortmonthgenitivenames)
+
+***
+
 ### shortMonthNames?
 
 > `optional` **shortMonthNames**: `string`[]
@@ -328,7 +358,7 @@ Abbreviated month names (e.g. `"Jan"`, `"Feb"`). — 12 entries plus a trailing 
 
 > `optional` **stringCompare**: (`a`, `b`) => `number`
 
-Defined in: [src/base/formatting.ts:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L68)
+Defined in: [src/base/formatting.ts:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L76)
 
 Locale-aware string comparator, analogous to `String.Compare`.
 
@@ -376,7 +406,7 @@ Character separating time parts.
 
 > `optional` **toUpper**: (`a`) => `string`
 
-Defined in: [src/base/formatting.ts:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L74)
+Defined in: [src/base/formatting.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L82)
 
 Locale-aware upper-casing function.
 

@@ -217,6 +217,26 @@ withLifecycleRoot(root, () => {
 
 `withLifecycleRoot` restores the previous root after the callback returns, even if it throws. Keep the callback synchronous: an `async` callback returns a promise immediately, so the previous root is restored before code after an `await` runs. Use `observeSignal`'s `lifecycleNode` option when a subscription should be tied directly to a specific node instead.
 
+## Plain Events with `PubSub`
+
+Not every change is a piece of state that the DOM reads: some are events that any number of widgets may want to hear, e.g.
+the selection of a grid. [PubSub](../../api/js/corelib/classes/PubSub.md) is a small publisher-subscriber helper for that,
+exported from the public API of corelib so a package can reuse it instead of reimplementing event notification:
+
+```ts
+import { PubSub } from "@serenity-is/corelib";
+
+const changed = new PubSub<{ count: number }>();
+const onChange = (e: { count: number }) => console.log(e.count);
+
+changed.subscribe(onChange);
+changed.notify({ count: 3 });
+changed.unsubscribe(onChange);
+```
+
+`GridRowSelectionMixin.onSelectionChanged` is a `PubSub`, for example, so a bar that acts on the checked rows subscribes to it
+and unsubscribes when it is destroyed.
+
 ## Reactive or Imperative?
 
 Signals are the recommended way to manage state that drives the DOM. They give you fine-grained updates without a virtual DOM, and they compose well with Serenity widgets.

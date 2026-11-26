@@ -25,6 +25,9 @@
 | public type | description |
 | --- | --- |
 | abstract class [AccountPasswordActionsPageBase&lt;TUserRow&gt;](./Serenity.Extensions/AccountPasswordActionsPageBase-1.md) | Base class for account password action pages, such as change password, set password, forgot password, and reset password. |
+| class [AccountRateLimitOptions](./Serenity.Extensions/AccountRateLimitOptions.md) | Options for the rate limiter registered by [`AddAccountRateLimiter`](./Serenity.Extensions.DependencyInjection/AccountRateLimiterServiceCollectionExtensions/AddAccountRateLimiter.md), which limits POST requests to account actions like login and forgot password per client IP address. |
+| class [AccountRateLimitPathOptions](./Serenity.Extensions/AccountRateLimitPathOptions.md) | Per path overrides for [`Paths`](./Serenity.Extensions/AccountRateLimitOptions/Paths.md). Null values fall back to [`PermitLimit`](./Serenity.Extensions/AccountRateLimitOptions/PermitLimit.md) and [`WindowSeconds`](./Serenity.Extensions/AccountRateLimitOptions/WindowSeconds.md). |
+| static class [AccountRateLimitTexts](./Serenity.Extensions/AccountRateLimitTexts.md) | Local text keys for account rate limiting. |
 | abstract class [BasePermissionKeyLister](./Serenity.Extensions/BasePermissionKeyLister.md) | Base class for permission key listers that enumerate permission keys from a type source, including nested, assembly, and type-level permissions. |
 | abstract class [BasePermissionService&lt;TUserPermissionRow,TUserRoleRow&gt;](./Serenity.Extensions/BasePermissionService-2.md) | Base permission service that provides common functionality for permission services. |
 | abstract class [BasePermissionService](./Serenity.Extensions/BasePermissionService.md) | Base permission service that provides common functionality for permission services. |
@@ -109,6 +112,7 @@
 
 | public type | description |
 | --- | --- |
+| static class [AccountRateLimiterServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/AccountRateLimiterServiceCollectionExtensions.md) | Contains extensions to register the account rate limiter |
 | static class [ClamAVUploadServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/ClamAVUploadServiceCollectionExtensions.md) | DI extension methods related to ClamAVUploadScanner |
 | static class [ElevationServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/ElevationServiceCollectionExtensions.md) | Contains extensions to register elevation services in Extensions |
 | static class [EmailServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/EmailServiceCollectionExtensions.md) | Contains extensions to register email services in Extensions |
@@ -134,6 +138,7 @@
 | public type | description |
 | --- | --- |
 | static class [ESM](./Serenity.Extensions.MVC/ESM.md) | Provides paths to ECMAScript module entry points. |
+| static class [TextKeys](./Serenity.Extensions.MVC/TextKeys.md) | The local text keys of the project, a constant for each of their segments. |
 | static class [Views](./Serenity.Extensions.MVC/Views.md) | Provides paths to view files. |
 
 ## Serenity.Extensions.Pages namespace
@@ -147,6 +152,12 @@
 | public type | description |
 | --- | --- |
 | class [UserPreferenceRepository](./Serenity.Extensions.Repositories/UserPreferenceRepository.md) | Repository for managing user preferences. |
+
+## Serenity.Localization namespace
+
+| public type | description |
+| --- | --- |
+| abstract class [BaseJsonTextsGenerator](./Serenity.Localization/BaseJsonTextsGenerator.md) | Regenerates the JSON texts of the projects of an application: the base template of the texts of each project, `*.texts.__.json`, from the local texts in its assembly, and the other languages from it, keeping the translations that are there. An application derives from this class and says which feature projects it has, see [`GetFeatureTargets`](./Serenity.Localization/BaseJsonTextsGenerator/GetFeatureTargets.md), and runs it from the command line, e.g. with `json-texts`, see [`RunIf`](./Serenity.Localization/BaseJsonTextsGenerator/RunIf.md), or from a module initializer, so that a new project can have the texts of its own. |
 
 ## Serenity.Reporting namespace
 
@@ -168,6 +179,7 @@
 | public type | description |
 | --- | --- |
 | static class [ModulePageExtensions](./Serenity.Web/ModulePageExtensions.md) | Extension methods for creating module and grid pages from controllers. |
+| class [ModulePageLayoutAttribute](./Serenity.Web/ModulePageLayoutAttribute.md) | Sets the layout of the module pages of a controller, e.g. the ones created with `GridPage` or `PanelPage`, when the page does not set a layout of its own. It lets a controller, and the ones that derive from it, tell the layout of its pages in one place, which a page that is not based on a view file, e.g. a panel page created from a module script only, has no other way to do. |
 | class [ModulePageModel](./Serenity.Web/ModulePageModel.md) | The model for a module page. |
 | class [ModulePageResult](./Serenity.Web/ModulePageResult.md) | The result of a module page action, which renders a module page view. |
 | class [RequiresElevationAttribute](./Serenity.Web/RequiresElevationAttribute.md) | Used for critical methods that needs additional authentication. Like account link/unlinking. |

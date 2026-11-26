@@ -2,7 +2,7 @@
 
 # Interface: SummaryOptions
 
-Defined in: [src/slick/slicktypes.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L83)
+Defined in: [src/slick/slicktypes.ts:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L110)
 
 Aggregator configuration for view-level summaries.
 
@@ -12,6 +12,6 @@ Aggregator configuration for view-level summaries.
 
 > **aggregators**: [`IAggregator`](IAggregator.md)[]
 
-Defined in: [src/slick/slicktypes.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L85)
+Defined in: [src/slick/slicktypes.ts:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L112)
 
 Aggregators used for grand totals.

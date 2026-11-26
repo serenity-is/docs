@@ -2,7 +2,7 @@
 
 # Interface: Select2AjaxOptions
 
-Defined in: [src/ui/editors/select2.tsx:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L72)
+Defined in: [src/ui/editors/select2.tsx:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L92)
 
 Options for ajax-based Select2 queries.
 
@@ -16,7 +16,7 @@ Options for ajax-based Select2 queries.
 
 > `optional` **data**: (`term`, `page`, `context`) => `any`
 
-Defined in: [src/ui/editors/select2.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L80)
+Defined in: [src/ui/editors/select2.tsx:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L100)
 
 Callback that builds the request data.
 
@@ -44,7 +44,7 @@ Callback that builds the request data.
 
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [src/ui/editors/select2.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L74)
+Defined in: [src/ui/editors/select2.tsx:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L94)
 
 Request headers.
 
@@ -58,7 +58,7 @@ Request headers.
 
 > `optional` **params**: `any`
 
-Defined in: [src/ui/editors/select2.tsx:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L84)
+Defined in: [src/ui/editors/select2.tsx:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L104)
 
 Additional request parameters.
 
@@ -68,7 +68,7 @@ Additional request parameters.
 
 > `optional` **quietMillis**: `number`
 
-Defined in: [src/ui/editors/select2.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L78)
+Defined in: [src/ui/editors/select2.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L98)
 
 Delay in milliseconds before the ajax request.
 
@@ -78,7 +78,7 @@ Delay in milliseconds before the ajax request.
 
 > `optional` **results**: (`response`, `page`, `query`) => [`Select2Result`](Select2Result.md)
 
-Defined in: [src/ui/editors/select2.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L82)
+Defined in: [src/ui/editors/select2.tsx:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L102)
 
 Callback that processes the response.
 
@@ -106,7 +106,7 @@ Callback that processes the response.
 
 > `optional` **url**: `string` \| (`term`, `page`, `context`) => `string`
 
-Defined in: [src/ui/editors/select2.tsx:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L76)
+Defined in: [src/ui/editors/select2.tsx:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L96)
 
 The URL or a function returning it.
 
@@ -116,7 +116,7 @@ The URL or a function returning it.
 
 > `optional` **onError**(`response`, `info?`): `boolean` \| `void`
 
-Defined in: [src/ui/editors/select2.tsx:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L88)
+Defined in: [src/ui/editors/select2.tsx:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L108)
 
 Callback invoked when the ajax request fails.
 
@@ -144,7 +144,7 @@ Additional error info.
 
 > `optional` **onSuccess**(`response`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L91)
+Defined in: [src/ui/editors/select2.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L111)
 
 Callback invoked when the ajax request succeeds.
 

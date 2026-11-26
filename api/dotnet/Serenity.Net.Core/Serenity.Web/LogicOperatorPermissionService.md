@@ -25,7 +25,7 @@ public class LogicOperatorPermissionService : IPermissionService, ITransientGran
 
 ## Remarks
 
-Register this decorator at application startup to enable expressions such as `PermissionA & !PermissionB`.
+Permission services deriving from BasePermissionService support these expressions already. Register this decorator at application startup for a permission service that doesn't, to enable expressions such as `PermissionA & !PermissionB`.
 
 ```csharp
 registrar.RegisterInstance<IPermissionService>(new LogicOperatorPermissionService(new MyPermissionService()))
@@ -37,4 +37,4 @@ Creates a new instance of the [`LogicOperatorPermissionService`](./LogicOperator
 
 * interface [IPermissionService](../Serenity.Abstractions/IPermissionService.md)
 * interface [ITransientGrantor](../Serenity.Abstractions/ITransientGrantor.md)
-* **Source:** *[LogicOperatorPermissionService.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/core/Authorization/LogicOperatorPermissionService.cs)*
+* **Source:** *[LogicOperatorPermissionService.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/core/Authorization/LogicOperatorPermissionService.cs)*

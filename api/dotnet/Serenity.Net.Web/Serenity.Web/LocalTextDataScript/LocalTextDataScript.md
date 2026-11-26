@@ -4,7 +4,8 @@ Local text data script to access local texts from an external app like mobile.
 
 ```csharp
 public LocalTextDataScript(ILocalTextRegistry localTextRegistry, 
-    IOptions<LocalTextPackages> localTextPackages, IHttpContextAccessor httpContextAccessor)
+    IOptions<LocalTextPackages> localTextPackages, IHttpContextAccessor httpContextAccessor, 
+    ILocalTextPermissionFilter? permissionFilter = null)
 ```
 
 | parameter | description |
@@ -12,6 +13,7 @@ public LocalTextDataScript(ILocalTextRegistry localTextRegistry,
 | localTextRegistry | The local text registry. |
 | localTextPackages | The package list. |
 | httpContextAccessor | The HTTP context accessor. |
+| permissionFilter | Optional filter for texts by the permissions of the current user. |
 
 ## Exceptions
 
@@ -27,4 +29,5 @@ Initializes a new instance of the [`LocalTextDataScript`](../LocalTextDataScript
 
 * interface [ILocalTextRegistry](../../../Serenity.Net.Core/Serenity.Abstractions/ILocalTextRegistry.md)
 * class [LocalTextPackages](../../../Serenity.Net.Core/Serenity.Web/LocalTextPackages.md)
+* interface [ILocalTextPermissionFilter](../ILocalTextPermissionFilter.md)
 * class [LocalTextDataScript](../LocalTextDataScript.md)

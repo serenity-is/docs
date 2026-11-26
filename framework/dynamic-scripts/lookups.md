@@ -179,6 +179,11 @@ If the target type does not have a `Module` attribute, the module name will be d
 
 The items in the lookup script will only contain the `Id` and `Name` properties for the entity, e.g. the ones marked with `IdProperty` and `NameProperty` attributes.
 
+A lookup editor localizes the text of an item only when it is told where its local text key is, as the texts of a lookup are
+data and may look like keys. `LookupScript` and the lookup editor attributes carry `TextKeyField` and `CssClassField` for
+that, next to `IconField`: they name the fields of an item that hold its key and its CSS class, and an item type or a row
+infers them from fields named `TextKey` / `LocalTextKey` and `CssClass` / `CssClasses` / `CssClassName`.
+
 If you wanted to include some additional properties, you would need to add a `LookupInclude` attribute on top of them:
 
 ```cs
@@ -267,6 +272,7 @@ public sealed class LanguageRow
 
     [DisplayText("Language Name"), NameProperty]
     public String LanguageName
+}
 ```
 
 This is one of the reasons we had to define this as custom lookup script, e.g. to set the `IdField` to something other than the "`IdProperty`" of the entity.

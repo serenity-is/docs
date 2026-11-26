@@ -1,6 +1,6 @@
 # UserPreferenceRepository.Retrieve method
 
-Retrieves a user preference.
+Retrieves a user preference, which is empty for a user without an identifier.
 
 ```csharp
 public UserPreferenceRetrieveResponse Retrieve(IDbConnection connection, 

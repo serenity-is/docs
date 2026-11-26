@@ -11,6 +11,7 @@ public class TranslationItem
 
 | name | description |
 | --- | --- |
+| [BuiltInText](TranslationItem/BuiltInText.md) { get; set; } | The translation the application has in the target language under the user translation, which the target text goes back to when the user translation is removed. It is only set for an item with a user translation: an empty string when the application has no translation of it, and null when it is not known. |
 | [CustomText](TranslationItem/CustomText.md) { get; set; } | The user-provided custom translation in the target language. |
 | [HasTranslation](TranslationItem/HasTranslation.md) { get; set; } | Gets or sets a value indicating whether the item has a translation. |
 | [Key](TranslationItem/Key.md) { get; set; } | The local text key. |
@@ -20,4 +21,4 @@ public class TranslationItem
 
 ## See Also
 
-* **Source:** *[TranslationItem.cs](https://github.com/serenity-is/Serenity/blob/863efadd219f60621f4ec24faf3728a6a7a4290c/common-features/src/extensions/Modules/Translation/TranslationItem.cs)*
+* **Source:** *[TranslationItem.cs](https://github.com/serenity-is/Serenity/blob/864757a86731647d0663bdd1903006d778b3f118/common-features/src/extensions/Modules/Translation/TranslationItem.cs)*

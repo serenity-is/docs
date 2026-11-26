@@ -25,6 +25,7 @@ public void ConfigureServices(IServiceCollection services)
     services.AddScriptBundling();
     services.AddUploadStorage();
     services.AddReporting();
+    services.AddAccountRateLimiter(); // limits the POST requests to the account actions per IP
 }
 ```
 
@@ -38,9 +39,13 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
     app.InitializeLocalTexts();
 
     app.UseRequestLocalization();
-    // ... exception handling, security headers, HTTPS, static files
+    // ... exception handling, security headers, HTTPS
+
+    app.UseEsmAccessControl(); // before the static files, must run before UseStaticFiles
+    app.UseStaticFiles();
 
     app.UseRouting();
+    app.UseRateLimiter(); // activates AddAccountRateLimiter
     app.UseAuthentication();
     app.UseAuthorization();
 
@@ -282,7 +287,7 @@ You rarely interact with these directly — they are used internally by the bund
 
 ## ArgumentExceptions
 
-[ArgumentExceptions](../api/dotnet/Serenity.Net.Web/Serenity/ArgumentExceptions.md) is a small helper for creating `ArgumentOutOfRangeException` (and similar) instances while avoiding analyzer warnings about mismatched argument names. It uses `[CallerArgumentExpression]` to capture the parameter name automatically:
+[ArgumentExceptions](../api/dotnet/Serenity.Net.Services/Serenity/ArgumentExceptions.md) is a small helper for creating `ArgumentOutOfRangeException` (and similar) instances while avoiding analyzer warnings about mismatched argument names. It uses `[CallerArgumentExpression]` to capture the parameter name automatically:
 
 ```cs
 ArgumentExceptions.OutOfRange(someArgument);

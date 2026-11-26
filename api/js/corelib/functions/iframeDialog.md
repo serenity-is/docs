@@ -4,7 +4,7 @@
 
 > **iframeDialog**(`options`): `Partial`\<[`Dialog`](../classes/Dialog.md)\>
 
-Defined in: [src/base/dialogs.tsx:1245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1245)
+Defined in: [src/base/dialogs.tsx:1293](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1293)
 
 Displays a dialog whose content is an `iframe` rendering arbitrary HTML.
 

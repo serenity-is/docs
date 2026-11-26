@@ -4,7 +4,7 @@
 
 > **parseDecimal**(`s`): `number`
 
-Defined in: [src/base/formatting.ts:592](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L592)
+Defined in: [src/base/formatting.ts:600](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L600)
 
 Parses a string as a decimal number using [Culture](../variables/Culture.md) group and decimal separators.
 

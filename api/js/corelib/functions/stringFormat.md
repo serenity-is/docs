@@ -4,7 +4,7 @@
 
 > **stringFormat**(`format`, ...`prm`): `string`
 
-Defined in: [src/base/formatting.ts:251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L251)
+Defined in: [src/base/formatting.ts:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L259)
 
 Formats a string by replacing `{index[:format]}` placeholders with the supplied arguments, using [Culture](../variables/Culture.md) for locale-aware value formatting.
 

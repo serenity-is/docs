@@ -28,4 +28,4 @@ public static class DynamicScriptServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[DynamicScriptServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/9a2446d846f519fbbaf51efc2ecb18e288be61be/src/web/DynamicScript/DynamicScript/DynamicScriptServiceCollectionExtensions.cs)*
+* **Source:** *[DynamicScriptServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/58a4ac92bb07648887fd898e518e8e0e5c846ac3/src/web/DynamicScript/DynamicScript/DynamicScriptServiceCollectionExtensions.cs)*

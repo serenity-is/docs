@@ -56,6 +56,27 @@ Whether the enum has string members (a StringEnum), which is determined when it 
 
 ***
 
+### enumTextKeys?
+
+> `optional` **enumTextKeys**: `Record`\<`string` \| `number`, `string`\>
+
+Defined in: [src/base/system-internal.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts#L48)
+
+Local text keys of the enum members that do not use the one their enum implies, e.g.
+`{ '2': 'My.Read.Key' }`, of which an empty string means the member has no key, and its text is shown as it is.
+
+***
+
+### enumTexts?
+
+> `optional` **enumTexts**: `Record`\<`string` \| `number`, `string`\>
+
+Defined in: [src/base/system-internal.ts:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts#L50)
+
+Texts of the enum members that are shown as they are, i.e. the ones that have no local text key
+
+***
+
 ### interfaces?
 
 > `optional` **interfaces**: `any`[]
@@ -70,7 +91,7 @@ Implemented interfaces
 
 > `optional` **registered**: `boolean`
 
-Defined in: [src/base/system-internal.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts#L45)
+Defined in: [src/base/system-internal.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts#L52)
 
 Registered flag
 

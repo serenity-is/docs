@@ -69,7 +69,7 @@ Both option classes share the same shape:
 Each entry in a `Bundles` list can be:
 
 - An **app-relative file path**, e.g. `~/esm/bundles/script.bundle.js`. The file is read from the web root, optionally minified, and included.
-- A **dynamic script reference**, e.g. `dynamic://ColumnAndFormBundle`. The named dynamic script's output is included in the bundle (and its permission is checked).
+- A **dynamic script reference**, e.g. `dynamic://ColumnAndFormBundle`. The named dynamic script's output is included in the bundle, and the parts of it the current user cannot access are left out (see [ConcatenatedScript](dynamic-scripts/readme.md#concatenatedscript)), so a bundle gives each user the parts they can use, and its cache suffix follows the set of parts it contains.
 - A **bundle include**, e.g. `dynamic://Bundle.OtherBundle` (for scripts) or `dynamic://CssBundle.OtherBundle` (for CSS) — includes another bundle's contents inline.
 
 Two special placeholders are supported in entries:
@@ -163,8 +163,11 @@ Both attributes take an app-relative (`~/`) path and support:
 
 - `Order` — lower values are included first.
 - `RequireFeatures` / `RequireAnyFeature` — include the file only when all (or any) of the listed feature toggles are enabled.
+- `Permission` — the permission required to load the file (default `"?"` for scripts and `"*"` for CSS, i.e. any logged-in
+  user / public). A file the current user may not load is left out of the layout, and the [ESM access control](static-assets.md#esm-access-control)
+  uses the permission of a layout module for the modules it imports.
 
-The files are discovered through [ILayoutCssFileProvider](../api/dotnet/Serenity.Net.Web/Serenity.Web/ILayoutCssFileProvider.md) / [ILayoutScriptFileProvider](../api/dotnet/Serenity.Net.Web/Serenity.Web/ILayoutScriptFileProvider.md) (filtering by feature, ordering and deduplication), and rendered with [Html.LayoutCssFiles()](../api/dotnet/Serenity.Net.Web/Serenity.Web/HtmlLayoutFilesExtensions/LayoutCssFiles.md) / [Html.LayoutScriptFiles()](../api/dotnet/Serenity.Net.Web/Serenity.Web/HtmlLayoutFilesExtensions/LayoutScriptFiles.md):
+The files are discovered through [ILayoutCssFileProvider](../api/dotnet/Serenity.Net.Web/Serenity.Web/ILayoutCssFileProvider.md) / [ILayoutScriptFileProvider](../api/dotnet/Serenity.Net.Web/Serenity.Web/ILayoutScriptFileProvider.md) (filtering by feature, permission, ordering and deduplication), and rendered with [Html.LayoutCssFiles()](../api/dotnet/Serenity.Net.Web/Serenity.Web/HtmlLayoutFilesExtensions/LayoutCssFiles.md) / [Html.LayoutScriptFiles()](../api/dotnet/Serenity.Net.Web/Serenity.Web/HtmlLayoutFilesExtensions/LayoutScriptFiles.md):
 
 ```cshtml
 @Html.StyleBundle("Base" + rtl)
@@ -174,7 +177,14 @@ The files are discovered through [ILayoutCssFileProvider](../api/dotnet/Serenity
 @Html.LayoutScriptFiles()
 ```
 
-When bundling is disabled, the helpers emit content-hashed individual tags; when it is enabled, they emit a single dynamic bundle per feature set. The whole set is also exposed as the predefined `dynamic://CssBundle.LayoutCssFiles` and `dynamic://Bundle.LayoutScriptFiles` bundles. Note that those predefined bundles are generated once and cached, so they do not follow feature toggles dynamically — use the HTML helpers where that matters.
+When bundling is disabled, the helpers emit content-hashed individual tags; when it is enabled, they emit a single dynamic bundle per permission and feature set. The layout bundles implement `ICacheSuffix`, so each set of files (e.g. per user
+permissions) is cached and hashed separately instead of the first user's set being served to everyone, while the bundle
+responds public because its contents are already filtered. The providers expose `GetAllFiles` for the watchers, which have
+to know every file regardless of the current user, and `GetPermission` for the ESM access control.
+
+The whole set is also exposed as the predefined `dynamic://CssBundle.LayoutCssFiles` and `dynamic://Bundle.LayoutScriptFiles`
+bundles. Note that those predefined bundles are generated once and cached, so they do not follow feature toggles or user
+permissions dynamically — use the HTML helpers where that matters.
 
 Bundling and minification reuse the same `ICssBundleBuilder` / `IScriptBundleBuilder` implementations as regular bundles, and a new `IWebRootFileWatcher` provides the shared file watching used by the content hash cache and the layout bundles.
 

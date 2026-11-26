@@ -12,7 +12,8 @@ public interface IReportRenderer
 | name | description |
 | --- | --- |
 | [Render](IReportRenderer/Render.md)(…) | Renders a report. |
+| [RenderAsync](IReportRenderer/RenderAsync.md)(…) | Renders a report asynchronously, e.g. to PDF, which takes a while. The default implementation calls [`Render`](./IReportRenderer/Render.md). |
 
 ## See Also
 
-* **Source:** *[IReportRenderer.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/services/Reporting/Rendering/IReportRenderer.cs)*
+* **Source:** *[IReportRenderer.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/src/services/Reporting/Rendering/IReportRenderer.cs)*

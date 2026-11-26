@@ -20,4 +20,4 @@ public static class ESM
 
 ## See Also
 
-* **Source:** *[ESM.cs](https://github.com/serenity-is/Serenity/blob/7345052967eb6b6cec2b0a8512d5916028ee30e9/common-features/src/extensions/Imports/MVC/ESM.cs)*
+* **Source:** *[ESM.cs](https://github.com/serenity-is/Serenity/blob/5508d069841f429e8b8bb18c1bfeaf5d8c7abc7d/common-features/src/extensions/Imports/MVC/ESM.cs)*

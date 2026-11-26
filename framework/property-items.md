@@ -8,6 +8,11 @@ A [`PropertyItem`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/Prope
 
 A set of property items is wrapped in a [`PropertyItemsData`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/PropertyItemsData.md) object (`Items` + `AdditionalItems`), which is what the `ColumnsScript`/`FormScript` dynamic scripts emit (see [Dynamic Scripts](dynamic-scripts/readme.md)).
 
+The data can also carry a `Revision` (the one of the columns script, see
+[Persisting Settings](../grids/persisting_settings.md#columns-revision)) and the record views of the columns class and its
+properties (`RecordViews`), so a grid knows the views it can show and how to switch between them. Both travel in the normal
+and the compact property item scripts.
+
 ## The `IPropertyItemProvider`
 
 [`IPropertyItemProvider`](../api/dotnet/Serenity.Net.Services/Serenity.PropertyGrid/IPropertyItemProvider.md) is the abstraction that produces the `PropertyItem[]` for a given type:

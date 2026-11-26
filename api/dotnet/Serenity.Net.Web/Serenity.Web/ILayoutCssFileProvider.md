@@ -11,8 +11,10 @@ public interface ILayoutCssFileProvider
 
 | name | description |
 | --- | --- |
-| [GetFiles](ILayoutCssFileProvider/GetFiles.md)() | Gets the list of app relative (`~/`) CSS file urls to include in the layout, in the order they should be included, with duplicates removed. |
+| [GetAllFiles](ILayoutCssFileProvider/GetAllFiles.md)() | Gets the list of files like [`GetFiles`](./ILayoutCssFileProvider/GetFiles.md), but regardless of the permissions of the current user, e.g. for file watchers. |
+| [GetFiles](ILayoutCssFileProvider/GetFiles.md)() | Gets the list of app relative (`~/`) CSS file urls to include in the layout, in the order they should be included, with duplicates removed. Files with a permission the current user lacks are left out. |
+| [GetPermission](ILayoutCssFileProvider/GetPermission.md)(…) | Gets the permission required to include the file, see [`Permission`](./LayoutCssFileAttribute/Permission.md), or "*" (public) for a provider that does not support permissions. |
 
 ## See Also
 
-* **Source:** *[LayoutCssFileProvider.cs](https://github.com/serenity-is/Serenity/blob/b25593854f2e2d2560030f357d1bb7a1cbd85e65/src/web/Mvc/Bundling/LayoutCssFiles/LayoutCssFileProvider.cs)*
+* **Source:** *[LayoutCssFileProvider.cs](https://github.com/serenity-is/Serenity/blob/7ad755dabcded95ce7a7bf92731e81be0b506a07/src/web/Mvc/Bundling/LayoutCssFiles/LayoutCssFileProvider.cs)*

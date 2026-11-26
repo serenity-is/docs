@@ -15,6 +15,7 @@ public class ReportRetrieveResponse : ServiceResponse
 | [InitialSettings](ReportRetrieveResponse/InitialSettings.md) { get; set; } | The initial settings for report parameters. |
 | [IsDataOnlyReport](ReportRetrieveResponse/IsDataOnlyReport.md) { get; set; } | True if the report is an [`IDataOnlyReport`](./IDataOnlyReport.md) |
 | [IsExternalReport](ReportRetrieveResponse/IsExternalReport.md) { get; set; } | True if the report is an [`IExternalReport`](./IExternalReport.md) |
+| [IsStructuredReport](ReportRetrieveResponse/IsStructuredReport.md) { get; set; } | True if the report is an [`IStructuredReport`](./IStructuredReport.md) |
 | [Properties](ReportRetrieveResponse/Properties.md) { get; set; } | List of parameters as property items to show in report execution form. |
 | [ReportKey](ReportRetrieveResponse/ReportKey.md) { get; set; } | The report key. |
 | [Title](ReportRetrieveResponse/Title.md) { get; set; } | The title of the report. |
@@ -22,4 +23,4 @@ public class ReportRetrieveResponse : ServiceResponse
 ## See Also
 
 * class [ServiceResponse](../Serenity.Services/ServiceResponse.md)
-* **Source:** *[ReportRetrieveResponse.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Reporting/Retrieve/ReportRetrieveResponse.cs)*
+* **Source:** *[ReportRetrieveResponse.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/src/services/Reporting/Retrieve/ReportRetrieveResponse.cs)*

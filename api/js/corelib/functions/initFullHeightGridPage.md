@@ -4,7 +4,7 @@
 
 > **initFullHeightGridPage**(`gridDiv`, `opt?`): `void`
 
-Defined in: [src/compat/layout.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L107)
+Defined in: [src/compat/layout.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L111)
 
 Configures a full-height page layout for a grid or panel container.
 Compat shim for the legacy `initFullHeightGridPage`. Adds `full-height-page` / `responsive-height` classes, wires resize or `layout` events, and optionally resolves the hash router.

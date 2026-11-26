@@ -100,6 +100,18 @@ Two-letter day names (e.g. `"Su"`, `"Mo"`). — 7 entries.
 
 ***
 
+### monthGenitiveNames?
+
+> `optional` **monthGenitiveNames**: `string`[]
+
+Defined in: [src/base/formatting.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L60)
+
+Full month names in the genitive case, used by [formatDate](../functions/formatDate.md) instead of [monthNames](#monthnames) when the
+format also has a day number (`d` or `dd`), as .NET does, e.g. "17 listopada" instead of "17 listopad" in
+Polish. Not set when they are the same as the month names, which they are in most languages.
+
+***
+
 ### monthNames?
 
 > `optional` **monthNames**: `string`[]
@@ -131,6 +143,16 @@ Designator for PM hours (used with `t`/`tt` tokens).
 Defined in: [src/base/formatting.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L48)
 
 Abbreviated day names (e.g. `"Sun"`, `"Mon"`). — 7 entries.
+
+***
+
+### shortMonthGenitiveNames?
+
+> `optional` **shortMonthGenitiveNames**: `string`[]
+
+Defined in: [src/base/formatting.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L62)
+
+Abbreviated month names in the genitive case, see [monthGenitiveNames](#monthgenitivenames). Not set when they are the same as [shortMonthNames](#shortmonthnames).
 
 ***
 

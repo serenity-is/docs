@@ -4,4 +4,4 @@
 
 > `const` **EntityGridTexts**: *typeof* `EntityGrid` = `textsProxy.Controls.EntityGrid`
 
-Defined in: [src/base/texts/webtexts.ts:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L287)
+Defined in: [src/base/texts/webtexts.ts:308](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L308)

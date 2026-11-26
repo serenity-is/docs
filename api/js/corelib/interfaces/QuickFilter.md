@@ -36,7 +36,7 @@ Extra CSS class applied to the filter item container.
 
 > `optional` **displayText**: (`w`, `label`) => `string`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L59)
+Defined in: [src/ui/datagrid/quickfilter.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L64)
 
 Returns human-readable text for the active filter display.
 
@@ -130,7 +130,7 @@ Callback invoked after the widget instance is created for additional setup.
 
 > `optional` **loadState**: (`w`, `state`) => `void`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L55)
+Defined in: [src/ui/datagrid/quickfilter.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L60)
 
 Restores persisted filter state into the widget.
 
@@ -181,11 +181,22 @@ Optional id for the widget's DOM node.
 
 ***
 
+### pinned?
+
+> `optional` **pinned**: `boolean`
+
+Defined in: [src/ui/datagrid/quickfilter.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L58)
+
+When true, the filter stays visible while the bar is collapsed behind its "Filters" button, which it is when it
+is narrow, e.g. on a phone, see [QuickFilterBarOptions.collapsible](QuickFilterBarOptions.md#collapsible).
+
+***
+
 ### saveState()?
 
 > `optional` **saveState**: (`w`) => `any`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L57)
+Defined in: [src/ui/datagrid/quickfilter.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L62)
 
 Persists widget state for grid settings.
 

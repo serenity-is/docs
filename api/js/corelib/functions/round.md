@@ -4,7 +4,7 @@
 
 > **round**(`num`, `d?`): `number`
 
-Defined in: [src/base/formatting.ts:289](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L289)
+Defined in: [src/base/formatting.ts:297](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L297)
 
 Rounds a number to the specified number of fractional digits using "away from zero" rounding.
 

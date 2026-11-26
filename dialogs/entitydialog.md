@@ -126,6 +126,26 @@ The dialog has several modes:
 
 These are checked with `isEditMode()`, `isViewMode()`, `isDeleted()`, etc.
 
+## Dialog Size and Scrolling
+
+The `DialogOptions` of a Bootstrap modal decide its size and how it scrolls ([DialogOptions](../api/js/corelib/interfaces/DialogOptions.md)):
+
+- `height` — `"auto"` (the default, sizes the modal to its content), `"md"`, `"lg"` or `"full"`. A modal with a fixed
+  height keeps its size and position while its content changes, and its body scrolls. `"md"` and `"lg"` take the new
+  `--s-modal-height-md` (40rem) and `--s-modal-height-lg` (48rem) tokens, `"full"` the height of the viewport, and all of them
+  are capped to it.
+- `centered` — `true` (the default) centers the modal. When `false`, it is placed at the `--s-modal-top` token
+  (`max(1.75rem, 8dvh)`) instead of the top of the viewport, so it grows downwards instead of moving as its content grows,
+  and with `scrollable` its body scrolls once it reaches the bottom of the viewport.
+- `scrollable` — adds the `modal-dialog-scrollable` class of Bootstrap (it used to add `modal-scrollable`, which does not
+  exist), so the body of the dialog scrolls instead of the page.
+
+The rules are in `modal-layout.css` of `Serenity.Extensions`, which the Serene and StartSharp bundles import.
+
+On a narrow screen a dialog can open as a **panel** instead of a modal (`openDialogsAsPanel`), which takes the place of the
+page content. A panel is scrolled into view when it opens, and the scroll position of the page, saved before the content is
+hidden, is restored when it closes, so the user returns to the row that opened it.
+
 ## See Also
 
 - [EntityDialog (API reference)](../api/js/corelib/classes/EntityDialog.md) — the full `EntityDialog` API.

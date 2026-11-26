@@ -141,6 +141,7 @@
       * [Toolbar](grids/toolbar.md)
       * [Selection and Row Operations](grids/selection.md)
       * [Persisting Settings](grids/persisting_settings.md)
+      * [Grid Appearance](grids/appearance.md)
     * Script Classes
       * [Widgets](widgets/README.md)
       * [Widget Class](widgets/widget_class.md)

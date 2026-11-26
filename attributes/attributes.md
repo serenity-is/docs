@@ -138,6 +138,17 @@ DescriptionText attribute
 
 * This is what sergen emits for generated columns (e.g. `[DisplayText(TextKey = "Db.Shared.RecordId")]` for the ID column).
 
+* When neither `TextKey` nor a text is given, the text of a property or a column takes the key that its type implies, e.g. `Forms.MyForm.CompanyName` or `Columns.MyColumns.CompanyName`, and is registered with its text, so it is translated without a change to the code.
+
+* An empty `TextKey`, i.e. `LocalText.Literal`, means the text is not a local text key, e.g. for a text that is a name: it is shown as it is, and neither used as a key nor registered under the implied one. This is the way to keep a text out of the local texts:
+
+```cs
+[DisplayText("Acme Corporation", TextKey = LocalText.Literal)] // shown as it is, not translated
+[DisplayText(CompanyNameTexts.Acme)] // a key from a NestedLocalTexts class, the usual way
+```
+
+  The same applies to the other attributes that take a `TextKey`, i.e. `DescriptionText`, `CategoryName`, `Hint`, `Placeholder`, `Tab`, `InstanceName`, the validation attributes, and the items of a select editor (`SelectItem`). As a key can only be set in an attribute, an empty one is always deliberate: the text is not a key, and it is not registered. The members of an enum, a `StringEnum` included, work the same way: the client gets the key that a member declares, or its literal text, with the enum itself.
+
 > This is a subclass of `System.ComponentModel.DisplayNameAttribute`
 
 ## DescriptionText Attribute

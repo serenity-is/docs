@@ -25,7 +25,7 @@ Because it is part of the application, it shares everything the application alre
 - **Charts**: line, area, bar (stacked or horizontal), pie, doughnut, polar area, radar, scatter and bubble, with multiple series, target lines and a *compare with previous period* option.
 - **Number cards**: KPIs with icons, colors, captions, "more" links and a **trend** against the previous period, shown as a line or bars. For values such as costs, a "lower is better" option makes a drop count as good news.
 - **Gauges**: progress toward a target.
-- **Tables**: full-featured grids with sorting, grouping, summaries, column formatters, pinned columns and links on any column.
+- **Tables**: full-featured grids with sorting, grouping, summaries, column formatters, pinned columns and links on any column. The *Table Style* option makes a table look like the other grids, or like a plain table, with lines between the rows or without.
 - **Lists** and **funnels**: ranked and staged data at a glance.
 - **Activity feeds**: the latest events, with icons, dates and links.
 - **Text** (Markdown) and **Links** widgets: explanations, instructions and shortcuts.
@@ -156,7 +156,7 @@ The StartSharp demo comes with four sample dashboards built on the Northwind dat
 - **Northwind Sales**: revenue trends, sales by category, employee and country, top products, and filters that the charts themselves can set.
 - **Sales Performance**: KPIs with trends against the previous period, a category comparison radar, top customers and employee rankings.
 - **Operations**: shipping performance, orders waiting to ship, freight by shipper.
-- **Customer Details**: everything about a single customer, reachable with one click from any other dashboard.
+- **Customer Details**: everything about a single customer, reachable with one click from any other dashboard. It is not in the navigation menu, as it needs a customer to show anything.
 
 ![Customer Details dashboard](img/dashboards-customer-details.png)
 

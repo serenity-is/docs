@@ -35,4 +35,4 @@ Initializes a new instance of the [`CssBundleBuilder`](./CssBundleBuilder.md) cl
 ## See Also
 
 * interface [ICssBundleBuilder](./ICssBundleBuilder.md)
-* **Source:** *[CssBundleBuilder.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/web/Mvc/Bundling/CssBundling/CssBundleBuilder.cs)*
+* **Source:** *[CssBundleBuilder.cs](https://github.com/serenity-is/Serenity/blob/9629a5e20ce16af3ed8fa28fe13e1aa9affefefd/src/web/Mvc/Bundling/CssBundling/CssBundleBuilder.cs)*

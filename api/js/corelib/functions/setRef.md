@@ -4,7 +4,7 @@
 
 > **setRef**\<`T`\>(`ref`, `current`): `void`
 
-Defined in: [../domwise/dist/index.d.ts:2951](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2951)
+Defined in: [../domwise/dist/index.d.ts:2953](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2953)
 
 Assigns a value to a ref, handling both object and callback forms.
 

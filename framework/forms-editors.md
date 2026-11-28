@@ -81,7 +81,7 @@ The editor for a field is set with an editor attribute. Serenity ships a large s
 | --- | --- | --- |
 | String | `[StringEditor]` | Single-line text |
 | TextArea | `[TextAreaEditor]` | Multi-line text |
-| Boolean | `[BooleanEditor]` | Checkbox (see `LabelPosition` below) |
+| Boolean | `[BooleanEditor]` | Checkbox, or a switch with `Switch = true` (see `LabelPosition` below) |
 | Integer / Decimal | `[IntegerEditor]` / `[DecimalEditor]` | Numeric input |
 | Int64 | `[Int64Editor]` | 64-bit integer input (preserves values beyond `Number.MAX_SAFE_INTEGER`) |
 | Date / DateTime | `[DateEditor]` / `[DateTimeEditor]` | Date/time pickers |
@@ -168,6 +168,22 @@ public bool? IsActive { get; set; }
 
 > The old `LabelOnEnd` / `labelOnEnd` option was replaced by this enum in 10.7.0.
 > An enum editor saves its value as text, so the option is parsed with `Number()`.
+
+### Switch mode
+
+`BooleanEditorAttribute.Switch` (the `switch` option on the client) shows a switch instead of a checkbox for the same
+value:
+
+```cs
+[BooleanEditor(Switch = true)]
+public bool? IsEnabled { get; set; }
+```
+
+On the client the option is `switch`. It adds `form-check-input` and `s-switch` to the input and sets `role="switch"`,
+without a wrapper element, so the value and the form field layout stay the same. It suits a setting that turns something on
+or off. The `switch.css` of Serenity.Extensions styles both the Bootstrap `form-switch` and the standalone `s-switch`, and
+takes its size from the optional `--s-switch-width` and `--s-switch-height` tokens, see
+[Switches and Toggles](../framework/theming.md#switches-and-toggles).
 
 ### Select Items
 

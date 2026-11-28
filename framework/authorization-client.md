@@ -40,7 +40,9 @@ Special values:
 | `""` or `"?"` | Only checks that a user is logged in. |
 | `null` / `undefined` | Returns `false`. |
 
-Users with `IsAdmin` are granted every permission.
+Users with `IsAdmin` are granted every permission. The template's user data script fills it with
+`PermissionServiceOptions.IsSuperAdmin` (`PermissionService:SuperAdmins`), so it follows the super admins from the settings
+rather than a hard-coded username.
 
 ## User State
 

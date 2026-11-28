@@ -10,14 +10,18 @@ public static class FileUploadTexts
 | name | description |
 | --- | --- |
 | static readonly [AddFileButton](FileUploadTexts/AddFileButton.md) |  |
+| static readonly [AddMoreButton](FileUploadTexts/AddMoreButton.md) |  |
 | static readonly [ColorboxClose](FileUploadTexts/ColorboxClose.md) |  |
 | static readonly [ColorboxCurrent](FileUploadTexts/ColorboxCurrent.md) |  |
 | static readonly [ColorboxNext](FileUploadTexts/ColorboxNext.md) |  |
 | static readonly [ColorboxPrior](FileUploadTexts/ColorboxPrior.md) |  |
 | static readonly [DeleteButtonHint](FileUploadTexts/DeleteButtonHint.md) |  |
+| static readonly [DropFileHint](FileUploadTexts/DropFileHint.md) |  |
+| static readonly [DropFilesHint](FileUploadTexts/DropFilesHint.md) |  |
 | static readonly [ExtensionBlacklisted](FileUploadTexts/ExtensionBlacklisted.md) |  |
 | static readonly [ExtensionNotAllowed](FileUploadTexts/ExtensionNotAllowed.md) |  |
 | static readonly [FailedScan](FileUploadTexts/FailedScan.md) |  |
+| static readonly [FileMenuHint](FileUploadTexts/FileMenuHint.md) |  |
 | static readonly [ImageExtensionMismatch](FileUploadTexts/ImageExtensionMismatch.md) |  |
 | static readonly [InfectedFile](FileUploadTexts/InfectedFile.md) |  |
 | static readonly [InfectedFileOrError](FileUploadTexts/InfectedFileOrError.md) |  |
@@ -27,9 +31,10 @@ public static class FileUploadTexts
 | static readonly [MinWidth](FileUploadTexts/MinWidth.md) |  |
 | static readonly [NotAnImageFile](FileUploadTexts/NotAnImageFile.md) |  |
 | static readonly [NotAnImageWithExtensions](FileUploadTexts/NotAnImageWithExtensions.md) |  |
+| static readonly [ReplaceButton](FileUploadTexts/ReplaceButton.md) |  |
 | static readonly [UploadFileTooBig](FileUploadTexts/UploadFileTooBig.md) |  |
 | static readonly [UploadFileTooSmall](FileUploadTexts/UploadFileTooSmall.md) |  |
 
 ## See Also
 
-* **Source:** *[FileUploadTexts.cs](https://github.com/serenity-is/Serenity/blob/e70f72898a2a32ea35ed2bc06be42e63f57750bc/src/services/Upload/FileUploadTexts.cs)*
+* **Source:** *[FileUploadTexts.cs](https://github.com/serenity-is/Serenity/blob/244265eb1bcb5ff3eb6cdf3fba1eb84bff50c9b1/src/services/Upload/FileUploadTexts.cs)*

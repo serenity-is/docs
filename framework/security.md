@@ -142,6 +142,7 @@ ESM access control serves a file only to users who may load an entry point (e.g.
 ## See Also
 
 - [Authentication & Authorization](authorization.md) — permissions, users, and the security service abstractions
+- [Accounts, Sessions and Sign-in](accounts.md) — sign-in policies, sessions, account setup and account events
 - [Script & CSS Bundling](script-bundling.md) — CSP helpers (`HtmlCspExtensions`), nonces, and layout rendering
 - [Static Assets](static-assets.md) — how the client files of packages are served, and the ESM access control
 - [Antivirus Scan](../av.md) — ClamAV upload scanning

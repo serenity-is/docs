@@ -184,7 +184,7 @@ Returns the widget's props/options.
 
 > **\_changePage**(`ctype`): `boolean`
 
-Defined in: [src/ui/datagrid/slickpager.tsx:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L156)
+Defined in: [src/ui/datagrid/slickpager.tsx:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L157)
 
 Changes the current page based on the requested navigation action.
 
@@ -208,7 +208,7 @@ True if the page change was handled, false otherwise.
 
 > **\_updatePager**(): `void`
 
-Defined in: [src/ui/datagrid/slickpager.tsx:280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L280)
+Defined in: [src/ui/datagrid/slickpager.tsx:281](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L281)
 
 Refreshes the pager UI from the current view paging info.
 
@@ -442,7 +442,7 @@ True to defer rendering.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/datagrid/slickpager.tsx:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L243)
+Defined in: [src/ui/datagrid/slickpager.tsx:244](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L244)
 
 Removes the subscription to the view, so a view that outlives its pager does not keep updating it.
 The grid binding of a scroll view is left alone, as the view belongs to the grid, which may set
@@ -576,7 +576,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getRowRange**(`info`): [`PagingRowRange`](../interfaces/PagingRowRange.md)
 
-Defined in: [src/ui/datagrid/slickpager.tsx:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L258)
+Defined in: [src/ui/datagrid/slickpager.tsx:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L259)
 
 Gets the rows the pager tells of, which the view gives for a range view, and are the rows of its
 current page for a paged one.
@@ -699,7 +699,7 @@ The rendered contents.
 
 > `protected` **setDisabled**(`button`, `disabled`): `void`
 
-Defined in: [src/ui/datagrid/slickpager.tsx:206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L206)
+Defined in: [src/ui/datagrid/slickpager.tsx:207](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L207)
 
 Dims a navigation button that can't go anywhere, and tells it to assistive technology.
 
@@ -772,7 +772,7 @@ The continuation invoked with the result.
 
 > `protected` **updateExtra**(`info`): `void`
 
-Defined in: [src/ui/datagrid/slickpager.tsx:220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L220)
+Defined in: [src/ui/datagrid/slickpager.tsx:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/slickpager.tsx#L221)
 
 Shows the extra content the grid or the view gives before the controls, e.g. the totals of the page
 and of all the rows. A string is text, an element or a fragment is appended as it is, so the pager

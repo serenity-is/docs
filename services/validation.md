@@ -283,6 +283,12 @@ message (unless details are enabled). The client-side `ServiceGrid`/`ServiceDial
 base classes read the `Error` object and display the message, highlighting the
 field named in `Arguments` when possible.
 
+Some codes are handled by the client of StartSharp instead of being shown, with a recovery function:
+`RequiresElevation` asks for the password and calls the service again, and `AccountSetupRequired` goes to the page that
+sets the account up (its argument is the path). See [Recovering From Errors](../framework/service-calls.md#recovering-from-errors).
+`ImpersonationRestricted`, of an action that is not available while the user is impersonated, has no recovery: it is shown
+as an error message, and a page gets a `403`.
+
 ## `ValidateParentBehavior`
 
 [`ValidateParentBehavior`](../api/dotnet/Serenity.Net.Services/Serenity.Services/ValidateParentBehavior.md)

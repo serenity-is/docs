@@ -4,7 +4,7 @@
 
 > `const` **signal**: \{\<`T`\>(`value`, `options?`): [`Signal`](../interfaces/Signal.md)\<`T`\>; \<`T`\>(): [`Signal`](../interfaces/Signal.md)\<`T`\>; \}
 
-Defined in: [../domwise/dist/index.d.ts:3347](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3347)
+Defined in: [../domwise/dist/index.d.ts:3349](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3349)
 
 Creates a new writable signal with an optional initial value.
 Re-exported from `@preact/signals-core` with typed overloads.

@@ -662,6 +662,28 @@ A key that is *not* set is different: the text then takes the key its type impli
 can be translated. The same applies to the members of an enum and the items of a select editor, so an empty `TextKey`
 keeps a name out of the translation tables.
 
+## Text Key Roots and Packages
+
+Text keys are grouped by their first segment, and the framework decides which roots are user interface texts and which
+ones the default `Site` package sends to the client: `LocalText.IsLocalTextKeyCandidate` treats the keys with these roots as
+UI keys, and `LocalTextPackages.DefaultSitePackageIncludes` includes them in the `Site` package.
+
+| Root | Holds |
+| --- | --- |
+| `Columns.` / `Db.` | Row and columns texts, e.g. `Db.Northwind.Customer.CompanyName`. |
+| `Forms.` | Form texts, e.g. `Forms.Northwind.Order.CustomerID`. |
+| `Enums.` | Enumeration texts (see [EnumKey Attribute](#enumkey-attribute)). |
+| `Controls.` / `Dialogs.` / `Validation.` | The texts of the framework's widgets, dialogs and validation messages. |
+| `Pages.` | The texts of the pages of feature assemblies, e.g. `Pages.Pro.Roles.Title`. |
+| `Permission.` | Permission key names and descriptions. |
+| `Site.` | The texts of the application itself. |
+
+A key that starts with one of these roots is a UI key candidate, and the default `Site` package includes it, so an
+application does not have to list the roots in `LocalTextPackages` for the ordinary texts. `Pages.` was added in 10.9.0 for
+the pages of feature assemblies, which left `Site.` to the application; the texts of the Languages and Translations pages of
+StartSharp moved from `Site.Languages.` and `Site.Translations.` to `Pages.Pro.Languages.` and `Pages.Pro.Translations.`, so
+the translations saved for the old keys are not used for the new ones.
+
 ## Filtering Local Texts by Permission
 
 By default the client receives every local text of the application, which tells a visitor the structure of the
@@ -694,7 +716,8 @@ of which permission each key requires, and drops the ones the user does not have
 
 Texts used by the forms and columns the user can access are always sent, so a public page based on a protected row keeps
 working. Texts that belong to none of these groups (`Controls.`, `Dialogs.`, `Validation.`, `Site.`, ...) are sent as
-before. `AlwaysInclude` lists prefixes that are never filtered, `Restrict` maps prefixes of other texts (e.g. ones that
+before. The `Pages.Pro.` texts of the pages of StartSharp are `[NestedLocalTexts]` classes with the
+`SpecialPermissionKeys.LoggedIn` permission, so the anonymous visitors don't get them. `AlwaysInclude` lists prefixes that are never filtered, `Restrict` maps prefixes of other texts (e.g. ones that
 only exist in JSON files) to permissions, and users with `UnfilteredPermission` get every text, which `"?"` limits to the
 logged-in users — the anonymous visitors still only get what they can use.
 

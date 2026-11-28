@@ -4,7 +4,7 @@
 
 > **ShadowRootNode**(`options`): `any`
 
-Defined in: [../domwise/dist/index.d.ts:3128](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3128)
+Defined in: [../domwise/dist/index.d.ts:3130](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3130)
 
 Creates a virtual `ShadowRoot` descriptor recognized by the JSX factory.
 

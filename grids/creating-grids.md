@@ -75,20 +75,18 @@ Because it doesn't load from a service, it overrides `getGridCanLoad()` to retur
 
 Columns come from the columns script (a `PropertyItem[]`), converted to SleekGrid columns by `createColumns()`. You can customize columns by overriding `createColumns()`:
 
-```ts
+```tsx
 protected override createColumns() {
-    let columns = new UserColumns(super.createColumns());
+    const columns = new UserColumns(super.createColumns());
 
-    columns.ImpersonationToken && (columns.ImpersonationToken.format = ctx => !ctx.value ? "" :
-        <a target="_blank" href={resolveUrl(`~/Account/ImpersonateAs?token=${encodeURIComponent(ctx.value)}`)}>
-            <i class={faIcon("user-secret", "primary")}></i>
-        </a>);
+    columns.Email && (columns.Email.format = ctx => ctx.value ?
+        <a href={`mailto:${ctx.value}`}>{ctx.value}</a> : "");
 
     return columns.valueOf();
 }
 ```
 
-This example (from `UserGrid.tsx`) wraps a column in a custom formatter using JSX.
+This example wraps a column of a user grid in a custom formatter using JSX.
 
 ## Configuring the Toolbar
 
@@ -114,7 +112,12 @@ Quick filters are derived from columns marked with `quickFilter: true` in the co
 
 - `getDefaultSortBy()` — the default sort order (e.g. `["Name"]` or `["Name desc"]`).
 - `usePager()` — return `true` to show a pager (EntityGrid does this by default).
-- `getViewOptions()` — configures the `RemoteView` (id field, sort, rows per page).
+- `getViewOptions()` — configures the `RemoteView` (id field, sort, rows per page). `rowsPerPage` is the page size, or the
+  number of rows a request asks for at once for a view that loads its rows as they are scrolled, so it is not reduced on a
+  narrow screen for such a view.
+- On a screen narrower than 768 pixels, the page of a `responsive-height` grid shrinks to 20 rows, as the grid is as high as
+  its rows there and the page scrolls. It is done in `DataGrid.createView`, so it applies only to the default `RemoteView`
+  and not to a view of your own.
 
 ## Configuring Grid Options
 
@@ -134,6 +137,11 @@ Some options are set globally (in a script init file) or in `getSlickOptions()`:
 - `autoHeight` in `getSlickOptions()` — makes a grid as tall as its rows instead of scrolling them. A grid with the
   `responsive-height` class also gets it on a narrow screen; the layout only turns *that* off again, so an `autoHeight` the
   grid asks for in its options is kept.
+- `useNarrowAutoHeight()` — override it to decide which grids are as high as their rows on a narrow screen, instead of the
+  `responsive-height` class (the default). A view that can't be auto-heighted, e.g. one that keeps a row for each row of the
+  server and loads the rows in the viewport, says so with `supportsAutoHeight = false`, as all its rows would be in view and
+  loaded. Such a grid gets the `s-narrow-fixed-height` class instead, which gives it a height of its own
+  (`--s-narrow-grid-offset` less than the screen), so it scrolls.
 - `DataGrid.defaultOptions.editLinks` — `"all"` (the default) makes each column with an `[EditLink]` a link to its record,
   while `"primary"` makes only the first visible one a link and shows the others as *quiet* links, which look like the text of
   their cell until the row is hovered or the link has the focus. A column's `EditLink` attribute can override it with

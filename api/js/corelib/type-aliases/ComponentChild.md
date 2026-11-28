@@ -2,7 +2,7 @@
 
 # Type Alias: ComponentChild
 
-> **ComponentChild** = `string` \| `number` \| `Iterable`\<`ComponentChild`\> \| `ComponentChild`[] \| \{ `peek`: () => `ComponentChild`; `subscribe`: (`cb`) => `void`; `value`: `ComponentChild`; \} \| [`JSXElement`](JSXElement.md) \| `NodeList` \| `ChildNode` \| `HTMLCollection` \| [`ShadowRootContainer`](ShadowRootContainer.md) \| `DocumentFragment` \| `Text` \| `Comment` \| `boolean` \| `null` \| `undefined`
+> **ComponentChild** = `string` \| `number` \| `Iterable`\<`ComponentChild`\> \| `ComponentChild`[] \| \{ `peek`: () => `ComponentChild`; `subscribe`: (`cb`) => `void`; `value`: `ComponentChild`; \} \| [`JSXElement`](JSXElement.md) \| `NodeList` \| `ChildNode` \| `HTMLCollection` \| [`ShadowRootContainer`](ShadowRootContainer.md) \| `DocumentFragment` \| `Text` \| `Comment` \| `Node` \| `boolean` \| `null` \| `undefined`
 
 Defined in: [../domwise/dist/index.d.ts:2570](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2570)
 

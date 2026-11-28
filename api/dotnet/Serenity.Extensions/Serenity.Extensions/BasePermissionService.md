@@ -12,6 +12,7 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 | userAccessor | User accessor |
 | rolePermissions | Role permission service |
 | httpContextItemsAccessor | HTTP context items accessor |
+| options | The options, with the super admins. Without them, there is no super admin unless [`IsSuperAdmin`](./BasePermissionService/IsSuperAdmin.md) is overridden. |
 
 ## Public Members
 
@@ -38,7 +39,7 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 | virtual [IsDeny](BasePermissionService/IsDeny.md)(…) | Gets whether the specified permission is "DENY", which denies access to all users including super administrators. |
 | virtual [IsImpersonationPermission](BasePermissionService/IsImpersonationPermission.md)(…) | Gets whether the specified permission is an impersonation permission. By default, impersonation permissions are permissions that start with "ImpersonateAs". |
 | virtual [IsQuestionMark](BasePermissionService/IsQuestionMark.md)(…) | Gets whether the specified permission is a question mark, e.g. "?" that grants permission to logged in users. |
-| virtual [IsSuperAdmin](BasePermissionService/IsSuperAdmin.md)(…) | Gets whether the specified user is a super admin. |
+| virtual [IsSuperAdmin](BasePermissionService/IsSuperAdmin.md)(…) | Gets whether the specified user is a super admin: one of the [`SuperAdmins`](./PermissionServiceOptions/SuperAdmins.md) when the options are given, otherwise no one. |
 | virtual [IsTransientlyGranted](BasePermissionService/IsTransientlyGranted.md)(…) | Checks if the transient grantor has the specified permission. |
 | virtual [IsValidKey](BasePermissionService/IsValidKey.md)(…) | Gets whether the specified permission is a valid permission key. By default, a permission key is valid if it is not null or empty. |
 | virtual [SuperAdminHasPermission](BasePermissionService/SuperAdminHasPermission.md)(…) | Checks if the super admin has the specified permission. By default, super admin has all permissions. |
@@ -48,4 +49,4 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 
 * interface [IPermissionService](../../Serenity.Net.Core/Serenity.Abstractions/IPermissionService.md)
 * interface [ITransientGrantor](../../Serenity.Net.Core/Serenity.Abstractions/ITransientGrantor.md)
-* **Source:** *[BasePermissionService.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/common-features/src/extensions/Modules/Authorization/BasePermissionService.cs)*
+* **Source:** *[BasePermissionService.cs](https://github.com/serenity-is/Serenity/blob/4110a5642cc167a068e5bec7f78999a545ebb241/common-features/src/extensions/Modules/Authorization/BasePermissionService.cs)*

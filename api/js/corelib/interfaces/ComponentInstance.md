@@ -2,7 +2,7 @@
 
 # Interface: ComponentInstance\<P, T\>
 
-Defined in: [../domwise/dist/index.d.ts:2633](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2633)
+Defined in: [../domwise/dist/index.d.ts:2635](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2635)
 
 An instance of a class-based JSX component created by the JSX factory.
 
@@ -26,7 +26,7 @@ The type of the DOM node the component renders.
 
 > `optional` **defaultProps**: `Partial`\<`P`\>
 
-Defined in: [../domwise/dist/index.d.ts:2640](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2640)
+Defined in: [../domwise/dist/index.d.ts:2642](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2642)
 
 Optional default prop values merged in by the JSX factory before construction.
 
@@ -36,7 +36,7 @@ Optional default prop values merged in by the JSX factory before construction.
 
 > `optional` **displayName**: `string`
 
-Defined in: [../domwise/dist/index.d.ts:2644](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2644)
+Defined in: [../domwise/dist/index.d.ts:2646](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2646)
 
 Optional display name used in devtools / error messages.
 
@@ -46,7 +46,7 @@ Optional display name used in devtools / error messages.
 
 > `readonly` `optional` **props**: `P` & `object`
 
-Defined in: [../domwise/dist/index.d.ts:2642](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2642)
+Defined in: [../domwise/dist/index.d.ts:2644](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2644)
 
 Props passed to the instance, including optional `children`.
 
@@ -62,7 +62,7 @@ Props passed to the instance, including optional `children`.
 
 > **render**(): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [../domwise/dist/index.d.ts:2638](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2638)
+Defined in: [../domwise/dist/index.d.ts:2640](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2640)
 
 Renders the component.
 

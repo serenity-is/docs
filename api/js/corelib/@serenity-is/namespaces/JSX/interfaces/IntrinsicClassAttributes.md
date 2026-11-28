@@ -2,7 +2,7 @@
 
 # Interface: IntrinsicClassAttributes\<T\>
 
-Defined in: [../domwise/dist/index.d.ts:2615](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2615)
+Defined in: [../domwise/dist/index.d.ts:2617](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2617)
 
 ## Type Parameters
 
@@ -16,4 +16,4 @@ Defined in: [../domwise/dist/index.d.ts:2615](https://github.com/serenity-is/ser
 
 > `optional` **ref**: [`Ref`](../../../../type-aliases/Ref.md)\<`T`\>
 
-Defined in: [../domwise/dist/index.d.ts:2616](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2616)
+Defined in: [../domwise/dist/index.d.ts:2618](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2618)

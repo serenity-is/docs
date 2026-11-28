@@ -29,7 +29,7 @@ export class MyDialog extends EntityDialog<MyRow, any> {
 }
 ```
 
-This is the pattern used by generated Serene/StartSharp code. For example, `RoleDialog.tsx`:
+This is the pattern used by the generated template classes, e.g. the `RoleDialog` of the Serene template:
 
 ```ts
 export class RoleDialog extends EntityDialog<RoleRow, any> {
@@ -38,7 +38,7 @@ export class RoleDialog extends EntityDialog<RoleRow, any> {
 }
 ```
 
-The `nsAdministration` constant is a namespace string (e.g. `"StartSharp.Administration."`) generated in `ServerTypes/Namespaces.ts`.
+The `nsAdministration` constant is a namespace string (e.g. `"Serene.Administration."`) generated in `ServerTypes/Namespaces.ts`.
 
 ## Registering Editors
 
@@ -50,7 +50,8 @@ export class MyEditor extends Widget<MyEditorOptions> {
 }
 ```
 
-Editors can declare the value interfaces they implement, which the `PropertyGrid` uses to interact with them:
+Editors can declare the value interfaces they implement, which the `PropertyGrid` uses to interact with them, e.g. Serene's
+`PermissionCheckEditor`, a grid of permission keys:
 
 ```ts
 export class PermissionCheckEditor extends DataGrid<PermissionCheckItem, PermissionCheckEditorOptions> {

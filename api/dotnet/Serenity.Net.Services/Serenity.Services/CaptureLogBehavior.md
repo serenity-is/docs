@@ -32,4 +32,4 @@ Writes a new capture log row for each audited change and closes the previous act
 * interface [ISaveBehaviorSync](./ISaveBehaviorSync.md)
 * interface [IUndeleteBehaviorAsync](./IUndeleteBehaviorAsync.md)
 * interface [IUndeleteBehaviorSync](./IUndeleteBehaviorSync.md)
-* **Source:** *[CaptureLogBehavior.cs](https://github.com/serenity-is/Serenity/blob/b0a5b5bb5553d59ed421adeb96e47c35c2e06051/src/services/RequestHandlers/IntegratedFeatures/CaptureLog/CaptureLogBehavior.cs)*
+* **Source:** *[CaptureLogBehavior.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/src/services/RequestHandlers/IntegratedFeatures/CaptureLog/CaptureLogBehavior.cs)*

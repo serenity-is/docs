@@ -112,11 +112,9 @@ You can also assign a formatter directly to a column in `createColumns()`:
 
 ```tsx
 protected override createColumns() {
-    let columns = new UserColumns(super.createColumns());
-    columns.ImpersonationToken && (columns.ImpersonationToken.format = ctx => !ctx.value ? "" :
-        <a target="_blank" href={resolveUrl(`~/Account/ImpersonateAs?token=${encodeURIComponent(ctx.value)}`)}>
-            <i class={faIcon("user-secret", "primary")}></i>
-        </a>);
+    const columns = new UserColumns(super.createColumns());
+    columns.Email && (columns.Email.format = ctx => ctx.value ?
+        <a href={`mailto:${ctx.value}`}>{ctx.value}</a> : "");
     return columns.valueOf();
 }
 ```

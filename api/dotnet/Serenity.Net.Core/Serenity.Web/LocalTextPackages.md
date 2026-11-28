@@ -17,4 +17,4 @@ public class LocalTextPackages : Dictionary<string, string>
 
 ## See Also
 
-* **Source:** *[LocalTextPackages.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Extensibility/LocalTextPackages.cs)*
+* **Source:** *[LocalTextPackages.cs](https://github.com/serenity-is/Serenity/blob/8b1deef9d2e9bd4dbbb9edcc592c19b9e565953f/src/core/ComponentModel/Extensibility/LocalTextPackages.cs)*

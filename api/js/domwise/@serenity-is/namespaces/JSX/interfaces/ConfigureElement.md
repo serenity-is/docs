@@ -2,7 +2,7 @@
 
 # Interface: ConfigureElement
 
-Defined in: [types/jsx-namespace.d.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L54)
+Defined in: [types/jsx-namespace.d.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L56)
 
 Toggles for optional JSX element namespaces. Set to `false` to exclude SVG/MathML from `JSXElement` / `IntrinsicElements`.
 
@@ -12,7 +12,7 @@ Toggles for optional JSX element namespaces. Set to `false` to exclude SVG/MathM
 
 > **mathml**: `boolean`
 
-Defined in: [types/jsx-namespace.d.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L58)
+Defined in: [types/jsx-namespace.d.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L60)
 
 When `false`, MathML elements are excluded from the JSX element union.
 
@@ -22,6 +22,6 @@ When `false`, MathML elements are excluded from the JSX element union.
 
 > **svg**: `boolean`
 
-Defined in: [types/jsx-namespace.d.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L56)
+Defined in: [types/jsx-namespace.d.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L58)
 
 When `false`, SVG elements are excluded from the JSX element union.

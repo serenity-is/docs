@@ -4,7 +4,7 @@
 
 > **ComponentType**\<`P`, `T`\> = [`ComponentClass`](../interfaces/ComponentClass.md)\<`P`, `T`\> \| [`FunctionComponent`](FunctionComponent.md)\<`P`, `T`\>
 
-Defined in: [../domwise/dist/index.d.ts:2675](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2675)
+Defined in: [../domwise/dist/index.d.ts:2677](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2677)
 
 A JSX component: either a class-based or a function-based component.
 

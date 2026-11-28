@@ -11,6 +11,7 @@ public static class AuthorizationExtensions
 
 | name | description |
 | --- | --- |
+| static [GetAuditIdentifier](AuthorizationExtensions/GetAuditIdentifier.md)(…) | Gets the identifier of the user who is responsible for what the principal does, for the audit fields and logs, e.g. `InsertUserId`: the user who acts on behalf of the principal (Actor), e.g. an administrator who impersonates the user, else the user of the principal ([`GetIdentifier`](./AuthorizationExtensions/GetIdentifier.md)). |
 | static [GetIdentifier](AuthorizationExtensions/GetIdentifier.md)(…) | Gets the value of the NameIdentifier claim from the specified principal. |
 | static [GetUserDefinition](AuthorizationExtensions/GetUserDefinition.md)(…) | Gets the user definition for the specified principal. (3 methods) |
 | static [GetUserDefinition&lt;TUserDefinition&gt;](AuthorizationExtensions/GetUserDefinition.md)(…) | Gets the typed user definition for the specified principal. |
@@ -22,4 +23,4 @@ public static class AuthorizationExtensions
 
 ## See Also
 
-* **Source:** *[AuthorizationExtensions.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/core/Authorization/AuthorizationExtensions.cs)*
+* **Source:** *[AuthorizationExtensions.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/src/core/Authorization/AuthorizationExtensions.cs)*

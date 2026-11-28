@@ -4,7 +4,7 @@
 
 > **inHTMLNamespace**(`fn`): [`ComponentChildren`](../type-aliases/ComponentChildren.md)
 
-Defined in: [../domwise/dist/index.d.ts:3061](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3061)
+Defined in: [../domwise/dist/index.d.ts:3063](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3063)
 
 Executes a children factory within the HTML namespace (clears any active SVG/MathML override).
 Sugar over [inNamespaceURI](inNamespaceURI.md) with `null`.

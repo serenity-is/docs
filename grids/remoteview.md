@@ -152,6 +152,11 @@ For infinite / virtual scrolling views built on the same paging hooks, see the S
   [IGridBoundView](../api/js/corelib/interfaces/IGridBoundView.md) to it with `bindToGrid(grid)`, so the view loads the next
   rows as the grid is scrolled.
 - The `showReload` option (default `true`) leaves out the reload button of such a pager.
+- The rows-per-page selector is left out for such a view (`showRowsPerPage` defaults to `false`), as the number of rows a
+  request asks for is set by the developer, not by the user. Set `showRowsPerPage: true` to show it anyway.
+
+The few rows of a page of a `responsive-height` grid on a narrow screen are only for the views that `DataGrid.createView`
+creates (`RemoteView`), see [Creating and Configuring Grids](creating-grids.md#configuring-sorting-and-paging).
 
 > **Breaking change:** `InfiniteScrollPager`, `VirtualScrollPager` and the `ScrollLoadingView` interface of
 > `Serenity.Pro.Extensions` are removed. Use `SlickPager` with its `grid` option instead.

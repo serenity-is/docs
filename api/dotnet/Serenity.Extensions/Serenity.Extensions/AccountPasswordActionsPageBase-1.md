@@ -25,10 +25,12 @@ public abstract class AccountPasswordActionsPageBase<TUserRow> : MembershipPageB
 | --- | --- |
 | [AccountPasswordActionsPageBase](AccountPasswordActionsPageBase-1/AccountPasswordActionsPageBase.md)() | The default constructor. |
 | virtual [ModuleFolder](AccountPasswordActionsPageBase-1/ModuleFolder.md) { get; } | The folder containing the password action module scripts. |
+| virtual [ResetPasswordTokenLifetime](AccountPasswordActionsPageBase-1/ResetPasswordTokenLifetime.md) { get; } | How long a reset password link works, 3 hours by default. |
 | virtual [GenerateResetPasswordToken](AccountPasswordActionsPageBase-1/GenerateResetPasswordToken.md)(…) | Generates a protected reset password token for the specified user. |
 | virtual [GetForgotPasswordPageModel](AccountPasswordActionsPageBase-1/GetForgotPasswordPageModel.md)() | Gets the module page model for the forgot password page. |
 | virtual [GetResetPasswordPageModel](AccountPasswordActionsPageBase-1/GetResetPasswordPageModel.md)(…) | Gets the module page model for the reset password page. |
 | virtual [ModulePath](AccountPasswordActionsPageBase-1/ModulePath.md)(…) | Gets the module script path for the specified key. |
+| virtual [PublishPasswordChanged](AccountPasswordActionsPageBase-1/PublishPasswordChanged.md)(…) | Tells the account event handlers, e.g. the one that emails the user, that the password of a user was changed, when the transaction is committed, if there is an [`IAccountEventPublisher`](./IAccountEventPublisher.md). |
 
 ## See Also
 
@@ -37,4 +39,4 @@ public abstract class AccountPasswordActionsPageBase<TUserRow> : MembershipPageB
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [IEmailRow](../../Serenity.Net.Services/Serenity.Data/IEmailRow.md)
 * interface [IPasswordRow](../../Serenity.Net.Services/Serenity.Data/IPasswordRow.md)
-* **Source:** *[AccountPasswordActionsPageBase.cs](https://github.com/serenity-is/Serenity/blob/eb71ba785b3ea86b99e2b67c3d89264c68288471/common-features/src/extensions/Modules/Membership/PasswordActions/AccountPasswordActionsPageBase.cs)*
+* **Source:** *[AccountPasswordActionsPageBase.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Modules/Membership/PasswordActions/AccountPasswordActionsPageBase.cs)*

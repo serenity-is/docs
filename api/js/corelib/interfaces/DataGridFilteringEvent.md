@@ -2,7 +2,7 @@
 
 # Interface: DataGridFilteringEvent\<TItem\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2144)
+Defined in: [src/ui/datagrid/datagrid.tsx:2157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2157)
 
 Event raised while filtering items in the view.
 
@@ -24,7 +24,7 @@ Row type displayed in the grid.
 
 > **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2123)
+Defined in: [src/ui/datagrid/datagrid.tsx:2136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2136)
 
 The data grid that raised the event.
 
@@ -38,7 +38,7 @@ The data grid that raised the event.
 
 > **isMatch**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2148)
+Defined in: [src/ui/datagrid/datagrid.tsx:2161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2161)
 
 Whether the item matches the filter; subscribers may change this.
 
@@ -48,6 +48,6 @@ Whether the item matches the filter; subscribers may change this.
 
 > **item**: `TItem`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2146)
+Defined in: [src/ui/datagrid/datagrid.tsx:2159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2159)
 
 The item being filtered.

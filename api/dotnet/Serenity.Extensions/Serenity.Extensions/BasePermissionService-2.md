@@ -20,6 +20,7 @@ public abstract class BasePermissionService<TUserPermissionRow, TUserRoleRow> :
 | userAccessor | User accessor |
 | rolePermissions | Role permissions |
 | httpContextItemsAccessor | HTTP context items accessor |
+| options | The options, with the super admins, see [`BasePermissionService`](./BasePermissionService.md). |
 
 ## Protected Members
 
@@ -45,4 +46,4 @@ public abstract class BasePermissionService<TUserPermissionRow, TUserRoleRow> :
 * class [BasePermissionService](./BasePermissionService.md)
 * interface [IUserPermissionRow](../Serenity.Data/IUserPermissionRow.md)
 * interface [IUserRoleRow](../Serenity.Data/IUserRoleRow.md)
-* **Source:** *[BasePermissionServiceT.cs](https://github.com/serenity-is/Serenity/blob/f681c4775d515f42ae248938da92305df66f5c02/common-features/src/extensions/Modules/Authorization/BasePermissionServiceT.cs)*
+* **Source:** *[BasePermissionServiceT.cs](https://github.com/serenity-is/Serenity/blob/4110a5642cc167a068e5bec7f78999a545ebb241/common-features/src/extensions/Modules/Authorization/BasePermissionServiceT.cs)*

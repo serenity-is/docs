@@ -147,7 +147,7 @@ Whether to show a reload button. Default is true, even when the grid has a refre
 
 Defined in: [src/slick/slicktypes.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L85)
 
-Whether to show rows-per-page selector.
+Whether to show rows-per-page selector. Default is true, but false for a view that shows a range of its rows, e.g. an infinite scroll view, whose number of rows is set by the developer.
 
 ***
 

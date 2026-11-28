@@ -2,7 +2,7 @@
 
 # Interface: ElementAttributesProperty
 
-Defined in: [types/jsx-namespace.d.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L63)
+Defined in: [types/jsx-namespace.d.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L65)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [types/jsx-namespace.d.ts:63](https://github.com/serenity-is/serenit
 
 > **props**: `unknown`
 
-Defined in: [types/jsx-namespace.d.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L64)
+Defined in: [types/jsx-namespace.d.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L66)

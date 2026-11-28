@@ -2,7 +2,7 @@
 
 # Interface: IntrinsicElements
 
-Defined in: [../domwise/dist/index.d.ts:2626](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2626)
+Defined in: [../domwise/dist/index.d.ts:2628](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2628)
 
 Augment to declare custom HTML element tag/type mappings.
 

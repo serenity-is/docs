@@ -2,7 +2,7 @@
 
 # Interface: CustomElementsHTML
 
-Defined in: [../domwise/dist/index.d.ts:2595](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2595)
+Defined in: [../domwise/dist/index.d.ts:2597](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2597)
 
 Augment to declare custom HTML element tag/type mappings.
 

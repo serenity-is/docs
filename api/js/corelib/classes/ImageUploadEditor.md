@@ -2,7 +2,7 @@
 
 # Class: ImageUploadEditor\<P\>
 
-Defined in: [src/ui/editors/uploadeditors.tsx:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L340)
+Defined in: [src/ui/editors/uploadeditors.tsx:482](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L482)
 
 An editor that uploads and displays a single image.
 
@@ -24,7 +24,7 @@ Widget props type.
 
 > **new ImageUploadEditor**\<`P`\>(`props`): `ImageUploadEditor`\<`P`\>
 
-Defined in: [src/ui/editors/uploadeditors.tsx:347](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L347)
+Defined in: [src/ui/editors/uploadeditors.tsx:489](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L489)
 
 Creates an image upload editor.
 
@@ -46,6 +46,20 @@ Widget props.
 
 ## Properties
 
+### compact
+
+> `protected` **compact**: `boolean`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:475](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L475)
+
+Whether the editor has no toolbar, but the drop box and the menu on the corner of the file.
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`compact`](FileUploadEditor.md#compact)
+
+***
+
 ### domNode
 
 > `readonly` **domNode**: `HTMLElement`
@@ -60,11 +74,23 @@ The DOM node this widget is bound to.
 
 ***
 
+### dropHint
+
+> `protected` **dropHint**: `HTMLButtonElement`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:473](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L473)
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`dropHint`](FileUploadEditor.md#drophint)
+
+***
+
 ### entity
 
 > `protected` **entity**: [`UploadedFile`](../interfaces/UploadedFile.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:328](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L328)
+Defined in: [src/ui/editors/uploadeditors.tsx:467](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L467)
 
 #### Inherited from
 
@@ -76,7 +102,7 @@ Defined in: [src/ui/editors/uploadeditors.tsx:328](https://github.com/serenity-i
 
 > `protected` **fileSymbols**: `HTMLElement`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:331](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L331)
+Defined in: [src/ui/editors/uploadeditors.tsx:470](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L470)
 
 #### Inherited from
 
@@ -88,7 +114,7 @@ Defined in: [src/ui/editors/uploadeditors.tsx:331](https://github.com/serenity-i
 
 > `protected` **hiddenInput**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L333)
+Defined in: [src/ui/editors/uploadeditors.tsx:472](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L472)
 
 #### Inherited from
 
@@ -128,7 +154,7 @@ The widget's options/props.
 
 > `protected` **progress**: `HTMLElement`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:330](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L330)
+Defined in: [src/ui/editors/uploadeditors.tsx:469](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L469)
 
 #### Inherited from
 
@@ -140,7 +166,7 @@ Defined in: [src/ui/editors/uploadeditors.tsx:330](https://github.com/serenity-i
 
 > `protected` **toolbar**: [`Toolbar`](Toolbar.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:329](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L329)
+Defined in: [src/ui/editors/uploadeditors.tsx:468](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L468)
 
 #### Inherited from
 
@@ -166,7 +192,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `protected` **uploadInput**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:332](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L332)
+Defined in: [src/ui/editors/uploadeditors.tsx:471](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L471)
 
 #### Inherited from
 
@@ -178,11 +204,26 @@ Defined in: [src/ui/editors/uploadeditors.tsx:332](https://github.com/serenity-i
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/uploadeditors.tsx:341](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L341)
+Defined in: [src/ui/editors/uploadeditors.tsx:483](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L483)
 
 #### Overrides
 
 [`FileUploadEditor`](FileUploadEditor.md).[`[typeInfo]`](FileUploadEditor.md#typeinfo)
+
+***
+
+### defaults
+
+> `static` **defaults**: `Pick`\<[`FileUploadEditorOptions`](../interfaces/FileUploadEditorOptions.md), `"toolbar"`\> = `{}`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L91)
+
+The defaults of the options of the single file and image upload editors, e.g. `toolbar`, which an option of an
+editor overrides.
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`defaults`](FileUploadEditor.md#defaults)
 
 ***
 
@@ -284,7 +325,7 @@ Sets whether the editor is read-only.
 
 > **get** **value**(): [`UploadedFile`](../interfaces/UploadedFile.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:247](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L247)
+Defined in: [src/ui/editors/uploadeditors.tsx:386](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L386)
 
 Returns the current uploaded file.
 
@@ -298,7 +339,7 @@ The uploaded file.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L287)
+Defined in: [src/ui/editors/uploadeditors.tsx:426](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L426)
 
 Sets the uploaded file.
 
@@ -342,7 +383,7 @@ Adds the widget's CSS class to its DOM node.
 
 > `protected` **addFileButtonText**(): `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L109)
+Defined in: [src/ui/editors/uploadeditors.tsx:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L202)
 
 Returns the text for the add-file button.
 
@@ -539,6 +580,24 @@ The change event handler.
 
 ***
 
+### chooseFile()
+
+> `protected` **chooseFile**(): `void`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L225)
+
+Opens the file chooser, as the add file button does.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`chooseFile`](FileUploadEditor.md#choosefile)
+
+***
+
 ### deferRender()
 
 > `protected` **deferRender**(): `boolean`
@@ -576,6 +635,46 @@ classes and its event handlers.
 #### Inherited from
 
 [`FileUploadEditor`](FileUploadEditor.md).[`destroy`](FileUploadEditor.md#destroy)
+
+***
+
+### dropHintDetail()
+
+> `protected` **dropHintDetail**(): `string`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:218](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L218)
+
+Returns the line under the text of the drop box, if any.
+
+#### Returns
+
+`string`
+
+The detail of the drop hint, from the dropHintDetail option.
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`dropHintDetail`](FileUploadEditor.md#drophintdetail)
+
+***
+
+### dropHintText()
+
+> `protected` **dropHintText**(): `string`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L210)
+
+Returns the text that the editor shows while it has no file.
+
+#### Returns
+
+`string`
+
+The text of the drop hint.
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`dropHintText`](FileUploadEditor.md#drophinttext)
 
 ***
 
@@ -617,7 +716,7 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L185)
+Defined in: [src/ui/editors/uploadeditors.tsx:324](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L324)
 
 Returns whether the editor is read-only.
 
@@ -637,7 +736,7 @@ True when read-only.
 
 > **get\_required**(): `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L219)
+Defined in: [src/ui/editors/uploadeditors.tsx:358](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L358)
 
 Returns whether the field is required.
 
@@ -657,7 +756,7 @@ True when required.
 
 > **get\_value**(): [`UploadedFile`](../interfaces/UploadedFile.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:235](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L235)
+Defined in: [src/ui/editors/uploadeditors.tsx:374](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L374)
 
 Returns the current uploaded file.
 
@@ -737,7 +836,7 @@ The matching attribute, or null.
 
 > `protected` **getDefaultAllowNonImage**(): `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:357](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L357)
+Defined in: [src/ui/editors/uploadeditors.tsx:499](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L499)
 
 Whether non-image files are allowed.
 
@@ -757,7 +856,7 @@ False for image editors.
 
 > **getEditValue**(`property`, `target`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L296)
+Defined in: [src/ui/editors/uploadeditors.tsx:435](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L435)
 
 Gets the edit value into a target object.
 
@@ -809,7 +908,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getToolButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
 
-Defined in: [src/ui/editors/uploadeditors.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L117)
+Defined in: [src/ui/editors/uploadeditors.tsx:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L234)
 
 Returns the toolbar buttons for the editor.
 
@@ -829,7 +928,7 @@ Tool button definitions.
 
 > `protected` **getUploadInputOptions**(): [`UploadInputOptions`](../interfaces/UploadInputOptions.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L78)
+Defined in: [src/ui/editors/uploadeditors.tsx:165](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L165)
 
 Returns the upload input options.
 
@@ -907,7 +1006,7 @@ True if a legacy template was rendered.
 
 > `protected` **populate**(): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L153)
+Defined in: [src/ui/editors/uploadeditors.tsx:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L264)
 
 Populates the file symbols from the current entity.
 
@@ -918,6 +1017,24 @@ Populates the file symbols from the current entity.
 #### Inherited from
 
 [`FileUploadEditor`](FileUploadEditor.md).[`populate`](FileUploadEditor.md#populate)
+
+***
+
+### removeFile()
+
+> `protected` **removeFile**(): `void`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L151)
+
+Removes the file, as the delete button and the remove button by the file do.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`removeFile`](FileUploadEditor.md#removefile)
 
 ***
 
@@ -961,11 +1078,32 @@ The rendered contents.
 
 ***
 
+### renderFileMenu()
+
+> `protected` **renderFileMenu**(): `HTMLElement`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:290](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L290)
+
+Renders the menu on the corner of the file, when the editor has no toolbar, which replaces and removes it. It is a
+dropdown of Bootstrap, like the field selection of the quick search.
+
+#### Returns
+
+`HTMLElement`
+
+The menu.
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`renderFileMenu`](FileUploadEditor.md#renderfilemenu)
+
+***
+
 ### set\_readOnly()
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L193)
+Defined in: [src/ui/editors/uploadeditors.tsx:332](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L332)
 
 Sets whether the editor is read-only.
 
@@ -991,7 +1129,7 @@ True to enable read-only mode.
 
 > **set\_required**(`value`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:227](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L227)
+Defined in: [src/ui/editors/uploadeditors.tsx:366](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L366)
 
 Sets whether the field is required.
 
@@ -1017,7 +1155,7 @@ True when required.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:255](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L255)
+Defined in: [src/ui/editors/uploadeditors.tsx:394](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L394)
 
 Sets the uploaded file.
 
@@ -1043,7 +1181,7 @@ The uploaded file to set.
 
 > **setEditValue**(`source`, `property`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:305](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L305)
+Defined in: [src/ui/editors/uploadeditors.tsx:444](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L444)
 
 Sets the edit value from a source object.
 
@@ -1120,7 +1258,7 @@ The continuation invoked with the result.
 
 > `protected` **updateInterface**(): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L173)
+Defined in: [src/ui/editors/uploadeditors.tsx:308](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L308)
 
 Updates the interface to reflect the current state.
 
@@ -1151,6 +1289,35 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 #### Inherited from
 
 [`FileUploadEditor`](FileUploadEditor.md).[`useIdPrefix`](FileUploadEditor.md#useidprefix)
+
+***
+
+### useToolbar()
+
+> `protected` **useToolbar**(`buttons`): `boolean`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L144)
+
+Returns whether the editor shows its toolbar instead of the drop box and the buttons by the file, see
+[FileUploadEditorOptions.toolbar](../interfaces/FileUploadEditorOptions.md#toolbar).
+
+#### Parameters
+
+##### buttons
+
+[`ToolButton`](../interfaces/ToolButton.md)[]
+
+The buttons of the toolbar, from getToolButtons.
+
+#### Returns
+
+`boolean`
+
+True to show the toolbar.
+
+#### Inherited from
+
+[`FileUploadEditor`](FileUploadEditor.md).[`useToolbar`](FileUploadEditor.md#usetoolbar)
 
 ***
 

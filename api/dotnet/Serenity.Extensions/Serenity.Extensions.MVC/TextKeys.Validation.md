@@ -19,6 +19,7 @@ public static class Validation
 | const [PasswordStrengthRequireNonAlphanumeric](TextKeys.Validation/PasswordStrengthRequireNonAlphanumeric.md) | Password must contain a non-alphanumeric character. |
 | const [PasswordStrengthRequireUppercase](TextKeys.Validation/PasswordStrengthRequireUppercase.md) | Password must contain an uppercase (A-Z) letter. |
 | const [TooManyRequests](TextKeys.Validation/TooManyRequests.md) | Too many attempts. Please wait a while and try again. |
+| static class [PermissionGrant](TextKeys.Validation.PermissionGrant.md) | The text keys under "Validation.PermissionGrant". |
 
 ## See Also
 

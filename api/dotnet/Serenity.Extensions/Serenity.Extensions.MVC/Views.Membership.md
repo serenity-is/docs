@@ -11,6 +11,7 @@ public static class Membership
 
 | name | description |
 | --- | --- |
+| static class [AccountEvents](Views.Membership.AccountEvents.md) | Provides view paths in the `Membership/AccountEvents` folder. |
 | static class [PasswordActions](Views.Membership.PasswordActions.md) | Provides view paths in the `Membership/PasswordActions` folder. |
 
 ## See Also

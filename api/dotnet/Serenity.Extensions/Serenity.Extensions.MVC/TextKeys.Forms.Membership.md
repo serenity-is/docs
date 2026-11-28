@@ -11,8 +11,11 @@ public static class Membership
 
 | name | description |
 | --- | --- |
+| static class [AccountSetup](TextKeys.Forms.Membership.AccountSetup.md) | The text keys under "Forms.Membership.AccountSetup". |
 | static class [ChangePassword](TextKeys.Forms.Membership.ChangePassword.md) | The text keys under "Forms.Membership.ChangePassword". |
 | static class [ForgotPassword](TextKeys.Forms.Membership.ForgotPassword.md) | The text keys under "Forms.Membership.ForgotPassword". |
+| static class [Impersonation](TextKeys.Forms.Membership.Impersonation.md) | The text keys under "Forms.Membership.Impersonation". |
+| static class [MyAccount](TextKeys.Forms.Membership.MyAccount.md) | The text keys under "Forms.Membership.MyAccount". |
 | static class [ResetPassword](TextKeys.Forms.Membership.ResetPassword.md) | The text keys under "Forms.Membership.ResetPassword". |
 | static class [SetPassword](TextKeys.Forms.Membership.SetPassword.md) | The text keys under "Forms.Membership.SetPassword". |
 

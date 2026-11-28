@@ -44,6 +44,14 @@ The `LoggingRow` base class exposes the four audit fields (`InsertUserId`, `Inse
 
 > `LoggingRow`'s `InsertDate` / `UpdateDate` fields are annotated with `[DateTimeKind(DateTimeKind.Utc)]` and stored in UTC. The `InsertUserId` / `UpdateUserId` fields are `object`-typed, so the user ID type can follow the configured `UserEntityOptions` (int, long, Guid or string) — see [Configurable User ID Mapping](../framework/data-access/mapping.md#configurable-user-id-mapping).
 
+The behavior writes the user who is *responsible* for the change: during [impersonation](../framework/authorization.md#impersonation-in-the-same-browser)
+that is the impersonator, not the impersonated user, which `ClaimsPrincipal.GetAuditIdentifier()`
+([AuthorizationExtensions](../api/dotnet/Serenity.Net.Core/Serenity/AuthorizationExtensions/GetAuditIdentifier.md))
+returns: the `Actor` of the identity when there is one, else the user of the principal. The permissions and the page stay
+those of the impersonated user. The capture log and the data audit log use the same identifier, so a custom behavior that
+writes the audit fields should use it too. The soft delete of the delete handler (`DeleteUserId`, or `UpdateUserId` of a
+row without a delete log) still writes the impersonated user in 10.9.0, which the next version fixes.
+
 See the [Save Request Handler](save_request_handler.md) for how these fields are set in the `SetInternalFieldsAsync` phase.
 
 ## Capture Log (Audit Trail)

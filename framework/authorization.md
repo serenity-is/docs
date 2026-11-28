@@ -52,12 +52,37 @@ Handles the core `IPermissionService.HasPermission` logic: valid-key and special
 
 - `GetUserRoles(ClaimsPrincipal user)` — **abstract**; return the role keys for a user. Most implementations query a user-role table.
 - `UserHasPermission(ClaimsPrincipal user, string permission)` — **abstract**; return `true`/`false` for a directly-granted/denied permission, or `null` if not assigned directly. The generic base class already reads this from `TUserPermissionRow`.
-- `IsSuperAdmin(ClaimsPrincipal user)` — virtual, defaults to `false`. Override to treat certain users (e.g. the `admin`/`superadmin` user) as having all permissions. This is the most common override.
+- `IsSuperAdmin(ClaimsPrincipal user)` — virtual; tells whether a user has all permissions. When the options are given
+to the constructor, it checks `PermissionServiceOptions.SuperAdmins` (`PermissionService:SuperAdmins`, `"admin"` by
+default, compared ignoring case, an empty list for none); without them it returns `false`, so a permission service that
+overrides it keeps its own rule.
 - `SuperAdminHasPermission(ClaimsPrincipal user, string permission)` — virtual, defaults to `true`; controls whether a super admin has a *specific* permission (you can restrict super admins from certain keys).
 - `IsAsterisk` / `IsQuestionMark` / `IsDeny` / `IsValidKey` — virtual; customize how the special permission keys (`*`, `?`, `DENY`, empty) are treated.
-- `IsImpersonationPermission` / `HasImpersonationPermission` — virtual; control which permission keys are treated as impersonation permissions and who may impersonate.
+- `IsImpersonationPermission` / `HasImpersonationPermission` — virtual; control which permission keys are treated as impersonation permissions and who may impersonate. `HasImpersonationPermission` gives it to the super admins by default.
 - `HasPermission(string permission)` — the entry point, which accepts a permission expression and checks each key with `HasPermissionKey`. It is **not** virtual since 10.8.0, see [Permission Expressions](#permission-expressions).
 - `HasPermissionKey(string permission)` — protected virtual; checks a single permission key. Override it instead of `HasPermission` so an override applies to every key of an expression.
+
+The templates pass the options to the permission service as the last, optional constructor parameter:
+
+```cs
+public class PermissionService(ITwoLevelCache cache, ISqlConnections sqlConnections, ITypeSource typeSource,
+    IUserAccessor userAccessor, IRolePermissionService rolePermissions,
+    IHttpContextItemsAccessor? httpContextItemsAccessor = null,
+    IOptions<PermissionServiceOptions>? options = null) :
+    BasePermissionService<UserPermissionRow, UserRoleRow>(cache, sqlConnections, typeSource,
+        userAccessor, rolePermissions, httpContextItemsAccessor, options)
+{
+}
+```
+
+```json
+"PermissionService": {
+  "SuperAdmins": "admin, ops"
+}
+```
+
+Usernames are separated by commas, semicolons or spaces. The list is a text rather than an array, because a settings file or
+an environment variable replaces a text as a whole, where the items of an array are merged by their index.
 
 Related caches you can tune on the generic base class: `GetUserPermissionsCacheKey`, `GetUserPermissionsCacheGroupKey`, `GetUserPermissionsCacheDuration`, and `LoadUserPermissions`.
 
@@ -75,6 +100,7 @@ Implements `IPermissionKeyLister.ListPermissionKeys(includeRoles)`, enumerating 
 
 - `GetCacheKey` / `GetCacheDuration` / `GetCacheGroupKey` — virtual; control caching.
 - `GetNestedPermissions` / `GetAssemblyPermissions` / `GetPermissionsFromType` — virtual; customize where permission keys are collected from.
+- `IsPrivatePermission(string key)` — virtual; tells which keys are left out because the permission service decides them by itself and can't be granted, by default the ones that start with `ImpersonateAs`. `GetPrivatePermissions` is the older list that only holds `ImpersonateAs` itself.
 
 #### [BaseUserRetrieveService&lt;TRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseUserRetrieveService-1.md)
 
@@ -209,7 +235,8 @@ and [IRoleListService](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/IRo
 They **select only what a list item needs**, so nothing like a password hash is loaded, and they only give the data — the
 endpoint exposing them needs its own permission. Ids and usernames are chunked (500 at a time) to stay below the
 parameter limits, normalized usernames are used when the row has them, and users asked for by id or username are listed
-whatever their state. Register them with `AddUserListService` / `AddRoleListService`:
+whatever their state. `ContainsText` searches the username, the display name and the email address; the email is compared in
+its normalized form when the row has `INormalizedEmailRow`, like the username. Register them with `AddUserListService` / `AddRoleListService`:
 
 ```cs
 services.AddUserListService<AppServices.UserListService>();
@@ -364,6 +391,55 @@ public static class PermissionKeys
 ```
 
 > Implicit permissions are currently implemented in the premium (StartSharp) application. See [Implicitly Granted Permissions](../startsharp/features/implicitly-granted-permissions.md).
+
+### Validating Permission Grants
+
+An administrator who can manage users and roles could grant any permission, also one the administrator did not have, and
+change the account of anyone. `IPermissionGrantValidator` of Serenity.Extensions lets an application limit both, by the
+`PermissionGrants` settings of [PermissionGrantOptions](../api/dotnet/Serenity.Extensions/Serenity.Extensions/PermissionGrantOptions.md):
+
+```json
+"PermissionGrants": {
+  "Grantable": "*",
+  "HolderOnly": "Administration:*",
+  "SuperAdminOnly": "Administration:Security, Administration:Credentials"
+}
+```
+
+| Tier | Who can grant or revoke it |
+| --- | --- |
+| `Grantable` | Anyone who manages permissions, also without having it. |
+| `HolderOnly` | Only who has it. |
+| `SuperAdminOnly` | Only a super admin. |
+
+- The lists are permission key patterns ([PermissionPattern](../api/dotnet/Serenity.Extensions/Serenity.Extensions/PermissionPattern.md)),
+  where `*` matches any text, separated by commas, semicolons or spaces, like `SuperAdmins`.
+- A key gets the most restrictive [tier](../api/dotnet/Serenity.Extensions/Serenity.Extensions/PermissionGrantTier.md)
+  whose pattern matches it, so a broad `Grantable` never loosens a stricter one. A key that matches none is `HolderOnly`.
+- `Grantable` is `*` when it is not set, so without the section everything is grantable, as before. A permission is checked
+  together with the ones it implies (see above).
+
+```cs
+services.AddPermissionGrants(); // registers IPermissionGrantValidator
+```
+
+- `ValidateGrants(keys)` throws when one of the permissions that change can't be granted or revoked, and asks for the
+  password confirmation of [IElevationHandler](#account-elevation) when one of them is sensitive (`IsSensitive`, i.e. not
+  `Grantable` by itself or by an implied permission), also for a super admin.
+- `ValidateListed(keys)` throws when one of the added keys is not one that the `IPermissionKeyLister` lists, e.g. a private
+  key like `ImpersonateAs`, a marker like `*`, a typo, or a role key like `Role:Administrators`, which would give the
+  permissions of a role without being a member. It applies to super admins too; a key that is no longer listed can still be
+  removed, so a permission of a removed module can be cleaned up.
+- `ValidateUser(user)` throws when the account of a user can't be changed: only someone who could grant all the permissions
+  of the user can change the password, two-factor authentication, username, email or status of the account, or delete it, so
+  a security admin can't take over the account of someone with more rights. Changing the own account is always allowed. The
+  permissions of a user come from an `IUserGrantedPermissionsProvider` (and of a role from an
+  `IRoleGrantedPermissionsProvider`), which the application implements, as the tables that hold them belong to it.
+- `GetDenial(key)` / `GetUserDenial(user)` return the reason instead of throwing, for pages that show the permissions that
+  the current user can't grant as read-only.
+
+The `Extensions/PermissionGrant/List` endpoint (`PermissionGrantListRequest` / `PermissionGrantListResponse`) returns the
+deny list for a set of permission keys, so a page can tell which ones it can't grant without asking the validator for each.
 
 ### Special Permission Keys
 
@@ -553,18 +629,47 @@ public class SomeHandler : IRequestHandler
 }
 ```
 
-## Login As (also called impersonation)
-StartSharp also provides an option to log in as (e.g. impersonate) another user on the user administration page:
+## Impersonation in the Same Browser
 
-![Impersonate user](img/impersonate-user.png)
+StartSharp lets an administrator sign in as another user to help them, without leaving the own account: the impersonator
+confirms the own password, the pages are those of the impersonated user, and a banner at the bottom of the pages returns to
+the own account and the page the impersonation began on.
 
-By default, only the super admin (e.g. `admin` user) can perform this action. 
+- **Who can impersonate whom** is decided by the `IImpersonationPolicy`s (common-features): a denial of any wins, else at
+  least one must allow it, so nobody impersonates unless a policy says so. The default policy (Pro) denies the super admins
+  as targets, and lets the holders of `Impersonation:Permission` (`Administration:Impersonate` by default, a super admin only
+  permission in StartSharp) impersonate the users whose permissions they could grant, so nobody gets rights they don't have.
+  An application adds its own policies, e.g. a teacher who impersonates the own students, with
+  `services.TryAddEnumerable(ServiceDescriptor.Singleton<IImpersonationPolicy, MyPolicy>())`.
+- `IImpersonationManager` asks the policies and tells whether impersonation is on (`Impersonation:Enabled`), and
+  `GetDenial(impersonator, target)` returns why an impersonation is not allowed, localized. The Pro implementation also ends
+  an impersonation after `Impersonation:TimeLimitMinutes` (60).
+- **The security of the account** is not available while impersonating: the actions with
+  [NotDuringImpersonation](../api/dotnet/Serenity.Extensions/Serenity.Extensions/NotDuringImpersonationAttribute.md) (the
+  password, the two-factor authentication, the external logins, the sessions) and the actions that ask for the password are
+  refused with the `RestrictedCode` (`"ImpersonationRestricted"`) code, which `ValidateNotImpersonating` throws.
+- **The audit** is of the impersonator: the audit fields (`InsertUserId`, `UpdateUserId`), the capture log, the data audit
+  log and the account events use `ClaimsPrincipal.GetAuditIdentifier()`, which returns the actor of the identity when there
+  is one, while the permissions and the pages stay those of the impersonated user. The exception log keeps the impersonated
+  user, with the impersonator in the details of the event. A soft delete (`DeleteUserId`, or `UpdateUserId` of a row
+  without a delete log) still writes the impersonated user in 10.9.0, which the next version fixes.
+- **The impersonation has a session of its own** (`AccountSession.ImpersonatorUserId`), which ends with the session of the
+  impersonator; `Impersonation:Enabled = false` returns the impersonators to their own accounts at their next request.
+- The activity shows when it began and ended (`ImpersonationStarted` / `ImpersonationEnded`).
 
-You may right-click the spy icon next to a username, and use the `open-in new incognito window` menu item. 
+```json
+"Impersonation": {
+  "Enabled": true,
+  "TimeLimitMinutes": 60
+}
+```
 
-![Impersonated user](img/impersonated-user.png)
+> **Breaking change:** the link of `~/Account/ImpersonateAs` and the impersonation token of the user row are removed in
+> StartSharp 10.9.0; the impersonation is done with the `CanImpersonate`, `Impersonate` and `EndImpersonation` actions of
+> `ImpersonationPageBase` (`services.AddImpersonation()`). See [Login As User](../startsharp/features/login-as-user.md).
 
-We don't allow opening in the same browser window, as this would effectively mean signing the current user out.
+The transient `IImpersonator` described above is a different feature: it runs a block of code as another user inside the
+application, without a sign-in, and it does not create a session or a banner.
 
 ## Transiently Granting Permissions
 
@@ -613,16 +718,46 @@ Some operations are sensitive enough that they should require the user to re-con
 
 The feature is built on a few types in the Extensions packages:
 
-- [RequiresElevationAttribute](../api/dotnet/Serenity.Extensions/Serenity.Web/RequiresElevationAttribute.md) (in `Serenity.Web`) — an action filter you place on a page action, a controller, or a service endpoint method. When the request has no valid elevation token it either redirects the user to the elevation page (for GET requests) or throws a `RequiresElevation` `ValidationError` (for non-GET requests).
+- [RequiresElevationAttribute](../api/dotnet/Serenity.Extensions/Serenity.Web/RequiresElevationAttribute.md) (in `Serenity.Web`) — an action filter you place on a page action, a controller, or a service endpoint method. When the request has no valid elevation token, a GET request is redirected to the elevation page (`~/Account/Elevate?returnUrl=...`), and any other request throws a `RequiresElevation` `ValidationError`. A user without a password goes to the set password page instead (`~/Account/SetPassword?reason=elevate`), unless a linked external provider can confirm the action, which the elevation page offers (see below). While the user is impersonated, a GET page gets a `403` with the `ImpersonationRestricted` message, as the impersonator can't confirm the password of the impersonated user.
 - [IElevationHandler](../api/dotnet/Serenity.Extensions/Serenity.Abstractions/IElevationHandler.md) (in `Serenity.Abstractions`) — the abstraction behind the feature: `AppendElevationTokenToCookies()`, `ValidateElevationToken()`, and `DeleteToken()`.
-- [DefaultElevationHandler](../api/dotnet/Serenity.Extensions/Serenity.Extensions/DefaultElevationHandler.md) (in `Serenity.Extensions`) — the default implementation, which issues a short-lived token stored in an HttpOnly cookie. Register it with [AddElevationHandler()](../api/dotnet/Serenity.Extensions/Serenity.Extensions.DependencyInjection/ElevationServiceCollectionExtensions/AddElevationHandler.md).
-- `AccountElevationPageBase` (in `Serenity.Pro.Extensions`) — a base controller that renders the page where the user enters their password to confirm access and, on success, appends the elevation token.
+- [DefaultElevationHandler](../api/dotnet/Serenity.Extensions/Serenity.Extensions/DefaultElevationHandler.md) (in `Serenity.Extensions`) — the default implementation, which issues a token that works for 15 minutes, stored in an HttpOnly cookie. Register it with [AddElevationHandler()](../api/dotnet/Serenity.Extensions/Serenity.Extensions.DependencyInjection/ElevationServiceCollectionExtensions/AddElevationHandler.md). A missing, expired or invalid token all get the `RequiresElevation` code (`DefaultElevationHandler.RequiresElevationCode`), so a page can recognize and recover them.
+- `AccountElevationPageBase` (in `Serenity.Pro.Extensions`) — a base controller that renders the page where the user enters their password to confirm access and, on success, appends the elevation token. Its `ElevationOptions` action tells what the user can confirm with (a password, and the external providers of `IExternalElevationProviders`), and `ElevateExternal` (of `OpenIdClientControllerBase`, registered by `services.AddExternalLoginElevation<TUserExternalLoginRow>()`) starts a confirmation with one.
 
 > **Note:** The elevation UI — the `AccountElevationPageBase` controller and the page where the user re-enters their password — is provided by **Serenity.Pro.Extensions**, a premium package. This means the elevation feature is available in **StartSharp** but **not in Serene** (the free, open-source template). The `RequiresElevationAttribute` / `IElevationHandler` / `DefaultElevationHandler` base types are available generally, but in a Serene app you'd need to provide your own elevation page to use them end-to-end.
 
 `DefaultElevationHandler` stores the identifier of the user in the elevation token as a string, so elevation works for the
 applications that configure `Guid`, 64-bit or string user ids with `UserEntityOptions` (a token issued by an earlier version
 with an integer id no longer validates, which does not matter as it expires in 15 minutes).
+
+A user without a password, e.g. one who signs in with an external provider, can't confirm one. When the service is called
+and the user has no password, the error carries the `NoPassword` argument
+([DefaultElevationHandler.NoPasswordArgument](../api/dotnet/Serenity.Extensions/Serenity.Extensions/DefaultElevationHandler/NoPasswordArgument.md)),
+which the page handles by asking the user to set a password, or to confirm with a linked provider.
+
+On the client, the `RequiresElevation` code is handled by `addServiceErrorRecovery` of corelib, which asks the user to
+confirm the action and calls the service again, once. See [Recovering From Errors](../framework/service-calls.md#recovering-from-errors).
+
+### Confirming With an External Provider
+
+A user who signs in with an external provider, e.g. Google, may have no password of the application. Such a user can
+confirm a sensitive action by signing in again to a provider that is linked to the account, through
+[IExternalElevationProviders](../api/dotnet/Serenity.Extensions/Serenity.Extensions/IExternalElevationProviders.md):
+
+- The provider opens in a popup, so the page keeps what is not saved and the action is done again when it is confirmed, or
+  in the same window when the popup is blocked.
+- The provider is asked for a new sign-in (`max_age=0`, `prompt=login`). When it tells the time of the sign-in (`auth_time`),
+  the time must be within `OpenIdSettings.ElevationMaxAuthAgeSeconds` (300), and the account of the provider must be the one
+  linked to the user.
+- None of the built-in providers tells the time: Google, for example, has no `auth_time` in its identity tokens and reuses
+  its session. A provider is offered only when its settings allow it (`OpenIdSettings:ExternalProviders:<name>:AllowElevation`), which
+  trusts it without the time; the confirmation then proves that the browser is signed in to the linked account, which is
+  weaker than the password. `ExternalElevation.DefaultProviders` lists the providers that report the time and need no
+  setting.
+- The external login feature of the application registers the providers; `ExternalElevationProvider` describes one
+  (`Name`, `DisplayName`).
+
+See [Confirming With Google Instead of the Password](../release-notes/10.9.0.md#confirming-with-google-instead-of-the-password-startsharp)
+for the StartSharp setup.
 
 To use elevation in a StartSharp application, see [Account Elevation](../startsharp/features/account-elevation.md).
 
@@ -649,3 +784,6 @@ StartSharp and Serene use this in their `UserPasswordValidator` to block brute-f
 
 `Throttler` counts per its key, which is usually a username. To limit the account endpoints themselves per client IP
 address, before any account logic runs, use the account rate limiter described in [Account Rate Limiting](security.md#account-rate-limiting).
+
+The account features built on these abstractions — the sign-in policies, the account setup requirements, the account
+events, the sessions and the invitations — are described in [Accounts, Sessions and Sign-in](accounts.md).

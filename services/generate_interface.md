@@ -55,6 +55,13 @@ namespace MyProject.Administration;
 public interface IRoleSaveHandler : ISaveHandlerAsync<MyRow> { }
 ```
 
+## Nullable Context
+
+The generated interface follows the nullable context of the project, which the generator takes from the `Nullable` MSBuild
+property, so a handler with nullable annotations, e.g. a `string?` parameter, generates a matching interface
+(`string?` stays `string?`) instead of one without a nullable context. Without it, a nullable annotation in a project that
+enables nullable reference types caused CS8669 warnings in the generated code.
+
 ## Interface Members
 
 Public members of the class become interface members. Mark a member with [NonInterfaceMember](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/NonInterfaceMemberAttribute.md) to exclude it from the generated interface.

@@ -15,4 +15,4 @@ public static class EmailServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[EmailServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/92150d6b764ad8f79a8ec5babb40d53390a52457/common-features/src/extensions/Modules/EmailSender/EmailServiceCollectionExtensions.cs)*
+* **Source:** *[EmailServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Modules/EmailSender/EmailServiceCollectionExtensions.cs)*

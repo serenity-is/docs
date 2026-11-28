@@ -6,6 +6,9 @@ Serenity uses a global localization table to resolve localized strings on the cl
 
 Localized strings are stored in a global table keyed by text keys (e.g. `"Dialogs.YesButton"`). The table is populated from server-side localization scripts and can be extended at runtime with `addLocalText`.
 
+Keys are grouped by their first segment, e.g. `Dialogs.`, `Forms.`, `Db.`, `Site.`, or `Pages.` for the pages of feature
+assemblies, and the server decides which of them a user receives, see [Text Key Roots and Packages](localization.md#text-key-roots-and-packages).
+
 ## Resolving Text
 
 ### localText

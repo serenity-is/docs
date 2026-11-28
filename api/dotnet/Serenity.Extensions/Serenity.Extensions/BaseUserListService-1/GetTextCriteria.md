@@ -1,6 +1,6 @@
 # BaseUserListService&lt;TRow&gt;.GetTextCriteria method
 
-Gets the criteria for the text that the username or the display name should contain, if there is one.
+Gets the criteria for the text that the username, the display name or the email address should contain, if there is one.
 
 ```csharp
 protected virtual BaseCriteria GetTextCriteria(TRow row, UserListOptions options)

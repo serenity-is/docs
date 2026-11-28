@@ -137,6 +137,22 @@ When `LocalTextPermissions:Enabled` is on, the client receives only the texts th
 `AlwaysInclude`, or protected differently with `Restrict`, see
 [Filtering Local Texts by Permission](../framework/localization.md#filtering-local-texts-by-permission).
 
+## Upload Editors
+
+### There is no select or delete button on a file field
+
+Since 10.9.0 the upload editors have no toolbar by default: while the field is empty they show a drop box that opens the file
+chooser when clicked, and a single file editor with a file shows a menu on the corner of the file to replace or remove it. Do
+not look for the old buttons; to bring the toolbar back, set the `toolbar` option of the editor (or of the field,
+`[ImageUploadEditor(Toolbar = true)]`), or set `FileUploadEditor.defaults.toolbar` /
+`MultipleFileUploadEditor.defaults.toolbar` in a script init file for all of them. See
+[Editors](../editors/readme.md#file-editors).
+
+### A file dropped on a read-only editor is ignored
+
+The editors check their read-only state when a file is dropped or pasted, and also ignore a file that finishes uploading
+after they became read-only, so that a disabled editor can't change its value.
+
 ## See Also
 
 - [Frontend Patterns Cookbook](frontend-patterns-cookbook.md) — complete working examples.

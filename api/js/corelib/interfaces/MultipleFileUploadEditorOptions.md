@@ -2,7 +2,7 @@
 
 # Interface: MultipleFileUploadEditorOptions
 
-Defined in: [src/ui/editors/uploadeditors.tsx:365](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L365)
+Defined in: [src/ui/editors/uploadeditors.tsx:507](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L507)
 
 Options for the [MultipleFileUploadEditor](../classes/MultipleFileUploadEditor.md).
 
@@ -30,7 +30,7 @@ Whether non-image files are allowed.
 
 > `optional` **displayFileName**: `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L13)
+Defined in: [src/ui/editors/uploadeditors.tsx:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L64)
 
 Whether to display the original file name.
 
@@ -40,11 +40,40 @@ Whether to display the original file name.
 
 ***
 
+### dropHint?
+
+> `optional` **dropHint**: `string`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L60)
+
+The text of the drop box while the editor has no file, in place of "Drop a file here or click to choose" (or
+"Drop files here..." for a multiple editor), as a text or a local text key.
+
+#### Inherited from
+
+[`FileUploadEditorOptions`](FileUploadEditorOptions.md).[`dropHint`](FileUploadEditorOptions.md#drophint)
+
+***
+
+### dropHintDetail?
+
+> `optional` **dropHintDetail**: `string`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L62)
+
+A line under the text of the drop box, e.g. the kind or the size of the files, as a text or a local text key.
+
+#### Inherited from
+
+[`FileUploadEditorOptions`](FileUploadEditorOptions.md).[`dropHintDetail`](FileUploadEditorOptions.md#drophintdetail)
+
+***
+
 ### jsonEncodeValue?
 
 > `optional` **jsonEncodeValue**: `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:367](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L367)
+Defined in: [src/ui/editors/uploadeditors.tsx:509](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L509)
 
 Whether to JSON-encode the value.
 
@@ -148,11 +177,28 @@ The name of the property holding the original file name.
 
 ***
 
+### toolbar?
+
+> `optional` **toolbar**: `boolean`
+
+Defined in: [src/ui/editors/uploadeditors.tsx:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L55)
+
+Whether the editor shows its toolbar with the select file (and delete) buttons, as it did before, instead of a
+drop box while it has no file and buttons by its files. By default it shows it only when its toolbar has buttons
+of its own besides the built-in ones, e.g. ones that a subclass adds in getToolButtons. The default can be changed
+for all the editors with `FileUploadEditor.defaults.toolbar` and `MultipleFileUploadEditor.defaults.toolbar`.
+
+#### Inherited from
+
+[`FileUploadEditorOptions`](FileUploadEditorOptions.md).[`toolbar`](FileUploadEditorOptions.md#toolbar)
+
+***
+
 ### uploadIntent?
 
 > `optional` **uploadIntent**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L15)
+Defined in: [src/ui/editors/uploadeditors.tsx:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L66)
 
 Upload intent for the upload service.
 
@@ -166,7 +212,7 @@ Upload intent for the upload service.
 
 > `optional` **uploadUrl**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L17)
+Defined in: [src/ui/editors/uploadeditors.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L68)
 
 Upload URL.
 
@@ -180,7 +226,7 @@ Upload URL.
 
 > `optional` **urlPrefix**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L19)
+Defined in: [src/ui/editors/uploadeditors.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L70)
 
 URL prefix for file links.
 

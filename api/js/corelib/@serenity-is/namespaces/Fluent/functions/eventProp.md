@@ -4,7 +4,7 @@
 
 > **eventProp**(`event`, `prop`): `any`
 
-Defined in: [src/base/fluent.ts:811](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L811)
+Defined in: [src/base/fluent.ts:813](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L813)
 
 Reads a property from the event, falling back to wrapped/original event containers.
 

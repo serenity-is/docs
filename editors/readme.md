@@ -75,7 +75,7 @@ The `PropertyGrid` uses these interfaces to load entity values into editors and 
 | [EnumEditor](../api/js/corelib/classes/EnumEditor.md) | Dropdown from an enum or a `StringEnum`; the `flags` option stores the OR of the selected members. |
 | [ComboboxEditor](../api/js/corelib/classes/ComboboxEditor.md) | Combobox with search, the base of the select, enum, lookup and service lookup editors. |
 | [RadioButtonEditor](../api/js/corelib/classes/RadioButtonEditor.md) | Radio button group. |
-| [BooleanEditor](../api/js/corelib/classes/BooleanEditor.md) | Checkbox; the `labelPosition` option places the caption after it (`start`, `end`, `endAligned`). |
+| [BooleanEditor](../api/js/corelib/classes/BooleanEditor.md) | Checkbox; the `labelPosition` option places the caption after it (`start`, `end`, `endAligned`), and `switch` shows a switch instead. |
 | [CheckTreeEditor](../api/js/corelib/classes/CheckTreeEditor.md) | Checkbox tree. |
 
 ### Combobox Options
@@ -87,6 +87,7 @@ The combobox based editors (select, enum, lookup and service lookup) share the o
 | --- | --- |
 | `checkList` | Shows a multiple editor as a checklist instead of one choice per selected item: the results get check boxes, the first item selects all the shown results (or clears them, see `selectAll`), and the selection is a summary (`maxSummaryItems`). Implies `multiple`, see [Forms & Editors](../framework/forms-editors.md#checklists). |
 | `placeholderIcon` | The icon shown when nothing is selected. |
+| `autoComplete` | Lets the user enter a value that is not one of the items, e.g. a free text on a `SelectEditor`. Any combobox editor takes it; before 10.9.0 only the in-place add options declared it. |
 | `textKeyField` | The field of an item that holds its local text key (or `"text"` when the text is its key), so the editor localizes it. |
 | `cssClassField` | The field of an item that holds its CSS class, e.g. `text-danger`. |
 | `dropdownAutoWidth` | Sizes the dropdown to its widest item, up to a `max-width` from the styles, instead of the control. On by default for a checklist, and for the comboboxes that quick filters create, so long results are not clipped. |
@@ -109,12 +110,26 @@ See [Lookup Editors](lookup-editors.md) for details.
 
 ### File Editors
 
+The upload editors have no toolbar by default. While they have no file, they show a drop box that says "Drop a file here or
+click to choose" ("Drop files here or click to choose" for the multiple ones), which opens the file chooser when clicked and is highlighted while
+files are dragged over it (see [Uploads](../services/upload.md)).
+
 | Editor | Description |
 | --- | --- |
 | [FileUploadEditor](../api/js/corelib/classes/FileUploadEditor.md) | Single file upload. |
 | [MultipleFileUploadEditor](../api/js/corelib/classes/MultipleFileUploadEditor.md) | Multiple file upload. |
 | [ImageUploadEditor](../api/js/corelib/classes/ImageUploadEditor.md) | Single image upload. |
 | [MultipleImageUploadEditor](../api/js/corelib/classes/MultipleImageUploadEditor.md) | Multiple image upload. |
+
+- A single file editor with a file shows a menu on the corner of the file to replace or remove it, and a multiple one a tile
+  after its files that adds more.
+- The `toolbar` option brings back the toolbar with the select file and delete buttons, for one editor, or for all of them
+  with `FileUploadEditor.defaults.toolbar` and `MultipleFileUploadEditor.defaults.toolbar`. It is also kept for an editor
+  whose `getToolButtons` adds buttons of its own. Override `useToolbar` to decide it in code.
+- `dropHint` and `dropHintDetail` change the text of the drop box, as a text or a local text key, and add a line under it.
+- The editors ignore files dropped or pasted while they are read-only, and a file that finishes uploading after they became
+  read-only. They raise the change event when a file is uploaded, removed or deleted, so a form that tracks unsaved changes
+  notices it; setting the value in code does not raise it.
 
 ### Rich Text Editors
 

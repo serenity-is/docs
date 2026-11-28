@@ -52,6 +52,11 @@ All upload editor attributes derive from `BaseUploadEditorAttribute`, which expo
 - `ThumbWidth`/`ThumbHeight`, `ThumbSizes`, `ThumbMode`, `ThumbQuality`, `ThumbBackColor`.
 - `CopyToHistory` — archive the previous file instead of deleting it.
 - `JsonEncodeValue` — multiple editors store the file list as a JSON array.
+- `DropHint` / `DropHintDetail` — the text of the drop box that the editor shows while it has no file (or a local text key),
+  and an optional line under it, instead of the default "Drop a file here or click to choose".
+- `Toolbar` — keeps the toolbar with the select file and delete buttons, instead of the drop box and the menu or tile by the
+  files. Off by default; set it for one editor, or for all of them with `FileUploadEditor.defaults.toolbar` and
+  `MultipleFileUploadEditor.defaults.toolbar`. See [Editors](../editors/readme.md#file-editors).
 
 For multiple uploads, each item in the stored JSON array is an [`UploadedFile`](../api/dotnet/Serenity.Net.Services/Serenity.Services/UploadedFile.md) with `Filename` and `OriginalName`. The `FilenameFormat` pattern is expanded by [UploadFormatting](../api/dotnet/Serenity.Net.Services/Serenity.Web/UploadFormatting.md) (`FormatFilename`), which substitutes the entity ID, group key, random code, date, and original file name.
 

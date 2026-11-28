@@ -4,7 +4,7 @@
 
 > `const` **untracked**: \<`T`\>(`fn`) => `T`
 
-Defined in: [../domwise/dist/index.d.ts:3383](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3383)
+Defined in: [../domwise/dist/index.d.ts:3385](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3385)
 
 Reads signal values without creating a dependency tracking context.
 Re-exported from `@preact/signals-core`.

@@ -7,6 +7,14 @@ Default implementation of [`IElevationHandler`](../Serenity.Abstractions/IElevat
 public class DefaultElevationHandler : BaseRequestHandler, IElevationHandler
 ```
 
+| parameter | description |
+| --- | --- |
+| context | The request context. |
+| httpContextAccessor | Gives the request, with the cookie of the token. |
+| dataProtectionProvider | Protects the token. |
+| systemClock | Gives the time. |
+| userRetriever | Gives the current user, to tell when the user has no password to confirm, see [`NoPasswordArgument`](./DefaultElevationHandler/NoPasswordArgument.md). |
+
 ## Public Members
 
 | name | description |
@@ -16,9 +24,11 @@ public class DefaultElevationHandler : BaseRequestHandler, IElevationHandler
 | [DeleteToken](DefaultElevationHandler/DeleteToken.md)() |  |
 | [ValidateElevationToken](DefaultElevationHandler/ValidateElevationToken.md)() |  |
 | const [ElevationTokenDuration](DefaultElevationHandler/ElevationTokenDuration.md) | The duration in minutes that an elevation token remains valid. |
+| const [NoPasswordArgument](DefaultElevationHandler/NoPasswordArgument.md) | The arguments of the [`RequiresElevationCode`](./DefaultElevationHandler/RequiresElevationCode.md) error for a user who has no password to confirm, e.g. one who signs in with an external provider, whom a page asks to set a password instead. |
+| const [RequiresElevationCode](DefaultElevationHandler/RequiresElevationCode.md) | The error code of the validation error for a missing, expired or invalid elevation token, which a page handles by asking for the password, and calling the service again. |
 
 ## See Also
 
 * class [BaseRequestHandler](../../Serenity.Net.Services/Serenity.Services/BaseRequestHandler.md)
 * interface [IElevationHandler](../Serenity.Abstractions/IElevationHandler.md)
-* **Source:** *[DefaultElevationHandler.cs](https://github.com/serenity-is/Serenity/blob/487e83de4af6e2aff54ef6dadae6cc3900712cdd/common-features/src/extensions/Modules/Elevation/DefaultElevationHandler.cs)*
+* **Source:** *[DefaultElevationHandler.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/Elevation/DefaultElevationHandler.cs)*

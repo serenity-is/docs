@@ -120,6 +120,10 @@ Children can be strings, numbers, DOM nodes, arrays, or signals. `false`, `null`
 <div>{document.querySelectorAll("span")}</div>
 ```
 
+A child can be any `Node` (`ComponentChild`), so a value that a function types as `Node | string`, e.g. the result of a
+formatter, can be put in JSX without a cast. Before 10.9.0 only the listed node types were accepted, and the runtime appended
+others anyway.
+
 Signal children create reactive text nodes that update in place (see [Signals and Reactivity](signals.md)).
 
 ## Refs

@@ -2,7 +2,7 @@
 
 # Interface: CustomElementsHTML
 
-Defined in: [types/jsx-namespace.d.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L51)
+Defined in: [types/jsx-namespace.d.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L53)
 
 Augment to declare custom HTML element tag/type mappings.
 

@@ -29,6 +29,21 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
+The StartSharp template also registers the account features described in [Accounts, Sessions and Sign-in](accounts.md):
+
+```cs
+services.AddPermissionGrants();          // limits who can grant which permissions
+services.AddSingleton<IUserGrantedPermissionsProvider, AppServices.UserGrantedPermissionsProvider>();
+services.AddSingleton<IRoleGrantedPermissionsProvider, AppServices.RoleGrantedPermissionsProvider>();
+services.AddAccountEvents();             // emails the users about the changes of their accounts
+services.AddAccountEventLog();           // stores them, for the activity tabs
+services.AddAccountSessionStore();       // ties the sign-in cookies to sessions
+services.AddImpersonation();             // signing in as another user in the same browser
+services.AddInvitations();               // invitations to sign up by email
+services.AddMyAccount();                 // the my account page and its password link
+services.AddAccountSetup();              // the pages a user must finish before using the application
+```
+
 And `Configure` sets up the request pipeline:
 
 ```cs

@@ -18,4 +18,4 @@ public class RequiresElevationAttribute : Attribute, IResourceFilter
 
 ## See Also
 
-* **Source:** *[RequiresElevationAttribute.cs](https://github.com/serenity-is/Serenity/blob/72b12ffb07e0792856320c825701db0522a3894b/common-features/src/extensions/Modules/Elevation/RequiresElevationAttribute.cs)*
+* **Source:** *[RequiresElevationAttribute.cs](https://github.com/serenity-is/Serenity/blob/d6c82fa21019f44e8a19b061dcfb92d9b8c3a439/common-features/src/extensions/Modules/Elevation/RequiresElevationAttribute.cs)*

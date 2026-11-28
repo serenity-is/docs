@@ -361,7 +361,7 @@ Default configuration for grouping information
 
 > **get** **idField**(): `string`
 
-Defined in: [src/slick/remoteview.ts:1971](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1971)
+Defined in: [src/slick/remoteview.ts:1974](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1974)
 
 ##### Deprecated
 
@@ -379,7 +379,7 @@ The ID property name.
 
 > **addData**(`data`): `boolean`
 
-Defined in: [src/slick/remoteview.ts:1697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1697)
+Defined in: [src/slick/remoteview.ts:1700](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1700)
 
 Adds data received from the server to the view.
 
@@ -433,7 +433,7 @@ The item to add.
 
 > `protected` **applyResponse**(`data`): `boolean` \| `void`
 
-Defined in: [src/slick/remoteview.ts:1739](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1739)
+Defined in: [src/slick/remoteview.ts:1742](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1742)
 
 Sets the paging state and the items of the view from a response, which replace the ones it has. A view that loads its
 rows in another way, e.g. by appending them, can override it.
@@ -572,7 +572,7 @@ The ID of the item to delete.
 
 > **destroy**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1913](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1913)
+Defined in: [src/slick/remoteview.ts:1916](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1916)
 
 Stops the view, which is what a grid does when it is destroyed: the rows it asked for that arrive after that are
 ignored, and it notifies nothing, as what it notified may not be there anymore.
@@ -741,7 +741,7 @@ Array of grouping information.
 
 > **getGroupItemMetadataProvider**(): `GroupItemMetadataProvider`
 
-Defined in: [src/slick/remoteview.ts:1939](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1939)
+Defined in: [src/slick/remoteview.ts:1942](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1942)
 
 Gets the group item metadata provider.
 
@@ -941,7 +941,7 @@ The item metadata, or null.
 
 > **getItemMetadataCallback**(): (`item`, `row`) => `ItemMetadata`\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:1955](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1955)
+Defined in: [src/slick/remoteview.ts:1958](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1958)
 
 Gets the callback for retrieving item metadata.
 
@@ -1194,7 +1194,7 @@ The item to insert.
 
 > `protected` **keepServerTotals**(): `boolean`
 
-Defined in: [src/slick/remoteview.ts:1793](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1793)
+Defined in: [src/slick/remoteview.ts:1796](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1796)
 
 Whether the request that is being made keeps the server totals of the previous one instead of asking for them again,
 which is for a view whose request matches the same rows, e.g. one that loads the rows after the ones it has. It is
@@ -1282,7 +1282,7 @@ Array of item IDs
 
 > **populate**(): `boolean`
 
-Defined in: [src/slick/remoteview.ts:1801](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1801)
+Defined in: [src/slick/remoteview.ts:1804](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1804)
 
 Loads data from the server using the configured URL and parameters.
 
@@ -1302,7 +1302,7 @@ False if the operation was cancelled or no URL is configured.
 
 > **populateLock**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1920](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1920)
+Defined in: [src/slick/remoteview.ts:1923](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1923)
 
 Locks population to prevent automatic data loading.
 
@@ -1320,7 +1320,7 @@ Locks population to prevent automatic data loading.
 
 > **populateUnlock**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1927](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1927)
+Defined in: [src/slick/remoteview.ts:1930](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1930)
 
 Unlocks population; executes pending populate calls if any.
 
@@ -1338,7 +1338,7 @@ Unlocks population; executes pending populate calls if any.
 
 > **refresh**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1533](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1533)
+Defined in: [src/slick/remoteview.ts:1536](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1536)
 
 Refreshes the view by recalculating rows and notifying changes.
 
@@ -1426,7 +1426,7 @@ Grouping information or array of grouping information.
 
 > **setGroupItemMetadataProvider**(`value`): `void`
 
-Defined in: [src/slick/remoteview.ts:1947](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1947)
+Defined in: [src/slick/remoteview.ts:1950](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1950)
 
 Sets the group item metadata provider.
 
@@ -1452,7 +1452,7 @@ The metadata provider to set.
 
 > **setItemMetadataCallback**(`value`): `void`
 
-Defined in: [src/slick/remoteview.ts:1963](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1963)
+Defined in: [src/slick/remoteview.ts:1966](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1966)
 
 Sets the callback for retrieving item metadata.
 
@@ -1584,7 +1584,7 @@ Object containing refresh hints like isFilterNarrowing, isFilterExpanding, etc.
 
 > `protected` **setRequestPaging**(`request`): `void`
 
-Defined in: [src/slick/remoteview.ts:1779](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1779)
+Defined in: [src/slick/remoteview.ts:1782](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1782)
 
 Sets the rows to skip and take of a request, which are the ones of the page to seek to. It is called after
 onSubmit, so the params are the ones of the request. A view that loads its rows in another way can override it.
@@ -1723,7 +1723,7 @@ The new item data.
 
 > **syncGridCellCssStyles**(`grid`, `key`): `void`
 
-Defined in: [src/slick/remoteview.ts:1642](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1642)
+Defined in: [src/slick/remoteview.ts:1645](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1645)
 
 Syncs cell CSS styles between the grid and the data view.
 
@@ -1755,7 +1755,7 @@ The CSS style key.
 
 > **syncGridSelection**(`sleekGrid`, `preserveHidden?`, `preserveHiddenOnSelectionChange?`): `EventEmitter`\<`any`\>
 
-Defined in: [src/slick/remoteview.ts:1586](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1586)
+Defined in: [src/slick/remoteview.ts:1589](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1589)
 
 Wires the grid and the DataView together to keep row selection tied to item ids.
 This is useful since, without it, the grid only knows about rows, so if the items
@@ -1892,7 +1892,7 @@ The group of the server, or null when it has none.
 
 > `static` **formatGroupValue**\<`TItem`\>(`groupingInfos`, `ctx`): `FormatterResult`
 
-Defined in: [src/slick/remoteview.ts:1988](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1988)
+Defined in: [src/slick/remoteview.ts:1991](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1991)
 
 Formats the value of a group for its row, by the format of its grouping when it has one.
 

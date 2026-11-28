@@ -72,7 +72,7 @@ Whether the uploader is configured for multiple file selection.
 
 > **uploadBatch**(`batch`, `request?`): `Promise`\<`void`\>
 
-Defined in: [src/base/uploader.ts:397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L397)
+Defined in: [src/base/uploader.ts:417](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L417)
 
 Uploads a single batch via `XMLHttpRequest`.
 
@@ -100,7 +100,7 @@ Optional request overrides merged over [Uploader.requestDefaults](#requestdefaul
 
 > `static` **errorHandler**(`data`): `void`
 
-Defined in: [src/base/uploader.ts:519](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L519)
+Defined in: [src/base/uploader.ts:539](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L539)
 
 Default error handler. Logs the exception, surfaces server error messages,
 and falls back to generic notifications or an iframe dialog for HTML responses.

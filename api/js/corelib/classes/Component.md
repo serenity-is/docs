@@ -2,7 +2,7 @@
 
 # Class: Component\<T\>
 
-Defined in: [../domwise/dist/index.d.ts:2791](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2791)
+Defined in: [../domwise/dist/index.d.ts:2793](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2793)
 
 Base class for class-based JSX components.
 
@@ -34,7 +34,7 @@ The type of the component's props (excluding `children` and `ref` which are adde
 
 > **new Component**\<`T`\>(`props`): `Component`\<`T`\>
 
-Defined in: [../domwise/dist/index.d.ts:2801](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2801)
+Defined in: [../domwise/dist/index.d.ts:2803](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2803)
 
 Creates a component instance.
 
@@ -56,7 +56,7 @@ Props passed to the component, including optional `children` and `ref`.
 
 > `readonly` **props**: `T` & `object`
 
-Defined in: [../domwise/dist/index.d.ts:2806](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2806)
+Defined in: [../domwise/dist/index.d.ts:2808](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2808)
 
 Props passed to this component instance, including optional `children` and `ref`.
 
@@ -76,7 +76,7 @@ Props passed to this component instance, including optional `children` and `ref`
 
 > `static` **isComponent**: `boolean`
 
-Defined in: [../domwise/dist/index.d.ts:2796](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2796)
+Defined in: [../domwise/dist/index.d.ts:2798](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2798)
 
 Marker used by the JSX factory to distinguish class components from function components.
 Do not modify.
@@ -87,7 +87,7 @@ Do not modify.
 
 > **render**(): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [../domwise/dist/index.d.ts:2815](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2815)
+Defined in: [../domwise/dist/index.d.ts:2817](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2817)
 
 Renders the component's output.
 Override in subclasses to return a DOM node, fragment, or `null`.

@@ -106,6 +106,11 @@ It's important to note that you are not restricted to this naming scheme and can
 
 - The `MultipleImageUploadEditor` stores file names in a string field using a JSON array format.
 
+When you build and run, the image fields do not show a *Select File* button: while a field is empty it is a drop box, where
+you can drop a file or click to choose one, and once it has an image, the corner of the image has a menu to replace or
+remove it. A multiple one adds a tile after its images to add more. If you prefer the old toolbar, set `Toolbar = true` on
+the attribute, or use `FileUploadEditor.defaults.toolbar` / `MultipleFileUploadEditor.defaults.toolbar` for all of them.
+
 The next step involves adding these fields to the forms in MovieForm.cs and PersonForm.cs:
 
 ```csharp

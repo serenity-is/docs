@@ -101,6 +101,34 @@ catch (e) {
 }
 ```
 
+## Recovering From Errors
+
+Some errors can be fixed by the user, e.g. a service that says the action needs the password confirmed again. A recovery
+function lets you ask for what is missing and make the call again, once:
+
+```ts
+addServiceErrorRecovery(async (error, options) => {
+    if (error.Code !== "NeedsConsent")
+        return undefined; // not mine, let the next one or the normal error handling deal with it
+
+    return await askForConsent(); // true: call again, false: the user gave up
+});
+```
+
+- A [ServiceErrorRecovery](../api/js/corelib/type-aliases/ServiceErrorRecovery.md) receives the `ServiceError` and the
+  `ServiceOptions` of the call, and returns `undefined` for an error it does not handle, else a promise that resolves to
+  `true` to make the call again, or `false` when the user gave up, in which case the call fails without showing the error.
+- The first function that handles an error decides; the error is not passed to the others.
+- The call is made again only once. When it fails again, the error goes through the normal handling.
+- `addServiceErrorRecovery` returns a function that removes the recovery again.
+- It works for service calls made with `fetch` (the default), and also for a failed response with an HTTP error status, whose
+  JSON body is read from a clone and tried, so a validation error with a `400` status can be recovered like one in a `200`
+  body. Before 10.9.0 only the errors in a `200` response were tried.
+
+The elevation feature of StartSharp is built on this: `initProTheme` calls `initElevationRecovery`, which shows the dialog
+that asks for the password when an error has the `RequiresElevation` code, then calls the service again. See
+[Account Elevation](authorization.md#account-elevation).
+
 ## See Also
 
 - [serviceCall (API reference)](../api/js/corelib/functions/serviceCall.md) — the low-level service call function.
@@ -108,6 +136,8 @@ catch (e) {
 - [getServiceOptions (API reference)](../api/js/corelib/functions/getServiceOptions.md) — option normalization.
 - [ServiceOptions (API reference)](../api/js/corelib/interfaces/ServiceOptions.md) — service options.
 - [ServiceError (API reference)](../api/js/corelib/interfaces/ServiceError.md) — the error type.
+- [addServiceErrorRecovery (API reference)](../api/js/corelib/functions/addServiceErrorRecovery.md) — recovering from the errors of a call.
+- [ServiceErrorRecovery (API reference)](../api/js/corelib/type-aliases/ServiceErrorRecovery.md) — the recovery function type.
 - [ListRequest](../api/js/corelib/interfaces/ListRequest.md), [ListResponse](../api/js/corelib/interfaces/ListResponse.md) — list request/response.
 - [SaveRequest](../api/js/corelib/interfaces/SaveRequest.md), [SaveResponse](../api/js/corelib/interfaces/SaveResponse.md) — save request/response.
 - [RetrieveRequest](../api/js/corelib/interfaces/RetrieveRequest.md), [RetrieveResponse](../api/js/corelib/interfaces/RetrieveResponse.md) — retrieve request/response.

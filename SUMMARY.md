@@ -58,6 +58,7 @@
   * Core Services
     * [Authentication & Authorization](framework/authorization.md)
       * [Password Strength](framework/password-strength.md)
+    * [Accounts, Sessions and Sign-in](framework/accounts.md)
     * [Localization](framework/localization.md)
     * [Caching](framework/caching.md)
     * [JSON Serialization](framework/json.md)
@@ -223,6 +224,7 @@
   * [Serene to StartSharp (Inplace)](startsharp/serene-upgrade-inplace.md)
 
 * Release Notes
+  * [10.9.0 - 2026/11/28](release-notes/10.9.0.md)
   * [10.8.0 - 2026/11/26](release-notes/10.8.0.md)
   * [10.7.0 - 2026/11/17](release-notes/10.7.0.md)
   * [10.6.2 - 2026/10/25](release-notes/10.6.2.md)

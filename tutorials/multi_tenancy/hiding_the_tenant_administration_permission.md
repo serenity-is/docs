@@ -8,7 +8,7 @@ Serenity scans your assemblies for attributes such as *ReadPermission*, *WritePe
 
 Modify the `PermissionKeyLister.cs` file as demonstrated below:
 
-```
+```cs
 using MovieTutorial.Administration;
 
 namespace MovieTutorial.AppServices;
@@ -20,15 +20,18 @@ public class PermissionKeyLister(ITwoLevelCache cache, ITypeSource typeSource)
         return RoleRow.Fields.GenerationKey;
     }
 
-    protected override IEnumerable<string> GetPrivatePermissions()
+    protected override bool IsPrivatePermission(string key)
     {
-        return [
-            .. base.GetPrivatePermissions(),
-            PermissionKeys.Tenants
-        ];
+        return key == PermissionKeys.Tenants || base.IsPrivatePermission(key);
     }
 }
 ```
+
+The base `IsPrivatePermission` leaves out the keys that the permission service decides by itself, e.g. `ImpersonateAs`. Since
+10.9.0 it is the method to override, as it can match a key by a rule, e.g. a prefix, where `GetPrivatePermissions`, the older
+way that still works, lists exact keys. Both hide a key from `ListPermissionKeys`, so the permission grant validation of
+StartSharp (`IPermissionGrantValidator.ValidateListed`), which only accepts the listed keys, refuses it too. The handlers of
+Serene, which this tutorial uses, don't call `ValidateListed`; see the next paragraphs for what that means.
 
 As a result, this permission will no longer appear in the *Edit User Permissions* or *Edit Role Permissions* dialogs.
 

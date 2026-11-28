@@ -22,6 +22,8 @@ public abstract class BaseUploadEditorAttribute : CustomEditorAttribute, IUpload
 | [CopyToHistory](BaseUploadEditorAttribute/CopyToHistory.md) { get; set; } |  |
 | [DisableDefaultBehavior](BaseUploadEditorAttribute/DisableDefaultBehavior.md) { get; set; } |  |
 | [DisplayFileName](BaseUploadEditorAttribute/DisplayFileName.md) { get; set; } |  |
+| [DropHint](BaseUploadEditorAttribute/DropHint.md) { get; set; } | The text of the drop box of the editor while it has no file, in place of "Drop a file here or click to choose", as a text or a local text key. |
+| [DropHintDetail](BaseUploadEditorAttribute/DropHintDetail.md) { get; set; } | A line under the text of the drop box, e.g. the kind or the size of the files, as a text or a local text key. |
 | [FilenameFormat](BaseUploadEditorAttribute/FilenameFormat.md) { get; set; } |  |
 | [IgnoreEmptyImage](BaseUploadEditorAttribute/IgnoreEmptyImage.md) { get; set; } |  |
 | [IgnoreExtensionMismatch](BaseUploadEditorAttribute/IgnoreExtensionMismatch.md) { get; set; } |  |
@@ -48,6 +50,7 @@ public abstract class BaseUploadEditorAttribute : CustomEditorAttribute, IUpload
 | [ThumbQuality](BaseUploadEditorAttribute/ThumbQuality.md) { get; set; } |  |
 | [ThumbSizes](BaseUploadEditorAttribute/ThumbSizes.md) { get; set; } |  |
 | [ThumbWidth](BaseUploadEditorAttribute/ThumbWidth.md) { get; set; } |  |
+| [Toolbar](BaseUploadEditorAttribute/Toolbar.md) { get; set; } | Whether the editor shows its toolbar with the select file button, as it did before, instead of a drop box while it has no file and buttons by its files. When not set, the editor shows it only when its toolbar has buttons of its own, see FileUploadEditor.defaults and MultipleFileUploadEditor.defaults on the client. |
 | [UploadIntent](BaseUploadEditorAttribute/UploadIntent.md) { get; set; } |  |
 
 ## Protected Members
@@ -68,4 +71,4 @@ Initializes a new instance of the [`BaseUploadEditorAttribute`](./BaseUploadEdit
 * interface [IUploadFileOptions](./IUploadFileOptions.md)
 * interface [IUploadImageConstraints](./IUploadImageConstraints.md)
 * interface [IUploadImageOptions](./IUploadImageOptions.md)
-* **Source:** *[BaseUploadEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Upload/BaseUploadEditorAttribute.cs)*
+* **Source:** *[BaseUploadEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/244265eb1bcb5ff3eb6cdf3fba1eb84bff50c9b1/src/core/ComponentModel/Upload/BaseUploadEditorAttribute.cs)*

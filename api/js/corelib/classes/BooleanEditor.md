@@ -2,9 +2,9 @@
 
 # Class: BooleanEditor\<P\>
 
-Defined in: [src/ui/editors/booleaneditor.tsx:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L36)
+Defined in: [src/ui/editors/booleaneditor.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L41)
 
-An editor that renders a checkbox for boolean values.
+An editor that renders a checkbox, or a switch with the `switch` option, for boolean values.
 
 ## Extends
 
@@ -24,7 +24,7 @@ Widget props type.
 
 > **new BooleanEditor**\<`P`\>(`props`): `BooleanEditor`\<`P`\>
 
-Defined in: [src/ui/editors/booleaneditor.tsx:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L50)
+Defined in: [src/ui/editors/booleaneditor.tsx:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L55)
 
 Creates a boolean editor.
 
@@ -50,7 +50,7 @@ Widget props.
 
 > `readonly` **domNode**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/booleaneditor.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L44)
+Defined in: [src/ui/editors/booleaneditor.tsx:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L49)
 
 The checkbox input element that backs the editor.
 
@@ -106,7 +106,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/booleaneditor.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L37)
+Defined in: [src/ui/editors/booleaneditor.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L42)
 
 #### Overrides
 
@@ -212,7 +212,7 @@ Sets whether the editor is read-only.
 
 > **get** **value**(): `boolean`
 
-Defined in: [src/ui/editors/booleaneditor.tsx:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L65)
+Defined in: [src/ui/editors/booleaneditor.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L74)
 
 Returns the current boolean value.
 
@@ -226,7 +226,7 @@ True when the checkbox is checked.
 
 > **set** **value**(`value`): `void`
 
-Defined in: [src/ui/editors/booleaneditor.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L79)
+Defined in: [src/ui/editors/booleaneditor.tsx:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L88)
 
 Sets the boolean value.
 
@@ -521,7 +521,7 @@ The matching element, or null if not found.
 
 > `protected` **get\_value**(): `boolean`
 
-Defined in: [src/ui/editors/booleaneditor.tsx:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L73)
+Defined in: [src/ui/editors/booleaneditor.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L82)
 
 Returns the current boolean value.
 
@@ -715,7 +715,7 @@ The rendered contents.
 
 > `protected` **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/booleaneditor.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L85)
+Defined in: [src/ui/editors/booleaneditor.tsx:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L94)
 
 Sets the boolean value.
 
@@ -841,7 +841,7 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLInputElement`
 
-Defined in: [src/ui/editors/booleaneditor.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L41)
+Defined in: [src/ui/editors/booleaneditor.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/booleaneditor.tsx#L46)
 
 Creates the default checkbox input element.
 

@@ -92,6 +92,25 @@ token, including the optional ones that have no default, e.g. `--s-sidebar-link-
 [Grid Appearance](../grids/appearance.md) for the grid tokens, and [Premium Themes](../startsharp/features/premium-themes.md)
 for the themes and their schemes.
 
+### Switches and Toggles
+
+A switch is a checkbox that turns something on or off: Bootstrap's `form-switch`, or a standalone checkbox with the
+`s-switch` class, which is what the `BooleanEditor` with its `switch` option renders (see
+[Forms & Editors](forms-editors.md#switch-mode)). The `switch.css` of Serenity.Extensions, shared by the Serene and StartSharp
+themes, styles both, so they look the same and keep their size next to text and buttons:
+
+```css
+:root {
+    --s-switch-width: 2.5em;   /* the default */
+    --s-switch-height: 1.375em;
+}
+```
+
+- Both tokens are optional; without them the switch is 2.5em by 1.375em, instead of Bootstrap's 1em high switch.
+- A theme or an application overrides the size with these tokens; the paddings, negative margins and vertical centering
+  follow, so a switch stays in line in a form field and in a `form-check-reverse`.
+- Switches have a pointer cursor, unless disabled, and no transition when the user prefers reduced motion.
+
 ## Icons
 
 Serenity 10.6.1 replaced the Font Awesome glyphs used by the framework's own components with **SVG mask icons**, and added helper classes so application code can use the same approach. Icons are plain CSS: a class sets a `--sv` custom property to an SVG (usually a `data:` URL), and the helper class renders it.
@@ -186,6 +205,11 @@ SleekGrid provides CSS classes for grid elements (headers, rows, cells, etc.). T
 Disabled pager buttons (e.g. the next button in
 [indeterminate paging](../grids/remoteview.md#indeterminate-load-more-paging)) are styled with a reduced opacity and no
 pointer events by the theme.
+
+A grid with the `responsive-height` class is as high as its rows on a narrow screen, unless its view can't be auto-heighted
+(e.g. a virtual-scroll view). Such a grid gets the `s-narrow-fixed-height` class, which gives it a height of its own, from
+`--s-narrow-grid-offset` less than the screen, so it scrolls instead, see
+[Creating and Configuring Grids](../grids/creating-grids.md#configuring-grid-options).
 
 ## See Also
 

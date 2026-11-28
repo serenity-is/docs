@@ -35,13 +35,13 @@ Whether the selection can be cleared.
 
 > `optional` **autoComplete**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L107)
+Defined in: [src/ui/editors/comboboxeditor.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L22)
 
-Whether arbitrary values are allowed.
+Whether arbitrary values are allowed, besides the items.
 
 #### Inherited from
 
-[`ComboboxInplaceAddOptions`](ComboboxInplaceAddOptions.md).[`autoComplete`](ComboboxInplaceAddOptions.md#autocomplete)
+[`ComboboxCommonOptions`](ComboboxCommonOptions.md).[`autoComplete`](ComboboxCommonOptions.md#autocomplete)
 
 ***
 
@@ -49,7 +49,7 @@ Whether arbitrary values are allowed.
 
 > `optional` **cascadeField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L87)
+Defined in: [src/ui/editors/comboboxeditor.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L89)
 
 Field used for cascading.
 
@@ -63,7 +63,7 @@ Field used for cascading.
 
 > `optional` **cascadeFrom**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L85)
+Defined in: [src/ui/editors/comboboxeditor.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L87)
 
 Id of the parent editor to cascade from.
 
@@ -77,7 +77,7 @@ Id of the parent editor to cascade from.
 
 > `optional` **cascadeValue**: `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L89)
+Defined in: [src/ui/editors/comboboxeditor.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L91)
 
 Value used for cascading.
 
@@ -91,7 +91,7 @@ Value used for cascading.
 
 > `optional` **checkList**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L39)
+Defined in: [src/ui/editors/comboboxeditor.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L41)
 
 Shows a multiple editor as a checklist, instead of a combobox with a choice for each selected item: the results
 have check boxes, of which the ones that are selected stay in the list, the first item selects all the results
@@ -108,7 +108,7 @@ single editor.
 
 > `optional` **cssClassField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L55)
+Defined in: [src/ui/editors/comboboxeditor.tsx:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L57)
 
 The field of an item, e.g. the column of a lookup, that holds its CSS class, e.g. "text-danger", which the editor
 adds to the item in its results, as a class of the item itself does.
@@ -123,7 +123,7 @@ adds to the item in its results, as a class of the item itself does.
 
 > `optional` **delimited**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L22)
+Defined in: [src/ui/editors/comboboxeditor.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L24)
 
 Whether multiple items can be selected.
 
@@ -137,7 +137,7 @@ Whether multiple items can be selected.
 
 > `optional` **dialogType**: `string` \| [`DialogType`](../type-aliases/DialogType.md) \| `PromiseLike`\<[`DialogType`](../type-aliases/DialogType.md)\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L105)
+Defined in: [src/ui/editors/comboboxeditor.tsx:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L107)
 
 Dialog type used for in-place add.
 
@@ -151,7 +151,7 @@ Dialog type used for in-place add.
 
 > `optional` **dropdownAutoWidth**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L68)
+Defined in: [src/ui/editors/comboboxeditor.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L70)
 
 Whether the dropdown is as wide as its widest item, up to a limit that the styles give it, instead of as wide as
 the control, which a narrow control, e.g. a quick filter, needs for the names of its items to fit. Default is
@@ -167,7 +167,7 @@ true for a checklist, see [checkList](ComboboxCommonOptions.md#checklist), and f
 
 > `optional` **filterField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L91)
+Defined in: [src/ui/editors/comboboxeditor.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L93)
 
 Field used for filtering.
 
@@ -181,7 +181,7 @@ Field used for filtering.
 
 > `optional` **filterValue**: `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L93)
+Defined in: [src/ui/editors/comboboxeditor.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L95)
 
 Value used for filtering.
 
@@ -195,7 +195,7 @@ Value used for filtering.
 
 > `optional` **iconField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L32)
+Defined in: [src/ui/editors/comboboxeditor.tsx:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L34)
 
 Name of the item field containing the icon class.
 
@@ -209,7 +209,7 @@ Name of the item field containing the icon class.
 
 > `optional` **inplaceAdd**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L101)
+Defined in: [src/ui/editors/comboboxeditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L103)
 
 Whether in-place add is enabled.
 
@@ -223,7 +223,7 @@ Whether in-place add is enabled.
 
 > `optional` **inplaceAddPermission**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L103)
+Defined in: [src/ui/editors/comboboxeditor.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L105)
 
 Permission required for in-place add.
 
@@ -237,7 +237,7 @@ Permission required for in-place add.
 
 > `optional` **maxSummaryItems**: `number`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L77)
+Defined in: [src/ui/editors/comboboxeditor.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L79)
 
 How many of the selected items the summary of a checklist, see [checkList](ComboboxCommonOptions.md#checklist), names before it counts the
 rest, e.g. 3 for "A, B, C +2". Zero names none of them, and shows how many are selected, e.g. "4 selected", and
@@ -256,7 +256,7 @@ reserved for summaries to come, which name them all until then. When it is not s
 
 > `optional` **minimumResultsForSearch**: `number`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L28)
+Defined in: [src/ui/editors/comboboxeditor.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L30)
 
 Minimum results required to show the search box. 0 shows it for any number of results, and a negative value,
 e.g. -1, hides it permanently, see `AlwaysShowSearch` and `NeverShowSearch` of the attributes. When it is not set,
@@ -272,7 +272,7 @@ it is [ComboboxEditorDefaults.minimumResultsForSearch](ComboboxEditorDefaults.md
 
 > `optional` **multiple**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L30)
+Defined in: [src/ui/editors/comboboxeditor.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L32)
 
 Whether multiple items can be selected.
 
@@ -300,7 +300,7 @@ Whether the in-place add dialog opens as a panel.
 
 > `optional` **placeholderIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L44)
+Defined in: [src/ui/editors/comboboxeditor.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L46)
 
 The icon of the placeholder, e.g. the icon of the field or of the filter, which the editor shows when nothing is
 selected.
@@ -315,7 +315,7 @@ selected.
 
 > `optional` **selectAll**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L62)
+Defined in: [src/ui/editors/comboboxeditor.tsx:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L64)
 
 Whether a checklist, see [checkList](ComboboxCommonOptions.md#checklist), has an item that selects all the results that are shown, or clears
 them when they are all selected. Its text tells which: "Select all", "Select all matching" when something is
@@ -332,7 +332,7 @@ source, whose results come in pages. Default is true.
 
 > `optional` **textKeyField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L50)
+Defined in: [src/ui/editors/comboboxeditor.tsx:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L52)
 
 The field of an item, e.g. the column of a lookup, that holds its local text key, which the editor localizes, or
 "text" when the text of an item is its key. When it is not set, the text of an item is shown as it is, which is

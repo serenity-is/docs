@@ -36,8 +36,9 @@ public abstract class BasePermissionKeyLister : IPermissionKeyLister
 | virtual [GetPermissionsFromProperty](BasePermissionKeyLister/GetPermissionsFromProperty.md)(…) | Gets permissions from a property attributes. Default implementation returns permissions from PermissionAttributeBase. |
 | virtual [GetPermissionsFromType](BasePermissionKeyLister/GetPermissionsFromType.md)(…) | Gets permissions from a type. |
 | virtual [GetPermissionsFromTypeAttributes](BasePermissionKeyLister/GetPermissionsFromTypeAttributes.md)(…) | Gets permissions from type attributes. |
-| virtual [GetPrivatePermissions](BasePermissionKeyLister/GetPrivatePermissions.md)() | Gets a list of permissions that are private and should not be listed. Default implementation returns ["ImpersonateAs"] |
+| virtual [GetPrivatePermissions](BasePermissionKeyLister/GetPrivatePermissions.md)() | Gets a list of permissions that are private and should not be listed. Default implementation returns ["ImpersonateAs"]. Prefer [`IsPrivatePermission`](./BasePermissionKeyLister/IsPrivatePermission.md), which also covers keys that start with a text. |
 | virtual [GetRoleKeys](BasePermissionKeyLister/GetRoleKeys.md)() | Gets a list of role keys. |
+| virtual [IsPrivatePermission](BasePermissionKeyLister/IsPrivatePermission.md)(…) | Checks whether a permission is private: one that the permission service decides by itself, so it is not listed, and can't be granted (see [`ValidateListed`](./IPermissionGrantValidator/ValidateListed.md)). By default, the ones that start with "ImpersonateAs", as [`BasePermissionService`](./BasePermissionService.md) decides those for the super admins. |
 | virtual [IsRolePermission](BasePermissionKeyLister/IsRolePermission.md)(…) | Checks if a permission key is a role permission key, e.g. starts with Role: |
 | virtual [SplitPermissions](BasePermissionKeyLister/SplitPermissions.md)(…) | Splits permission string into multiple permissions. |
 | static readonly [SplitChars](BasePermissionKeyLister/SplitChars.md) | Set of characters used to split permissions. |
@@ -45,4 +46,4 @@ public abstract class BasePermissionKeyLister : IPermissionKeyLister
 ## See Also
 
 * interface [IPermissionKeyLister](../../Serenity.Net.Core/Serenity.Abstractions/IPermissionKeyLister.md)
-* **Source:** *[BasePermissionKeyLister.cs](https://github.com/serenity-is/Serenity/blob/66eac10b1061416a97fb54c0dd241c2fb3231e4d/common-features/src/extensions/Modules/Authorization/BasePermissionKeyLister.cs)*
+* **Source:** *[BasePermissionKeyLister.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/BasePermissionKeyLister.cs)*

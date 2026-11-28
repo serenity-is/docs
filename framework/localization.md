@@ -726,6 +726,28 @@ permissions, so the filtered packages are cached per permission set instead of l
 default; the Serene and StartSharp templates turn it on, and require `Administration:Security` for the texts of the
 Administration pages this way.
 
+The templates also restrict the `Columns.`, `Db.`, `Enums.` and `Forms.` groups to the logged-in users:
+
+```json
+{
+  "LocalTextPermissions": {
+    "Restrict": {
+      "Columns.": "?",
+      "Db.": "?",
+      "Enums.": "?",
+      "Forms.": "?"
+    }
+  }
+}
+```
+
+A `Restrict` prefix is a rule like the others, and the longest matching prefix wins, so a row, form, columns or enum keeps
+its own rule, and the texts used by the forms the user can access are still sent. Only the texts in these groups that no
+class claims fall back to `"?"`: e.g. one left over in a JSON file after a row was renamed, or the texts of an enum that
+no form uses. A text that an anonymous page uses directly (e.g. `localText("Forms.SiteTitle")` on the login page) then
+needs a `[NestedLocalTexts]` class with the `SpecialPermissionKeys.Public` permission, like `SiteFormTexts` of the
+templates.
+
 ## Text Keys in Code
 
 The `textkeys` command of sergen (alias `te`) writes `TextKeys.g.cs`, a constant for each local text key of the project, so

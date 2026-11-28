@@ -182,7 +182,8 @@ The ESM access control serves a file only to the users who may load an entry poi
 using the `build.esm-manifest` that [tsbuild](node-script-runner.md) writes next to the files of an `esm` output folder.
 The manifest maps each output file to the entry points that reach it through their imports (and their shared chunks), and
 the build copies it to the publish output, so a published application uses it too. A folder without a manifest is served as
-before, and the manifest itself is not served, as its extension is unknown to the static file middleware.
+before unless `MissingManifestPermission` says otherwise (see [Folders Without a Manifest](#folders-without-a-manifest)),
+and the manifest itself is not served, as its extension is unknown to the static file middleware.
 
 ```cs
 // in Program.cs
@@ -233,6 +234,31 @@ the pages a user can actually navigate between.
 The access control is off by default; the Serene and StartSharp templates turn it on. The layout bundles themselves are
 public but filtered per user (see [Script & CSS Bundling](script-bundling.md#layout-css-and-script-files)), so the files
 of a page the user cannot open never reach them either.
+
+### Folders Without a Manifest
+
+An `esm` folder built with a tsbuild version that does not write `build.esm-manifest`, e.g. one of an older package, is
+served without access control by default, and a warning is logged once for it. `MissingManifestPermission` sets the
+permission (or permission expression) such a folder requires instead:
+
+```json
+{
+  "EsmAccessControl": {
+    "MissingManifestPermission": "?",
+    "MissingManifestAllowedPaths": "/lib/**"
+  }
+}
+```
+
+- `"*"`, the default, serves the files without access control, as before.
+- `"?"` serves them to logged-in users only, so such a folder fails safe for anonymous visitors.
+- Any other permission (or permission expression) serves them to the users who have it, and `"DENY"` to no one. Like
+  other permissions, an empty value denies.
+
+Any folder named `esm` is treated as an `esm` folder, including ones that tsbuild does not build, e.g. the `esm` folder of
+a library copied under `wwwroot/lib`. List those in `MissingManifestAllowedPaths`, semicolon separated patterns matched
+against the full path of the folder with a trailing slash (e.g. `/lib/some-library/esm/`); they are always served without
+access control while they have no manifest.
 
 ## Differences From Static Web Assets
 

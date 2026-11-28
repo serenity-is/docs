@@ -127,9 +127,44 @@ They are configured in the `AccountRateLimit` section ([AccountRateLimitOptions]
   other service error.
 
 Users behind the same proxy or NAT share an IP address, so keep the limits loose enough for a shared office network. If the
-application is behind a reverse proxy, configure forwarded headers (e.g. `UseForwardedHeaders`), otherwise every client shares
-the proxy's address and one. This limiter complements the per-username [Throttler](authorization.md#throttler) of the password
-validator; it stops the flood before any account logic runs.
+application is behind a reverse proxy, a load balancer or a CDN, configure the [forwarded headers](#forwarded-headers),
+otherwise every client shares the address of the proxy and one limit. This limiter complements the per-username
+[Throttler](authorization.md#throttler) of the password validator; it stops the flood before any account logic runs.
+
+## Forwarded Headers
+
+Behind a reverse proxy, a load balancer or a CDN (e.g. Cloudflare), the connection comes from the proxy, so
+`HttpContext.Connection.RemoteIpAddress` is the address of the proxy unless the forwarded headers middleware of ASP.NET Core
+replaces it with the client address from a header like `X-Forwarded-For`. The [account rate limiter](#account-rate-limiting),
+the logs, the account events and the exception log all use that address.
+
+The middleware accepts the headers only from known proxies, which are the **loopback addresses** by default, e.g. a proxy
+on the same machine. Enabling it is not enough when the proxy is on another machine or is a CDN: the headers are then
+ignored, and every visitor seems to come from the addresses of the proxy. The templates register
+`services.AddForwardedHeadersSettings()` (Serenity.Extensions), which reads the `ForwardedHeaders` section
+([ForwardedHeadersSettings](../api/dotnet/Serenity.Extensions/Serenity.Extensions/ForwardedHeadersSettings.md)), and call
+`app.UseForwardedHeaders()` when `UseForwardedHeaders` is `true`:
+
+```json
+{
+  "UseForwardedHeaders": true,
+  "ForwardedHeaders": {
+    "KnownNetworks": [ "173.245.48.0/20", "103.21.244.0/22", "2400:cb00::/32" ],
+    "ForwardedForHeaderName": "CF-Connecting-IP"
+  }
+}
+```
+
+- `KnownProxies` lists the IP addresses and `KnownNetworks` the networks (CIDR notation) of the proxies the headers are
+  accepted from, in addition to the loopback ones. For a CDN, use its published address ranges (Cloudflare lists them at
+  `https://www.cloudflare.com/ips/`), and keep them up to date.
+- `ForwardedForHeaderName` is the header with the client address, if not `X-Forwarded-For`, e.g. `CF-Connecting-IP`.
+- `ForwardLimit` is the number of proxies to go back through, 1 by default, e.g. 2 for a CDN in front of a load balancer.
+- `ForwardedHeaders` are the headers to process, `XForwardedFor, XForwardedProto` by default.
+
+Only list the proxies you trust: anyone can send these headers, and a header from an unknown address is ignored, which is
+what keeps a visitor from choosing the address the rate limiter sees. For the same reason, there is no setting in the rate
+limiter itself to read a client address header.
 
 ## ESM Access Control
 

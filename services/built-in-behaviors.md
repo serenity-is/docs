@@ -6,7 +6,7 @@ Serenity ships a set of built-in features that are implemented as service behavi
 | --- | --- | --- |
 | **Insert/Update Log** | Implement `ILoggingRow` (or the insert/update log interfaces) | Fills `InsertUserId`, `InsertDate`, `UpdateUserId`, `UpdateDate` automatically |
 | **Capture Log** | `[CaptureLog(typeof(LogRow))]` on the row | Writes an audit trail of who changed what, and when |
-| **Localization** | `[LocalizationRow(typeof(LangRow))]` on the row | Stores per-language values in a localization table |
+| **Localization** | `[SharedLocalization]` or `[LocalizationRow(typeof(LangRow))]` on the row | Stores per-language values in a shared translations table or a localization table |
 | **Master-Detail** | `[MasterDetailRelation("ForeignKey")]` on a `List<DetailRow>` property | Persists child rows when the parent is saved |
 | **Linking Set** | `[LinkingSetRelation(typeof(LinkRow), "ThisKey", "ItemKey")]` on a `List<int>` property | Syncs a many-to-many link table when the parent is saved |
 | **Unique Constraints** | `[Unique]` on a field or `[UniqueConstraint]` on the row | Checks uniqueness before save |
@@ -85,29 +85,25 @@ public interface ICaptureLogRow : IIdRow
 
 ## Localization
 
-The [LocalizationRowAttribute](../api/dotnet/Serenity.Net.Services/Serenity.Data/LocalizationRowAttribute.md) maps a row to a localization row that stores per-language values. The [LocalizationBehavior](../api/dotnet/Serenity.Net.Services/Serenity.Services/LocalizationBehavior.md) then reads and writes the localized values automatically.
-
-The Northwind `ProductRow` is localized along with its capture log:
+The translations of the data that users enter, e.g. the names of regions or categories, are kept either in the shared
+`loc_DataTranslations` table of the database, for a row with `[SharedLocalization]` and `[Localizable(true)]` on the fields
+to translate, or in a localization table of the row, for a row with
+[LocalizationRowAttribute](../api/dotnet/Serenity.Net.Services/Serenity.Data/LocalizationRowAttribute.md):
 
 ```cs
-[CaptureLog(typeof(ProductLogRow))]
-[LocalizationRow(typeof(ProductLangRow), LocalizeListByDefault = true)]
-public sealed class ProductRow : Row<ProductRow.RowFields>, IIdRow, INameRow
+[LookupScript, SharedLocalization(LocalizeListByDefault = true)]
+public sealed class RegionRow : Row<RegionRow.RowFields>, IIdRow, INameRow
 {
+    [Size(50), NotNull, NameProperty, Localizable(true)]
+    public string? RegionDescription { get => fields.RegionDescription[this]; set => fields.RegionDescription[this] = value; }
     // ...
 }
 ```
 
-The localization row must implement [ILocalizationRow](../api/dotnet/Serenity.Net.Services/Serenity.Data/ILocalizationRow.md), which requires a culture ID field:
-
-```cs
-public interface ILocalizationRow : IIdRow
-{
-    StringField CultureIdField { get; }
-}
-```
-
-Fields that are localizable are detected by `LocalizablePropertyProcessor`, which marks the corresponding form/grid properties as `Localizable`. The `LocalizeListByDefault` option makes the list handler return translated values by default (this is used by the extension packages).
+`SharedLocalizationBehavior` and [LocalizationBehavior](../api/dotnet/Serenity.Net.Services/Serenity.Services/LocalizationBehavior.md)
+return the translations on retrieve, save them on save and remove them on delete. With `LocalizeListByDefault`, lists,
+joined fields and lookups show the values in the language of the user. See [Data Localization](data-localization.md)
+for both ways, the migration of the shared table, and the rows that your own code loads.
 
 ## Master-Detail
 

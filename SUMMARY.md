@@ -99,6 +99,7 @@
       * [Auto-Registration of Request Handlers](services/handler_auto_registration.md)
     * [Service Behaviors](services/behaviors.md)
       * [Built-in Service Behaviors](services/built-in-behaviors.md)
+      * [Data Localization](services/data-localization.md)
     * [Validation](services/validation.md)
     * [Reporting](services/reporting.md)
     * [Uploads](services/upload.md)

@@ -16,7 +16,7 @@ If you change to Turkish for example; and refresh your browser, you would see th
 
 ![Customer Page in Turkish](img/customer-page-tr.png)
 
-Here, the data is not translated but it is also possible to translate the user-entered data by some methods like culture extension tables.
+Here, the data is not translated, but the data that users enter can be translated too, see [Data Localization](../services/data-localization.md).
 
 ## Localization in .NET itself
 

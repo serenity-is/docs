@@ -79,6 +79,42 @@ You only have to configure an option class manually if it doesn't carry a `[Defa
 services.Configure<MyCustomOptions>(Configuration.GetSection("MyCustom"));
 ```
 
+## Settings in the Database
+
+Some settings are better changed by an administrator in the application than by editing `appsettings.json` on the server.
+An options class opts in with
+[`[DbSettings]`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/DbSettingsAttribute.md) and a `[DefaultSectionKey]`
+under `DbSettings:`, e.g. `DbSettings:Site`:
+
+```cs
+[DbSettings, DefaultSectionKey("DbSettings:Site")]
+public class SiteDbSettings
+{
+    public string? SupportEmail { get; set; }
+    public int PageSize { get; set; } = 20;
+}
+```
+
+- The public read/write properties of simple types (texts, numbers, booleans, enumerations, dates) are the settings. A
+  property with `[Ignore]` is left out, and one that is read-only is shown but not changed.
+- A value is only ever provided under the `DbSettings` section, so a row of the table can't set a connection string, a secret
+  or any other key: the provider reads only the rows of the settings that the classes declare, and not the read-only ones.
+  [`[OverlayConfig]`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/OverlayConfigAttribute.md) on a property also
+  provides its value for one key of another section, so an existing options class gets it:
+  `[OverlayConfig(typeof(LocalizationSettings), nameof(LocalizationSettings.BaseLanguage))]`. An overlay can't name the
+  `ConnectionStrings`, `Data` or `DbSettings` sections, and two settings can't overlay the same key.
+- [`[RequiresRestart]`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/RequiresRestartAttribute.md) marks a setting
+  whose change applies after a restart, e.g. one that is read once from `IOptions<T>` rather than from
+  `IOptionsMonitor<T>`.
+- The permission attributes work as on a row, and the texts are translated with the keys of a form of the section key, e.g.
+  `Forms.DbSettings.Site.PageSize` and `Forms.DbSettings.Site.PageSize_Hint`, and the display name and the description of
+  the class `Forms.DbSettings.Site.GroupTitle` and `Forms.DbSettings.Site.GroupDescription`, see
+  [Property Items](property-items.md#text-keys-of-property-items).
+
+Pro.Extensions keeps the values in the `cfg_Settings` table with `services.AddDbSettings(Configuration)`, and StartSharp shows
+them on its Settings page, where a setting has a check box: ticked, its value is kept in the database (also when it is the
+default), unticked, the setting has its default and can't be edited. See [Settings Page](../release-notes/10.10.0.md#settings-page-startsharp).
+
 See the documents below for more information about ASP.NET Core configuration and options pattern:
 
 [Configuration in ASP.NET Core - Microsoft Docs](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-10.0)

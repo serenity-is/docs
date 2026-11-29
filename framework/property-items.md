@@ -63,6 +63,51 @@ implements it, exactly like one written on the property. `BasePropertyOrderAttri
 
 [`IPropertySource`](../api/dotnet/Serenity.Net.Services/Serenity.PropertyGrid/IPropertySource.md) abstracts the input to a processor: the `PropertyInfo`, the `BasedOnField` (the row field a property maps to, if any), the value/enum types, and the reflected type. [`PropertyInfoSource`](../api/dotnet/Serenity.Net.Services/Serenity.PropertyGrid/PropertyInfoSource.md) is the default implementation, wrapping a `PropertyInfo` and an optional based-on row.
 
+## Text Keys of Property Items
+
+The display names, hints, placeholders, categories and select items of the properties of a type have local text keys, so
+they can be translated. The key of a property item is the *prefix of its property items* and the property name, e.g.
+`Forms.Northwind.Order.CustomerID` for the display name and `Forms.Northwind.Order.CustomerID_Hint` for the hint, and the
+text of the attribute is its default, which appears on the Translations page and in the generated texts files.
+
+The prefix comes from an attribute of the type that implements
+[`IPropertyItemsTextPrefixProvider`](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/IPropertyItemsTextPrefixProvider.md):
+
+| Attribute | Prefix |
+| --- | --- |
+| [`FormScript`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/FormScriptAttribute.md) | `Forms.<key>.`, or its `LocalTextPrefix` |
+| [`ColumnsScript`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/ColumnsScriptAttribute.md) | `Columns.<key>.`, or its `LocalTextPrefix` |
+| [`DbSettings`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/DbSettingsAttribute.md) | `Forms.DbSettings.<section>.`, e.g. `Forms.DbSettings.Site.` |
+
+When a type has several of them, the one of a form comes first, then the one of columns, then the others.
+[`PropertyItemsLocalTextRegistration.GetPropertyItemsTextPrefix`](../api/dotnet/Serenity.Net.Core/Serenity.Localization/PropertyItemsLocalTextRegistration/GetPropertyItemsTextPrefix.md)
+resolves the prefix, and `AddPropertyItemsTexts` registers the texts of the attributes under the keys it gives, like the texts
+of a form.
+
+A type that is not a form, e.g. the options class of something, gets the same keys from an attribute of its own, so the
+properties of its property grid are translated like the fields of a form. The attribute only has to tell the prefix, which
+ends with a dot:
+
+```cs
+public class MyOptionsAttribute : Attribute, IPropertyItemsTextPrefixProvider
+{
+    public string? GetPropertyItemsTextPrefix(Type type) =>
+        "Forms.MyOptions." + type.Name + ".";
+}
+
+[MyOptions]
+public class ReportOptions
+{
+    [DisplayName("Page Size"), Hint("The number of rows on a page")]
+    public int PageSize { get; set; }
+    // Forms.MyOptions.ReportOptions.PageSize and ...PageSize_Hint are its keys
+}
+```
+
+A property grid that is given the prefix as its `localTextPrefix` looks the keys up, and the property items carry the keys in
+place of the texts. `ModuleAttribute` is not involved; the prefix is whatever the attribute says, so an application can use
+any key root its texts live under.
+
 ## Customizing the Metadata
 
 Because the metadata is built from attributes, most customization is declarative — add attributes to your row/form/columns class. When you need to go further:
@@ -106,5 +151,7 @@ public int? SeasonCount { get; set; }
   [`BasicPropertyProcessor`](../api/dotnet/Serenity.Net.Services/Serenity.PropertyGrid/BasicPropertyProcessor.md),
   [`IPropertySource`](../api/dotnet/Serenity.Net.Services/Serenity.PropertyGrid/IPropertySource.md),
   [`PropertyInfoSource`](../api/dotnet/Serenity.Net.Services/Serenity.PropertyGrid/PropertyInfoSource.md),
+  [`IPropertyItemsTextPrefixProvider`](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/IPropertyItemsTextPrefixProvider.md),
+  [`PropertyItemsLocalTextRegistration`](../api/dotnet/Serenity.Net.Core/Serenity.Localization/PropertyItemsLocalTextRegistration.md),
   [`PropertyItem`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/PropertyItem.md),
   [`PropertyItemsData`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/PropertyItemsData.md)

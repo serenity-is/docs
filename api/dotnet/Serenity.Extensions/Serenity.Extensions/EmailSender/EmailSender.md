@@ -4,11 +4,12 @@ Default implementation of [`IEmailSender`](../IEmailSender.md) that sends emails
 
 ```csharp
 public EmailSender(IWebHostEnvironment host, IOptions<SmtpSettings> settings, 
-    IEmailQueue? emailQueue = null)
+    IEmailQueue? emailQueue = null, IEmailTemplateRenderer? templateRenderer = null)
 ```
 
 ## See Also
 
 * class [SmtpSettings](../SmtpSettings.md)
 * interface [IEmailQueue](../IEmailQueue.md)
+* interface [IEmailTemplateRenderer](../IEmailTemplateRenderer.md)
 * class [EmailSender](../EmailSender.md)

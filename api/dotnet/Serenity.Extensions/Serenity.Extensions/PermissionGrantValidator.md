@@ -36,4 +36,4 @@ public class PermissionGrantValidator : IPermissionGrantValidator
 ## See Also
 
 * interface [IPermissionGrantValidator](./IPermissionGrantValidator.md)
-* **Source:** *[PermissionGrantValidator.cs](https://github.com/serenity-is/Serenity/blob/34d7a1a8eafaa0d30ccd358779bf3326000bacb2/common-features/src/extensions/Modules/Authorization/PermissionGrantValidator.cs)*
+* **Source:** *[PermissionGrantValidator.cs](https://github.com/serenity-is/Serenity/blob/477edfa8094d780d2ea63ad7a6d97dd960eb6218/common-features/src/extensions/Modules/Authorization/PermissionGrantValidator.cs)*

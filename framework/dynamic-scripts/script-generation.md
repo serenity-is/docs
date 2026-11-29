@@ -23,8 +23,9 @@ public class OrderColumns
 ```
 
 - Without a key, the key is the full name of the type.
-- `InferKey = true` derives a shorter key from the `[Module]` attribute or the namespace, dropping the root namespace,
-  the `.Columns` segment and the `Columns` suffix (`MovieDB.Movie.Columns.MovieColumns` → `Movie.Movie`). See
+- `InferKey = true` derives a shorter key from `ModuleAttribute.AutoModuleFor`, which drops the root namespace, a last
+  namespace segment that only says what kind of types the namespace has (`.Columns`, `.Entities`, `.Endpoints`, ...) and the
+  `Columns` suffix (`MovieDB.Movie.Columns.MovieColumns` → `Movie.Movie`). See
   [Forms & Editors](../forms-editors.md#form-keys-and-inferkey) for the rules.
 - `LocalTextPrefix` overrides the automatically calculated local text prefix.
 - `Permission` requires a permission to load the script, and `Revision` resets the saved personal column layout when it
@@ -45,8 +46,9 @@ public class OrderForm
 ```
 
 - Without a key, the key is the full name of the type.
-- `InferKey = true` derives a shorter key (`MovieDB.Movie.Forms.MovieForm` → `Movie.Movie`). Generated templates and the
-  demo Northwind forms use it, so the same rules apply to the runtime script and the generated `formKey`.
+- `InferKey = true` derives a shorter key (`MovieDB.Movie.Forms.MovieForm` → `Movie.Movie`), from the module of the type
+  (see the rules above). Generated templates and the demo Northwind forms use it, so the same rules apply to the runtime
+  script and the generated `formKey`.
 - `LocalTextPrefix` overrides the automatically calculated local text prefix.
 
 [LookupScriptAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/LookupScriptAttribute.md) marks a row or a custom lookup class as having a **lookup script**, accessible from the client via `getLookup("Key")`.

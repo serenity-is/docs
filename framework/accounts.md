@@ -156,6 +156,9 @@ its own, e.g. `AccountEventEmail.PasswordChanged.cshtml`, which `GetViewName` pr
 StartSharp stores the events in the `acc_Events` table with `AddAccountEventLog()`, with the `AccountEventLog` settings
 (`RetentionDays`, `ViewPermission`), and lists them on the activity tabs of the user management page, see
 [Sign-in Log and Account Activity](../release-notes/10.9.0.md#sign-in-log-and-account-activity-startsharp).
+`AddAccountEventLog()` also registers the *Account event log cleanup* background job, which removes the events older than
+`RetentionDays` every hour; until it runs, e.g. in an application without background jobs, the old events are removed while a
+new one is stored.
 
 ### The Emails of the Account
 
@@ -167,6 +170,12 @@ sheets. An application changes the look of all of them with a view of the same p
 An email that code builds is an [EmailMessageModel](../api/dotnet/Serenity.Extensions/Serenity.Extensions/EmailMessageModel.md)
 (greeting, paragraphs, a code, a button, notes), rendered by an `IEmailMessageRenderer`. `AddEmailSender()` registers
 `RazorEmailMessageRenderer`, which uses the `EmailMessage` view; without it, `BasicEmailMessageRenderer` renders simple HTML.
+
+The account emails are sent with an [EmailSendOptions](emails.md#what-an-email-is-for-and-who-it-goes-to) that gives
+their `Purpose` (`EmailPurposes.AccountChanged`, `PasswordReset`, `Activation`, `Invitation` or `TwoFactorCode`), their
+`Recipients` as `EmailRecipient` records with the user they belong to, and, where there is one, the template they were
+rendered from, so the [email queue](../startsharp/features/batch-mail-queue.md) can categorize them and list them by user.
+The password reset email is `Sensitive`, as the queue must not show the reset link on its page.
 
 The texts are localizable (`ResetPasswordEmailTexts`, `EmailLayoutTexts`, `AccountEventEmailTexts`, the `ActivateEmail*` texts
 of `SignUpFormTexts`), and `AccountPasswordActionsPageBase.ResetPasswordTokenLifetime` (3 hours), which a subclass of the
@@ -208,6 +217,9 @@ StartSharp registers the `acc_Sessions` table with `AddAccountSessionStore()`. T
 sessions of a user (`ListActive`) and end one (`End`) or all but one (`EndAll`), which records why on the session with an
 `AccountSessionEndReason` and publishes `AccountEventKind.SessionsRevoked`. With an `IAccountTokenRevoker`, ending the
 sessions for security also revokes the tokens of the user, e.g. the ones that the OpenID server gave to the apps.
+`AddAccountSessionStore()` also registers the *Account session cleanup* background job, which removes the sessions that ended
+(or were not seen) more than `RetentionDays` ago every hour. Until that job runs, the store still removes them while it adds
+a session.
 
 ## Invitations and Sign-up
 

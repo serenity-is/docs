@@ -402,7 +402,7 @@ change the account of anyone. `IPermissionGrantValidator` of Serenity.Extensions
 "PermissionGrants": {
   "Grantable": "*",
   "HolderOnly": "Administration:*",
-  "SuperAdminOnly": "Administration:Security, Administration:Credentials"
+  "SuperAdminOnly": "MyModule:Secret"
 }
 ```
 
@@ -418,6 +418,34 @@ change the account of anyone. `IPermissionGrantValidator` of Serenity.Extensions
   whose pattern matches it, so a broad `Grantable` never loosens a stricter one. A key that matches none is `HolderOnly`.
 - `Grantable` is `*` when it is not set, so without the section everything is grantable, as before. A permission is checked
   together with the ones it implies (see above).
+
+A permission key can also declare its tier in code, next to its constant in a `[NestedPermissionKeys]` class, with
+[`[PermissionGrantTier]`](../api/dotnet/Serenity.Extensions/Serenity.Extensions/PermissionGrantTierAttribute.md), so a feature
+brings the tier of its permissions with it and the settings don't have to list the permissions of every feature
+([`PermissionGrantDefaults`](../api/dotnet/Serenity.Extensions/Serenity.Extensions/PermissionGrantDefaults.md) collects the
+declared tiers):
+
+```cs
+[NestedPermissionKeys]
+public class PermissionKeys
+{
+    [DescriptionText("User, Role Management and Permissions")]
+    [PermissionGrantTier(PermissionGrantTier.SuperAdminOnly)]
+    public const string Security = "Administration:Security";
+}
+```
+
+- The settings lists add to the declared tiers, and a key gets the most restrictive of the two, so the settings can make a
+  key stricter, but not looser.
+- A pattern that starts with `!` excludes the keys it matches from its tier: from the other patterns of the same list,
+  and from the tier the keys declare. `"HolderOnly": "Administration:*, !Administration:Translation"` leaves the
+  translations grantable, and `"SuperAdminOnly": "!Administration:Settings"` lets the holders of the settings permission
+  grant it, while the other declared keys stay super admin only. An excluded key gets the tier of the other lists. An
+  exclusion only takes away what its own tier gives, so a `Grantable` list that excludes something has to include the
+  rest, e.g. `"*, !MyModule:Secret"`.
+- `UseDefaultTiers` (`true` by default) decides whether the declared tiers apply; with `"UseDefaultTiers": false` the lists
+  alone decide, e.g. to let administrators grant a permission that a feature declares as super admin only. It is the same
+  convention as the `UseDefault...` options of the dashboards, whose settings add to a default in code.
 
 ```cs
 services.AddPermissionGrants(); // registers IPermissionGrantValidator
@@ -653,7 +681,7 @@ the own account and the page the impersonation began on.
   log and the account events use `ClaimsPrincipal.GetAuditIdentifier()`, which returns the actor of the identity when there
   is one, while the permissions and the pages stay those of the impersonated user. The exception log keeps the impersonated
   user, with the impersonator in the details of the event. A soft delete (`DeleteUserId`, or `UpdateUserId` of a row
-  without a delete log) still writes the impersonated user in 10.9.0, which the next version fixes.
+  without a delete log) records the impersonator too since 10.10.0; in 10.9.0 it wrote the impersonated user.
 - **The impersonation has a session of its own** (`AccountSession.ImpersonatorUserId`), which ends with the session of the
   impersonator; `Impersonation:Enabled = false` returns the impersonators to their own accounts at their next request.
 - The activity shows when it began and ended (`ImpersonationStarted` / `ImpersonationEnded`).

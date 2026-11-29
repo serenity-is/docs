@@ -36,6 +36,11 @@ the dynamic script manager leaves the denied scripts out of the listings and of 
 the user can access, and throws an access denied error only when the content of a denied script is read directly. You may
 think of it as the `Authorize` attribute, with the difference that a denied script is invisible rather than forbidden.
 
+Since 10.10.0 a request for the content of a denied script gets the same `404 Not Found` response as a missing one when the
+user is not signed in, so an anonymous visitor can't probe `/DynJS.axd/Form.<Key>.js` or `/DynJS.axd/Lookup.<Key>.js` for
+the forms and lookups of the application. A signed-in user still gets `403 Forbidden`, which the lookup error message uses to
+point at the missing permission, and both responses are marked `Cache-Control: private, no-store` so neither is cached.
+
 > **Breaking change:** `CheckRights(IPermissionService, ITextLocalizer)` was replaced by `HasPermission` in 10.8.0. A custom
 dynamic script that implemented `CheckRights` should return `true`/`false` from `HasPermission` instead, or derive from
 `DynamicScript`, which implements it by checking its `Permission`.

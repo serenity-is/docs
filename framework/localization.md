@@ -634,9 +634,10 @@ Enums.Something.Value2|          |Second Value
 Please note that overriding the enum key is NOT recommended, as it is known to cause problems while using modular TypeScript.
 
 Since 10.7.0 the key can also be **inferred** instead of spelled out, with `[EnumKey(InferKey = true)]` or the
-parameterless `[EnumKey]` (which implies `InferKey`). The key is derived the same way as form and columns keys: from the
-`[Module]` attribute when the type has one, otherwise from the namespace, dropping the root namespace and a trailing
-`.Entities` / `.Enums` segment:
+parameterless `[EnumKey]` (which implies `InferKey`). Like the form and columns keys, it comes from the `[Module]` attribute
+when the type has one, otherwise from the namespace, dropping the root namespace and a trailing `.Entities` / `.Enums`
+segment (an enum drops only these two, not the other namespace suffixes that
+[form keys](forms-editors.md#form-keys-and-inferkey) drop):
 
 ```cs
 namespace MovieDB.Movie.Entities;

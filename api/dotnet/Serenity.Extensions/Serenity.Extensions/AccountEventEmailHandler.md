@@ -35,4 +35,4 @@ public class AccountEventEmailHandler : IAccountEventHandler
 ## See Also
 
 * interface [IAccountEventHandler](./IAccountEventHandler.md)
-* **Source:** *[AccountEventEmailHandler.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Modules/AccountEvents/AccountEventEmailHandler.cs)*
+* **Source:** *[AccountEventEmailHandler.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/AccountEvents/AccountEventEmailHandler.cs)*

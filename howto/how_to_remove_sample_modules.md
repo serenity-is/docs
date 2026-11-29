@@ -229,41 +229,31 @@ If you removed the `EmailClient`, you may also remove this package reference as 
 
 If you are not using the email queueing functionality, e.g. putting the emails into a mail queue before getting sent, and retrying sending them if they fail the first time, you may remove the `EmailQueue`.
 
-Delete the following lines from `Initialization\TypeSource.cs` or `Startup.cs` file:
+The email queue is part of `Serenity.Pro.Extensions` now, so there is no package to remove. Delete the following line
+from `Startup.cs`:
 
 ```cs
-typeof(Serenity.Pro.EmailQueue.EmailQueueController).Assembly,
-
-backgroundJobManager.Register(ActivatorUtilities
-    .CreateInstance<Serenity.Pro.EmailQueue.EmailQueueJob>(app.ApplicationServices));
+services.AddEmailQueue();
 ```
 
-Delete the `Migrations/DefaultDB/DefaultDB_20170211_1527_Mailing.cs`, and the `DefaultDB_20210522_1623_MailSerializedMessage.cs` files.
-
-Delete the following lines from `AdministrationNavigation.cs` file:
+Delete the `Modules/Administration/EmailQueue` folder, and the following line from `AdministrationNavigation.cs`:
 
 ```cs
-[assembly: NavigationLink(9300, "Administration/Email Queue", 
-    typeof(Serenity.Pro.EmailQueue.EmailQueueController), 
-    icon: "fa-envelope-o premium-feature")]
+[assembly: NavigationLink(9300, "Administration/Email Queue", typeof(Administration.EmailQueuePage), icon: "fa-envelope-o premium-feature")]
 ```
 
-Remove the following lines from the `appsettings.json` file:
+In `appsettings.json`, remove `"AutoUseQueue": true` from the `SmtpSettings` section, and the `EmailQueueJob` section.
+
+To also keep its tables from being created, turn the feature off in the `FeatureToggles` section:
 
 ```json
-  "EmailQueue": {
-    "Enabled": true,
-    "AutoUse": true,
-    //...
-  }
+"FeatureToggles": {
+  "EmailQueue": false
+}
 ```
 
-Remove the following package reference from the project file:
-
-```xml
-<PackageReference Include="Serenity.Pro.EmailQueue" 
-    Version="6.4.3.2" />
-```
+Older versions registered the job with `backgroundJobManager.Register(...)` or `app.UseBackgroundJob<EmailQueueJob>()`
+in `Startup.cs`, which should be removed as well.
 
 ## Removing `OpenIdDict`
 

@@ -69,6 +69,29 @@ UserPermissionDialogTexts.DialogTitle; // resolves the text key
 
 The proxy supports `.asKey()` (returns the key) and `.asTry()` (returns `undefined` when missing).
 
+The type of a generated text class is an object literal on its constant, not a `namespace texts` of the file:
+
+```ts
+export const UserPermissionDialogTexts: {
+    asKey(): typeof UserPermissionDialogTexts;
+    asTry(): typeof UserPermissionDialogTexts;
+    readonly DialogTitle: string;
+    // ...
+} = /*#__PURE__*/ proxyTexts({}, 'Site.UserPermissionDialog.', {}) as any;
+```
+
+- `asKey()` and `asTry()` of a branch return the type of that branch, e.g. `typeof UserPermissionDialogTexts` for the root,
+  so `UserPermissionDialogTexts.asKey()` is typed as the constant itself.
+- The leaf texts are `readonly` properties, and a text whose name is a JavaScript keyword, which was left out before, is a
+  member now.
+- Nothing else changed: the exports, their members and their runtime behavior are the same. What is gone is the `namespace`
+  that a declaration bundler had to rename in every file but one of a package, whose bundled `index.d.ts` was full of
+  `texts2`, `texts31` and so on.
+
+> **Breaking change:** code that used the namespace type of a generated file, e.g. a parameter typed
+> `texts.Site.UserPermissionDialog`, needs the type of the constant instead, e.g. `typeof UserPermissionDialogTexts` or
+> `typeof UserPermissionDialogTexts.DialogTitle`.
+
 ### Where the Generated Texts Live
 
 The server typings generator writes one file per `[NestedLocalTexts]` class, in the folder of its namespace (e.g.

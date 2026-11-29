@@ -59,6 +59,7 @@
     * [Authentication & Authorization](framework/authorization.md)
       * [Password Strength](framework/password-strength.md)
     * [Accounts, Sessions and Sign-in](framework/accounts.md)
+    * [Sending Emails](framework/emails.md)
     * [Localization](framework/localization.md)
     * [Caching](framework/caching.md)
     * [JSON Serialization](framework/json.md)
@@ -191,8 +192,8 @@
     * [Data Audit Log](startsharp/features/data-audit-log.md)
     * [Product Picker Dialog](startsharp/features/product-picker-dialog.md)
     * [Split Master Detail](startsharp/features/split-master-detail.md)
-    * [Background Task System](startsharp/features/background-task-system.md)
-    * [Batch Mail Queue](startsharp/features/batch-mail-queue.md)
+    * [Background Jobs](startsharp/features/background-task-system.md)
+    * [Email Queue](startsharp/features/batch-mail-queue.md)
     * [Background PDF Reports](startsharp/features/background-pdf-reports.md)
     * [Meeting Module](startsharp/features/meeting-module.md)
     * [Organization & Contacts Module](startsharp/features/organization-contacts-module.md)
@@ -224,6 +225,7 @@
   * [Serene to StartSharp (Inplace)](startsharp/serene-upgrade-inplace.md)
 
 * Release Notes
+  * [10.10.0 - 2026/11/29](release-notes/10.10.0.md)
   * [10.9.0 - 2026/11/28](release-notes/10.9.0.md)
   * [10.8.0 - 2026/11/26](release-notes/10.8.0.md)
   * [10.7.0 - 2026/11/17](release-notes/10.7.0.md)

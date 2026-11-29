@@ -79,6 +79,15 @@ The delete behavior depends on the row type:
 
 `IsActive` is a common pattern in Serene/StartSharp templates: rows implementing `IIsActiveRow` use `1` for active and `0` for inactive, and `-1` for deleted (the `IIsActiveDeletedRow` interface marks that `-1` is the deleted value).
 
+### The Audit of a Delete
+
+A soft delete records who did it, like the save handlers do. The `DeleteUserId` of an
+[IDeleteLogRow](../api/dotnet/Serenity.Net.Services/Serenity.Data/IDeleteLogRow.md), or the `UpdateUserId` of an
+[IUpdateLogRow](../api/dotnet/Serenity.Net.Services/Serenity.Data/IUpdateLogRow.md) when the row has no delete log, is the
+audit identifier that `ClaimsPrincipal.GetAuditIdentifier()` gives: the administrator when the delete is done while
+impersonating, not the impersonated user who is being acted for. The permissions of the delete are still checked for the
+impersonated user, see [Impersonation in the Same Browser](../framework/authorization.md#impersonation-in-the-same-browser).
+
 ## Lifecycle Methods
 
 The main overridable methods on `DeleteRequestHandlerAsync` are:

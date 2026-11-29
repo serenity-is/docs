@@ -32,9 +32,15 @@ Without a key, a form is registered under its **full type name**. Passing `Infer
 public class MeetingForm { }
 ```
 
-The key is inferred from the `[Module]` attribute when the form has one (or its `[BasedOnRow]` row has), otherwise from the namespace. The root namespace, the `Forms` / `Columns` namespace segment and the `Form` / `Columns` / `Request` type suffix are dropped:
+The key is inferred from the module of the type, which
+[`ModuleAttribute.AutoModuleFor`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/ModuleAttribute/AutoModuleFor.md)
+gives: the value of the `[Module]` attribute when the form has one (or its `[BasedOnRow]` row has), otherwise the namespace
+without its root part and without a last part that only says what kind of types the namespace has
+(`ModuleAttribute.NamespaceSuffixes`: `.Columns`, `.Endpoints`, `.Entities`, `.Enums`, `.Forms`, `.Lookups`, `.Pages`,
+`.Repositories`, `.RequestHandlers` and `.Scripts`). The `Form` / `Columns` / `Request` type suffix is dropped too:
 
 - `MovieDB.Movie.Forms.MovieForm` → `Movie.Movie`
+- `MovieDB.Movie.Endpoints.MovieForm` → `Movie.Movie` (`.Endpoints` is one of the suffixes)
 - `MovieDB.Movie.Columns.MovieColumns` → `Movie.Movie`
 - a form named `MovieForm` in the `MovieDB` namespace (no module) → `MovieDB.Movie` (the namespace stays, only the suffix is dropped)
 
@@ -49,8 +55,10 @@ so the generated `formKey` / `columnsKey` and the runtime script and text prefix
 match. `[EnumKey]` has the same option for enums, including the parameterless
 `[EnumKey]` that implies it (see [Localization](localization.md#enumkey-attribute)).
 
-> The `.Lookups` namespace segment is **not** stripped (only `.Forms` and `.Columns`
-> are), so a lookup class in `MyApp.Lookups` keeps that segment in its key.
+> **Breaking change:** until 10.10.0 only the `.Forms` and `.Columns` segments were dropped, so a form or columns class in a
+> namespace that ends with one of the others, e.g. `MyApp.Northwind.Endpoints.SaveRequest`, gets the key `Northwind.Save`
+> now, and the keys of its texts (`Forms.Northwind.Save.*` or `Columns.Northwind.Save.*`) with it. Give such a class an
+> explicit key when you have translations for the old ones.
 
 If you turn `InferKey` on for existing forms, regenerate server types and texts and
 check anything that hardcodes a form or columns key.

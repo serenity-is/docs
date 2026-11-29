@@ -11,8 +11,8 @@ public interface IEmailSender
 
 | name | description |
 | --- | --- |
-| [Send](IEmailSender/Send.md)(…) | Sends the specified email message. |
+| [Send](IEmailSender/Send.md)(…) | Sends the specified email message. (2 methods) |
 
 ## See Also
 
-* **Source:** *[IEmailSender.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/common-features/src/extensions/Modules/EmailSender/IEmailSender.cs)*
+* **Source:** *[IEmailSender.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/EmailSender/IEmailSender.cs)*

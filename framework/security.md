@@ -161,6 +161,8 @@ ignored, and every visitor seems to come from the addresses of the proxy. The te
 - `ForwardedForHeaderName` is the header with the client address, if not `X-Forwarded-For`, e.g. `CF-Connecting-IP`.
 - `ForwardLimit` is the number of proxies to go back through, 1 by default, e.g. 2 for a CDN in front of a load balancer.
 - `ForwardedHeaders` are the headers to process, `XForwardedFor, XForwardedProto` by default.
+- An address, a network or a `ForwardLimit` that is not valid fails at startup, so a typo can't silently narrow or widen the
+  proxies that the headers are accepted from.
 
 Only list the proxies you trust: anyone can send these headers, and a header from an unknown address is ignored, which is
 what keeps a visitor from choosing the address the rate limiter sees. For the same reason, there is no setting in the rate

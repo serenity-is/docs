@@ -50,4 +50,4 @@ public class DeleteRequestHandlerAsync<TRow, TDeleteRequest, TDeleteResponse> :
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [DeleteRequest](./DeleteRequest.md)
 * class [DeleteResponse](./DeleteResponse.md)
-* **Source:** *[DeleteRequestHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/f2b2ee26e07305a5f223e2791689f7125706b70b/src/services/RequestHandlers/Delete/DeleteRequestHandlerAsync.cs)*
+* **Source:** *[DeleteRequestHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/52561a14e5b2611d5b2fd32af608f78b0c29e590/src/services/RequestHandlers/Delete/DeleteRequestHandlerAsync.cs)*

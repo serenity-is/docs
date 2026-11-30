@@ -91,7 +91,7 @@ The features listed below are only available in StartSharp):
 * [Drag & Drop Grouping](features/drag-drop-grouping.md)
 * [Customizable Summaries](features/customizable-summaries.md)
 * [Email Client (React Based)](features/email-client.md)
-* [Dynamic Data Explorer](features/data-explorer.md)
+* [Data Explorer](features/data-explorer.md)
 * [Data Audit Log](features/data-audit-log.md)
 * [Product Picker Dialog](features/product-picker-dialog.md)
 * [Split Master Detail](features/split-master-detail.md)

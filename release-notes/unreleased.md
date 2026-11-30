@@ -86,8 +86,51 @@ To translate a row of your own:
 To translate the role names like StartSharp does, add the attributes to `RoleRow.cs` and its `RoleName` from the
 template, and take `RolePage.ts`, which loads the styles of the *Translations* field.
 
+## A New Data Explorer
+
+The Data Explorer of StartSharp was a grid with a connection and a table picker in its toolbar. It is rebuilt as a
+database browser: the connections are a tree of their tables and views on the left, with a search, and the tables open
+in tabs on the right.
+
+![Data Explorer with the Orders table open, its customer and employee columns as links](img/unreleased/data-explorer.png)
+
+- **Data** shows the rows with sorting, paging, a quick search and a filter for each column. A value of a foreign key is
+  a link that opens the row it refers to in the tab of the other table, e.g. the customer of an order.
+- **Columns** lists the SQL type, size, nullability and keys of each column.
+- **Relationships** lists the foreign keys of the table and the ones of the other tables that refer to it, each with a
+  button that opens the other table.
+
+The table and its filter are kept in the hash of the URL, e.g. `#table/Northwind/dbo.Orders?CustomerID=ALFKI`, so the
+Back button of the browser goes back to the table that a link came from, and a URL opens a table directly. **Export
+CSV** writes the rows that match the filters, in their order and with the visible columns. A tab has a menu, like the
+tabs of an editor, that closes it, the others, the ones to its right or all of them.
+
+The page stays read-only, and it runs no SQL of its own; for queries, the SQL datasets of Dashboards check the tables and
+columns a query uses. The columns and the relationships need no other permission than `Administration:DataExplorer`, as
+only the tables that the settings of a connection allow are named: a foreign key to or from another table is left out,
+and its values are not links. See [Data Explorer](../startsharp/features/data-explorer.md) for the settings.
+
+### More Tables Are Hidden by Default
+
+Data Explorer hides the internal and sensitive tables of the application by default, and the SQL data sources of
+Dashboards protect the same ones. The tables that were added in the last versions are now among them: `acc_*` (account
+events, sessions and invitations), `cfg_*` (database settings), `exc_*` (exception log), `job_*` (background jobs),
+`loc_*` (data translations) and `mail_*` (email queue).
+
+If you browse one of them in Data Explorer, set `UseDefaultExcludeTables` to false for its connection and list what to
+hide in `ExcludeTablesRegex`; for a SQL dataset that reads one, turn the default protect rules of its connection off and
+copy the ones to keep into its `Protect` rules.
+
+### Upgrading
+
+Nothing is needed for the page itself, as it comes with the `Serenity.Pro.DataExplorer` package. A page or a grid of
+your own that derives from `DataExplorerGrid`, or uses `DataTableEditor` or `DataConnectionEditor`, keeps working, but
+they are deprecated; `DataExplorerTableGrid` shows the rows of one table.
+
 ## Smaller Fixes
 
 - **Adding an agenda type in place.** The *Item Type* editor of a meeting agenda checked a permission literally named
   `PermissionKeys.Management`, so only users with every permission could add an agenda type from it. It checks the
   management permission of the meeting module now, like the meeting type editor.
+- **Paging a view in Data Explorer.** The rows of a table without an identity or a primary key, e.g. a view, were in
+  no defined order, so a row could show on two pages or none. They are ordered by their first column now.

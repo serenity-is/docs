@@ -189,7 +189,7 @@
     * [Drag & Drop Grouping](startsharp/features/drag-drop-grouping.md)
     * [Customizable Summaries](startsharp/features/customizable-summaries.md)
     * [Email Client (React Based)](startsharp/features/email-client.md)
-    * [Dynamic Data Explorer](startsharp/features/data-explorer.md)
+    * [Data Explorer](startsharp/features/data-explorer.md)
     * [Data Audit Log](startsharp/features/data-audit-log.md)
     * [Product Picker Dialog](startsharp/features/product-picker-dialog.md)
     * [Split Master Detail](startsharp/features/split-master-detail.md)

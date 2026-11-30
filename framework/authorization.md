@@ -281,6 +281,7 @@ These permissions can be granted to users directly, or indirectly via their role
 
 In the screen above we see the textual representations of the permission keys we talk about, but internally they correspond to the following free-form strings:
 
+- `"Administration:AuditLog"`
 - `"Administration:DataAuditLog"`
 - `"Administration:DataExplorer"`
 - `"Administration:EmailQueue"`
@@ -335,6 +336,21 @@ The usual rule of thumb is, don't introduce a new permission key unless there is
 For example, in Serene, we assigned the `"Administration:Security"` permission for both the `User` and `Role` entities and several other operations. Before assigning them individual permission keys, you should ask yourself if there is an actual business requirement for an administrator to `manage only Roles`, while another administrator `manages only Users`. If yes, define separate permissions, if not wait until you need it.
 
 This is the same for Insert/Update/Delete permissions. Do you need an administrator to only create users, another to only update them, and another admin to only delete them?
+
+### History Permission
+
+The history of the records of a row, e.g. its changes in the [audit log](../startsharp/features/data-audit-log.md),
+needs the read permission of the row by default, so everyone who can open a record can see who changed what in it.
+`[HistoryPermission]` sets another one, which is needed instead:
+
+```cs
+[ReadPermission("Northwind:General")]
+[HistoryPermission("Northwind:Management")]
+public sealed class OrderRow : Row<OrderRow.RowFields>, IIdRow
+```
+
+`ServiceAuthorizationExtensions.GetHistoryPermission(rowType)` gives it, and `context.AuthorizeHistory(rowType)` checks
+it, for a feature that shows a history of its own.
 
 ### Field-Level Permissions
 

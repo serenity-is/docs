@@ -50,6 +50,7 @@ export class Widget<P = {}> {
     public get element(): Fluent;
     public get props(): WidgetProps<P>;
     public init(): this;
+    public initAsync(): Promise<this>;
     public render(): any;
     public addValidationRule(rule, uniqueName?): void;
     public change(handler): void;
@@ -57,7 +58,6 @@ export class Widget<P = {}> {
     public getGridField(): Fluent;
 
     protected addCssClass(): void;
-    protected deferRender(): boolean;
     protected getCssClass(): string;
     protected byId<TElement>(id): Fluent<TElement>;
     protected findById<TElement>(id): TElement;
@@ -66,7 +66,16 @@ export class Widget<P = {}> {
     protected useIdPrefix(): IdPrefixType;
     protected afterRender(callback): void;
     protected syncOrAsyncThen(syncMethod, asyncMethod, then): void;
+    protected lateInitialize(): void | PromiseLike<void>;
+    protected lateInitDone(): void;
+    protected acceptsLateInit(): boolean;
+    protected get usesLateInit(): boolean;
+    protected get initialized(): boolean;
+    protected initNow(): boolean;
 
+    static lateInit?: boolean;
+    static inheritLateInit: boolean;
+    static isLateInit(type): boolean;
     static createDefaultElement(): HTMLElement;
     static getWidgetName(type): string;
     static create<TWidget, P>(params): TWidget;
@@ -84,7 +93,8 @@ Creating a widget runs the following steps in the constructor:
 5. **Register disposal** — `addDisposingListener` registers `destroy` so it runs automatically when the DOM node receives a `disposing` event.
 6. **Compute the id prefix** — `idPrefix` defaults to `uniqueName + '_'`.
 7. **Add the CSS class** — `addCssClass` applies the widget's `s-` classes.
-8. **Render contents** — `renderContents()` is called (unless `deferRender()` returns `true`).
+8. **Render contents** — `renderContents()` is called, unless the class initializes late (`static lateInit = true`), when
+   `init()` renders it with the rest of the work of the constructor, see [Late Initialization](late_initialization.md).
 
 Destroying a widget runs the reverse:
 
@@ -196,8 +206,9 @@ The `disposing` event is fired by `Fluent.remove()` and `Fluent.empty()` (and by
 ### Rendering and Initialization
 
 - `renderContents()` — override to provide the widget's contents. The default returns the `children` prop, or renders a legacy `getTemplate()` string if one is defined.
-- `deferRender()` — return `true` to defer rendering until `init()` is called.
-- `init()` — renders the widget's contents if rendering was deferred, then returns `this`.
+- `init()` — returns `this`; for a class that initializes late (`static lateInit = true`), it starts its initialization, see [Late Initialization](late_initialization.md).
+- `initAsync()` — initializes a late widget once and resolves when it is done; for the others it resolves at once.
+- `lateInitialize()` — the work of a late widget, which may wait; override it and call the base first.
 - `afterRender(callback)` — queues a callback to run after the widget's contents are rendered.
 - `render()` — returns the widget's main element (or the document fragment when the widget is rendered into a fragment).
 
@@ -257,6 +268,7 @@ The `element` prop accepts an `HTMLElement`, an array-like of elements, a select
 ## See Also
 
 - [Widget (API reference)](../api/js/corelib/classes/Widget.md) — the full `Widget` API.
+- [Late Initialization](late_initialization.md)
 - [PrefixedContext Class](prefixedcontext_class.md)
 - [Widgets](README.md)
 - [Frontend Framework Overview](../framework/ui/readme.md)

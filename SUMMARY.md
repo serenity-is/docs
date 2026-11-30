@@ -83,6 +83,7 @@
       * [SQL Connections](framework/data-access/sql-connections.md)
       * [SQL Dialects](framework/data-access/sql-dialects.md)
       * [Entity CRUD & Query Helpers](framework/data-access/entity-crud.md)
+      * [Sensitive Tables](framework/data-access/sensitive-tables.md)
   * Services
     * [Service Endpoints](services/service_endpoints.md)
     * [Service Models](services/service-models.md)
@@ -112,6 +113,7 @@
   * Utilities
     * [File System](framework/file-system.md)
     * [Common Helpers](framework/common-helpers.md)
+    * [Entity Links](framework/entity-links.md)
     * [Reflection](framework/reflection.md)
   * Web Layer
     * [Navigation](framework/navigation.md)
@@ -149,6 +151,7 @@
     * Script Classes
       * [Widgets](widgets/README.md)
       * [Widget Class](widgets/widget_class.md)
+      * [Late Initialization](widgets/late_initialization.md)
       * [PrefixedContext Class](widgets/prefixedcontext_class.md)
     * Forms and Editors
       * [Editors](editors/readme.md)
@@ -157,6 +160,7 @@
       * [Custom Editors](editors/custom-editors.md)
     * Dialogs
       * [EntityDialog and CRUD Workflows](dialogs/entitydialog.md)
+      * [Dialog Addons](dialogs/dialog-addons.md)
     * Integration
       * [Type-Safe Service Calls](framework/service-calls.md)
       * [Authorization and Permissions](framework/authorization-client.md)
@@ -190,7 +194,7 @@
     * [Customizable Summaries](startsharp/features/customizable-summaries.md)
     * [Email Client (React Based)](startsharp/features/email-client.md)
     * [Data Explorer](startsharp/features/data-explorer.md)
-    * [Data Audit Log](startsharp/features/data-audit-log.md)
+    * [Audit Log](startsharp/features/data-audit-log.md)
     * [Product Picker Dialog](startsharp/features/product-picker-dialog.md)
     * [Split Master Detail](startsharp/features/split-master-detail.md)
     * [Background Jobs](startsharp/features/background-task-system.md)

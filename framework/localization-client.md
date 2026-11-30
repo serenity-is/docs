@@ -108,6 +108,19 @@ The `defaults@10.8.0` package of the templates selects `Remaining`, so import th
 > **Breaking change:** with `Remaining`, the texts that used to be re-exported by `ServerTypes/Texts` may now live in another
 > generated file. The module barrels re-export them, so an import from a module barrel keeps working.
 
+## Shared Button Texts
+
+The labels of the buttons that many pages and dialogs have are shared texts, translated once, under
+`Controls.Buttons.`: `ButtonTexts` of corelib, and the class of the same name of `Serenity.Web` on the server.
+
+```tsx
+<button type="button" class="btn btn-primary" onClick={() => this.save()}>{ButtonTexts.Save}</button>
+```
+
+They are `Clear`, `ClearFilters`, `Close`, `CopyLink`, `Delete`, `Discard` (*Discard changes*), `Edit`, `ExportCsv`,
+`MoreActions`, `Open`, `Refresh`, `Retry` and `Save`. A page uses its own text only when it means something else, e.g. a
+*Delete…* that asks first. The OK, Cancel, Yes and No buttons of the dialogs are `DialogTexts`.
+
 ## Formatting Dates and Numbers
 
 The server sends the names of the months and the days (`monthNames`, `shortMonthNames`, `dayNames`, `shortDayNames`,

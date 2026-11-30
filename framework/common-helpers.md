@@ -68,6 +68,19 @@ These are important for producing culture-independent strings (e.g. for storage 
 
 These are used by the upload system and other places that handle user-supplied paths.
 
+## WildcardPattern
+
+A name pattern with wildcards, compiled once and matched many times, e.g. for the patterns of the settings: `*` matches
+any text, and `?` one character unless it is turned off, and the case is ignored by default. A pattern without wildcards
+is compared as a string, and `*` matches any name, without a regular expression.
+
+```csharp
+var patterns = WildcardPattern.Create(["Northwind.*", "job_*"]);
+var excluded = WildcardPattern.IsMatchAny(patterns, "Northwind.Order", "Orders");    // true
+
+new WildcardPattern("a?c", questionMark: false).IsMatch("a?c");                      // true
+```
+
 ## IServiceResolver
 
 [IServiceResolver&lt;TService&gt;](../api/dotnet/Serenity.Net.Core/Serenity/IServiceResolver-1.md) is a generic version of `IServiceProvider` that resolves a service on demand. It's covered in detail in [Dependency Injection](dependency-injection.md).

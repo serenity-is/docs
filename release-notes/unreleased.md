@@ -114,8 +114,8 @@ and its values are not links. See [Data Explorer](../startsharp/features/data-ex
 
 Data Explorer hides the internal and sensitive tables of the application by default, and the SQL data sources of
 Dashboards protect the same ones. The tables that were added in the last versions are now among them: `acc_*` (account
-events, sessions and invitations), `cfg_*` (database settings), `exc_*` (exception log), `job_*` (background jobs),
-`loc_*` (data translations) and `mail_*` (email queue).
+events, sessions and invitations), `aud_*` (audit log), `cfg_*` (database settings), `exc_*` (exception log), `job_*`
+(background jobs), `loc_*` (data translations) and `mail_*` (email queue).
 
 If you browse one of them in Data Explorer, set `UseDefaultExcludeTables` to false for its connection and list what to
 hide in `ExcludeTablesRegex`; for a SQL dataset that reads one, turn the default protect rules of its connection off and
@@ -127,6 +127,134 @@ Nothing is needed for the page itself, as it comes with the `Serenity.Pro.DataEx
 your own that derives from `DataExplorerGrid`, or uses `DataTableEditor` or `DataConnectionEditor`, keeps working, but
 they are deprecated; `DataExplorerTableGrid` shows the rows of one table.
 
+## Widgets That Initialize After Their Constructors
+
+A grid or a dialog did all its work in its constructor, which had two costs: the base constructor called the overrides
+of a subclass before the fields of the subclass had their values, and it couldn't wait, so columns, forms and lookups
+that were not loaded yet were loaded with a blocking request, which froze the page.
+
+A widget class can now initialize late:
+
+```ts
+export class ProOrderGrid extends OrderGrid {
+    static override lateInit = true;
+}
+```
+
+Its constructor only takes the props and the element, and the rest runs once all the constructors are done, where it
+can wait. Grids and dialogs load their columns or form asynchronously, and the lookup editors of a late dialog load
+their lookups asynchronously too; `afterInit` and `propertyItemsReady` may be async. Opening a dialog doesn't change, as
+`loadByIdAndOpenDialog` and the others wait for it.
+
+`init()` still returns the widget at once, with its toolbar and view there, and `initAsync()` resolves when it is fully
+initialized, for the code that needs e.g. its quick filters:
+
+```ts
+const orderGrid = await gridPageInit(ProOrderGrid).initAsync();
+orderGrid.set_shippingState(1);
+```
+
+Only the `lateInit` of a class itself counts, so subclasses written before keep working as they did. See
+[Late Initialization](../widgets/late_initialization.md).
+
+### Upgrading
+
+- `deferRender()` is removed. A widget that overrode it to return true sets `static override lateInit = true` instead.
+- `useAsync()` is deprecated; replace the override with `static override lateInit = true`. Serene's language grid does.
+
+## An Audit Log for the Whole Application (StartSharp)
+
+The data audit log could tell what changed in a record, and the account event log who signed in, but they were two
+tables, two pages, and neither could show the history of a record where it was needed. They are one audit log now: the
+inserts, updates and deletes of the records, with the old and new values of their fields, and the events of the
+accounts, in the `aud_Events` and `aud_Changes` tables.
+
+![The Audit Log page](img/unreleased/audit-log.png)
+
+The Audit Log page lists them with a chart of the activity, filters by person, action, record and period, the failures
+and security events only, and a CSV export. An event shows the changes of its fields, who did it and from where, and
+links to the events of the same request and the record itself.
+
+A value of a foreign key keeps the name of the record it referred to then, e.g. *Federal Shipping* for a shipper, so
+the history still reads well after the record is renamed or deleted. The names are read after the save commits, so
+that their queries don't hold the locks of the transaction. The lines of an order are changes of the order's event,
+with the name of the line, or its type and ID, e.g. *Order Detail 35 · Quantity*.
+
+### The History of a Record
+
+The dialog of a logged row has a History tab:
+
+![The History tab of an order](img/unreleased/audit-log-history.png)
+
+It shows the history to the users who can read the row, or, with the new `[HistoryPermission]` attribute, to the ones
+with another permission, e.g. the managers. The record must be one the user can retrieve, so the rules of the row, e.g.
+of the tenants, apply to its history too.
+
+### Which Records and Fields
+
+`[DataAuditLog]` still opts a row in. The `AuditLog:DataAudit` settings can turn it around:
+
+```json
+"AuditLog": { "DataAudit": { "Mode": "OptOut", "Exclude": [ "Northwind.Region" ] } }
+```
+
+`OptOut` logs every row with an ID but the ones with `[DataAuditLog(false)]`, which the logs, queues and sessions of
+the Pro features have, and `Include` and `Exclude` change it for some rows by entity type or table name. A field can
+opt out with `[Audited(false)]`, or be logged as changed without its values with `[Audited(KeepValues = false)]`.
+
+### Upgrading
+
+- The account events are written to the audit log; the *Audit log import* background job imports the events of
+  `acc_Events` and of the old `DataAuditLog` table, and keeps the tables.
+- `DataAuditLogBehavior` doesn't write while the audit log is registered, and StartSharp's navigation has the Audit Log
+  page instead of the Data Audit Log page.
+- The `Administration:AuditLog` permission sees the whole log, and only a super admin can grant it.
+
+See [Audit Log](../startsharp/features/data-audit-log.md).
+
+## Tabs and Buttons for Any Dialog
+
+The History tab is a *dialog addon*: a feature can add tabs, toolbar buttons and menu items to the dialogs of entities
+it doesn't own. A provider on the server gives the addons of an entity type for the user, and the client adds them to
+every entity dialog:
+
+```cs
+yield return new DialogAddon
+{
+    Key = "SalesDashboard",
+    Placement = DialogAddonPlacements.Button,
+    Title = "Sales",
+    Url = "~/Dashboards/customer-sales?f.Customer={CustomerID}"
+};
+```
+
+A placeholder like `{CustomerID}` is filled from the record as it is edited, and the button is hidden until it has a
+value. See [Dialog Addons](../dialogs/dialog-addons.md).
+
+Two building blocks came with them: `BaseDialog.onAfterInit`, raised when any dialog is initialized, and
+[entity links](../framework/entity-links.md), which open a record of any type from its type and ID, as the audit log
+does, through providers that an application can add.
+
+## Sensitive Tables Declared by Their Modules
+
+Data Explorer and the SQL data sources of the dashboards kept their own lists of the tables to leave alone, which each
+new module had to be added to. A module declares its tables itself now:
+
+```cs
+[assembly: SensitiveTables("acc_*", "aud_*", "mail_*")]
+
+[SensitiveTable]
+public sealed class ApiKeyRow : Row<ApiKeyRow.RowFields>, IIdRow
+```
+
+and both ask `ISensitiveTableRegistry`. See [Sensitive Tables](../framework/data-access/sensitive-tables.md).
+
+## Shared Button Texts
+
+The *Save*, *Refresh*, *Discard changes*, *Clear filters*, *More actions* and similar buttons of the pages were each
+translated by every page. They are shared texts under `Controls.Buttons.` now (`ButtonTexts`), and the pages of the Pro
+features use them, with their translations moved over.
+
 ## Smaller Fixes
 
 - **Adding an agenda type in place.** The *Item Type* editor of a meeting agenda checked a permission literally named
@@ -134,3 +262,11 @@ they are deprecated; `DataExplorerTableGrid` shows the rows of one table.
   management permission of the meeting module now, like the meeting type editor.
 - **Paging a view in Data Explorer.** The rows of a table without an identity or a primary key, e.g. a view, were in
   no defined order, so a row could show on two pages or none. They are ordered by their first column now.
+- **Discarding the changes of a group of settings.** The Settings page has a *Discard changes* button, which puts the
+  form back to the saved settings.
+- **The bulk edit preview of the orders** shows a row per changed field of an order, the old value struck through and
+  the new one highlighted, as the History tab does, instead of all the changes in one line.
+- **The check box column of the grids** is 32px wide, as the check boxes are larger since they look like the ones of
+  the forms, and the check box of its header is no longer cut off on its right.
+- **JSON fields in the audit log.** The data audit log kept a value of a `JsonField` as the name of its type; the audit
+  log keeps its JSON.

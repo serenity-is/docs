@@ -153,12 +153,12 @@ The email is the `Membership/AccountEvents/AccountEventEmail.cshtml` view of the
 application replaces with a view of the same path, and its texts are under `Emails.AccountEvent.`. A kind can have a view of
 its own, e.g. `AccountEventEmail.PasswordChanged.cshtml`, which `GetViewName` prefers.
 
-StartSharp stores the events in the `acc_Events` table with `AddAccountEventLog()`, with the `AccountEventLog` settings
-(`RetentionDays`, `ViewPermission`), and lists them on the activity tabs of the user management page, see
-[Sign-in Log and Account Activity](../release-notes/10.9.0.md#sign-in-log-and-account-activity-startsharp).
-`AddAccountEventLog()` also registers the *Account event log cleanup* background job, which removes the events older than
-`RetentionDays` every hour; until it runs, e.g. in an application without background jobs, the old events are removed while a
-new one is stored.
+StartSharp stores the events in the [audit log](../startsharp/features/data-audit-log.md) with `AddAccountEventLog()`,
+with the `AccountEventLog` settings (`RetentionDays`, `ViewPermission`), and lists them on the activity tabs of the user
+management page and on the Audit Log page, see
+[Sign-in Log and Account Activity](../release-notes/10.9.0.md#sign-in-log-and-account-activity-startsharp). The events of
+the earlier versions, in the `acc_Events` table, are imported into the audit log by the *Audit log import* background
+job, and the *Audit log cleanup* job removes the account events older than `RetentionDays`.
 
 ### The Emails of the Account
 

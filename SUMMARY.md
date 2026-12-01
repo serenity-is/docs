@@ -151,7 +151,7 @@
     * Script Classes
       * [Widgets](widgets/README.md)
       * [Widget Class](widgets/widget_class.md)
-      * [Late Initialization](widgets/late_initialization.md)
+      * [Deferred Initialization](widgets/deferred_initialization.md)
       * [PrefixedContext Class](widgets/prefixedcontext_class.md)
     * Forms and Editors
       * [Editors](editors/readme.md)

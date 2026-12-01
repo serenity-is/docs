@@ -133,18 +133,21 @@ A grid or a dialog did all its work in its constructor, which had two costs: the
 of a subclass before the fields of the subclass had their values, and it couldn't wait, so columns, forms and lookups
 that were not loaded yet were loaded with a blocking request, which froze the page.
 
-A widget class can now initialize late:
+A widget class can now defer its initialization:
 
 ```ts
 export class ProOrderGrid extends OrderGrid {
-    static override lateInit = true;
+    protected override async deferredInit() {
+        await super.deferredInit();
+        // what the constructor did, with the fields and the columns there
+    }
 }
 ```
 
-Its constructor only takes the props and the element, and the rest runs once all the constructors are done, where it
-can wait. Grids and dialogs load their columns or form asynchronously, and the lookup editors of a late dialog load
-their lookups asynchronously too; `afterInit` and `propertyItemsReady` may be async. Opening a dialog doesn't change, as
-`loadByIdAndOpenDialog` and the others wait for it.
+Its constructor only takes the props and the element, and the rest runs in `deferredInit()` once all the constructors
+are done, where it can wait. Grids and dialogs load their columns or form asynchronously, and the lookup editors of a
+dialog that defers load their lookups asynchronously too. Opening a dialog doesn't change, as `loadByIdAndOpenDialog`
+and the others wait for it.
 
 `init()` still returns the widget at once, with its toolbar and view there, and `initAsync()` resolves when it is fully
 initialized, for the code that needs e.g. its quick filters:
@@ -154,13 +157,27 @@ const orderGrid = await gridPageInit(ProOrderGrid).initAsync();
 orderGrid.set_shippingState(1);
 ```
 
-Only the `lateInit` of a class itself counts, so subclasses written before keep working as they did. See
-[Late Initialization](../widgets/late_initialization.md).
+A class that defers without overriding it says so with `Attributes.deferInit()`. `true` is inherited, and so is
+`Attributes.deferInit(false)`, which marks a class whose constructor needs the old way. The framework classes support
+both, with `Attributes.deferInit("optional")`, which is not inherited, so their subclasses written before keep working as they did.
+An application whose widgets are written this way turns it on for every class that doesn't say otherwise, in its script
+init:
+
+```ts
+Widget.defaultDeferInit = true;
+```
+
+The Serene and StartSharp templates turn it on, in `ScriptInit.ts` and `script-init/deferinit-init.ts`, and run
+their tests that way, with `deferInit: true` in their `vitest.config.ts`. The tests of the feature packages run that
+way by default too; `SERENITY_DEFER_INIT=0 npx vitest run` runs them with the widgets initializing in their
+constructors, and `SERENITY_DEFER_INIT=1` runs the tests of any project deferred. See [Deferred Initialization](../widgets/deferred_initialization.md).
 
 ### Upgrading
 
-- `deferRender()` is removed. A widget that overrode it to return true sets `static override lateInit = true` instead.
-- `useAsync()` is deprecated; replace the override with `static override lateInit = true`. Serene's language grid does.
+- `deferRender()` is removed. A widget that overrode it to return true has `Attributes.deferInit()` instead.
+- `useAsync()` is deprecated; replace the override with `Attributes.deferInit()`. Serene's language grid does.
+- A widget class that has a method named `deferredInit` or `deferInit` of its own gets an error when it is created;
+  rename the method.
 
 ## An Audit Log for the Whole Application (StartSharp)
 

@@ -56,6 +56,10 @@ export class UserLocalStorage implements SettingStorage {
     setItem(key: string, value: string): void {
         window.localStorage.setItem(Authorization.userDefinition.Username + ":" + key, value);
     }
+
+    removeItem(key: string): void {
+        window.localStorage.removeItem(Authorization.userDefinition.Username + ":" + key);
+    }
 }
 
 // ...
@@ -198,6 +202,24 @@ export class OrderGrid<P={}> extends EntityGrid<OrderRow, P> {
     }
 }
 ```
+
+## Resetting the Settings of a Grid
+
+A user can put a grid back to its defaults, e.g. after filtering it into a state that is restored on every visit: the
+*Reset All Settings* item of the menu of the *Restore Defaults* button in the column picker, or the action of the same
+name in the header menu of a column (Pro), resets its columns, their widths, the sorting, the quick filters with their
+initial values, the filters and the quick search, after a confirmation, and deletes its saved settings. *Restore
+Defaults* itself still resets the columns only.
+
+The same is `resetSettings()` of the grid, e.g. for a button of your own:
+
+```ts
+grid.resetSettings();
+```
+
+It restores the settings that the grid had before its saved settings were restored, and calls `removeItem` of the
+storage, which is optional in `SettingStorage`, or `setItem` with a `null` value for a storage without it, which a
+grid doesn't restore, and which `UserPreferenceStorage` deletes.
 
 ## Manually Saving / Restoring Settings
 

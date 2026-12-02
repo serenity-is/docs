@@ -217,6 +217,35 @@ $ dotnet sergen generate --ni --table dbo.Region --overwrite:skip
 
 A refused overwrite returns exit code `13`, so a script can tell it apart from other failures. `--help` can be combined with a command, and `dotnet sergen generate --help` documents all the switches for the generator.
 
+### Database Providers
+---
+
+`sergen` has only the SQL Server provider (`Microsoft.Data.SqlClient`). For a connection to another database, `generate` loads
+the provider from the project, so the project must reference it, as an application that uses the database already does:
+
+| Provider name of the connection | Package |
+| --- | --- |
+| `Microsoft.Data.Sqlite` | `Microsoft.Data.Sqlite` |
+| `Npgsql` | `Npgsql` |
+| `MySqlConnector` | `MySqlConnector` |
+| `MySql.Data.MySqlClient` | `MySqlConnector`, or `MySql.Data` |
+| `FirebirdSql.Data.FirebirdClient` | `FirebirdSql.Data.FirebirdClient` |
+| `Oracle.ManagedDataAccess.Client` | `Oracle.ManagedDataAccess.Core` |
+
+It looks for the provider in the build output of the project, and then in its packages, e.g. when the project is not built or
+is a class library. If it is in neither, `sergen` restores the packages of the project and tries again:
+
+```sh
+$ dotnet sergen generate
+The database provider Npgsql is not found in the project, restoring its packages...
+```
+
+If the provider is still not found, or can't be loaded, the command tells what to do and fails with exit code `15`
+(`DbProviderNotFound`).
+
+A project that is not built can be used, but the foreign keys to its existing rows use table names instead of row types, so
+build it first if its tables have any.
+
 ## Generated On Build
 
 When a project uses the Pro.Coder source generators, they already produce the client types (`mvc`, `clienttypes`) and the

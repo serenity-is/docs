@@ -125,6 +125,10 @@ So the provider is chosen by the connection's dialect `ServerType` (see
 dialect for a connection in `appsettings.json`, Sergen uses the matching
 provider.
 
+The schema provider is not the ADO.NET provider that opens the connection.
+Sergen has only the one of SQL Server, and loads the others from your project,
+see [Database Providers](sergen_commands.md#database-providers).
+
 ## From metadata to generated code
 
 The provider is wrapped by `EntityDataSchema` (behind the `IEntityDataSchema`

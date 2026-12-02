@@ -56,8 +56,9 @@ the background jobs are turned off. A note tells when the application sends its 
 
 The list has a tab for each state, *Queued*, *Sending*, *Sent*, *Failed* and *Cancelled*, with their counts. The search
 looks in the subject, the recipients, the records the emails are about and the ID, and the filters choose a purpose and
-the time the emails were queued. *Retry n failed* queues all the failed emails again, and the checked emails can be
-retried, cancelled or sent now together. *Live* refreshes the list every 10 seconds.
+the time the emails were queued. The *Kept* button shows only the emails that are kept, which have a bookmark icon in the
+list. *Retry n failed* queues all the failed emails again, and the checked emails can be retried, cancelled, sent now, kept
+or no longer kept together. *Live* refreshes the list every 10 seconds.
 
 A click on an email opens it beside the list:
 
@@ -69,17 +70,20 @@ A click on an email opens it beside the list:
 - *Preview*, the HTML at desktop or mobile width, *Plain text* and *Headers*;
 - the attachments, which can be downloaded;
 - *Deliveries*, the status of each recipient of an email sent individually;
-- *History*, every attempt with the reply of the server and how long it took, and when the email was queued, cancelled
-  or queued again.
+- *History*, every attempt with the reply of the server and how long it took, when the email was queued, cancelled
+  or queued again, and who kept it or stopped keeping it.
 
 An email can be retried, cancelled until all of it is sent, sent now, or duplicated, which queues a copy to the same recipients.
+*Keep* protects it from the [cleanup](#cleanup), until *Stop keeping*; a kept email has a *Kept* badge.
 
 The page also has:
 
 - *Pause queue*, which stops sending until *Resume queue*, e.g. while the SMTP server is being changed. The emails are
   still queued. Pausing turns off the schedule of the job, so the Background Jobs page shows it too.
 - *Test connection*, which connects and signs in to the SMTP server without sending anything.
-- *Purge sent…*, which removes the sent emails older than a number of days.
+- *Purge sent…*, which removes the sent emails older than a number of days, but not the kept ones, nor the ones whose
+  purpose keeps them longer (see [Cleanup](#cleanup)). Its dialog tells how many emails will be removed, and how many stay
+  for each of these reasons, before it is confirmed.
 
 ### Who Can See It
 
@@ -124,6 +128,7 @@ emailSender.Send(message, new EmailSendOptions
 | `Personalize` | The subject and the text are templates filled for each recipient, see below. |
 | `ScheduledDate` | The UTC time the queue sends the email at, instead of as soon as it can. |
 | `Culture` | The culture the values of a personalized email are formatted in, for the recipients without one. |
+| `Keep` | The email is kept in the queue, so neither the cleanup job nor *Purge sent* removes it. |
 
 The options also work without the queue: `EmailSender` sends each copy of an email sent individually, and ignores what
 only the queue uses. The emails of the framework (account changes, password reset, activation, invitation, two-factor
@@ -211,7 +216,32 @@ The status is shown on the delivery and in the history of the email. The statuse
 ### Cleanup
 
 *Email queue cleanup* runs every 6 hours, and removes the sent emails after `SentRetentionDays`, and the failed and
-cancelled ones after `FailedRetentionDays`. Set either to 0 to keep those emails.
+cancelled ones, also the partly sent ones, after `FailedRetentionDays`. Set either to 0 to keep those emails.
+
+The emails of a purpose can have their own days in `Purposes`:
+
+```json
+"EmailQueueJob": {
+  "SentRetentionDays": 30,
+  "FailedRetentionDays": 90,
+  "Purposes": {
+    "TwoFactorCode": { "SentRetentionDays": 1 },
+    "OrderDelivery": { "SentRetentionDays": 0, "Keep": true }
+  }
+}
+```
+
+| Setting of a purpose | What it is |
+| --- | --- |
+| `SentRetentionDays` | The days a sent email of the purpose is kept, or 0 to keep it. Without it, the one of the section is used. |
+| `FailedRetentionDays` | The days a failed, cancelled or partly sent email of the purpose is kept, or 0 to keep it. Without it, the one of the section is used. |
+| `Keep` | Whether the emails of the purpose are marked as kept when they are queued. The ones that were queued before are not changed. |
+
+The case of a purpose doesn't matter. *Purge sent* leaves the emails whose purpose is kept longer than the days chosen in
+its dialog, or for ever.
+
+A kept email is never removed, whatever its status and purpose are: one with the `Keep` option or whose purpose has
+`Keep` as it is queued, or one that is kept on the page. To let the cleanup remove it, use *Stop keeping* on the page.
 
 ## Settings
 
@@ -230,6 +260,7 @@ The `EmailQueueJob` section:
 | `SentRetentionDays` | `30` | The days a sent email is kept, or 0 to keep it. |
 | `FailedRetentionDays` | `90` | The days a failed or cancelled email is kept, or 0 to keep it. |
 | `SendUrgentImmediately` | `true` | Whether sensitive and urgent emails are sent right after they are queued. |
+| `Purposes` | | The retention of the emails of each purpose, see [Cleanup](#cleanup). |
 
 The parts of the feature can be turned off with the feature toggles of `Serenity.Pro.EmailQueue.FeatureKeys`, e.g.
 `EmailQueueJobs` to keep the jobs off on a server (see [Feature Toggles](../../framework/feature-toggles.md)).
@@ -243,6 +274,9 @@ were waiting are sent by the new job. Then:
 - add the page, its script and its endpoint under `Modules/Administration/EmailQueue` from the template, and point the
   *Email Queue* link of `AdministrationNavigation.cs` to `Administration.EmailQueuePage`;
 - set `SmtpSettings:AutoUseQueue` to `true` to send through the queue, and remove `EmailQueueJob:AutoUse`.
+
+An application that already has the page, from a version before 10.12.0, needs the `Keep` and `PurgePreview` actions in its
+`EmailQueueEndpoint.cs`, see the one in the template. Without them, *Keep* and the numbers of the *Purge sent* dialog fail.
 
 See the release notes of the version for the details.
 

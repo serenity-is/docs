@@ -38,6 +38,15 @@ In a typical Serene/StartSharp application you don't call it directly. The templ
 services.AddApplicationPartsFeatureToggles(Configuration);
 ```
 
+It registers the toggles as a singleton **instance** and not through a factory, because
+[AddApplicationPartsTypeSource](../api/dotnet/Serenity.Net.Web/Serenity.Extensions.DependencyInjection/ApplicationPartsServiceCollectionExtensions/AddApplicationPartsTypeSource.md)
+reads the instance from the service collection to leave out the types of the disabled features, see
+[Filtering by the Type Source](#filtering-by-the-type-source).
+
+If an `IFeatureToggles` is already registered when it is called, it returns without registering another one, so an
+application that registers its own toggles keeps them. Register that one as an instance as well, or pass it to
+`AddApplicationPartsTypeSource(featureToggles: ...)`, if the type source should filter types by it.
+
 ## Defining Feature Keys
 
 Features are usually defined as an enum marked with the [FeatureKeySet](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/FeatureKeySetAttribute.md) attribute:
@@ -80,6 +89,10 @@ appears in the configuration (even with a value that can't be parsed). Merely re
 entries that differ only by case, or have null values, are tolerated.
 
 Serene and StartSharp disable unknown keys, so a feature that is mistyped stays off and a warning points at the typo.
+
+Unless another `onUnknownFeature` is passed, the reports are logged as warnings. A key is usually queried while the
+services are configured, before there is a logger, so the reports made at that time are queued and logged as the
+application starts, so a typo in a feature key is in the log of each start.
 
 ## Checking Features
 

@@ -13,8 +13,9 @@ public class GenerateInterfaceAttribute : Attribute
 | name | description |
 | --- | --- |
 | [GenerateInterfaceAttribute](GenerateInterfaceAttribute/GenerateInterfaceAttribute.md)() | The default constructor. |
+| [RequestHandler](GenerateInterfaceAttribute/RequestHandler.md) { get; set; } | Whether the interface derives from the request handler interface that fits the class, so AddServiceHandlers registers it in every application. Set it to false for a class that only its own Add method should register, e.g. as it needs services that other applications don't have. The class should not implement a request handler interface otherwise. |
 | [RequireFeatures](GenerateInterfaceAttribute/RequireFeatures.md) { get; set; } | Set of features that will be added via the RequiresFeature attribute to the interface. |
 
 ## See Also
 
-* **Source:** *[GenerateInterfaceAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Extensibility/GenerateInterfaceAttribute.cs)*
+* **Source:** *[GenerateInterfaceAttribute.cs](https://github.com/serenity-is/Serenity/blob/e768fb1a49dd2e1bb1b07b731a35b980f050888b/src/core/ComponentModel/Extensibility/GenerateInterfaceAttribute.cs)*

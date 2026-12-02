@@ -88,6 +88,7 @@ emailSender.Send(message, new EmailSendOptions
 | `Personalize` | Whether the subject and the text parts are templates that are filled for each recipient. |
 | `ScheduledDate` | The UTC time the email queue sends the message at, or null for as soon as it can. |
 | `Culture` | The culture the numbers and dates of the placeholders are formatted in for the recipients without one of their own. |
+| `Keep` | Whether an email queue keeps the message, so neither the cleanup of the old emails nor *Purge sent* of its page removes it. A message that is sent directly is not affected. |
 
 - The `Purpose` of an email stays the same when its template changes, unlike the `Template`, so the queue can group and
   filter the emails of a kind. `EmailPurposes` has `AccountChanged`, `PasswordReset`, `Activation`, `Invitation`,
@@ -101,6 +102,9 @@ emailSender.Send(message, new EmailSendOptions
 - `Send(message, options)`, `Send(subject, body, mailTo, options)` and `Enqueue(message, options)` are the overloads that take
   the options. The new members have default implementations on the interfaces, so an `IEmailSender` or an `IEmailQueue` of
   an application keeps working without a change.
+- `Keep` is for the emails that an application must not lose, e.g. the confirmation of an order. A queue can also keep the
+  emails of a purpose with its settings, whatever the option of an individual email is; the queue of StartSharp honors both,
+  see [Email Queue](../startsharp/features/batch-mail-queue.md).
 
 ## Sending to Each Recipient on Its Own
 

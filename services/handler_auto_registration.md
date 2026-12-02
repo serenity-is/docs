@@ -30,7 +30,7 @@ The relevant call for handler discovery is [AddCustomRequestHandlers](../api/dot
 
 [AddCustomRequestHandlers](../api/dotnet/Serenity.Net.Services/Serenity.Extensions.DependencyInjection/ServiceCollectionExtensions/AddCustomRequestHandlers.md) does the following:
 
-1. **Scans the type source** for all types implementing [IRequestHandler](../api/dotnet/Serenity.Net.Services/Serenity.Services/IRequestHandler.md) (via `GetTypesWithInterface(typeof(IRequestHandler))`). This is why custom handlers must implement `IRequestHandler` — see [Custom Request Handlers](custom_request_handlers.md).
+1. **Scans the type source** for all types implementing [IRequestHandler](../api/dotnet/Serenity.Net.Core/Serenity.Services/IRequestHandler.md) (via `GetTypesWithInterface(typeof(IRequestHandler))`). This is why custom handlers must implement `IRequestHandler` — see [Custom Request Handlers](custom_request_handlers.md). A handler whose interface is generated with `[GenerateInterface(RequestHandler = false)]` doesn't implement it, so it is left out, and the `Add` method of its own feature registers it, see [Generating Handler Interfaces](generate_interface.md#interfaces-without-a-request-handler).
 2. **Registers each concrete handler type** as transient for itself.
 3. **Registers each handler for its interfaces**, as long as the interface derives from `IRequestHandler`. The base marker interfaces are skipped:
    - `IRequestHandler`, `ISaveRequestHandler`, `IListRequestHandler`, `IRetrieveRequestHandler`, `IDeleteRequestHandler`, `IUndeleteRequestHandler` and their `*Processor` / `*ProcessorAsync` counterparts;

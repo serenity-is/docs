@@ -163,6 +163,9 @@ It resolves the `ApplicationPartManager` from the service collection (calling `A
 services.AddApplicationPartsFeatureToggles(Configuration);
 ```
 
+It registers the toggles as an instance, so the type source that is registered right after it reads them and leaves out the
+types of the disabled features, see [Filtering by the Type Source](feature-toggles.md#filtering-by-the-type-source).
+
 See the [Feature Toggles](feature-toggles.md) topic for details.
 
 ## Where the Type Source Is Used

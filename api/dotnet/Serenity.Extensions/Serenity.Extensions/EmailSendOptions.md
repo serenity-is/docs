@@ -15,6 +15,7 @@ public class EmailSendOptions
 | [Associations](EmailSendOptions/Associations.md) { get; set; } | The records the message is about. |
 | [Culture](EmailSendOptions/Culture.md) { get; set; } | The culture the numbers and dates of the placeholders are formatted in for the recipients without one of their own, or null for the current culture. |
 | [DeliveryMode](EmailSendOptions/DeliveryMode.md) { get; set; } | How the message is sent to several recipients. |
+| [Keep](EmailSendOptions/Keep.md) { get; set; } | Whether the email queue keeps the message: the cleanup of the old emails and the purge of its page don't remove it. The settings of the queue can keep the messages of a purpose, whatever this is. A message that is sent directly is not affected. |
 | [Personalize](EmailSendOptions/Personalize.md) { get; set; } | Whether the subject and the text parts of the message are templates that are filled for each recipient, e.g. `Dear {{ DisplayName }}`, see [`GetTemplateValues`](./EmailRecipient/GetTemplateValues.md). Only a message sent Individually can be personalized. Text that is not part of the template itself, e.g. the name of a record that was rendered into the body, must not be read as template text, see [`Escape`](./ScribanEmailTemplateRenderer/Escape.md). |
 | [Purpose](EmailSendOptions/Purpose.md) { get; set; } | What the message is for, e.g. "PasswordReset" or "Invoice", which the email queue shows and filters by. Unlike [`Template`](./EmailSendOptions/Template.md), it stays the same when the template of the message changes; see [`EmailPurposes`](./EmailPurposes.md) for the ones of the framework. |
 | [Recipients](EmailSendOptions/Recipients.md) { get; set; } | The recipients, which replace the ones in the headers of the message when given. |
@@ -24,4 +25,4 @@ public class EmailSendOptions
 
 ## See Also
 
-* **Source:** *[EmailSendOptions.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/EmailSender/EmailSendOptions.cs)*
+* **Source:** *[EmailSendOptions.cs](https://github.com/serenity-is/Serenity/blob/e768fb1a49dd2e1bb1b07b731a35b980f050888b/common-features/src/extensions/Modules/EmailSender/EmailSendOptions.cs)*

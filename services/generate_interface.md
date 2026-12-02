@@ -82,8 +82,42 @@ public interface ITestActionHandler : IRequestHandler
 }
 ```
 
+## Interfaces Without a Request Handler
+
+Because the generated interface derives from `IRequestHandler`, `AddServiceHandlers` registers the class in every
+application that references the assembly, see [Auto-Registration of Request Handlers](handler_auto_registration.md). That
+is not wanted for a handler that needs the services of a feature which only some applications add: in the others it fails
+at startup in development, as its services are missing.
+
+Set `RequestHandler = false` for a class that only the `Add` method of its own feature should register:
+
+```cs
+// AddEmailQueue registers it, not AddServiceHandlers
+[GenerateInterface(RequestHandler = false)]
+public class EmailQueueHandler(/* the services of the email queue */) : IEmailQueueHandler
+{
+    // ...
+}
+
+// generated:
+public interface IEmailQueueHandler
+{
+    // the public methods of the class
+}
+```
+
+- The property defaults to `true`, so the other interfaces are generated as before.
+- The interface has the public members of the class and no base interface, so it is not an `IRequestHandler`, and
+  `AddServiceHandlers` skips the class.
+- The class should not implement a request handler interface of its own either, or `AddServiceHandlers` registers it
+  through that interface.
+
+`IEmailQueueHandler`, `IBackgroundJobHandler`, `IDbSettingsHandler` and `IExceptionLogHandler` of
+Serenity.Pro.Extensions are generated this way, as the `Add` methods of their features register them.
+
 ## See Also
 
+- [Auto-Registration of Request Handlers](handler_auto_registration.md)
 - [Service Endpoints](service_endpoints.md)
 - [Save Request Handler](save_request_handler.md)
 - [List Request Handler](list_request_handler.md)

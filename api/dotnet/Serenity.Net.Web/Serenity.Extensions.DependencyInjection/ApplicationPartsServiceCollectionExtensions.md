@@ -16,4 +16,4 @@ public static class ApplicationPartsServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[ApplicationPartsServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/189d74ef8b4435303b33b9c8727ebb0103fedb38/src/web/Mvc/TypeSources/ApplicationPartsServiceCollectionExtensions.cs)*
+* **Source:** *[ApplicationPartsServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/fbf767574f5fd8fb428d0ded028aa31f43ab2487/src/web/Mvc/TypeSources/ApplicationPartsServiceCollectionExtensions.cs)*

@@ -2,7 +2,7 @@
 
 Besides the standard CRUD handlers (Save, List, Retrieve, Delete, Undelete), you can write **custom request handlers** for actions that don't fit the CRUD pattern — e.g. `StartTask`, `FinishTask`, `RecalculatePrice`, or updating a user's preferences.
 
-A custom handler is just a class with public methods that performs the operation. For Serenity's automatic registration system to find it, the handler must **implement [IRequestHandler](../api/dotnet/Serenity.Net.Services/Serenity.Services/IRequestHandler.md)** (directly, or transitively through an interface).
+A custom handler is just a class with public methods that performs the operation. For Serenity's automatic registration system to find it, the handler must **implement [IRequestHandler](../api/dotnet/Serenity.Net.Core/Serenity.Services/IRequestHandler.md)** (directly, or transitively through an interface).
 
 > Custom handlers are not tied to a sync or async style — like the built-in CRUD handlers, their methods may be synchronous (returning `TResponse`) or asynchronous (returning `Task<TResponse>` and taking a `CancellationToken`). The endpoint action must simply match the method it calls. Since handlers are asynchronous by default now, prefer async methods for new custom handlers.
 
@@ -54,6 +54,11 @@ A few things to note:
 
 - The class name ends with `Handler`, so the `InterfaceSourceGenerator` generates `IWorkLogStartTaskHandler : IRequestHandler` (in the `Serenity.Pro.WorkLog` namespace — the `.RequestHandlers` suffix is stripped), and includes the public `StartTaskAsync` method.
 - The handler doesn't derive from `BaseRequestHandler` — it composes another handler (`IWorkLogSaveHandler`) via constructor injection to do the actual save. Custom handlers can be as simple or as complex as needed.
+
+For a class that only the `Add` method of its own feature should register, e.g. one that needs services that the other
+applications don't have, pass `RequestHandler = false` to the attribute. The generated interface has no base interface then,
+so `AddServiceHandlers` doesn't register the class, see
+[Interfaces Without a Request Handler](generate_interface.md#interfaces-without-a-request-handler).
 
 ## Exposing the Handler via an Endpoint
 

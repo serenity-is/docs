@@ -4,7 +4,7 @@
 
 > **advancedFiltering**(`value`): [`AdvancedFilteringAttribute`](../../../../classes/AdvancedFilteringAttribute.md)
 
-Defined in: [src/types/attributes.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L131)
+Defined in: [src/types/attributes.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L159)
 
 Creates an [AdvancedFilteringAttribute](../../../../classes/AdvancedFilteringAttribute.md).
 

@@ -50,6 +50,7 @@
 | static class [UriHelper](./Serenity/UriHelper.md) | Contains URI related helper functions. |
 | static class [ValidationContextExtensions](./Serenity/ValidationContextExtensions.md) | Gets what a validation rule may need from the context it is checked in, e.g. the localizer of its message, which the save handlers and the other places that check the rules give as the services of the context. |
 | struct [ValueStopwatch](./Serenity/ValueStopwatch.md) | A value stopwatch. |
+| class [WildcardPattern](./Serenity/WildcardPattern.md) | A name pattern with wildcards, e.g. "aud_*" or "Northwind.*", which is compiled once and matched many times: * matches any text, and ? one character unless it is turned off. A pattern without wildcards is compared as a string, and "*" matches any name, without a regular expression. The case is ignored by default. |
 
 ## Serenity.Abstractions namespace
 
@@ -325,6 +326,7 @@
 | class [FieldUpdatePermissionAttribute](./Serenity.Data/FieldUpdatePermissionAttribute.md) | Sets the default update permission for fields of a row that don't have an UpdatePermission themselves. |
 | class [FileReadAccessAttribute](./Serenity.Data/FileReadAccessAttribute.md) | Base attribute to specify file read access control on a property. |
 | class [FileReadPermissionAttribute](./Serenity.Data/FileReadPermissionAttribute.md) | A subclass of [`FileReadAccessAttribute`](./Serenity.Data/FileReadAccessAttribute.md) that specifies a permission. |
+| class [HistoryPermissionAttribute](./Serenity.Data/HistoryPermissionAttribute.md) | Sets the permission to see the history of the records of the row, e.g. its changes in the audit log. Without it, the history of a record needs the read permission of its row ([`ReadPermissionAttribute`](./Serenity.Data/ReadPermissionAttribute.md)), so everyone who can open a record can see who changed what in it. With it, e.g. `[HistoryPermission("Northwind:Management")]`, only the users with that permission can. |
 | class [InsertPermissionAttribute](./Serenity.Data/InsertPermissionAttribute.md) | Sets insert permission for the row. |
 | class [JsonSafeInt64Converter](./Serenity.Data/JsonSafeInt64Converter.md) | Serializes and deserializes a row. |
 | class [ModifyPermissionAttribute](./Serenity.Data/ModifyPermissionAttribute.md) | Sets modify permission for the row. Modify permission is used for Insert/Update/Delete if they are not explicitly specified. |

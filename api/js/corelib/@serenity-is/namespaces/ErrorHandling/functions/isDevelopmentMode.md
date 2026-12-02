@@ -4,7 +4,7 @@
 
 > **isDevelopmentMode**(): `boolean`
 
-Defined in: [src/base/errorhandling.tsx:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L123)
+Defined in: [src/base/errorhandling.tsx:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L124)
 
 Determines whether the current host should be treated as a development environment.
 
@@ -12,7 +12,7 @@ Determines whether the current host should be treated as a development environme
 
 `boolean`
 
-`true` when `window.location.hostname` is `localhost`, `127.0.0.1`, `[::1]`, or ends with `.local` / `.localhost`; `false` otherwise.
+`true` when `getWindowLocation().hostname` is `localhost`, `127.0.0.1`, `[::1]`, or ends with `.local` / `.localhost`; `false` otherwise.
 
 ## Remarks
 

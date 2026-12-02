@@ -96,6 +96,11 @@ else
 
 `Row` holds the entity being saved. For updates, `Old` holds the previously stored entity.
 
+An `Update` that has nothing to change, e.g. a row whose only assigned field is its ID, which is not updated, runs no
+`UPDATE` statement and updates nothing, instead of failing with a syntax error for an `UPDATE` with no `SET`. A save
+handler of your own that builds its statement by hand should do the same; `Row.IsAssigned(field)` tells whether a field
+was given, and `Connection.UpdateById(row)` writes the assigned fields.
+
 ## Optimistic Concurrency
 
 Serenity supports **optimistic concurrency** via a version / rowversion field, modeled after the tracked concurrency tokens in frameworks like EF Core and NHibernate. A row implements [IConcurrencyVersionRow](../api/dotnet/Serenity.Net.Services/Serenity.Data/IConcurrencyVersionRow.md) and exposes its version field:

@@ -2,7 +2,7 @@
 
 # Interface: QuickFilterAddedArgs
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L38)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L46)
 
 What [QuickFilterBarDefaults.filterAdded](QuickFilterBarDefaults.md#filteradded) is called with, for a filter that is added to a bar.
 
@@ -12,7 +12,7 @@ What [QuickFilterBarDefaults.filterAdded](QuickFilterBarDefaults.md#filteradded)
 
 > **bar**: [`QuickFilterBar`](../classes/QuickFilterBar.md)
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L40)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L48)
 
 The bar.
 
@@ -22,7 +22,7 @@ The bar.
 
 > **element**: `HTMLElement`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L44)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L52)
 
 The element of the filter, which holds its label and its widget.
 
@@ -32,7 +32,7 @@ The element of the filter, which holds its label and its widget.
 
 > **filter**: [`QuickFilter`](QuickFilter.md)\<[`Widget`](../classes/Widget.md)\<`any`\>, `any`\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L42)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L50)
 
 The definition of the filter.
 
@@ -42,7 +42,7 @@ The definition of the filter.
 
 > **label**: `HTMLElement`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L46)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L54)
 
 The label of the filter.
 
@@ -52,6 +52,6 @@ The label of the filter.
 
 > **widget**: [`Widget`](../classes/Widget.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L48)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L56)
 
 The widget of the filter, which is created by then, also when its type was loaded later.

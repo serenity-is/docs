@@ -4,6 +4,6 @@
 
 > `const` **OkButton**: `string`
 
-Defined in: [src/base/dialogs.tsx:843](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L843)
+Defined in: [src/base/dialogs.tsx:844](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L844)
 
 Text for the "OK" button in dialogs.

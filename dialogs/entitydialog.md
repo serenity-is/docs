@@ -34,11 +34,20 @@ export class LanguageDialog<P = {}> extends EntityDialog<LanguageRow, P> {
 
 ### Initialization
 
-The constructor loads the property items (form definition), then initializes the property grid and localizer:
+An entity dialog supports deferred initialization (`Attributes.deferInit("optional")`), so it loads its form either in
+its constructor or in `deferredInit()`, e.g. asynchronously, once the constructors of its subclasses are done — see
+[Deferred Initialization](../widgets/deferred_initialization.md). Either way the steps are:
 
-1. `getPropertyItemsData()` loads the form's `PropertyItem[]`.
+1. `getPropertyItemsData()` loads the form's `PropertyItem[]`, or `getPropertyItemsDataAsync()` when the dialog defers
+   its initialization.
 2. `propertyItemsReady()` calls `initPropertyGrid()` and `initLocalizer()`.
 3. `afterInit()` is called as a hook for subclasses.
+
+`init()` returns at once, and `initAsync()` resolves once the form and the lookups of its editors are there. Anything that
+needs the form waits for the dialog itself, so opening a dialog doesn't change: `load`, `loadById`,
+`loadByIdAndOpenDialog`, `loadEntityAndOpenDialog`, `loadNewAndOpenDialog` and `dialogOpen` wait for it, and the
+callbacks of the `load` methods run after it, with the entity loaded. `readOnly` can be set before it, and is applied when
+the dialog loads an entity.
 
 ### Loading an Entity
 
@@ -53,6 +62,24 @@ dialog.load(entityOrId, () => {
     dialog.dialogOpen(asPanel);
 });
 ```
+
+Once the record is in the form, the dialog raises `onAfterLoadEntity`, on the class (for every entity dialog) and on the
+instance, with the dialog as the argument:
+
+```ts
+EntityDialog.onAfterLoadEntity.subscribe(({ dialog }) => {
+    // the record of any entity dialog is loaded
+});
+
+this.onAfterLoadEntity.subscribe(({ dialog }) => {
+    // the record of this dialog is loaded, e.g. to load its related rows
+});
+```
+
+`entityType` gives the entity type of the dialog, e.g. `Northwind.Order`, which is its class name without its root
+namespace and `Dialog` suffix unless the dialog overrides `getEntityType()`. `BaseDialog.onAfterInit` tells when a dialog
+is initialized, once for its whole life; see [Dialog Addons](dialog-addons.md) for the features that subscribe to these
+events.
 
 ### Saving
 
@@ -149,6 +176,8 @@ hidden, is restored when it closes, so the user returns to the row that opened i
 ## See Also
 
 - [EntityDialog (API reference)](../api/js/corelib/classes/EntityDialog.md) — the full `EntityDialog` API.
+- [Deferred Initialization](../widgets/deferred_initialization.md) — how a dialog loads its form after its constructor.
+- [Dialog Addons](dialog-addons.md) — adding tabs and buttons to the dialogs of an entity type.
 - [PropertyDialog (API reference)](../api/js/corelib/classes/PropertyDialog.md) — the property dialog base.
 - [BaseDialog (API reference)](../api/js/corelib/classes/BaseDialog.md) — the base dialog.
 - [PropertyGrid and Forms](../editors/propertygrid.md) — the form engine inside the dialog.

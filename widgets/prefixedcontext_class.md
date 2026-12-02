@@ -61,6 +61,15 @@ const editor = ctx.w<MyEditor>("SomeEditor", MyEditor);
 
 This is a shortcut for `getWidgetFrom('#' + this.idPrefix + id, type, this.context)`.
 
+A context created from a widget that defers its initialization (see [Deferred Initialization](deferred_initialization.md))
+and has not rendered its form yet has no element to resolve, so `w` throws an error that says the widget is not
+initialized, instead of the generic one about a field that is not in the form:
+
+```text
+MyApp.CustomerDialog is not initialized yet, so it has no 'SomeEditor' editor. Use it in deferredInit(), after
+"await super.deferredInit()", or after "await widget.initAsync()" in the code that creates the widget.
+```
+
 ## The *initialize* Hook
 
 Subclasses can override the protected `initialize` method to perform additional setup after the prefix and context are resolved:
@@ -77,7 +86,10 @@ export class MyDialogContext extends PrefixedContext {
 
 Widgets themselves expose similar helpers directly:
 
-- `Widget.byId(id)` / `Widget.findById(id)` — resolve a child element by its prefix-relative id.
+- `Widget.byId(id)` / `Widget.findById(id)` — resolve a child element by its prefix-relative id. In development
+  (`ErrorHandling.isDevelopmentMode`), they write a warning to the console when they find nothing because the
+  initialization of a widget that defers it has not started, e.g. in its constructor, as binding to the empty result
+  would do nothing.
 - `Widget.useIdPrefix()` — returns an `IdPrefixType` proxy for resolving prefix-relative ids.
 
 `PrefixedContext` is the standalone, non-widget form of this pattern, typically used by generated form classes and dialogs that need to reach into their own subtree.

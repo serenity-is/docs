@@ -4,7 +4,7 @@
 
 > **htmlEncode**(`s`): `string`
 
-Defined in: [src/base/html.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L33)
+Defined in: [src/base/html.ts:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L34)
 
 HTML-encodes a value by escaping `<`, `>`, `"`, `'`, and `&`.
 

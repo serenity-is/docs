@@ -4,7 +4,7 @@
 
 > **getActiveRequests**(): `number`
 
-Defined in: [src/base/services.ts:201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L201)
+Defined in: [src/base/services.ts:226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L226)
 
 Returns the number of currently active service / AJAX requests.
 

@@ -4,7 +4,7 @@
 
 > **cssEscape**(`selector`): `string`
 
-Defined in: [src/base/html.ts:288](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L288)
+Defined in: [src/base/html.ts:289](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L289)
 
 Escapes a string for safe use as a CSS identifier/selector.
 Delegates to `CSS.escape` when available; otherwise implements the CSSOM spec polyfill.

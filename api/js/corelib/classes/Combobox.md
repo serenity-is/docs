@@ -152,7 +152,7 @@ Aborts any pending search query.
 
 > **closeDropdown**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:657](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L657)
+Defined in: [src/ui/editors/combobox.ts:662](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L662)
 
 Closes the dropdown.
 
@@ -262,7 +262,7 @@ The values.
 
 > **openDropdown**(): `void`
 
-Defined in: [src/ui/editors/combobox.ts:664](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L664)
+Defined in: [src/ui/editors/combobox.ts:669](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L669)
 
 Opens the dropdown.
 
@@ -304,7 +304,7 @@ When true, triggers a change event.
 
 > **setValues**(`value`, `triggerChange`): `void`
 
-Defined in: [src/ui/editors/combobox.ts:645](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L645)
+Defined in: [src/ui/editors/combobox.ts:650](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L650)
 
 Sets the current values.
 
@@ -332,7 +332,7 @@ When true, triggers a change event.
 
 > `static` **getInstance**(`el`): `Combobox`
 
-Defined in: [src/ui/editors/combobox.ts:673](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L673)
+Defined in: [src/ui/editors/combobox.ts:678](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L678)
 
 Returns the combobox instance attached to an element, or null.
 

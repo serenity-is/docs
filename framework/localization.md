@@ -685,6 +685,15 @@ the pages of feature assemblies, which left `Site.` to the application; the text
 StartSharp moved from `Site.Languages.` and `Site.Translations.` to `Pages.Pro.Languages.` and `Pages.Pro.Translations.`, so
 the translations saved for the old keys are not used for the new ones.
 
+## Shared Button Texts
+
+The labels of the buttons that most pages and dialogs have are kept under `Controls.Buttons.`, so that they are translated
+once instead of once per page: `ButtonTexts` of `Serenity.Web` on the server and the class of the same name of corelib on
+the client have the same keys — `Clear`, `ClearFilters`, `Close`, `CopyLink`, `Delete`, `Discard` (*Discard changes*),
+`Edit`, `ExportCsv`, `MoreActions`, `Open`, `Refresh`, `Retry` and `Save` — and their translations are in the language files
+of the framework. Server-side code refers to one with its `Key`, e.g. `localizer.Get(ButtonTexts.Save.Key)`, and a page
+that means something else by a label, e.g. a *Delete…* that asks first, keeps its own text.
+
 ## Filtering Local Texts by Permission
 
 By default the client receives every local text of the application, which tells a visitor the structure of the

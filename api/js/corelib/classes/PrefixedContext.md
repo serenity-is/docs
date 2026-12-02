@@ -2,7 +2,7 @@
 
 # Class: PrefixedContext
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L9)
+Defined in: [src/ui/widgets/prefixedcontext.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L11)
 
 Provides a scoped context for resolving elements and widgets by an id prefix
 within a given DOM node. Useful for panels and dialogs that need to look up
@@ -14,7 +14,7 @@ their child elements and widgets by short, prefix-relative ids.
 
 > **new PrefixedContext**(`prefixOrWidget`, `context?`): `PrefixedContext`
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L23)
+Defined in: [src/ui/widgets/prefixedcontext.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L25)
 
 Creates a new prefixed context.
 
@@ -45,7 +45,7 @@ Optional DOM node to scope lookups to; defaults to the
 
 > `readonly` **context**: `HTMLElement`
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L13)
+Defined in: [src/ui/widgets/prefixedcontext.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L15)
 
 The DOM node that acts as the scope for lookups.
 
@@ -55,7 +55,7 @@ The DOM node that acts as the scope for lookups.
 
 > `readonly` **idPrefix**: `string`
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L11)
+Defined in: [src/ui/widgets/prefixedcontext.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L13)
 
 The id prefix used to resolve child element ids.
 
@@ -65,7 +65,7 @@ The id prefix used to resolve child element ids.
 
 > **byId**(`id`): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L45)
+Defined in: [src/ui/widgets/prefixedcontext.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L49)
 
 Resolves an element by its prefix-relative id.
 
@@ -90,7 +90,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element, or an empty
 
 > `protected` **initialize**(): `void`
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L36)
+Defined in: [src/ui/widgets/prefixedcontext.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L40)
 
 Hook for subclasses to perform additional initialization.
 
@@ -104,7 +104,7 @@ Hook for subclasses to perform additional initialization.
 
 > **w**\<`TWidget`\>(`id`, `type`): `TWidget`
 
-Defined in: [src/ui/widgets/prefixedcontext.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L55)
+Defined in: [src/ui/widgets/prefixedcontext.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/prefixedcontext.ts#L61)
 
 Resolves a widget by its prefix-relative id and expected type.
 
@@ -133,3 +133,8 @@ The widget type to look up.
 `TWidget`
 
 The matching widget instance.
+
+#### Throws
+
+When there is no such widget; the error tells so if the widget of the context, e.g. a dialog, defers its
+  initialization and doesn't have its form yet.

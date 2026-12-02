@@ -2,7 +2,7 @@
 
 # Interface: PersistedGridColumn
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L36)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L43)
 
 Persisted state for a single grid column.
 
@@ -12,7 +12,7 @@ Persisted state for a single grid column.
 
 > **id**: `string`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L38)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L45)
 
 Column identifier (matches Column.id).
 
@@ -22,7 +22,7 @@ Column identifier (matches Column.id).
 
 > `optional` **pin**: `false` \| `"start"` \| `"end"`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L46)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L53)
 
 Frozen / pinned state of the column.
 
@@ -32,7 +32,7 @@ Frozen / pinned state of the column.
 
 > `optional` **sort**: `number`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L42)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L49)
 
 Sort order and direction; positive for ascending, negative for descending.
 
@@ -42,7 +42,7 @@ Sort order and direction; positive for ascending, negative for descending.
 
 > `optional` **visible**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L44)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L51)
 
 Whether the column is visible.
 
@@ -52,6 +52,6 @@ Whether the column is visible.
 
 > `optional` **width**: `number`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L40)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L47)
 
 Persisted width in pixels.

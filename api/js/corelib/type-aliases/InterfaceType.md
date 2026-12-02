@@ -4,7 +4,7 @@
 
 > **InterfaceType** = `Function` & `object`
 
-Defined in: [src/base/system.ts:739](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L739)
+Defined in: [src/base/system.ts:754](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L754)
 
 Interface type — a constructor function carrying an [InterfaceTypeInfo](InterfaceTypeInfo.md) via `[Symbol.typeInfo]`.
 

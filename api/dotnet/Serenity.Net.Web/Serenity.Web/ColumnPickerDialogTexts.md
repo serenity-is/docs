@@ -11,6 +11,8 @@ public static class ColumnPickerDialogTexts
 | --- | --- |
 | static readonly [HiddenColumns](ColumnPickerDialogTexts/HiddenColumns.md) |  |
 | static readonly [HideHint](ColumnPickerDialogTexts/HideHint.md) |  |
+| static readonly [ResetAllSettings](ColumnPickerDialogTexts/ResetAllSettings.md) |  |
+| static readonly [ResetAllSettingsConfirm](ColumnPickerDialogTexts/ResetAllSettingsConfirm.md) |  |
 | static readonly [RestoreDefaults](ColumnPickerDialogTexts/RestoreDefaults.md) |  |
 | static readonly [ShowHint](ColumnPickerDialogTexts/ShowHint.md) |  |
 | static readonly [Title](ColumnPickerDialogTexts/Title.md) |  |
@@ -18,4 +20,4 @@ public static class ColumnPickerDialogTexts
 
 ## See Also
 
-* **Source:** *[ColumnPickerDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/4e69594410bda5abf3f500766d995a0d7373e6ce/src/web/texts/ColumnPickerDialogTexts.cs)*
+* **Source:** *[ColumnPickerDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/a3b102a9a9d615e3c626ca1c7278b4cabae35dcf/src/web/texts/ColumnPickerDialogTexts.cs)*

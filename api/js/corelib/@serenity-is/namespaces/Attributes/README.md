@@ -9,6 +9,7 @@ and is flagged with `isAttributeFactory` for reflection discovery.
 
 - [advancedFiltering](functions/advancedFiltering.md)
 - [closeButton](functions/closeButton.md)
+- [deferInit](functions/deferInit.md)
 - [maximizable](functions/maximizable.md)
 - [panel](functions/panel.md)
 - [resizable](functions/resizable.md)

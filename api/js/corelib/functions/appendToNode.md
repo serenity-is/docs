@@ -4,7 +4,7 @@
 
 > **appendToNode**(`parent`, `child`): `void`
 
-Defined in: [src/base/html.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L94)
+Defined in: [src/base/html.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L95)
 
 Appends heterogeneous content to a parent node.
 Handles strings (as text nodes), `Node` instances, array-like collections (recursively),

@@ -88,6 +88,10 @@ feature library can ship pages without the Razor SDK.
 A view of your own can use the [ModulePageInit](../api/dotnet/Serenity.Net.Web/Serenity.Web/HtmlScriptExtensions/ModulePageInit.md)
 helper to render the same script tag for a module.
 
+The default export may return a promise, e.g. the `initAsync()` of a panel that defers its initialization; the page
+ignores it, as it has nothing left to do, while a test can await what `pageInit` returns — see
+[Deferred Initialization](../widgets/deferred_initialization.md).
+
 The page's permission is the one of the controller or action (`[PageAuthorize]`), as for any other action. A module that the
 browser should not be able to load for a user without the permission can be protected with the ESM access control, see
 [ESM Access Control](static-assets.md#esm-access-control).

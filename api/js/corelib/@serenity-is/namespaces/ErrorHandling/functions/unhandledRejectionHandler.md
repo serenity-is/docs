@@ -4,7 +4,7 @@
 
 > **unhandledRejectionHandler**(`err`): `void`
 
-Defined in: [src/base/errorhandling.tsx:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L143)
+Defined in: [src/base/errorhandling.tsx:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L144)
 
 Handler for `unhandledrejection` events that filters expected service errors and surfaces real bugs during development.
 

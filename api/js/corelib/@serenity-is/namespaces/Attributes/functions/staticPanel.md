@@ -4,7 +4,7 @@
 
 > **staticPanel**(`value`): [`StaticPanelAttribute`](../../../../classes/StaticPanelAttribute.md)
 
-Defined in: [src/types/attributes.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L141)
+Defined in: [src/types/attributes.ts:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L174)
 
 Creates a [StaticPanelAttribute](../../../../classes/StaticPanelAttribute.md).
 

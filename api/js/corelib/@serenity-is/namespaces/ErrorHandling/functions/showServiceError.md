@@ -4,7 +4,7 @@
 
 > **showServiceError**(`error`, `errorInfo?`, `errorMode?`): `void`
 
-Defined in: [src/base/errorhandling.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L28)
+Defined in: [src/base/errorhandling.tsx:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L29)
 
 Shows a service error to the user as an alert dialog or toast notification.
 

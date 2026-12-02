@@ -4,6 +4,6 @@
 
 > **DataGridChangeEvent** = [`DataGridEvent`](../interfaces/DataGridEvent.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2140)
+Defined in: [src/ui/datagrid/datagrid.tsx:2236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2236)
 
 Event raised when the grid data changes.

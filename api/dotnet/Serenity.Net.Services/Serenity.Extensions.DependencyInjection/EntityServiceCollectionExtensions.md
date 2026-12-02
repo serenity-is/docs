@@ -11,8 +11,8 @@ public static class EntityServiceCollectionExtensions
 
 | name | description |
 | --- | --- |
-| static [AddEntities](EntityServiceCollectionExtensions/AddEntities.md)(…) | Adds the annotation types, sql connections, default row type registry and row fields provider. |
+| static [AddEntities](EntityServiceCollectionExtensions/AddEntities.md)(…) | Adds the annotation types, sql connections, default row type registry, row fields provider and sensitive table registry. |
 
 ## See Also
 
-* **Source:** *[EntityServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/db964a13b4fda069b8f062c45bd5e9303487dc45/src/services/Entity/Extensions/EntityServiceCollectionExtensions.cs)*
+* **Source:** *[EntityServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/5c67dd19edec5cada81dc820cb37970a1c87f35a/src/services/Entity/Extensions/EntityServiceCollectionExtensions.cs)*

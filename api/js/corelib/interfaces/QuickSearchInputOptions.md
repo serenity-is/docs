@@ -2,7 +2,7 @@
 
 # Interface: QuickSearchInputOptions
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L32)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L33)
 
 Options for the [QuickSearchInput](../classes/QuickSearchInput.md) widget.
 
@@ -12,7 +12,7 @@ Options for the [QuickSearchInput](../classes/QuickSearchInput.md) widget.
 
 > `optional` **beforeSearch**: (`args`) => `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L44)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L45)
 
 Callback invoked before the search is executed.
 
@@ -32,7 +32,7 @@ Callback invoked before the search is executed.
 
 > `optional` **fields**: [`QuickSearchField`](QuickSearchField.md)[]
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L38)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L39)
 
 Optional list of fields the user can search within.
 
@@ -42,7 +42,7 @@ Optional list of fields the user can search within.
 
 > `optional` **filteredParentClass**: `string`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L40)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L41)
 
 CSS class added to the parent element when the search filters results.
 
@@ -52,7 +52,7 @@ CSS class added to the parent element when the search filters results.
 
 > `optional` **loadingParentClass**: `string`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L36)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L37)
 
 CSS class added to the parent element while a search is in progress.
 
@@ -62,7 +62,7 @@ CSS class added to the parent element while a search is in progress.
 
 > `optional` **onSearch**: (`field`, `query`, `done`) => `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L42)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L43)
 
 #### Parameters
 
@@ -92,7 +92,7 @@ Prefer search
 
 > `optional` **search**: (`args`) => `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L46)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L47)
 
 Callback that performs the actual search.
 
@@ -112,6 +112,6 @@ Callback that performs the actual search.
 
 > `optional` **typeDelay**: `number`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L34)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L35)
 
 Delay in milliseconds before the search is triggered after typing stops.

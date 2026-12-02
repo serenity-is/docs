@@ -4,7 +4,7 @@
 
 > **parseQueryString**(`s?`): `Record`\<`string`, `string`\>
 
-Defined in: [src/base/html.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L202)
+Defined in: [src/base/html.ts:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L203)
 
 Parses a URL query string into a key/value map.
 
@@ -14,7 +14,7 @@ Parses a URL query string into a key/value map.
 
 `string`
 
-Query string to parse (without leading `?` is also accepted). When `undefined`, `location.search` is used.
+Query string to parse (without leading `?` is also accepted). When `undefined`, `getWindowLocation().search` is used.
 
 ## Returns
 

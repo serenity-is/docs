@@ -4,7 +4,7 @@
 
 > **toggleClass**(`el`, `cls`, `add?`): `void`
 
-Defined in: [src/base/html.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L51)
+Defined in: [src/base/html.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L52)
 
 Toggles one or more CSS classes on an element, supporting space-separated lists.
 When `cls` contains spaces it is split and each token is toggled individually.

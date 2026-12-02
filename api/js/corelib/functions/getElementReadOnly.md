@@ -4,7 +4,7 @@
 
 > **getElementReadOnly**(`el`): `boolean`
 
-Defined in: [src/base/html.ts:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L158)
+Defined in: [src/base/html.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L159)
 
 Gets the read-only state of a DOM element without consulting attached widgets.
 Considers the `readonly` CSS class, the `disabled` attribute for `select`/`radio`/`checkbox`,

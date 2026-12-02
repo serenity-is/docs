@@ -4,7 +4,7 @@
 
 > **uiAndBSButtonNoConflict**(): `void`
 
-Defined in: [src/base/dialogs.tsx:697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L697)
+Defined in: [src/base/dialogs.tsx:698](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L698)
 
 Resolves the jQuery UI / Bootstrap button name collision.
 

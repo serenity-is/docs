@@ -374,7 +374,7 @@ Defined in: [src/ui/editors/select2.tsx:1966](https://github.com/serenity-is/ser
 
 > `protected` **clearSearch**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3306](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3306)
+Defined in: [src/ui/editors/select2.tsx:3316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3316)
 
 #### Returns
 
@@ -454,7 +454,7 @@ Defined in: [src/ui/editors/select2.tsx:2746](https://github.com/serenity-is/ser
 
 > **data**(`value?`): `void` \| [`Select2Item`](../interfaces/Select2Item.md)
 
-Defined in: [src/ui/editors/select2.tsx:3311](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3311)
+Defined in: [src/ui/editors/select2.tsx:3321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3321)
 
 #### Parameters
 

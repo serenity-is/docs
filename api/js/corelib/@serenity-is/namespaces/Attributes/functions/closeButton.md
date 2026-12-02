@@ -4,7 +4,7 @@
 
 > **closeButton**(`value`): [`CloseButtonAttribute`](../../../../classes/CloseButtonAttribute.md)
 
-Defined in: [src/types/attributes.ts:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L133)
+Defined in: [src/types/attributes.ts:166](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L166)
 
 Creates a [CloseButtonAttribute](../../../../classes/CloseButtonAttribute.md).
 

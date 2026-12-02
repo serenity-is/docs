@@ -2,7 +2,7 @@
 
 # Interface: ToolButtonProps
 
-Defined in: [src/ui/widgets/toolbar.tsx:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L7)
+Defined in: [src/ui/widgets/toolbar.tsx:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L8)
 
 Props describing a single toolbar button.
 
@@ -16,7 +16,7 @@ Props describing a single toolbar button.
 
 > `optional` **action**: `string`
 
-Defined in: [src/ui/widgets/toolbar.tsx:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L9)
+Defined in: [src/ui/widgets/toolbar.tsx:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L10)
 
 Optional action name stored on the button's `data-action` attribute.
 
@@ -26,7 +26,7 @@ Optional action name stored on the button's `data-action` attribute.
 
 > `optional` **cssClass**: `string`
 
-Defined in: [src/ui/widgets/toolbar.tsx:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L15)
+Defined in: [src/ui/widgets/toolbar.tsx:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L16)
 
 Optional CSS class(es) applied to the button.
 
@@ -36,7 +36,7 @@ Optional CSS class(es) applied to the button.
 
 > `optional` **disabled**: `boolean` \| () => `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L25)
+Defined in: [src/ui/widgets/toolbar.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L26)
 
 Whether the button is disabled; may be a function evaluated on update.
 
@@ -46,7 +46,7 @@ Whether the button is disabled; may be a function evaluated on update.
 
 > `optional` **hint**: `string`
 
-Defined in: [src/ui/widgets/toolbar.tsx:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L13)
+Defined in: [src/ui/widgets/toolbar.tsx:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L14)
 
 Optional tooltip hint shown on hover.
 
@@ -56,7 +56,7 @@ Optional tooltip hint shown on hover.
 
 > `optional` **icon**: [`IconClassName`](../type-aliases/IconClassName.md)
 
-Defined in: [src/ui/widgets/toolbar.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L17)
+Defined in: [src/ui/widgets/toolbar.tsx:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L18)
 
 Optional icon class name to display before the title.
 
@@ -66,7 +66,7 @@ Optional icon class name to display before the title.
 
 > `optional` **onClick**: (`e`) => `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L19)
+Defined in: [src/ui/widgets/toolbar.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L20)
 
 Handler invoked when the button is clicked.
 
@@ -86,7 +86,7 @@ Handler invoked when the button is clicked.
 
 > `optional` **ref**: (`el`) => `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L21)
+Defined in: [src/ui/widgets/toolbar.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L22)
 
 Callback invoked with the created button element.
 
@@ -106,7 +106,7 @@ Callback invoked with the created button element.
 
 > `optional` **title**: `string` \| `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L11)
+Defined in: [src/ui/widgets/toolbar.tsx:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L12)
 
 The button's title (text or element).
 
@@ -116,6 +116,6 @@ The button's title (text or element).
 
 > `optional` **visible**: `boolean` \| () => `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L23)
+Defined in: [src/ui/widgets/toolbar.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L24)
 
 Whether the button is visible; may be a function evaluated on update.

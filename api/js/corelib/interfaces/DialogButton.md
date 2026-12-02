@@ -2,7 +2,7 @@
 
 # Interface: DialogButton
 
-Defined in: [src/base/dialogs.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L17)
+Defined in: [src/base/dialogs.tsx:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L18)
 
 Options that describe a single button rendered in a [Dialog](../classes/Dialog.md) footer.
 
@@ -19,7 +19,7 @@ that result code.
 
 > `optional` **click**: (`e`) => `false` \| `void` \| `Promise`\<`false` \| `void`\>
 
-Defined in: [src/base/dialogs.tsx:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L29)
+Defined in: [src/base/dialogs.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L30)
 
 Click handler invoked when the button is activated.
 
@@ -43,7 +43,7 @@ The originating mouse event.
 
 > `optional` **cssClass**: `string`
 
-Defined in: [src/base/dialogs.tsx:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L31)
+Defined in: [src/base/dialogs.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L32)
 
 Additional CSS class(es) added to the button element (e.g. `"btn-primary"`, `"btn-danger"`).
 
@@ -53,7 +53,7 @@ Additional CSS class(es) added to the button element (e.g. `"btn-primary"`, `"bt
 
 > `optional` **hint**: `string`
 
-Defined in: [src/base/dialogs.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L21)
+Defined in: [src/base/dialogs.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L22)
 
 Tooltip / `title` attribute shown on hover.
 
@@ -63,7 +63,7 @@ Tooltip / `title` attribute shown on hover.
 
 > `optional` **icon**: [`IconClassName`](../type-aliases/IconClassName.md)
 
-Defined in: [src/base/dialogs.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L23)
+Defined in: [src/base/dialogs.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L24)
 
 Optional icon displayed before the text; resolved via [iconClassName](../functions/iconClassName.md).
 
@@ -73,7 +73,7 @@ Optional icon displayed before the text; resolved via [iconClassName](../functio
 
 > `optional` **result**: `string`
 
-Defined in: [src/base/dialogs.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L37)
+Defined in: [src/base/dialogs.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L38)
 
 Result code assigned to the dialog when this button is clicked.
 The value is stored in `dataset.dialogResult` and passed to `onClose` handlers.
@@ -85,6 +85,6 @@ If set and the click handler does not call `preventDefault()` / return `false`, 
 
 > `optional` **text**: `string`
 
-Defined in: [src/base/dialogs.tsx:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L19)
+Defined in: [src/base/dialogs.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L20)
 
 Visible caption rendered inside the button. Defaults to a localized value when created via helper factories.

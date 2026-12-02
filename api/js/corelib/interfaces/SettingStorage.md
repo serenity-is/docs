@@ -33,6 +33,31 @@ Stored value or a promise that resolves to it.
 
 ***
 
+### removeItem()?
+
+> `optional` **removeItem**(`key`): `void` \| `Promise`\<`void`\>
+
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L37)
+
+Removes the value of the given key, e.g. when the settings of a grid are reset, see DataGrid.resetSettings. A
+storage without it gets a null value, which it may delete, and which a grid does not restore.
+
+#### Parameters
+
+##### key
+
+`string`
+
+Storage key.
+
+#### Returns
+
+`void` \| `Promise`\<`void`\>
+
+Void or a promise that resolves when the removal completes.
+
+***
+
 ### setItem()
 
 > **setItem**(`key`, `value`): `void` \| `Promise`\<`void`\>

@@ -4,7 +4,7 @@
 
 > **panel**(`value`): [`PanelAttribute`](../../../../classes/PanelAttribute.md)
 
-Defined in: [src/types/attributes.ts:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L139)
+Defined in: [src/types/attributes.ts:172](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L172)
 
 Creates a [PanelAttribute](../../../../classes/PanelAttribute.md).
 

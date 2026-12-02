@@ -4,7 +4,7 @@
 
 > **PropertyCategories**(`props`): `HTMLElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:303](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L303)
+Defined in: [src/ui/widgets/propertygrid.tsx:353](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L353)
 
 Renders the categories container and populates it with fields for the given
 property items, grouping them by category.
@@ -18,6 +18,10 @@ Categories rendering props.
 #### container?
 
 `ParentNode`
+
+#### deferInit?
+
+`boolean`
 
 #### fieldElements?
 

@@ -25,4 +25,4 @@ public sealed class UserPreferenceRow : Row<RowFields>, IIdRow, INameRow
 * class [RowFields](./UserPreferenceRow.RowFields.md)
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [INameRow](../../Serenity.Net.Services/Serenity.Data/INameRow.md)
-* **Source:** *[UserPreferenceRow.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/common-features/src/extensions/Modules/UserPreference/UserPreferenceRow.cs)*
+* **Source:** *[UserPreferenceRow.cs](https://github.com/serenity-is/Serenity/blob/2f3f3b44da07b46883e5eebd37533bb48449280e/common-features/src/extensions/Modules/UserPreference/UserPreferenceRow.cs)*

@@ -50,7 +50,7 @@ Options for the dialog.
 
 > `protected` **dialog**: [`Dialog`](Dialog.md)
 
-Defined in: [src/ui/dialogs/basedialog.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L25)
+Defined in: [src/ui/dialogs/basedialog.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L27)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [src/ui/dialogs/basedialog.tsx:25](https://github.com/serenity-is/se
 
 > `readonly` **domNode**: `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L24)
+Defined in: [src/ui/widgets/widget.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L98)
 
 The DOM node this widget is bound to.
 
@@ -76,7 +76,7 @@ The DOM node this widget is bound to.
 
 > `readonly` **idPrefix**: `string`
 
-Defined in: [src/ui/widgets/widget.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L22)
+Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
 
 The id prefix used for this widget's child element ids.
 
@@ -86,11 +86,25 @@ The id prefix used for this widget's child element ids.
 
 ***
 
+### onAfterInit
+
+> `readonly` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DialogEvent`](../interfaces/DialogEvent.md)\>
+
+Defined in: [src/ui/dialogs/basedialog.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L35)
+
+Raised after this dialog is initialized.
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`onAfterInit`](BaseDialog.md#onafterinit)
+
+***
+
 ### options
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L18)
+Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
 
 The widget's options/props.
 
@@ -104,7 +118,7 @@ The widget's options/props.
 
 > `protected` **tabs**: [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
 
-Defined in: [src/ui/dialogs/basedialog.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L22)
+Defined in: [src/ui/dialogs/basedialog.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L24)
 
 #### Inherited from
 
@@ -116,7 +130,7 @@ Defined in: [src/ui/dialogs/basedialog.tsx:22](https://github.com/serenity-is/se
 
 > `protected` **toolbar**: [`Toolbar`](Toolbar.md)
 
-Defined in: [src/ui/dialogs/basedialog.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L23)
+Defined in: [src/ui/dialogs/basedialog.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L25)
 
 #### Inherited from
 
@@ -128,7 +142,7 @@ Defined in: [src/ui/dialogs/basedialog.tsx:23](https://github.com/serenity-is/se
 
 > `readonly` **uniqueName**: `string`
 
-Defined in: [src/ui/widgets/widget.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L20)
+Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
 
 A unique name for this widget instance, used for event namespacing.
 
@@ -142,7 +156,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `protected` **validator**: `any`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L24)
+Defined in: [src/ui/dialogs/basedialog.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L26)
 
 #### Inherited from
 
@@ -162,15 +176,47 @@ Defined in: [src/ui/datagrid/columnpickerdialog.tsx:56](https://github.com/seren
 
 ***
 
+### defaultDeferInit
+
+> `static` **defaultDeferInit**: `boolean` = `false`
+
+Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
+
+Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
+[deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
+default. An application whose widgets are written for deferred
+initialization turns it on in its script init, before any widget is created.
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`defaultDeferInit`](BaseDialog.md#defaultdeferinit)
+
+***
+
 ### isComponent
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:334](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L334)
+Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
 
 #### Inherited from
 
 [`BaseDialog`](BaseDialog.md).[`isComponent`](BaseDialog.md#iscomponent)
+
+***
+
+### onAfterInit
+
+> `readonly` `static` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DialogEvent`](../interfaces/DialogEvent.md)\>
+
+Defined in: [src/ui/dialogs/basedialog.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L33)
+
+Static event raised after any dialog is initialized, e.g. when the form, the tabs and the toolbar of an entity
+dialog are there, for a feature that adds a tab or a button to some dialogs, e.g. a help or an assistant.
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`onAfterInit`](BaseDialog.md#onafterinit-1)
 
 ## Accessors
 
@@ -180,7 +226,7 @@ Defined in: [src/ui/widgets/widget.ts:334](https://github.com/serenity-is/sereni
 
 > **get** **dialogTitle**(): `string`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L291)
+Defined in: [src/ui/dialogs/basedialog.tsx:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L364)
 
 Returns the current dialog title.
 
@@ -194,7 +240,7 @@ The dialog title.
 
 > **set** **dialogTitle**(`value`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L296)
+Defined in: [src/ui/dialogs/basedialog.tsx:369](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L369)
 
 Sets the dialog title.
 
@@ -220,7 +266,7 @@ Sets the dialog title.
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L82)
+Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
 
 Returns a Fluent(this.domNode) object
 
@@ -234,13 +280,34 @@ Returns a Fluent(this.domNode) object
 
 ***
 
+### initialized
+
+#### Get Signature
+
+> **get** `protected` **initialized**(): `boolean`
+
+Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
+
+Whether the widget is initialized: always for one that initializes in its constructor, and for one that
+defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
+
+##### Returns
+
+`boolean`
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`initialized`](BaseDialog.md#initialized)
+
+***
+
 ### props
 
 #### Get Signature
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:307](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L307)
+Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
 
 Returns the widget's props/options.
 
@@ -252,13 +319,33 @@ Returns the widget's props/options.
 
 [`BaseDialog`](BaseDialog.md).[`props`](BaseDialog.md#props)
 
+***
+
+### usesDeferredInit
+
+#### Get Signature
+
+> **get** `protected` **usesDeferredInit**(): `boolean`
+
+Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
+
+Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
+
+##### Returns
+
+`boolean`
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`usesDeferredInit`](BaseDialog.md#usesdeferredinit)
+
 ## Methods
 
 ### addCssClass()
 
 > `protected` **addCssClass**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L73)
+Defined in: [src/ui/dialogs/basedialog.tsx:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L124)
 
 Hook for subclasses to add CSS classes; the class goes to the dialog/modal/panel element.
 
@@ -278,7 +365,7 @@ Hook for subclasses to add CSS classes; the class goes to the dialog/modal/panel
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L142)
+Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -310,7 +397,7 @@ A unique name for the rule, or the rule function when
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L143)
+Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -344,7 +431,7 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterRender**(`callback`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L228)
+Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
 
 Queues a callback to run after the widget's contents are rendered.
 
@@ -370,7 +457,7 @@ The callback to run after rendering.
 
 > **arrange**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L248)
+Defined in: [src/ui/dialogs/basedialog.tsx:321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L321)
 
 Triggers layout on all elements that require it.
 
@@ -388,7 +475,7 @@ Triggers layout on all elements that require it.
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
 
-Defined in: [src/ui/widgets/widget.ts:154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L154)
+Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -418,11 +505,25 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 ***
 
+### canResetAllSettings()
+
+> `protected` **canResetAllSettings**(): `boolean`
+
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:284](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L284)
+
+Whether the grid of the picker can reset all its settings, see DataGrid.resetSettings.
+
+#### Returns
+
+`boolean`
+
+***
+
 ### change()
 
 > **change**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:179](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L179)
+Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
 
 Registers a `change` handler on the widget's DOM node.
 
@@ -448,7 +549,7 @@ The change event handler.
 
 > **changeSelect2**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L188)
+Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -475,7 +576,7 @@ The change event handler.
 
 > `protected` **createColumnItems**(): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:482](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L482)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:511](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L511)
 
 Creates the list items for all columns.
 
@@ -489,7 +590,7 @@ Creates the list items for all columns.
 
 > `protected` **createSearch**(`div`): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L251)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L262)
 
 Creates the quick search input in the dialog.
 
@@ -507,24 +608,22 @@ Container element for the search bar.
 
 ***
 
-### deferRender()
+### deferredInit()
 
-> `protected` **deferRender**(): `boolean`
+> `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/widgets/widget.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L98)
+Defined in: [src/ui/dialogs/basedialog.tsx:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L65)
 
-Determines whether rendering should be deferred until [init](#init) is
-called.
+Initializes a dialog that defers its initialization (see [Widget.isDeferredInit](Widget.md#isdeferredinit)): its contents, and then what
+the constructor does for the others.
 
 #### Returns
 
-`boolean`
-
-True to defer rendering.
+`void` \| `PromiseLike`\<`void`\>
 
 #### Inherited from
 
-[`BaseDialog`](BaseDialog.md).[`deferRender`](BaseDialog.md#deferrender)
+[`BaseDialog`](BaseDialog.md).[`deferredInit`](BaseDialog.md#deferredinit)
 
 ***
 
@@ -550,7 +649,7 @@ Cleans up handlers and delegates to the base destroy.
 
 > **dialogClose**(`result?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:283](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L283)
+Defined in: [src/ui/dialogs/basedialog.tsx:356](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L356)
 
 Closes the dialog with the given result.
 
@@ -576,7 +675,7 @@ The close result.
 
 > **dialogOpen**(`asPanel?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L158)
+Defined in: [src/ui/dialogs/basedialog.tsx:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L209)
 
 Opens the dialog, optionally as a panel.
 
@@ -602,7 +701,7 @@ When true, opens as a panel instead of a modal dialog.
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
 
-Defined in: [src/ui/widgets/widget.ts:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L163)
+Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -636,7 +735,7 @@ The matching element, or null if not found.
 
 > `protected` **getCssClass**(): `string`
 
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
+Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
 
 Returns the CSS class(es) applied to the widget's DOM node.
 
@@ -656,7 +755,7 @@ The space-separated CSS class string.
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
 
-Defined in: [src/ui/widgets/widget.ts:220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L220)
+Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -696,7 +795,7 @@ The matching attribute, or null.
 
 > `protected` **getDialogButtons**(): [`DialogButton`](../interfaces/DialogButton.md)[]
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:419](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L419)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:448](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L448)
 
 Returns no dialog buttons; the picker uses its own controls.
 
@@ -716,7 +815,7 @@ Null.
 
 > `protected` **getDialogOptions**(): [`DialogOptions`](../interfaces/DialogOptions.md)
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:408](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L408)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:437](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L437)
 
 Returns the dialog options, sized for the column picker.
 
@@ -736,7 +835,7 @@ Dialog options.
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L171)
+Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
 
 Returns the closest `.field` element containing the widget's DOM node.
 
@@ -756,7 +855,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getInitialDialogTitle**(): `string`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L81)
+Defined in: [src/ui/dialogs/basedialog.tsx:132](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L132)
 
 Returns the initial dialog title.
 
@@ -776,7 +875,7 @@ The initial title text.
 
 > `protected` **getToolbarButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
 
-Defined in: [src/ui/dialogs/basedialog.tsx:193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L193)
+Defined in: [src/ui/dialogs/basedialog.tsx:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L266)
 
 Returns the toolbar buttons for this dialog.
 
@@ -796,7 +895,7 @@ Tool button definitions.
 
 > `protected` **getValidatorOptions**(): `any`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:215](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L215)
+Defined in: [src/ui/dialogs/basedialog.tsx:288](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L288)
 
 Returns the validator options for the form.
 
@@ -812,11 +911,32 @@ Validator options.
 
 ***
 
+### handleResetAllSettings()
+
+> `protected` **handleResetAllSettings**(`e`): `void`
+
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:292](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L292)
+
+Resets all the settings of the grid, not only its columns, after a confirmation, and closes the picker, see
+DataGrid.resetSettings.
+
+#### Parameters
+
+##### e
+
+`Event`
+
+#### Returns
+
+`void`
+
+***
+
 ### handleResponsive()
 
 > `protected` **handleResponsive**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:314](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L314)
+Defined in: [src/ui/dialogs/basedialog.tsx:387](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L387)
 
 Handles responsive layout for the dialog.
 
@@ -834,7 +954,7 @@ Handles responsive layout for the dialog.
 
 > `protected` **handleRestoreDefaults**(): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:275](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L275)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:304](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L304)
 
 Restores the default column order and visibility.
 
@@ -848,7 +968,7 @@ Restores the default column order and visibility.
 
 > `protected` **handleSearch**(`args`): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:352](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L352)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L381)
 
 Filters the column list based on the search query.
 
@@ -870,7 +990,7 @@ Quick search arguments.
 
 > `protected` **handleToggleAllClick**(): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:322](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L322)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L351)
 
 Handles clicks on the toggle-all checkbox.
 
@@ -906,9 +1026,10 @@ Mouse event.
 
 > **init**(): `this`
 
-Defined in: [src/ui/widgets/widget.ts:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L243)
+Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
 
-Initializes the widget, rendering its contents if rendering was deferred.
+Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
+later, see [initAsync](#initasync); others are initialized by their constructors already.
 
 #### Returns
 
@@ -922,11 +1043,33 @@ This widget instance.
 
 ***
 
+### initAsync()
+
+> **initAsync**(): `Promise`\<`ColumnPickerDialog`\<`P`\>\>
+
+Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
+
+Initializes the widget once and waits until it is initialized: one that defers its initialization (see
+[isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
+constructors.
+
+#### Returns
+
+`Promise`\<`ColumnPickerDialog`\<`P`\>\>
+
+A promise of this widget, which is rejected when its initialization fails.
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`initAsync`](BaseDialog.md#initasync)
+
+***
+
 ### initDialog()
 
 > `protected` **initDialog**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L128)
+Defined in: [src/ui/dialogs/basedialog.tsx:179](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L179)
 
 Initializes the underlying dialog element.
 
@@ -940,11 +1083,31 @@ Initializes the underlying dialog element.
 
 ***
 
+### initNow()
+
+> `protected` **initNow**(): `boolean`
+
+Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
+
+Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
+initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
+[initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
+
+#### Returns
+
+`boolean`
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`initNow`](BaseDialog.md#initnow)
+
+***
+
 ### initTabs()
 
 > `protected` **initTabs**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:304](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L304)
+Defined in: [src/ui/dialogs/basedialog.tsx:377](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L377)
 
 Initializes the tabs from the Tabs element.
 
@@ -962,7 +1125,7 @@ Initializes the tabs from the Tabs element.
 
 > `protected` **initToolbar**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L200)
+Defined in: [src/ui/dialogs/basedialog.tsx:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L273)
 
 Initializes the toolbar from the Toolbar element.
 
@@ -980,7 +1143,7 @@ Initializes the toolbar from the Toolbar element.
 
 > `protected` **initUIDialog**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L140)
+Defined in: [src/ui/dialogs/basedialog.tsx:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L191)
 
 Initializes jQuery UI dialog-specific behavior.
 
@@ -998,7 +1161,7 @@ Initializes jQuery UI dialog-specific behavior.
 
 > `protected` **initValidator**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:222](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L222)
+Defined in: [src/ui/dialogs/basedialog.tsx:295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L295)
 
 Initializes the form validator.
 
@@ -1016,7 +1179,7 @@ Initializes the form validator.
 
 > **internalRenderContents**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L266)
+Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
 
 Renders the widget's contents and runs any queued after-render callbacks.
 
@@ -1034,7 +1197,7 @@ Renders the widget's contents and runs any queued after-render callbacks.
 
 > `protected` **isStaticPanel**(): `boolean`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L89)
+Defined in: [src/ui/dialogs/basedialog.tsx:140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L140)
 
 Whether the dialog renders as a static panel.
 
@@ -1054,7 +1217,7 @@ True when static.
 
 > `protected` **legacyTemplateRender**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
+Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
 
 Renders the widget from a legacy `getTemplate` string, if defined.
 
@@ -1098,7 +1261,7 @@ Result of the change callback.
 
 > **onClose**(`handler`, `opt?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L180)
+Defined in: [src/ui/dialogs/basedialog.tsx:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L253)
 
 Attaches a dialog/modal/panel close event handler. See Dialog.close for more info.
 
@@ -1132,7 +1295,7 @@ Attaches a dialog/modal/panel close event handler. See Dialog.close for more inf
 
 > `protected` **onDialogClose**(`result?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L258)
+Defined in: [src/ui/dialogs/basedialog.tsx:331](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L331)
 
 Hook invoked when the dialog closes; destroys the dialog and removes its element.
 
@@ -1158,7 +1321,7 @@ The close result.
 
 > `protected` **onDialogOpen**(): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:505](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L505)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:534](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L534)
 
 Called when the dialog opens; builds the column list and focuses search.
 
@@ -1176,7 +1339,7 @@ Called when the dialog opens; builds the column list and focuses search.
 
 > **onOpen**(`handler`, `opt?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L185)
+Defined in: [src/ui/dialogs/basedialog.tsx:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L258)
 
 Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
 
@@ -1206,11 +1369,31 @@ Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
 
 ***
 
+### raiseAfterInit()
+
+> `protected` **raiseAfterInit**(): `void`
+
+Defined in: [src/ui/dialogs/basedialog.tsx:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L234)
+
+Raises [onAfterInit](BaseDialog.md#onafterinit-1) of the class and of the dialog, once. A dialog that raises it itself, e.g. PropertyDialog, calls
+it when its initialization ends; others may call it at the end of their constructor, else it is called when the
+dialog is opened first.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`raiseAfterInit`](BaseDialog.md#raiseafterinit)
+
+***
+
 ### render()
 
 > **render**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L253)
+Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
 
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
@@ -1250,7 +1433,7 @@ The rendered dialog content.
 
 > `protected` **reorderColumns**(`columnIds`, `setVisible?`, `restoredDefaults?`): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L266)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:277](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L277)
 
 Reorders columns using the configured handler.
 
@@ -1284,7 +1467,7 @@ Whether this reorder restores defaults.
 
 > `protected` **resetValidation**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L233)
+Defined in: [src/ui/dialogs/basedialog.tsx:306](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L306)
 
 Resets all validation state.
 
@@ -1302,7 +1485,7 @@ Resets all validation state.
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:318](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L318)
+Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -1377,7 +1560,7 @@ The columns whose visibility changed.
 
 > `protected` **updateToggleAllValue**(): `boolean`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:343](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L343)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:372](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L372)
 
 Updates the toggle-all checkbox to reflect the current visibility state.
 
@@ -1393,7 +1576,7 @@ The new checked state of the toggle-all checkbox.
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
 
-Defined in: [src/ui/widgets/widget.ts:329](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L329)
+Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
 
 Returns an id prefix helper for resolving child element ids.
 
@@ -1413,7 +1596,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **validateForm**(): `boolean`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:241](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L241)
+Defined in: [src/ui/dialogs/basedialog.tsx:314](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L314)
 
 Validates the form.
 
@@ -1433,7 +1616,7 @@ True when the form is valid.
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
 
-Defined in: [src/ui/widgets/widget.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L202)
+Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -1472,7 +1655,7 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLDivElement`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L20)
+Defined in: [src/ui/dialogs/basedialog.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L22)
 
 Creates the default DOM element for a widget.
 
@@ -1492,7 +1675,7 @@ A new `div` element.
 
 > `static` **createToolButton**(`optOrDataGrid`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L379)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:408](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L408)
 
 Creates a toolbar button that opens the column picker dialog.
 
@@ -1516,7 +1699,7 @@ Tool button definition.
 
 > `static` **getWidgetName**(`type`): `string`
 
-Defined in: [src/ui/widgets/widget.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L131)
+Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -1540,11 +1723,48 @@ The widget name.
 
 ***
 
+### isDeferredInit()
+
+> `static` **isDeferredInit**(`type`, `requested?`): `boolean`
+
+Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
+
+Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
+[initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
+(see Attributes.deferInit) of the type or a base class says, `true` for a class that overrides
+[deferredInit](#deferredinit), else as [defaultDeferInit](Widget.md#defaultdeferinit) says. It throws when the type and its base classes say
+conflicting things, e.g. a class has `false` but overrides [deferredInit](#deferredinit).
+
+#### Parameters
+
+##### type
+
+`Function`
+
+The widget type.
+
+##### requested?
+
+`boolean`
+
+Whether the creator of the widget asks for it, see WidgetProps.deferInit, which counts
+only for a class whose own attribute says `"optional"`.
+
+#### Returns
+
+`boolean`
+
+#### Inherited from
+
+[`BaseDialog`](BaseDialog.md).[`isDeferredInit`](BaseDialog.md#isdeferredinit)
+
+***
+
 ### openDialog()
 
 > `static` **openDialog**(`opt`): `void`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:517](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L517)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx:546](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L546)
 
 Opens a column picker dialog with the given options.
 
@@ -1566,7 +1786,7 @@ Options for the dialog.
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/ui/widgets/widget.ts:342](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L342)
+Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -1606,7 +1826,7 @@ The class type info.
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/ui/widgets/widget.ts:357](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L357)
+Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
 
 Registers this type as an editor with the given type name.
 

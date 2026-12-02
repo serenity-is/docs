@@ -166,6 +166,14 @@ Options passed to the widget constructor; merged with [WidgetProps](../type-alia
 
 Optional CSS class(es) for the widget's DOM node.
 
+##### deferInit?
+
+> `optional` **deferInit**: `boolean`
+
+Asks a widget whose class has `Attributes.deferInit("optional")` to defer its initialization (true), or to
+initialize in its constructor (false), as its creator can wait for it, e.g. a form that defers its own, or
+can't. The other classes ignore it, see Widget.isDeferredInit.
+
 ##### element?
 
 > `optional` **element**: `string` \| `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| (`el`) => `void`

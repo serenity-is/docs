@@ -307,6 +307,12 @@ Let's try to list the steps of what happens when you call getLookupAsync, etc.
 - ScriptData receives the script and executes it in the browser's global context via `eval` and caches the data in its internal in-memory dictionary for the next time. 
 - ScriptData returns the requested data.
 
+A dynamic script that implements `ICacheSuffix` adds a suffix to its cache key on the server, so its content is cached
+per suffix instead of once: a lookup script of a row whose list is localized by default, with `[LocalizationRow]` or
+`[SharedLocalization]`, suffixes its cache key with the language of the user, so each language has its own generated and
+cached copy, and its own hash in the URL the client asks for — see
+[Data Localization](../../services/data-localization.md).
+
 ## Reloading Lookups
 
 As we mentioned in the previous topic, the lookups are cached on both the client side; and the server side, and at various layers including the browser itself.

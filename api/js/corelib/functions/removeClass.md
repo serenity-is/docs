@@ -4,7 +4,7 @@
 
 > **removeClass**(`el`, `cls`): `void`
 
-Defined in: [src/base/html.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L81)
+Defined in: [src/base/html.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L82)
 
 Removes one or more CSS classes from an element.
 

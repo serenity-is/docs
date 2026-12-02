@@ -4,7 +4,7 @@
 
 > **requestFinished**(): `void`
 
-Defined in: [src/base/services.ts:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L186)
+Defined in: [src/base/services.ts:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L211)
 
 Signals that an AJAX / service request has finished.
 Decrements the active-request counter and triggers `ajaxStop` when the count reaches zero.

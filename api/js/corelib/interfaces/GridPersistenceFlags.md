@@ -2,7 +2,7 @@
 
 # Interface: GridPersistenceFlags
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L77)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L84)
 
 Flags controlling which parts of grid state are persisted.
 Unspecified flags fall back to defaultGridPersistenceFlags.
@@ -13,7 +13,7 @@ Unspecified flags fall back to defaultGridPersistenceFlags.
 
 > `optional` **columnPinning**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L79)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L86)
 
 Column pinning state. Defaults to persist unless explicitly set to false.
 
@@ -23,7 +23,7 @@ Column pinning state. Defaults to persist unless explicitly set to false.
 
 > `optional` **columnVisibility**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L83)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L90)
 
 Column visibility. Defaults to persist unless explicitly set to false.
 
@@ -33,7 +33,7 @@ Column visibility. Defaults to persist unless explicitly set to false.
 
 > `optional` **columnWidths**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L81)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L88)
 
 Column widths. Defaults to persist unless explicitly set to false.
 
@@ -43,7 +43,7 @@ Column widths. Defaults to persist unless explicitly set to false.
 
 > `optional` **filterItems**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L87)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L94)
 
 Filter items. Defaults to persist unless explicitly set to false.
 
@@ -53,7 +53,7 @@ Filter items. Defaults to persist unless explicitly set to false.
 
 > `optional` **includeDeleted**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L95)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L102)
 
 Include deleted toggle state. Defaults to persist unless explicitly set to false.
 
@@ -63,7 +63,7 @@ Include deleted toggle state. Defaults to persist unless explicitly set to false
 
 > `optional` **quickFilters**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L89)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L96)
 
 Quick filter values. Defaults to persist unless explicitly set to false.
 
@@ -73,7 +73,7 @@ Quick filter values. Defaults to persist unless explicitly set to false.
 
 > `optional` **quickFilterText**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L91)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L98)
 
 Quick filter display text. Only persists when explicitly set to true.
 
@@ -83,7 +83,7 @@ Quick filter display text. Only persists when explicitly set to true.
 
 > `optional` **quickSearch**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L93)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L100)
 
 Quick search input text. Only persists when explicitly set to true.
 
@@ -93,7 +93,7 @@ Quick search input text. Only persists when explicitly set to true.
 
 > `optional` **restoreOptions**: `object`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L97)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L104)
 
 Restore-only options; not stored in snapshots. Null values inherit defaults.
 
@@ -115,6 +115,6 @@ Reset the column layout to the initial one, or keep (merge) the saved one when t
 
 > `optional` **sortColumns**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L85)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L92)
 
 Sort columns. Defaults to persist unless explicitly set to false.

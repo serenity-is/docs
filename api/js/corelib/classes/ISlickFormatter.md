@@ -2,7 +2,7 @@
 
 # Abstract Class: ISlickFormatter
 
-Defined in: [src/base/system.ts:600](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L600)
+Defined in: [src/base/system.ts:615](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L615)
 
 Marker interface for SleekGrid / DataGrid formatters.
 Formatters implementing this interface declare a `format(ctx)` method and are registered via [registerFormatter](../functions/registerFormatter.md) / [formatterTypeInfo](../functions/formatterTypeInfo.md).
@@ -23,4 +23,4 @@ Formatters implementing this interface declare a `format(ctx)` method and are re
 
 > `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/base/system.ts:601](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L601)
+Defined in: [src/base/system.ts:616](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L616)

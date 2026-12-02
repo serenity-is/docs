@@ -4,7 +4,7 @@
 
 > **PropertyField**(`props`): [`PropertyFieldElement`](../type-aliases/PropertyFieldElement.md)
 
-Defined in: [src/ui/widgets/propertygrid.tsx:176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L176)
+Defined in: [src/ui/widgets/propertygrid.tsx:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L191)
 
 Renders a full property field (caption plus editor) for a property item and
 appends it to the given container.
@@ -18,6 +18,10 @@ Field rendering props.
 #### container?
 
 `ParentNode`
+
+#### deferInit?
+
+`boolean`
 
 #### idPrefix?
 

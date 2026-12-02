@@ -2,7 +2,7 @@
 
 # Interface: LookupEditorOptions
 
-Defined in: [src/ui/editors/lookupeditor.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/lookupeditor.ts#L11)
+Defined in: [src/ui/editors/lookupeditor.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/lookupeditor.ts#L12)
 
 Options for the [LookupEditor](../classes/LookupEditor.md).
 
@@ -30,7 +30,7 @@ Whether the selection can be cleared.
 
 > `optional` **async**: `boolean`
 
-Defined in: [src/ui/editors/lookupeditor.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/lookupeditor.ts#L15)
+Defined in: [src/ui/editors/lookupeditor.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/lookupeditor.ts#L16)
 
 Whether items are loaded asynchronously.
 
@@ -242,7 +242,7 @@ Permission required for in-place add.
 
 > `optional` **lookupKey**: `string`
 
-Defined in: [src/ui/editors/lookupeditor.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/lookupeditor.ts#L13)
+Defined in: [src/ui/editors/lookupeditor.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/lookupeditor.ts#L14)
 
 Key of the lookup to load items from.
 

@@ -29,8 +29,10 @@ asynchronously, says so with the `Attributes.deferInit()` attribute:
 export class OrderGrid extends EntityGrid<OrderRow> {
     static override[Symbol.typeInfo] = this.registerClass(nsMyApp, [Attributes.deferInit()]);
 }
-``` Grids, entity dialogs and property dialogs load their columns or form
-asynchronously there, and the lookup editors of their forms load their lookups asynchronously too.
+```
+
+Grids, entity dialogs and property dialogs load their columns or form asynchronously there, and the lookup editors of
+their forms load their lookups asynchronously too.
 
 ## When Is It Initialized?
 
@@ -67,7 +69,9 @@ await pageInit({});
 The methods that are usually called right after creating a widget wait for it themselves:
 
 - `loadByIdAndOpenDialog`, `loadEntityAndOpenDialog`, `loadNewAndOpenDialog` and `dialogOpen` of a dialog load and
-  open it once it is initialized, so opening a dialog doesn't change.
+  open it once it is initialized, so opening a dialog doesn't change. The callbacks of `load`, `loadById` and
+  `loadByIdAndOpenDialog` are called after that, with the entity loaded, and not at all when the dialog is destroyed
+  before it finishes initializing.
 - `refresh()` of a grid does nothing until it is initialized, as the grid loads its rows then anyway.
 - `setEquality` and the view of a grid can be used at once, as the view is created before the columns.
 - `readOnly` of an entity dialog can be set at once, and is applied when it loads an entity.
@@ -77,6 +81,18 @@ Anything else, e.g. `dialog.form` or `grid.slickGrid`, is there once `initAsync(
 A JSX `ref` callback runs when `init()` returns, so it may come before the form or the columns of a widget that
 defers, e.g. while a panel loads its form. Code that uses them goes in the widget's `deferredInit()`, or waits for
 `initAsync()`.
+
+A subclass can ask the widget where it is: `usesDeferredInit` tells whether the class defers its initialization,
+`initialized` whether it is done, and `initNow()` starts it if it hasn't started and tells whether it is done at once,
+so a method that may be called before the widget is ready can wait only when it has to:
+
+```ts
+protected setSelection(keys: number[]) {
+    if (!this.initNow())
+        return void this.initAsync().then(() => this.setSelection(keys));
+    // the quick filters and the view are there now
+}
+```
 
 ## Writing a Class That Defers
 
@@ -131,6 +147,21 @@ be async as well.
 `BaseDialog.onAfterInit` is raised once the whole `deferredInit()` is done, including the code of the subclasses, and
 `DataGrid.onAfterInit` once the columns of a grid are created, before its `afterInit`, as before.
 
+## Using a Widget Too Early
+
+Before its initialization starts, e.g. in a constructor, a widget that defers has no contents, and it has no form or
+columns until they are loaded:
+
+- Reading an editor of its form, e.g. `this.form.Name`, throws an error that tells the widget is not initialized yet.
+  This needs a form created with the widget, `new MyForm(this)`, not with its ID prefix.
+- `this.byId("Some")` returns an empty result, and an event bound to it is never raised. In development (see
+  `ErrorHandling.isDevelopmentMode`), `byId` and `findById` write a warning to the console for an element that they
+  don't find before the initialization starts.
+- `view` and `sleekGrid` of a grid, and `propertyGrid` of a dialog, are undefined until they are created.
+
+The code that needs them goes to `deferredInit()`, after `await super.deferredInit()`, or after
+`await widget.initAsync()` where the widget is created.
+
 ## true, false and "optional"
 
 A class says how it initializes with the `Attributes.deferInit(value)` attribute, in the attributes of its type info:
@@ -164,24 +195,7 @@ Every class that says nothing, and has no base class that says `true` or `false`
 framework classes that support both, `"optional"` ones, defer too. An application turns it on when its own widgets are
 written that way; a class that isn't yet has `Attributes.deferInit(false)`, which its subclasses inherit.
 
-The tests that use `vitestDefaults` of test-utils, those of the templates and the feature packages, run with it on by
-default, which shows the code that still expects a widget to be initialized by its constructor; `deferInit: false` in
-the options turns it off for a project. `SERENITY_DEFER_INIT=0` or `SERENITY_DEFER_INIT=1` overrides both for a run, e.g.
-`SERENITY_DEFER_INIT=0 npx vitest run` checks that the code still works where the widgets initialize in their
-constructors. The templates say it explicitly, as their script init turns it on:
-
-```ts
-export default {
-    ...vitestDefaults({
-        name: "startsharp",
-        projectRoot: import.meta.dirname,
-        deferInit: true
-    })
-}
-```
-
-A test that creates a widget then waits for it, e.g. `const dialog = await new MyDialog().initAsync()`, or
-`await new EntityDialogWrapper(new MyDialog()).initAsync()` for a wrapped one.
+A test that creates a widget waits for it too, e.g. `const dialog = await new MyDialog({}).initAsync()`.
 
 ## Supporting Both
 

@@ -85,6 +85,7 @@
 | class [ApplicationPartsTypeSource](./Serenity.Web/ApplicationPartsTypeSource.md) | Implementation of a type source that uses ApplicationPartManager to get assemblies. Note that it only includes assemblies that are marked with TypeSourceAssemblyAttribute, which is automatically added to assemblies that reference the Serenity.Net.Web NuGet package (or Serenity.Net.Web.targets). |
 | class [AutoValidateAntiforgeryIgnoreBearerAttribute](./Serenity.Web/AutoValidateAntiforgeryIgnoreBearerAttribute.md) | An attribute that causes validation of antiforgery tokens for all unsafe HTTP methods. An antiforgery token is required for HTTP methods other than GET, HEAD, OPTIONS, and TRACE, and when there is no cookie header and authorization is Bearer, e.g. JWT. |
 | abstract class [BaseDynamicDataGenerator](./Serenity.Web/BaseDynamicDataGenerator.md) | Base class for generating `.json` files under the `dynamic-data` folder for script testing purposes. |
+| static class [ButtonTexts](./Serenity.Web/ButtonTexts.md) | The texts of the buttons that many pages and dialogs share, e.g. Save, Refresh or Discard changes, so that they are translated once. A text that a page means differently, e.g. a Delete that deletes something else than the record of the page, can still be its own. |
 | static class [CheckTreeEditorTexts](./Serenity.Web/CheckTreeEditorTexts.md) |  |
 | static class [ColumnPickerDialogTexts](./Serenity.Web/ColumnPickerDialogTexts.md) |  |
 | class [ColumnsScriptRegistration](./Serenity.Web/ColumnsScriptRegistration.md) | Contains registration methods for ColumnsScript types. |
@@ -176,7 +177,7 @@
 | class [RecaptchaPropertyProcessor](./Serenity.Web/RecaptchaPropertyProcessor.md) | Property processor that passes the recaptcha site key to the client side. |
 | static class [RecaptchaValidation](./Serenity.Web/RecaptchaValidation.md) | Recaptcha validation extensions. This was written for a very old version of Google Recaptcha and might not work properly. |
 | class [RegisteredScripts](./Serenity.Web/RegisteredScripts.md) | A dynamic script type for registered scripts. |
-| class [RowLookupScript&lt;TRow&gt;](./Serenity.Web/RowLookupScript-1.md) | Generic lookup script type for rows. |
+| class [RowLookupScript&lt;TRow&gt;](./Serenity.Web/RowLookupScript-1.md) | Generic lookup script type for rows. For a row with a SharedLocalizationAttribute or a LocalizationRowAttribute whose `LocalizeListByDefault` is true, the localizable fields it selects are translated to the language of the user, like the list, so a lookup is generated and cached for each language. |
 | class [ScriptBundleBuilder](./Serenity.Web/ScriptBundleBuilder.md) | Default implementation of [`IScriptBundleBuilder`](./Serenity.Web/IScriptBundleBuilder.md). |
 | class [ScriptBundleManager](./Serenity.Web/ScriptBundleManager.md) | Default implementation of [`IScriptBundleManager`](./Serenity.Web/IScriptBundleManager.md). |
 | class [ScriptBundlingOptions](./Serenity.Web/ScriptBundlingOptions.md) | Options for script bundling. |

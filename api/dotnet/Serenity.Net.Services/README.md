@@ -45,10 +45,16 @@
 | enum [CriteriaOperator](./Serenity.Data/CriteriaOperator.md) | Set of criteria operator types |
 | class [CrossApply](./Serenity.Data/CrossApply.md) | CROSS APPLY type of join. |
 | class [CustomClassField&lt;TValue&gt;](./Serenity.Data/CustomClassField-1.md) | Base class for custom fields with reference type values. |
-| class [DataAuditLogAttribute](./Serenity.Data/DataAuditLogAttribute.md) | Indicates that the entity should be audit logged. This feature is only available in premium app. |
+| class [DataAuditLogAttribute](./Serenity.Data/DataAuditLogAttribute.md) | Indicates whether the entity is audit logged: with no argument or true, it is, and with false, it is not, e.g. a table of a log or a queue when the audit log logs all the entities but the ones that opt out. The configuration of the audit log can still include or exclude an entity whatever its attribute says. This feature is only available in premium app. |
 | class [DatabaseAliasAttribute](./Serenity.Data/DatabaseAliasAttribute.md) | Determines database alias, used for unit test database contexts. |
 | class [DatabaseCaretReferences](./Serenity.Data/DatabaseCaretReferences.md) | Helper class for replacing database caret references in format [^ConnectionKey] in SQL expressions. |
 | static class [DataReaderExtensions](./Serenity.Data/DataReaderExtensions.md) | Extension methods for IDataReader objects. |
+| record [DataTranslation](./Serenity.Data/DataTranslation.md) | A translation of a field of a record in [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md). |
+| record [DataTranslationAudit](./Serenity.Data/DataTranslationAudit.md) | Who changes a translation in [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md) and when. |
+| enum [DataTranslationIdKind](./Serenity.Data/DataTranslationIdKind.md) | The kind of the ID of a row whose translations are in the shared table, which decides the column of [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md) its ID is kept in. |
+| static class [DataTranslationLanguages](./Serenity.Data/DataTranslationLanguages.md) | Gives the languages the translations of [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md) are looked up in: a language, then its fallback languages, e.g. "de-DE" and then "de", without the invariant language. |
+| static class [DataTranslationStore](./Serenity.Data/DataTranslationStore.md) | Reads and writes the translations of the records of rows with a [`SharedLocalizationAttribute`](./Serenity.Data/SharedLocalizationAttribute.md) in [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md), on the connection of their database. |
+| static class [DataTranslationTable](./Serenity.Data/DataTranslationTable.md) | The names of the shared table that keeps the translations of the rows with a [`SharedLocalizationAttribute`](./Serenity.Data/SharedLocalizationAttribute.md), one row per record, field and language, in the database of those rows. |
 | class [DateOnlyField](./Serenity.Data/DateOnlyField.md) | Field with a DateOnly value. |
 | enum [DateParts](./Serenity.Data/DateParts.md) | DateParts type. |
 | class [DateTimeField](./Serenity.Data/DateTimeField.md) | Field with a DateTime value. |
@@ -58,6 +64,7 @@
 | class [DefaultConnectionStrings](./Serenity.Data/DefaultConnectionStrings.md) | The default connection string source. |
 | class [DefaultRowFieldsProvider](./Serenity.Data/DefaultRowFieldsProvider.md) | Default row fields instance provider, that resolves row fields instances using ActivatorUtilities.CreateInstance through a IServiceProvider. |
 | class [DefaultRowTypeRegistry](./Serenity.Data/DefaultRowTypeRegistry.md) | Default row type registry |
+| class [DefaultSensitiveTableRegistry](./Serenity.Data/DefaultSensitiveTableRegistry.md) | The default [`ISensitiveTableRegistry`](./Serenity.Data/ISensitiveTableRegistry.md), with the tables of the rows with [`SensitiveTableAttribute`](./Serenity.Data/SensitiveTableAttribute.md) and the patterns of the [`SensitiveTablesAttribute`](./Serenity.Data/SensitiveTablesAttribute.md)s of the assemblies of the type source. A pattern without a schema matches a table in the default schema (dbo, public) or in a database without schemas, case insensitively. |
 | class [DefaultSqlConnections](./Serenity.Data/DefaultSqlConnections.md) | The default connection factory. |
 | class [DefaultSqlDialectMapper](./Serenity.Data/DefaultSqlDialectMapper.md) | Default implementation of [`ISqlDialectMapper`](./Serenity.Data/ISqlDialectMapper.md) that maps well-known provider names and dialect type names to their corresponding [`ISqlDialect`](./Serenity.Data/ISqlDialect.md). |
 | class [DeltaLister&lt;TItem&gt;](./Serenity.Data/DeltaLister-1.md) | Helper class to find differences between two lists for updating. |
@@ -150,6 +157,7 @@
 | interface [IRowFieldsProvider](./Serenity.Data/IRowFieldsProvider.md) | Abstraction for row fields instance providers |
 | interface [IRowOperationInterceptor](./Serenity.Data/IRowOperationInterceptor.md) | An interface that allows you to intercept SQL operations on entities. Note that this does not intercept all SQL operations, only the ones that are done through EntityConnectionExtensions. This interface should be implemented by the mock connection class used in tests. |
 | interface [IRowTypeRegistry](./Serenity.Data/IRowTypeRegistry.md) | Abstraction for row type registry. |
+| interface [ISensitiveTableRegistry](./Serenity.Data/ISensitiveTableRegistry.md) | The tables that hold sensitive or internal data, which the features that browse or query the tables of a database, like the Data Explorer and the SQL datasets, leave out by default. Each module declares its own, with [`SensitiveTableAttribute`](./Serenity.Data/SensitiveTableAttribute.md) on its rows and [`SensitiveTablesAttribute`](./Serenity.Data/SensitiveTablesAttribute.md) on its assembly. |
 | interface [ISetFieldByStatement](./Serenity.Data/ISetFieldByStatement.md) | Interface for objects setting values by SetTo method (like SqlInsert, SqlUpdate...). |
 | interface [ISqlConnections](./Serenity.Data/ISqlConnections.md) | An interface used to abstract SQL connections. |
 | interface [ISqlDialect](./Serenity.Data/ISqlDialect.md) | Abstraction for SQL dialect, e.g. syntax for different SQL server types and connection settings. |
@@ -193,10 +201,15 @@
 | class [RowListField&lt;TForeign&gt;](./Serenity.Data/RowListField-1.md) | Field with a RowList value. |
 | class [SafeCriteriaValidator](./Serenity.Data/SafeCriteriaValidator.md) | Validates a criteria for allowed field names, operators and SQL injection safety |
 | enum [SelectLevel](./Serenity.Data/SelectLevel.md) | Select level enumeration. |
+| class [SensitiveTableAttribute](./Serenity.Data/SensitiveTableAttribute.md) | Marks the table of a row as one that holds sensitive or internal data, e.g. the users, the sessions or a log, so that the features that browse or query the tables of a database, like the Data Explorer and the SQL datasets, leave it out by default. See [`ISensitiveTableRegistry`](./Serenity.Data/ISensitiveTableRegistry.md), and [`SensitiveTablesAttribute`](./Serenity.Data/SensitiveTablesAttribute.md) for tables without a row. |
+| record [SensitiveTablePattern](./Serenity.Data/SensitiveTablePattern.md) | A name or a pattern of sensitive tables, see [`ISensitiveTableRegistry`](./Serenity.Data/ISensitiveTableRegistry.md). |
+| class [SensitiveTablesAttribute](./Serenity.Data/SensitiveTablesAttribute.md) | Declares tables of an assembly that hold sensitive or internal data, by their names or patterns, e.g. the tables of a module with a prefix: `[assembly: SensitiveTables("acc_*", "aud_*")]`. A pattern may have the wildcards * and ?, and a schema, e.g. "sales.Payments"; without one, it is a table in the default schema (dbo, public) or in a database without schemas. See [`ISensitiveTableRegistry`](./Serenity.Data/ISensitiveTableRegistry.md), and [`SensitiveTableAttribute`](./Serenity.Data/SensitiveTableAttribute.md) for the table of a row. |
 | enum [ServerType](./Serenity.Data/ServerType.md) | Contains server type names for common dialects. |
 | static class [ServiceAuthorizationExtensions](./Serenity.Data/ServiceAuthorizationExtensions.md) | Contains static extension methods for DbField and Meta objects. |
 | static class [ServiceRequestExtensions](./Serenity.Data/ServiceRequestExtensions.md) | Contains static extension methods for DbField and Meta objects. |
 | static class [SetFieldByStatementExtensions](./Serenity.Data/SetFieldByStatementExtensions.md) | Extension methods for classes implementing [`ISetFieldByStatement`](./Serenity.Data/ISetFieldByStatement.md). |
+| class [SharedLocalizationAttribute](./Serenity.Data/SharedLocalizationAttribute.md) | Keeps the translations of the row in the shared `loc_DataTranslations` table of its database, see [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md), instead of a localization table of its own like [`LocalizationRowAttribute`](./Serenity.Data/LocalizationRowAttribute.md). The fields to translate are the string table fields with a `[Localizable(true)]` attribute. The row must have an ID of type Int16, Int32, Int64, Guid or String. |
+| class [SharedLocalizationInfo](./Serenity.Data/SharedLocalizationInfo.md) | What is known about the shared localization of a row type with a [`SharedLocalizationAttribute`](./Serenity.Data/SharedLocalizationAttribute.md): its entity type, the kind of its ID and its localizable fields. [`For`](./Serenity.Data/SharedLocalizationInfo/For.md) gives it, once per row type. |
 | class [SingleField](./Serenity.Data/SingleField.md) | Field with a Single value. |
 | static class [Sql](./Serenity.Data/Sql.md) | Contains SQL expression generation helpers. |
 | static class [SqlCollationMapper](./Serenity.Data/SqlCollationMapper.md) | Maps an engine independent [`SqlCollationSpec`](./Serenity.Data/SqlCollationSpec.md) to the name of a collation of a database engine. |
@@ -241,7 +254,7 @@
 
 | public type | description |
 | --- | --- |
-| class [AuditedAttribute](./Serenity.Data.Mapping/AuditedAttribute.md) | Indicates if the field is audited. For DataAuditLog, all fields are audited by default, but if the field has [Audited(false)] it will not be logged. |
+| class [AuditedAttribute](./Serenity.Data.Mapping/AuditedAttribute.md) | Indicates if the field is audited. For DataAuditLog, all fields are audited by default, but if the field has [Audited(false)] it will not be logged. With `[Audited(KeepValues = false)]`, a change of the field is logged, but not its values, e.g. for a field whose values are private, like the ones named like a password or a secret, which are treated so anyway. |
 | class [AutoIncrementAttribute](./Serenity.Data.Mapping/AutoIncrementAttribute.md) | Marks the field as auto increment, e.g. generated on insert in SQL side. |
 | abstract class [BaseExpressionAttribute](./Serenity.Data.Mapping/BaseExpressionAttribute.md) | Specifies SQL expression this property corresponds to. You may use brackets ([]) to escape identifiers. Brackets will be converted to database specific quotes. |
 | class [CaseAttribute](./Serenity.Data.Mapping/CaseAttribute.md) | Case expression attribute. |
@@ -564,6 +577,7 @@
 | class [ListRequestPagingState](./Serenity.Services/ListRequestPagingState.md) | Describes the paging strategy selected for a list request, as returned by [`ApplyPagingParams`](./Serenity.Services/ServiceQueryHelper/ApplyPagingParams.md). |
 | class [ListResponse&lt;T&gt;](./Serenity.Services/ListResponse-1.md) | The response model for a list service. |
 | class [LocalizationBehavior](./Serenity.Services/LocalizationBehavior.md) | Behavior for handling localizable rows / properties. |
+| static class [LocalizationRowTranslations](./Serenity.Services/LocalizationRowTranslations.md) | Replaces the fields of rows with a [`LocalizationRowAttribute`](./Serenity.Data/LocalizationRowAttribute.md) that were loaded without the list handler, e.g. by a lookup script, with their translations in the localization table of the row, like [`ApplyTranslations`](./Serenity.Data/DataTranslationStore/ApplyTranslations.md) does for the rows with a [`SharedLocalizationAttribute`](./Serenity.Data/SharedLocalizationAttribute.md). |
 | class [MasterDetailRelationBehavior](./Serenity.Services/MasterDetailRelationBehavior.md) | Behavior class that handles [`MasterDetailRelationAttribute`](./Serenity.Data.Mapping/MasterDetailRelationAttribute.md). |
 | static class [RequestHandlerExtensions](./Serenity.Services/RequestHandlerExtensions.md) | Contains extension methods to create request / response types for a request handler instance |
 | class [RequestHandlerSettings](./Serenity.Services/RequestHandlerSettings.md) | Contains settings that are applied to request handlers. Bound from the `RequestHandlerSettings` section in appsettings.json when available. |
@@ -588,6 +602,7 @@
 | static class [ServiceQueryHelper](./Serenity.Services/ServiceQueryHelper.md) | Contains static helper methods for service handler queries. |
 | class [ServiceRequest](./Serenity.Services/ServiceRequest.md) | The base request object model for all service requests. Your custom request objects should all derive from this type. |
 | class [ServiceResponse](./Serenity.Services/ServiceResponse.md) | The base service response object model for all service response types. Your custom response objects should derive from this class. |
+| class [SharedLocalizationBehavior](./Serenity.Services/SharedLocalizationBehavior.md) | Behavior for the rows with a [`SharedLocalizationAttribute`](./Serenity.Data/SharedLocalizationAttribute.md), whose translations are in the shared [`DataTranslationTable`](./Serenity.Data/DataTranslationTable.md): returns them on retrieve when the request includes the "Localizations" column, saves the ones in `SaveRequest.Localizations`, and removes them when a record is deleted, unless it is soft deleted. |
 | class [SortBy](./Serenity.Services/SortBy.md) | A sort column. In JSON this is deserialized from strings in the format "field" or "field desc" |
 | class [SyncToAsyncDeleteBehaviorWrapper](./Serenity.Services/SyncToAsyncDeleteBehaviorWrapper.md) | Wraps an [`IDeleteBehaviorSync`](./Serenity.Services/IDeleteBehaviorSync.md) implementation and exposes it as an [`IDeleteBehaviorAsync`](./Serenity.Services/IDeleteBehaviorAsync.md). This allows asynchronous delete request handlers to run synchronous delete behaviors. |
 | class [SyncToAsyncListBehaviorWrapper](./Serenity.Services/SyncToAsyncListBehaviorWrapper.md) | Wraps an [`IListBehaviorSync`](./Serenity.Services/IListBehaviorSync.md) implementation and exposes it as an [`IListBehaviorAsync`](./Serenity.Services/IListBehaviorAsync.md). This allows asynchronous list request handlers to run synchronous list behaviors. |

@@ -235,7 +235,7 @@ Resolves the current (or provided) hash by closing/opening dialogs and dispatchi
 
 `string`
 
-Hash to resolve; defaults to `window.location.hash` when omitted.
+Hash to resolve; defaults to `getWindowLocation().hash` when omitted.
 
 #### Returns
 

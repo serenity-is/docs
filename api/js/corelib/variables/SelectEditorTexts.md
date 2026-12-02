@@ -4,4 +4,4 @@
 
 > `const` **SelectEditorTexts**: *typeof* `SelectEditor` = `textsProxy.Controls.SelectEditor`
 
-Defined in: [src/base/texts/webtexts.ts:316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L316)
+Defined in: [src/base/texts/webtexts.ts:338](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L338)

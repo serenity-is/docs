@@ -97,9 +97,41 @@ Why it exists:
 
 The built-in pages (login, sign-up, password actions, idle timeout, two-factor, external logins) all use it.
 
+## getWindowHistory
+
+`getWindowHistory()` is the history counterpart of `getWindowLocation()`, for code that reads or changes the history of
+the page, e.g. a page that keeps its state in the hash:
+
+```ts
+import { getWindowHistory, getWindowLocation } from "@serenity-is/corelib";
+
+const history = getWindowHistory();
+history.replaceState(history.state, "", getWindowLocation().pathname + "?tab=2");
+```
+
+It exists for the same reason: a test can replace it, e.g. with a history whose `back()` takes effect at once, as jsdom
+runs a traversal in a later task, which would change the address after the test has ended. Pass `{ top: true }` for the
+history of the top window, as with the location. The router and the other parts of the framework read the location and
+the history through these two functions.
+
+## windowHooks
+
+`windowHooks.location` and `windowHooks.history` replace what `getWindowLocation()` and `getWindowHistory()` return, for
+every caller, including the code inside corelib, e.g. its router, which a spy on the functions doesn't reach. A hook
+returns the object to use, or `undefined` to fall back to the window's own:
+
+```ts
+import { windowHooks } from "@serenity-is/corelib";
+
+windowHooks.history = () => myHistory;
+// ...
+windowHooks.history = void 0;
+```
+
 ## See Also
 
 - [Config (API reference)](../api/js/corelib/variables/Config.md) — the full `Config` object.
+- [windowHooks (API reference)](../api/js/corelib/variables/windowHooks.md) — the hooks behind the two functions.
 - [resetApplicationPath (API reference)](../api/js/corelib/functions/resetApplicationPath.md) — re-read the application path.
 - [resetCspNonce (API reference)](../api/js/corelib/functions/resetCspNonce.md) — re-read the CSP nonce.
 - [resolveUrl (API reference)](../api/js/corelib/functions/resolveUrl.md) — resolve `~/` URLs.

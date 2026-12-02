@@ -76,10 +76,14 @@ is compared as a string, and `*` matches any name, without a regular expression.
 
 ```csharp
 var patterns = WildcardPattern.Create(["Northwind.*", "job_*"]);
-var excluded = WildcardPattern.IsMatchAny(patterns, "Northwind.Order", "Orders");    // true
+var excluded = WildcardPattern.IsMatchAny(patterns, ["Northwind.Order", "Orders"]);  // true
 
-new WildcardPattern("a?c", questionMark: false).IsMatch("a?c");                      // true
+new WildcardPattern("a?c", questionMark: false).IsMatch("a?c");                       // true
 ```
+
+`Create` leaves out the blank patterns and trims the others, which is what the settings that come from a configuration
+file need; a pattern is compiled once and matched many times, and one without wildcards, or a `*` that matches every
+name, skips the regular expression.
 
 ## IServiceResolver
 

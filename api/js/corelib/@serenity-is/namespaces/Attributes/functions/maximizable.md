@@ -4,7 +4,7 @@
 
 > **maximizable**(`value`): [`MaximizableAttribute`](../../../../classes/MaximizableAttribute.md)
 
-Defined in: [src/types/attributes.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L137)
+Defined in: [src/types/attributes.ts:170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L170)
 
 Creates a [MaximizableAttribute](../../../../classes/MaximizableAttribute.md).
 

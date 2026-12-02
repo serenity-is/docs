@@ -44,6 +44,28 @@ SubDialogHelper.bindToDataChange(dialog, this, () => {
 });
 ```
 
+## Widget Is Not Initialized Yet
+
+A widget that defers its initialization (see [Deferred Initialization](../widgets/deferred_initialization.md)) has no form,
+columns or elements of its own until it is initialized, so the code that reads them in a constructor, or in a callback
+that runs before it, meets one of these:
+
+- Reading an editor of the form throws `MyApp.CustomerDialog is not initialized yet, so it has no 'Name' editor. Use it in
+deferredInit(), after "await super.deferredInit()", or after "await widget.initAsync()" in the code that creates the
+widget.` This needs a form created with the widget (`new CustomerForm(this)`); a form that finds its fields by an id
+prefix throws the usual error about a field that is not in the form.
+- `this.byId("Some")` returns an empty result, and an event bound to it never fires. In development (see
+`ErrorHandling.isDevelopmentMode`), `byId` and `findById` warn in the console that the initialization has not started.
+- A hand-written event that is wired in the constructor to an element the widget creates later does nothing, e.g.
+`this.byId("Save").on("click", ...)`.
+
+Move the code to `deferredInit()`, after `await super.deferredInit()`, or after `await widget.initAsync()` in the code that
+creates the widget. A class whose constructor has to do it, e.g. one that is created before its form can load, has
+`Attributes.deferInit(false)`.
+
+The same applies to the elements of a panel that loads its form asynchronously, e.g. a membership page: its panel is not
+initialized when its constructor returns.
+
 ## Binding Issues
 
 ### Editor value not loading/saving

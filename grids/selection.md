@@ -92,6 +92,10 @@ The select-all checkbox of the header is hidden while the view has no rows that 
 whose `selectable` option refuses every row, as there is nothing to select all of. It is refreshed when the number of rows
 changes too, not only when the rows are, so a view that becomes empty hides it as well.
 
+The check box column, and the radio column of `GridRadioSelectionMixin`, are 32px wide (its `width`, `minWidth` and
+`maxWidth`), as the check boxes are the size of the ones of the forms; it was 27px, which clipped the one of the header
+between its paddings. A column of your own that sits next to it should take that width into account.
+
 The mixin also adds a select-all checkbox to the checkbox of each group row (`selectGroups`, on by default), which is checked,
 unchecked or partial as the rows of the group are, and is about the rows of the group that the view has — so a group whose rows
 are paged or loaded from the server as they are needed still gets one, for the rows that are there. Space on the checkbox

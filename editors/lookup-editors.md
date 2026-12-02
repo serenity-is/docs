@@ -102,6 +102,12 @@ const product = await editor.getSelectedItemAsync();
 
 The `change` event raised by `setValue` is marked with a dataset flag, so listeners can tell a programmatic value change apart from a user edit (useful for avoiding reload loops in cascaded editors).
 
+A value or a list of values that is set while the items of the editor are loading is kept, and applied once they arrive,
+instead of being overwritten by the load, so an editor that is created and given its value right away, e.g. a quick
+filter that the code of a grid sets, ends up with that value. Clearing the editor discards a pending load of the texts of
+the old selection, as clearing doesn't start a load of its own; before, a cleared editor could show the value it had again
+once those texts arrived.
+
 ### Request Optimizations
 
 - When the editor is given a single id, it sends an equality criteria instead of an `IN` list.

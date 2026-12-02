@@ -2,7 +2,7 @@
 
 # Interface: CreateWidgetParams\<TWidget, P\>
 
-Defined in: [src/ui/widgets/widget.ts:380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L380)
+Defined in: [src/ui/widgets/widget.ts:576](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L576)
 
 Parameters for [Widget.create](../classes/Widget.md#create).
 
@@ -26,7 +26,7 @@ The widget's options type.
 
 > `optional` **container**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-Defined in: [src/ui/widgets/widget.ts:386](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L386)
+Defined in: [src/ui/widgets/widget.ts:582](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L582)
 
 The container to append the widget's element to.
 
@@ -36,7 +36,7 @@ The container to append the widget's element to.
 
 > `optional` **element**: (`e`) => `void`
 
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
+Defined in: [src/ui/widgets/widget.ts:584](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L584)
 
 Callback invoked with the created element.
 
@@ -56,7 +56,7 @@ Callback invoked with the created element.
 
 > `optional` **init**: (`w`) => `void`
 
-Defined in: [src/ui/widgets/widget.ts:390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L390)
+Defined in: [src/ui/widgets/widget.ts:586](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L586)
 
 Callback invoked after the widget is initialized.
 
@@ -76,7 +76,7 @@ Callback invoked after the widget is initialized.
 
 > `optional` **options**: `P` & `object`
 
-Defined in: [src/ui/widgets/widget.ts:384](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L384)
+Defined in: [src/ui/widgets/widget.ts:580](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L580)
 
 The options to pass to the widget.
 
@@ -87,6 +87,14 @@ The options to pass to the widget.
 > `optional` **class**: `string`
 
 Optional CSS class(es) for the widget's DOM node.
+
+##### deferInit?
+
+> `optional` **deferInit**: `boolean`
+
+Asks a widget whose class has `Attributes.deferInit("optional")` to defer its initialization (true), or to
+initialize in its constructor (false), as its creator can wait for it, e.g. a form that defers its own, or
+can't. The other classes ignore it, see Widget.isDeferredInit.
 
 ##### element?
 
@@ -107,7 +115,7 @@ Optional id for the widget's DOM node.
 
 > `optional` **type**: \{(`options?`): `TWidget`; `prototype`: `TWidget`; \}
 
-Defined in: [src/ui/widgets/widget.ts:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L382)
+Defined in: [src/ui/widgets/widget.ts:578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L578)
 
 The widget type to instantiate.
 

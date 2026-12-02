@@ -4,7 +4,7 @@
 
 > **sanitizeUrl**(`url`): `string`
 
-Defined in: [src/base/html.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L143)
+Defined in: [src/base/html.ts:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L144)
 
 Sanitizes a URL for safe use in `href`/`src` attributes.
 Allows `http`, `https`, `mailto`, `ftp`, `tel`, `file`, `sms`, safe relative URLs, and safe `data:` image/video/audio URLs.

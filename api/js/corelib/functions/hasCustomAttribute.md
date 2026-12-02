@@ -4,7 +4,7 @@
 
 > **hasCustomAttribute**\<`TAttr`\>(`type`, `attrType`, `inherit`): `boolean`
 
-Defined in: [src/base/system.ts:675](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L675)
+Defined in: [src/base/system.ts:690](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L690)
 
 Get whether a type has a specific custom attribute.
 

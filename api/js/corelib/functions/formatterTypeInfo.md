@@ -4,7 +4,7 @@
 
 > **formatterTypeInfo**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/base/system.ts:793](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L793)
+Defined in: [src/base/system.ts:808](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L808)
 
 Creates [FormatterTypeInfo](../type-aliases/FormatterTypeInfo.md) for a formatter class. Automatically includes [ISlickFormatter](../classes/ISlickFormatter.md).
 

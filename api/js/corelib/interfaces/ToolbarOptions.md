@@ -2,7 +2,7 @@
 
 # Interface: ToolbarOptions
 
-Defined in: [src/ui/widgets/toolbar.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L93)
+Defined in: [src/ui/widgets/toolbar.tsx:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L94)
 
 Options for configuring a [Toolbar](../classes/Toolbar.md).
 
@@ -12,7 +12,7 @@ Options for configuring a [Toolbar](../classes/Toolbar.md).
 
 > `optional` **buttons**: [`ToolButton`](ToolButton.md)[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L95)
+Defined in: [src/ui/widgets/toolbar.tsx:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L96)
 
 The buttons to render in the toolbar.
 
@@ -22,6 +22,6 @@ The buttons to render in the toolbar.
 
 > `optional` **hotkeyContext**: `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L97)
+Defined in: [src/ui/widgets/toolbar.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L98)
 
 Optional default context element for hotkey bindings.

@@ -2,7 +2,7 @@
 
 # Interface: CheckTreeItem\<TSource\>
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L22)
+Defined in: [src/ui/editors/checktreeeditor.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L23)
 
 A single item in a check tree editor.
 
@@ -20,7 +20,7 @@ The source item type.
 
 > `optional` **children**: `CheckTreeItem`\<`TSource`\>[]
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L36)
+Defined in: [src/ui/editors/checktreeeditor.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L37)
 
 Child items.
 
@@ -30,7 +30,7 @@ Child items.
 
 > `optional` **hideCheckBox**: `boolean`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L26)
+Defined in: [src/ui/editors/checktreeeditor.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L27)
 
 Whether to hide the checkbox for this item.
 
@@ -40,7 +40,7 @@ Whether to hide the checkbox for this item.
 
 > `optional` **id**: `string`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L30)
+Defined in: [src/ui/editors/checktreeeditor.tsx:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L31)
 
 Unique identifier of the tree item, used as the node key and selection value.
 
@@ -50,7 +50,7 @@ Unique identifier of the tree item, used as the node key and selection value.
 
 > `optional` **isAllDescendantsSelected**: `boolean`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L28)
+Defined in: [src/ui/editors/checktreeeditor.tsx:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L29)
 
 Whether all descendants are selected.
 
@@ -60,7 +60,7 @@ Whether all descendants are selected.
 
 > `optional` **isSelected**: `boolean`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L24)
+Defined in: [src/ui/editors/checktreeeditor.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L25)
 
 Whether the item is selected.
 
@@ -70,7 +70,7 @@ Whether the item is selected.
 
 > `optional` **parentId**: `string`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L34)
+Defined in: [src/ui/editors/checktreeeditor.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L35)
 
 Parent item id.
 
@@ -80,7 +80,7 @@ Parent item id.
 
 > `optional` **source**: `TSource`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L38)
+Defined in: [src/ui/editors/checktreeeditor.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L39)
 
 The source item.
 
@@ -90,6 +90,6 @@ The source item.
 
 > `optional` **text**: `string`
 
-Defined in: [src/ui/editors/checktreeeditor.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L32)
+Defined in: [src/ui/editors/checktreeeditor.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/checktreeeditor.tsx#L33)
 
 Display text.

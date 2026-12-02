@@ -2,7 +2,7 @@
 
 # Enumeration: PropertyGridMode
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1061](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1061)
+Defined in: [src/ui/widgets/propertygrid.tsx:1123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1123)
 
 Determines the editing mode of a [PropertyGrid](../classes/PropertyGrid.md), which affects how
 defaults, permissions and visibility are applied to fields.
@@ -13,7 +13,7 @@ defaults, permissions and visibility are applied to fields.
 
 > **insert**: `1`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1063](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1063)
+Defined in: [src/ui/widgets/propertygrid.tsx:1125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1125)
 
 The grid is used for inserting a new record.
 
@@ -23,6 +23,6 @@ The grid is used for inserting a new record.
 
 > **update**: `2`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1065](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1065)
+Defined in: [src/ui/widgets/propertygrid.tsx:1127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1127)
 
 The grid is used for updating an existing record.

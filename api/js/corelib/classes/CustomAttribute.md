@@ -19,6 +19,7 @@ Attributes are stored on `typeInfo.customAttributes` and queried via
 - [`OptionAttribute`](OptionAttribute.md)
 - [`PanelAttribute`](PanelAttribute.md)
 - [`ResizableAttribute`](ResizableAttribute.md)
+- [`DeferInitAttribute`](DeferInitAttribute.md)
 - [`StaticPanelAttribute`](StaticPanelAttribute.md)
 
 ## Constructors

@@ -132,6 +132,8 @@ The module uses three permissions:
 
 The `Dashboards` section controls designer defaults, such as which columns a widget offers when it is populated from a dataset (`SkipColumnsRegex`), and whether the site has a built-in dashboard of its own (`HasBuiltInDashboard`).
 
+The *All Dashboards* link of the menu is for the users who can view at least one dashboard, or manage them. `BrowsePermission` of the same section sets a permission for that page, its link and the *All Dashboards* item in the menu of a dashboard instead, e.g. `Dashboards:Management`, or `DENY` to have no such page.
+
 ### Menu Refresh in Existing Projects
 
 Dashboards add their own items to the navigation menu, so the cached menu must be refreshed when a dashboard is saved. Projects created from the template already do this. In an existing project, add `NavigationCaching.ItemsGroupKey` to the group keys of the cached items in `NavigationModelFactory.cs`, or dashboard changes only appear in the menu after the cache expires or the application restarts:

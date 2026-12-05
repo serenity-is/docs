@@ -164,7 +164,7 @@ When `LocalTextPermissions:Enabled` is on, the client receives only the texts th
 ### There is no select or delete button on a file field
 
 Since 10.9.0 the upload editors have no toolbar by default: while the field is empty they show a drop box that opens the file
-chooser when clicked, and a single file editor with a file shows a menu on the corner of the file to replace or remove it. Do
+chooser when clicked, and a file editor with files shows a menu on the corner of each file to replace or remove it. Do
 not look for the old buttons; to bring the toolbar back, set the `toolbar` option of the editor (or of the field,
 `[ImageUploadEditor(Toolbar = true)]`), or set `FileUploadEditor.defaults.toolbar` /
 `MultipleFileUploadEditor.defaults.toolbar` in a script init file for all of them. See

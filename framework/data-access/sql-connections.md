@@ -71,11 +71,22 @@ public static void RegisterDataProviders()
 
     // to enable FIREBIRD: add FirebirdSql.Data.FirebirdClient reference, set connections, and uncomment line below
     // DbProviderFactories.RegisterFactory("FirebirdSql.Data.FirebirdClient", FirebirdSql.Data.FirebirdClient.FirebirdClientFactory.Instance);
-    // ...
+
+    // to enable MYSQL: add MySqlConnector reference, set connections, and uncomment line below
+    // DbProviderFactories.RegisterFactory("MySqlConnector", MySqlConnector.MySqlConnectorFactory.Instance);
+
+    // to enable POSTGRES: add Npgsql reference, set connections, and uncomment line below
+    // DbProviderFactories.RegisterFactory("Npgsql", Npgsql.NpgsqlFactory.Instance);
 }
 ```
 
 As listed above, only the SQL Server and the `SQLite` connection factories are registered by default. If you want to use another type of server, you should uncomment the relevant line there, and add the NuGet reference for its client library in the project file.
+
+Register a factory under the name that the `ProviderName` of its connections uses, and use the factory of that same provider:
+the `MySqlConnector` package is registered as `"MySqlConnector"`, a provider name that `sergen` accepts as well, while the
+`MySql.Data` package is registered as `"MySql.Data.MySqlClient"`. The `sergen` code generator loads the provider of the
+connection from the project's packages, so a project that generates code for another database should reference the same
+package, see [Database Providers](../../sergen/sergen_commands.md#database-providers).
 
 ### Comparer and collation
 
@@ -125,7 +136,7 @@ The default implementations for the `ISqlConnections` and other related services
 
 ### The default connection key
 
-The [`DefaultConnection`](../../api/dotnet/Serenity.Net.Services/Serenity.Data/DefaultConnectionAttribute.md) attribute selects the `Default` connection key, whose constant is `DefaultConnectionAttribute.Key`. It is equivalent to `[ConnectionKey(DefaultConnectionAttribute.Key)]` and maps to the `Data:Default` entry in `appsettings.json`:
+The [`DefaultConnection`](../../api/dotnet/Serenity.Net.Core/Serenity.Data/DefaultConnectionAttribute.md) attribute selects the `Default` connection key, whose constant is `DefaultConnectionAttribute.Key`. It is equivalent to `[ConnectionKey(DefaultConnectionAttribute.Key)]` and maps to the `Data:Default` entry in `appsettings.json`:
 
 ```cs
 [DefaultConnection]

@@ -2,7 +2,7 @@
 
 # Interface: ImageUploadEditorOptions
 
-Defined in: [src/ui/editors/uploadeditors.tsx:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L76)
+Defined in: [src/ui/editors/uploadeditors.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L98)
 
 Options for the [ImageUploadEditor](../classes/ImageUploadEditor.md).
 
@@ -30,7 +30,7 @@ Whether non-image files are allowed.
 
 > `optional` **displayFileName**: `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L64)
+Defined in: [src/ui/editors/uploadeditors.tsx:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L86)
 
 Whether to display the original file name.
 
@@ -44,7 +44,7 @@ Whether to display the original file name.
 
 > `optional` **dropHint**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L60)
+Defined in: [src/ui/editors/uploadeditors.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L82)
 
 The text of the drop box while the editor has no file, in place of "Drop a file here or click to choose" (or
 "Drop files here..." for a multiple editor), as a text or a local text key.
@@ -59,7 +59,7 @@ The text of the drop box while the editor has no file, in place of "Drop a file 
 
 > `optional` **dropHintDetail**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L62)
+Defined in: [src/ui/editors/uploadeditors.tsx:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L84)
 
 A line under the text of the drop box, e.g. the kind or the size of the files, as a text or a local text key.
 
@@ -171,7 +171,7 @@ The name of the property holding the original file name.
 
 > `optional` **toolbar**: `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L55)
+Defined in: [src/ui/editors/uploadeditors.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L77)
 
 Whether the editor shows its toolbar with the select file (and delete) buttons, as it did before, instead of a
 drop box while it has no file and buttons by its files. By default it shows it only when its toolbar has buttons
@@ -188,7 +188,7 @@ for all the editors with `FileUploadEditor.defaults.toolbar` and `MultipleFileUp
 
 > `optional` **uploadIntent**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L66)
+Defined in: [src/ui/editors/uploadeditors.tsx:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L88)
 
 Upload intent for the upload service.
 
@@ -202,7 +202,7 @@ Upload intent for the upload service.
 
 > `optional` **uploadUrl**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L68)
+Defined in: [src/ui/editors/uploadeditors.tsx:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L90)
 
 Upload URL.
 
@@ -216,7 +216,7 @@ Upload URL.
 
 > `optional` **urlPrefix**: `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L70)
+Defined in: [src/ui/editors/uploadeditors.tsx:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L92)
 
 URL prefix for file links.
 

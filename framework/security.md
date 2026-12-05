@@ -90,6 +90,16 @@ It computes the SHA512 hash of a string and returns it as base64 with padding st
 
 Serenity's CSP support lives in `HtmlCspExtensions` — the `CspNonce()`, `AddCspDirective()`, and `GetCspDirective()` helpers that generate per-request nonces and build the CSP header/meta tag. These are documented with the layout helpers in [Script & CSS Bundling](script-bundling.md).
 
+### Uploaded Files
+
+That CSP is a `meta` tag of the layout, so it applies to the pages only, not to the uploaded files that are served
+from `/upload`. Those files are served by the [upload file responders](../services/upload.md#uploadresponsehelper), which
+create their response with `UploadResponseHelper.CreateResult`: an uploaded image or text file is served inline with a
+`Content-Security-Policy: default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; sandbox` header, so a
+script in an SVG file can't run in the origin of the application when the file is opened directly by its URL. PDF files, whose
+viewers don't work in a sandboxed document, are served inline without the header. An application that has its own
+`IUploadFileResponder` should create its result with the same helper.
+
 ## Account Rate Limiting
 
 The account actions (login, forgot and reset password, sign up, elevate) are the ones an attacker can hammer, so the
@@ -182,5 +192,6 @@ ESM access control serves a file only to users who may load an entry point (e.g.
 - [Accounts, Sessions and Sign-in](accounts.md) — sign-in policies, sessions, account setup and account events
 - [Script & CSS Bundling](script-bundling.md) — CSP helpers (`HtmlCspExtensions`), nonces, and layout rendering
 - [Static Assets](static-assets.md) — how the client files of packages are served, and the ESM access control
+- [Uploads](../services/upload.md) — upload storage, validation, and serving the uploaded files
 - [Antivirus Scan](../av.md) — ClamAV upload scanning
 - [Feature Toggles](feature-toggles.md) — gating features behind toggles

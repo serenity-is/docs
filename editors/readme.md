@@ -121,15 +121,21 @@ files are dragged over it (see [Uploads](../services/upload.md)).
 | [ImageUploadEditor](../api/js/corelib/classes/ImageUploadEditor.md) | Single image upload. |
 | [MultipleImageUploadEditor](../api/js/corelib/classes/MultipleImageUploadEditor.md) | Multiple image upload. |
 
-- A single file editor with a file shows a menu on the corner of the file to replace or remove it, and a multiple one a tile
-  after its files that adds more.
+- Without the toolbar, a file editor shows a menu on the corner of each of its files to replace or remove it, and a multiple
+  one a tile after its files that adds more. Replacing a file keeps its place in the list; the chooser of a replacement is a
+  separate file input, so a cancelled one does not replace the file that is added next, and the file is kept when it can't be
+  replaced (the editor is read-only, the file is removed, or the new file is not valid). A subclass can override
+  `renderFileMenu(index)`, or call `replaceFile(index)` and `removeFile(index)` of `MultipleFileUploadEditor`.
+- Custom styles that target the delete link of these editors should use `.file-remove`, the item of the menu, except for the
+  editors with their toolbar, which still have the `a.delete` link.
 - The `toolbar` option brings back the toolbar with the select file and delete buttons, for one editor, or for all of them
   with `FileUploadEditor.defaults.toolbar` and `MultipleFileUploadEditor.defaults.toolbar`. It is also kept for an editor
   whose `getToolButtons` adds buttons of its own. Override `useToolbar` to decide it in code.
 - `dropHint` and `dropHintDetail` change the text of the drop box, as a text or a local text key, and add a line under it.
 - The editors ignore files dropped or pasted while they are read-only, and a file that finishes uploading after they became
-  read-only. They raise the change event when a file is uploaded, removed or deleted, so a form that tracks unsaved changes
-  notices it; setting the value in code does not raise it.
+  read-only. They raise the change event when a file is uploaded, removed, replaced or deleted, so a form that tracks unsaved
+  changes notices it; setting the value in code does not raise it.
+- A required file field is validated: the editors keep a hidden input in their element, which the form validation checks.
 
 ### Rich Text Editors
 

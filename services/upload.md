@@ -138,6 +138,9 @@ If anything fails, the partially written temporary file is cleaned up and the ex
   `"?"`, any logged-in user). Set it to `"*"` when anonymous visitors must be able to upload, e.g. on a public sign-up or
   contact form with a file editor; the template's `FilePage` enforces it.
 - `ExtensionBlacklist` / `ExtensionWhitelist` (plus `*Include` / `*Exclude` variants) — control which file extensions are allowed.
+  `"ExtensionWhitelistExclude": ".svg"` refuses SVG uploads, which are otherwise accepted and served inline (see
+  [UploadResponseHelper](#uploadresponsehelper)); this only affects new uploads, the SVG files that are already uploaded are
+  still served.
 - `EditableMetadataKeys` — metadata keys clients are allowed to set.
 
 ## Deleting and Archiving Files
@@ -162,7 +165,7 @@ The [`OverwriteOption`](../api/dotnet/Serenity.Net.Services/Serenity.Web/Overwri
 
 Uploaded files are served through `/upload/{path}`. By default, access to a file is controlled by the **read permission of the entity** that owns it. You can refine this with file read access attributes on the upload field.
 
-> **Note:** The file read access checks described in this section are enforced by `SecureUploadFileResponder`, which is provided by **Serenity.Pro.Extensions** (a premium package). It is available in **StartSharp** but **not in Serene**. The default `DefaultUploadFileResponder` (in the open-source framework) serves files without checking these attributes. In StartSharp, `SecureUploadFileResponder` is registered as the `IUploadFileResponder` via `AddSecureUploadFileResponder()` in `Startup.cs`:
+> **Note:** The file read access checks described in this section are enforced by `SecureUploadFileResponder`, which is provided by **Serenity.Pro.Extensions** (a premium package). It is available in **StartSharp** but **not in Serene**. The default `DefaultUploadFileResponder` (in the open-source framework) serves files without checking these attributes. Both serve the files with the same content type and security headers, as they create their response with [UploadResponseHelper.CreateResult](#uploadresponsehelper). In StartSharp, `SecureUploadFileResponder` is registered as the `IUploadFileResponder` via `AddSecureUploadFileResponder()` in `Startup.cs`:
 >
 > ```cs
 > services.AddSecureUploadFileResponder();
@@ -230,10 +233,40 @@ It takes the path from the URL and the response headers, and returns an `IAction
 
 1. Checks the path for security (`UploadPathHelper.CheckFileNameSecurity`).
 2. Returns `404` if the file doesn't exist in the upload storage.
-3. Determines the MIME type via `KnownMimeTypes.Get(path)`.
-4. Adds an `X-Content-Type-Options: nosniff` header.
-5. For PDFs, plain text, and images, returns the file **inline** (`FileStreamResult` with the detected MIME type).
-6. For everything else, returns the file as an **attachment** (`application/octet-stream` with a `Content-Disposition` header), so the browser downloads it instead of rendering it.
+3. Creates the response with [UploadResponseHelper.CreateResult](#uploadresponsehelper), which determines the MIME type via `KnownMimeTypes.Get(path)` and decides whether the file is served inline or as an attachment, and which headers it gets.
+
+### UploadResponseHelper
+
+[UploadResponseHelper](../api/dotnet/Serenity.Net.Web/Serenity.Web/UploadResponseHelper.md) builds the result of a file read, so every `IUploadFileResponder` implementation serves files with the same content type and security headers. `CreateResult(uploadStorage, pathInfo, responseHeaders)`:
+
+1. Adds an `X-Content-Type-Options: nosniff` header.
+2. For PDFs, plain text, and images ([IsInlineMimeType](../api/dotnet/Serenity.Net.Web/Serenity.Web/UploadResponseHelper/IsInlineMimeType.md)), returns the file **inline** (`FileStreamResult` with the detected MIME type).
+3. For everything else, returns the file as an **attachment** (`application/octet-stream` with a `Content-Disposition` header), so the browser downloads it instead of rendering it.
+4. For the inline types that may contain active content ([IsSandboxedMimeType](../api/dotnet/Serenity.Net.Web/Serenity.Web/UploadResponseHelper/IsSandboxedMimeType.md), which is every inline type except PDF), also adds the [SandboxContentSecurityPolicy](../api/dotnet/Serenity.Net.Web/Serenity.Web/UploadResponseHelper/SandboxContentSecurityPolicy.md) header:
+
+```text
+Content-Security-Policy: default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; sandbox
+```
+
+An image is also a document that can have a script in it, e.g. an SVG file. Shown in an `img` element such a file is harmless, as browsers don't run the scripts of an image, but when its URL is opened directly, the browser shows it as a document of the application, and the script could run in the origin of the application, with the session of the user who opened it. The `sandbox` directive turns the scripts of such a file off and gives it an opaque origin, so it can't reach the cookies, the storage or the services of the application, while the file is still displayed when it is opened directly. The CSP of the layout does not help here, as it is a `meta` tag and applies to the pages only, not to a file served from `/upload`.
+
+PDF files are served inline **without** the header, as the built-in PDF viewers of some browsers don't work in a sandboxed document.
+
+Both [DefaultUploadFileResponder](#defaultuploadfileresponder) and `SecureUploadFileResponder` of Serenity.Pro.Extensions create their result with `UploadResponseHelper.CreateResult`, so they can't differ. An application that has its own `IUploadFileResponder` should call it too, instead of creating the result itself:
+
+```cs
+public IActionResult Read(string pathInfo, IHeaderDictionary responseHeaders)
+{
+    UploadPathHelper.CheckFileNameSecurity(pathInfo);
+
+    if (!uploadStorage.FileExists(pathInfo))
+        return new NotFoundResult();
+
+    // ... the access checks of the application
+
+    return UploadResponseHelper.CreateResult(uploadStorage, pathInfo, responseHeaders);
+}
+```
 
 ### The /upload route
 
@@ -260,7 +293,7 @@ So a stored file with path `product/00001/00000001_abc.jpg` is served at `/uploa
 - `Get(path)` — returns the MIME type, or `application/octet-stream` if unknown.
 - `TryGet(path)` — returns the MIME type, or `null` if unknown.
 
-It uses ASP.NET Core's `FileExtensionContentTypeProvider` for the standard mappings, plus a small set of additional known types (e.g. `.apng`, `.avif`). This is what `DefaultUploadFileResponder` uses to decide whether to serve a file inline or as a download.
+It uses ASP.NET Core's `FileExtensionContentTypeProvider` for the standard mappings, plus a small set of additional known types (e.g. `.apng`, `.avif`). This is what [UploadResponseHelper.CreateResult](#uploadresponsehelper) uses to decide whether to serve a file inline or as a download.
 
 ## See Also
 

@@ -104,6 +104,7 @@
     * [Validation](services/validation.md)
     * [Reporting](services/reporting.md)
     * [Uploads](services/upload.md)
+      * [Image Processors](services/image-processing.md)
       * [Antivirus Scan](av.md)
   * Forms & Grids
     * [Attributes](attributes/attributes.md)

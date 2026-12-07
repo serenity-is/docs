@@ -97,6 +97,8 @@ services.AddUploadStorage(...);
 
 > Serenity itself does not bundle an image processing library: the `SixLabors.ImageSharp` dependency was removed (the 2.1.13 package was marked vulnerable and no longer maintained, and newer versions have licensing issues), as were the legacy `ThumbnailGenerator` / `UploadProcessor` classes. StartSharp and Serene ship a `SkiaSharpImageProcessor` backed by SkiaSharp — you can copy it into your application. It covers image size detection, loading with format/extension detection, all scaling modes (stretch, preserve ratio with and without fill, crop) and encoding to JPEG, PNG, GIF and WebP. In-place scaling is optional in the `IImageProcessor` contract and is not supported by the SkiaSharp implementation.
 
+See [Image Processors](image-processing.md) for a comparison of image libraries, implementations based on `System.Drawing.Common` (Windows only) and `SixLabors.ImageSharp`, and how to reduce the publish size SkiaSharp adds.
+
 ## Processing and Validation
 
 The pipeline is handled by [IUploadProcessor](../api/dotnet/Serenity.Net.Services/Serenity.Web/IUploadProcessor.md), whose default implementation does the following when a file is posted:
@@ -300,4 +302,5 @@ It uses ASP.NET Core's `FileExtensionContentTypeProvider` for the standard mappi
 - [Service Behaviors](behaviors.md)
 - [Built-in Service Behaviors](built-in-behaviors.md)
 - [Save Request Handler](save_request_handler.md)
+- [Image Processors](image-processing.md)
 - [Antivirus Scan](../av.md)

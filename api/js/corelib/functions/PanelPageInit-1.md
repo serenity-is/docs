@@ -4,7 +4,7 @@
 
 > **PanelPageInit**\<`TPanel`, `P`\>(`type`): `HTMLElement`
 
-Defined in: [src/compat/layout.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L62)
+Defined in: [src/compat/layout.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L114)
 
 Initializes a full-height panel page from a widget class and props object.
 Compat shim for the legacy `PanelPageInit` global; wraps initWidgetPage with `#Panel` as the default container.

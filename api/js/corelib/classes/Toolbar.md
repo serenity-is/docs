@@ -2,7 +2,7 @@
 
 # Class: Toolbar\<P\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L106)
+Defined in: [src/ui/widgets/toolbar.tsx:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L112)
 
 A widget that renders a horizontal toolbar of buttons, supporting separators,
 hotkeys and dynamic visibility/disabled state.
@@ -80,9 +80,19 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **mouseTrap**: `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L163)
+Defined in: [src/ui/widgets/toolbar.tsx:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L191)
 
 The Mousetrap instance used for hotkey bindings, if any.
+
+***
+
+### movedButtons
+
+> `protected` **movedButtons**: `HTMLElement`[]
+
+Defined in: [src/ui/widgets/toolbar.tsx:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L153)
+
+The buttons the buttonElement callback placed outside the toolbar.
 
 ***
 
@@ -118,7 +128,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L109)
+Defined in: [src/ui/widgets/toolbar.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L115)
 
 #### Overrides
 
@@ -439,9 +449,10 @@ The change event handler.
 
 > **createButton**(`container`, `tb`): `HTMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L171)
+Defined in: [src/ui/widgets/toolbar.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L200)
 
-Creates a button in the given container, handling separators and hotkeys.
+Creates a button in the given container, handling separators and hotkeys. The buttonElement callback of the
+options may place the button somewhere else.
 
 #### Parameters
 
@@ -491,9 +502,9 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L141)
+Defined in: [src/ui/widgets/toolbar.tsx:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L167)
 
-Destroys the toolbar, removing click handlers and hotkey bindings.
+Destroys the toolbar, removing click handlers and hotkey bindings, and the buttons placed outside it.
 
 #### Returns
 
@@ -509,7 +520,7 @@ Destroys the toolbar, removing click handlers and hotkey bindings.
 
 > **findButton**(`className`): [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L216)
+Defined in: [src/ui/widgets/toolbar.tsx:252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L252)
 
 Finds a button by its CSS class name.
 
@@ -560,6 +571,26 @@ The matching element, or null if not found.
 #### Inherited from
 
 [`Widget`](Widget.md).[`findById`](Widget.md#findbyid)
+
+***
+
+### getButtonElements()
+
+> `protected` **getButtonElements**(`selector`): `HTMLElement`[]
+
+Defined in: [src/ui/widgets/toolbar.tsx:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L158)
+
+Returns the buttons of the toolbar, including the ones placed outside it by the buttonElement callback.
+
+#### Parameters
+
+##### selector
+
+`string` = `'div.tool-button'`
+
+#### Returns
+
+`HTMLElement`[]
 
 ***
 
@@ -768,7 +799,7 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L115)
+Defined in: [src/ui/widgets/toolbar.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L121)
 
 Renders the toolbar contents, creating button groups and buttons.
 
@@ -833,7 +864,7 @@ The continuation invoked with the result.
 
 > **updateInterface**(): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L228)
+Defined in: [src/ui/widgets/toolbar.tsx:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L264)
 
 Triggers an `updateInterface` event on all buttons so dynamic
 visibility/disabled functions are re-evaluated.

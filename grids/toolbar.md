@@ -96,6 +96,46 @@ Use `separator` to render a divider before a button:
 }
 ```
 
+## Placing Buttons Outside the Toolbar
+
+A grid can put its title and some of its toolbar buttons somewhere else, e.g. in the header of its page, with the
+`titleElement` and `buttonElement` options of `DataGridOptions`:
+
+- `titleElement` — an element, a selector, or a callback that receives the title element, like the `element` of a widget.
+- `buttonElement(button, toolButton)` — called for each button the toolbar creates (it is also an option of `Toolbar`). A
+  button the callback attaches somewhere else stays there; the others go into the toolbar. Buttons are told apart by their
+  `action`, e.g. `"add"` for the add button of `EntityGrid`.
+
+```tsx
+this.grid = new MyGrid({
+    element: this.masterNode,
+    buttonElement: (button, tb) => {
+        if (tb.action === "add")
+            this.headNode.append(button);
+    }
+});
+```
+
+A moved button still works with `findButton`, `updateInterface`, the hotkeys and `destroy`, and the grid removes the
+title and the buttons it placed outside when it is destroyed. Code that looks for a button with a query inside the
+toolbar element won't find a moved one, so it should use `findButton` instead.
+
+`pageHeaderPlacement({ header, actions })` returns both options for the header of a page: the title goes first in it as
+the heading of the page, and the buttons with the given `actions` (by default `["add"]`) into a `div.s-page-actions` after
+it. With `pageInitDefaults.pageHeader`, `gridPageInit` and `panelPageInit` do this for the grid they create, using the
+`section.content-header` of the page, unless it already has an `h1` or the props set `titleElement` or `buttonElement`.
+It is off by default; the StartSharp template turns it on in a script init file:
+
+```ts
+import { pageInitDefaults } from "@serenity-is/corelib";
+
+pageInitDefaults.pageHeader = true;
+// pageInitDefaults.pageHeaderActions = ["add", "refresh"];
+```
+
+The Playwright page objects of `Serenity.Testing.Playwright` (`DataGrid.GetToolButtonByAction`, `ClickAddButtonAsync`)
+look for a button in the header of the page too, when it is not in the toolbar.
+
 ## See Also
 
 - [Toolbar (API reference)](../api/js/corelib/classes/Toolbar.md) — the toolbar widget.

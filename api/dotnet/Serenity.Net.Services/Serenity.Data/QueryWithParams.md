@@ -21,6 +21,7 @@ public class QueryWithParams : IQueryWithParams
 | [Params](QueryWithParams/Params.md) { get; } | Gets the parameters. |
 | [Parent](QueryWithParams/Parent.md) { get; } | Gets access to parent query if any. |
 | [AddParam](QueryWithParams/AddParam.md)(…) | Adds the parameter. |
+| [AutoAlias](QueryWithParams/AutoAlias.md)(…) | Gets an automatically generated alias that is not registered, reserved by the joins of a source, or already handed out in this query tree, so that a source, e.g. of a subquery, does not depend on a fixed alias name. |
 | [AutoParam](QueryWithParams/AutoParam.md)() | Creates an automatically named parameter. |
 | [CreateSubQuery&lt;TQuery&gt;](QueryWithParams/CreateSubQuery.md)() | Creates a new query that shares parameter storage and dialect with this query tree. |
 | [Dialect](QueryWithParams/Dialect.md)() | Gets the dialect (SQL server type / version) for query. |
@@ -42,6 +43,8 @@ public class QueryWithParams : IQueryWithParams
 | [CloneParams](QueryWithParams/CloneParams.md)(…) | Clones the parameters into a target query. |
 | [GetAliasExpression](QueryWithParams/GetAliasExpression.md)(…) | Gets the source expression registered for an alias. |
 | [GetCachedToString](QueryWithParams/GetCachedToString.md)(…) | Gets the cached SQL string, regenerating it when this query tree's dialect changes. |
+| [IsAutoAlias](QueryWithParams/IsAutoAlias.md)(…) | Gets a value indicating whether the alias was handed out by [`AutoAlias`](./QueryWithParams/AutoAlias.md) in this query tree. |
+| [ReserveAliases](QueryWithParams/ReserveAliases.md)(…) | Reserves alias names that may be registered later, like the joins declared by a row that are only added when a field referencing them is used, so that [`AutoAlias`](./QueryWithParams/AutoAlias.md) does not hand them out. The names are kept in the root query. |
 | [ResetAliasExpressions](QueryWithParams/ResetAliasExpressions.md)(…) | Clears the alias expressions registered in this query. If *localOnly* is false, clears the alias expressions in the root query. |
 | [SetAliasExpression](QueryWithParams/SetAliasExpression.md)(…) | Sets the source expression for an alias. |
 | [SetDialect](QueryWithParams/SetDialect.md)(…) | Sets the dialect for this query tree, propagating the change to its root. |
@@ -49,4 +52,4 @@ public class QueryWithParams : IQueryWithParams
 ## See Also
 
 * interface [IQueryWithParams](./IQueryWithParams.md)
-* **Source:** *[QueryWithParams.cs](https://github.com/serenity-is/Serenity/blob/abc2c8d4a2aa2be4c3652541931f850f86324a47/src/services/Data/QueryModel/QueryWithParams.cs)*
+* **Source:** *[QueryWithParams.cs](https://github.com/serenity-is/Serenity/blob/7da2b3ca61e98817e2b3d128255e9b98fe0fead5/src/services/Data/QueryModel/QueryWithParams.cs)*

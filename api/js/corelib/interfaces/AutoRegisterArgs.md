@@ -30,7 +30,7 @@ Set to true to cancel the auto register process for this grid / dataGrid
 
 ### dataGrid?
 
-> `optional` **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`, \{ \}\>
+> `optional` **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`, [`DataGridOptions`](DataGridOptions.md)\>
 
 Defined in: [src/ui/datagrid/datagrid-autoregisterargs.tsx:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-autoregisterargs.tsx#L12)
 

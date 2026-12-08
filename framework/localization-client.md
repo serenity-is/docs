@@ -133,6 +133,22 @@ For languages whose month names take another form next to a day number, e.g. Pol
 sent too (`monthGenitiveNames`, `shortMonthGenitiveNames`, only when they differ), and `formatDate` uses them when its format
 has a day number (`d` or `dd`), as .NET does.
 
+The short date and date time formats (`d`, `g`, `G`, `t`) only follow the order of the day, month and year of the culture,
+with numbers. For the forms with words, whose order differs by language, the server also sends the long date, month day
+and year month patterns of the culture (`longDateFormat`, `monthDayFormat`, `yearMonthFormat`), which the `D`, `M` and `Y`
+formats use, like .NET:
+
+```ts
+formatDate(date, "D"); // "Tuesday, December 8, 2026" in en-US, "8 Aralık 2026 Salı" in tr-TR
+formatDate(date, "M"); // "December 8", "8 Aralık"
+formatDate(date, "Y"); // "December 2026", "Aralık 2026"
+```
+
+Prefer these to `toLocaleDateString()` and `Intl.DateTimeFormat`, which use the language of the browser unless they are
+given one, and do not follow the culture of the application. A page without a `ScriptCulture`, or a locale that does not
+define one of these patterns, falls back to the day-first English ones, e.g. "Tuesday, 8 December 2026". As in .NET, a
+single `M` is the month and day, so use `%M` for the month number alone.
+
 ## Localization in Widgets
 
 Widgets and grids use localized text for titles, buttons, and messages. For example, `EntityGrid` resolves its title from the entity's plural display name:

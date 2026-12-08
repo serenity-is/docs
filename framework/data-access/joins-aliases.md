@@ -58,6 +58,28 @@ To use more than one row as a query source, add later field collections with an 
 
 Subqueries created by `SubQueryFrom(fields, out aliased)` participate in the query's alias allocation. When the supplied fields use `T0`, the helper assigns an available alias to the child query's source; use the returned `aliased` fields rather than the original collection inside that subquery.
 
+## Automatic Aliases
+
+[`AutoAlias(prefix)`](../../api/dotnet/Serenity.Net.Services/Serenity.Data/QueryWithParams/AutoAlias.md) of `QueryWithParams` gives an alias that no part of the query tree uses yet, for a source that should not depend on a fixed name:
+
+```csharp
+var query = new SqlQuery()
+    .From(new PersonRow(), out _);
+
+query.AutoAlias()      // "T1", "T2"...  the names SubQueryFrom assigns
+query.AutoAlias("ls")  // "x__ls", "x__ls2"...  an internal alias
+```
+
+- Without a prefix, it returns the `T1`, `T2`... names that `From` / `SubQueryFrom` assign to a fields collection that still uses the default `T0` alias.
+- With a prefix of lowercase letters and underscores, e.g. `"ls"`, it returns internal aliases such as `x__ls`, then `x__ls2`, `x__ls3`... Like the automatic parameters (`@p1`, `@p2`...), the `x__` aliases are not meant to be written by hand; the framework uses them for its own subqueries, e.g. `ls` for the `EXISTS` subquery of a linking set filter and `local` for the joins of localized fields.
+- An empty prefix, or one with another character, throws an `ArgumentException`, and a frozen query throws an `InvalidOperationException`.
+
+The alias skips the ones already registered in the query, the ones the joins of a source reserve (a declared join is registered only when a field that uses it is selected or filtered on, which may be after an alias was handed out), and the ones it gave before. They are all kept in the root query, so a subquery or a clone of the query never reuses a name either.
+
+A declared join whose name an automatic alias owns throws when it is used, rather than being left out of the query, as its fields would then resolve to the wrong source.
+
+> Since the aliases of subqueries are registered in the root query, a query that filters on two linking sets of a row used to fail with `__ls alias is used more than once in the query!`; such subqueries use `AutoAlias("ls")` now, which gives `x__ls`, `x__ls2`... to each of them.
+
 ## `AliasExtensions`
 
 [`AliasExtensions`](../../api/dotnet/Serenity.Net.Services/Serenity.Data/AliasExtensions.md)
@@ -186,6 +208,9 @@ new SqlQuery()
 
 > When a join's `Alias` itself references further joins, `SqlQuery` pulls in the
 > required joins automatically via `EnsureJoinsInExpression`.
+>
+> A join name that an automatic alias owns, see [Automatic Aliases](#automatic-aliases), is not reused: `EnsureJoin`
+> throws instead of leaving the declared join out, as its fields would then resolve to the other source.
 
 ## CROSS / OUTER APPLY
 

@@ -38,6 +38,18 @@ Advanced filter panel items.
 
 ***
 
+### fitColumns?
+
+> `optional` **fitColumns**: `boolean`
+
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L83)
+
+Whether the columns are fit to the width of the grid (`forceFitColumns`), e.g. from the Fit Columns to View toggle
+of the header menu. Only stored for a grid with `forceFitLimits`, as turning the classic fitting off does not give
+the columns their widths back.
+
+***
+
 ### flags?
 
 > `optional` **flags**: `Omit`\<[`GridPersistenceFlags`](GridPersistenceFlags.md), `"restoreOptions"`\>

@@ -4,7 +4,7 @@
 
 > **Invariant**: [`Locale`](../interfaces/Locale.md)
 
-Defined in: [src/base/formatting.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L89)
+Defined in: [src/base/formatting.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L98)
 
 Invariant locale with US-English / POSIX defaults, analogous to `CultureInfo.InvariantCulture`.
 

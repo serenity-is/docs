@@ -4,7 +4,7 @@
 
 > **stringFormatLocale**(`l`, `format`, ...`prm`): `string`
 
-Defined in: [src/base/formatting.ts:270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L270)
+Defined in: [src/base/formatting.ts:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L285)
 
 Locale-specific variant of [stringFormat](stringFormat.md).
 

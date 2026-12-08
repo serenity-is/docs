@@ -213,10 +213,15 @@ Sets the display format for a column.
 
 * You may also use following standard format strings:
     - **"d"**: `dd/MM/yyyy` where DMY order changes based on current culture.
+    - **"D"**: `dddd, MMMM d, yyyy` long date with the day and month names, in the pattern of the culture, e.g. *Tuesday, December 8, 2026*.
     - **"g"**: `dd/MM/yyyy HH:mm` where DMY order changes based on current culture.
     - **"G"**: `dd/MM/yyyy HH:mm:ss` where DMY order changes based on current culture.
+    - **"M"**: `MMMM d` month and day, in the pattern of the culture, e.g. *December 8*.
+    - **"Y"**: `MMMM yyyy` year and month, in the pattern of the culture, e.g. *December 2026*.
     - **"s"**: `yyydd-MM-ddTHH:mm:ss` ISO sortable date time format.
     - **"u"**: `yyydd-MM-ddTHH:mm:ss.fffZ` ISO 8601 UTC.
+
+* The grid shows these through the column's date formatter, which uses `formatDate` of the client side with the same standard strings, so a `D` column has the same text as .NET gives on the server.
 
 * If column is an integer, double or decimal it accepts .NET custom numeric format strings.
 
@@ -225,6 +230,12 @@ public class SomeColumns
 {
     [DisplayFormat("d")]
     public DateTime? DateWithCultureDMYOrder { get; set; }
+    [DisplayFormat("D")]
+    public DateTime? LongDateWithMonthAndDayNames { get; set; }
+    [DisplayFormat("M")]
+    public DateTime? MonthAndDay { get; set; }
+    [DisplayFormat("Y")]
+    public DateTime? YearAndMonth { get; set; }
     [DisplayFormat("dd/MM/yyyy")]
     public DateTime? DateWithConstantDMYOrder { get; set; }
     [DisplayFormat("g")]

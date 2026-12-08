@@ -6,7 +6,7 @@
 
 > **gridPageInit**\<`TGrid`, `P`\>(`grid`): `TGrid`
 
-Defined in: [src/compat/layout.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L72)
+Defined in: [src/compat/layout.ts:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L124)
 
 Initializes a Serenity grid page that fills the available viewport height.
 Compat shim for the legacy `gridPageInit` / `Serenity.gridPageInit` API. Accepts either an existing widget instance or a widget class + props.
@@ -39,7 +39,7 @@ The same grid widget after full-height layout initialization.
 
 > **gridPageInit**\<`TGrid`, `P`\>(`type`, `props?`): `TGrid`
 
-Defined in: [src/compat/layout.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L79)
+Defined in: [src/compat/layout.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L131)
 
 Initializes a Serenity grid page that fills the available viewport height.
 

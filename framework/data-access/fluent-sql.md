@@ -773,6 +773,10 @@ var query = new SqlQuery()
 Here the inner subquery references the outer alias `p`, making it a correlated
 subquery.
 
+A source alias that no part of the query tree uses yet can come from `AutoAlias()`,
+which is what `SubQueryFrom` uses to name the source of a subquery. See
+[Automatic Aliases](joins-aliases.md#automatic-aliases).
+
 ## UNION
 
 `Union` appends a second `SELECT` to the query. The union type is controlled by

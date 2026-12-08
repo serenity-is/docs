@@ -286,8 +286,11 @@ The `[DefaultSectionKey]` attribute ([API reference](../api/dotnet/Serenity.Net.
 
 - `DateOrder` — the year-month-day ordering, e.g. `d/M/y`.
 - `DateFormat` / `DateTimeFormat` — the default date and date/time formats.
+- `LongDateFormat`, `MonthDayFormat` / `YearMonthFormat` — the long date, month day and year month patterns of the culture itself, e.g. `dddd, MMMM d, yyyy`, which the `D`, `M` and `Y` formats of `formatDate` use on the client, so the words of a date come in the order of the language (see [Localization and Text](localization-client.md#formatting-dates-and-numbers)).
 - `DateSeparator` — the date separator character.
 - `DecimalSeparator` / `GroupSeparator` — the numeric decimal and group separators.
+- `AmDesignator` / `PmDesignator`, `TimeSeparator` and `FirstDayOfWeek` — the AM / PM designators, the time separator and the first day of the week.
+- `DayNames`, `ShortDayNames`, `MinimizedDayNames`, `MonthNames` and `ShortMonthNames` — the localized day and month names, and `MonthGenitiveNames` / `ShortMonthGenitiveNames` for the languages whose month name takes another form next to a day number, e.g. Polish "17 listopada"; they are sent only when they differ from the names.
 
 Serenity serializes a `ScriptCulture` into the client so that date/number formatting on the client matches the server's culture. You generally don't construct this yourself; it is produced from the current culture when the client script bundle is generated.
 

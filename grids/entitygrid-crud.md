@@ -99,7 +99,7 @@ buttons.push({
     title: this.getAddButtonCaption(),
     action: 'add',
     cssClass: 'add-button',
-    icon: faIcon("plus-circle", "green"),
+    icon: faIcon("plus", "green"),
     hotkey: 'alt+n',
     onClick: () => { this.addButtonClick(); },
     disabled: () => !this.hasInsertPermission() || this.readOnly

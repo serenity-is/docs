@@ -4,4 +4,4 @@
 
 > `const` **gridDefaults**: [`GridOptions`](../interfaces/GridOptions.md)
 
-Defined in: [src/core/gridoptions.ts:441](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L441)
+Defined in: [src/core/gridoptions.ts:495](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L495)

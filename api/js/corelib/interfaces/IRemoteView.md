@@ -134,7 +134,7 @@ Event fired when the row count changes
 
 > `readonly` `optional` **onRowsChanged**: `EventEmitter`\<\{ `rows`: `number`[]; \}\>
 
-Defined in: [../sleekgrid/dist/index.d.ts:2604](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2604)
+Defined in: [../sleekgrid/dist/index.d.ts:2682](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2682)
 
 Event fired when specific view rows change (values or metadata).
 Payload is `{ rows }` with the list of affected view indices.
@@ -443,7 +443,7 @@ Array of filtered items
 
 > **getGrandTotals**(): `IGroupTotals`
 
-Defined in: [../sleekgrid/dist/index.d.ts:2552](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2552)
+Defined in: [../sleekgrid/dist/index.d.ts:2630](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2630)
 
 Gets grand totals aggregated over the entire data set.
 
@@ -555,7 +555,7 @@ The index of the item, or undefined if not found
 
 > **getItem**(`row`): `IGroupTotals`\<`any`\> \| `TItem` \| `Group`\<`TItem`\>
 
-Defined in: [../sleekgrid/dist/index.d.ts:2563](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2563)
+Defined in: [../sleekgrid/dist/index.d.ts:2641](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2641)
 
 Gets the item at the specified view row.
 
@@ -631,7 +631,7 @@ The item at the specified index
 
 > `optional` **getItemMetadata**(`row`): `ItemMetadata`\<`TItem`\>
 
-Defined in: [../sleekgrid/dist/index.d.ts:2569](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2569)
+Defined in: [../sleekgrid/dist/index.d.ts:2647](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2647)
 
 Gets row metadata (CSS classes, per-column overrides) for the specified view row.
 
@@ -703,7 +703,7 @@ Array of all items
 
 > **getLength**(): `number`
 
-Defined in: [../sleekgrid/dist/index.d.ts:2557](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2557)
+Defined in: [../sleekgrid/dist/index.d.ts:2635](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2635)
 
 Gets the total number of rows currently in the view (including group headers/totals).
 
@@ -838,7 +838,7 @@ Array of all rows
 
 > `optional` **getRowStripe**(`row`): `"odd"` \| `"even"`
 
-Defined in: [../sleekgrid/dist/index.d.ts:2577](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2577)
+Defined in: [../sleekgrid/dist/index.d.ts:2655](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts#L2655)
 
 Gets the stripe (odd / even row style) of the specified view row. When not implemented,
 rows are striped by their index. Grouping views use it to start each group with an odd

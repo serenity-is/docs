@@ -4,7 +4,7 @@
 
 > **layoutFillHeightValue**(`element`): `number`
 
-Defined in: [src/compat/layout.ts:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L158)
+Defined in: [src/compat/layout.ts:210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L210)
 
 Calculates the available height for an element to fill its parent.
 Compat shim for `layoutFillHeightValue`. Sums the outer heights of visible siblings and subtracts from the parent height, adjusting for `box-sizing`.

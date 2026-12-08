@@ -105,7 +105,7 @@ new SqlUpdate(fld.TableName)
 [`EntitySqlQueryExtensions`](../../api/dotnet/Serenity.Net.Services/Serenity.Data/EntitySqlQueryExtensions.md) adds helpers for using row fields as query sources:
 
 - `From(row, out fields)` adds the row as a source, sets it as the query's `INTO` target, and returns the fields instance with the alias actually used by the query. An overload accepts an explicit alias.
-- `SubQueryFrom(fields, out aliased)` creates a child `SqlQuery` and adds the fields as its source without setting an `INTO` target. If the fields use the default `T0` alias, an available alias is assigned and returned through `aliased`.
+- `SubQueryFrom(fields, out aliased)` creates a child `SqlQuery` and adds the fields as its source without setting an `INTO` target. If the fields use the default `T0` alias, an available alias is assigned with `AutoAlias()` (see [Automatic Aliases](joins-aliases.md#automatic-aliases)) and returned through `aliased`.
 - `WithSelf(out reference)` assigns the query itself to `reference` and returns the same query, making the parent available from within a fluent chain.
 
 For example, use `WithSelf` when a filter needs a subquery built from the outer query:

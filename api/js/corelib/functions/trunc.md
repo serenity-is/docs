@@ -4,7 +4,7 @@
 
 > **trunc**(`n`): `number`
 
-Defined in: [src/base/formatting.ts:327](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L327)
+Defined in: [src/base/formatting.ts:342](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L342)
 
 Truncates a number toward zero to an integer.
 

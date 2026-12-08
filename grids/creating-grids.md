@@ -146,6 +146,27 @@ Some options are set globally (in a script init file) or in `getSlickOptions()`:
   while `"primary"` makes only the first visible one a link and shows the others as *quiet* links, which look like the text of
   their cell until the row is hovered or the link has the focus. A column's `EditLink` attribute can override it with
   `Quiet`, and `getPrimaryEditLinkColumn(columns)` picks the primary one in code.
+- `forceFitColumns` / `forceFitLimits` in `getSlickOptions()` — `forceFitColumns` fits the columns to the width of the grid.
+  On its own, it shrinks them down to their minimum width, so they can become unreadable on a narrow screen, and the
+  fitted widths replace the widths of the columns. `forceFitLimits` bounds it: `minRatio` / `minWidth` give how far a column
+  may shrink (`minRatio: 1` never shrinks it, so the grid scrolls instead), `maxRatio` / `maxWidth` how far it may grow, and
+  `minGridWidth`, pixels or a breakpoint name like `"md"`, turns fitting off while the grid is narrower. With limits, each
+  fitting starts from the width a column had before it (`getColumnBaseWidth(column)`), a resized column keeps its width
+  while the others fit around it, and the header menu of the Pro grids has a *Fit Columns to View* toggle (the `fitColumns`
+  option of `HeaderMenuPlugin`), whose choice is saved with the settings of the grid. StartSharp sets
+  `gridDefaults.forceFitLimits` for the whole site in `script-init/sleekgrid-init.ts`; a grid that must be exactly as
+  wide as its place, e.g. an editor in a dialog, sets `forceFitLimits = "none"` to fit the classic way.
+
+```ts
+protected override getSlickOptions() {
+    const opt = super.getSlickOptions();
+    // grow the columns up to twice their widths to fill the grid, but never shrink them
+    opt.forceFitColumns = true;
+    opt.forceFitLimits = { minRatio: 1, maxRatio: 2 };
+    return opt;
+}
+```
+
 - `enableCellNavigation: "row"` in `getSlickOptions()` — turns on the row cursor, for a list whose rows open a dialog, see
   [Selection and Row Operations](selection.md#row-cursor).
 - `DataGrid.defaultOptions.indentDataRows` / `displayTotalsRow` — indent the data rows of a grouped grid under their group

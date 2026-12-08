@@ -25,7 +25,7 @@ Because it is part of the application, it shares everything the application alre
 - **Charts**: line, area, bar (stacked or horizontal), pie, doughnut, polar area, radar, scatter and bubble, with multiple series, target lines and a *compare with previous period* option.
 - **Number cards**: KPIs with icons, colors, captions, "more" links and a **trend** against the previous period, shown as a line or bars. For values such as costs, a "lower is better" option makes a drop count as good news.
 - **Gauges**: progress toward a target.
-- **Tables**: full-featured grids with sorting, grouping, summaries, column formatters, pinned columns and links on any column. The *Table Style* option makes a table look like the other grids, or like a plain table, with lines between the rows or without.
+- **Tables**: full-featured grids with sorting, grouping, summaries, column formatters, pinned columns and links on any column. The *Table Style* option makes a table look like the other grids, or like a plain table, with lines between the rows or without. The columns grow to fill the width of the widget, up to twice their widths, but don't shrink below them, so a narrow table scrolls instead; the *Keep Column Widths* option turns growing off, and a viewer can toggle it from the header menu of a column.
 - **Lists** and **funnels**: ranked and staged data at a glance.
 - **Activity feeds**: the latest events, with icons, dates and links.
 - **Text** (Markdown) and **Links** widgets: explanations, instructions and shortcuts.

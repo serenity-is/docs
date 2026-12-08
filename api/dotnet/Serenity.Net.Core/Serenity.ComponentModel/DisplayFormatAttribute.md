@@ -5,7 +5,7 @@ Sets the display format for a column. This has no effect on editors! It is only 
 
 Display format strings are specific to column data and formatter type.
 
-If column is a Date or DateTime column, its default formatter accepts custom DateTime format strings like "dd/MM/yyyy". We don't suggest setting DisplayFormat for dates explicitly, use UI culture setting in Web.config unless a column has to display date/time in a different order than the default. You may also use following standard format strings: - "d": "dd/MM/yyyy" where DMY order changes based on current UI culture. - "g": "dd/MM/yyyy HH:mm" where DMY order changes based on current UI culture. - "G": "dd/MM/yyyy HH:mm:ss" where DMY order changes based on current UI culture. - "s": "yyyy-MM-ddTHH:mm:ss" ISO sortable date time format. - "u": "yyyy-MM-ddTHH:mm:ss.fffZ" ISO 8601 UTC.
+If column is a Date or DateTime column, its default formatter accepts custom DateTime format strings like "dd/MM/yyyy". We don't suggest setting DisplayFormat for dates explicitly, use UI culture setting in Web.config unless a column has to display date/time in a different order than the default. You may also use following standard format strings: - "d": "dd/MM/yyyy" where DMY order changes based on current UI culture. - "g": "dd/MM/yyyy HH:mm" where DMY order changes based on current UI culture. - "G": "dd/MM/yyyy HH:mm:ss" where DMY order changes based on current UI culture. - "D": the long date pattern of the current culture, e.g. "dddd, MMMM d, yyyy". - "M": the month and day pattern of the current culture, e.g. "MMMM d". - "Y": the year and month pattern of the current culture, e.g. "MMMM yyyy". - "s": "yyyy-MM-ddTHH:mm:ss" ISO sortable date time format. - "u": "yyyy-MM-ddTHH:mm:ss.fffZ" ISO 8601 UTC.
 
 If column is an integer, double or decimal it accepts .NET custom numeric format strings like "#,##0.00", "0.#"
 
@@ -33,4 +33,4 @@ Initializes a new instance of the [`DisplayFormatAttribute`](./DisplayFormatAttr
 
 ## See Also
 
-* **Source:** *[DisplayFormatAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Columns/Formatting/DisplayFormatAttribute.cs)*
+* **Source:** *[DisplayFormatAttribute.cs](https://github.com/serenity-is/Serenity/blob/57fcdff93bb631e41a5563937cceee16300565d9/src/core/ComponentModel/Columns/Formatting/DisplayFormatAttribute.cs)*

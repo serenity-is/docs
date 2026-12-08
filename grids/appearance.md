@@ -94,11 +94,19 @@ These tokens set the colors of grids. Themes set most of them, and you can overr
 | `--s-column-header` | header text |
 | `--s-column-header-bg` | header background |
 | `--s-column-header-border` | header lines |
+| `--s-column-header-shadow-color` | the shadow below the header row, while the header chrome is on (transparent in Carbon and the themes based on it, which keep only the line) |
 | `--s-column-header-hover-bg` | the header column under the mouse |
 | `--s-group-row-bg` | group header rows, when grouping |
 | `--s-group-totals-bg`, `--s-group-totals-border`, `--s-group-totals-text` | group totals rows |
 
 Some of them are optional and have no value by default. The comments in `tokens.css` of `Serenity.Extensions` list every token with its default.
+
+## Cell Padding
+
+The start padding of the cells and the column headers is `--sg-padding-h` of SleekGrid, `6px` by default. The Carbon theme
+and its variants set it to `12px`, like the NextSharp design; in the Pro themes the end padding is at most `6px`, so the
+width a column keeps loses less of its room and the menu button at the end of a header stays close to its edge. The indent
+of the grouped rows adds to the start padding.
 
 ## Grouped Rows
 

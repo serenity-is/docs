@@ -8,6 +8,32 @@ Options for configuring a [Toolbar](../classes/Toolbar.md).
 
 ## Properties
 
+### buttonElement()?
+
+> `optional` **buttonElement**: (`button`, `tb`) => `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L104)
+
+Called with each button the toolbar creates, before it is added to the toolbar, so it can be placed somewhere
+else, e.g. the add button of a grid in the header of its page. A button the callback appends to another element
+stays there and the toolbar still finds, updates and destroys it; one it leaves detached goes into the toolbar.
+
+#### Parameters
+
+##### button
+
+`HTMLElement`
+
+##### tb
+
+[`ToolButton`](ToolButton.md)
+
+#### Returns
+
+`void`
+
+***
+
 ### buttons?
 
 > `optional` **buttons**: [`ToolButton`](ToolButton.md)[]

@@ -4,7 +4,7 @@
 
 > **splitDateString**(`s`): `string`[]
 
-Defined in: [src/base/formatting.ts:994](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L994)
+Defined in: [src/base/formatting.ts:1015](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L1015)
 
 Splits a date string into its numeric parts using the first detected separator.
 

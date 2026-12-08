@@ -49,6 +49,12 @@ filter, or beside the toggle button while collapsed, instead of at the end of th
 public string? ShipCity { get; set; }
 ```
 
+A bar in a toolbar collapses by the room it has in a row of its own there, so it collapses the same way when it is
+beside something else. `QuickFiltersBesideSearch.enable()` of Pro.Extensions uses that to put the quick filters of a grid
+beside its quick search, in the first row of the toolbar, when they fit there, and in a row of their own below otherwise
+(the toolbar has the `s-quick-filters-beside` class meanwhile). The StartSharp template enables it in
+`script-init/quickfilters-init.ts`, along with `QuickFilterInlineLabels`.
+
 The combobox editors that the bar creates turn on `dropdownAutoWidth`, so a long result is not clipped to the narrow width of
 the filter widget. Pass `dropdownAutoWidth: false` in the filter options to opt out.
 

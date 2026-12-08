@@ -118,12 +118,18 @@ interface GridPersistenceFlags {
     quickFilterText?: boolean;
     quickSearch?: boolean;
     includeDeleted?: boolean;
+    fitColumns?: boolean;
     restoreOptions?: {
         newVisibleColumns?: boolean | null;
         onRevisionMismatch?: "reset" | "merge" | null;
     } | null;
 }
 ```
+
+`fitColumns` saves whether the columns are fit to the width of the grid, the *Fit Columns to View* toggle of the header
+menu, only for a grid with `forceFitLimits` (see [Creating and Configuring Grids](creating-grids.md)). For such a grid,
+the saved width of a column is also its base width, the width it had before fitting, rather than the width it was
+fitted to, so a width fitted on a wide screen does not become the width of the column on a narrow one.
 
 `restoreOptions` is restore-only (it is not stored in the snapshot) and contains:
 
@@ -164,6 +170,7 @@ Settings are automatically saved when you change something with a grid like:
 
 - Choosing visible columns with Column Picker dialog
 - Resizing a column manually
+- Toggling *Fit Columns to View* in the header menu of a grid with `forceFitLimits`
 - Editing advanced filter
 - Dragging a column, changing position
 - Changing sorted columns

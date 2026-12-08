@@ -13,6 +13,7 @@ public class EnumSelectFormatterAttribute : CustomFormatterAttribute
 | name | description |
 | --- | --- |
 | [EnumSelectFormatterAttribute](EnumSelectFormatterAttribute/EnumSelectFormatterAttribute.md)() | Creates a new instance of the `EnumSelectFormatterAttribute` class. |
+| [EnumSelectFormatterAttribute](EnumSelectFormatterAttribute/EnumSelectFormatterAttribute.md)(…) | Creates a new instance of the `EnumSelectFormatterAttribute` class for an enum or a StringEnum type, setting [`EnumKey`](./EnumSelectFormatterAttribute/EnumKey.md) to its key, so it does not have to be written by hand, e.g. when the key is inferred from a module attribute. |
 | [AllowClear](EnumSelectFormatterAttribute/AllowClear.md) { get; set; } | Gets or sets the `allowClear` option. |
 | [EmptyItemText](EnumSelectFormatterAttribute/EmptyItemText.md) { get; set; } | Gets or sets the `emptyItemText` option. |
 | [EnumKey](EnumSelectFormatterAttribute/EnumKey.md) { get; set; } | Gets or sets the `enumKey` option. |

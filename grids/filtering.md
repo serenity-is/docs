@@ -55,6 +55,14 @@ beside its quick search, in the first row of the toolbar, when they fit there, a
 (the toolbar has the `s-quick-filters-beside` class meanwhile). The StartSharp template enables it in
 `script-init/quickfilters-init.ts`, along with `QuickFilterInlineLabels`.
 
+`QuickFilterInlineLabels.enable()` of Pro.Extensions puts the label of each quick filter inside its control instead of
+above it, which saves the row of the labels: a select shows its label as its placeholder while nothing is selected, and
+before its selection as a semibold prefix otherwise, and a date range of a single input, e.g. the `DateRangeEditor`, shows
+it inside the input, as its placeholder with an arrow while the range is empty and before the range otherwise, wide enough
+for a range of two dates; a filter of another kind, e.g. a range with two editors, shows it as a prefix joined to them.
+The control is named by the label for a screen reader (`aria-labelledby`), and the styles widen a select by its label, so
+its selection is not clipped.
+
 The combobox editors that the bar creates turn on `dropdownAutoWidth`, so a long result is not clipped to the narrow width of
 the filter widget. Pass `dropdownAutoWidth: false` in the filter options to opt out.
 

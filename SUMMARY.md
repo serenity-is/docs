@@ -196,6 +196,7 @@
     * [Email Client (React Based)](startsharp/features/email-client.md)
     * [Data Explorer](startsharp/features/data-explorer.md)
     * [Audit Log](startsharp/features/data-audit-log.md)
+    * [Notes on Records](startsharp/features/entity-notes.md)
     * [Product Picker Dialog](startsharp/features/product-picker-dialog.md)
     * [Split Master Detail](startsharp/features/split-master-detail.md)
     * [Background Jobs](startsharp/features/background-task-system.md)

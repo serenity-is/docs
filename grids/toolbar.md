@@ -120,9 +120,10 @@ A moved button still works with `findButton`, `updateInterface`, the hotkeys and
 title and the buttons it placed outside when it is destroyed. Code that looks for a button with a query inside the
 toolbar element won't find a moved one, so it should use `findButton` instead.
 
-`pageHeaderPlacement({ header, actions })` returns both options for the header of a page: the title goes first in it as
-the heading of the page, and the buttons with the given `actions` (by default `["add"]`) into a `div.s-page-actions` after
-it. With `pageInitDefaults.pageHeader`, `gridPageInit` and `panelPageInit` do this for the grid they create, using the
+`pageHeaderPlacement({ header, actions })` returns both options for the header of a page: the title goes first in it, with
+the text of the title (`div.title-text`) as the heading of the page, and the buttons with the given `actions` (by default
+`["add"]`) into a `div.s-page-actions` after it, and the header gets the `s-page-header` class. With
+`pageInitDefaults.pageHeader`, `gridPageInit` and `panelPageInit` do this for the grid they create, using the
 `section.content-header` of the page, unless it already has an `h1` or the props set `titleElement` or `buttonElement`.
 It is off by default; the StartSharp template turns it on in a script init file:
 
@@ -135,6 +136,25 @@ pageInitDefaults.pageHeader = true;
 
 The Playwright page objects of `Serenity.Testing.Playwright` (`DataGrid.GetToolButtonByAction`, `ClickAddButtonAsync`)
 look for a button in the header of the page too, when it is not in the toolbar.
+
+## Subtitle
+
+`setSubtitle(value)` shows a short line under the title of a grid, e.g. the counts of its records:
+
+```ts
+protected override onViewProcessData(response: ListResponse<OrderRow>) {
+    response = super.onViewProcessData(response);
+    this.setSubtitle(stringFormat("{0} orders.", response.TotalCount));
+    return response;
+}
+```
+
+The subtitle is a `div.subtitle-text` inside the title element (`div.grid-title`), after the text of the title, so it goes
+where the title goes, e.g. into the header of the page with `pageHeaderPlacement` above. The heading role stays on the title
+text, so a screen reader does not read the subtitle as a part of the heading. It takes text or an element, and `null` or an
+empty string removes it. It is kept when the title changes, and a grid that has no title shows it once it gets one. The
+themes put it on a line of its own under the title, in the secondary color and the font of the body, e.g. the order grid of
+Northwind Pro shows how many orders the filters match and how many of them are not shipped.
 
 ## See Also
 

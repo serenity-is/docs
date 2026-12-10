@@ -108,6 +108,14 @@ and its variants set it to `12px`, like the NextSharp design; in the Pro themes 
 width a column keeps loses less of its room and the menu button at the end of a header stays close to its edge. The indent
 of the grouped rows adds to the start padding.
 
+## Grid Card
+
+In the Pro themes the grid of a page is a card under the header of the page, with its toolbar and pager as sections of it,
+separated by `--s-card-section-border` (`--bs-border-color-translucent` by default), and its rows go from one side of the
+card to the other. The toolbar has `--s-row-gap` (`12px` in the Pro themes) as its top and start padding. A grid whose
+page header holds its title and some of its buttons keeps those outside the card, see
+[Toolbar](toolbar.md#placing-buttons-outside-the-toolbar).
+
 ## Grouped Rows
 
 When a grid is grouped, group header rows have their own background (`--s-group-row-bg`) and no stripe. The rows of each group are striped from the group header, so the first row of every group has the same style as the first row of the grid, through the optional `getRowStripe(row)` method of SleekGrid's `IDataView`, which `RemoteView` and StartSharp's `VirtualScrollView` implement. Group totals rows take their colors from `--s-group-totals-bg`, `--s-group-totals-border` and `--s-group-totals-text`, so they are readable in dark themes.

@@ -157,9 +157,9 @@ These are checked with `isEditMode()`, `isViewMode()`, `isDeleted()`, etc.
 
 The `DialogOptions` of a Bootstrap modal decide its size and how it scrolls ([DialogOptions](../api/js/corelib/interfaces/DialogOptions.md)):
 
-- `height` — `"auto"` (the default, sizes the modal to its content), `"md"`, `"lg"` or `"full"`. A modal with a fixed
-  height keeps its size and position while its content changes, and its body scrolls. `"md"` and `"lg"` take the new
-  `--s-modal-height-md` (40rem) and `--s-modal-height-lg` (48rem) tokens, `"full"` the height of the viewport, and all of them
+- `height` — `"auto"` (the default, sizes the modal to its content), `"md"`, `"lg"`, `"xl"` or `"full"`. A modal with a fixed
+  height keeps its size and position while its content changes, and its body scrolls. `"md"`, `"lg"` and `"xl"` take the
+  `--s-modal-height-md` (40rem), `--s-modal-height-lg` (48rem) and `--s-modal-height-xl` (66rem) tokens, `"full"` the height of the viewport, and all of them
   are capped to it.
 - `centered` — `true` (the default) centers the modal. When `false`, it is placed at the `--s-modal-top` token
   (`max(1.75rem, 8dvh)`) instead of the top of the viewport, so it grows downwards instead of moving as its content grows,

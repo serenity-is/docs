@@ -73,8 +73,10 @@ A `DialogAddon` has:
 | `ShowForNew` | Whether it is shown for a new record too; false by default. |
 | `Options` | The options of the component. |
 
-A tab is added after the tabs of the form; in a dialog without tabs, it is a button that opens it in a dialog. The menu
-items of a dialog share a menu button (⋮) in its toolbar.
+A tab is added after the tabs of the form; in a dialog without tabs, it is a button that opens it in a dialog. Menu
+addons are items of the toolbar's actions menu, not a separate `.s-dialog-addon-menu`. The toolbar creates addon
+buttons and items, which can be hidden by their action, e.g. `toolbar.setActionHidden("addon:SalesDashboard", true)`.
+With a header toolbar, a tab addon in a dialog without tabs is also an actions-menu item.
 
 ### Placeholders
 
@@ -98,6 +100,20 @@ DialogAddons.registerComponent("MyApp.CustomerNotes", (host, context) => {
 
 The context has the dialog, the addon, the entity type, the ID and the record of the dialog, and the options of the addon
 with their placeholders filled. A tab creates its component when it is shown first.
+
+A tab component can call `context.setCount(count)` to show a count by its title; null or zero removes it. To show a
+count before the tab is opened, pass a third argument to `registerComponent`:
+
+```ts
+DialogAddons.registerComponent("MyApp.Attachments", (host, context) => new AttachmentsView(host, context), {
+    count: async context => (await AttachmentService.Count({ EntityId: context.entityId })).Count
+});
+```
+
+The `count` callback runs for each record until the component is created; the component then sets its own count.
+Counts are cleared on record changes or failure, and new records have none. A component can also implement
+`hasUnsavedChanges(): boolean` to tell the dialog's [unsaved changes guard](entitydialog.md#unsaved-changes-guard)
+about independently saved work such as a draft. It is checked even in view mode and on save-close.
 
 `DialogAddons.addSource` also takes a function of your own, e.g. for addons that don't need the server:
 

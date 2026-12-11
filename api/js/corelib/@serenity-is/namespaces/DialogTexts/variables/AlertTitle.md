@@ -4,6 +4,6 @@
 
 > `const` **AlertTitle**: `string`
 
-Defined in: [src/base/dialogs.tsx:809](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L809)
+Defined in: [src/base/dialogs.tsx:863](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L863)
 
 Title for alert dialogs.

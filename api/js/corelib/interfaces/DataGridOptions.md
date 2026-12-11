@@ -35,6 +35,17 @@ toolbar. See ToolbarOptions.buttonElement.
 
 ***
 
+### hideRefreshWithPager?
+
+> `optional` **hideRefreshWithPager**: `boolean`
+
+Defined in: [src/ui/datagrid/datagridoptions.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagridoptions.ts#L24)
+
+Whether the grid hides the refresh button of its toolbar when it has a pager, as the pager has a reload button
+that does the same. The default is `DataGrid.defaultOptions.hideRefreshWithPager`.
+
+***
+
 ### titleElement?
 
 > `optional` **titleElement**: `string` \| `HTMLElement` \| (`title`) => `void`

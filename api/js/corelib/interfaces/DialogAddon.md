@@ -2,7 +2,7 @@
 
 # Interface: DialogAddon
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L27)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L26)
 
 Something that a feature adds to the dialogs of an entity type: a tab, e.g. the history of the record or a dashboard,
 or a toolbar button or menu item, e.g. a link to a page with the record in its address. The addons of an entity type
@@ -19,7 +19,7 @@ address. An addon whose placeholder has no value, e.g. as no customer is chosen 
 
 > `optional` **Component**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L41)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L40)
 
 The key of the component that a tab shows, or that a button or a menu item opens in a dialog.
 
@@ -29,7 +29,7 @@ The key of the component that a tab shows, or that a button or a menu item opens
 
 > `optional` **Hint**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L37)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L36)
 
 The hint of a button or a menu item.
 
@@ -39,7 +39,7 @@ The hint of a button or a menu item.
 
 > `optional` **Icon**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L35)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L34)
 
 The icon, e.g. "fa fa-history".
 
@@ -49,7 +49,7 @@ The icon, e.g. "fa fa-history".
 
 > **Key**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L29)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L28)
 
 The key of the addon, unique in a dialog, e.g. "History", which is the key of its tab.
 
@@ -59,7 +59,7 @@ The key of the addon, unique in a dialog, e.g. "History", which is the key of it
 
 > `optional` **Options**: `Record`\<`string`, `any`\>
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L51)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L50)
 
 The options of the component.
 
@@ -69,7 +69,7 @@ The options of the component.
 
 > `optional` **Order**: `number`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L39)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L38)
 
 The order of the addon among the others, lower first.
 
@@ -79,7 +79,7 @@ The order of the addon among the others, lower first.
 
 > `optional` **Placement**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L31)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L30)
 
 Where it is placed, a tab by default.
 
@@ -89,7 +89,7 @@ Where it is placed, a tab by default.
 
 > `optional` **ShowForNew**: `boolean`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L49)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L48)
 
 Whether it is shown for a new record too, false by default.
 
@@ -99,7 +99,7 @@ Whether it is shown for a new record too, false by default.
 
 > `optional` **Target**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L45)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L44)
 
 The target of the address, e.g. "_blank".
 
@@ -109,7 +109,7 @@ The target of the address, e.g. "_blank".
 
 > `optional` **Title**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L33)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L32)
 
 The title of the tab, the button or the menu item, which may be a local text key.
 
@@ -119,7 +119,7 @@ The title of the tab, the button or the menu item, which may be a local text key
 
 > `optional` **Url**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L43)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L42)
 
 The address that a button or a menu item opens, instead of a component.
 
@@ -129,6 +129,6 @@ The address that a button or a menu item opens, instead of a component.
 
 > `optional` **VisibleOnTab**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L47)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L46)
 
 The key of the tab of the form that a button or a menu item is shown on only.

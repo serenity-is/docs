@@ -4,7 +4,7 @@
 
 > **addQuickSearch**(`options`): [`QuickSearchInput`](../../../../classes/QuickSearchInput.md)
 
-Defined in: [src/ui/helpers/gridutils.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L77)
+Defined in: [src/ui/helpers/gridutils.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L115)
 
 Adds a quick search input to a container and wires it to the given view.
 

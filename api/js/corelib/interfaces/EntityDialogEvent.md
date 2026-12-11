@@ -2,7 +2,7 @@
 
 # Interface: EntityDialogEvent
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1327](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1327)
+Defined in: [src/ui/dialogs/entitydialog.tsx:1944](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1944)
 
 The event args of the events of an entity dialog, e.g. `EntityDialog.onAfterInit`.
 
@@ -12,6 +12,6 @@ The event args of the events of an entity dialog, e.g. `EntityDialog.onAfterInit
 
 > **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1329](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1329)
+Defined in: [src/ui/dialogs/entitydialog.tsx:1946](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1946)
 
 The dialog that raised the event.

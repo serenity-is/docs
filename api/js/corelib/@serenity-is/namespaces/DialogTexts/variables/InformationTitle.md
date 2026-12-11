@@ -4,6 +4,6 @@
 
 > `const` **InformationTitle**: `string`
 
-Defined in: [src/base/dialogs.tsx:829](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L829)
+Defined in: [src/base/dialogs.tsx:883](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L883)
 
 Title for information dialogs.

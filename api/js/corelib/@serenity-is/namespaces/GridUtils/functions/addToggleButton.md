@@ -4,7 +4,7 @@
 
 > **addToggleButton**(`toolDiv`, `cssClass`, `callback`, `hint`, `initial?`): `void`
 
-Defined in: [src/ui/helpers/gridutils.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L20)
+Defined in: [src/ui/helpers/gridutils.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L21)
 
 Adds a toggle button to a toolbar.
 

@@ -148,6 +148,22 @@ an edit link, unless the attribute gives it. The views travel with the property 
 the columns scripts (`PropertyItemsData.RecordViews`, also in the compact scripts), and a grid shows the switches that choose
 between them unless `HideSwitch` is set.
 
+### Card View Controls (StartSharp)
+
+`CardViewMixin` shows a **Table / Cards** switch instead of the former Automatic / Card / List menu. With a `below`
+breakpoint, the chosen narrow and wide views are saved separately as `viewNarrow` and `viewWide`; a view pinned by an
+older version applies to both. `switchView(view, true)` persists a programmatic choice for the current breakpoint;
+pass `false` for a temporary switch. Update custom selectors or translations for the removed Automatic menu.
+
+Cards automatically show row checkboxes and Select All when the grid has `GridRowSelectionMixin`, and row action
+buttons when it has `RowActionsMixin`. The mixin's `checkboxes: false` and `rowActions: false` options omit them.
+They stay in sync with the table; on touch devices the controls are always visible.
+
+The `GridSortMenu` shows sortable columns, including hidden ones, while cards are displayed. Its items follow header
+click sorting semantics, including modifier keys and multi-column sorting; it commits a cell edit before sorting and
+uses the grid's `onSort` event. `sortMenu` is `"cards"` by default, `"always"` to show it with the table too, or
+`false` to omit it. `sortColumns` selects column IDs. The menu can also be used independently.
+
 > The `PropertyItem` type is shared between columns and forms — see the [PropertyItem API reference](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/PropertyItem.md) for the full list of properties.
 
 ## See Also

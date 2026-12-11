@@ -4,7 +4,7 @@
 
 > **addIncludeDeletedToggle**(`toolDiv`, `view`, `hint?`, `initial?`): `void`
 
-Defined in: [src/ui/helpers/gridutils.tsx:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L43)
+Defined in: [src/ui/helpers/gridutils.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L44)
 
 Adds an "include deleted" toggle button that sets the IncludeDeleted
 parameter on the view's submit requests.

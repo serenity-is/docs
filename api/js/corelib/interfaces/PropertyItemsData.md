@@ -28,6 +28,17 @@ Primary fields / columns in display order.
 
 ***
 
+### labelPlacement?
+
+> `optional` **labelPlacement**: `"top"` \| `"side"`
+
+Defined in: [src/base/propertyitem.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L267)
+
+Where the labels of the fields of the form are, from the `LabelPlacementAttribute` on the form class: "side",
+beside the editors, or "top", over them. Without it, `PropertyGrid.defaultOptions.labelPlacement` applies.
+
+***
+
 ### recordViews?
 
 > `optional` **recordViews**: [`RecordViewInfo`](RecordViewInfo.md)[]

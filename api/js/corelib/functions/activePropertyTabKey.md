@@ -4,7 +4,7 @@
 
 > **activePropertyTabKey**(`container`): `string`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:342](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L342)
+Defined in: [src/ui/widgets/propertygrid.tsx:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L340)
 
 Gets the key of the active tab of a property grid, which is the key of a tab of its form, e.g. "General", or the key
 of a tab added with [addPropertyTab](addPropertyTab.md).

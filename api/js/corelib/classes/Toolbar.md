@@ -2,7 +2,7 @@
 
 # Class: Toolbar\<P\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L112)
+Defined in: [src/ui/widgets/toolbar.tsx:765](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L765)
 
 A widget that renders a horizontal toolbar of buttons, supporting separators,
 hotkeys and dynamic visibility/disabled state.
@@ -80,7 +80,7 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **mouseTrap**: `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L191)
+Defined in: [src/ui/widgets/toolbar.tsx:882](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L882)
 
 The Mousetrap instance used for hotkey bindings, if any.
 
@@ -90,7 +90,7 @@ The Mousetrap instance used for hotkey bindings, if any.
 
 > `protected` **movedButtons**: `HTMLElement`[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L153)
+Defined in: [src/ui/widgets/toolbar.tsx:810](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L810)
 
 The buttons the buttonElement callback placed outside the toolbar.
 
@@ -128,7 +128,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L115)
+Defined in: [src/ui/widgets/toolbar.tsx:768](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L768)
 
 #### Overrides
 
@@ -449,7 +449,7 @@ The change event handler.
 
 > **createButton**(`container`, `tb`): `HTMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L200)
+Defined in: [src/ui/widgets/toolbar.tsx:891](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L891)
 
 Creates a button in the given container, handling separators and hotkeys. The buttonElement callback of the
 options may place the button somewhere else.
@@ -502,7 +502,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L167)
+Defined in: [src/ui/widgets/toolbar.tsx:850](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L850)
 
 Destroys the toolbar, removing click handlers and hotkey bindings, and the buttons placed outside it.
 
@@ -520,7 +520,7 @@ Destroys the toolbar, removing click handlers and hotkey bindings, and the butto
 
 > **findButton**(`className`): [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L252)
+Defined in: [src/ui/widgets/toolbar.tsx:1198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1198)
 
 Finds a button by its CSS class name.
 
@@ -574,11 +574,62 @@ The matching element, or null if not found.
 
 ***
 
+### getActionElements()
+
+> `protected` **getActionElements**(): `HTMLElement`[]
+
+Defined in: [src/ui/widgets/toolbar.tsx:832](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L832)
+
+Returns the buttons of the toolbar and the items of their menus, which are the elements that are hidden,
+disabled and updated by their actions.
+
+#### Returns
+
+`HTMLElement`[]
+
+***
+
+### getActionValue()
+
+> **getActionValue**(`action`): `string`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1300)
+
+Returns the value of the segment that is on in the `segmented` control with the given action.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the control.
+
+#### Returns
+
+`string`
+
+***
+
+### getAvailableWidth()
+
+> `protected` **getAvailableWidth**(): `number`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1079](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1079)
+
+The width the buttons that are `inActionsMenu` below a width are compared with, which is the one of the toolbar.
+
+#### Returns
+
+`number`
+
+***
+
 ### getButtonElements()
 
 > `protected` **getButtonElements**(`selector`): `HTMLElement`[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L158)
+Defined in: [src/ui/widgets/toolbar.tsx:841](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L841)
 
 Returns the buttons of the toolbar, including the ones placed outside it by the buttonElement callback.
 
@@ -755,6 +806,86 @@ Renders the widget's contents and runs any queued after-render callbacks.
 
 ***
 
+### isActionDisabled()
+
+> **isActionDisabled**(`action`, `reason?`): `boolean`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1271)
+
+Whether the action is disabled by [setActionDisabled](#setactiondisabled), for any reason or without one. It does not
+tell whether a button with the action is enabled, as its own `disabled` may disable it too.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the buttons.
+
+##### reason?
+
+`string`
+
+If passed, whether it is disabled for this reason.
+
+#### Returns
+
+`boolean`
+
+***
+
+### isActionHidden()
+
+> **isActionHidden**(`action`, `reason?`): `boolean`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1261)
+
+Whether the action is hidden by [setActionHidden](#setactionhidden), for any reason or without one. It does not tell
+whether a button with the action is shown, as its own `visible` may hide it too.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the buttons.
+
+##### reason?
+
+`string`
+
+If passed, whether it is hidden for this reason.
+
+#### Returns
+
+`boolean`
+
+***
+
+### isActionPressed()
+
+> **isActionPressed**(`action`): `boolean`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1279)
+
+Whether the toggle button with the given action is pressed, or the switch with it is on.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the button.
+
+#### Returns
+
+`boolean`
+
+***
+
 ### legacyTemplateRender()
 
 > `protected` **legacyTemplateRender**(): `boolean`
@@ -799,7 +930,7 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L121)
+Defined in: [src/ui/widgets/toolbar.tsx:774](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L774)
 
 Renders the toolbar contents, creating button groups and buttons.
 
@@ -812,6 +943,147 @@ The rendered tool group element.
 #### Overrides
 
 [`Widget`](Widget.md).[`renderContents`](Widget.md#rendercontents)
+
+***
+
+### setActionDisabled()
+
+> **setActionDisabled**(`action`, `disabled`, `reason?`): `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1251)
+
+Disables or enables the buttons with the given action, see `ToolButton.action`, instead of toggling their
+`disabled` class. Without a reason, it replaces the `disabled` of the buttons: true disables them, false
+enables them even if their `disabled` is true, and null leaves it to their `disabled` again. With a reason,
+true disables them for that reason, and false or null stops disabling them for it. See [setActionHidden](#setactionhidden).
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the buttons.
+
+##### disabled
+
+`boolean`
+
+Whether to disable them.
+
+##### reason?
+
+`string`
+
+What disables them, so that it can be undone on its own while the others still apply.
+
+#### Returns
+
+`void`
+
+***
+
+### setActionHidden()
+
+> **setActionHidden**(`action`, `hidden`, `reason?`): `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1238](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1238)
+
+Hides or shows the buttons with the given action, see `ToolButton.action`, instead of toggling the buttons
+themselves, so that the ones that do it don't undo each other: the `updateInterface` of a grid or dialog, the
+`visible` of the button, and the features that hide a button, e.g. the column picker button while it can't
+be used.
+
+Without a reason, it replaces the `visible` of the buttons: true hides them, false shows them even if their
+`visible` is false, e.g. the clone button of a dialog, and null leaves it to their `visible` again. With a
+reason, e.g. the name of a feature, true hides them for that reason, whatever the above tells, and false or
+null stops hiding them for it. A button is shown while its `visible`, or what replaces it, allows it, and its
+action is not hidden for any reason.
+
+It applies at once, to the buttons created later and to the ones placed outside the toolbar as well.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the buttons.
+
+##### hidden
+
+`boolean`
+
+Whether to hide them.
+
+##### reason?
+
+`string`
+
+What hides them, so that it can be undone on its own while the others still apply.
+
+#### Returns
+
+`void`
+
+***
+
+### setActionPressed()
+
+> **setActionPressed**(`action`, `pressed`): `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1291)
+
+Presses or releases the toggle button with the given action, or turns the switch with it on or off, without
+calling its `onToggle`. It is for a button that keeps its state itself; one whose `pressed` or `checked` is a
+function shows what the function returns again.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the button.
+
+##### pressed
+
+`boolean`
+
+Whether it is pressed, or on.
+
+#### Returns
+
+`void`
+
+***
+
+### setActionValue()
+
+> **setActionValue**(`action`, `value`): `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1311](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1311)
+
+Chooses a segment of the `segmented` control with the given action, without calling its `onChange`. It is for a
+control that keeps what is chosen itself; one whose `value` is a function shows what the function returns again.
+
+#### Parameters
+
+##### action
+
+[`ActionKey`](../type-aliases/ActionKey.md)
+
+The action of the control.
+
+##### value
+
+`string`
+
+The value of the segment.
+
+#### Returns
+
+`void`
 
 ***
 
@@ -860,14 +1132,30 @@ The continuation invoked with the result.
 
 ***
 
+### updateActionsMenu()
+
+> **updateActionsMenu**(): `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:1087](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1087)
+
+Moves the buttons that are `inActionsMenu` below a width into the actions menu, or out of it, by the width of
+the toolbar now. The toolbar calls it when its size changes.
+
+#### Returns
+
+`void`
+
+***
+
 ### updateInterface()
 
 > **updateInterface**(): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L264)
+Defined in: [src/ui/widgets/toolbar.tsx:1213](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1213)
 
 Triggers an `updateInterface` event on all buttons so dynamic
-visibility/disabled functions are re-evaluated.
+visibility/disabled functions are re-evaluated, and then hides and disables the ones whose action is hidden or
+disabled, see [setActionHidden](#setactionhidden) and [setActionDisabled](#setactiondisabled).
 
 #### Returns
 

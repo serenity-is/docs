@@ -232,6 +232,7 @@
   * [Serene to StartSharp (Inplace)](startsharp/serene-upgrade-inplace.md)
 
 * Release Notes
+  * [10.14.0 - 2026/12/11](release-notes/10.14.0.md)
   * [10.13.0 - 2026/12/08](release-notes/10.13.0.md)
   * [10.12.1 - 2026/12/05](release-notes/10.12.1.md)
   * [10.12.0 - 2026/12/02](release-notes/10.12.0.md)

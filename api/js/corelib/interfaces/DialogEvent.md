@@ -2,7 +2,7 @@
 
 # Interface: DialogEvent
 
-Defined in: [src/ui/dialogs/basedialog.tsx:396](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L396)
+Defined in: [src/ui/dialogs/basedialog.tsx:505](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L505)
 
 The arguments of the events of a dialog, e.g. [BaseDialog.onAfterInit](../classes/BaseDialog.md#onafterinit-1).
 
@@ -12,4 +12,4 @@ The arguments of the events of a dialog, e.g. [BaseDialog.onAfterInit](../classe
 
 > **dialog**: [`BaseDialog`](../classes/BaseDialog.md)\<`any`\>
 
-Defined in: [src/ui/dialogs/basedialog.tsx:397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L397)
+Defined in: [src/ui/dialogs/basedialog.tsx:506](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L506)

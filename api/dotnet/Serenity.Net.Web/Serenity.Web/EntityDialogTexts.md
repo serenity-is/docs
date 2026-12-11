@@ -13,19 +13,28 @@ public static class EntityDialogTexts
 | static readonly [CloneButton](EntityDialogTexts/CloneButton.md) |  |
 | static readonly [DeleteButton](EntityDialogTexts/DeleteButton.md) |  |
 | static readonly [DeleteConfirmation](EntityDialogTexts/DeleteConfirmation.md) |  |
+| static readonly [DiscardConfirmation](EntityDialogTexts/DiscardConfirmation.md) |  |
 | static readonly [EditButton](EntityDialogTexts/EditButton.md) |  |
 | static readonly [EditRecordTitle](EntityDialogTexts/EditRecordTitle.md) |  |
+| static readonly [KeepEditingButton](EntityDialogTexts/KeepEditingButton.md) |  |
 | static readonly [LocalizationBack](EntityDialogTexts/LocalizationBack.md) |  |
 | static readonly [LocalizationButton](EntityDialogTexts/LocalizationButton.md) |  |
 | static readonly [LocalizationConfirmation](EntityDialogTexts/LocalizationConfirmation.md) |  |
 | static readonly [NewRecordTitle](EntityDialogTexts/NewRecordTitle.md) |  |
+| static readonly [NextRecordButton](EntityDialogTexts/NextRecordButton.md) |  |
+| static readonly [PreviousRecordButton](EntityDialogTexts/PreviousRecordButton.md) |  |
+| static readonly [RecordPosition](EntityDialogTexts/RecordPosition.md) |  |
+| static readonly [SaveAndNewButton](EntityDialogTexts/SaveAndNewButton.md) |  |
+| static readonly [SaveAndNextButton](EntityDialogTexts/SaveAndNextButton.md) |  |
 | static readonly [SaveButton](EntityDialogTexts/SaveButton.md) |  |
+| static readonly [SaveHotkeyHint](EntityDialogTexts/SaveHotkeyHint.md) |  |
 | static readonly [SaveSuccessMessage](EntityDialogTexts/SaveSuccessMessage.md) |  |
 | static readonly [UndeleteButton](EntityDialogTexts/UndeleteButton.md) |  |
 | static readonly [UndeleteConfirmation](EntityDialogTexts/UndeleteConfirmation.md) |  |
+| static readonly [UnsavedChangesMessage](EntityDialogTexts/UnsavedChangesMessage.md) |  |
 | static readonly [UpdateButton](EntityDialogTexts/UpdateButton.md) |  |
 | static readonly [ViewRecordTitle](EntityDialogTexts/ViewRecordTitle.md) |  |
 
 ## See Also
 
-* **Source:** *[EntityDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/4e69594410bda5abf3f500766d995a0d7373e6ce/src/web/texts/EntityDialogTexts.cs)*
+* **Source:** *[EntityDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/fef9f29d2b3f31120660d32672b09fc1e4c81f9e/src/web/texts/EntityDialogTexts.cs)*

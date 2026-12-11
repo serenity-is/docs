@@ -16,6 +16,7 @@ public class HtmlToPdfOptions : IHtmlToPdfOptions
 | [AllowedLocalPaths](HtmlToPdfOptions/AllowedLocalPaths.md) { get; } |  |
 | [Cookies](HtmlToPdfOptions/Cookies.md) { get; set; } |  |
 | [CustomArgs](HtmlToPdfOptions/CustomArgs.md) { get; } |  |
+| [DefaultTitle](HtmlToPdfOptions/DefaultTitle.md) { get; set; } |  |
 | [DisableLocalFileAccess](HtmlToPdfOptions/DisableLocalFileAccess.md) { get; set; } |  |
 | [Dpi](HtmlToPdfOptions/Dpi.md) { get; set; } |  |
 | [EditLaunchOptions](HtmlToPdfOptions/EditLaunchOptions.md) { get; set; } |  |
@@ -42,4 +43,4 @@ public class HtmlToPdfOptions : IHtmlToPdfOptions
 ## See Also
 
 * interface [IHtmlToPdfOptions](./IHtmlToPdfOptions.md)
-* **Source:** *[HtmlToPdfOptions.cs](https://github.com/serenity-is/Serenity/blob/863efadd219f60621f4ec24faf3728a6a7a4290c/src/services/Reporting/HtmlToPdf/HtmlToPdfOptions.cs)*
+* **Source:** *[HtmlToPdfOptions.cs](https://github.com/serenity-is/Serenity/blob/ff4b802503cf350299f29b56a74802988460fe16/src/services/Reporting/HtmlToPdf/HtmlToPdfOptions.cs)*

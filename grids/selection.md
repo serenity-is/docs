@@ -83,6 +83,8 @@ Key methods:
 | `clear()` | Clears the selection (and repaints the rows). |
 | `resetCheckedAndRefresh()` | Clears the selection and reloads the grid. |
 | `updateSelectAll()` | Updates the state of the select-all header checkbox, and hides it when there is nothing to select all of. |
+| `isItemSelected(item)`, `canSelectItem(item)`, `setItemSelected(item, selected)` | Read or change selection of an item, respecting the selectable rule. |
+| `toggleSelectAll()` | Toggles all selectable items of the current view, as the header checkbox does. |
 | `createSelectColumn(getMixin?, columnOptions?)` | Creates the checkbox select column. When the getter is omitted, the mixin of the grid that is being rendered is found with `tryGetInstance`. |
 | `GridRowSelectionMixin.tryGetInstance(grid)` | Finds the mixin of a grid (or of its SleekGrid) through a `WeakMap`, so a widget can act on the checked rows without holding a reference to the grid. |
 | `GridRowSelectionMixin.selectColumnId` / `isSelectColumn(column)` | The id of the column and a check that tells it apart from the others (by its formatter, so a columns class can declare it), e.g. for the column picker or an export. |

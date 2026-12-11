@@ -2,7 +2,7 @@
 
 # Interface: RadioButtonEditorOptions
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L10)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L11)
 
 Options for the [RadioButtonEditor](../classes/RadioButtonEditor.md).
 
@@ -12,7 +12,7 @@ Options for the [RadioButtonEditor](../classes/RadioButtonEditor.md).
 
 > `optional` **enumKey**: `string`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L12)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L13)
 
 Key of the enum to load radio options from.
 
@@ -22,7 +22,7 @@ Key of the enum to load radio options from.
 
 > `optional` **enumType**: `any`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L14)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L15)
 
 The enum type to load radio options from.
 
@@ -32,6 +32,17 @@ The enum type to load radio options from.
 
 > `optional` **lookupKey**: `string`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L16)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L17)
 
 Key of the lookup to load radio options from.
+
+***
+
+### segmented?
+
+> `optional` **segmented**: `boolean`
+
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L22)
+
+Shows the options as a segmented control, a row of joined buttons one of which is on, instead of radio buttons
+with their texts. It is for a few options with short texts, as they are side by side. The value is the same.

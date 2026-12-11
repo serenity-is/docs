@@ -4,6 +4,6 @@
 
 > `const` **RestoreHint**: `string`
 
-Defined in: [src/base/dialogs.tsx:854](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L854)
+Defined in: [src/base/dialogs.tsx:908](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L908)
 
 Hint for restoring dialogs.

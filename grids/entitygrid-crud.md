@@ -115,7 +115,11 @@ buttons.push({
 - **Column Picker** — lets users choose visible columns.
 - **Filter** — opens the advanced filter dialog.
 
-`createToolbarExtensions()` adds the include-deleted toggle (when the row has an is-active/is-deleted property) and the quick search input. `EntityGrid` overrides `createIncludeDeletedButton()` so the toggle is only created when `hasUndeletePermission()` is `true`, and so the list request may only include deleted rows for users who may restore them.
+`createToolbarExtensions()` adds the include-deleted toggle (when the row has an is-active/is-deleted property) and the quick search input. `EntityGrid` overrides `createIncludeDeletedButton()` so the toggle is only created when `hasUndeletePermission()` is `true`, and so the list request may only include deleted rows for users who may restore them. The toggle is now a toolbar button with action `CommonActionKeys.IncludeDeleted`; it no longer has an inner link. See [Toolbar](toolbar.md#button-types-and-appearance).
+
+An entity grid also supplies itself as the navigation source for its dialogs, allowing previous/next record navigation
+across pages. Override `getRecordNavigationSource()` to return null for this grid; see
+[Record Navigation](../dialogs/entitydialog.md#record-navigation) for dialog and application options.
 
 ## Refreshing After a Dialog Saves
 

@@ -2,7 +2,7 @@
 
 # Interface: ToolButton
 
-Defined in: [src/ui/widgets/toolbar.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L33)
+Defined in: [src/ui/widgets/toolbar.tsx:199](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L199)
 
 A toolbar button definition, extending [ToolButtonProps](ToolButtonProps.md) with hotkey
 and separator support.
@@ -15,11 +15,11 @@ and separator support.
 
 ### action?
 
-> `optional` **action**: `string`
+> `optional` **action**: [`ActionKey`](../type-aliases/ActionKey.md)
 
-Defined in: [src/ui/widgets/toolbar.tsx:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L10)
+Defined in: [src/ui/widgets/toolbar.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L111)
 
-Optional action name stored on the button's `data-action` attribute.
+Optional action name stored on the button's `data-action` attribute, see [CommonActionKeys](../variables/CommonActionKeys.md).
 
 #### Inherited from
 
@@ -27,11 +27,54 @@ Optional action name stored on the button's `data-action` attribute.
 
 ***
 
+### checked?
+
+> `optional` **checked**: `boolean` \| () => `boolean`
+
+Defined in: [src/ui/widgets/toolbar.tsx:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L180)
+
+Whether a `switch` is on, which is a value or a function like [pressed](ToolButtonProps.md#pressed).
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`checked`](ToolButtonProps.md#checked)
+
+***
+
+### count?
+
+> `optional` **count**: `string` \| `number` \| () => `string` \| `number`
+
+Defined in: [src/ui/widgets/toolbar.tsx:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L167)
+
+A number, or a short text, in a badge after the title of a segment of a `segmented` control, e.g. how many
+records it filters to. A function is called for it again when the toolbar updates its interface.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`count`](ToolButtonProps.md#count)
+
+***
+
+### countColor?
+
+> `optional` **countColor**: [`UtilityColor`](../type-aliases/UtilityColor.md)
+
+Defined in: [src/ui/widgets/toolbar.tsx:169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L169)
+
+The color of the badge of the [count](ToolButtonProps.md#count), e.g. `danger` or `success`, which is a neutral one by default.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`countColor`](ToolButtonProps.md#countcolor)
+
+***
+
 ### cssClass?
 
 > `optional` **cssClass**: `string`
 
-Defined in: [src/ui/widgets/toolbar.tsx:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L16)
+Defined in: [src/ui/widgets/toolbar.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L117)
 
 Optional CSS class(es) applied to the button.
 
@@ -45,7 +88,7 @@ Optional CSS class(es) applied to the button.
 
 > `optional` **disabled**: `boolean` \| () => `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L26)
+Defined in: [src/ui/widgets/toolbar.tsx:192](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L192)
 
 Whether the button is disabled; may be a function evaluated on update.
 
@@ -59,7 +102,7 @@ Whether the button is disabled; may be a function evaluated on update.
 
 > `optional` **hint**: `string`
 
-Defined in: [src/ui/widgets/toolbar.tsx:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L14)
+Defined in: [src/ui/widgets/toolbar.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L115)
 
 Optional tooltip hint shown on hover.
 
@@ -71,11 +114,12 @@ Optional tooltip hint shown on hover.
 
 ### hotkey?
 
-> `optional` **hotkey**: `string`
+> `optional` **hotkey**: `string` \| `string`[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L35)
+Defined in: [src/ui/widgets/toolbar.tsx:204](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L204)
 
-Optional hotkey binding (e.g. "ctrl+s").
+Optional hotkey binding, e.g. "alt+n", or several for the same button, e.g. ["mod+s", "alt+a"], of which the
+first is the one to tell users. "mod" is Ctrl, or Command on a Mac.
 
 ***
 
@@ -83,9 +127,10 @@ Optional hotkey binding (e.g. "ctrl+s").
 
 > `optional` **hotkeyAllowDefault**: `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L37)
+Defined in: [src/ui/widgets/toolbar.tsx:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L209)
 
-Whether the browser's default hotkey behavior should be allowed.
+Whether what the browser does for the hotkey is allowed when the button is clicked by it, e.g. its save dialog
+for Ctrl+S, which is prevented otherwise.
 
 ***
 
@@ -93,7 +138,7 @@ Whether the browser's default hotkey behavior should be allowed.
 
 > `optional` **hotkeyContext**: `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L39)
+Defined in: [src/ui/widgets/toolbar.tsx:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L211)
 
 Optional context element to which the hotkey is bound.
 
@@ -103,7 +148,7 @@ Optional context element to which the hotkey is bound.
 
 > `optional` **icon**: [`IconClassName`](../type-aliases/IconClassName.md)
 
-Defined in: [src/ui/widgets/toolbar.tsx:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L18)
+Defined in: [src/ui/widgets/toolbar.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L119)
 
 Optional icon class name to display before the title.
 
@@ -113,11 +158,109 @@ Optional icon class name to display before the title.
 
 ***
 
+### iconColor?
+
+> `optional` **iconColor**: [`TextColor`](../type-aliases/TextColor.md)
+
+Defined in: [src/ui/widgets/toolbar.tsx:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L125)
+
+The color of the icon of a plain button, e.g. `green` for the new record button of a grid. It is not used
+when the button has a [kind](ToolButtonProps.md#kind), as its icon has the color of its text then, or when the icon has a color
+class (`text-*`) of its own.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`iconColor`](ToolButtonProps.md#iconcolor)
+
+***
+
+### inActionsMenu?
+
+> `optional` **inActionsMenu**: [`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md)
+
+Defined in: [src/ui/widgets/toolbar.tsx:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L221)
+
+Puts the button into the actions menu of its toolbar, a menu button at the end of the toolbar that is there
+while it has an item to show: always when true, or while the toolbar is narrower than a width, e.g. `md`.
+The `inActionsMenu` option of the toolbar can tell it for all its buttons instead. It has no effect on a
+`menu` or `split` button. A `toggle` button or `switch` is an item with a check mark there, and a
+`segmented` control is an item for each of its segments, the one that is on with a check mark.
+
+***
+
+### items?
+
+> `optional` **items**: `ToolButton`[]
+
+Defined in: [src/ui/widgets/toolbar.tsx:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L150)
+
+The items of a `menu` or `split` button. They are tool buttons themselves, so they have a title, icon,
+action, `visible`, `disabled` and hotkey like the others, and `Toolbar.setActionHidden` and
+`Toolbar.setActionDisabled` apply to them by their action. An item whose `kind` is `danger` is red and comes
+after a divider, as an item with a `separator` does. A menu none of whose items is shown is hidden,
+and a split button none of whose items is shown has no arrow, so it is a button.
+
+For a `segmented` control they are its segments: each has a [value](ToolButtonProps.md#value), and a title, an icon or both, and
+can have a [count](ToolButtonProps.md#count), a hint, `visible` and `disabled`.
+
+For a `stepper` they are its two buttons, the previous and the next one: each has an action, an icon, a hint,
+which is also its title in the actions menu, an `onClick`, and can have `disabled` and a hotkey.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`items`](ToolButtonProps.md#items)
+
+***
+
+### kind?
+
+> `optional` **kind**: [`ToolButtonKind`](../type-aliases/ToolButtonKind.md)
+
+Defined in: [src/ui/widgets/toolbar.tsx:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L131)
+
+Makes the button a Bootstrap button of a kind, e.g. `primary` for the main action of a dialog, `danger`, or
+`outline-secondary`, instead of the plain tool button it is by default. Its icon has the color of its text
+then, so [iconColor](ToolButtonProps.md#iconcolor) and a color class in the icon are left out.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`kind`](ToolButtonProps.md#kind)
+
+***
+
+### onChange()?
+
+> `optional` **onChange**: (`value`, `e`) => `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L171)
+
+Called when a segment of a `segmented` control is chosen, with its value.
+
+#### Parameters
+
+##### value
+
+`string`
+
+##### e
+
+`Event`
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`onChange`](ToolButtonProps.md#onchange)
+
+***
+
 ### onClick()?
 
 > `optional` **onClick**: (`e`) => `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L20)
+Defined in: [src/ui/widgets/toolbar.tsx:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L186)
 
 Handler invoked when the button is clicked.
 
@@ -137,11 +280,67 @@ Handler invoked when the button is clicked.
 
 ***
 
+### onToggle()?
+
+> `optional` **onToggle**: (`value`, `e`) => `void`
+
+Defined in: [src/ui/widgets/toolbar.tsx:184](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L184)
+
+Called when a `toggle` button or a `switch` is clicked, with its new state: whether it is pressed, or on.
+
+#### Parameters
+
+##### value
+
+`boolean`
+
+##### e
+
+`MouseEvent` & `object`
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`onToggle`](ToolButtonProps.md#ontoggle)
+
+***
+
+### placement?
+
+> `optional` **placement**: `"footer"` \| `"toolbar"`
+
+Defined in: [src/ui/widgets/toolbar.tsx:226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L226)
+
+Where a dialog puts the button: in its `toolbar` by default, or in its `footer`, e.g. its save and cancel
+buttons. A toolbar that is not the one of a dialog ignores it.
+
+***
+
+### pressed?
+
+> `optional` **pressed**: `boolean` \| () => `boolean`
+
+Defined in: [src/ui/widgets/toolbar.tsx:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L178)
+
+Whether a `toggle` button is pressed. With a value, the button keeps its state itself, starting with the
+value and changing when it is clicked. With a function, the state is the one of the application: the
+function is called for it when the button is created, clicked, and when the toolbar updates its interface,
+and [onToggle](ToolButtonProps.md#ontoggle) is what changes it.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`pressed`](ToolButtonProps.md#pressed)
+
+***
+
 ### ref()?
 
 > `optional` **ref**: (`el`) => `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L22)
+Defined in: [src/ui/widgets/toolbar.tsx:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L188)
 
 Callback invoked with the created button element.
 
@@ -165,9 +364,24 @@ Callback invoked with the created button element.
 
 > `optional` **separator**: `boolean` \| `"left"` \| `"right"` \| `"both"`
 
-Defined in: [src/ui/widgets/toolbar.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L41)
+Defined in: [src/ui/widgets/toolbar.tsx:213](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L213)
 
 Whether (and where) a separator should be rendered before the button.
+
+***
+
+### text?
+
+> `optional` **text**: `string` \| () => `string`
+
+Defined in: [src/ui/widgets/toolbar.tsx:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L155)
+
+The text between the two buttons of a `stepper`, e.g. "3 of 120". A function is called for it again when the
+toolbar updates its interface. A stepper without a text is only its two buttons.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`text`](ToolButtonProps.md#text)
 
 ***
 
@@ -175,7 +389,7 @@ Whether (and where) a separator should be rendered before the button.
 
 > `optional` **title**: `string` \| `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L12)
+Defined in: [src/ui/widgets/toolbar.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L113)
 
 The button's title (text or element).
 
@@ -185,11 +399,43 @@ The button's title (text or element).
 
 ***
 
+### type?
+
+> `optional` **type**: [`ToolButtonType`](../type-aliases/ToolButtonType.md)
+
+Defined in: [src/ui/widgets/toolbar.tsx:136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L136)
+
+The type of the button: a `button` by default, or a `menu` when it has [items](ToolButtonProps.md#items). A `split` button has
+its own [onClick](ToolButtonProps.md#onclick) for its main part, and an arrow that opens its items.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`type`](ToolButtonProps.md#type)
+
+***
+
+### value?
+
+> `optional` **value**: `string` \| () => `string`
+
+Defined in: [src/ui/widgets/toolbar.tsx:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L162)
+
+The value of the segment that is on for a `segmented` control, and the value of the segment for one of its
+items. With a value, the control keeps what is chosen itself, starting with the value. With a function, it is
+the state of the application: the function is called for it when the control is created, a segment is chosen,
+and when the toolbar updates its interface, and [onChange](ToolButtonProps.md#onchange) is what changes it.
+
+#### Inherited from
+
+[`ToolButtonProps`](ToolButtonProps.md).[`value`](ToolButtonProps.md#value)
+
+***
+
 ### visible?
 
 > `optional` **visible**: `boolean` \| () => `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L24)
+Defined in: [src/ui/widgets/toolbar.tsx:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L190)
 
 Whether the button is visible; may be a function evaluated on update.
 

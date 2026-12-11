@@ -172,6 +172,22 @@ them, with no line at rest. `--s-pinned-shadow` sets the color of the shadow (`t
 The container gets the `sg-scrolled-start` and `sg-scrolled-end` classes while the main pane is scrolled from its start, or
 has more to scroll towards its end.
 
+### Shared Body Scroller
+
+SleekGrid's experimental `bodyScroller` option puts the pinned and main body panes in one vertical scroller, so the
+browser scrolls them together. It is off by default, but StartSharp enables it in `script-init/sleekgrid-init.ts`:
+
+```ts
+import { gridDefaults } from "@serenity-is/sleekgrid";
+gridDefaults.bodyScroller = true;
+```
+
+It can also be set in a grid's options before creation. The vertical scrollbar is at the far end, so
+`endPaneScrollbar` does not apply; a separate horizontal bar scrolls the main pane. The container gets
+`sg-body-scroll` and, while the horizontal scrollbar is shown, `sg-hscroll`. CSS selecting body panes as direct
+children of the grid container must also account for `div.sg-body-scroller`. This mode has not yet been checked with
+`autoHeight` or right-to-left pages.
+
 ## Pager
 
 The buttons that go to the first and last pages are left out by default, as the page box takes a number anyway. Set

@@ -8,7 +8,7 @@ A toolbar button is a `ToolButton`:
 
 ```ts
 interface ToolButton extends ToolButtonProps {
-    hotkey?: string;            // e.g. "ctrl+s"
+    hotkey?: string | string[]; // e.g. ["mod+s", "alt+a"]
     hotkeyAllowDefault?: boolean;
     hotkeyContext?: any;
     separator?: false | true | 'left' | 'right' | 'both';
@@ -82,7 +82,67 @@ Buttons can define a hotkey:
 }
 ```
 
-The hotkey is bound to the toolbar's `hotkeyContext` (or the widget's DOM node).
+The hotkey is bound to the toolbar's `hotkeyContext` (or the widget's DOM node). It can be an array, with the first
+key used for hints; `mod` means Ctrl or Command on a Mac. Mousetrap binds the keys. When a hotkey clicks a button,
+the browser's default action is prevented unless `hotkeyAllowDefault: true` is set. Keys already handled by an editor
+are ignored, so a rich text editor can use its own shortcuts. Code reading `hotkey` must handle arrays as well as strings.
+
+## Button State and Actions
+
+`CommonActionKeys` names framework actions such as `Refresh`, `ColumnPicker`, `SaveAndClose` and `Clone`; application
+actions can be any string. Hide or disable by action rather than toggling an element directly:
+
+```ts
+this.toolbar.setActionHidden(CommonActionKeys.Clone, true);
+this.toolbar.setActionDisabled(CommonActionKeys.SaveAndClose, true, "my-feature");
+```
+
+Without a reason, `true` hides or disables, `false` overrides the button's own `visible` or `disabled`, and `null`
+returns control to the button. With a reason, `true` adds that reason and `false` removes it; a button is available
+only when its own state (or the reasonless override) and all reasons allow it. `isActionHidden` and `isActionDisabled`
+report action state. These methods also apply to menu items and buttons placed outside the toolbar.
+
+A grid can set `DataGrid.defaultOptions.hideRefreshWithPager = true` (or its `hideRefreshWithPager` option) to hide
+Refresh when the pager has a reload button. StartSharp enables it; the corelib default is false. StartSharp also enables
+`HeaderMenuPlugin.defaultOptions.hideColumnPickerButton` to hide the column picker while the header menu offers it.
+The picker returns when no column is shown. Card view hides it while cards are shown.
+
+## Button Types and Appearance
+
+Set `kind` to a Bootstrap kind such as `"primary"`, `"danger"`, `"outline-secondary"`, `"outline"` or `"link"`.
+For a plain button, `iconColor` colors its icon unless the icon already has a `text-*` class. A button with a kind
+uses its text color for the icon. The shared `commonIcons` map lets an application replace framework icons at startup:
+
+```ts
+import { commonIcons } from "@serenity-is/corelib";
+commonIcons.refresh = "my-refresh-icon";
+```
+
+The values are read when widgets render and normally contain no color. `iconWithColor` adds a color for other widgets;
+`htmlEditorIcons` holds the HTML editor toolbar icons.
+
+A button with `items` is a menu; `type: "split"` keeps an `onClick` for the main button and puts its items behind an
+arrow. Items are `ToolButton`s too, with their own actions, visibility, disabled state and hotkeys. A menu with no
+visible items is hidden; a split button with no visible items has no arrow. `separator: true` or `kind: "danger"`
+places an item after a divider.
+
+A toolbar also has an actions menu for buttons with `inActionsMenu: true`, or a breakpoint like `"md"` or a number
+of pixels, measured against the **toolbar** width. `"narrow"` leaves the choice to CSS: the Pro theme uses it for
+dialog title bars. The toolbar's `inActionsMenu` option can decide for all buttons, and `actionsMenuButton` customizes
+the menu button. Trailing danger items stay last, after a divider. Menu and split buttons themselves do not move into
+the actions menu.
+
+Other `type` values are:
+
+- `"toggle"` and `"switch"`: `pressed` or `checked` is a boolean or a getter, and `onToggle` receives the new state.
+  `isActionPressed` and `setActionPressed` read and set it by action. Menu items share the state and show a check mark.
+- `"segmented"`: `items` have a `value`, title or icon, and optional `count` and `countColor`. `value` may be a
+  getter; `onChange` receives the chosen value. `getActionValue` and `setActionValue` access it by action.
+- `"stepper"`: two items with their own actions, handlers, hints, hotkeys and disabled state, with `text` between them.
+
+The grid's Include Deleted control is a toggle with action `CommonActionKeys.IncludeDeleted`. It retains the
+`s-IncludeDeletedToggle` and pressed classes but no longer contains a link; use the action rather than a selector for
+an inner `a`. Grid settings still restore it.
 
 ## Separators
 

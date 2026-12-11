@@ -15,6 +15,7 @@ public interface IHtmlToPdfOptions
 | [AllowedLocalPaths](IHtmlToPdfOptions/AllowedLocalPaths.md) { get; } | List of allowed local folder (or file) paths |
 | [Cookies](IHtmlToPdfOptions/Cookies.md) { get; } | Contains cookies that will be sent to target URL |
 | [CustomArgs](IHtmlToPdfOptions/CustomArgs.md) { get; } | A list of custom arguments to pass to HTML to PDF converter |
+| [DefaultTitle](IHtmlToPdfOptions/DefaultTitle.md) { get; set; } | The title of the PDF document if the page has no title of its own, e.g. the title of the report. A browser uses the URL of the page as the title otherwise, which PDF viewers show. Only the Puppeteer converter uses it. |
 | [DisableLocalFileAccess](IHtmlToPdfOptions/DisableLocalFileAccess.md) { get; set; } | Disables local file access, default is true |
 | [Dpi](IHtmlToPdfOptions/Dpi.md) { get; set; } | Document DPI. Default is unspecified. |
 | [EditLaunchOptions](IHtmlToPdfOptions/EditLaunchOptions.md) { get; set; } | Allows editing LaunchOptions, only available for Puppeteer |
@@ -40,4 +41,4 @@ public interface IHtmlToPdfOptions
 
 ## See Also
 
-* **Source:** *[IHtmlToPdfOptions.cs](https://github.com/serenity-is/Serenity/blob/863efadd219f60621f4ec24faf3728a6a7a4290c/src/services/Reporting/HtmlToPdf/IHtmlToPdfOptions.cs)*
+* **Source:** *[IHtmlToPdfOptions.cs](https://github.com/serenity-is/Serenity/blob/ff4b802503cf350299f29b56a74802988460fe16/src/services/Reporting/HtmlToPdf/IHtmlToPdfOptions.cs)*

@@ -59,6 +59,19 @@ These formatters are registered in `@serenity-is/corelib` and are typically appl
 | [FileDownloadFormatter](../api/js/corelib/classes/FileDownloadFormatter.md) | Renders a file download link. |
 | [MinuteFormatter](../api/js/corelib/classes/MinuteFormatter.md) | Formats a minute value as hours:minutes. |
 
+### Enum Select Formatter
+
+`EnumSelectFormatter` from Serenity.Extensions renders an editable enum selection. Its server attribute can take the
+enum or `StringEnum` type instead of a hand-written key:
+
+```cs
+[EnumSelectFormatter(typeof(MeetingAttendeeType), AllowClear = false)]
+public MeetingAttendeeType AttendeeType { get; set; }
+```
+
+The constructor resolves the enum key, including inferred keys. The formatter uses the text keys and descriptions of
+the members, like `EnumEditor`.
+
 ## Built-in Formatters (SleekGrid)
 
 SleekGrid also ships function formatters that take a `FormatterContext` directly:

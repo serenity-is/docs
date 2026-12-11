@@ -65,6 +65,16 @@ protected getPropertyGridOptions(): PropertyGridOptions {
 | `mode` | `PropertyGridMode.insert` or `PropertyGridMode.update`. |
 | `localTextPrefix` | Prefix used to resolve localized titles/hints. |
 | `value` | Initial value to load into the editors. |
+| `labelPlacement` | `"side"` or `"top"`; overrides the application default. |
+
+## Label Placement
+
+Labels are beside editors by default. To put them above editors throughout an application, set
+`PropertyGrid.defaultOptions.labelPlacement = "top"` during script initialization. A dialog can set
+`opt.labelPlacement` in `getPropertyGridOptions()`, or its server form can declare
+`[LabelPlacement(LabelPlacements.Top)]` or `LabelPlacements.Side`; both `EntityDialog` and `PropertyDialog` pass
+that form metadata to the grid. An explicit grid option wins over the default. Top placement adds `s-labels-top` to
+the grid. See [Forms & Editors](../framework/forms-editors.md#width--layout) for a form example.
 
 ## Conditional Fields
 

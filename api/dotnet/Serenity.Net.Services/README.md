@@ -76,6 +76,7 @@
 | class [EmitNameAttribute](./Serenity.Data/EmitNameAttribute.md) | Declares that the property generated for this template property should have the specified name, instead of the auto generated one. |
 | static class [EntityConnectionExtensions](./Serenity.Data/EntityConnectionExtensions.md) | Contains extension methods to perform entity CRUD operations directly on connections. Please note that all these methods operate on a low level, and none of them call service behaviors or performs service validations. |
 | static class [EntityFieldExtensions](./Serenity.Data/EntityFieldExtensions.md) | Contains static extension methods for Field objects. |
+| class [EntityNotesAttribute](./Serenity.Data/EntityNotesAttribute.md) | Indicates whether the records of the entity have notes, a conversation of the users about a record, e.g. in the Notes tab of its dialog: with no argument or true, they have, and with false, they have not. The configuration of the notes can still include or exclude an entity whatever its attribute says. This feature is only available in premium app. |
 | static class [EntityQueryExtensions](./Serenity.Data/EntityQueryExtensions.md) | Extensions for objects implementing the [`IFilterableQuery`](./Serenity.Data/IFilterableQuery.md) interface. |
 | static class [EntitySqlHelper](./Serenity.Data/EntitySqlHelper.md) | Contains extension methods to query entities directly. |
 | static class [EntitySqlQueryExtensions](./Serenity.Data/EntitySqlQueryExtensions.md) | Extensions for [`SqlQuery`](./Serenity.Data/SqlQuery.md) related to entities. |
@@ -255,6 +256,7 @@
 | public type | description |
 | --- | --- |
 | class [AuditedAttribute](./Serenity.Data.Mapping/AuditedAttribute.md) | Indicates if the field is audited. For DataAuditLog, all fields are audited by default, but if the field has [Audited(false)] it will not be logged. With `[Audited(KeepValues = false)]`, a change of the field is logged, but not its values, e.g. for a field whose values are private, like the ones named like a password or a secret, which are treated so anyway. |
+| class [AuditLabelAttribute](./Serenity.Data.Mapping/AuditLabelAttribute.md) | Names the fields that tell a record in the audit log, when its name field doesn't, or it has none, e.g. the product of a line of an order: `[AuditLabel(nameof(ProductID))]`. The values of the fields are joined in their order. A foreign key is shown with the name of the record it refers to. The fields should be table fields, which are there when a record is updated or deleted; another field is used only when the saved record has its value. |
 | class [AutoIncrementAttribute](./Serenity.Data.Mapping/AutoIncrementAttribute.md) | Marks the field as auto increment, e.g. generated on insert in SQL side. |
 | abstract class [BaseExpressionAttribute](./Serenity.Data.Mapping/BaseExpressionAttribute.md) | Specifies SQL expression this property corresponds to. You may use brackets ([]) to escape identifiers. Brackets will be converted to database specific quotes. |
 | class [CaseAttribute](./Serenity.Data.Mapping/CaseAttribute.md) | Case expression attribute. |

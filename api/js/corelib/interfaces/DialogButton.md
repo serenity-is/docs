@@ -49,6 +49,19 @@ Additional CSS class(es) added to the button element (e.g. `"btn-primary"`, `"bt
 
 ***
 
+### default?
+
+> `optional` **default**: `boolean`
+
+Defined in: [src/base/dialogs.tsx:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L45)
+
+Whether this is the default button of the dialog, which has the focus when the dialog opens, so that Enter or
+Space presses it. The first button that has it set is the one. The message dialogs, e.g. `alertDialog` and
+`confirmDialog`, make their first button the default when none of their buttons has it set; for a confirmation
+of something that can't be undone, see [ConfirmDialogOptions.defaultButton](ConfirmDialogOptions.md#defaultbutton).
+
+***
+
 ### hint?
 
 > `optional` **hint**: `string`

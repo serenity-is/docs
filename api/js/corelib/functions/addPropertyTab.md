@@ -4,7 +4,7 @@
 
 > **addPropertyTab**(`container`, `opt`): `HTMLElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:322](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L322)
+Defined in: [src/ui/widgets/propertygrid.tsx:320](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L320)
 
 Adds a tab to the tabs of a property grid, e.g. of the form of an entity dialog, after its own tabs: an item with
 the key, and an empty pane, which is returned to be filled, e.g. by a feature that adds a tab to the dialogs of some

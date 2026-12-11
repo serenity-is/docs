@@ -271,6 +271,24 @@ public class OrderDetailReport(ISqlConnections sqlConnections) : IReport, ICusto
 
 The open-source framework ships a WKHTML-to-PDF converter (`WKHtmlToPdfConverter`), registered by `AddHtmlToPdf()` (part of `AddReporting()`). The [`[UseWKHtmlToPdf]`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/UseWKHtmlToPdfAttribute.md) attribute (and the obsolete `[UseChromeHtmlToPdf]`) lets a report opt into a specific converter.
 
+### PDF Document Title
+
+For Puppeteer, an HTML report's `<title>` takes precedence. If the page has no title, `HtmlReportPdfRenderer`
+sets `IHtmlToPdfOptions.DefaultTitle` from the report registry title (for example its `[DisplayName]`) before calling
+`ICustomizeHtmlToPdf.Customize`, so a report can change the fallback there:
+
+```cs
+public void Customize(IHtmlToPdfOptions options)
+{
+    options.DefaultTitle = "Invoice " + OrderID;
+}
+```
+
+A derived `HtmlReportPdfRenderer` can override `GetDefaultTitle`; pass its optional `IReportRegistry` constructor
+argument to use the registry fallback. Without a title or fallback, the page URL is used. WKHtmlToPdf does not use
+`DefaultTitle`. Puppeteer's in-process origin is `https://report.internal`; requests to it run in memory, not over
+the network.
+
 ### WKHtmlToPdf
 
 [`WKHtmlToPdf`](../api/dotnet/Serenity.Net.Web/Serenity.Reporting/WKHtmlToPdf.md) is the converter class. It implements `IHtmlToPdfOptions` and its `Execute()` method resolves the `ExecutablePath`, builds the wkhtmltopdf command-line arguments from the options (page size/width/height, margins, orientation, DPI, zoom, print media type, background, header/footer HTML, cookies, footer/header replacements, local file access, custom args), runs the process (up to `TimeoutSeconds`, default 300), and reads the generated PDF from a temporary file.
@@ -302,7 +320,10 @@ To use WKHTML-to-PDF you need the `wkhtmltopdf` executable on the server:
 
 ## The Report Callback Mechanism
 
-HTML reports are rendered to PDF by a headless browser (WKHTML or Puppeteer) that runs on the server. The converter doesn't render the report directly — it **calls back into the web site** to fetch the report's HTML, then prints that page to PDF. The callback URL points at the report render action (`Serenity.Extensions/Report/Render`) with the report key and parameters.
+HTML reports are rendered to PDF by a headless browser on the server. With WKHTML, the converter **calls back into
+the web site** to fetch the report's HTML, then prints that page to PDF. The callback URL points at the report render
+action (`Serenity.Extensions/Report/Render`) with the report key and parameters. StartSharp's Puppeteer converter
+normally uses in-process requests instead, as described below; it falls back to callbacks when the pipeline is unavailable.
 
 The callback URL is built by [HtmlReportCallbackUrlBuilder](../api/dotnet/Serenity.Extensions/Serenity.Reporting/HtmlReportCallbackUrlBuilder.md) (the default [IHtmlReportRenderUrlBuilder](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IHtmlReportRenderUrlBuilder.md)), which resolves the site's **internal** URL through `ISiteAbsoluteUrl.GetInternalUrl()`. It also forwards the current user's authentication and language cookies (plus a short-lived report auth cookie) so the callback renders the report with the same permissions.
 
@@ -350,7 +371,12 @@ services.TryAddSingleton<ISiteAbsoluteUrl, SiteAbsoluteUrl>();
 
 StartSharp replaces the WKHTML converter with **PuppeteerHtmlToPdf**, which renders PDFs with a headless Chrome (or Firefox) browser via PuppeteerSharp. It's part of **Serenity.Pro.Extensions** (premium, StartSharp only).
 
-`PuppeteerHtmlToPdfConverter` implements `IHtmlToPdfConverter`. It launches a headless browser, navigates to the report URL, and prints it to PDF. Like the WKHTML converter, it fetches the report HTML through the [callback mechanism](#the-report-callback-mechanism) described above, so the `EnvironmentSettings` internal/external URL configuration applies to it too. On first use it downloads the browser (Chrome by default) into `App_Data/chrome` (or `App_Data/firefox`) unless an executable path is configured.
+`PuppeteerHtmlToPdfConverter` implements `IHtmlToPdfConverter`. It launches a headless browser, navigates to the report
+URL, and prints it to PDF. By default `AddPuppeteerHtmlToPdf()` registers in-process requests: HTML report requests to
+`https://report.internal` run through the application pipeline in memory as the current user, without a site URL or
+cookies. WKHTML and an unavailable in-process pipeline use the [callback mechanism](#the-report-callback-mechanism)
+instead. Pass `inProcessRequests: false` to `AddPuppeteerHtmlToPdf` to use callbacks. On first use it downloads the
+browser (Chrome by default) into `App_Data/chrome` (or `App_Data/firefox`) unless an executable path is configured.
 
 ### Initialization in Startup.cs
 

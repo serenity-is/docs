@@ -11,5 +11,6 @@ Utility functions for working with data grids.
 - [~~addQuickSearchInput~~](functions/addQuickSearchInput.md)
 - [~~addQuickSearchInputCustom~~](functions/addQuickSearchInputCustom.md)
 - [addToggleButton](functions/addToggleButton.md)
+- [includeDeletedToggleButton](functions/includeDeletedToggleButton.md)
 - [makeOrderable](functions/makeOrderable.md)
 - [makeOrderableWithUpdateRequest](functions/makeOrderableWithUpdateRequest.md)

@@ -95,7 +95,7 @@ events.
 - `doDelete(callback)` — calls the delete service (`.../Delete`).
 - `undelete(callback)` — calls the undelete service (`.../Undelete`).
 
-Both show a confirmation dialog first.
+The standard toolbar buttons show a confirmation before calling these methods; Delete defaults to the safer No choice.
 
 ## Toolbar Buttons
 
@@ -104,12 +104,17 @@ Both show a confirmation dialog first.
 | Button | Action |
 | --- | --- |
 | **Save and Close** | Saves and closes the dialog. |
-| **Apply Changes** | Saves and reloads the entity (stays open). |
+| **Save & Keep Open** | Saves and reloads the entity (the apply-changes action). |
 | **Delete** | Deletes the entity (edit mode, not deleted). |
 | **Undelete** | Restores a deleted entity. |
 | **Edit** | Switches from view mode to edit mode. |
-| **Clone** | Creates a copy of the entity. |
-| **Localization** | Opens the localization dialog. |
+| **Duplicate** | Creates a copy of the entity; hidden by default. |
+| **Localization** | Toggles the localization fields. |
+
+Duplicate retains the `clone` action, `clone-button` class, `cloneToolButton` helper and
+`Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+Enter (Command+Enter on a Mac) and Alt+S;
+Save & Keep Open has Ctrl+S (Command+S) and Alt+A. The browser's save dialog is suppressed when the shortcut
+activates the button, and keys already handled by an editor are not handled again.
 
 Each button's visibility and disabled state are controlled by the dialog's mode and permissions:
 
@@ -125,6 +130,68 @@ saveAndCloseToolButton({
     ref: el => this.saveAndCloseButton = Fluent(el)
 })
 ```
+
+### Split Save and Button Placement
+
+Both options are off by default in corelib and enabled by the StartSharp template in
+`Modules/Common/script-init/entitydialog-init.ts`:
+
+```ts
+EntityDialog.defaultOptions.saveSplitButton = true;
+EntityDialog.defaultOptions.buttonPlacement = true;
+```
+
+The split button saves and closes from its main part. Its menu has **Save & Keep Open**, **Save & New** for a new
+record, and **Save & Next** when the current record has a next record in its navigation source. Save & New starts with
+the values the dialog was opened with, such as a master ID; override `getSaveAndNewEntity()` to change those values or
+`canSaveAndNew()` to omit it. `GridEditorDialog` omits it. Override `canSaveAndNext()` to omit Save & Next. If the
+saved record leaves the list, Save & Next follows the record that took its place; if no next record can be loaded, it
+reloads the saved record. Override `useSaveSplitButton()` for one dialog. With a split button, Apply Changes is an
+item of Save, not an entry of `getToolbarButtons()`; do not splice an index of -1 when removing it.
+
+Button placement moves Save and Cancel to the footer and the other buttons into the title bar; Delete becomes the
+last danger item in the actions menu. `useButtonPlacement()` can override it per dialog. Any dialog can put a custom
+button in the footer with `placement: "footer"`. In the Pro theme, header buttons move into the actions menu on a
+narrow title bar unless `inActionsMenu: false` is set. A footer save button shows its first hotkey as a hint when
+Mousetrap is available; `getSaveHotkeyHint(hotkey)` can change or remove the hint. It is hidden when saving is
+unavailable or the unsaved-changes message is shown, and by the Pro theme on narrow or touch screens.
+
+### Unsaved Changes Guard
+
+The guard is off by default in corelib; StartSharp enables it. To enable it in an existing application:
+
+```ts
+import { EntityDialog } from "@serenity-is/corelib";
+
+EntityDialog.enableUnsavedChangesGuard(args => {
+    // Set args.cancel = true to exclude a dialog.
+});
+```
+
+A dialog can override `useUnsavedChangesGuard()` to opt in or out. The guard compares what the form would save to
+the state captured on load. Closing with changes shows **Keep editing** and **Discard changes** in the footer, or a
+discard confirmation when no footer cancel button is available. Leaving the page also prompts. Use
+`leaveGuarded(() => ...)` for custom actions that leave the record. After saving a form value separately and updating
+the form, `resetUnsavedChanges()` takes a new baseline; take care not to mark unrelated edits as saved.
+
+`addUnsavedChangesCheck(() => boolean)` covers independently saved work outside the form, including in view mode and
+on save-close. Addon components can implement `hasUnsavedChanges()` for the same purpose; see
+[Dialog Addons](dialog-addons.md). The guard replaces `DialogUtils.pendingChangesConfirmation` for dialogs using it;
+remove a separate confirmation to avoid asking twice.
+
+### Record Navigation
+
+Entity grids set themselves as `navigationSource` for dialogs they open. Previous/next buttons show the record's
+position and follow the grid's order and filters, including across pages (Alt+PageUp / Alt+PageDown). They are hidden
+for new records or a list of one. Navigation uses the unsaved-changes guard and updates the route. To opt out, set
+`EntityDialog.defaultOptions.recordNavigation = false`, override `useRecordNavigation()` in a dialog, or return null
+from a grid's `getRecordNavigationSource()`.
+
+Other lists can implement `RecordNavigationSource`: `getRecordPosition(id)` returns a zero-based index, total (or
+null), `hasPrevious` and `hasNext`; `getAdjacentRecordId(id, direction, lastIndex)` returns the neighboring ID or
+null, synchronously or as a promise. `lastIndex` helps when the current record has left the list. Optional
+`subscribeRecordsChanged(handler)` returns an unsubscribe function. Assign the source to the dialog's
+`navigationSource`. Override `getRecordNavigationButton()` to customize or omit its stepper.
 
 ## Permissions
 
@@ -152,6 +219,18 @@ The dialog has several modes:
 - **Deleted** — the entity is soft-deleted (shows Undelete).
 
 These are checked with `isEditMode()`, `isViewMode()`, `isDeleted()`, etc.
+
+## Titles, Subtitles and Side Panes
+
+`getEntityTitle()` may return text or an element; `getEntitySubtitle()` supplies an optional subtitle applied by
+`updateTitle()`. Code using the result of `super.getEntityTitle()` as a string must narrow it first. Other dialogs can
+set `dialogTitle` and call `setSubtitle`; `Dialog` also has title and subtitle options. Override
+`BaseDialog.getSidePane()` to return content created once beside the form, for example a summary that stays visible
+across tabs. The Pro theme places the pane below the form on narrow screens.
+
+Message dialogs focus their default button unless an input already has focus. `confirmDialog` defaults to Yes; for an
+irreversible operation use `confirmDialog("Delete record?", doDelete, { defaultButton: "no" })`. Custom
+`DialogButton`s can set `default: true`.
 
 ## Dialog Size and Scrolling
 

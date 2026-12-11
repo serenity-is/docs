@@ -72,7 +72,7 @@ The DOM node this widget is bound to.
 
 > `protected` **filterBar**: [`FilterDisplayBar`](FilterDisplayBar.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L77)
+Defined in: [src/ui/datagrid/datagrid.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L80)
 
 The advanced filter bar widget.
 
@@ -100,7 +100,7 @@ The id prefix used for this widget's child element ids.
 
 > `readonly` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DataGridEvent`](../interfaces/DataGridEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L133)
+Defined in: [src/ui/datagrid/datagrid.tsx:136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L136)
 
 Raised after this grid is initialized.
 
@@ -114,7 +114,7 @@ Raised after this grid is initialized.
 
 > `readonly` **onCanSubmit**: [`PubSub`](PubSub.md)\<[`DataGridSubmitEvent`](../interfaces/DataGridSubmitEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:135](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L135)
+Defined in: [src/ui/datagrid/datagrid.tsx:138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L138)
 
 Raised to determine whether the grid can submit its view.
 
@@ -128,7 +128,7 @@ Raised to determine whether the grid can submit its view.
 
 > `readonly` **onDataChanged**: [`PubSub`](PubSub.md)\<[`DataGridEvent`](../interfaces/DataGridEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L137)
+Defined in: [src/ui/datagrid/datagrid.tsx:140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L140)
 
 Raised when the grid data changes.
 
@@ -142,7 +142,7 @@ Raised when the grid data changes.
 
 > `readonly` **onFiltering**: [`PubSub`](PubSub.md)\<[`DataGridFilteringEvent`](../interfaces/DataGridFilteringEvent.md)\<`TItem`\>\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L139)
+Defined in: [src/ui/datagrid/datagrid.tsx:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L142)
 
 Raised while filtering items in the view.
 
@@ -156,7 +156,7 @@ Raised while filtering items in the view.
 
 > `readonly` **onPersistence**: [`PubSub`](PubSub.md)\<[`DataGridPersistenceEvent`](../interfaces/DataGridPersistenceEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L141)
+Defined in: [src/ui/datagrid/datagrid.tsx:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L144)
 
 Raised before/after persisting or restoring grid settings.
 
@@ -170,7 +170,7 @@ Raised before/after persisting or restoring grid settings.
 
 > `readonly` **onProcessData**: [`PubSub`](PubSub.md)\<[`DataGridProcessEvent`](../interfaces/DataGridProcessEvent.md)\<`TItem`\>\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L143)
+Defined in: [src/ui/datagrid/datagrid.tsx:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L146)
 
 Raised when the view processes a list response.
 
@@ -184,7 +184,7 @@ Raised when the view processes a list response.
 
 > `readonly` **onSetViewParams**: [`PubSub`](PubSub.md)\<[`DataGridEvent`](../interfaces/DataGridEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:147](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L147)
+Defined in: [src/ui/datagrid/datagrid.tsx:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L150)
 
 Raised after view parameters are prepared for submission.
 
@@ -198,7 +198,7 @@ Raised after view parameters are prepared for submission.
 
 > `readonly` **onSubmitting**: [`PubSub`](PubSub.md)\<[`DataGridSubmitEvent`](../interfaces/DataGridSubmitEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L145)
+Defined in: [src/ui/datagrid/datagrid.tsx:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L148)
 
 Raised to determine whether the view submit should proceed.
 
@@ -212,7 +212,7 @@ Raised to determine whether the view submit should proceed.
 
 > **openDialogsAsPanel**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L92)
+Defined in: [src/ui/datagrid/datagrid.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L95)
 
 Whether dialogs opened from this grid should be shown as panels.
 
@@ -240,7 +240,7 @@ The widget's options/props.
 
 > `protected` **propertyItemsData**: [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L85)
+Defined in: [src/ui/datagrid/datagrid.tsx:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L88)
 
 The property items data for this grid.
 
@@ -254,7 +254,7 @@ The property items data for this grid.
 
 > `protected` **quickFiltersBar**: [`QuickFilterBar`](QuickFilterBar.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L81)
+Defined in: [src/ui/datagrid/datagrid.tsx:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L84)
 
 The quick filter bar widget.
 
@@ -268,7 +268,7 @@ The quick filter bar widget.
 
 > `protected` **quickFiltersDiv**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L79)
+Defined in: [src/ui/datagrid/datagrid.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L82)
 
 The quick filters container element.
 
@@ -282,7 +282,7 @@ The quick filters container element.
 
 > `protected` **restoringSettings**: `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L87)
+Defined in: [src/ui/datagrid/datagrid.tsx:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L90)
 
 Counter tracking nested settings restoration.
 
@@ -296,7 +296,7 @@ Counter tracking nested settings restoration.
 
 > `protected` **slickContainer**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L83)
+Defined in: [src/ui/datagrid/datagrid.tsx:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L86)
 
 The container element that hosts the grid.
 
@@ -310,7 +310,7 @@ The container element that hosts the grid.
 
 > `protected` **titleDiv**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L73)
+Defined in: [src/ui/datagrid/datagrid.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L74)
 
 The title element.
 
@@ -324,7 +324,7 @@ The title element.
 
 > `protected` **toolbar**: [`Toolbar`](Toolbar.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L75)
+Defined in: [src/ui/datagrid/datagrid.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L78)
 
 The toolbar widget.
 
@@ -352,7 +352,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > **view**: [`IRemoteView`](../interfaces/IRemoteView.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L89)
+Defined in: [src/ui/datagrid/datagrid.tsx:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L92)
 
 The remote view used for paging and server communication.
 
@@ -395,7 +395,7 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **defaultOptions**: `object` = `dataGridDefaults`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L95)
+Defined in: [src/ui/datagrid/datagrid.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L98)
 
 Default options shared by all data grid instances.
 
@@ -436,6 +436,14 @@ of other types are always shown. Default is null, which is `"all"`.
 > **enableAdvancedFiltering**: `boolean` \| (`grid`) => `boolean`
 
 Controls whether to enable advanced filtering, e.g. via filter dialog/bar. Default is null.
+
+#### hideRefreshWithPager
+
+> **hideRefreshWithPager**: `boolean`
+
+Controls whether the grids with a pager hide the refresh button of their toolbar, as the pager has a reload
+button that does the same. A grid can set it for itself with the `hideRefreshWithPager` option. Default is
+null, which is false.
 
 #### indentDataRows
 
@@ -498,7 +506,7 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 
 > `readonly` `static` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DataGridEvent`](../interfaces/DataGridEvent.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L131)
+Defined in: [src/ui/datagrid/datagrid.tsx:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L134)
 
 Static event raised after any grid is initialized.
 
@@ -514,7 +522,7 @@ Static event raised after any grid is initialized.
 
 > **get** **allColumns**(): `Column`\<`any`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2230](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2230)
+Defined in: [src/ui/datagrid/datagrid.tsx:2403](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2403)
 
 All columns including hidden ones.
 
@@ -536,7 +544,7 @@ All columns from the underlying SleekGrid.
 
 > **get** **columns**(): `Column`\<`TItem`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2232)
+Defined in: [src/ui/datagrid/datagrid.tsx:2405](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2405)
 
 The currently visible columns.
 
@@ -597,7 +605,7 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **initialSettings**(): [`PersistedGridSettings`](../interfaces/PersistedGridSettings.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2234)
+Defined in: [src/ui/datagrid/datagrid.tsx:2407](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2407)
 
 The initial persisted settings captured at startup.
 
@@ -609,7 +617,7 @@ The initial persisted settings captured at startup.
 
 > **set** **initialSettings**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2236)
+Defined in: [src/ui/datagrid/datagrid.tsx:2409](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2409)
 
 Sets the initial persisted settings.
 
@@ -655,7 +663,7 @@ Returns the widget's props/options.
 
 > **get** **readOnly**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1638](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1638)
+Defined in: [src/ui/datagrid/datagrid.tsx:1811](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1811)
 
 Whether the grid is in read-only mode.
 
@@ -669,7 +677,7 @@ Whether the grid is in read-only mode.
 
 > **set** **readOnly**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1646](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1646)
+Defined in: [src/ui/datagrid/datagrid.tsx:1819](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1819)
 
 Sets whether the grid is in read-only mode.
 
@@ -697,7 +705,7 @@ Sets whether the grid is in read-only mode.
 
 > **get** `protected` **rowSelector**(): [`GridRowSelectionMixin`](GridRowSelectionMixin.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:298](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L298)
+Defined in: [src/ui/datagrid/datagrid.tsx:306](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L306)
 
 The mixin of the check boxes that select the rows of the grid, if it has one, e.g. when a page created
 it, or when a columns class declares the column with a `RowSelectionColumn` attribute and
@@ -721,7 +729,7 @@ registry, which [GridRowSelectionMixin.tryGetInstance](GridRowSelectionMixin.md#
 
 > **get** **sleekGrid**(): `ISleekGrid`\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2197](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2197)
+Defined in: [src/ui/datagrid/datagrid.tsx:2370](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2370)
 
 The underlying SleekGrid instance.
 
@@ -735,7 +743,7 @@ The current SleekGrid instance.
 
 > **set** **sleekGrid**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2202)
+Defined in: [src/ui/datagrid/datagrid.tsx:2375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2375)
 
 Sets the underlying SleekGrid instance.
 
@@ -763,7 +771,7 @@ SleekGrid instance to set.
 
 > **get** **slickGrid**(): `ISleekGrid`\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2208)
+Defined in: [src/ui/datagrid/datagrid.tsx:2381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2381)
 
 ##### Deprecated
 
@@ -807,7 +815,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** `static` **defaultColumnWidthDelta**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L123)
+Defined in: [src/ui/datagrid/datagrid.tsx:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L126)
 
 Default column width delta applied to all grids.
 
@@ -821,7 +829,7 @@ The current column width delta.
 
 > **set** `static` **defaultColumnWidthDelta**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L128)
+Defined in: [src/ui/datagrid/datagrid.tsx:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L131)
 
 Sets the default column width delta applied to all grids.
 
@@ -849,7 +857,7 @@ Delta in pixels added to each column width.
 
 > **get** `static` **defaultColumnWidthScale**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L113)
+Defined in: [src/ui/datagrid/datagrid.tsx:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L116)
 
 Default column width scale applied to all grids.
 
@@ -863,7 +871,7 @@ The current column width scale.
 
 > **set** `static` **defaultColumnWidthScale**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L118)
+Defined in: [src/ui/datagrid/datagrid.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L121)
 
 Sets the default column width scale applied to all grids.
 
@@ -891,7 +899,7 @@ Scale factor (e.g. `1.1` for 10% wider).
 
 > **get** `static` **defaultPersistanceStorage**(): [`SettingStorage`](../interfaces/SettingStorage.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2242)
+Defined in: [src/ui/datagrid/datagrid.tsx:2415](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2415)
 
 ##### Deprecated
 
@@ -907,7 +915,7 @@ The current persistence storage.
 
 > **set** `static` **defaultPersistanceStorage**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2247](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2247)
+Defined in: [src/ui/datagrid/datagrid.tsx:2420](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2420)
 
 ##### Deprecated
 
@@ -937,7 +945,7 @@ Persistence storage to set.
 
 > **get** `static` **defaultPersistenceStorage**(): [`SettingStorage`](../interfaces/SettingStorage.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L103)
+Defined in: [src/ui/datagrid/datagrid.tsx:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L106)
 
 Default storage used for grid persistence.
 
@@ -951,7 +959,7 @@ The current persistence storage.
 
 > **set** `static` **defaultPersistenceStorage**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L108)
+Defined in: [src/ui/datagrid/datagrid.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L111)
 
 Sets the default storage used for grid persistence.
 
@@ -979,7 +987,7 @@ Persistence storage to use (e.g. `localStorage`-backed).
 
 > **get** `static` **defaultRowHeight**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L98)
+Defined in: [src/ui/datagrid/datagrid.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L101)
 
 Default row height used when creating grids.
 
@@ -997,7 +1005,7 @@ Default row height used when creating grids.
 
 > `protected` **addBooleanFilter**(`field`, `title?`, `yes?`, `no?`): [`SelectEditor`](SelectEditor.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1851](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1851)
+Defined in: [src/ui/datagrid/datagrid.tsx:2024](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2024)
 
 Adds a boolean quick filter for the specified field.
 
@@ -1043,7 +1051,7 @@ The created select editor.
 
 > `protected` **addButtonClick**(): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:288](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L288)
+Defined in: [src/ui/datagrid/entitygrid.ts:290](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L290)
 
 Handles the add button click by opening a new-item dialog.
 
@@ -1075,7 +1083,7 @@ Adds the widget's CSS class to its DOM node.
 
 > `protected` **addDateRangeFilter**(`field`, `title?`): [`DateEditor`](DateEditor.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1809](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1809)
+Defined in: [src/ui/datagrid/datagrid.tsx:1982](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1982)
 
 Adds a date range quick filter for the specified field.
 
@@ -1109,7 +1117,7 @@ The created date editor.
 
 > `protected` **addDateTimeRangeFilter**(`field`, `title?`): [`DateTimeEditor`](DateTimeEditor.md)\<[`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1829](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1829)
+Defined in: [src/ui/datagrid/datagrid.tsx:2002](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2002)
 
 Adds a date-time range quick filter for the specified field.
 
@@ -1143,7 +1151,7 @@ The created date-time editor.
 
 > `protected` **addFilterSeparator**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1773](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1773)
+Defined in: [src/ui/datagrid/datagrid.tsx:1946](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1946)
 
 Adds a separator to the quick filter bar.
 
@@ -1161,7 +1169,7 @@ Adds a separator to the quick filter bar.
 
 > `protected` **addQuickFilter**\<`TWidget`, `P`\>(`opt`): `TWidget`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1799](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1799)
+Defined in: [src/ui/datagrid/datagrid.tsx:1972](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1972)
 
 Adds a quick filter to the quick filter bar.
 
@@ -1267,7 +1275,7 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterInit**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:323](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L323)
+Defined in: [src/ui/datagrid/datagrid.tsx:331](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L331)
 
 Called once the columns, toolbar and quick filters of the grid are ready, before its settings are restored. In a
 grid that initializes in its constructor, this is during the constructor of DataGrid, before the subclasses'
@@ -1314,7 +1322,7 @@ The callback to run after rendering.
 
 > `protected` **autoRegisteringPlugin**(`args`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L214)
+Defined in: [src/ui/datagrid/datagrid.tsx:217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L217)
 
 Hook invoked when the grid is registered as an auto-registering plugin.
 
@@ -1340,7 +1348,7 @@ Auto-registration arguments.
 
 > `protected` **bindToSlickEvents**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:878](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L878)
+Defined in: [src/ui/datagrid/datagrid.tsx:897](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L897)
 
 Subscribes to the underlying grid events.
 
@@ -1358,7 +1366,7 @@ Subscribes to the underlying grid events.
 
 > `protected` **bindToViewEvents**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:969](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L969)
+Defined in: [src/ui/datagrid/datagrid.tsx:1098](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1098)
 
 Subscribes to view events for filtering, submitting, and processing data.
 
@@ -1376,7 +1384,7 @@ Subscribes to view events for filtering, submitting, and processing data.
 
 > `protected` **booleanQuickFilter**(`field`, `title?`, `yes?`, `no?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`SelectEditor`](SelectEditor.md)\<[`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>, [`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1863](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1863)
+Defined in: [src/ui/datagrid/datagrid.tsx:2036](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2036)
 
 Creates a boolean quick filter definition.
 
@@ -1456,7 +1464,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > `protected` **canFilterColumn**(`column`): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:692](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L692)
+Defined in: [src/ui/datagrid/datagrid.tsx:711](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L711)
 
 Whether the given column can be used in the advanced filter bar.
 
@@ -1537,7 +1545,7 @@ The change event handler.
 
 > `protected` **createColumns**(): `Column`\<`TItem`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:728](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L728)
+Defined in: [src/ui/datagrid/datagrid.tsx:747](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L747)
 
 Creates initial column set for this grid. This column set is then passed
 to postProcessColumns to adjust widths etc, and then used as the initial
@@ -1557,7 +1565,7 @@ columns for the slickgrid.
 
 > `protected` **createEntityDialog**(`itemType`, `callback?`): [`Widget`](Widget.md)\<`any`\> \| `PromiseLike`\<[`Widget`](Widget.md)\<`any`\>\>
 
-Defined in: [src/ui/datagrid/entitygrid.ts:563](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L563)
+Defined in: [src/ui/datagrid/entitygrid.ts:571](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L571)
 
 Creates a dialog widget for the specified item type, initializing and routing it.
 
@@ -1587,7 +1595,7 @@ The dialog instance or a promise that resolves to it.
 
 > `protected` **createFilterBar**(): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:254](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L254)
+Defined in: [src/ui/datagrid/entitygrid.ts:255](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L255)
 
 Creates the filter bar and syncs its visibility.
 
@@ -1605,7 +1613,7 @@ Creates the filter bar and syncs its visibility.
 
 > `protected` **createIncludeDeletedButton**(): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:493](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L493)
+Defined in: [src/ui/datagrid/entitygrid.ts:495](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L495)
 
 Creates the include-deleted toggle button when the row type supports it
 and the current user is allowed to undelete rows.
@@ -1624,7 +1632,7 @@ and the current user is allowed to undelete rows.
 
 > `protected` **createPager**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1203)
+Defined in: [src/ui/datagrid/datagrid.tsx:1332](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1332)
 
 Creates the pager widget for this grid.
 
@@ -1642,7 +1650,7 @@ Creates the pager widget for this grid.
 
 > `protected` **createQuickFilters**(`filters?`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L449)
+Defined in: [src/ui/datagrid/datagrid.tsx:457](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L457)
 
 Creates the quick filter bar with the given filters.
 
@@ -1668,7 +1676,7 @@ Quick filter definitions to render.
 
 > `protected` **createQuickSearchInput**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:543](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L543)
+Defined in: [src/ui/datagrid/datagrid.tsx:562](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L562)
 
 Creates the quick search input in the toolbar.
 
@@ -1686,7 +1694,7 @@ Creates the quick search input in the toolbar.
 
 > `protected` **createSleekColumns**(): `Column`\<`TItem`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:737](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L737)
+Defined in: [src/ui/datagrid/datagrid.tsx:756](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L756)
 
 Creates the SleekGrid columns. This method calls createColumns (via getColumns for compatibility) and then post processes them.
 
@@ -1706,7 +1714,7 @@ The SleekGrid columns.
 
 > `protected` **createSlickContainer**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1122)
+Defined in: [src/ui/datagrid/datagrid.tsx:1251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1251)
 
 Creates the container element that hosts the grid.
 
@@ -1726,7 +1734,7 @@ The grid container element.
 
 > `protected` **createSlickGrid**(): `ISleekGrid`\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:746](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L746)
+Defined in: [src/ui/datagrid/datagrid.tsx:765](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L765)
 
 Creates the underlying SleekGrid instance with the processed columns.
 
@@ -1746,7 +1754,7 @@ The created grid instance.
 
 > `protected` **createToolbar**(`buttons`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1233)
+Defined in: [src/ui/datagrid/datagrid.tsx:1362](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1362)
 
 Creates the toolbar with the given buttons.
 
@@ -1790,7 +1798,7 @@ Creates standard toolbar extensions such as the include-deleted toggle and quick
 
 > `protected` **createView**(): [`IRemoteView`](../interfaces/IRemoteView.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1130)
+Defined in: [src/ui/datagrid/datagrid.tsx:1259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1259)
 
 Creates the remote view used for paging and server communication.
 
@@ -1810,7 +1818,7 @@ The remote view instance.
 
 > `protected` **dateRangeQuickFilter**(`field`, `title?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1819](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1819)
+Defined in: [src/ui/datagrid/datagrid.tsx:1992](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1992)
 
 Creates a date range quick filter definition.
 
@@ -1844,7 +1852,7 @@ A quick filter definition.
 
 > `protected` **dateTimeRangeQuickFilter**(`field`, `title?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateTimeEditor`](DateTimeEditor.md)\<[`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1839](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1839)
+Defined in: [src/ui/datagrid/datagrid.tsx:2012](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2012)
 
 Creates a date-time range quick filter definition.
 
@@ -1878,7 +1886,7 @@ A quick filter definition.
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:165](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L165)
+Defined in: [src/ui/datagrid/datagrid.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L168)
 
 Initializes a grid that defers its initialization (see [Widget.isDeferredInit](Widget.md#isdeferredinit)): what the constructor does for the
 others, and then its columns, with the property items it loads asynchronously. The part before the property
@@ -1916,7 +1924,7 @@ Cleans up the route-fixup handler and delegates to the base destroy.
 
 > `protected` **determineText**(`getKey`): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1782](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1782)
+Defined in: [src/ui/datagrid/datagrid.tsx:1955](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1955)
 
 Resolves a localized text using the grid's local text db prefix.
 
@@ -1944,7 +1952,7 @@ The localized text, or null if not found.
 
 > `protected` **editItem**(`entityOrId`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L296)
+Defined in: [src/ui/datagrid/entitygrid.ts:298](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L298)
 
 Opens an edit dialog for an existing entity or a new instance.
 
@@ -1970,7 +1978,7 @@ Entity instance or identifier to edit.
 
 > `protected` **editItemOfType**(`itemType`, `entityOrId`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:349](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L349)
+Defined in: [src/ui/datagrid/entitygrid.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L351)
 
 Opens an edit dialog for a specific item type, used for polymorphic entities.
 
@@ -2002,7 +2010,7 @@ Entity instance or identifier to edit.
 
 > **EditLink**(`props`): `any`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1320](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1320)
+Defined in: [src/ui/datagrid/datagrid.tsx:1493](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1493)
 
 Renders an edit link for the item in current row. Returns a DocumentFragment for non-data rows, and an anchor element otherwise.
 
@@ -2074,7 +2082,7 @@ Use tabindex.
 
 > `protected` **enableAdvancedFiltering**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1160)
+Defined in: [src/ui/datagrid/datagrid.tsx:1289](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1289)
 
 Whether advanced filtering is enabled for this grid.
 
@@ -2094,7 +2102,7 @@ True when advanced filtering is enabled.
 
 > `protected` **ensureQuickFilterBar**(): [`QuickFilterBar`](QuickFilterBar.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:437](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L437)
+Defined in: [src/ui/datagrid/datagrid.tsx:445](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L445)
 
 Ensures the quick filter bar exists and returns it.
 
@@ -2114,7 +2122,7 @@ The quick filter bar instance.
 
 > `protected` **filterStoreChanged**(): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L262)
+Defined in: [src/ui/datagrid/entitygrid.ts:263](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L263)
 
 Invoked when the filter store changes; refreshes the filter bar visibility.
 
@@ -2166,7 +2174,7 @@ The matching element, or null if not found.
 
 > `protected` **findQuickFilter**\<`TWidget`\>(`type`, `field`): `TWidget`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:502](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L502)
+Defined in: [src/ui/datagrid/datagrid.tsx:510](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L510)
 
 Finds a quick filter widget by field name.
 
@@ -2206,7 +2214,7 @@ The widget instance.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1654](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1654)
+Defined in: [src/ui/datagrid/datagrid.tsx:1827](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1827)
 
 Returns whether the grid is in read-only mode.
 
@@ -2242,6 +2250,46 @@ Localized add button text.
 
 ***
 
+### getAdjacentRecordId()
+
+> **getAdjacentRecordId**(`entityId`, `direction`, `lastIndex?`): `any`
+
+Defined in: [src/ui/datagrid/datagrid.tsx:981](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L981)
+
+Returns the ID of the record before or after the one with the ID; null when there is none. It can be a promise,
+e.g. when the record is in another page of the list that has to be loaded first.
+
+#### Parameters
+
+##### entityId
+
+`any`
+
+The ID of the record.
+
+##### direction
+
+1 for the record before it, 1 for the one after it.
+
+`-1` | `1`
+
+##### lastIndex?
+
+`number`
+
+The index the record had when it was last in the list, see `RecordPosition.index`, to step
+from when it is not in the list any more, e.g. as it was deleted, or does not match the filters after a save.
+
+#### Returns
+
+`any`
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`getAdjacentRecordId`](DataGrid.md#getadjacentrecordid)
+
+***
+
 ### getButtons()
 
 > `protected` **getButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
@@ -2266,7 +2314,7 @@ Array of tool button definitions.
 
 > `protected` **getColumns**(): `Column`\<`TItem`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1435](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1435)
+Defined in: [src/ui/datagrid/datagrid.tsx:1608](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1608)
 
 #### Returns
 
@@ -2286,7 +2334,7 @@ override createColumns
 
 > `protected` **getColumnsKey**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1366](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1366)
+Defined in: [src/ui/datagrid/datagrid.tsx:1539](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1539)
 
 Returns the columns key used to load property items.
 
@@ -2306,7 +2354,7 @@ The columns key, or null for none.
 
 > `protected` **getColumnsRevision**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1374](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1374)
+Defined in: [src/ui/datagrid/datagrid.tsx:1547](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1547)
 
 Returns the columns revision used to detect incompatible persisted column layouts.
 
@@ -2326,7 +2374,7 @@ The columns revision number (0 means no revision).
 
 > `protected` **getColumnWidthDelta**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:657](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L657)
+Defined in: [src/ui/datagrid/datagrid.tsx:676](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L676)
 
 Returns the width delta applied to all columns.
 
@@ -2346,7 +2394,7 @@ The column width delta.
 
 > `protected` **getColumnWidthScale**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:665](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L665)
+Defined in: [src/ui/datagrid/datagrid.tsx:684](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L684)
 
 Returns the width scale applied to all columns.
 
@@ -2386,7 +2434,7 @@ The space-separated CSS class string.
 
 > **getCurrentSettings**(`flags?`): [`PersistedGridSettings`](../interfaces/PersistedGridSettings.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2144)
+Defined in: [src/ui/datagrid/datagrid.tsx:2317](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2317)
 
 Returns the current grid settings snapshot.
 
@@ -2454,7 +2502,7 @@ The matching attribute, or null.
 
 > `protected` **getDefaultSortBy**(): `any`[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1144)
+Defined in: [src/ui/datagrid/datagrid.tsx:1273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1273)
 
 Returns the default sort order for the grid.
 
@@ -2474,7 +2522,7 @@ Array of sort descriptors.
 
 > `protected` **getDeletePermission**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:459](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L459)
+Defined in: [src/ui/datagrid/entitygrid.ts:461](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L461)
 
 Returns the permission key required to delete a row.
 
@@ -2490,7 +2538,7 @@ Delete permission or undefined.
 
 > `protected` **getDialogOptions**(): `any`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:588](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L588)
+Defined in: [src/ui/datagrid/entitygrid.ts:596](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L596)
 
 Returns default options for the primary entity dialog.
 
@@ -2506,7 +2554,7 @@ Dialog options.
 
 > `protected` **getDialogOptionsFor**(`itemType`): `any`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:597](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L597)
+Defined in: [src/ui/datagrid/entitygrid.ts:605](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L605)
 
 Returns dialog options for a specific item type.
 
@@ -2530,7 +2578,7 @@ Dialog options for that type.
 
 > `protected` **getDialogType**(): [`DialogType`](../type-aliases/DialogType.md) \| `PromiseLike`\<[`DialogType`](../type-aliases/DialogType.md)\>
 
-Defined in: [src/ui/datagrid/entitygrid.ts:624](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L624)
+Defined in: [src/ui/datagrid/entitygrid.ts:632](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L632)
 
 Resolves the dialog type for the primary entity; cached and may be loaded lazily.
 
@@ -2546,7 +2594,7 @@ Dialog constructor or a promise that resolves to it.
 
 > `protected` **getDialogTypeFor**(`itemType`): [`DialogType`](../type-aliases/DialogType.md) \| `PromiseLike`\<[`DialogType`](../type-aliases/DialogType.md)\>
 
-Defined in: [src/ui/datagrid/entitygrid.ts:609](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L609)
+Defined in: [src/ui/datagrid/entitygrid.ts:617](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L617)
 
 Resolves the dialog type for the given item type.
 
@@ -2586,7 +2634,7 @@ Display name for the grid title.
 
 > `protected` **getEditLinks**(): `"primary"` \| `"all"`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1475](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1475)
+Defined in: [src/ui/datagrid/datagrid.tsx:1648](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1648)
 
 Returns how the columns with an edit link to the record of their row show it, `"all"` for each as a link,
 or `"primary"` for only the primary one, see `getPrimaryEditLinkColumn`, while the others are quiet links.
@@ -2607,7 +2655,7 @@ full link as it says, in both. Defaults to `DataGrid.defaultOptions.editLinks`, 
 
 > **getElement**(): `HTMLElement`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2181)
+Defined in: [src/ui/datagrid/datagrid.tsx:2354](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2354)
 
 Returns the root DOM element of the grid widget.
 
@@ -2643,7 +2691,7 @@ Entity type (e.g. "Administration.User").
 
 > **getFilterStore**(): [`FilterStore`](FilterStore.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2222](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2222)
+Defined in: [src/ui/datagrid/datagrid.tsx:2395](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2395)
 
 Returns the filter store owned by the grid.
 
@@ -2663,7 +2711,7 @@ The filter store, or null if no filter bar exists.
 
 > **getGrid**(): `ISleekGrid`\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2189](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2189)
+Defined in: [src/ui/datagrid/datagrid.tsx:2362](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2362)
 
 Returns the underlying SleekGrid instance.
 
@@ -2683,7 +2731,7 @@ The grid instance.
 
 > `protected` **getGridCanLoad**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1572](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1572)
+Defined in: [src/ui/datagrid/datagrid.tsx:1745](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1745)
 
 Determines whether the grid can load data, notifying onCanSubmit subscribers.
 
@@ -2723,7 +2771,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getIdProperty**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1720](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1720)
+Defined in: [src/ui/datagrid/datagrid.tsx:1893](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1893)
 
 Returns the id property name for this grid.
 
@@ -2743,7 +2791,7 @@ The id property name.
 
 > `protected` **getIncludeColumns**(`include`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1038](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1038)
+Defined in: [src/ui/datagrid/datagrid.tsx:1167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1167)
 
 Collects the fields and referenced fields of all columns into the given map.
 
@@ -2763,11 +2811,30 @@ Map to populate with column field names.
 
 ***
 
+### getIncludeDeletedToggle()
+
+> `protected` **getIncludeDeletedToggle**(): `HTMLElement`
+
+Defined in: [src/ui/datagrid/datagrid.tsx:546](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L546)
+
+Returns the include-deleted toggle: the button of the toolbar, wherever it is placed, or the toggle
+`GridUtils.addIncludeDeletedToggle` adds, for a grid that still creates that one.
+
+#### Returns
+
+`HTMLElement`
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`getIncludeDeletedToggle`](DataGrid.md#getincludedeletedtoggle)
+
+***
+
 ### getInitialGridStyle()
 
 > `protected` **getInitialGridStyle**(): [`GridStyle`](../enumerations/GridStyle.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:342](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L342)
+Defined in: [src/ui/datagrid/datagrid.tsx:350](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L350)
 
 What the grid hides of the look its theme gives to grids, so it looks more like a plain table, which is nothing
 by default, so the grid looks as the theme says. It is called while the grid is being created, so it can only
@@ -2809,7 +2876,7 @@ Localized plural display name.
 
 > `protected` **getInsertPermission**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:443](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L443)
+Defined in: [src/ui/datagrid/entitygrid.ts:445](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L445)
 
 Returns the permission key required to insert a row.
 
@@ -2825,7 +2892,7 @@ Insert permission or undefined if none is configured.
 
 > `protected` **getIsActiveProperty**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1745](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1745)
+Defined in: [src/ui/datagrid/datagrid.tsx:1918](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1918)
 
 Returns the is-active property name for this grid.
 
@@ -2845,7 +2912,7 @@ The is-active property name.
 
 > `protected` **getIsDeletedProperty**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1735](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1735)
+Defined in: [src/ui/datagrid/datagrid.tsx:1908](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1908)
 
 Returns the is-deleted property name for this grid.
 
@@ -2865,7 +2932,7 @@ The is-deleted property name, or undefined.
 
 > `protected` **getItemCssClass**(`item`, `index`): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:609](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L609)
+Defined in: [src/ui/datagrid/datagrid.tsx:628](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L628)
 
 Returns the CSS class for a grid row based on its active/deleted state.
 
@@ -2899,7 +2966,7 @@ The CSS class name, or an empty string.
 
 > `protected` **getItemMetadata**(`item`, `index`): `any`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:619](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L619)
+Defined in: [src/ui/datagrid/datagrid.tsx:638](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L638)
 
 Returns row metadata (e.g. CSS classes) for the given item.
 
@@ -2949,7 +3016,7 @@ Singular display name.
 
 > **getItems**(): `TItem`[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:817](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L817)
+Defined in: [src/ui/datagrid/datagrid.tsx:836](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L836)
 
 Returns the items currently displayed in the grid.
 
@@ -2969,7 +3036,7 @@ The grid items.
 
 > `protected` **getItemType**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:414](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L414)
+Defined in: [src/ui/datagrid/entitygrid.ts:416](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L416)
 
 Returns the entity item type key used to resolve dialogs and row definitions.
 
@@ -2989,7 +3056,7 @@ Item type key.
 
 > `protected` **getLocalTextDbPrefix**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1690](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1690)
+Defined in: [src/ui/datagrid/datagrid.tsx:1863](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1863)
 
 Returns the local text database prefix for this grid.
 
@@ -3029,7 +3096,7 @@ Local text prefix key.
 
 > `protected` **getPagerOptions**(): [`PagerOptions`](../interfaces/PagerOptions.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1192](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1192)
+Defined in: [src/ui/datagrid/datagrid.tsx:1321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1321)
 
 Returns the pager options for this grid.
 
@@ -3049,7 +3116,7 @@ Pager options.
 
 > `protected` **getPersistedSettings**(): [`PersistedGridSettings`](../interfaces/PersistedGridSettings.md) \| `Promise`\<[`PersistedGridSettings`](../interfaces/PersistedGridSettings.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1927](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1927)
+Defined in: [src/ui/datagrid/datagrid.tsx:2100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2100)
 
 Retrieves the persisted grid settings from storage.
 
@@ -3069,7 +3136,7 @@ The persisted settings, or a promise resolving to them.
 
 > `protected` **getPersistenceKey**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1900](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1900)
+Defined in: [src/ui/datagrid/datagrid.tsx:2073](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2073)
 
 Returns the key used to store grid settings.
 
@@ -3089,7 +3156,7 @@ The persistence key.
 
 > `protected` **getPersistenceStorage**(): [`SettingStorage`](../interfaces/SettingStorage.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1890](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1890)
+Defined in: [src/ui/datagrid/datagrid.tsx:2063](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2063)
 
 Returns the storage used for grid persistence.
 
@@ -3109,7 +3176,7 @@ The persistence storage.
 
 > `protected` **getPrimaryEditLinkColumn**(`columns`): `Column`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1489](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1489)
+Defined in: [src/ui/datagrid/datagrid.tsx:1662](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1662)
 
 Returns the column whose edit link to the record of its row is shown as a link, when `getEditLinks` is
 `"primary"`: the first visible one, in the order they are shown, so that another one takes its place when
@@ -3142,7 +3209,7 @@ The primary column, or null for none.
 
 > `protected` **getPropertyItems**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1382)
+Defined in: [src/ui/datagrid/datagrid.tsx:1555](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1555)
 
 Returns the property items for this grid.
 
@@ -3162,7 +3229,7 @@ The property items.
 
 > `protected` **getPropertyItemsData**(): [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1390)
+Defined in: [src/ui/datagrid/datagrid.tsx:1563](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1563)
 
 Loads the property items data, either from script data or local items.
 
@@ -3182,7 +3249,7 @@ The property items data.
 
 > `protected` **getPropertyItemsDataAsync**(): `Promise`\<[`PropertyItemsData`](../interfaces/PropertyItemsData.md)\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1416](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1416)
+Defined in: [src/ui/datagrid/datagrid.tsx:1589](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1589)
 
 Asynchronously loads the property items data, which a grid that defers its initialization uses. A subclass that
 gives its items by overriding only the sync [getPropertyItemsData](#getpropertyitemsdata), or [getPropertyItems](#getpropertyitems) without a
@@ -3204,7 +3271,7 @@ A promise resolving to the property items data.
 
 > `protected` **getQuickFilters**(): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`Widget`](Widget.md)\<`any`\>, `any`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L477)
+Defined in: [src/ui/datagrid/datagrid.tsx:485](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L485)
 
 Returns the quick filter definitions derived from the grid columns.
 
@@ -3224,7 +3291,7 @@ Quick filter definitions for columns marked as quick filters.
 
 > `protected` **getQuickSearchFields**(): [`QuickSearchField`](../interfaces/QuickSearchField.md)[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:536](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L536)
+Defined in: [src/ui/datagrid/datagrid.tsx:555](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L555)
 
 Returns the quick search fields available for this grid.
 
@@ -3240,11 +3307,58 @@ The quick search fields, or null for none.
 
 ***
 
+### getRecordNavigationSource()
+
+> `protected` **getRecordNavigationSource**(): [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
+
+Defined in: [src/ui/datagrid/datagrid.tsx:927](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L927)
+
+Returns what the dialogs the grid opens for its records step through with their previous and next record
+buttons, see `EntityDialog.navigationSource`: the grid itself by default. A grid that returns null has dialogs
+without these buttons.
+
+#### Returns
+
+[`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`getRecordNavigationSource`](DataGrid.md#getrecordnavigationsource)
+
+***
+
+### getRecordPosition()
+
+> **getRecordPosition**(`entityId`): [`RecordPosition`](../interfaces/RecordPosition.md)
+
+Defined in: [src/ui/datagrid/datagrid.tsx:962](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L962)
+
+Returns where the record with the ID is in the list, or null when it is not in the list, or the list can't be
+stepped through now.
+
+#### Parameters
+
+##### entityId
+
+`any`
+
+The ID of the record.
+
+#### Returns
+
+[`RecordPosition`](../interfaces/RecordPosition.md)
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`getRecordPosition`](DataGrid.md#getrecordposition)
+
+***
+
 ### getRecordViews()
 
 > **getRecordViews**(): [`RecordViewInfo`](../interfaces/RecordViewInfo.md)[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L287)
+Defined in: [src/ui/datagrid/datagrid.tsx:295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L295)
 
 Returns the record views that the columns class of the grid has as a whole, e.g. a card view that is an
 alternate view of its rows, from the `RecordViewTypeAttribute`s on the class, which the mixins of the grid read to
@@ -3266,7 +3380,7 @@ The record views, an empty list when there are none.
 
 > `protected` **getRowDefinition**(): [`IRowDefinition`](../interfaces/IRowDefinition.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1680](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1680)
+Defined in: [src/ui/datagrid/datagrid.tsx:1853](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1853)
 
 Returns the row definition for this grid.
 
@@ -3286,7 +3400,7 @@ The row definition, or null for none.
 
 > `protected` **getService**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:377](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L377)
+Defined in: [src/ui/datagrid/entitygrid.ts:379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L379)
 
 Returns the service endpoint path for the entity (e.g. "Administration/User").
 
@@ -3302,7 +3416,7 @@ Service path derived from the entity type.
 
 > `protected` **getServiceMethod**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L388)
+Defined in: [src/ui/datagrid/entitygrid.ts:390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L390)
 
 Returns the service method name for listing entities.
 
@@ -3318,7 +3432,7 @@ Service method (defaults to "<service>/List").
 
 > `protected` **getServiceUrl**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:396](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L396)
+Defined in: [src/ui/datagrid/entitygrid.ts:398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L398)
 
 Returns the absolute URL for the list service endpoint.
 
@@ -3334,7 +3448,7 @@ Resolved service URL.
 
 > `protected` **getSlickOptions**(): `GridOptions`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1540](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1540)
+Defined in: [src/ui/datagrid/datagrid.tsx:1713](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1713)
 
 Returns the SleekGrid options for this grid.
 
@@ -3354,7 +3468,7 @@ Grid options.
 
 > **getTitle**(): `string`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1246)
+Defined in: [src/ui/datagrid/datagrid.tsx:1389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1389)
 
 Returns the current grid title text.
 
@@ -3374,7 +3488,7 @@ The title text, or null if no title is set.
 
 > `protected` **getUndeletePermission**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:476](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L476)
+Defined in: [src/ui/datagrid/entitygrid.ts:478](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L478)
 
 Returns the permission key required to undelete a row.
 
@@ -3390,7 +3504,7 @@ Undelete permission or undefined.
 
 > `protected` **getUpdatePermission**(): `string`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:451](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L451)
+Defined in: [src/ui/datagrid/entitygrid.ts:453](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L453)
 
 Returns the permission key required to update a row.
 
@@ -3406,7 +3520,7 @@ Update permission or undefined.
 
 > **getView**(): [`IRemoteView`](../interfaces/IRemoteView.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2214)
+Defined in: [src/ui/datagrid/datagrid.tsx:2387](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2387)
 
 Returns the remote view used for paging and server communication.
 
@@ -3426,7 +3540,7 @@ The remote view instance.
 
 > `protected` **getViewOptions**(): [`RemoteViewOptions`](../interfaces/RemoteViewOptions.md)
 
-Defined in: [src/ui/datagrid/entitygrid.ts:404](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L404)
+Defined in: [src/ui/datagrid/entitygrid.ts:406](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L406)
 
 Returns view options including the service URL.
 
@@ -3446,7 +3560,7 @@ Remote view options with URL populated.
 
 > `protected` **gridPersistenceFlags**(): [`GridPersistenceFlags`](../interfaces/GridPersistenceFlags.md)
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1917](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1917)
+Defined in: [src/ui/datagrid/datagrid.tsx:2090](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2090)
 
 Returns the default persistence flags for this grid. Restore options apply to automatic storage restores.
 
@@ -3466,7 +3580,7 @@ Grid persistence flags.
 
 > `protected` **handleGridClick**(`e`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:842](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L842)
+Defined in: [src/ui/datagrid/datagrid.tsx:861](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L861)
 
 Handles grid cell click events by delegating to onClick.
 
@@ -3492,7 +3606,7 @@ Cell mouse event.
 
 > `protected` **handleGridColumnsReordered**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:857](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L857)
+Defined in: [src/ui/datagrid/datagrid.tsx:876](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L876)
 
 Persists settings when columns are reordered.
 
@@ -3510,7 +3624,7 @@ Persists settings when columns are reordered.
 
 > `protected` **handleGridColumnsResized**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:864](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L864)
+Defined in: [src/ui/datagrid/datagrid.tsx:883](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L883)
 
 Persists settings when columns are resized.
 
@@ -3528,7 +3642,7 @@ Persists settings when columns are resized.
 
 > `protected` **handleGridKeyDown**(`e`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:850](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L850)
+Defined in: [src/ui/datagrid/datagrid.tsx:869](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L869)
 
 Handles grid key down events by delegating to onKeyDown.
 
@@ -3554,7 +3668,7 @@ Cell keyboard event.
 
 > `protected` **handleGridSort**(`e`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:833](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L833)
+Defined in: [src/ui/datagrid/datagrid.tsx:852](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L852)
 
 Handles grid sort events by applying the sort and persisting settings.
 
@@ -3602,7 +3716,7 @@ Route event containing the hash fragment and navigation metadata.
 
 > `protected` **handleViewFilter**(`item`): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:982](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L982)
+Defined in: [src/ui/datagrid/datagrid.tsx:1111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1111)
 
 Filters a view item, notifying the onFiltering subscribers.
 
@@ -3630,7 +3744,7 @@ True when the item matches.
 
 > `protected` **handleViewProcessData**(`response`): [`ListResponse`](../interfaces/ListResponse.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:996](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L996)
+Defined in: [src/ui/datagrid/datagrid.tsx:1125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1125)
 
 Processes a list response, notifying the onProcessData subscribers.
 
@@ -3658,7 +3772,7 @@ The processed response.
 
 > `protected` **handleViewSubmit**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1007](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1007)
+Defined in: [src/ui/datagrid/datagrid.tsx:1136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1136)
 
 Handles view submission, notifying the onSubmitting subscribers.
 
@@ -3678,7 +3792,7 @@ True when the submit should proceed.
 
 > `protected` **hasDeletePermission**(): `boolean`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:467](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L467)
+Defined in: [src/ui/datagrid/entitygrid.ts:469](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L469)
 
 Checks whether the current user may delete rows.
 
@@ -3694,7 +3808,7 @@ True when deletion is allowed.
 
 > `protected` **hasInsertPermission**(): `boolean`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:502](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L502)
+Defined in: [src/ui/datagrid/entitygrid.ts:504](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L504)
 
 Checks whether the current user may insert rows.
 
@@ -3710,7 +3824,7 @@ True when insertion is allowed.
 
 > `protected` **hasUndeletePermission**(): `boolean`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:484](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L484)
+Defined in: [src/ui/datagrid/entitygrid.ts:486](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L486)
 
 Checks whether the current user may undelete rows.
 
@@ -3726,7 +3840,7 @@ True when undeletion is allowed.
 
 > `protected` **hasUpdatePermission**(): `boolean`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:511](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L511)
+Defined in: [src/ui/datagrid/entitygrid.ts:513](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L513)
 
 Checks whether the current user may update rows.
 
@@ -3735,6 +3849,27 @@ Checks whether the current user may update rows.
 `boolean`
 
 True when updates are allowed.
+
+***
+
+### hideRefreshWithPager()
+
+> `protected` **hideRefreshWithPager**(): `boolean`
+
+Defined in: [src/ui/datagrid/datagrid.tsx:1380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1380)
+
+Whether the grid hides the refresh button of its toolbar, as its pager has a reload button that does the same:
+its `hideRefreshWithPager` option, or `DataGrid.defaultOptions.hideRefreshWithPager`, for a grid that uses a
+pager. The button is hidden through the toolbar, see `Toolbar.setActionHidden`, with the reason `"pager"`,
+and shown again once the pager is created, if it has no reload button, e.g. with `showReload: false`.
+
+#### Returns
+
+`boolean`
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`hideRefreshWithPager`](DataGrid.md#hiderefreshwithpager)
 
 ***
 
@@ -3785,7 +3920,7 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initDialog**(`dialog`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:529](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L529)
+Defined in: [src/ui/datagrid/entitygrid.ts:531](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L531)
 
 Initializes a dialog bound to the primary item type.
 
@@ -3807,7 +3942,7 @@ Dialog instance to initialize.
 
 > `protected` **initEntityDialog**(`itemType`, `dialog`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:543](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L543)
+Defined in: [src/ui/datagrid/entitygrid.ts:551](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L551)
 
 Initializes a dialog for the given item type, wiring data-change and routing.
 
@@ -3835,7 +3970,7 @@ Dialog instance to initialize.
 
 > `protected` **initializeFilterBar**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:702](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L702)
+Defined in: [src/ui/datagrid/datagrid.tsx:721](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L721)
 
 Initializes the filter bar store with the filterable columns.
 
@@ -3853,7 +3988,7 @@ Initializes the filter bar store with the filterable columns.
 
 > `protected` **initialPopulate**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:672](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L672)
+Defined in: [src/ui/datagrid/datagrid.tsx:691](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L691)
 
 Performs the initial data population, optionally waiting until visible.
 
@@ -3891,7 +4026,7 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > `protected` **initRowSelector**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:308](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L308)
+Defined in: [src/ui/datagrid/datagrid.tsx:316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L316)
 
 Creates the row selection mixin of the grid when its columns have the column of the check boxes that
 select the rows, which a columns class gets with a `RowSelectionColumn` attribute of the server, so
@@ -3912,7 +4047,7 @@ registry of its own, so a page that created one already keeps it, and the grid d
 
 > `protected` **initSleekGrid**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:758](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L758)
+Defined in: [src/ui/datagrid/datagrid.tsx:777](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L777)
 
 Hook for subclasses to initialize the grid after creation.
 
@@ -3930,7 +4065,7 @@ Hook for subclasses to initialize the grid after creation.
 
 > `protected` **internalRefresh**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1628](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1628)
+Defined in: [src/ui/datagrid/datagrid.tsx:1801](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1801)
 
 Performs the actual data refresh by populating the view.
 
@@ -3966,7 +4101,7 @@ Renders the widget's contents and runs any queued after-render callbacks.
 
 > `protected` **invokeSubmitHandlers**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1870)
+Defined in: [src/ui/datagrid/datagrid.tsx:2043](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2043)
 
 Invokes the quick filter submit handlers with the current view params.
 
@@ -3984,7 +4119,7 @@ Invokes the quick filter submit handlers with the current view params.
 
 > `protected` **isQuietEditLinkColumn**(`column`): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1498](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1498)
+Defined in: [src/ui/datagrid/datagrid.tsx:1671](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1671)
 
 Tells whether the edit link of a column is a quiet one: as its `EditLink` attribute says when it sets
 `Quiet`, and otherwise when it links to the record of its row and is not the primary one, see `getEditLinks`.
@@ -4011,7 +4146,7 @@ The column.
 
 > **itemAt**(`row`): `TItem`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:792](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L792)
+Defined in: [src/ui/datagrid/datagrid.tsx:811](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L811)
 
 Returns the item at the given row index.
 
@@ -4039,7 +4174,7 @@ The item at that row.
 
 > **itemId**(`item`): `any`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:801](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L801)
+Defined in: [src/ui/datagrid/datagrid.tsx:820](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L820)
 
 Returns the id of the given item using the grid id property.
 
@@ -4067,7 +4202,7 @@ The item id.
 
 > `protected` **itemLink**(`itemType?`, `idField?`, `text?`, `cssClass?`, `encode?`): [`Format`](../type-aliases/Format.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1314](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1314)
+Defined in: [src/ui/datagrid/datagrid.tsx:1487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1487)
 
 Creates a formatter that renders a link to an item.
 
@@ -4119,7 +4254,7 @@ A formatter function.
 
 > `protected` **layout**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L392)
+Defined in: [src/ui/datagrid/datagrid.tsx:400](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L400)
 
 Recalculates the grid layout, handling responsive height behavior. On a screen narrower than 768 pixels, a grid
 that [useNarrowAutoHeight](#usenarrowautoheight) says so is as high as its rows, unless its view can't be, i.e. one that has a row
@@ -4161,7 +4296,7 @@ True if a legacy template was rendered.
 
 > `protected` **markupReady**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1114)
+Defined in: [src/ui/datagrid/datagrid.tsx:1243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1243)
 
 Hook invoked when the grid markup is ready after data changes.
 
@@ -4179,7 +4314,7 @@ Hook invoked when the grid markup is ready after data changes.
 
 > `protected` **newRefreshButton**(`noText?`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/datagrid/entitygrid.ts:272](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L272)
+Defined in: [src/ui/datagrid/entitygrid.ts:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L273)
 
 Creates a refresh toolbar button.
 
@@ -4203,7 +4338,7 @@ Tool button definition for refreshing the grid.
 
 > `protected` **onClick**(`e`, `row`, `cell`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:931](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L931)
+Defined in: [src/ui/datagrid/datagrid.tsx:1060](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1060)
 
 Handles cell clicks, opening edit links when clicked.
 
@@ -4241,7 +4376,7 @@ Cell index.
 
 > `protected` **onKeyDown**(`e`, `row`, `cell`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L321)
+Defined in: [src/ui/datagrid/entitygrid.ts:323](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L323)
 
 Opens the dialog of the row of the cursor on Enter, like a click on its edit link, when the grid navigates
 rows (`enableCellNavigation: "row"`), e.g. a list whose rows open a dialog. A grid whose cells are edited
@@ -4281,7 +4416,7 @@ Cell index of the cursor.
 
 > `protected` **onViewFilter**(`item`): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1030](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1030)
+Defined in: [src/ui/datagrid/datagrid.tsx:1159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1159)
 
 Hook for subclasses to filter view items.
 
@@ -4309,7 +4444,7 @@ True when the item should be included.
 
 > `protected` **onViewProcessData**(`response`): [`ListResponse`](../interfaces/ListResponse.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1021](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1021)
+Defined in: [src/ui/datagrid/datagrid.tsx:1150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1150)
 
 Hook for subclasses to process a list response before it is applied.
 
@@ -4337,7 +4472,7 @@ The processed response.
 
 > `protected` **onViewSubmit**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1102)
+Defined in: [src/ui/datagrid/datagrid.tsx:1231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1231)
 
 Hook invoked before the view submits; prepares parameters and checks loadability.
 
@@ -4357,7 +4492,7 @@ True when the view can load.
 
 > **persistenceLock**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2079](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2079)
+Defined in: [src/ui/datagrid/datagrid.tsx:2252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2252)
 
 Increments the persistence lock, preventing settings from being persisted.
 
@@ -4375,7 +4510,7 @@ Increments the persistence lock, preventing settings from being persisted.
 
 > **persistenceUnlock**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2086](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2086)
+Defined in: [src/ui/datagrid/datagrid.tsx:2259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2259)
 
 Decrements the persistence lock.
 
@@ -4393,7 +4528,7 @@ Decrements the persistence lock.
 
 > **persistSettings**(`flags?`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2095](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2095)
+Defined in: [src/ui/datagrid/datagrid.tsx:2268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2268)
 
 Persists the current grid settings to storage.
 
@@ -4421,7 +4556,7 @@ Void or a promise that resolves when the write completes.
 
 > `protected` **placeTitle**(`title`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1259)
+Defined in: [src/ui/datagrid/datagrid.tsx:1402](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1402)
 
 Places the title element of the grid when it is created: inside the grid, before its other contents, or where
 the titleElement option says.
@@ -4448,7 +4583,7 @@ The title element, `div.grid-title`.
 
 > `protected` **populateLock**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1557](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1557)
+Defined in: [src/ui/datagrid/datagrid.tsx:1730](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1730)
 
 Locks the view against population.
 
@@ -4466,7 +4601,7 @@ Locks the view against population.
 
 > `protected` **populateUnlock**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1564](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1564)
+Defined in: [src/ui/datagrid/datagrid.tsx:1737](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1737)
 
 Unlocks the view population.
 
@@ -4484,7 +4619,7 @@ Unlocks the view population.
 
 > `protected` **populateWhenVisible**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1171)
+Defined in: [src/ui/datagrid/datagrid.tsx:1300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1300)
 
 Whether the grid should wait until visible before populating data.
 
@@ -4504,7 +4639,7 @@ True when population waits for visibility.
 
 > `protected` **postProcessColumns**(`columns`): `Column`\<`any`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:632](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L632)
+Defined in: [src/ui/datagrid/datagrid.tsx:651](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L651)
 
 Applies defaults and width adjustments to the given columns.
 
@@ -4532,7 +4667,7 @@ The processed columns.
 
 > **prepareSubmit**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1586](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1586)
+Defined in: [src/ui/datagrid/datagrid.tsx:1759](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1759)
 
 Prepares submit arguments in this.view.params by calling this.view.onSubmit if available, or this.handleViewSubmit if not.
 Note that if getGridCanLoad returns false, the prepared arguments might be in an incomplete state.
@@ -4553,7 +4688,7 @@ True when the submit should proceed.
 
 > `protected` **propertyItemsReady**(`itemsData`): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L228)
+Defined in: [src/ui/datagrid/datagrid.tsx:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L231)
 
 Called once property items are available; creates the grid, filter bar,
 pager, quick filters, and restores persisted settings.
@@ -4580,7 +4715,7 @@ Property items and additional items for the grid.
 
 > `protected` **propertyItemsToColumns**(`propertyItems`): `Column`\<`any`\>[]
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1525)
+Defined in: [src/ui/datagrid/datagrid.tsx:1698](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1698)
 
 Converts property items to grid columns, wrapping edit-link columns.
 
@@ -4608,7 +4743,7 @@ The grid columns.
 
 > `protected` **quickFilterChange**(`e`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1880](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1880)
+Defined in: [src/ui/datagrid/datagrid.tsx:2053](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2053)
 
 Handles quick filter changes by persisting settings and refreshing.
 
@@ -4634,7 +4769,7 @@ Change event.
 
 > **refresh**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1598](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1598)
+Defined in: [src/ui/datagrid/datagrid.tsx:1771](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1771)
 
 Refreshes the grid data, waiting for visibility if configured to do so.
 
@@ -4652,7 +4787,7 @@ Refreshes the grid data, waiting for visibility if configured to do so.
 
 > `protected` **refreshIfNeeded**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1618](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1618)
+Defined in: [src/ui/datagrid/datagrid.tsx:1791](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1791)
 
 Refreshes the grid if a refresh was requested while hidden.
 
@@ -4710,7 +4845,7 @@ The rendered contents.
 
 > **resetSettings**(): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2114)
+Defined in: [src/ui/datagrid/datagrid.tsx:2287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2287)
 
 Resets the grid to its initial settings, the ones it had before its saved settings were restored, e.g. its
 columns, their widths, the sorting, the quick filters with their initial values, the filters and the quick search,
@@ -4732,7 +4867,7 @@ Void or a promise that resolves when the saved settings are deleted.
 
 > `protected` **resizeCanvas**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1759](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1759)
+Defined in: [src/ui/datagrid/datagrid.tsx:1932](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1932)
 
 Resizes the underlying grid canvas.
 
@@ -4750,7 +4885,7 @@ Resizes the underlying grid canvas.
 
 > `protected` **restoreSettings**(`settings?`, `flags?`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1952](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1952)
+Defined in: [src/ui/datagrid/datagrid.tsx:2125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2125)
 
 Restores grid settings from the given settings or from storage.
 
@@ -4784,7 +4919,7 @@ Void or a promise that resolves when restoration completes.
 
 > `protected` **restoreSettingsFrom**(`settings`, `flags?`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1988](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1988)
+Defined in: [src/ui/datagrid/datagrid.tsx:2161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2161)
 
 Restores grid state from a persisted settings snapshot.
 
@@ -4816,7 +4951,7 @@ Optional flags; direct restores keep the snapshot as is unless restoreOptions sa
 
 > `protected` **routeDialog**(`itemType`, `dialog`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:423](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L423)
+Defined in: [src/ui/datagrid/entitygrid.ts:425](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L425)
 
 Registers hash-based routing for the specified dialog.
 
@@ -4844,7 +4979,7 @@ Dialog widget to route.
 
 > **rowCount**(): `number`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:809](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L809)
+Defined in: [src/ui/datagrid/datagrid.tsx:828](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L828)
 
 Returns the number of rows in the grid.
 
@@ -4864,7 +4999,7 @@ The row count.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1662](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1662)
+Defined in: [src/ui/datagrid/datagrid.tsx:1835](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1835)
 
 Sets whether the grid is in read-only mode and updates the interface.
 
@@ -4890,7 +5025,7 @@ True to enable read-only mode.
 
 > `protected` **setCriteriaParameter**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1056](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1056)
+Defined in: [src/ui/datagrid/datagrid.tsx:1185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1185)
 
 Sets the Criteria view parameter from the active filter store criteria.
 
@@ -4908,7 +5043,7 @@ Sets the Criteria view parameter from the active filter store criteria.
 
 > `protected` **setEquality**(`field`, `value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1071](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1071)
+Defined in: [src/ui/datagrid/datagrid.tsx:1200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1200)
 
 Sets an equality filter on the view parameters.
 
@@ -4940,7 +5075,7 @@ Equality value.
 
 > `protected` **setFilterBarVisibility**(): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:241](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L241)
+Defined in: [src/ui/datagrid/entitygrid.ts:242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L242)
 
 Shows or hides the filter bar depending on whether active filters exist.
 
@@ -4954,7 +5089,7 @@ Shows or hides the filter bar depending on whether active filters exist.
 
 > **setGridStyle**(`style`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:354](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L354)
+Defined in: [src/ui/datagrid/datagrid.tsx:362](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L362)
 
 Sets what the grid hides of the look its theme gives to grids, which a grid does at its creation from
 [getInitialGridStyle](#getinitialgridstyle). It adds or removes the `slick-no-odd-even`, `slick-no-cell-border` and `slick-no-header-chrome`
@@ -4984,7 +5119,7 @@ given as text, as an enum editor stores it, is accepted.
 
 > `protected` **setIncludeColumnsParameter**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1078](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1078)
+Defined in: [src/ui/datagrid/datagrid.tsx:1207](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1207)
 
 Sets the IncludeColumns view parameter from the grid columns.
 
@@ -5002,7 +5137,7 @@ Sets the IncludeColumns view parameter from the grid columns.
 
 > `protected` **setInitialSortOrder**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:764](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L764)
+Defined in: [src/ui/datagrid/datagrid.tsx:783](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L783)
 
 Applies the default sort order to the grid and view.
 
@@ -5020,7 +5155,7 @@ Applies the default sort order to the grid and view.
 
 > **setItems**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:825](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L825)
+Defined in: [src/ui/datagrid/datagrid.tsx:844](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L844)
 
 Sets the items displayed in the grid.
 
@@ -5042,11 +5177,39 @@ The items to display.
 
 ***
 
+### setSubtitle()
+
+> **setSubtitle**(`value`): `void`
+
+Defined in: [src/ui/datagrid/datagrid.tsx:1447](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1447)
+
+Sets a short subtitle under the title of the grid, e.g. the counts of its records. It is a `div.subtitle-text`
+inside the title element, so it goes where the title goes, e.g. the header of the page, see
+pageHeaderPlacement. A grid without a title shows it once it has one.
+
+#### Parameters
+
+##### value
+
+[`RenderableContent`](../type-aliases/RenderableContent.md)
+
+The subtitle, or null or an empty string to remove it.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`setSubtitle`](DataGrid.md#setsubtitle)
+
+***
+
 ### setTitle()
 
 > **setTitle**(`value`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1277](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1277)
+Defined in: [src/ui/datagrid/datagrid.tsx:1420](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1420)
 
 Sets the grid title text, creating or removing the title element as needed.
 
@@ -5072,7 +5235,7 @@ The title text, or null to remove the title.
 
 > `protected` **setViewParams**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1091](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1091)
+Defined in: [src/ui/datagrid/datagrid.tsx:1220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1220)
 
 Prepares all view parameters and notifies the onSetViewParams subscribers.
 
@@ -5090,7 +5253,7 @@ Prepares all view parameters and notifies the onSetViewParams subscribers.
 
 > `protected` **subDialogDataChange**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1766](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1766)
+Defined in: [src/ui/datagrid/datagrid.tsx:1939](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1939)
 
 Refreshes the grid when a sub-dialog reports a data change.
 
@@ -5101,6 +5264,39 @@ Refreshes the grid when a sub-dialog reports a data change.
 #### Inherited from
 
 [`DataGrid`](DataGrid.md).[`subDialogDataChange`](DataGrid.md#subdialogdatachange)
+
+***
+
+### subscribeRecordsChanged()
+
+> **subscribeRecordsChanged**(`handler`): () => `void`
+
+Defined in: [src/ui/datagrid/datagrid.tsx:1023](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1023)
+
+Calls the handler whenever the records of the list change, e.g. when it is loaded again, so that the dialog
+shows where its record is now. Optional.
+
+#### Parameters
+
+##### handler
+
+() => `void`
+
+The handler.
+
+#### Returns
+
+A function that stops calling it.
+
+> (): `void`
+
+##### Returns
+
+`void`
+
+#### Inherited from
+
+[`DataGrid`](DataGrid.md).[`subscribeRecordsChanged`](DataGrid.md#subscriberecordschanged)
 
 ***
 
@@ -5153,7 +5349,7 @@ The continuation invoked with the result.
 
 > `protected` **transferDialogReadOnly**(`dialog`): `void`
 
-Defined in: [src/ui/datagrid/entitygrid.ts:520](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L520)
+Defined in: [src/ui/datagrid/entitygrid.ts:522](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/entitygrid.ts#L522)
 
 Propagates the grid read-only state to a newly created dialog.
 
@@ -5175,7 +5371,7 @@ Dialog instance to configure.
 
 > `protected` **tryFindQuickFilter**\<`TWidget`\>(`type`, `field`): `TWidget`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:516](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L516)
+Defined in: [src/ui/datagrid/datagrid.tsx:524](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L524)
 
 Tries to find a quick filter widget by field name.
 
@@ -5215,7 +5411,7 @@ The widget instance, or null if not found.
 
 > **updateInterface**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1672](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1672)
+Defined in: [src/ui/datagrid/datagrid.tsx:1845](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1845)
 
 Updates the toolbar interface to reflect the current grid state.
 
@@ -5233,7 +5429,7 @@ Updates the toolbar interface to reflect the current grid state.
 
 > `protected` **useAsync**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:332](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L332)
+Defined in: [src/ui/datagrid/datagrid.tsx:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L340)
 
 Whether the grid should load property items asynchronously.
 
@@ -5278,7 +5474,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **useLayoutTimer**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:372](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L372)
+Defined in: [src/ui/datagrid/datagrid.tsx:380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L380)
 
 Whether the grid should use the layout timer for responsive resizing.
 
@@ -5298,7 +5494,7 @@ True when the layout timer is used.
 
 > `protected` **useNarrowAutoHeight**(): `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L381)
+Defined in: [src/ui/datagrid/datagrid.tsx:389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L389)
 
 Whether the grid is as high as its rows on a narrow screen, so the page scrolls instead of the grid, which a grid
 with the `responsive-height` class is, e.g. of a full height grid page. See [layout](#layout).
@@ -5339,7 +5535,7 @@ True when paging is enabled.
 
 > `protected` **viewDataChanged**(): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:960](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L960)
+Defined in: [src/ui/datagrid/datagrid.tsx:1089](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1089)
 
 Handles view data changes by notifying subscribers and relaying out.
 
@@ -5357,7 +5553,7 @@ Handles view data changes by notifying subscribers and relaying out.
 
 > `protected` **wrapFormatterWithEditLink**(`column`, `item`): `void`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:1444](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1444)
+Defined in: [src/ui/datagrid/datagrid.tsx:1617](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L1617)
 
 Wraps a column formatter with an edit link formatter.
 
@@ -5513,7 +5709,7 @@ only for a class whose own attribute says `"optional"`.
 
 > `static` **propertyItemToQuickFilter**(`item`): [`QuickFilter`](../interfaces/QuickFilter.md)\<`any`, `any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:492](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L492)
+Defined in: [src/ui/datagrid/datagrid.tsx:500](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L500)
 
 Converts a property item to a quick filter definition.
 

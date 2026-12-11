@@ -2,7 +2,7 @@
 
 # Class: RadioButtonEditor\<P\>
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L23)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L29)
 
 An editor that renders a set of radio buttons for enum or lookup values.
 
@@ -28,7 +28,7 @@ Widget props type.
 
 > **new RadioButtonEditor**\<`P`\>(`props`): `RadioButtonEditor`\<`P`\>
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L32)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L38)
 
 Creates a radio button editor.
 
@@ -110,7 +110,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L24)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L30)
 
 #### Implementation of
 
@@ -278,7 +278,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L114)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L129)
 
 Returns the currently selected radio value.
 
@@ -292,7 +292,7 @@ The selected value.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L145)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L160)
 
 Sets the selected radio value.
 
@@ -330,7 +330,7 @@ Adds the widget's CSS class to its DOM node.
 
 > `protected` **addRadio**(`value`, `text`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L94)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L105)
 
 Adds a radio button for the given value and text.
 
@@ -614,7 +614,7 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L153)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L168)
 
 Returns whether the editor is read-only.
 
@@ -634,7 +634,7 @@ True when read-only.
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L102)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L117)
 
 Returns the currently selected radio value.
 
@@ -710,7 +710,7 @@ The matching attribute, or null.
 
 > `protected` **getEnumValues**(`enumType`): `any`[]
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L84)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L95)
 
 Returns the enum values for the given enum type.
 
@@ -895,7 +895,7 @@ The rendered contents.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L161)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L176)
 
 Sets whether the editor is read-only.
 
@@ -921,7 +921,7 @@ True to enable read-only mode.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L122)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L137)
 
 Sets the selected radio value.
 

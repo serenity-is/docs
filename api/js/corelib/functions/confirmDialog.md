@@ -4,7 +4,7 @@
 
 > **confirmDialog**(`message`, `onYes`, `options?`): `Partial`\<[`Dialog`](../classes/Dialog.md)\>
 
-Defined in: [src/base/dialogs.tsx:1173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1173)
+Defined in: [src/base/dialogs.tsx:1237](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1237)
 
 Displays a confirmation dialog with Yes / No (and optional Cancel) buttons.
 

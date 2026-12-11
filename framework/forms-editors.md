@@ -155,6 +155,19 @@ public int? Score { get; set; }
 
 [EditorCssClassAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/EditorCssClassAttribute.md) adds a CSS class to the editor element itself (as opposed to `[CssClass]`, which targets the field container).
 
+### Segmented radio editor
+
+For a small number of short choices, `RadioButtonEditor` can render its options as joined buttons instead of
+ordinary radio buttons. The value is unchanged:
+
+```cs
+[RadioButtonEditor(typeof(Priority), Segmented = true)]
+public Priority? Priority { get; set; }
+```
+
+The client option is `segmented`. See [Editors](../editors/readme.md) and [Toolbar](../grids/toolbar.md#button-types-and-appearance)
+for related segmented controls.
+
 ### Checkbox label position
 
 `BooleanEditorAttribute` / `BooleanEditorOptions` take `LabelPosition`, a
@@ -355,6 +368,24 @@ Form field widths are set with the layout width attributes, which apply Bootstra
 | `ThreeQuarterWidthAttribute` | `col-sm-9` | Three quarters |
 
 All of these derive from [FormWidthAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/FormWidthAttribute.md), which lets you set responsive widths per device size (`XSmall`, `Small`, `Medium`, `Large`) and control whether the width applies to the current field only (`JustThis`) or to all following fields (`UntilNext`).
+
+Labels can be placed above the editors for a whole form, which is useful with columns:
+
+```cs
+[FormScript("Northwind.Order")]
+[LabelPlacement(LabelPlacements.Top)]
+public class OrderForm
+{
+    [HalfWidth]
+    public string? CustomerID { get; set; }
+    [HalfWidth]
+    public int? EmployeeID { get; set; }
+}
+```
+
+The default is `LabelPlacements.Side`. The setting travels in `PropertyItemsData.labelPlacement` and dialogs pass it
+to the property grid. See [PropertyGrid label placement](../editors/propertygrid.md#label-placement) for client and
+application defaults.
 
 ## Editor Add-ons
 

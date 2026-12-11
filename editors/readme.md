@@ -74,9 +74,30 @@ The `PropertyGrid` uses these interfaces to load entity values into editors and 
 | [SelectEditor](../api/js/corelib/classes/SelectEditor.md) | Dropdown from a static list; `setItems(items)` replaces the items at runtime, keeping the value only while it is one of the new items. |
 | [EnumEditor](../api/js/corelib/classes/EnumEditor.md) | Dropdown from an enum or a `StringEnum`; the `flags` option stores the OR of the selected members. |
 | [ComboboxEditor](../api/js/corelib/classes/ComboboxEditor.md) | Combobox with search, the base of the select, enum, lookup and service lookup editors. |
-| [RadioButtonEditor](../api/js/corelib/classes/RadioButtonEditor.md) | Radio button group. |
+| [RadioButtonEditor](../api/js/corelib/classes/RadioButtonEditor.md) | Radio button group; `segmented: true` renders joined buttons for the same value. |
 | [BooleanEditor](../api/js/corelib/classes/BooleanEditor.md) | Checkbox; the `labelPosition` option places the caption after it (`start`, `end`, `endAligned`), and `switch` shows a switch instead. |
 | [CheckTreeEditor](../api/js/corelib/classes/CheckTreeEditor.md) | Checkbox tree. |
+
+### Segmented Controls
+
+For a standalone choice outside a form, corelib exports `Segmented`, a radio group styled as joined buttons:
+
+```ts
+import { Segmented } from "@serenity-is/corelib";
+
+const control = Segmented({
+    name: "status", label: "Status", value: "all",
+    items: [
+        { value: "all", text: "All" },
+        { value: "open", text: "Open", count: 3, countColor: "danger" }
+    ],
+    onChange: value => filterByStatus(value)
+});
+```
+
+Items also accept an icon, hint and disabled state. `SegmentedOption` and `setSegmentedCount` are available for code
+building or updating individual items. The PageKit version remains as a small variant. A form can use
+`RadioButtonEditor` with `segmented: true`; a toolbar has a [segmented button](../grids/toolbar.md#button-types-and-appearance).
 
 ### Combobox Options
 

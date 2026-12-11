@@ -4,7 +4,7 @@
 
 > **hasBSModal**(): `boolean`
 
-Defined in: [src/base/dialogs.tsx:681](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L681)
+Defined in: [src/base/dialogs.tsx:727](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L727)
 
 Determines whether a Bootstrap modal provider is available.
 

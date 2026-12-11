@@ -271,6 +271,18 @@ public interface IRow : IEntityWithJoins
 
 These contracts are what allow request handlers, behaviors, and the UI to operate on any row type without knowing its concrete type.
 
+## Notes and Audit Labels (StartSharp)
+
+`[EntityNotes]` on a row opts its records into the StartSharp Notes tab; `[EntityNotes(false)]` opts them out.
+The feature's Include and Exclude settings can also select rows, and its services, endpoint and client registration
+must be configured. See [Notes on Records](../../startsharp/features/entity-notes.md) for setup and authorization.
+
+`[AuditLabel(nameof(ProductID))]` on a row identifies records in the StartSharp audit log by the named fields, for
+example an order line by its product. Multiple values are joined in order; a foreign key resolves to the related
+record's name after the save commits. Prefer table fields, which are available for updates and deletes; other fields
+are used only if their values are present. `IAuditLog.UpdateLabels` is the post-commit hook for an audit store to
+update event and detail labels; its default implementation does nothing. See [Audit Log](../../startsharp/features/data-audit-log.md).
+
 ## JSON Serialization of Rows
 
 Rows are JSON serializable, so they can be returned from services directly. Serenity provides a custom JSON converter, [RowJsonConverter](../../api/dotnet/Serenity.Net.Services/Serenity.JsonConverters/RowJsonConverter.md), that knows how to serialize and deserialize rows — including only the assigned fields, handling field names, and working with the row's field metadata.

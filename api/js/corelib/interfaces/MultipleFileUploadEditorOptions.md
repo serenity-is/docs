@@ -2,7 +2,7 @@
 
 # Interface: MultipleFileUploadEditorOptions
 
-Defined in: [src/ui/editors/uploadeditors.tsx:517](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L517)
+Defined in: [src/ui/editors/uploadeditors.tsx:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L514)
 
 Options for the [MultipleFileUploadEditor](../classes/MultipleFileUploadEditor.md).
 
@@ -73,7 +73,7 @@ A line under the text of the drop box, e.g. the kind or the size of the files, a
 
 > `optional` **jsonEncodeValue**: `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:519](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L519)
+Defined in: [src/ui/editors/uploadeditors.tsx:516](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L516)
 
 Whether to JSON-encode the value.
 

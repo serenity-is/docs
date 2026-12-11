@@ -419,6 +419,46 @@ Because it's registered before `AddReporting()` (which would otherwise register 
 - `ExecutablePath` — use an already-installed browser executable instead of downloading one.
 - `CustomArgs` — extra command-line arguments passed to the browser.
 
+### Chrome Does Not Start on Ubuntu 23.10 or Later
+
+On Ubuntu 23.10 and later, AppArmor does not let a program use unprivileged user namespaces unless it has a profile
+that allows it, and the sandbox of Chrome needs them. The Chrome that is downloaded has no such profile, so the first
+PDF fails with an error like this:
+
+```text
+PuppeteerSharp.ProcessException: Failed to launch browser! The browser process exited with code 134.
+FATAL:content/browser/zygote_host/zygote_host_impl_linux.cc ... No usable sandbox! If you are running on Ubuntu 23.10+
+or another Linux distro that has disabled unprivileged user namespaces with AppArmor, see ...
+```
+
+It can also start after an update of the packages, as a new version of PuppeteerSharp downloads a new version of
+Chrome into another folder.
+
+Add a profile for the downloaded Chrome, e.g. `/etc/apparmor.d/myapp-chrome`, with the folder of your application.
+The `*` is for the version, so that the next download is covered too:
+
+```text
+abi <abi/4.0>,
+include <tunables/global>
+
+profile myapp-chrome /var/www/myapp/App_Data/chrome/Chrome/*/chrome-linux64/chrome flags=(unconfined) {
+  userns,
+  include if exists <local/myapp-chrome>
+}
+```
+
+Then load it, and restart the application:
+
+```bash
+sudo apparmor_parser -r /etc/apparmor.d/myapp-chrome
+```
+
+The path is the one in the error, under `DownloadPath` if you set it. A browser that is installed with the packages of
+the system, and set as `ExecutablePath`, has a profile of its own and does not need this.
+
+`"CustomArgs": ["--no-sandbox"]` also makes Chrome start, but it then runs without its sandbox, so prefer the profile
+on a server. In a container, where user namespaces are often not available at all, `--no-sandbox` is the usual choice.
+
 ## See Also
 
 - [Service Endpoints](service_endpoints.md)

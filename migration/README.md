@@ -12,9 +12,7 @@ Meanwhile, an `upgrade (or migration)` involves breaking changes and there will 
 
 If you *update* Serenity packages and see that something does not work as it should, you should visit the *Migrations* section on this site to understand what to do. It is also a good idea to visit this site before *trying an update* to see if there are any breaking changes.
 
-Premium StartSharp customers can use the [`stargen`](stargen.md) tool to automate *updates* and *upgrades* if any.
-
-* [Updating/Upgrading Using Stargen](stargen.md)
+To upgrade a project to a new version, including the changes of the template and of your own code, see [Upgrading Your Project](upgrading.md). It also has a prompt for your AI agent.
 
 ## Identifying Packages to Update
 
@@ -151,9 +149,7 @@ If you don't see an upgrade on the `Migration` or `Release Notes` sections, ther
 
 Since version 6.1.8 we are no longer providing separate migration guides and all the required changes are listed under the `Release Notes` section, which you may also find under the navigation. You should also check the [Serenity Change Log](https://github.com/serenity-is/Serenity/blob/master/CHANGELOG.md) for information about changes, and non-mandatory fixes that you might need to apply.
 
-StartSharp customers should see the following document and use *Stargen* tool to automate the update / upgrade process:
+See [Upgrading Your Project](upgrading.md) for the steps, and [Serene to StartSharp](serene-to-startsharp.md) to switch a Serene project to StartSharp.
 
-* [Upgrading / Updating using Stargen](stargen.md)
-
-> [Stargen](stargen.md) automates all updates listed here in addition to upgrades. In a feature version it will also be able to convert a *Serene* project to *StartSharp* one by adding missing features.
+> [Stargen](stargen.md) automates only the older upgrades listed under this section.
 

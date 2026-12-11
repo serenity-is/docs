@@ -220,6 +220,8 @@
   * [FAQ](startsharp/faq.md)
 * Migration
   * [Introduction](migration/README.md)
+  * [Upgrading Your Project](migration/upgrading.md)
+  * [Serene to StartSharp](migration/serene-to-startsharp.md)
   * [Stargen](migration/stargen.md)
   * [6.0.0 to 6.1.6](migration/v6-0-0-to-v6-1-6.md)
   * [5.2.3 to 6.0.0](migration/v5-2-3-to-v6-0-0.md)
@@ -229,8 +231,6 @@
   * [5.0.12 to 5.0.20](migration/v5-0-12-to-v5-0-20.md)
   * [3.14.x to 5.0.12](migration/v3-to-v5.md)
   * [Asp.Net MVC to Core](migration/mvc-to-core.md)
-  * [Serene to StartSharp (Migrate)](startsharp/serene-upgrade-migrate.md)
-  * [Serene to StartSharp (Inplace)](startsharp/serene-upgrade-inplace.md)
 
 * Release Notes
   * [10.14.0 - 2026/12/11](release-notes/10.14.0.md)

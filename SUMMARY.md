@@ -193,6 +193,7 @@
     * [Excel Style Filtering](startsharp/features/excel-style-filtering.md)
     * [Drag & Drop Grouping](startsharp/features/drag-drop-grouping.md)
     * [Customizable Summaries](startsharp/features/customizable-summaries.md)
+    * [Expandable Row Details](startsharp/features/row-details.md)
     * [Email Client (React Based)](startsharp/features/email-client.md)
     * [Data Explorer](startsharp/features/data-explorer.md)
     * [Audit Log](startsharp/features/data-audit-log.md)

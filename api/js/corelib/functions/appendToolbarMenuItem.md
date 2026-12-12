@@ -4,7 +4,7 @@
 
 > **appendToolbarMenuItem**(`menu`, `tb`): `HTMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:610](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L610)
+Defined in: [src/ui/widgets/toolbar.tsx:640](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L640)
 
 Adds the item of a button to a menu, after a divider if the button has a separator, or is the first one of the
 `danger` kind after others.

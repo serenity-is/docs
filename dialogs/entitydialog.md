@@ -112,9 +112,23 @@ The standard toolbar buttons show a confirmation before calling these methods; D
 | **Localization** | Toggles the localization fields. |
 
 Duplicate retains the `clone` action, `clone-button` class, `cloneToolButton` helper and
-`Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+Enter (Command+Enter on a Mac) and Alt+S;
-Save & Keep Open has Ctrl+S (Command+S) and Alt+A. The browser's save dialog is suppressed when the shortcut
+`Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+S (Command+S on a Mac) and Alt+S;
+Save & Keep Open has Ctrl+Shift+S (Command+Shift+S) and Alt+A. The browser's save dialog is suppressed when the shortcut
 activates the button, and keys already handled by an editor are not handled again.
+
+Escape closes a dialog, also one that is opened as a panel, unless something else uses the key: an open list, calendar or
+menu, or a cell that is edited. Unsaved changes are still asked about. Set `closeOnEscape` to false to turn it off:
+
+```ts
+protected override getDialogOptions() {
+    const opt = super.getDialogOptions();
+    opt.closeOnEscape = false;
+    return opt;
+}
+```
+
+To change the default for panels and modals, set `Dialog.defaults.closeOnEscape = false` in your script initialization.
+By default, Escape closes the dialogs that have a close button.
 
 Each button's visibility and disabled state are controlled by the dialog's mode and permissions:
 

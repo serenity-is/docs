@@ -24,7 +24,7 @@ The addon, as its source gave it.
 
 Defined in: [src/ui/dialogs/dialogaddons.tsx:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L56)
 
-The entity dialog.
+The entity dialog, or null when a page shows the addon, see [DialogAddons.createContext](../@serenity-is/namespaces/DialogAddons/functions/createContext.md).
 
 ***
 

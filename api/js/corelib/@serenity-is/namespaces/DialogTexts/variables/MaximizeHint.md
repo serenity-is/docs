@@ -4,6 +4,6 @@
 
 > `const` **MaximizeHint**: `string`
 
-Defined in: [src/base/dialogs.tsx:888](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L888)
+Defined in: [src/base/dialogs.tsx:897](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L897)
 
 Hint for maximizing dialogs.

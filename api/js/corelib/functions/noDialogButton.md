@@ -4,7 +4,7 @@
 
 > **noDialogButton**(`opt?`): [`DialogButton`](../interfaces/DialogButton.md)
 
-Defined in: [src/base/dialogs.tsx:828](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L828)
+Defined in: [src/base/dialogs.tsx:837](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L837)
 
 Creates a dialog button which, by default, has "No" as the caption (localized) and "no" as the result.
 

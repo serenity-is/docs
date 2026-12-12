@@ -94,4 +94,4 @@ Initializes a new instance of the class.
 * interface [IRow](../Serenity.Data/IRow.md)
 * class [ListRequest](./ListRequest.md)
 * class [ListResponse&lt;T&gt;](./ListResponse-1.md)
-* **Source:** *[ListRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/6144b41ef39a82d81dd7e4950b256ff86e79a141/src/services/RequestHandlers/List/ListRequestHandlerBase.cs)*
+* **Source:** *[ListRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/9671de805ef25b65f6bbbcd7f094acf64b522b69/src/services/RequestHandlers/List/ListRequestHandlerBase.cs)*

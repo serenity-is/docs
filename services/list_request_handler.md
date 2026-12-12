@@ -563,6 +563,9 @@ var request = new ListRequest
 
 The suppression flag is internal and is never bound from JSON (clients cannot bypass the limits). Some built-in server side list operations (e.g. master/detail and linking set relation loads) call this automatically.
 
+The [List export filter](../grids/exporting.md) also suppresses these paging limits. It applies its own `MaxRows` limit
+and refuses oversized exports instead of returning a partial file.
+
 > **Warning:** Do not enable `DefaultPageSize` / `MaxPageSize` without auditing existing list usages, and avoid low values — grids without a pager will be truncated with no way to reach the remaining rows.
 
 ### Excluding the Total Count by Default

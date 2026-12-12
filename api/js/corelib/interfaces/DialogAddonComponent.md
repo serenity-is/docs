@@ -2,7 +2,7 @@
 
 # Interface: DialogAddonComponent
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L75)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L87)
 
 A component that an addon shows in a tab or a dialog.
 
@@ -12,7 +12,7 @@ A component that an addon shows in a tab or a dialog.
 
 > `optional` **destroy**(): `void`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L85)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L97)
 
 Called when the dialog is closed.
 
@@ -26,7 +26,7 @@ Called when the dialog is closed.
 
 > `optional` **hasUnsavedChanges**(): `boolean`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L83)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L95)
 
 Whether it has something that is written but not saved, e.g. a note that is not added yet. The dialog then asks
 before it is closed or another record is loaded, as it does for the unsaved changes of its form, when it uses
@@ -42,7 +42,7 @@ the unsaved changes guard.
 
 > `optional` **update**(`context`): `void`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L77)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L89)
 
 Called when the dialog loads another record, e.g. the next one, to show it.
 

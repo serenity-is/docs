@@ -4,7 +4,7 @@
 
 > **GridLayoutInfo** = `object`
 
-Defined in: [src/core/isleekgrid.ts:563](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L563)
+Defined in: [src/core/isleekgrid.ts:569](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L569)
 
 Summarized description of the grid's layout and pinning support/counters.
 
@@ -14,7 +14,7 @@ Summarized description of the grid's layout and pinning support/counters.
 
 > **frozenBottomRows**: `number`
 
-Defined in: [src/core/isleekgrid.ts:567](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L567)
+Defined in: [src/core/isleekgrid.ts:573](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L573)
 
 Number of rows frozen at the bottom.
 
@@ -24,7 +24,7 @@ Number of rows frozen at the bottom.
 
 > **frozenTopRows**: `number`
 
-Defined in: [src/core/isleekgrid.ts:565](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L565)
+Defined in: [src/core/isleekgrid.ts:571](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L571)
 
 Number of rows frozen at the top.
 
@@ -34,7 +34,7 @@ Number of rows frozen at the top.
 
 > **pinnedEndCols**: `number`
 
-Defined in: [src/core/isleekgrid.ts:571](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L571)
+Defined in: [src/core/isleekgrid.ts:577](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L577)
 
 Number of columns pinned at the end side.
 
@@ -44,7 +44,7 @@ Number of columns pinned at the end side.
 
 > **pinnedStartCols**: `number`
 
-Defined in: [src/core/isleekgrid.ts:569](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L569)
+Defined in: [src/core/isleekgrid.ts:575](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L575)
 
 Number of columns pinned at the start side.
 
@@ -54,7 +54,7 @@ Number of columns pinned at the start side.
 
 > **supportFrozenBottom**: `boolean`
 
-Defined in: [src/core/isleekgrid.ts:575](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L575)
+Defined in: [src/core/isleekgrid.ts:581](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L581)
 
 Whether the layout engine supports bottom-frozen rows.
 
@@ -64,7 +64,7 @@ Whether the layout engine supports bottom-frozen rows.
 
 > **supportFrozenRows**: `boolean`
 
-Defined in: [src/core/isleekgrid.ts:573](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L573)
+Defined in: [src/core/isleekgrid.ts:579](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L579)
 
 Whether the current layout engine supports frozen rows.
 
@@ -74,7 +74,7 @@ Whether the current layout engine supports frozen rows.
 
 > **supportPinnedCols**: `boolean`
 
-Defined in: [src/core/isleekgrid.ts:577](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L577)
+Defined in: [src/core/isleekgrid.ts:583](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L583)
 
 Whether the layout engine supports pinned columns.
 
@@ -84,6 +84,6 @@ Whether the layout engine supports pinned columns.
 
 > **supportPinnedEnd**: `boolean`
 
-Defined in: [src/core/isleekgrid.ts:579](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L579)
+Defined in: [src/core/isleekgrid.ts:585](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L585)
 
 Whether the layout engine supports end-pinned columns.

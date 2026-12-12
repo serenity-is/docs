@@ -99,7 +99,7 @@ DialogAddons.registerComponent("MyApp.CustomerNotes", (host, context) => {
 ```
 
 The context has the dialog, the addon, the entity type, the ID and the record of the dialog, and the options of the addon
-with their placeholders filled. A tab creates its component when it is shown first.
+with their placeholders filled. The dialog is null on a page without one (see below). A tab creates its component when it is shown first.
 
 A tab component can call `context.setCount(count)` to show a count by its title; null or zero removes it. To show a
 count before the tab is opened, pass a third argument to `registerComponent`:
@@ -111,7 +111,8 @@ DialogAddons.registerComponent("MyApp.Attachments", (host, context) => new Attac
 ```
 
 The `count` callback runs for each record until the component is created; the component then sets its own count.
-Counts are cleared on record changes or failure, and new records have none. A component can also implement
+Counts are cleared on record changes. If a reload fails, the previous count for the same record stays; new records have
+none by default. A component can also implement
 `hasUnsavedChanges(): boolean` to tell the dialog's [unsaved changes guard](entitydialog.md#unsaved-changes-guard)
 about independently saved work such as a draft. It is checked even in view mode and on save-close.
 
@@ -121,6 +122,37 @@ about independently saved work such as a draft. It is checked even in view mode 
 DialogAddons.addSource(entityType => entityType === "Northwind.Order" ?
     [{ Key: "Print", Placement: "menu", Title: "Print", Url: "~/Northwind/OrderPrint/{OrderID}" }] : []);
 ```
+
+## Addons on Other Pages
+
+The [User Management page](../startsharp/features/user-management-page.md) and the Roles page show the addons of their rows
+without a dialog. Your own pages can fetch and place tab components for a record:
+
+```ts
+for (const addon of await DialogAddons.getAddons("Northwind.Order")) {
+    if ((addon.Placement || "tab").toLowerCase() !== "tab" || !DialogAddons.supportsPages(addon))
+        continue;
+    const context = DialogAddons.createContext(addon, { entityType: "Northwind.Order", entityId: order.OrderID, entity: order });
+    const component = DialogAddons.createComponent(addTab(DialogAddons.getTitle(addon)), context);
+    // retain the component and call update or destroy when the record changes or the page closes
+}
+```
+
+Only the components that can do without a dialog are shown on such pages. Tell it as you register one:
+
+```ts
+DialogAddons.registerComponent("MyApp.Attachments", (host, context) => new AttachmentsView(host, context), { pages: true });
+```
+
+The components of the Notes and History tabs have it. `DialogAddons.supportsPages(addon)` checks that a component is
+registered and supports pages. A component with `pages: true` should check `context.dialog` before it uses it.
+
+`getCount(context)` gives the count before a component is created. It returns `null` when there is no count and
+`undefined` when the callback fails, so a page can keep the previous count on failure. Pass a `setCount` callback to
+`createContext` for the component to update its count.
+
+For button and menu addons, `open(context)` opens the URL or component. URL addons do not need a registered component.
+A page places these actions itself. The handler passed to `enableAutoRegister` applies to dialogs, not pages.
 
 ## The Building Blocks
 

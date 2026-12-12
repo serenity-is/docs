@@ -1,8 +1,8 @@
 ﻿# Audit Log
 
 The audit log of StartSharp records who did what, when and from where: the inserts, updates and deletes of the records,
-with the old and new values of their fields, and the events of the accounts, e.g. the sign-ins, the failed sign-ins and
-the password changes. An administrator sees them all on the Audit Log page, and a user who may see the history of a
+with the old and new values of their fields, the changes of the permissions and the roles, and the events of the
+accounts, e.g. the sign-ins, the failed sign-ins and the password changes. An administrator sees them all on the Audit Log page, and a user who may see the history of a
 record sees it on the History tab of its dialog.
 
 ![The Audit Log page](img/audit-log.png)
@@ -61,7 +61,8 @@ The `AuditLog:DataAudit` settings change which rows are logged, without changing
 So the order is: `Exclude`, `Include`, the attribute of the row, a capture log, and the mode. The rows of the audit log
 itself and the rows without an ID are never logged. A change of the settings applies after the application restarts.
 
-These settings are only about the changes of the records: the events of the accounts are logged anyway.
+These settings are only about the changes of the records: the events of the accounts and the changes of the permissions
+and the roles are logged anyway.
 
 ### Which Fields
 
@@ -85,6 +86,23 @@ of the master, with the name of the line, or its type and ID when its name field
 *Order Detail 35 · Quantity*. A detail record that is saved on its own is
 logged as an update of its master.
 
+### Permission Changes
+
+The changes of who can do what are logged as *Permission change* events:
+
+- The permissions added to and removed from a role, on the role.
+- The permissions granted to, revoked from, or no longer set for a user, on the user.
+- The roles given to and taken from a user, on both the user and the role, so that the history of each shows them. Adding
+  a user to a role writes two events, with the same request.
+- What goes with a role or a user that is deleted, before the event of the delete.
+
+The handlers of the `Administration` module write them with the methods of the `PermissionAuditHelper` class. If your
+own code changes the `RolePermissions`, `UserPermissions` or `UserRoles` table, call them too:
+
+```cs
+auditLog?.WriteUserRoles(uow, added: [(userId, roleId)], removed: []);
+```
+
 ## The Audit Log Page
 
 The Audit Log page (`Administration/AuditLog`) lists the events, newest first, grouped by day, with a chart of the
@@ -95,7 +113,7 @@ record, and open the record.
 
 ## The History of a Record
 
-The dialog of a logged row has a History tab, with the events of its record grouped by day, the changes of each, and
+The dialog of a logged row, and the page of a user or a role, has a History tab, with the events of its record grouped by day, the changes of each, and
 filters by field and by person.
 
 ![The History tab of an order](img/audit-log-history.png)
@@ -123,6 +141,9 @@ auditLog.Write(new AuditEvent
     Changes = [new AuditChange { FieldName = "Status", OldValue = "Open", NewValue = "Approved" }]
 });
 ```
+
+With a unit of work and the type of the row that it changes, `auditLog.Write(auditEvent, uow, typeof(OrderRow))`, the
+event is only written if the unit of work commits.
 
 The user, the address and the request are filled from the current request when the event doesn't set them.
 

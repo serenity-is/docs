@@ -4,6 +4,6 @@
 
 > `const` **YesButton**: `string`
 
-Defined in: [src/base/dialogs.tsx:923](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L923)
+Defined in: [src/base/dialogs.tsx:932](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L932)
 
 Text for the "Yes" button in dialogs.

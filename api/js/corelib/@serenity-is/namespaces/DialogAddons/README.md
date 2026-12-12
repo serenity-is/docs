@@ -10,7 +10,15 @@ and the components of the tabs from [DialogAddons.registerComponent](functions/r
 ## Functions
 
 - [addSource](functions/addSource.md)
+- [createComponent](functions/createComponent.md)
+- [createContext](functions/createContext.md)
 - [enableAutoRegister](functions/enableAutoRegister.md)
 - [fillTemplate](functions/fillTemplate.md)
+- [getAddons](functions/getAddons.md)
+- [getCount](functions/getCount.md)
+- [getTitle](functions/getTitle.md)
+- [hasComponent](functions/hasComponent.md)
+- [open](functions/open.md)
 - [registerComponent](functions/registerComponent.md)
 - [reset](functions/reset.md)
+- [supportsPages](functions/supportsPages.md)

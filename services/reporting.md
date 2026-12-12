@@ -84,6 +84,9 @@ var report = reportFactory.Create<CustomerGrossSalesReport>(r => {
 
 [`IExcelExporter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IExcelExporter.md) exports data to an Excel file, deriving columns from a columns type via [`ReportColumnConverter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumnConverter.md). The [`GenerateCsvRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateCsvRequest.md) and [`GenerateExcelFileRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateExcelFileRequest.md) models are the request shapes for the CSV/Excel export endpoints.
 
+To export a List service without defining a report, use the List export filter. It supports Excel and CSV, applies the
+List's filters and permissions, and has its own row limit. See [Exporting Lists](../grids/exporting.md).
+
 The report toolbar has a CSV export button next to Excel, and structured reports (see below) can be exported to CSV with
 their main table.
 

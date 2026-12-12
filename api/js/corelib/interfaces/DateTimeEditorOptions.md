@@ -2,7 +2,7 @@
 
 # Interface: DateTimeEditorOptions
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:515](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L515)
+Defined in: [src/ui/editors/datetimeeditor.tsx:517](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L517)
 
 Options for the [DateTimeEditor](../classes/DateTimeEditor.md).
 
@@ -12,7 +12,7 @@ Options for the [DateTimeEditor](../classes/DateTimeEditor.md).
 
 > `optional` **endHour**: `any`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:519](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L519)
+Defined in: [src/ui/editors/datetimeeditor.tsx:521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L521)
 
 Ending hour for the time select (0-23).
 
@@ -22,7 +22,7 @@ Ending hour for the time select (0-23).
 
 > `optional` **inputOnly**: `boolean`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:533](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L533)
+Defined in: [src/ui/editors/datetimeeditor.tsx:535](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L535)
 
 Whether to render as a plain input without picker UI.
 
@@ -32,7 +32,7 @@ Whether to render as a plain input without picker UI.
 
 > `optional` **intervalMinutes**: `any`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L521)
+Defined in: [src/ui/editors/datetimeeditor.tsx:523](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L523)
 
 Interval in minutes between time options.
 
@@ -42,7 +42,7 @@ Interval in minutes between time options.
 
 > `optional` **maxValue**: `string`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L525)
+Defined in: [src/ui/editors/datetimeeditor.tsx:527](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L527)
 
 Maximum allowed date-time as an ISO string.
 
@@ -52,7 +52,7 @@ Maximum allowed date-time as an ISO string.
 
 > `optional` **minValue**: `string`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:523](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L523)
+Defined in: [src/ui/editors/datetimeeditor.tsx:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L525)
 
 Minimum allowed date-time as an ISO string.
 
@@ -62,7 +62,7 @@ Minimum allowed date-time as an ISO string.
 
 > `optional` **seconds**: `boolean`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:531](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L531)
+Defined in: [src/ui/editors/datetimeeditor.tsx:533](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L533)
 
 Whether to include seconds in the time picker.
 
@@ -72,7 +72,7 @@ Whether to include seconds in the time picker.
 
 > `optional` **sqlMinMax**: `boolean`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:535](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L535)
+Defined in: [src/ui/editors/datetimeeditor.tsx:537](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L537)
 
 Whether to apply SQL min/max date bounds.
 
@@ -82,7 +82,7 @@ Whether to apply SQL min/max date bounds.
 
 > `optional` **startHour**: `any`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:517](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L517)
+Defined in: [src/ui/editors/datetimeeditor.tsx:519](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L519)
 
 Starting hour for the time select (0-23).
 
@@ -92,7 +92,7 @@ Starting hour for the time select (0-23).
 
 > `optional` **useUtc**: `boolean`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:529](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L529)
+Defined in: [src/ui/editors/datetimeeditor.tsx:531](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L531)
 
 Whether to store and display values in UTC.
 
@@ -102,6 +102,6 @@ Whether to store and display values in UTC.
 
 > `optional` **yearRange**: `string`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:527](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L527)
+Defined in: [src/ui/editors/datetimeeditor.tsx:529](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L529)
 
 Year range for the date picker (e.g. "-100:+50").

@@ -18,7 +18,11 @@ public class MovieColumns
 }
 ```
 
-The LinkingSetRelation will automatically handle equality filtering for its field, making it work seamlessly. We could conclude this topic here, but to provide a sample of defining custom list requests and handling filtering when there is no LinkingSetRelation behavior available, let's continue with the steps below.
+The `LinkingSetRelation` handles the quick filter's equality request. `GenreList` is `[NotMapped]`, so it is not offered
+in the advanced filter fields by default. The explicit `[QuickFilter]` still creates the quick filter.
+
+To see how to define a custom request and filter when no `LinkingSetRelation` behavior is available, continue with the
+steps below.
 
 ## Declaring the MovieListRequest Type
 
@@ -39,10 +43,23 @@ In this file, we've introduced a *Genres* property within our list request objec
 
 ## Modifying Request Handlers/Endpoint for the New Request Type
 
-To ensure that our list handler and service can utilize our new list request type, we need to make changes in a few places. Let's start with *MovieDB/Movie/RequestHandlers/MovieListHandler.cs*, where we'll change the type for the `MyRequest` alias to our new `MovieListRequest` type:
+To use the new request in the handler and service, edit *MovieDB/Movie/RequestHandlers/MovieListHandler.cs*. Add an
+alias for `MovieListRequest`:
 
 ```cs
 using MyRequest = MovieTutorial.MovieDB.MovieListRequest;
+```
+
+Replace `ListRequest` with `MyRequest` in both the `IMovieListHandler` interface and the `MovieListHandler` base class:
+
+```cs
+public interface IMovieListHandler : IListHandlerAsync<MyRow, MyRequest, ListResponse<MyRow>> { }
+
+public class MovieListHandler(IRequestContext context) :
+    ListRequestHandlerAsync<MyRow, MyRequest, ListResponse<MyRow>>(context), IMovieListHandler
+{
+    // ...
+}
 ```
 
 Additionally, we need to make a minor adjustment in *MovieEndpoint.cs*, which represents the actual web service, by replacing `ListRequest` references in `List` and `ListExcel` methods with `MovieListRequest`:

@@ -17,6 +17,7 @@ public class TabularDataReport : IDataOnlyReport
 | const [CacheGroupKey](TabularDataReport/CacheGroupKey.md) | A group key for caching. |
 | static [FromPropertyItem](TabularDataReport/FromPropertyItem.md)(…) | Creates a [`ReportColumn`](./ReportColumn.md) from a PropertyItem |
 | static [GetColumnListFor](TabularDataReport/GetColumnListFor.md)(…) | Extracts report columns from a columns type |
+| static [GetPropertyItemsFor](TabularDataReport/GetPropertyItemsFor.md)(…) | Gets the property items of a columns type, after its customization, if any |
 
 ## Protected Members
 
@@ -32,4 +33,4 @@ public class TabularDataReport : IDataOnlyReport
 ## See Also
 
 * interface [IDataOnlyReport](./IDataOnlyReport.md)
-* **Source:** *[TabularDataReport.cs](https://github.com/serenity-is/Serenity/blob/dfc36d281396433b9fb533e17d3860d79b2b4732/src/services/Reporting/DataReport/TabularDataReport.cs)*
+* **Source:** *[TabularDataReport.cs](https://github.com/serenity-is/Serenity/blob/db6097f4508182f32ca00f9935b23aee0786c264/src/services/Reporting/DataReport/TabularDataReport.cs)*

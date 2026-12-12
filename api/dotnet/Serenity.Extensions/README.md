@@ -171,6 +171,7 @@
 | class [PasswordStrengthRulesDataScript](./Serenity.Extensions/PasswordStrengthRulesDataScript.md) | This declares a dynamic script with key 'PasswordStrengthRules' that will be available from client side. |
 | static class [PasswordStrengthValidationTexts](./Serenity.Extensions/PasswordStrengthValidationTexts.md) | Local text keys for password strength validation. |
 | class [PasswordStrengthValidator](./Serenity.Extensions/PasswordStrengthValidator.md) | Validates passwords against the configured password strength rules. |
+| static class [PdfExportTexts](./Serenity.Extensions/PdfExportTexts.md) | The messages of the PdfExportHelper. |
 | static class [PermissionGrantDefaults](./Serenity.Extensions/PermissionGrantDefaults.md) | Collects the tiers that the permission keys declare with [`PermissionGrantTierAttribute`](./Serenity.Extensions/PermissionGrantTierAttribute.md), in the NestedPermissionKeysAttribute classes and the classes nested in them. |
 | enum [PermissionGrantDenial](./Serenity.Extensions/PermissionGrantDenial.md) | Why the current user can't grant a permission, or change the account of a user, see [`IPermissionGrantValidator`](./Serenity.Extensions/IPermissionGrantValidator.md). |
 | class [PermissionGrantListRequest](./Serenity.Extensions/PermissionGrantListRequest.md) | The request of the permissions that the current user can't grant or revoke. |
@@ -281,6 +282,8 @@
 
 | public type | description |
 | --- | --- |
+| class [CsvExporter](./Serenity.Reporting/CsvExporter.md) | Default implementation of [`ICsvExporter`](./Serenity.Reporting/ICsvExporter.md). |
+| class [CsvExportOptions](./Serenity.Reporting/CsvExportOptions.md) | Options of a CSV export, see [`ICsvExporter`](./Serenity.Reporting/ICsvExporter.md). |
 | class [DataReportExcelRenderer](./Serenity.Reporting/DataReportExcelRenderer.md) | Default implementation of IDataReportExcelRenderer that renders a data report to an Excel package. |
 | class [DefaultReportRetrieveHandler](./Serenity.Reporting/DefaultReportRetrieveHandler.md) | Default implementation for report retrieve handler |
 | class [DefaultReportTreeFactory](./Serenity.Reporting/DefaultReportTreeFactory.md) | Default implementation of [`IReportTreeFactory`](./Serenity.Reporting/IReportTreeFactory.md). |
@@ -289,7 +292,14 @@
 | class [HtmlReportCallbackUrlBuilder](./Serenity.Reporting/HtmlReportCallbackUrlBuilder.md) | Default implementation for IHtmlReportRenderUrlBuilder |
 | class [HtmlReportCallbackUrlInterceptor](./Serenity.Reporting/HtmlReportCallbackUrlInterceptor.md) | Implementation for IReportCallbackInterceptor that uses callback report cookie to impersonate / transient grant permissions |
 | class [HtmlReportPdfRenderer](./Serenity.Reporting/HtmlReportPdfRenderer.md) | Default implementation for IHtmlReportPdfRenderer |
+| interface [ICsvExporter](./Serenity.Reporting/ICsvExporter.md) | Exports data to CSV, with the values in a form that does not depend on a culture: dates as yyyy-MM-dd, date and times as ISO 8601, and numbers with a dot. |
 | interface [IReportTreeFactory](./Serenity.Reporting/IReportTreeFactory.md) | Abstraction for a factory that builds report trees. |
+| class [ListExportAttribute](./Serenity.Reporting/ListExportAttribute.md) | Changes how [`ListExportFilter`](./Serenity.Reporting/ListExportFilter.md) exports the List calls of an endpoint or of one of its actions, e.g. `[ListExport(false)]` to not allow it, or `[ListExport(Permission = "Northwind:Export")]` to require a permission for it. One on an action is used instead of one on its endpoint. |
+| class [ListExportColumnsTypes](./Serenity.Reporting/ListExportColumnsTypes.md) | Finds the columns types of exports by their keys, which are the keys of their columns scripts, with the permissions of those scripts. |
+| class [ListExportFilter](./Serenity.Reporting/ListExportFilter.md) | Turns a List call into an Excel or CSV file of the records it returns, when the request has the [`HeaderName`](./Serenity.Reporting/ListExportFilter/HeaderName.md) header. The List action runs as it is, with its own request type, handler, permissions and filters, so the file has the records that the list shows. A request for all records (a Take of zero), or for more than [`MaxRows`](./Serenity.Reporting/ListExportOptions/MaxRows.md), is limited to that, and an export that has more is refused. The paging limits of the request handler, e.g. MaxPageSize, do not apply to an export, as its own limit replaces them. |
+| class [ListExportInfoResponse](./Serenity.Reporting/ListExportInfoResponse.md) | The answer of [`ListExportFilter`](./Serenity.Reporting/ListExportFilter.md) to a request with `format=info` in its header: how many records the list request matches, and the limits that apply to exporting them. The List call runs without returning its records, so the count has the filters, permissions and handler of the list. |
+| class [ListExportOptions](./Serenity.Reporting/ListExportOptions.md) | Options of [`ListExportFilter`](./Serenity.Reporting/ListExportFilter.md), which turns a List call into an Excel or CSV file, read from the "ListExport" section of the settings. |
+| static class [ListExportTexts](./Serenity.Reporting/ListExportTexts.md) | The messages of [`ListExportFilter`](./Serenity.Reporting/ListExportFilter.md). |
 | class [ReportRetrieveResult](./Serenity.Reporting/ReportRetrieveResult.md) | Extending Serenity ReportRetrieveResponse class to add extra information |
 
 ## Serenity.Web namespace

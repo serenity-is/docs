@@ -4,7 +4,7 @@
 
 > **hasUIDialog**(): `boolean`
 
-Defined in: [src/base/dialogs.tsx:735](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L735)
+Defined in: [src/base/dialogs.tsx:744](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L744)
 
 Determines whether the jQuery UI dialog provider is available.
 

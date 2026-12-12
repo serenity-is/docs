@@ -4,7 +4,7 @@
 
 > **ToolButtonInActionsMenu** = `boolean` \| `"sm"` \| `"md"` \| `"lg"` \| `"xl"` \| `"xxl"` \| `number` \| `"narrow"`
 
-Defined in: [src/ui/widgets/toolbar.tsx:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L102)
+Defined in: [src/ui/widgets/toolbar.tsx:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L128)
 
 Whether a toolbar button goes into the actions menu of its toolbar, see `ToolButton.inActionsMenu`: true for
 always, or the width of the toolbar it goes into the menu below, as one of the Bootstrap breakpoints (`sm` 576,

@@ -4,7 +4,7 @@
 
 > **ToolbarButton**(`tb`): `HTMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:628](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L628)
+Defined in: [src/ui/widgets/toolbar.tsx:658](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L658)
 
 Creates a toolbar button element from the given props.
 

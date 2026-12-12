@@ -1,0 +1,18 @@
+# TextKeys.Controls class
+**namespace:** *[Serenity.Extensions.MVC](../README.md#serenity.extensions.mvc-namespace)*   **assembly**: *[Serenity.Extensions](../README.md)*
+
+The text keys under "Controls".
+
+```csharp
+public static class Controls
+```
+
+## Public Members
+
+| name | description |
+| --- | --- |
+| static class [PdfExport](TextKeys.Controls.PdfExport.md) | The text keys under "Controls.PdfExport". |
+
+## See Also
+
+* class [TextKeys](./TextKeys.md)

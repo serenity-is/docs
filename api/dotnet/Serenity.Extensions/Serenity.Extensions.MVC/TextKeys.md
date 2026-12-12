@@ -11,6 +11,7 @@ public static class TextKeys
 
 | name | description |
 | --- | --- |
+| static class [Controls](TextKeys.Controls.md) | The text keys under "Controls". |
 | static class [Db](TextKeys.Db.md) | The text keys under "Db". |
 | static class [Emails](TextKeys.Emails.md) | The text keys under "Emails". |
 | static class [Forms](TextKeys.Forms.md) | The text keys under "Forms". |
@@ -19,4 +20,4 @@ public static class TextKeys
 
 ## See Also
 
-* **Source:** *[TextKeys.g.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Imports/MVC/TextKeys.g.cs)*
+* **Source:** *[TextKeys.g.cs](https://github.com/serenity-is/Serenity/blob/db6097f4508182f32ca00f9935b23aee0786c264/common-features/src/extensions/Imports/MVC/TextKeys.g.cs)*

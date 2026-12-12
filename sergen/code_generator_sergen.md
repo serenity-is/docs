@@ -4,6 +4,9 @@ Sergen reads its settings from a `sergen.json` file in the project directory. Th
 and it is optional: a project without one is generated with the defaults. `sergen generate` also saves the options of the
 tables it generated to its `Connections` array, unless `SaveGeneratedTables` is `false`.
 
+New projects record their template selections in `UpgradeInfo.Features`. For example, `"DemoModules"` records that
+sample modules were selected; an empty string records that they were not. The upgrader uses this to retain those choices.
+
 The commands themselves are described in [Sergen Commands](sergen_commands.md).
 
 ```json

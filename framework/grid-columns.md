@@ -133,7 +133,18 @@ These attributes apply to columns-class properties and set the corresponding `Pr
 | `FilteringTypeAttribute` | `filteringType` | The filtering type for the column's quick filter |
 | `FilteringOptionAttribute` | `filteringParams` | Options for the filtering type |
 | `QuickFilterAttribute` | `quickFilter` | Shows a quick filter for the column. `Pinned` keeps it visible when the filter bar collapses behind its *Filters* button, and `Range = false` makes the quick filter of a date column edit a single date instead of a range |
-| `NotFilterableAttribute` | `filtering` | Disables filtering for the column |
+| `FilterableAttribute` / `NotFilterableAttribute` | `notFilterable` | Enables or disables the column in the filter fields |
+
+Columns based on `[NotMapped]` fields and columns marked `[Unbound]` are not offered as filter fields by default. Add
+`[Filterable]` to the column only if its list service supports filtering it:
+
+```cs
+[Unbound, Filterable]
+public string? CustomValue { get; set; }
+```
+
+This only offers the column in the filters; you still handle its filter on the server. A `[QuickFilter]` on such a column
+is shown without `[Filterable]`, and the service must handle its filter too.
 
 ### Record Views
 

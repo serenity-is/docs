@@ -98,6 +98,43 @@ the view does.
 `Descending: true` when the matching sort field is descending), so rows of a group stay together — and when the server
 has to drop groups because there are too many, the ones left out are the last ones.
 
+## Custom View Rows
+
+Use `onRecalcRows` to insert a non-record row into a `RemoteView`, for example a detail row below a record. Mark it
+with both flags of `ICustomViewRow`:
+
+```ts
+import { ICustomViewRow } from "@serenity-is/corelib";
+
+const detail: ICustomViewRow = {
+    __nonDataRow: true,
+    __customViewRow: true,
+    getItemMetadata: () => ({ cssClasses: "my-detail-row" })
+};
+
+view.onRecalcRows.subscribe((_, args) => {
+    const rows = args.newRows.slice();
+    if (rows.length)
+        rows.splice(1, 0, detail);
+    args.newRows = rows;
+});
+view.refresh();
+```
+
+This example inserts after the first view row. With grouping, find the record row before inserting instead. Return
+more from `getItemMetadata`, e.g. column spans and formats, to control what the row shows.
+
+Custom rows are not items and have no ID or stripe. ID mapping skips them, and they do not change the stripes of later
+records. The view compares them by reference, so reuse an unchanged object and replace it when it needs a re-render.
+`isCustomViewRow` identifies them.
+
+StartSharp's `VirtualScrollView` uses `rowInsertsProvider` instead. It returns inserts by record index; call
+`updateRowInserts()` when they change. For a ready-made expansion control, see
+[Expandable Row Details](../startsharp/features/row-details.md).
+
+Use `sleekGrid.getRowTop(row)` to position an overlay at a row's actual top. Multiplying the row index by the row height
+gives a wrong place in grids with frozen rows or very many rows.
+
 ## Server-Side Aggregates
 
 By default the footer (grand) totals and the group totals of a grid are calculated from the rows that are **loaded**, so on

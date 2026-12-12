@@ -86,17 +86,23 @@ protected override getButtons() {
 
 ### How the exports work
 
-- **Excel** — the grid calls the backend `/ListExcel` endpoint. `GradesListHandler.cs` pulls the filtered, sorted, and paged rows, `IExcelExporter` turns them into an Excel file, and `ExcelContentResult.Create(...)` sends it to the browser for download.
-- **PDF** — the export runs on the frontend. `PdfExportHelper` reads the grid's current data (including filters and selected columns) and generates the PDF for download.
+- **Excel** — the grid calls the generated `/ListExcel` endpoint. `GradesListHandler` reads the matching rows,
+  `IExcelExporter` makes the file, and `ExcelContentResult.Create(...)` sends it to the browser.
+- **PDF** — `PdfExportHelper` makes a List request and writes the file in the browser.
 
-Both exports respect the grid's state, so whatever you see on screen — quick filters, column filters, sorting, or columns you picked with ColumnsPicker — is exactly what gets exported.
+Both helpers use the grid's filters, sort order and visible columns. They request all matching rows, not just the
+current page. If you configured server-side paging limits, the generated `ListExcel` endpoint can return a partial
+file; the PDF helper refuses a result reported as partial.
+
+For Excel and CSV exports with a row limit that refuses oversized files, see [Exporting Lists](../../grids/exporting.md).
+The List export filter uses the List endpoint rather than the generated `ListExcel` endpoint.
 
 ### Why this is nice
 
 - **Minimal code:** you only add the buttons — no custom backend or frontend to write.
 - **Fully integrated:** exports automatically honor the grid's filters, sorting, and column selection.
 - **Fast and reliable:** Serenity uses its built-in handler, exporter, and frontend helpers.
-- **User-friendly:** users export exactly what they see.
+- **User-friendly:** users export the rows matching their filters.
 - **Flexible columns:** with **ColumnsPicker**, users choose which columns to show, and the exports respect that choice.
 
 ![Columns picker in the grid](./img/default_columns_picker.png)

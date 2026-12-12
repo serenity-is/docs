@@ -4,7 +4,7 @@
 
 > `const` **CommonActionKeys**: `object`
 
-Defined in: [src/ui/widgets/toolbar.tsx:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L12)
+Defined in: [src/ui/widgets/toolbar.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L38)
 
 The actions of the toolbar buttons the framework itself creates, see `ToolButton.action`. Use them instead of
 their strings when finding a button definition by its action, or when hiding or disabling the buttons of an action

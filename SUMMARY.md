@@ -148,6 +148,7 @@
       * [Toolbar](grids/toolbar.md)
       * [Selection and Row Operations](grids/selection.md)
       * [Persisting Settings](grids/persisting_settings.md)
+      * [Exporting Lists](grids/exporting.md)
       * [Grid Appearance](grids/appearance.md)
     * Script Classes
       * [Widgets](widgets/README.md)
@@ -194,6 +195,8 @@
     * [Drag & Drop Grouping](startsharp/features/drag-drop-grouping.md)
     * [Customizable Summaries](startsharp/features/customizable-summaries.md)
     * [Expandable Row Details](startsharp/features/row-details.md)
+    * [Grid Export Dialog](startsharp/features/grid-export-dialog.md)
+    * [Grid Query Bar](startsharp/features/grid-query-bar.md)
     * [Email Client (React Based)](startsharp/features/email-client.md)
     * [Data Explorer](startsharp/features/data-explorer.md)
     * [Audit Log](startsharp/features/data-audit-log.md)
@@ -205,6 +208,7 @@
     * [Background PDF Reports](startsharp/features/background-pdf-reports.md)
     * [Meeting Module](startsharp/features/meeting-module.md)
     * [Organization & Contacts Module](startsharp/features/organization-contacts-module.md)
+    * [User Management Page](startsharp/features/user-management-page.md)
     * [Login As User](startsharp/features/login-as-user.md)
     * [Account Elevation](startsharp/features/account-elevation.md)
     * [Two Factor Authentication](startsharp/features/two-factor-auth.md)
@@ -233,6 +237,7 @@
   * [Asp.Net MVC to Core](migration/mvc-to-core.md)
 
 * Release Notes
+  * [10.15.0 - 2026/12/12](release-notes/10.15.0.md)
   * [10.14.0 - 2026/12/11](release-notes/10.14.0.md)
   * [10.13.0 - 2026/12/08](release-notes/10.13.0.md)
   * [10.12.1 - 2026/12/05](release-notes/10.12.1.md)

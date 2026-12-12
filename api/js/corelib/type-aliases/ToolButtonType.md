@@ -4,7 +4,7 @@
 
 > **ToolButtonType** = `"button"` \| `"menu"` \| `"split"` \| `"toggle"` \| `"switch"` \| `"segmented"` \| `"stepper"`
 
-Defined in: [src/ui/widgets/toolbar.tsx:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L92)
+Defined in: [src/ui/widgets/toolbar.tsx:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L118)
 
 The type of a toolbar button, see `ToolButton.type`: a `button`, a `menu` that opens a dropdown of its items, a
 `split` button, whose main part is a button and whose arrow opens a dropdown of its items, a `toggle` button that

@@ -2,7 +2,7 @@
 
 # Class: ComboboxEditor\<P, TItem\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L145)
+Defined in: [src/ui/editors/comboboxeditor.tsx:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L148)
 
 Base editor that renders a searchable combobox over a set of items.
 
@@ -46,7 +46,7 @@ The item type.
 
 > **new ComboboxEditor**\<`P`, `TItem`\>(`props`): `ComboboxEditor`\<`P`, `TItem`\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:165](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L165)
+Defined in: [src/ui/editors/comboboxeditor.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L168)
 
 Creates a combobox editor.
 
@@ -72,7 +72,7 @@ Widget props.
 
 > `protected` **cascadeLink**: [`CascadedWidgetLink`](CascadedWidgetLink.md)\<[`Widget`](Widget.md)\<`any`\>\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1131)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1156)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:1131](https://github.com/serenity
 
 > `readonly` **domNode**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L153)
+Defined in: [src/ui/editors/comboboxeditor.tsx:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L156)
 
 The hidden input element that backs the combobox editor.
 
@@ -108,7 +108,7 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **lastCreateTerm**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L159)
+Defined in: [src/ui/editors/comboboxeditor.tsx:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L162)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:159](https://github.com/serenity-
 
 > **onInitNewEntity**: (`entity`) => `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1423](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1423)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1448](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1448)
 
 Callback invoked to initialize a new entity for in-place add.
 
@@ -136,7 +136,7 @@ Callback invoked to initialize a new entity for in-place add.
 
 > **openDialogAsPanel**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1558](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1558)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1583](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1583)
 
 Whether the in-place add dialog opens as a panel.
 
@@ -174,7 +174,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:147](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L147)
+Defined in: [src/ui/editors/comboboxeditor.tsx:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L150)
 
 #### Implementation of
 
@@ -207,7 +207,7 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **defaults**: [`ComboboxEditorDefaults`](../interfaces/ComboboxEditorDefaults.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:408](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L408)
+Defined in: [src/ui/editors/comboboxeditor.tsx:412](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L412)
 
 The defaults of the combobox editors, see [ComboboxEditorDefaults](../interfaces/ComboboxEditorDefaults.md).
 
@@ -231,7 +231,7 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 
 > **get** **cascadeField**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1201)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1226)
 
 Returns the cascade field name.
 
@@ -245,7 +245,7 @@ The cascade field.
 
 > **set** **cascadeField**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1215](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1215)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1240](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1240)
 
 Sets the cascade field name.
 
@@ -269,7 +269,7 @@ The field name used for cascading.
 
 > **get** **cascadeFrom**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1168)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1193)
 
 Returns the cascade-from parent id.
 
@@ -283,7 +283,7 @@ The parent id.
 
 > **set** **cascadeFrom**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1185)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1210)
 
 Sets the cascade-from parent id.
 
@@ -307,7 +307,7 @@ The parent editor id to cascade from.
 
 > **get** **cascadeValue**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1231)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1256)
 
 Returns the cascade value.
 
@@ -321,7 +321,7 @@ The cascade value.
 
 > **set** **cascadeValue**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1249)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1274](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1274)
 
 Sets the cascade value.
 
@@ -345,7 +345,7 @@ The cascade value to filter by.
 
 > **get** `protected` **comboboxOptions**(): [`ComboboxCommonOptions`](../interfaces/ComboboxCommonOptions.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:522](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L522)
+Defined in: [src/ui/editors/comboboxeditor.tsx:526](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L526)
 
 The options of the editor that the comboboxes share, see [ComboboxCommonOptions](../interfaces/ComboboxCommonOptions.md).
 
@@ -381,7 +381,7 @@ Returns a Fluent(this.domNode) object
 
 > **get** **filterField**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1278](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1278)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1303](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1303)
 
 Returns the filter field name.
 
@@ -395,7 +395,7 @@ The filter field.
 
 > **set** **filterField**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1292](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1292)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1317](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1317)
 
 Sets the filter field name.
 
@@ -419,7 +419,7 @@ The field name used for filtering.
 
 > **get** **filterValue**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1308](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1308)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1333)
 
 Returns the filter value.
 
@@ -433,7 +433,7 @@ The filter value.
 
 > **set** **filterValue**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1326](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1326)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1351)
 
 Sets the filter value.
 
@@ -478,7 +478,7 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** `protected` **itemById**(): `object`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:667](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L667)
+Defined in: [src/ui/editors/comboboxeditor.tsx:692](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L692)
 
 ##### Returns
 
@@ -488,7 +488,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:667](https://github.com/serenity-
 
 > **set** `protected` **itemById**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:674](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L674)
+Defined in: [src/ui/editors/comboboxeditor.tsx:699](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L699)
 
 ##### Parameters
 
@@ -506,7 +506,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:674](https://github.com/serenity-
 
 > **get** **itemFilter**(): (`item`) => `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1262)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1287)
 
 A filter of the items that the editor offers, e.g. the ones that suit the value of another field. It doesn't
 change the items, so the selected one is still shown when it doesn't pass. It applies to the editors whose items
@@ -530,7 +530,7 @@ are in place, e.g. a select editor, not to the ones that search them on the serv
 
 > **set** **itemFilter**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1266)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1291)
 
 ##### Parameters
 
@@ -550,7 +550,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:1266](https://github.com/serenity
 
 > **get** **items**(): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:648](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L648)
+Defined in: [src/ui/editors/comboboxeditor.tsx:673](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L673)
 
 Returns the items in the editor.
 
@@ -564,7 +564,7 @@ The items.
 
 > **set** **items**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:657](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L657)
+Defined in: [src/ui/editors/comboboxeditor.tsx:682](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L682)
 
 Sets the items in the editor.
 
@@ -648,7 +648,7 @@ Sets whether the editor is read-only.
 
 > **get** **selectedItem**(): `TItem`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1014](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1014)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1039](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1039)
 
 Returns the currently selected item.
 
@@ -666,7 +666,7 @@ The selected item, or null.
 
 > **get** **selectedItems**(): `TItem`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1028](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1028)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1053](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1053)
 
 Returns the currently selected items.
 
@@ -684,7 +684,7 @@ The selected items.
 
 > **get** **selectionLoadState**(): `"error"` \| `"loading"` \| `"idle"`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L231)
+Defined in: [src/ui/editors/comboboxeditor.tsx:235](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L235)
 
 Returns the current state of the initial selection load.
 "idle" means there is no pending or failed load. It does not guarantee
@@ -702,7 +702,7 @@ that an item is currently selected.
 
 > **get** **text**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1088](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1088)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1113)
 
 Returns the display text of the current selection.
 
@@ -740,7 +740,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:985](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L985)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1010](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1010)
 
 Returns the current value.
 
@@ -754,7 +754,7 @@ The value.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1006](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1006)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1031](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1031)
 
 Sets the current value.
 
@@ -778,7 +778,7 @@ The single value to set.
 
 > **get** **values**(): `string`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1055](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1055)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1080](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1080)
 
 Returns the current values.
 
@@ -792,7 +792,7 @@ The values.
 
 > **set** **values**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1069](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1069)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1094](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1094)
 
 Sets the current values.
 
@@ -814,7 +814,7 @@ The array of selected values to set.
 
 > `protected` **abortPendingQuery**(): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:403](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L403)
+Defined in: [src/ui/editors/comboboxeditor.tsx:407](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L407)
 
 Aborts any pending search query.
 
@@ -846,7 +846,7 @@ Adds the widget's CSS class to its DOM node.
 
 > `protected` **addInplaceCreate**(`addTitle`, `editTitle`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:770](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L770)
+Defined in: [src/ui/editors/comboboxeditor.tsx:795](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L795)
 
 Adds the in-place create button.
 
@@ -874,7 +874,7 @@ Title for the edit button.
 
 > **addItem**(`item`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:696](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L696)
+Defined in: [src/ui/editors/comboboxeditor.tsx:721](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L721)
 
 Adds an item to the editor.
 
@@ -896,7 +896,7 @@ The item to add.
 
 > **addOption**(`key`, `text`, `source?`, `disabled?`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:711](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L711)
+Defined in: [src/ui/editors/comboboxeditor.tsx:736](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L736)
 
 Adds an option to the editor.
 
@@ -1030,7 +1030,7 @@ The callback to run after rendering.
 
 > `protected` **allowClear**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:384](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L384)
+Defined in: [src/ui/editors/comboboxeditor.tsx:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L388)
 
 Whether the selection can be cleared.
 
@@ -1046,7 +1046,7 @@ True when clear is allowed.
 
 > `protected` **applyCheckList**(`opt`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:536](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L536)
+Defined in: [src/ui/editors/comboboxeditor.tsx:540](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L540)
 
 Gives a checklist its options: the check boxes and the item that selects all the results of the list, and the
 summary that takes the place of the choice of each selected item.
@@ -1069,7 +1069,7 @@ The options to change.
 
 > `protected` **asyncSearch**(`query`): `PromiseLike`\<[`ComboboxSearchResult`](../interfaces/ComboboxSearchResult.md)\<`TItem`\>\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L219)
+Defined in: [src/ui/editors/comboboxeditor.tsx:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L223)
 
 Performs an asynchronous search.
 
@@ -1127,7 +1127,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > `protected` **cascadeItems**(`items`): `TItem`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1335](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1335)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1360](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1360)
 
 Filters items by the cascade value.
 
@@ -1204,7 +1204,7 @@ The change event handler.
 
 > **clearItems**(): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:684](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L684)
+Defined in: [src/ui/editors/comboboxeditor.tsx:709](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L709)
 
 Clears all items from the editor.
 
@@ -1218,7 +1218,7 @@ Clears all items from the editor.
 
 > `protected` **createEditDialog**(`callback`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1413](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1413)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1438](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1438)
 
 Creates an edit dialog for in-place add.
 
@@ -1262,7 +1262,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L196)
+Defined in: [src/ui/editors/comboboxeditor.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L200)
 
 Disposes the combobox, unbinds the cascade link and delegates to the base destroy.
 
@@ -1280,7 +1280,7 @@ Disposes the combobox, unbinds the cascade link and delegates to the base destro
 
 > `protected` **editDialogDataChange**(): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1459](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1459)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1484](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1484)
 
 Hook invoked when the edit dialog data changes.
 
@@ -1294,7 +1294,7 @@ Hook invoked when the edit dialog data changes.
 
 > `protected` **emptyItemText**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:275](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L275)
+Defined in: [src/ui/editors/comboboxeditor.tsx:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L279)
 
 Returns the text for the empty item.
 
@@ -1310,7 +1310,7 @@ The empty item text.
 
 > **ensureSelectionLoaded**(): `Promise`\<`void`\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:241](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L241)
+Defined in: [src/ui/editors/comboboxeditor.tsx:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L245)
 
 Waits for the current initial selection load, if necessary.
 
@@ -1328,7 +1328,7 @@ pending load.
 
 > `protected` **filterItems**(`items`): `TItem`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1362](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1362)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1387](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1387)
 
 Filters items by the filter value.
 
@@ -1386,7 +1386,7 @@ The matching element, or null if not found.
 
 > `protected` **formatCheckListContent**(`item`, `query`): `string` \| `Element` \| `DocumentFragment` \| `SVGElement`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L578)
+Defined in: [src/ui/editors/comboboxeditor.tsx:603](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L603)
 
 Renders the icon of an item, when it has one, and its text, which the matching part of the search is marked in.
 
@@ -1410,7 +1410,7 @@ Renders the icon of an item, when it has one, and its text, which the matching p
 
 > `protected` **formatCheckListResult**(`item`, `container`, `query`): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:562](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L562)
+Defined in: [src/ui/editors/comboboxeditor.tsx:587](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L587)
 
 Renders a result of a checklist, with a check box before it, which the styles mark when it is selected.
 
@@ -1438,7 +1438,7 @@ Renders a result of a checklist, with a check box before it, which the styles ma
 
 > `protected` **formatSelectAll**(`item`, `container`, `query`): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:572](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L572)
+Defined in: [src/ui/editors/comboboxeditor.tsx:597](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L597)
 
 Renders the item that selects all the results of a checklist, or clears them, with a check box, and a text that
 the select keeps up to date.
@@ -1467,7 +1467,7 @@ the select keeps up to date.
 
 > `protected` **get\_cascadeField**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1193)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1218](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1218)
 
 Returns the cascade field name.
 
@@ -1483,7 +1483,7 @@ The cascade field.
 
 > `protected` **get\_cascadeFrom**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1160)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1185)
 
 Returns the cascade-from parent id.
 
@@ -1499,7 +1499,7 @@ The parent id.
 
 > `protected` **get\_cascadeValue**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1223)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1248)
 
 Returns the cascade value.
 
@@ -1515,7 +1515,7 @@ The cascade value.
 
 > **get\_delimited**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:640](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L640)
+Defined in: [src/ui/editors/comboboxeditor.tsx:665](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L665)
 
 Returns whether the value is delimited.
 
@@ -1531,7 +1531,7 @@ True when delimited.
 
 > `protected` **get\_filterField**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1270)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1295)
 
 #### Returns
 
@@ -1543,7 +1543,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:1270](https://github.com/serenity
 
 > `protected` **get\_filterValue**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1300)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1325](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1325)
 
 Returns the filter value.
 
@@ -1559,7 +1559,7 @@ The filter value.
 
 > `protected` **get\_itemByKey**(): `object`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:940](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L940)
+Defined in: [src/ui/editors/comboboxeditor.tsx:965](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L965)
 
 Returns the item-by-id map.
 
@@ -1575,7 +1575,7 @@ The item map.
 
 > `protected` **get\_items**(): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:932](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L932)
+Defined in: [src/ui/editors/comboboxeditor.tsx:957](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L957)
 
 Returns the items in the editor.
 
@@ -1591,7 +1591,7 @@ The items.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1096](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1096)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1121)
 
 Returns whether the editor is read-only.
 
@@ -1611,7 +1611,7 @@ True when read-only.
 
 > `protected` **get\_text**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1077](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1077)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1102)
 
 Returns the display text of the current selection.
 
@@ -1627,7 +1627,7 @@ The text.
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:977](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L977)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1002](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1002)
 
 Returns the current value.
 
@@ -1647,7 +1647,7 @@ The value.
 
 > `protected` **get\_values**(): `string`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1047](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1047)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1072](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1072)
 
 Returns the current values.
 
@@ -1663,7 +1663,7 @@ The values.
 
 > `protected` **getCascadeFromValue**(`parent`): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1127)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1152)
 
 Returns the cascade value from a parent widget.
 
@@ -1687,7 +1687,7 @@ The cascade value.
 
 > `protected` **getComboboxContainer**(): `HTMLElement`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:924](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L924)
+Defined in: [src/ui/editors/comboboxeditor.tsx:949](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L949)
 
 Returns the combobox container element.
 
@@ -1703,7 +1703,7 @@ The container element.
 
 > `protected` **getComboboxOptions**(): [`ComboboxOptions`](../interfaces/ComboboxOptions.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:417](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L417)
+Defined in: [src/ui/editors/comboboxeditor.tsx:421](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L421)
 
 Returns the combobox options for this editor.
 
@@ -1719,7 +1719,7 @@ Combobox options.
 
 > **getCreateSearchChoice**(`getName`): (`s`) => `object`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:845](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L845)
+Defined in: [src/ui/editors/comboboxeditor.tsx:870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L870)
 
 Returns a callback that creates a search choice for a term.
 
@@ -1781,7 +1781,7 @@ The space-separated CSS class string.
 
 > `protected` **getCssClassField**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:733](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L733)
+Defined in: [src/ui/editors/comboboxeditor.tsx:758](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L758)
 
 Returns the field of an item that holds its CSS class, see [ComboboxCommonOptions.cssClassField](../interfaces/ComboboxCommonOptions.md#cssclassfield), which a
 lookup can also tell in its script.
@@ -1836,7 +1836,7 @@ The matching attribute, or null.
 
 > `protected` **getDialogType**(): [`DialogType`](../type-aliases/DialogType.md) \| `PromiseLike`\<[`DialogType`](../type-aliases/DialogType.md)\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1388)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1413](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1413)
 
 Returns the dialog type used for in-place add.
 
@@ -1852,7 +1852,7 @@ The dialog type.
 
 > `protected` **getDialogTypeKey**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1401](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1401)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1426](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1426)
 
 [DEPRECATED] Override getDialogType() instead
 
@@ -1866,7 +1866,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:1401](https://github.com/serenity
 
 > **getEditValue**(`property`, `target`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:911](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L911)
+Defined in: [src/ui/editors/comboboxeditor.tsx:936](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L936)
 
 Gets the edit value into a target object.
 
@@ -1918,7 +1918,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getIconField**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L340)
+Defined in: [src/ui/editors/comboboxeditor.tsx:344](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L344)
 
 Gets the name of the icon field.
 
@@ -1934,7 +1934,7 @@ The name of the icon field.
 
 > `protected` **getIdField**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:292](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L292)
+Defined in: [src/ui/editors/comboboxeditor.tsx:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L296)
 
 Returns the id field name.
 
@@ -1950,7 +1950,7 @@ The id field.
 
 > `protected` **getPageSize**(): `number`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:284](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L284)
+Defined in: [src/ui/editors/comboboxeditor.tsx:288](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L288)
 
 Returns the page size for paged searches.
 
@@ -1966,7 +1966,7 @@ The page size.
 
 > **getSelectedItemAsync**(): `Promise`\<`TItem`\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L249)
+Defined in: [src/ui/editors/comboboxeditor.tsx:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L253)
 
 Waits for the current initial selection load and returns the selected item.
 
@@ -1982,7 +1982,7 @@ The selected item, or null when nothing is selected.
 
 > **getSelectedItemsAsync**(): `Promise`\<`TItem`[]\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L258)
+Defined in: [src/ui/editors/comboboxeditor.tsx:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L262)
 
 Waits for the current initial selection load and returns the selected items.
 
@@ -1998,7 +1998,7 @@ The selected items.
 
 > `protected` **getTextField**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:312](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L312)
+Defined in: [src/ui/editors/comboboxeditor.tsx:316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L316)
 
 Returns the text field name.
 
@@ -2014,7 +2014,7 @@ The text field.
 
 > `protected` **getTextKeyField**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:725](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L725)
+Defined in: [src/ui/editors/comboboxeditor.tsx:750](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L750)
 
 Returns the field of an item that holds its local text key, see [ComboboxCommonOptions.textKeyField](../interfaces/ComboboxCommonOptions.md#textkeyfield), which
 a lookup can also tell in its script, e.g. one of a table that keeps its texts as keys.
@@ -2029,7 +2029,7 @@ a lookup can also tell in its script, e.g. one of a table that keeps its texts a
 
 > `protected` **getTypeDelay**(): `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L267)
+Defined in: [src/ui/editors/comboboxeditor.tsx:271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L271)
 
 Returns the type delay for searching.
 
@@ -2045,7 +2045,7 @@ The delay in milliseconds.
 
 > `protected` **hasAsyncSource**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L210)
+Defined in: [src/ui/editors/comboboxeditor.tsx:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L214)
 
 Whether the editor has an asynchronous item source.
 
@@ -2104,7 +2104,7 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initNewEntity**(`entity`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1429](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1429)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1454](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1454)
 
 Initializes a new entity with cascade/filter values.
 
@@ -2146,7 +2146,7 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > `protected` **inplaceCreateClick**(`e`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1481](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1481)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1506](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1506)
 
 Handles the in-place create button click.
 
@@ -2186,7 +2186,7 @@ Renders the widget's contents and runs any queued after-render callbacks.
 
 > `protected` **isAutoComplete**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:836](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L836)
+Defined in: [src/ui/editors/comboboxeditor.tsx:861](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L861)
 
 Whether arbitrary values are allowed.
 
@@ -2202,7 +2202,7 @@ True when auto-complete is enabled.
 
 > `protected` **isMultiple**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:393](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L393)
+Defined in: [src/ui/editors/comboboxeditor.tsx:397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L397)
 
 Whether multiple items can be selected.
 
@@ -2218,7 +2218,7 @@ True when multiple.
 
 > `protected` **itemCssClass**(`item`): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:741](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L741)
+Defined in: [src/ui/editors/comboboxeditor.tsx:766](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L766)
 
 Returns the CSS class of an item, from the field that the editor or its source gives, see
 [ComboboxCommonOptions.cssClassField](../interfaces/ComboboxCommonOptions.md#cssclassfield).
@@ -2239,7 +2239,7 @@ Returns the CSS class of an item, from the field that the editor or its source g
 
 > `protected` **itemDisabled**(`item`): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:332](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L332)
+Defined in: [src/ui/editors/comboboxeditor.tsx:336](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L336)
 
 Whether an item is disabled.
 
@@ -2263,7 +2263,7 @@ True when disabled.
 
 > `protected` **itemIcon**(`item`): [`IconClassName`](../type-aliases/IconClassName.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:349](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L349)
+Defined in: [src/ui/editors/comboboxeditor.tsx:353](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L353)
 
 Returns the icon of an item.
 
@@ -2287,7 +2287,7 @@ The item icon.
 
 > `protected` **itemId**(`item`): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L301)
+Defined in: [src/ui/editors/comboboxeditor.tsx:305](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L305)
 
 Returns the id of an item.
 
@@ -2311,7 +2311,7 @@ The item id.
 
 > `protected` **itemText**(`item`): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L321)
+Defined in: [src/ui/editors/comboboxeditor.tsx:325](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L325)
 
 Returns the display text of an item.
 
@@ -2355,7 +2355,7 @@ True if a legacy template was rendered.
 
 > `protected` **localizeItemText**(`text`, `source?`): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:753](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L753)
+Defined in: [src/ui/editors/comboboxeditor.tsx:778](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L778)
 
 Returns the text of an item, localized when the editor says which field of it holds the local text key, see
 [ComboboxCommonOptions.textKeyField](../interfaces/ComboboxCommonOptions.md#textkeyfield). An item may have no text of its own, only the key, in which case its
@@ -2382,7 +2382,7 @@ or an empty text is no text, which the styles show as an empty cell, not as a mi
 
 > `protected` **mapItem**(`item`): [`ComboboxItem`](../interfaces/ComboboxItem.md)
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:360](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L360)
+Defined in: [src/ui/editors/comboboxeditor.tsx:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L364)
 
 Maps an item to a combobox item.
 
@@ -2406,7 +2406,7 @@ The combobox item.
 
 > `protected` **mapItems**(`items`): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:376](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L376)
+Defined in: [src/ui/editors/comboboxeditor.tsx:380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L380)
 
 Maps a list of items to combobox items.
 
@@ -2430,7 +2430,7 @@ The combobox items.
 
 > **openDropdown**(): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1553)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1578)
 
 Opens the combobox dropdown.
 
@@ -2484,7 +2484,7 @@ The rendered contents.
 
 > `protected` **renderSelectionSummary**(`items`, `container`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:588](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L588)
+Defined in: [src/ui/editors/comboboxeditor.tsx:613](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L613)
 
 Renders the selection of a checklist in one element, e.g. "A, B, C +2", with the full list in its tooltip, or
 the placeholder of the editor, with [ComboboxCommonOptions.placeholderIcon](../interfaces/ComboboxCommonOptions.md#placeholdericon), when nothing is selected.
@@ -2509,7 +2509,7 @@ the placeholder of the editor, with [ComboboxCommonOptions.placeholderIcon](../i
 
 > `protected` **set\_cascadeField**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1209)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1234)
 
 Sets the cascade field name.
 
@@ -2531,7 +2531,7 @@ The cascade field.
 
 > `protected` **set\_cascadeFrom**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1176)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1201)
 
 Sets the cascade-from parent id.
 
@@ -2553,7 +2553,7 @@ The parent id.
 
 > `protected` **set\_cascadeValue**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1239](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1239)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1264)
 
 Sets the cascade value and refreshes items.
 
@@ -2575,7 +2575,7 @@ The cascade value.
 
 > `protected` **set\_filterField**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1286](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1286)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1311](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1311)
 
 Sets the filter field name.
 
@@ -2597,7 +2597,7 @@ The filter field.
 
 > `protected` **set\_filterValue**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1316)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1341](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1341)
 
 Sets the filter value and refreshes items.
 
@@ -2619,7 +2619,7 @@ The filter value.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1115)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1140)
 
 Sets whether the editor is read-only.
 
@@ -2645,7 +2645,7 @@ True to enable read-only mode.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:993](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L993)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1018](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1018)
 
 Sets the current value.
 
@@ -2671,7 +2671,7 @@ The value to set.
 
 > `protected` **set\_values**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1063](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1063)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1088](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1088)
 
 Sets the current values.
 
@@ -2693,7 +2693,7 @@ The values to set.
 
 > `protected` **setCascadeFrom**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1137)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1162)
 
 Sets the cascade-from parent id.
 
@@ -2715,7 +2715,7 @@ The parent id.
 
 > `protected` **setEditDialogReadOnly**(`dialog`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1447](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1447)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1472](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1472)
 
 Sets the edit dialog to read-only.
 
@@ -2737,7 +2737,7 @@ The dialog.
 
 > **setEditValue**(`source`, `property`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:896](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L896)
+Defined in: [src/ui/editors/comboboxeditor.tsx:921](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L921)
 
 Sets the edit value from a source object.
 
@@ -2769,7 +2769,7 @@ The property item.
 
 > `protected` **setTermOnNewEntity**(`entity`, `term`, `dialog`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1468](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1468)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1493](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1493)
 
 Sets the search term on a new entity.
 
@@ -2848,7 +2848,7 @@ The continuation invoked with the result.
 
 > `protected` **updateItems**(): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1381)
+Defined in: [src/ui/editors/comboboxeditor.tsx:1406](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1406)
 
 Refreshes the items in the editor.
 
@@ -2862,7 +2862,7 @@ Refreshes the items in the editor.
 
 > `protected` **useCheckList**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:527](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L527)
+Defined in: [src/ui/editors/comboboxeditor.tsx:531](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L531)
 
 Whether the editor shows a multiple selection as a checklist, see [ComboboxCommonOptions.checkList](../interfaces/ComboboxCommonOptions.md#checklist).
 
@@ -2896,7 +2896,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **useInplaceAdd**(): `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:825](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L825)
+Defined in: [src/ui/editors/comboboxeditor.tsx:850](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L850)
 
 Whether in-place add is enabled.
 
@@ -2951,7 +2951,7 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLInputElement`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L151)
+Defined in: [src/ui/editors/comboboxeditor.tsx:154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L154)
 
 Creates the default hidden input element for the combobox.
 
@@ -2971,7 +2971,7 @@ The hidden input element.
 
 > `static` **filterByText**\<`TItem`\>(`items`, `getText`, `term`): `TItem`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:951](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L951)
+Defined in: [src/ui/editors/comboboxeditor.tsx:976](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L976)
 
 Filters items by text, matching the term against the item text.
 

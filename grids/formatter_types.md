@@ -17,7 +17,7 @@ interface FormatterContext<TItem = any> {
     enableHtmlRendering: boolean; // whether HTML strings are allowed
     escape(value?: any): string; // HTML-escapes a value
     sanitizer: (dirtyHtml: string) => string; // sanitizes HTML
-    purpose?: "auto-width" | "excel-export" | "pdf-export" | "print" | ...;
+    purpose?: "auto-width" | "excel-export" | "pdf-export" | "print" | "header-filter" | ...;
     addClass?: string;           // extra classes for the cell
     addAttrs?: { [key: string]: string }; // extra attributes for the cell
     tooltip?: string;            // title attribute for the cell
@@ -40,6 +40,17 @@ When writing formatters with JSX, values are escaped automatically, so you don't
 format(ctx) {
     return <a href={ctx.value}>{ctx.value}</a>;
 }
+```
+
+### Header Filter Values
+
+StartSharp header filters use the formatter to show distinct values. When `ctx.purpose` is `"header-filter"`,
+return plain text instead of e.g. an icon or a link, and don't count on the other fields of `ctx.item`, as the filter only
+has the values of its column:
+
+```ts
+if (ctx.purpose === "header-filter")
+    return ctx.escape(ctx.value ?? "");
 ```
 
 ## Built-in Formatters (corelib)

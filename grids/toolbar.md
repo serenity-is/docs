@@ -87,6 +87,12 @@ key used for hints; `mod` means Ctrl or Command on a Mac. Mousetrap binds the ke
 the browser's default action is prevented unless `hotkeyAllowDefault: true` is set. Keys already handled by an editor
 are ignored, so a rich text editor can use its own shortcuts. Code reading `hotkey` must handle arrays as well as strings.
 
+A menu item shows its first usable hotkey at its end when Mousetrap is available. `hotkeyNamesOf("mod+shift+s")`
+returns platform-specific key names for your own hints, e.g. `["Ctrl", "Shift", "S"]` outside a Mac.
+
+`toolbar.setHotkeyContext(element)` binds its hotkeys to another element. Dialogs use their root, so their shortcuts
+work throughout the dialog, including panels.
+
 ## Button State and Actions
 
 `CommonActionKeys` names framework actions such as `Refresh`, `ColumnPicker`, `SaveAndClose` and `Clone`; application

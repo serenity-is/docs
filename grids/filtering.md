@@ -117,6 +117,17 @@ Advanced filters let users build complex conditions with multiple fields, operat
 
 The grid's filter bar (`FilterDisplayBar`) shows the active filters and provides the "Edit Filter" button that opens the `FilterDialog`. The `FilterStore` holds the filter lines and builds the criteria expression.
 
+Columns based on `[NotMapped]` fields and `[Unbound]` columns are not offered as filter fields by default. If the list
+service handles filtering for one, add `[Filterable]` to its column. You still handle the filter on the server; see
+[Grid Columns](../framework/grid-columns.md#filtering).
+
+In new StartSharp projects, eligible main page grids use the [Grid Query Bar](../startsharp/features/grid-query-bar.md)
+instead of the quick search and filter dialog. It combines search and conditions in one input. Grids inside dialogs and
+panels keep their quick search. You can keep the filter dialog with `GridQueryBarMixin.defaults.filterDialog = true`.
+
+StartSharp header filters for dates and numbers open with conditions by default. To open the value list first, set
+`useConditions: false` in `HeaderFiltersMixin` options. Users can still click **Pick values** to see the list.
+
 ### Filtering Types
 
 Each field uses a filtering type that determines which operators and editor are available. Built-in filtering types include:

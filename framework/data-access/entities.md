@@ -283,6 +283,15 @@ record's name after the save commits. Prefer table fields, which are available f
 are used only if their values are present. `IAuditLog.UpdateLabels` is the post-commit hook for an audit store to
 update event and detail labels; its default implementation does nothing. See [Audit Log](../../startsharp/features/data-audit-log.md).
 
+To write a custom audit event only when a change commits, pass its unit of work and row type:
+
+```cs
+auditLog.Write(auditEvent, unitOfWork, typeof(OrderRow));
+```
+
+The default `IAuditLog` implementation writes after commit and traces errors without failing the committed change. The
+StartSharp audit store writes in the transaction when the log shares the record's database, or after commit otherwise.
+
 ## JSON Serialization of Rows
 
 Rows are JSON serializable, so they can be returned from services directly. Serenity provides a custom JSON converter, [RowJsonConverter](../../api/dotnet/Serenity.Net.Services/Serenity.JsonConverters/RowJsonConverter.md), that knows how to serialize and deserialize rows — including only the assigned fields, handling field names, and working with the row's field metadata.

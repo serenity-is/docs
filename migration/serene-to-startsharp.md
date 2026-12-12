@@ -2,16 +2,28 @@
 
 This page shows how to turn a project created from the Serene template into a StartSharp project, so it gets the premium features: the Pro themes and widgets, user and role management, audit log, dashboards and the rest of your edition.
 
-There are two ways:
+There are three ways:
 
-- **In place, with git** (recommended): the differences between the Serene and StartSharp templates are merged into your project, and your own code stays where it is. This brings everything StartSharp changes in the template files, including the files you customized.
+- **With stargen** (recommended): the [stargen](stargen.md) tool merges the differences between the Serene and StartSharp templates into your project. You pick the features on a screen.
+- **In place, with git**: the same by hand. The differences between the Serene and StartSharp templates are merged into your project, and your own code stays where it is. This brings everything StartSharp changes in the template files, including the files you customized.
 - **A new StartSharp project**: you create a StartSharp project and copy your own modules into it. This is simpler when you mostly added your own modules and changed little of the template's code.
 
-Both start the same way:
+All start the same way:
 
 - **Upgrade the Serene project to the latest version first**, see [Upgrading Your Project](upgrading.md). Switching templates and versions at the same time mixes two kinds of changes, which makes conflicts harder to read.
 - **Configure the serenity.is package source**, see the [members dashboard](https://serenity.is/Dashboard). The `Serenity.Pro.*` packages and the StartSharp template come from there.
 - **Use git**: commit your changes and create a branch, e.g. `git checkout -b startsharp`.
+
+## With stargen
+
+Run this in the folder of your web project, the one with `sergen.json`:
+
+```powershell
+dotnet tool update -g stargen
+stargen --to-template startsharp
+```
+
+Choose the features in the browser, and click **Upgrade**. The project stays at its version. [Upgrading with Stargen](stargen.md) explains the options, the conflicts, and how to finish the rest by hand or with an AI agent. Then continue with [Build and test](#build-and-test).
 
 ## In place, with git
 

@@ -12,7 +12,7 @@ Meanwhile, an `upgrade (or migration)` involves breaking changes and there will 
 
 If you *update* Serenity packages and see that something does not work as it should, you should visit the *Migrations* section on this site to understand what to do. It is also a good idea to visit this site before *trying an update* to see if there are any breaking changes.
 
-To upgrade a project to a new version, including the changes of the template and of your own code, see [Upgrading Your Project](upgrading.md). It also has a prompt for your AI agent.
+To upgrade a project to a new version, including the changes of the template and of your own code, see [Upgrading Your Project](upgrading.md). It also has a prompt for your AI agent. StartSharp customers can use the [stargen](stargen.md) tool, which does most of the work.
 
 ## Identifying Packages to Update
 
@@ -110,7 +110,7 @@ You should generally update the following package references in your package.jso
 
 This is important especially if you are using ES modules (any project after 6.1.x does by default).
 
-The version numbers don't always match the latest Serenity version. Visual Studio should provide autocomplete support to identify the latest NPM package version. Or you may look at the package.json file in `StartSharp`/`Serene` repository. `Stargen` can also automatically update them during migration.
+The version numbers don't always match the latest Serenity version. Visual Studio should provide autocomplete support to identify the latest NPM package version. Or you may look at the package.json file in `StartSharp`/`Serene` repository. `Stargen` also updates them during an upgrade.
 
 After changing the versions in `package.json` please run `npm install` in the project directory, and restart Visual Studio so that the TypeScript language service will be aware of the changes.
 
@@ -151,5 +151,5 @@ Since version 6.1.8 we are no longer providing separate migration guides and all
 
 See [Upgrading Your Project](upgrading.md) for the steps, and [Serene to StartSharp](serene-to-startsharp.md) to switch a Serene project to StartSharp.
 
-> [Stargen](stargen.md) automates only the older upgrades listed under this section.
+> [Stargen](stargen.md) automates these steps for StartSharp projects.
 

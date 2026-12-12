@@ -8,6 +8,8 @@ Your project started as a copy of the StartSharp or Serene template, and it has 
 
 Updating the packages alone (part 2) often builds, but it leaves your project on the old template, and some features of the new packages need the template's changes to work. This page shows how to bring all three in with git. The same steps work for StartSharp and Serene projects.
 
+> **StartSharp customers:** the [stargen](stargen.md) tool does most of this for you. It merges the template changes, updates the packages, finds the places in your code to check, and writes a prompt for your AI agent to finish the rest. This page is the manual way, also for Serene projects.
+
 > At the end of this page there is a prompt you can give your AI agent (Claude Code, GitHub Copilot, Cursor etc.) to do these steps for you.
 
 ## Before you start

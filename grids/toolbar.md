@@ -87,6 +87,9 @@ key used for hints; `mod` means Ctrl or Command on a Mac. Mousetrap binds the ke
 the browser's default action is prevented unless `hotkeyAllowDefault: true` is set. Keys already handled by an editor
 are ignored, so a rich text editor can use its own shortcuts. Code reading `hotkey` must handle arrays as well as strings.
 
+Several buttons can have the same hotkey. It clicks the one that is shown, and if more than one is, the one that has it
+earlier in its array. This is how Ctrl+S is for Save & Keep Open in a dialog, and for Save when that button is hidden.
+
 A menu item shows its first usable hotkey at its end when Mousetrap is available. `hotkeyNamesOf("mod+shift+s")`
 returns platform-specific key names for your own hints, e.g. `["Ctrl", "Shift", "S"]` outside a Mac.
 

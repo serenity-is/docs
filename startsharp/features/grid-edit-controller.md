@@ -121,6 +121,8 @@ buttons.push(GridEditController.saveChangesButton(() => this.editController));
 - `saveChanges()` — saves all pending changes (create/update/delete) to the server (or locally when `saveLocally` is set).
 - `undoChanges()` — reverts all pending changes.
 - `isDirty()` — whether there are unsaved changes.
+- `hasPendingEdits()` — whether there are unsaved changes, or a cell that is still edited has another value. An entity
+  dialog with the unsaved changes guard asks it for the grids in its form.
 
 ## Using GridEditController in a Grid Editor
 

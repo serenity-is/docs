@@ -112,9 +112,16 @@ The standard toolbar buttons show a confirmation before calling these methods; D
 | **Localization** | Toggles the localization fields. |
 
 Duplicate retains the `clone` action, `clone-button` class, `cloneToolButton` helper and
-`Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+S (Command+S on a Mac) and Alt+S;
-Save & Keep Open has Ctrl+Shift+S (Command+Shift+S) and Alt+A. The browser's save dialog is suppressed when the shortcut
-activates the button, and keys already handled by an editor are not handled again.
+`Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+Shift+Enter (Command+Shift+Enter on a Mac) and
+Alt+S; Save & Keep Open has Ctrl+S (Command+S) and Alt+A. In a dialog without Save & Keep Open, Ctrl+S is for Save and
+Close. The browser's save dialog is suppressed when the shortcut activates the button, and keys already handled by an
+editor are not handled again.
+
+The button of Save and Close is labelled "Save". Its tooltip tells the rest, "Save and close the dialog
+(Ctrl+Shift+Enter)", whose text is `Controls.EntityDialog.SaveAndCloseHint`. Set the `hint` of the button to replace it.
+
+While a save is in progress, the button that started it shows a spinner and the save buttons and their shortcuts do
+nothing. This happens in `saveHandler`, so an override that doesn't call `super.saveHandler` has no spinner.
 
 Escape closes a dialog, also one that is opened as a panel, unless something else uses the key: an open list, calendar or
 menu, or a cell that is edited. Unsaved changes are still asked about. Set `closeOnEscape` to false to turn it off:
@@ -188,6 +195,9 @@ discard confirmation when no footer cancel button is available. Leaving the page
 `leaveGuarded(() => ...)` for custom actions that leave the record. After saving a form value separately and updating
 the form, `resetUnsavedChanges()` takes a new baseline; take care not to mark unrelated edits as saved.
 
+What is still being edited in an editor of the form counts too, e.g. a line of a grid with `GridEditController`. Your own
+editors can take part by implementing `hasPendingEdits(): boolean`, next to `commitEdits()`.
+
 `addUnsavedChangesCheck(() => boolean)` covers independently saved work outside the form, including in view mode and
 on save-close. Addon components can implement `hasUnsavedChanges()` for the same purpose; see
 [Dialog Addons](dialog-addons.md). The guard replaces `DialogUtils.pendingChangesConfirmation` for dialogs using it;
@@ -244,7 +254,8 @@ across tabs. The Pro theme places the pane below the form on narrow screens.
 
 Message dialogs focus their default button unless an input already has focus. `confirmDialog` defaults to Yes; for an
 irreversible operation use `confirmDialog("Delete record?", doDelete, { defaultButton: "no" })`. Custom
-`DialogButton`s can set `default: true`.
+`DialogButton`s can set `default: true`. When a message is closed, the focus returns to the element that had it, or to
+the dialog below the message, unless an `onClose` handler moved it.
 
 ## Dialog Size and Scrolling
 

@@ -186,10 +186,10 @@
 * StartSharp
   * [Introduction](startsharp/README.md)
   * Features
-    * [Global Search](startsharp/features/global-search.md)
     * [Dashboards](startsharp/features/dashboards.md)
     * [Premium Themes](startsharp/features/premium-themes.md)
     * [Step by Step Wizard](startsharp/features/step-by-step-wizard.md)
+    * [Global Search](startsharp/features/global-search.md)
     * [Card View](startsharp/features/card-view-react.md)
     * [Hover Cards](startsharp/features/hover-cards.md)
     * [Favorite Views](startsharp/features/favorite-views.md)

@@ -82,10 +82,10 @@ The features listed below are only available in StartSharp:
 
 > You may access this feature list in order also from the left navigation under **StartSharp/Features**, or by clicking **Next Page** button on bottom right of this page.
 
-* [Global Search](features/global-search.md)
 * [Dashboards](features/dashboards.md) (Enterprise)
 * [Premium Themes](features/premium-themes.md)
 * [Step by Step Wizard](features/step-by-step-wizard.md)
+* [Global Search](features/global-search.md)
 * [Card View](features/card-view-react.md)
 * [Hover Cards](features/hover-cards.md)
 * [Favorite Views](features/favorite-views.md)

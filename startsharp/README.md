@@ -78,45 +78,73 @@ Your existing projects will continue to work, and you can still create new proje
 
 ## StartSharp Premium Features
 
-The features listed below are only available in StartSharp):
+The features listed below are only available in StartSharp:
 
 > You may access this feature list in order also from the left navigation under **StartSharp/Features**, or by clicking **Next Page** button on bottom right of this page.
 
-* [Dashboards](features/dashboards.md)
+* [Global Search](features/global-search.md)
+* [Dashboards](features/dashboards.md) (Enterprise)
 * [Premium Themes](features/premium-themes.md)
 * [Step by Step Wizard](features/step-by-step-wizard.md)
-* [Card View & React](features/card-view-react.md)
-* [Favourite Views](features/favorite-views.md)
+* [Card View](features/card-view-react.md)
+* [Hover Cards](features/hover-cards.md)
+* [Favorite Views](features/favorite-views.md)
 * [Excel Style Filtering](features/excel-style-filtering.md)
 * [Drag & Drop Grouping](features/drag-drop-grouping.md)
 * [Customizable Summaries](features/customizable-summaries.md)
+* [Expandable Row Details](features/row-details.md)
+* [Row Actions](features/row-actions.md)
+* [Infinite and Virtual Scrolling](features/infinite-virtual-scrolling.md)
+* [Grid Export Dialog](features/grid-export-dialog.md)
+* [Grid Query Bar](features/grid-query-bar.md)
 * [Email Client (React Based)](features/email-client.md)
 * [Data Explorer](features/data-explorer.md)
-* [Data Audit Log](features/data-audit-log.md)
+* [Audit Log](features/data-audit-log.md)
+* [Exception Log](features/exception-log.md)
+* [Translations and Languages](features/translations-languages.md)
+* [Notes on Records](features/entity-notes.md)
 * [Product Picker Dialog](features/product-picker-dialog.md)
 * [Split Master Detail](features/split-master-detail.md)
-* [Background Task System](features/background-task-system.md)
-* [Batch Mail Queue](features/batch-mail-queue.md)
-* [Background PDF Reports](features/background-pdf-reports.md)
+* [Background Jobs](features/background-task-system.md)
+* [Email Queue](features/batch-mail-queue.md)
+* [Scheduled Reports](features/background-pdf-reports.md)
 * [Meeting Module](features/meeting-module.md)
 * [Organization & Contacts Module](features/organization-contacts-module.md)
+* [Work Log Module](features/work-log-module.md)
+* [User Management Page](features/user-management-page.md)
+* [Roles Page](features/roles-page.md)
 * [Login As User](features/login-as-user.md)
+* [Account Elevation](features/account-elevation.md)
 * [Two Factor Authentication](features/two-factor-auth.md)
 * [Role-Based Access Control](features/role-based-access-control.md)
 * [Implicitly Granted Permissions](features/implicitly-granted-permissions.md)
 * [Editors with Inline Buttons](features/editors-with-inline-buttons.md)
+* [Multi Dates Picker](features/multi-dates-picker.md)
+* [Grid Edit Controller](features/grid-edit-controller.md)
+* [Page Components](features/page-components.md)
+* [Lists from Other Sources](features/in-memory-lists.md)
+* [Storage for Several Servers](features/sql-storage.md)
 * [Data Tables Integration](features/data-tables-integration.md)
 * [Bootstrap Table & Form](features/bootstrap-table-form.md)
 * [Long Running Action with Progress](features/long-running-action-progress.md)
+* [OpenId Server Integration](features/openid-integration.md)
+* [Example Mobile Application](features/mobile-application.md) (Enterprise)
 
-These features are available to use for every level starting from `Freelancer`. 
+Some other StartSharp features are described together with the framework feature they extend:
+
+* [My Account](../framework/accounts.md#my-account-startsharp), [Sessions](../framework/accounts.md#sessions), and [Invitations and Sign-up](../framework/accounts.md#invitations-and-sign-up)
+* [Settings Page](../framework/configuration.md#settings-in-the-database), which keeps the settings in the database
+* [Reports Page](../services/reporting.md#structured-reports), with structured reports, their parameters and totals
+* [PDFs with a Headless Browser](../services/reporting.md#puppeteerhtmltopdf-startsharp)
+
+The features without a level next to them are available to use for every level starting from `Freelancer`. The authenticator app of the [Two Factor Authentication](features/two-factor-auth.md), and the OpenID Connect client, which signs users in with an external provider, need the `Business` level or above.
 
 `Freelancer`, `Business` and `Enterprise` customers can customize the features by copying the projects as they have access to the source code.
 
 ## StartSharp Enterprise Features
 
-Currently, only `Enterprise` customers have access to our mobile/desktop application samples built with `Flutter` and `MAUI` (in progress).
+Only `Enterprise` customers have access to [Dashboards](features/dashboards.md), and to our mobile/desktop application samples built with `Flutter` and `MAUI` (in progress).
 
-They demonstrate integration with a Serenity-based web application via API services and include the `WorkLog` module as an example.
+The mobile/desktop samples demonstrate integration with a Serenity-based web application via API services and include the `WorkLog` module as an example.
 
 You may try these applications via Apple/PlayStore links on our demo login page (https://demo.serenity.is).

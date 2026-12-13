@@ -109,7 +109,7 @@ The built-in tabs are `profile`, `roles`, `permissions`, `security` and `activit
 
 ## The Roles Page
 
-`RolesPage`, the page of the roles, works the same way. It shows the addons of the entity type `Administration.Role`, e.g.
+`RolesPage`, the [page of the roles](roles-page.md), works the same way. It shows the addons of the entity type `Administration.Role`, e.g.
 the **History** tab as the `RoleRow` has `[DataAuditLog]`, and the **Notes** tab when you add `[EntityNotes]` to it. The
 history has the changes of the role itself, e.g. its name, and the ones of its permissions and members.
 

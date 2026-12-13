@@ -16,4 +16,4 @@ if (Authorization.HasPermission("Role:Auditor"))
 }
 ```
 
-> This works on Role names you define in the Roles page. It is also possible to assign unique *String Keys* to roles and use these for access control instead of depending on role names directly.
+> This works on Role names you define in the [Roles page](roles-page.md). It is also possible to assign unique *String Keys* to roles and use these for access control instead of depending on role names directly.

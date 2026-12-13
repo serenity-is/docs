@@ -68,6 +68,8 @@ The default implementation, `DefaultUploadStorage`, is disk-based and writes fil
 
 `DefaultUploadStorage` itself is a `CombinedUploadStorage` of two `DiskUploadStorage` instances: a **permanent** storage rooted at `UploadSettings.Path` (default `App_Data/upload/`) served at `UploadSettings.Url` (default `/upload/`), and a **temporary** storage under `<path>/temporary` served at `<url>/temporary/`. The temporary prefix is what lets the framework distinguish temporary files (from the upload editor) from permanent ones, and is what `FileUploadBehavior` checks before copying a file into place.
 
+StartSharp has a `SqlUploadStorage` that keeps the permanent files in a SQL database, see [Storage for Several Servers](../startsharp/features/sql-storage.md#uploaded-files).
+
 [UploadPathHelper](../api/dotnet/Serenity.Net.Services/Serenity.Web/UploadPathHelper.md) contains path utilities (thumbnail names, security checks), and `UploadStorageExtensions` provides helpers such as `CopyTemporaryFile` and `GetThumbnailUrl`.
 
 Storage is registered by `AddUploadStorage()`:

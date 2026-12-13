@@ -1,25 +1,57 @@
 ﻿# Favorite Views
 
-Serenity supports persisting grid settings like visible columns, widths, sort orders. It remembers the latest settings and restores them next time you enter that page. 
-
-Sometimes you might want to save a view and restore it at a later time. This is also useful for dynamic reporting / data export purposes.
+A grid remembers its latest settings, e.g. the visible columns, their widths and the sort order, and restores them the next
+time the page is opened. With favorite views, users also save those settings with a name, and return to them later. It is
+useful e.g. for a set of columns and filters that is exported every month.
 
 ![Favorite Views](img/favorite-views.png)
 
-This is also implemeted as a grid mixin so it can be easily applied to any grid. As a bonus, it is also compatible with card view feature, so it remembers if grid is in card/list view mode and restores that state.
+A view also has what the other mixins save with the settings of the grid, e.g. the groups, the summaries, the query of the
+[query bar](grid-query-bar.md), and whether the grid shows its table or its [cards](card-view-react.md).
 
-You just need to add a few lines to your Grid.ts file to enable this feature:
+## Adding It to a Grid
+
+This one is not added to the grids by the template. Create the `FavoriteViewsMixin` in the grid that needs it:
 
 ```ts
-protected createToolbarExtensions() {
-    super.createToolbarExtensions();
+import { EntityGrid, type SettingStorage } from "@serenity-is/corelib";
+import { UserPreferenceStorage } from "@serenity-is/extensions";
+import { FavoriteViewsMixin } from "@serenity-is/pro.extensions";
 
-    new Serenity.FavoriteViewsMixin({
-        grid: this
-    });
-}
+export class CustomerGrid extends EntityGrid<CustomerRow> {
 
-protected getPersistanceStorage(): Serenity.SettingStorage {
-    return new Serenity.Extensions.UserPreferenceStorage();
+    protected override initSleekGrid() {
+        super.initSleekGrid();
+
+        new FavoriteViewsMixin({ grid: this });
+    }
+
+    protected override getPersistenceStorage(): SettingStorage {
+        return new UserPreferenceStorage();
+    }
 }
 ```
+
+The views are kept in the storage that `getPersistenceStorage` returns, like the settings of the grid:
+
+- `UserPreferenceStorage` keeps them in the database, in the preferences of the user, so they follow the user to another
+  browser or computer.
+- Without the override, the grid uses `DataGrid.defaultPersistenceStorage`, which the template sets to the local storage of
+  the browser, so the views stay in that browser.
+
+> Former versions spelled the method `getPersistanceStorage`. Use the new name when you touch such a grid.
+
+## What Is Saved
+
+A view has the parts of the settings that the grid persists. To leave some out, return them as `false` from the
+`gridPersistenceFlags` method of the grid:
+
+```ts
+protected override gridPersistenceFlags() {
+    return { quickFilters: false };
+}
+```
+
+This also applies to the settings that the grid restores when its page is opened.
+
+See the *Card View* page of the Advanced Samples for a running example.

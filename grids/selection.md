@@ -205,6 +205,7 @@ this.refresh();
 
 ## See Also
 
+- [Row Actions](../startsharp/features/row-actions.md) — the menu of a row and the bar of the checked rows (StartSharp).
 - [RowSelectionModel (API reference)](../api/js/sleekgrid/classes/RowSelectionModel.md) — the SleekGrid selection model.
 - [GridRowSelectionMixin (API reference)](../api/js/corelib/classes/GridRowSelectionMixin.md) — checkbox multi-select.
 - [GridRadioSelectionMixin (API reference)](../api/js/corelib/classes/GridRadioSelectionMixin.md) — radio single-select.

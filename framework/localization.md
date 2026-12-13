@@ -145,8 +145,9 @@ other language. It is `en` by default, and configured in the `Localization` sect
 - `BaseLanguage` — the language of the invariant texts. Texts added for this language (e.g. the JSON files of it) are
   stored as invariant ones, so a single set of texts serves as the source for translations.
 - `DefaultLanguage` — the language a user sees who has not chosen one, and whose browser asks for none of the supported
-  ones. It is the base language when not set. An application that keeps its languages in a table, like the templates,
-  resolves it from the enabled languages (`ISiteLanguages` / `SiteCultureProvider` in Serenity.Extensions).
+  ones. It is the base language when not set. StartSharp keeps the languages in a table, and resolves it from the enabled
+  ones (`ISiteLanguages` / `SiteCultureProvider` in Serenity.Pro.Extensions), see
+  [Translations and Languages](../startsharp/features/translations-languages.md).
 
 `DefaultLocalTextInitializer` applies `BaseLanguage` before it registers any text, so the rest of the system keeps working
 with the invariant language and does not have to know about it.

@@ -58,20 +58,18 @@ file, copy it into your project.
 
 Serenity themes are based on Bootstrap and use CSS variables. The StartSharp premium themes (Azure, Carbon, Glassy, ...) define variables like `--s-card-title`, `--s-category-title`, `--s-sidebar-band-bg`, etc.
 
-You can create a custom theme by defining or overriding these variables:
+You can create a custom theme as a variant of an existing one, and override only the variables that are different:
 
 ```css
-:root.theme-mycustomred {
-    --s-card-title: #aa2519;
-    --s-category-title: #c18e85;
+/* a theme with "Id": "corporate" and "BaseTheme": "carbon" in the Theme section of appsettings.json */
+:root.theme-corporate {
+    --s-btn-primary-bg: #aa2519;
     --s-sidebar-band-bg: #63032f;
     --s-sidebar-band-link: #ffc3b0;
-    --s-sidebar-link-active: #d30a0a;
-    /* ...other variables copied from the azure light theme */
 }
 ```
 
-See [Premium Themes](../startsharp/features/premium-themes.md) for details.
+See [Creating a New Theme](../startsharp/features/premium-themes.md#creating-a-new-theme) for the settings and the rest of the steps.
 
 ### Design Tokens
 

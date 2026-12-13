@@ -1,5 +1,134 @@
 ﻿# Two Factor Authentication
 
-Two-factor (2FA) or multi-factor authentication (MFA) is an additional security layer for your business – helping to address the vulnerabilities of a standard password-only approach.
+With two-factor authentication (2FA), a password is not enough to sign in: the user also enters a code from their email, phone
+or authenticator app. So a stolen password can't be used on its own.
 
-StartSharp contains a sample that uses sms/e-mail messages to confirm users before logging in.
+| Method | How the user gets the code |
+| --- | --- |
+| Email | It is sent to an email address of the user. |
+| SMS | It is sent to a mobile phone number of the user. |
+| Authenticator app | An app like Google Authenticator or Microsoft Authenticator shows it. It needs the `Business` level or above. |
+
+## Setting It Up as a User
+
+Each user turns it on for themselves, with *Two-factor authentication* on the
+[My account](../../framework/accounts.md#my-account-startsharp) page (`~/2FA/UserSettings`). The page lists the methods that are
+available. A user can set up more than one and choose which one is preferred at sign-in.
+
+The page asks users to confirm their password first, see [Account Elevation](account-elevation.md), and it can't be used while
+[logged in as another user](login-as-user.md).
+
+## Requiring It
+
+A user who must have two-factor authentication and has not set it up is kept on the page that does it after signing in, see
+[Account Setup](../../framework/accounts.md#account-setup). Administrators require it for a user in the *Security* tab of the
+[User Management](user-management-page.md) page. The settings require it for everyone, or by role or permission:
+
+```json
+{
+  "2FA": {
+    "RequiredForAll": false,
+    "RequiredForRoles": "Administrators, Managers",
+    "RequiredForPermissions": "Administration:Security"
+  }
+}
+```
+
+`RequiredForRoles` has the keys of the roles, or the names of the ones without a key. A super admin has every role and permission,
+so must have it when any of them is listed.
+
+It applies to the users who signed in with their passwords. The ones who sign in with an external provider are left to that
+provider, unless `RequiredAuthTypes` has its authentication type too.
+
+When a user loses their phone, an administrator who has the `Administration:Credentials` permission resets the methods in the same
+*Security* tab. If two-factor authentication is
+required for the user, they set it up again at the next sign-in.
+
+## Turning On the Methods
+
+The template registers the email and SMS methods in `Startup.cs`:
+
+```cs
+services.AddTwoFactorAuth();
+```
+
+The settings of a method are in a section of its own:
+
+```json
+{
+  "2FA": {
+    "Enabled": true,
+    "Email": { "Enabled": true, "MaxAttempts": 3, "ThrottleDuration": 120, "ThrottleLimit": 5 },
+    "SMS": { "Enabled": false }
+  }
+}
+```
+
+`MaxAttempts` is how many times a code can be tried. `ThrottleLimit` is how many codes can be sent in `ThrottleDuration` seconds.
+
+### Email
+
+It uses the email settings of the application, see [Sending Emails](../../framework/emails.md).
+
+### SMS
+
+The messages are sent by the `ISMSService` of the application. The one in the template, `FakeSMSService`, only writes them to text
+files in `App_Data/SMS`. Before you go live, replace it with one that calls your SMS provider, or turn the method off:
+
+```cs
+public class MySMSService : ISMSService
+{
+    public void Send(string phoneNumber, string text, string reason)
+    {
+        // call the API of the SMS provider
+    }
+}
+```
+
+### Authenticator App
+
+This method is in the `Serenity.Pro.TwoFactorAuthenticator` package. The template registers it when the project is created with the
+*Two-factor Authenticator* option:
+
+```cs
+services.AddTwoFactorAuth();
+services.AddAuthenticatorTwoFactorMethod();
+```
+
+It is off by default. To turn it on, set its name in the app (`Issuer`), and an RSA key that encrypts the secrets of the users in
+the database:
+
+```json
+{
+  "2FA": {
+    "Authenticator": {
+      "Enabled": true,
+      "Issuer": "My Application",
+      "EncryptionKey": {
+        "CertificateThumbprint": "..."
+      }
+    }
+  }
+}
+```
+
+The key is a certificate from the certificate store (`CertificateThumbprint`), a certificate or key file (`CertificatePath`, with
+its `Password`), or the key itself (`PrivateKey`). Keep the key out of source control, and don't lose it: without it, the
+users have to set up their apps again.
+
+## Adding Your Own Method
+
+Implement `ITwoFactorMethod`, whose `Notify` sends the code and `Validate` checks the one that the user enters, and register it:
+
+```cs
+services.AddSingleton<ITwoFactorMethod, MyTwoFactorMethod>();
+```
+
+The settings page of the user links to `~/2FA/Configure{TypeKey}`, so the application also needs a page there to set it up. The
+source of the email method in Pro.Extensions is a good example to start from.
+
+## Where It Is Checked
+
+The login page calls `ITwoFactorManager.HandleLogin`, which sends the code and then checks it. The
+[token endpoints](../../framework/accounts.md#token-endpoints) don't give a token for the password of a user who has two-factor
+authentication, as they can't ask for the code.

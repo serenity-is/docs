@@ -176,7 +176,8 @@ const view = new RemoteView<MyRow>({ idField: "Id", url: MyService.listUrl, rows
   the last-page button, disables the next button when there are no more rows, and accepts any page number typed in. Its
   status uses the `PagerTexts.RangeStatus` text ("Showing {from} to {to} records") when the total is unknown.
 
-For infinite / virtual scrolling views built on the same paging hooks, see the StartSharp documentation.
+For infinite / virtual scrolling views built on the same paging hooks, see
+[Infinite and Virtual Scrolling](../startsharp/features/infinite-virtual-scrolling.md) (StartSharp).
 
 ### Range Views and the Pager
 

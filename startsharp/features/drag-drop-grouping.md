@@ -1,45 +1,93 @@
 ﻿# Drag & Drop Grouping
 
-Draggable grouping mixin allows you to group by any column by dragging its header into the target (blue) area.
+Users can group a grid by any of its columns, by dragging the header of the column into the grouping panel above the headers,
+or with *Group by This Column* in the menu of the header. They can group by more than one column, and change the order of the
+groups by dragging them in the panel. The grouping is saved with the other settings of the grid.
 
-You may also set which columns should be grouped initially by adding [GroupOrder] attributes to them in your Columns.cs
+![An orders grid grouped by country and city](img/draggable-grouping.png)
 
-![Drag & Drop Grouping](img/draggable-grouping.png)
+The groups also have the [summaries](customizable-summaries.md) of the columns.
 
-Here is how this sample is implemented:
+## Initial Groups
 
-````ts
-export class DragDropGroupingGrid extends Northwind.OrderGrid {
+Add the `[GroupOrder]` attribute to the columns that the grid is grouped by when it opens:
 
-    protected createToolbarExtensions() {
-        super.createToolbarExtensions();
+```cs
+public class OrderColumns
+{
+    [GroupOrder(1)]
+    public string ShipCountry { get; set; }
 
-        this.slickGrid.registerPlugin(new Slick.Data.GroupItemMetadataProvider());
-            
-        var groupingMixin = new Serenity.DraggableGroupingMixin({
-            grid: this
-        });
+    [GroupOrder(2)]
+    public string ShipCity { get; set; }
+}
+```
 
-        // setting ShipCountry, ShipCity columns as initially grouped for this sample
-        // you could add [GroupOrder(1)] to ShipCountry, and [GroupOrder(2)] to ShipCity
-        // in OrderColumns.cs instead (recommended way)
+A user who changes the groups gets their own choice the next time.
+
+## Adding It to Grids
+
+The `DraggableGroupingMixin` of Pro.Extensions does this. The StartSharp template adds it to all the entity grids, except the
+grid editors, in `Modules/Common/script-init/autoregister-init.ts`:
+
+```ts
+DraggableGroupingMixin.enableAutoRegister(args => {
+    if (!shouldAutoRegister(args)) return;
+
+    // hide panel when there are no grouped columns
+    args.options.showPanelWhenNoGroups = false;
+});
+```
+
+With `showPanelWhenNoGroups` off, the panel is not there until the grid is grouped, so users group by the first column from the
+menu of its header. A grid changes the options, or leaves the grouping out, in its `autoRegisteringPlugin` method:
+
+```ts
+protected override autoRegisteringPlugin(args: AutoRegisterArgs<any>) {
+    super.autoRegisteringPlugin(args);
+    if (args.pluginType === DraggableGroupingMixin)
+        args.options.showPanelWhenNoGroups = true; // or args.cancel = true
+}
+```
+
+| Option | What it does |
+| --- | --- |
+| `showPanelWhenNoGroups` | Shows the panel when the grid is not grouped too. True by default, the template turns it off. |
+| `showGroupName` | Shows the name of the column before the value on the rows of the groups. |
+| `collapsed` | Collapses the groups at first. True by default. |
+| `displayTotalsRow` | Where the totals of a group are: `"groupheader"` for the row of the group, `true` for a row of their own, `false` for nowhere. |
+| `getCount` | Gives the number that is shown for a group. |
+
+## Grouping in Code
+
+To add it to a grid that doesn't have it, or to set the groups in code, create it in the grid. The one that you create replaces
+the one the template would add:
+
+```ts
+import { DraggableGroupingMixin } from "@serenity-is/pro.extensions";
+
+export class DragDropGroupingGrid extends OrderGrid {
+
+    protected override initSleekGrid() {
+        super.initSleekGrid();
+
+        const groupingMixin = new DraggableGroupingMixin({ grid: this });
         groupingMixin.plugin.setDroppedGroups(["ShipCountry", "ShipCity"]);
     }
 
-    protected getSlickOptions() {
-        var opt = super.getSlickOptions();
-        // need to turn grouping panel ON for drag drop grouping to work properly
-        opt.groupingPanel = true;
-        return opt;
+    protected override gridPersistenceFlags() {
+        // the groups are set in code here, so the ones that were saved are not restored
+        return { groupColumns: false };
     }
 
-    protected markupReady() {
+    protected override markupReady() {
         super.markupReady();
 
-        // expanding all level 0 (Country) and level 1 (City) groups initially
+        // expand the countries and the cities at first
         this.view.expandAllGroups(0);
         this.view.expandAllGroups(1);
     }
 }
 ```
 
+See the *Drag & Drop Grouping* page of the Advanced Samples for a running example.

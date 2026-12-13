@@ -129,7 +129,7 @@ var str = distributedCache.GetAutoJson<string>("SomeKey");
 var myObj = distributedCache.GetAutoJson<MyObject>("SomeKey");
 ```
 
-Serenity does not provide any custom `IDistributedCache` implementations. Serene and StartSharp use the `DistributedMemoryCache` as the default. 
+Serene and StartSharp use the `DistributedMemoryCache` as the default, which is only shared within one server. StartSharp also has an implementation that keeps the items in a SQL database, see [Storage for Several Servers](../startsharp/features/sql-storage.md).
 
 The default implementations for `IMemoryCache` and `IDistributedCache` are registered in `Startup.cs` via the `AddServiceHandlers` call in the `Startup.cs` file which in turn calls the `AddCaching` extension method of [CoreServiceCollectionExtensions](../api/dotnet/Serenity.Net.Core/Serenity.Extensions.DependencyInjection/CoreServiceCollectionExtensions.md)
 

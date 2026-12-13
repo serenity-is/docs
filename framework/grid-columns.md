@@ -159,6 +159,9 @@ an edit link, unless the attribute gives it. The views travel with the property 
 the columns scripts (`PropertyItemsData.RecordViews`, also in the compact scripts), and a grid shows the switches that choose
 between them unless `HideSwitch` is set.
 
+See [Hover Cards](../startsharp/features/hover-cards.md) and [Card View](../startsharp/features/card-view-react.md) for
+writing a view in StartSharp.
+
 ### Card View Controls (StartSharp)
 
 `CardViewMixin` shows a **Table / Cards** switch instead of the former Automatic / Card / List menu. With a `below`

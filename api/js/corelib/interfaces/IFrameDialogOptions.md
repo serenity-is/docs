@@ -2,7 +2,7 @@
 
 # Interface: IFrameDialogOptions
 
-Defined in: [src/base/dialogs.tsx:1357](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1357)
+Defined in: [src/base/dialogs.tsx:1399](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1399)
 
 Options for [iframeDialog](../functions/iframeDialog.md).
 
@@ -12,6 +12,6 @@ Options for [iframeDialog](../functions/iframeDialog.md).
 
 > `optional` **html**: `string`
 
-Defined in: [src/base/dialogs.tsx:1359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1359)
+Defined in: [src/base/dialogs.tsx:1401](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1401)
 
 HTML string rendered inside the sandboxed `iframe` via `srcdoc`. Sanitized before injection.

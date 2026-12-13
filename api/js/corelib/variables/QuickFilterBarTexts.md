@@ -4,4 +4,4 @@
 
 > `const` **QuickFilterBarTexts**: *typeof* `QuickFilterBar` = `textsProxy.Controls.QuickFilterBar`
 
-Defined in: [src/base/texts/webtexts.ts:345](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L345)
+Defined in: [src/base/texts/webtexts.ts:346](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L346)

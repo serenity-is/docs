@@ -90,8 +90,9 @@ are ignored, so a rich text editor can use its own shortcuts. Code reading `hotk
 Several buttons can have the same hotkey. It clicks the one that is shown, and if more than one is, the one that has it
 earlier in its array. This is how Ctrl+S is for Save & Keep Open in a dialog, and for Save when that button is hidden.
 
-A menu item shows its first usable hotkey at its end when Mousetrap is available. `hotkeyNamesOf("mod+shift+s")`
-returns platform-specific key names for your own hints, e.g. `["Ctrl", "Shift", "S"]` outside a Mac.
+A menu item shows its first usable hotkey at its end when Mousetrap is available. `toolButtonHotkeyText(button)`
+returns that text, or null if no hotkey is usable. `hotkeyNamesOf("mod+shift+s")` returns platform-specific key
+names for your own hints, e.g. `["Ctrl", "Shift", "S"]` outside a Mac.
 
 `toolbar.setHotkeyContext(element)` binds its hotkeys to another element. Dialogs use their root, so their shortcuts
 work throughout the dialog, including panels.
@@ -117,6 +118,14 @@ Refresh when the pager has a reload button. StartSharp enables it; the corelib d
 The picker returns when no column is shown. Card view hides it while cards are shown.
 
 ## Button Types and Appearance
+
+To show a spinner on a toolbar button during an operation, set `aria-busy="true"` on its element and remove the
+attribute when the operation settles, including on failure. The spinner appears after a short delay, so fast operations
+do not flash. The theme respects reduced-motion preferences.
+
+The busy style also blocks pointer clicks, but it does not prevent other triggers such as hotkeys. Guard your handler
+against repeat actions if needed. Entity dialog save buttons handle this themselves; see
+[EntityDialog](../dialogs/entitydialog.md#toolbar-buttons).
 
 Set `kind` to a Bootstrap kind such as `"primary"`, `"danger"`, `"outline-secondary"`, `"outline"` or `"link"`.
 For a plain button, `iconColor` colors its icon unless the icon already has a `text-*` class. A button with a kind

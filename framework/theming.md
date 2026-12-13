@@ -47,6 +47,13 @@ import "./MyWidget.css";
 }
 ```
 
+## Theme Stylesheets
+
+Serene has the built `~/Serenity.Extensions/common-theme.css` in its `appsettings.bundles.json`. StartSharp imports
+`@serenity-is/pro.extensions/pro-theme.css` in `Modules/Common/bundles/style.bundle.css`. Use these built files rather
+than individual files under the packages' `style` folders, which are no longer shipped. If you need an individual source
+file, copy it into your project.
+
 ## CSS Variables
 
 Serenity themes are based on Bootstrap and use CSS variables. The StartSharp premium themes (Azure, Carbon, Glassy, ...) define variables like `--s-card-title`, `--s-category-title`, `--s-sidebar-band-bg`, etc.
@@ -69,8 +76,8 @@ See [Premium Themes](../startsharp/features/premium-themes.md) for details.
 ### Design Tokens
 
 Colors, fonts, sizes and spacing come from CSS variables (*tokens*) with the `--s-` prefix, plus Bootstrap's own `--bs-`
-ones. Their default values are in `tokens.css` of `Serenity.Extensions`, which is shared by Serene and StartSharp, and the
-theme files contain nothing but token values. A theme's tokens are set on `:root.theme-{id}`, and the dark scheme of a theme
+ones. Their default values are in the shared `tokens.css` source, and the theme files contain token values. A theme's
+tokens are set on `:root.theme-{id}`, and the dark scheme of a theme
 family on `:root.theme-{id}[data-bs-theme=dark]`, so an application can adjust a theme from its own site CSS (loaded after
 the theme) without copying its rules:
 
@@ -86,8 +93,9 @@ the theme) without copying its rules:
 }
 ```
 
-The comments in `tokens.css` (and in `_vars.css` of `Serenity.Pro.Extensions` for the StartSharp-only ones) describe every
-token, including the optional ones that have no default, e.g. `--s-sidebar-link-active-bg`, `--s-stat-card-body-bg`, or
+The comments in the [`tokens.css` source](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/style/tokens.css)
+and in the Pro.Extensions `_vars.css` source describe the tokens, including the optional ones that have no default, e.g.
+`--s-sidebar-link-active-bg`, `--s-stat-card-body-bg`, or
 `--s-page-backdrop` and `--s-glass-filter` for a background behind blurred surfaces. See
 [Grid Appearance](../grids/appearance.md) for the grid tokens, and [Premium Themes](../startsharp/features/premium-themes.md)
 for the themes and their schemes.
@@ -96,8 +104,8 @@ for the themes and their schemes.
 
 A switch is a checkbox that turns something on or off: Bootstrap's `form-switch`, or a standalone checkbox with the
 `s-switch` class, which is what the `BooleanEditor` with its `switch` option renders (see
-[Forms & Editors](forms-editors.md#switch-mode)). The `switch.css` of Serenity.Extensions, shared by the Serene and StartSharp
-themes, styles both, so they look the same and keep their size next to text and buttons:
+[Forms & Editors](forms-editors.md#switch-mode)). The built Serene and StartSharp themes style both, so they look the
+same and keep their size next to text and buttons:
 
 ```css
 :root {

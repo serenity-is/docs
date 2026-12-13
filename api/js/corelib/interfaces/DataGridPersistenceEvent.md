@@ -66,7 +66,7 @@ True after restoring when at least one saved column width was applied.
 
 > **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2428](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2428)
+Defined in: [src/ui/datagrid/datagrid.tsx:2431](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2431)
 
 The data grid that raised the event.
 

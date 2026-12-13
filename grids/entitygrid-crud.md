@@ -77,7 +77,11 @@ behind for the Back button. The router tells the hash changes it makes itself ap
 ignoring the ones that follow it for a while.
 
 `panelPageInit` resolves the route of the address on load when the panel has a route handler, e.g. an entity grid, so
-refreshing `#edit/ALFKI` on a page that hosts an entity grid in a panel opens the dialog of that record.
+refreshing `#edit/ALFKI` on a page that hosts an entity grid in a panel opens the dialog of that record. It waits for
+initialization when the panel creates its grid asynchronously.
+
+For a StartSharp page that shows details without an entity grid, `DetailRoute` can also handle `#edit/ID` and `#new`.
+See [Global Search: How a Result Opens](../startsharp/features/global-search.md#how-a-result-opens) for an example.
 
 ## Permissions
 

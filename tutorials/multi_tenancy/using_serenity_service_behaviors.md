@@ -128,6 +128,7 @@ public class RoleSaveHandler : SaveRequestHandlerAsync<MyRow, MyRequest, MyRespo
 
         Cache.InvalidateOnCommit(UnitOfWork, UserPermissionRow.Fields);
         Cache.InvalidateOnCommit(UnitOfWork, RolePermissionRow.Fields);
+        Cache.InvalidateOnCommit(UnitOfWork, UserRoleRow.Fields);
     }
 }
 
@@ -155,6 +156,9 @@ public class RoleListHandler : ListRequestHandlerAsync<MyRow, MyRequest, MyRespo
     }
 }
 ```
+
+Keep the `UserRoleRow` line in `RoleSaveHandler`. The cached roles of a user are role names, so they must be read again
+after a role is renamed.
 
 Next, add the `IMultiTenantRow` interface to `RoleRow`:
 

@@ -4,7 +4,7 @@
 
 > **applyChangesToolButton**(`opt?`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L31)
+Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L32)
 
 Creates a toolbar button that saves the entity and keeps the dialog open.
 

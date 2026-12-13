@@ -250,7 +250,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `any`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:944](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L944)
+Defined in: [src/ui/widgets/propertygrid.tsx:953](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L953)
 
 Gets the current values of all editors as an object.
 
@@ -262,7 +262,7 @@ Gets the current values of all editors as an object.
 
 > **set** **value**(`val`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:952](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L952)
+Defined in: [src/ui/widgets/propertygrid.tsx:961](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L961)
 
 Loads values from an object into all editors.
 
@@ -454,7 +454,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > `protected` **canModifyItem**(`item`): `boolean`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:996](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L996)
+Defined in: [src/ui/widgets/propertygrid.tsx:1005](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1005)
 
 Determines whether a property item may be modified in the current mode.
 
@@ -882,6 +882,22 @@ Gets whether any field has conditions on the values of the others.
 
 ***
 
+### hasPendingEdits()
+
+> **hasPendingEdits**(): `boolean`
+
+Defined in: [src/ui/widgets/propertygrid.tsx:946](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L946)
+
+Whether an editor has edits that would be lost when the form is left, as the value of the form does not have them
+yet, e.g. a grid with a cell that is still edited. It asks the editors that have a `hasPendingEdits` method, which is
+for the ones that also have `commitEdits`.
+
+#### Returns
+
+`boolean`
+
+***
+
 ### init()
 
 > **init**(): `this`
@@ -1173,7 +1189,7 @@ doesn't tell it.
 
 > `protected` **updateFieldElement**(`fieldElement`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1048](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1048)
+Defined in: [src/ui/widgets/propertygrid.tsx:1057](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1057)
 
 Updates a single field element in the current mode.
 
@@ -1195,7 +1211,7 @@ The field element to update.
 
 > **updateInterface**(): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1056](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1056)
+Defined in: [src/ui/widgets/propertygrid.tsx:1065](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1065)
 
 Refreshes the read-only/required state and visibility of all fields, including what their conditions make of them.
 
@@ -1229,7 +1245,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `static` **canModifyItem**(`item`, `mode?`): `boolean`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:965](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L965)
+Defined in: [src/ui/widgets/propertygrid.tsx:974](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L974)
 
 Determines whether a property item may be modified in the given mode,
 taking insert/update permissions into account.
@@ -1535,7 +1551,7 @@ Whether the item may be modified; defaults to the
 
 > `static` **updateFieldElement**(`fieldElement`, `mode?`, `canModify?`, `conditions?`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1009](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1009)
+Defined in: [src/ui/widgets/propertygrid.tsx:1018](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1018)
 
 Updates a field element's editor read-only/required state and visibility
 based on the item and mode.

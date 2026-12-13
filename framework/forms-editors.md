@@ -202,8 +202,8 @@ public bool? IsEnabled { get; set; }
 
 On the client the option is `switch`. It adds `form-check-input` and `s-switch` to the input and sets `role="switch"`,
 without a wrapper element, so the value and the form field layout stay the same. It suits a setting that turns something on
-or off. The `switch.css` of Serenity.Extensions styles both the Bootstrap `form-switch` and the standalone `s-switch`, and
-takes its size from the optional `--s-switch-width` and `--s-switch-height` tokens, see
+or off. The built themes style both the Bootstrap `form-switch` and the standalone `s-switch`, and take their size from
+the optional `--s-switch-width` and `--s-switch-height` tokens, see
 [Switches and Toggles](../framework/theming.md#switches-and-toggles).
 
 ### Select Items

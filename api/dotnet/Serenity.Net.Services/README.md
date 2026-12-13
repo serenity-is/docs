@@ -94,6 +94,7 @@
 | static class [FunctionCallCriteriaFactory](./Serenity.Data/FunctionCallCriteriaFactory.md) | Resolves function-call nodes read from criteria JSON. |
 | abstract class [GenericClassField&lt;TValue&gt;](./Serenity.Data/GenericClassField-1.md) | Base class for fields with reference type values. |
 | abstract class [GenericValueField&lt;TValue&gt;](./Serenity.Data/GenericValueField-1.md) | Base class for fields with a value type value. |
+| class [GlobalSearchAttribute](./Serenity.Data/GlobalSearchAttribute.md) | Lets the users find the records of the entity with the search box of the application, e.g. the one in the sidebar. The records are searched with the list handler of the row, by its quick search fields, for the users who have its read permission. Don't add it to a row whose endpoint has rules that its list handler doesn't have, e.g. another permission, as they don't apply to the search box. This feature is only available in premium app. |
 | class [GuidField](./Serenity.Data/GuidField.md) | Field with a Guid value. |
 | interface [IAlias](./Serenity.Data/IAlias.md) | Interface for table aliases. |
 | interface [ICaptureLogHandler](./Serenity.Data/ICaptureLogHandler.md) | Capture logging handler abstraction |

@@ -41,6 +41,15 @@ propertyGrid.value = entity;   // load
 const values = propertyGrid.value; // save
 ```
 
+### Pending Edits
+
+Some editors have work that is not yet in their value, such as a grid cell still being edited. `commitEdits()` asks
+editors that support it to commit their work. It returns a promise that resolves to false if an editor refuses.
+
+`hasPendingEdits()` returns true if an editor reports work that would be lost. Custom editors can implement
+`hasPendingEdits(): boolean` alongside `commitEdits()` to participate in the
+[dialog's unsaved changes guard](../dialogs/entitydialog.md#unsaved-changes-guard).
+
 ## PropertyPanel
 
 `PropertyPanel` is a panel that hosts a `PropertyGrid` for editing an entity. It derives the form key from the panel's type name, builds the `PropertyGridOptions`, and loads the initial (empty) entity:

@@ -4,7 +4,7 @@
 
 > **successDialog**(`message`, `onOk?`, `options?`): `Partial`\<[`Dialog`](../classes/Dialog.md)\>
 
-Defined in: [src/base/dialogs.tsx:1315](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1315)
+Defined in: [src/base/dialogs.tsx:1357](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1357)
 
 Displays a success dialog with a single OK button.
 

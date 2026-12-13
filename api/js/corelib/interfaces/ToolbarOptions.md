@@ -2,7 +2,7 @@
 
 # Interface: ToolbarOptions
 
-Defined in: [src/ui/widgets/toolbar.tsx:766](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L766)
+Defined in: [src/ui/widgets/toolbar.tsx:772](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L772)
 
 Options for configuring a [Toolbar](../classes/Toolbar.md).
 
@@ -12,7 +12,7 @@ Options for configuring a [Toolbar](../classes/Toolbar.md).
 
 > `optional` **actionsMenuButton**: `Partial`\<[`ToolButton`](ToolButton.md)\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:787](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L787)
+Defined in: [src/ui/widgets/toolbar.tsx:793](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L793)
 
 Changes the button of the actions menu, e.g. its `icon`, which is `commonIcons.moreActions`, its `hint` or
 `title`, or its `kind`.
@@ -23,7 +23,7 @@ Changes the button of the actions menu, e.g. its `icon`, which is `commonIcons.m
 
 > `optional` **buttonElement**: (`button`, `tb`) => `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:776](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L776)
+Defined in: [src/ui/widgets/toolbar.tsx:782](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L782)
 
 Called with each button the toolbar creates, before it is added to the toolbar, so it can be placed somewhere
 else, e.g. the add button of a grid in the header of its page. A button the callback appends to another element
@@ -49,7 +49,7 @@ stays there and the toolbar still finds, updates and destroys it; one it leaves 
 
 > `optional` **buttons**: [`ToolButton`](ToolButton.md)[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:768](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L768)
+Defined in: [src/ui/widgets/toolbar.tsx:774](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L774)
 
 The buttons to render in the toolbar.
 
@@ -59,7 +59,7 @@ The buttons to render in the toolbar.
 
 > `optional` **hotkeyContext**: `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:770](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L770)
+Defined in: [src/ui/widgets/toolbar.tsx:776](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L776)
 
 Optional default context element for hotkey bindings.
 
@@ -69,7 +69,7 @@ Optional default context element for hotkey bindings.
 
 > `optional` **inActionsMenu**: (`tb`) => [`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md)
 
-Defined in: [src/ui/widgets/toolbar.tsx:782](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L782)
+Defined in: [src/ui/widgets/toolbar.tsx:788](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L788)
 
 Tells which buttons go into the actions menu of the toolbar, instead of the `inActionsMenu` of each button,
 e.g. for the dialogs of an application to have their delete, clone and localization buttons there. What it

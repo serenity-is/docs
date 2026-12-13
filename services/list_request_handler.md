@@ -193,6 +193,13 @@ SELECT ... FROM Customers t0 WHERE t0.CompanyName LIKE '%the%'
 
 > If ContainsText is null or empty string it is simply ignored.
 
+StartSharp's [global search](../startsharp/features/global-search.md) can also search a row through its list handler
+when the row has `[GlobalSearch]`. Text is searched in the row's `[QuickSearch]` fields. `DisplayFields` are only shown
+in results; a `#` search matches the record ID.
+
+Global search checks the row's read permission and its navigation permission, if any. Rules that exist only on the
+endpoint do not apply. Move those rules to the list handler before making the row searchable.
+
 ### ListRequest.EqualityFilter Parameter
 
 EqualityFilter is a dictionary that allows quick equality filtering by some fields. It is used by quick filter dropdowns on grids (ones that are defined with AddEqualityFilter helper).

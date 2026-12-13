@@ -555,6 +555,9 @@ export class MovieCastEditor extends GridEditorBase<MovieCastRow> {
 
 The `validateEntity` method is from the `GridEditorBase` class in `@serenity-is/extensions`. We are overriding it here to set the `PersonFullName` field value, rather than for validation.
 
+Return `true` for a valid row. If you return `false`, the row is not saved. With StartSharp's `GridEditController`, the
+enclosing dialog is not saved either while such a row is being edited.
+
 As we saw before, our entity has `PersonId` and `Character` fields filled in. We can use the value of the `PersonId` field to determine the person's full name.
 
 For this, we need a dictionary that maps `PersonId` to their `FullName` values. Fortunately, the person lookup has such a dictionary. We can access the lookup for `PersonRow` through its `getLookupAsync` method. Since it's an async method, the record will already be added to the editor grid when it returns. We search for the item in the view and update its `FullName` afterward.

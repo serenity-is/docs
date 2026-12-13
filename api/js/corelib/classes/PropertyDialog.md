@@ -139,7 +139,7 @@ The widget's options/props.
 
 > `protected` **propertyGrid**: [`PropertyGrid`](PropertyGrid.md)
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L333)
+Defined in: [src/ui/dialogs/propertydialog.tsx:336](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L336)
 
 ***
 
@@ -338,7 +338,7 @@ Returns a Fluent(this.domNode) object
 
 > **get** **entity**(): `TItem`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:297](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L297)
+Defined in: [src/ui/dialogs/propertydialog.tsx:300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L300)
 
 Returns the current entity.
 
@@ -352,7 +352,7 @@ The entity.
 
 > **set** **entity**(`value`): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L302)
+Defined in: [src/ui/dialogs/propertydialog.tsx:305](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L305)
 
 Sets the current entity.
 
@@ -374,7 +374,7 @@ Sets the current entity.
 
 > **get** **entityId**(): `any`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L310)
+Defined in: [src/ui/dialogs/propertydialog.tsx:313](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L313)
 
 Returns the current entity id.
 
@@ -388,7 +388,7 @@ The entity id.
 
 > **set** **entityId**(`value`): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:315](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L315)
+Defined in: [src/ui/dialogs/propertydialog.tsx:318](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L318)
 
 Sets the current entity id.
 
@@ -555,7 +555,7 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L91)
+Defined in: [src/ui/dialogs/propertydialog.tsx:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L94)
 
 Hook invoked after the dialog is initialized, which may be async in a dialog that defers its initialization, see
 [Widget.isDeferredInit](Widget.md#isdeferredinit).
@@ -648,7 +648,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > `protected` **cancelClick**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L167)
+Defined in: [src/ui/dialogs/propertydialog.tsx:170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L170)
 
 Closes the dialog with a cancel result.
 
@@ -734,7 +734,7 @@ loads asynchronously, and then [afterInit](#afterinit), either of which may be a
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L107)
+Defined in: [src/ui/dialogs/propertydialog.tsx:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L110)
 
 Cleans up the property grid and delegates to the base destroy.
 
@@ -898,7 +898,7 @@ The matching attribute, or null.
 
 > `protected` **getDialogButtons**(): [`DialogButton`](../interfaces/DialogButton.md)[]
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L130)
+Defined in: [src/ui/dialogs/propertydialog.tsx:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L133)
 
 Returns the dialog buttons; static panels have none.
 
@@ -918,7 +918,7 @@ Dialog button definitions.
 
 > `protected` **getDialogOptions**(): [`DialogOptions`](../interfaces/DialogOptions.md)
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L120)
+Defined in: [src/ui/dialogs/propertydialog.tsx:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L123)
 
 Returns the dialog options with a narrower width.
 
@@ -938,7 +938,7 @@ Dialog options.
 
 > `protected` **getFormKey**(): `string`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:187](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L187)
+Defined in: [src/ui/dialogs/propertydialog.tsx:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L190)
 
 Returns the form key derived from the dialog class name.
 
@@ -994,7 +994,7 @@ The initial title text.
 
 > `protected` **getPropertyGridOptions**(): [`PropertyGridOptions`](../interfaces/PropertyGridOptions.md)
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L206)
+Defined in: [src/ui/dialogs/propertydialog.tsx:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L209)
 
 Returns the options for the property grid.
 
@@ -1010,7 +1010,7 @@ Property grid options.
 
 > `protected` **getPropertyItems**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L223)
+Defined in: [src/ui/dialogs/propertydialog.tsx:226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L226)
 
 Returns the property items for this dialog.
 
@@ -1026,7 +1026,7 @@ The property items.
 
 > `protected` **getPropertyItemsData**(): [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L231)
+Defined in: [src/ui/dialogs/propertydialog.tsx:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L234)
 
 Loads the property items data, either from script data or local items.
 
@@ -1042,7 +1042,7 @@ The property items data.
 
 > `protected` **getPropertyItemsDataAsync**(): `Promise`\<[`PropertyItemsData`](../interfaces/PropertyItemsData.md)\>
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L256)
+Defined in: [src/ui/dialogs/propertydialog.tsx:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L259)
 
 Asynchronously loads the property items data, which a dialog that defers its initialization uses. A subclass that
 gives its items by overriding only the sync [getPropertyItemsData](#getpropertyitemsdata), or [getPropertyItems](#getpropertyitems) without a
@@ -1060,7 +1060,7 @@ A promise resolving to the property items data.
 
 > `protected` **getSaveEntity**(): `TItem`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:278](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L278)
+Defined in: [src/ui/dialogs/propertydialog.tsx:281](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L281)
 
 Returns the entity populated from the property grid.
 
@@ -1235,7 +1235,7 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > `protected` **initPropertyGrid**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L174)
+Defined in: [src/ui/dialogs/propertydialog.tsx:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L177)
 
 Initializes the property grid from the PropertyGrid element.
 
@@ -1411,7 +1411,7 @@ True if a legacy template was rendered.
 
 > `protected` **loadInitialEntity**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:289](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L289)
+Defined in: [src/ui/dialogs/propertydialog.tsx:292](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L292)
 
 Loads an empty entity into the property grid.
 
@@ -1425,7 +1425,7 @@ Loads an empty entity into the property grid.
 
 > `protected` **okClick**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L149)
+Defined in: [src/ui/dialogs/propertydialog.tsx:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L152)
 
 Handles the OK button click, validating before saving.
 
@@ -1439,7 +1439,7 @@ Handles the OK button click, validating before saving.
 
 > `protected` **okClickValidated**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L160)
+Defined in: [src/ui/dialogs/propertydialog.tsx:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L163)
 
 Closes the dialog with an OK result after validation passes.
 
@@ -1603,7 +1603,7 @@ Puts the pane [getSidePane](#getsidepane) returns into the body of the dialog, a
 
 > `protected` **propertyItemsReady**(`itemsData`): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L75)
+Defined in: [src/ui/dialogs/propertydialog.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L78)
 
 Called once property items are available; initializes the property grid and loads the initial entity.
 
@@ -1665,7 +1665,7 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:339](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L339)
+Defined in: [src/ui/dialogs/propertydialog.tsx:342](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L342)
 
 Renders the dialog contents with a form and property grid.
 
@@ -1774,7 +1774,7 @@ The continuation invoked with the result.
 
 > `protected` **updateTitle**(): `void`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:330](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L330)
+Defined in: [src/ui/dialogs/propertydialog.tsx:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L333)
 
 Hook for subclasses to update the dialog title.
 
@@ -1788,7 +1788,7 @@ Hook for subclasses to update the dialog title.
 
 > `protected` **useAsync**(): `boolean`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L100)
+Defined in: [src/ui/dialogs/propertydialog.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L103)
 
 Whether property items should be loaded asynchronously.
 
@@ -1849,7 +1849,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **validateBeforeSave**(): `boolean`
 
-Defined in: [src/ui/dialogs/propertydialog.tsx:323](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L323)
+Defined in: [src/ui/dialogs/propertydialog.tsx:326](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/propertydialog.tsx#L326)
 
 Validates the form before saving.
 

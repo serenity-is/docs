@@ -2,7 +2,7 @@
 
 # Interface: ConfirmDialogOptions
 
-Defined in: [src/base/dialogs.tsx:1217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1217)
+Defined in: [src/base/dialogs.tsx:1259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1259)
 
 Additional options for [confirmDialog](../functions/confirmDialog.md).
 
@@ -88,7 +88,7 @@ Buttons rendered in the dialog footer.
 
 > `optional` **cancelButton**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1219)
+Defined in: [src/base/dialogs.tsx:1261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1261)
 
 When `true`, an extra Cancel button (`result` `"cancel"`) is rendered alongside Yes/No.
 
@@ -155,7 +155,7 @@ e.g. an open list, calendar or menu, or a cell that is edited.
 
 > `optional` **defaultButton**: `"cancel"` \| `"yes"` \| `"no"`
 
-Defined in: [src/base/dialogs.tsx:1229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1229)
+Defined in: [src/base/dialogs.tsx:1271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1271)
 
 The button that has the focus when the dialog opens, so that Enter or Space presses it: `"yes"` by default.
 Pass `"no"`, or `"cancel"` with `cancelButton`, for a confirmation of something that can't be undone, e.g. a
@@ -285,7 +285,7 @@ jQuery UI `modal` flag. Retained for backward compatibility; does not affect Boo
 
 > `optional` **onCancel**: () => `void`
 
-Defined in: [src/base/dialogs.tsx:1221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1221)
+Defined in: [src/base/dialogs.tsx:1263](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1263)
 
 Callback invoked when the Cancel button is clicked (only when `cancelButton` is `true`).
 
@@ -327,7 +327,7 @@ Callback invoked after the dialog is closed, receiving the result code.
 
 > `optional` **onNo**: () => `void`
 
-Defined in: [src/base/dialogs.tsx:1223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1223)
+Defined in: [src/base/dialogs.tsx:1265](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1265)
 
 Callback invoked when the No button is clicked.
 

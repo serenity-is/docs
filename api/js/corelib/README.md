@@ -834,6 +834,7 @@ If you have a version number for this package in package.json, it should be equa
 - [ToolbarButton](functions/ToolbarButton.md)
 - [ToolbarMenuItem](functions/ToolbarMenuItem.md)
 - [ToolbarSegmentMenuItem](functions/ToolbarSegmentMenuItem.md)
+- [toolButtonHotkeyText](functions/toolButtonHotkeyText.md)
 - [toolButtonKindClass](functions/toolButtonKindClass.md)
 - [toSingleLine](functions/toSingleLine.md)
 - [triggerLayoutOnShow](functions/triggerLayoutOnShow.md)

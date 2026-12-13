@@ -4,7 +4,7 @@
 
 > **undeleteToolButton**(`opt?`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L127)
+Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L128)
 
 Creates a toolbar button that undeletes a soft-deleted entity.
 

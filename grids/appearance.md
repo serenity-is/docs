@@ -99,7 +99,8 @@ These tokens set the colors of grids. Themes set most of them, and you can overr
 | `--s-group-row-bg` | group header rows, when grouping |
 | `--s-group-totals-bg`, `--s-group-totals-border`, `--s-group-totals-text` | group totals rows |
 
-Some of them are optional and have no value by default. The comments in `tokens.css` of `Serenity.Extensions` list every token with its default.
+Some of them are optional and have no value by default. See [Design Tokens](../framework/theming.md#design-tokens)
+for the source of the token defaults.
 
 ## Cell Padding
 

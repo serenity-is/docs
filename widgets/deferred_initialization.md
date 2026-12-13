@@ -147,6 +147,9 @@ be async as well.
 `BaseDialog.onAfterInit` is raised once the whole `deferredInit()` is done, including the code of the subclasses, and
 `DataGrid.onAfterInit` once the columns of a grid are created, before its `afterInit`, as before.
 
+If a grid or dialog is destroyed while its columns or form load, it skips `propertyItemsReady()` and `afterInit()`. In
+your own async overrides, check that the widget still exists before using it after a wait.
+
 ## Using a Widget Too Early
 
 Before its initialization starts, e.g. in a constructor, a widget that defers has no contents, and it has no form or

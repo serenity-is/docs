@@ -2,7 +2,7 @@
 
 # Interface: DataGridSubmitEvent
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2440](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2440)
+Defined in: [src/ui/datagrid/datagrid.tsx:2443](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2443)
 
 Event raised to determine whether the grid view submit should proceed.
 
@@ -16,7 +16,7 @@ Event raised to determine whether the grid view submit should proceed.
 
 > `optional` **cancel**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2442](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2442)
+Defined in: [src/ui/datagrid/datagrid.tsx:2445](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2445)
 
 When true, the submit is cancelled.
 
@@ -26,7 +26,7 @@ When true, the submit is cancelled.
 
 > **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2428](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2428)
+Defined in: [src/ui/datagrid/datagrid.tsx:2431](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2431)
 
 The data grid that raised the event.
 

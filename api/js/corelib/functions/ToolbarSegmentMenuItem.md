@@ -4,7 +4,7 @@
 
 > **ToolbarSegmentMenuItem**(`tb`, `seg`): `HTMLElement`
 
-Defined in: [src/ui/widgets/toolbar.tsx:459](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L459)
+Defined in: [src/ui/widgets/toolbar.tsx:465](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L465)
 
 Creates the item of a segment of a `segmented` control in the actions menu of a toolbar: an item with a check mark
 while its segment is the one that is on.

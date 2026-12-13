@@ -24,6 +24,7 @@ public static class EntityDialogTexts
 | static readonly [NextRecordButton](EntityDialogTexts/NextRecordButton.md) |  |
 | static readonly [PreviousRecordButton](EntityDialogTexts/PreviousRecordButton.md) |  |
 | static readonly [RecordPosition](EntityDialogTexts/RecordPosition.md) |  |
+| static readonly [SaveAndCloseHint](EntityDialogTexts/SaveAndCloseHint.md) |  |
 | static readonly [SaveAndNewButton](EntityDialogTexts/SaveAndNewButton.md) |  |
 | static readonly [SaveAndNextButton](EntityDialogTexts/SaveAndNextButton.md) |  |
 | static readonly [SaveButton](EntityDialogTexts/SaveButton.md) |  |
@@ -37,4 +38,4 @@ public static class EntityDialogTexts
 
 ## See Also
 
-* **Source:** *[EntityDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/fef9f29d2b3f31120660d32672b09fc1e4c81f9e/src/web/texts/EntityDialogTexts.cs)*
+* **Source:** *[EntityDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/a7950ed7d2378a36c5099e02859294d099504b5b/src/web/texts/EntityDialogTexts.cs)*

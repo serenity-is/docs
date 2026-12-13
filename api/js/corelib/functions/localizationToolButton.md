@@ -4,7 +4,7 @@
 
 > **localizationToolButton**(`opt?`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L156)
+Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L157)
 
 Creates a toolbar button that toggles the localization editor.
 

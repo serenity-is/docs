@@ -114,14 +114,18 @@ The standard toolbar buttons show a confirmation before calling these methods; D
 Duplicate retains the `clone` action, `clone-button` class, `cloneToolButton` helper and
 `Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+Shift+Enter (Command+Shift+Enter on a Mac) and
 Alt+S; Save & Keep Open has Ctrl+S (Command+S) and Alt+A. In a dialog without Save & Keep Open, Ctrl+S is for Save and
-Close. The browser's save dialog is suppressed when the shortcut activates the button, and keys already handled by an
-editor are not handled again.
+Close. The browser's save dialog is suppressed when the shortcut activates the button.
+
+Ctrl+Shift+Enter also saves from rich text editors, notes and long text cells. They use Ctrl+Enter for their own actions.
 
 The button of Save and Close is labelled "Save". Its tooltip tells the rest, "Save and close the dialog
 (Ctrl+Shift+Enter)", whose text is `Controls.EntityDialog.SaveAndCloseHint`. Set the `hint` of the button to replace it.
 
 While a save is in progress, the button that started it shows a spinner and the save buttons and their shortcuts do
-nothing. This happens in `saveHandler`, so an override that doesn't call `super.saveHandler` has no spinner.
+nothing. A save from the split button's menu shows the spinner on its main button.
+
+This happens in `saveHandler`. If you override it, call `super.saveHandler` to keep the spinner and duplicate-save
+protection.
 
 Escape closes a dialog, also one that is opened as a panel, unless something else uses the key: an open list, calendar or
 menu, or a cell that is edited. Unsaved changes are still asked about. Set `closeOnEscape` to false to turn it off:
@@ -137,20 +141,22 @@ protected override getDialogOptions() {
 To change the default for panels and modals, set `Dialog.defaults.closeOnEscape = false` in your script initialization.
 By default, Escape closes the dialogs that have a close button.
 
-Each button's visibility and disabled state are controlled by the dialog's mode and permissions:
+Each button's visibility and disabled state are controlled by the dialog's mode and permissions. To customize a button,
+find it by action in `getToolbarButtons()`:
 
 ```ts
-saveAndCloseToolButton({
-    onClick: async () => {
-        if (!(await this.commitEdits()))
-            return;
-        this.save(() => this.dialogClose("save-and-close"), "save-and-close")
-    },
-    visible: () => !this.isDeleted() && !this.isViewMode(),
-    disabled: () => !this.hasSavePermission() || this.readOnly,
-    ref: el => this.saveAndCloseButton = Fluent(el)
-})
+import { CommonActionKeys, ToolButton } from "@serenity-is/corelib";
+
+protected override getToolbarButtons(): ToolButton[] {
+    const buttons = super.getToolbarButtons();
+    const save = buttons.find(x => x.action === CommonActionKeys.SaveAndClose);
+    if (save)
+        save.hint = "Save the order and close (Ctrl+Shift+Enter)";
+    return buttons;
+}
 ```
+
+A `hint` replaces the whole tooltip, so include the shortcut in it if you want to show it.
 
 ### Split Save and Button Placement
 
@@ -173,9 +179,10 @@ item of Save, not an entry of `getToolbarButtons()`; do not splice an index of -
 Button placement moves Save and Cancel to the footer and the other buttons into the title bar; Delete becomes the
 last danger item in the actions menu. `useButtonPlacement()` can override it per dialog. Any dialog can put a custom
 button in the footer with `placement: "footer"`. In the Pro theme, header buttons move into the actions menu on a
-narrow title bar unless `inActionsMenu: false` is set. A footer save button shows its first hotkey as a hint when
-Mousetrap is available; `getSaveHotkeyHint(hotkey)` can change or remove the hint. It is hidden when saving is
-unavailable or the unsaved-changes message is shown, and by the Pro theme on narrow or touch screens.
+narrow title bar unless `inActionsMenu: false` is set. A footer save button shows a hotkey hint when Mousetrap is
+available. It prefers Ctrl+S (Command+S on a Mac), or uses the button's first hotkey if it has no Ctrl+S.
+`getSaveHotkeyHint(hotkey)` can change or remove the hint. It is hidden when saving is unavailable or the
+unsaved-changes message is shown, and by the Pro theme on narrow or touch screens.
 
 ### Unsaved Changes Guard
 
@@ -271,7 +278,7 @@ The `DialogOptions` of a Bootstrap modal decide its size and how it scrolls ([Di
 - `scrollable` — adds the `modal-dialog-scrollable` class of Bootstrap (it used to add `modal-scrollable`, which does not
   exist), so the body of the dialog scrolls instead of the page.
 
-The rules are in `modal-layout.css` of `Serenity.Extensions`, which the Serene and StartSharp bundles import.
+The modal layout rules are included in the built themes used by Serene and StartSharp.
 
 On a narrow screen a dialog can open as a **panel** instead of a modal (`openDialogsAsPanel`), which takes the place of the
 page content. A panel is scrolled into view when it opens, and the scroll position of the page, saved before the content is

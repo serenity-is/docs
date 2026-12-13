@@ -4,7 +4,7 @@
 
 > **isMobileView**(): `boolean`
 
-Defined in: [src/compat/layout.ts:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L261)
+Defined in: [src/compat/layout.ts:270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L270)
 
 Determines whether the current viewport is considered a mobile view.
 Compat helper wrapping `window.matchMedia('(max-width: 767px)')` with a fallback to `window.innerWidth < 768`.

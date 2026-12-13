@@ -89,7 +89,9 @@ Deleted notes are not counted in the number on the tab.
 
 Typing `@` in the editor offers users to mention. A mention is stored with the note, in `note_Mentions`.
 
-> No one is notified of a mention yet. They are kept so that notifications can use them later.
+The mentioned users are [notified](notifications.md) if they can open the record, and the author is told under the note who
+could not be notified. When there is a new reply, the author of the note and the others who replied to it are notified
+too.
 
 ### Who Can Be Mentioned
 
@@ -105,18 +107,16 @@ public class TenantMentionService(IUserListService userList, IUserRetrieveServic
     : DefaultUserMentionService(userList, userRetriever)
 {
     public override IEnumerable<IUserDefinition> Search(UserMentionContext context, string containsText, int take) =>
-        base.Search(context, containsText, 100).Where(x => SameTenant(context.RequestContext, x)).Take(take);
-
-    // a note that is saved can name any username, so the same limit applies here
-    public override IUserDefinition Find(UserMentionContext context, string username) =>
-        base.Find(context, username) is { } user && SameTenant(context.RequestContext, user) ? user : null;
+        base.Search(context, containsText, int.MaxValue).Where(x => SameTenant(context.RequestContext, x)).Take(take);
 }
 
 services.AddSingleton<IUserMentionService, TenantMentionService>();
 ```
 
 - `Search` gives the users that the editor offers for the text that is typed.
-- `Find` gives the user of a username when a note is saved, or null when they can't be mentioned.
+- `Find` gives the user of a username when a note is saved, or null when they can't be mentioned. A note that is saved can
+  name any username, so the default gives only a user that `Search` offers to the one who writes. If you implement the
+  interface yourself, apply the same limits in both.
 - `UserMentionContext` has the request context of the one who writes, and the type and the ID of the record, e.g. to
   offer only the users who can see that record.
 - `IsAvailable` tells whether users can be searched at all. The default says no when the application has no
@@ -125,9 +125,11 @@ services.AddSingleton<IUserMentionService, TenantMentionService>();
 ### What a Mention Shows
 
 When a note is saved, the server writes what each mention shows: `@` and the display name of the user it names. A
-mention of a user that can't be mentioned becomes plain text. So a note can't show one user while it names another.
+mention of a user that can't be mentioned becomes plain text, and that user is not notified. So a note can't show one user
+while it names another, or reach a user that its author can't see.
 
-At most 20 usernames of a note are looked up, and a user is mentioned once per note.
+At most 20 usernames of a note are looked up, and a user is mentioned once per note. A mention inside another one is left
+out, as the note doesn't show it.
 
 ## What a Note Can Have
 
@@ -191,6 +193,9 @@ It offers only what the source has:
 | `react` | No reactions. |
 | `searchMentions` | No mentions. |
 | `replies: false` | No replies, when the source can save. |
+
+`save` can give `{ id, notice }` instead of the ID of the comment. The `notice` is a text that is shown under the comment
+to its author, e.g. who could not be notified of it.
 
 `entityNotesSource(service, entityType, entityId)` is the source of the notes of a record, e.g. to show them outside a
 dialog. `thread.hasDraft()` tells whether something is written that is not submitted.

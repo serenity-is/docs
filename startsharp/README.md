@@ -103,6 +103,7 @@ The features listed below are only available in StartSharp:
 * [Exception Log](features/exception-log.md)
 * [Translations and Languages](features/translations-languages.md)
 * [Notes on Records](features/entity-notes.md)
+* [Notifications](features/notifications.md)
 * [Product Picker Dialog](features/product-picker-dialog.md)
 * [Split Master Detail](features/split-master-detail.md)
 * [Background Jobs](features/background-task-system.md)

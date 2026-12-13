@@ -89,6 +89,7 @@ emailSender.Send(message, new EmailSendOptions
 | `ScheduledDate` | The UTC time the email queue sends the message at, or null for as soon as it can. |
 | `Culture` | The culture the numbers and dates of the placeholders are formatted in for the recipients without one of their own. |
 | `Keep` | Whether an email queue keeps the message, so neither the cleanup of the old emails nor *Purge sent* of its page removes it. A message that is sent directly is not affected. |
+| `Uid` | The ID of the message, when you may have to send it again without knowing whether it was sent, e.g. after the server stopped. Use the same one each time: the email queue doesn't add a message that it already has, and a message sent directly has it in its `Message-Id`, by which many mail servers leave out a second one. |
 
 - The `Purpose` of an email stays the same when its template changes, unlike the `Template`, so the queue can group and
   filter the emails of a kind. `EmailPurposes` has `AccountChanged`, `PasswordReset`, `Activation`, `Invitation`,

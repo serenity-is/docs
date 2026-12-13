@@ -73,7 +73,8 @@ A `DialogAddon` has:
 | `ShowForNew` | Whether it is shown for a new record too; false by default. |
 | `Options` | The options of the component. |
 
-A tab is added after the tabs of the form; in a dialog without tabs, it is a button that opens it in a dialog. Menu
+A tab is added after the tabs of the form, or after the ones of the template when the dialog has a `Tabs` element, like the
+customer dialog of the Northwind sample. In a dialog without tabs, it is a button that opens it in a dialog. Menu
 addons are items of the toolbar's actions menu, not a separate `.s-dialog-addon-menu`. The toolbar creates addon
 buttons and items, which can be hidden by their action, e.g. `toolbar.setActionHidden("addon:SalesDashboard", true)`.
 With a header toolbar, a tab addon in a dialog without tabs is also an actions-menu item.
@@ -162,6 +163,7 @@ The addons are built on hooks that other features can use too:
   toolbar there, and `EntityDialog.onAfterLoadEntity` when it loads a record.
 - `addPropertyTab(container, { key, title, paneId })` adds a tab to the tabs of a property grid and returns its pane, and
   `activePropertyTabKey(container)` gives the key of the active one.
+- `TabsExtensions.addTab(tabs, { key, title, paneId })` does the same for the tabs in the template of a dialog.
 
 ## See Also
 

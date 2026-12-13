@@ -129,6 +129,7 @@ emailSender.Send(message, new EmailSendOptions
 | `ScheduledDate` | The UTC time the queue sends the email at, instead of as soon as it can. |
 | `Culture` | The culture the values of a personalized email are formatted in, for the recipients without one. |
 | `Keep` | The email is kept in the queue, so neither the cleanup job nor *Purge sent* removes it. |
+| `Uid` | An ID of your own, for an email that you may have to send again without knowing whether it was sent, e.g. after the server stopped. `IEmailSender` and `IEmailQueue` don't queue an email with an ID that the queue already has. |
 
 The options also work without the queue: `EmailSender` sends each copy of an email sent individually, and ignores what
 only the queue uses. The emails of the framework (account changes, password reset, activation, invitation, two-factor

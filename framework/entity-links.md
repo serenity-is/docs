@@ -57,4 +57,7 @@ services.TryAddEnumerable(ServiceDescriptor.Singleton<IEntityLinkProvider, Custo
 On the client, `openEntityLink(link)` of `@serenity-is/extensions` opens the dialog of a link when its type can be loaded,
 else goes to its address, and `canOpenEntityLink(link)` tells whether it can do either.
 
+The dialog opens on the `DialogTab` of the link, e.g. `"Notes"`. It can also be a tab that an [addon](../dialogs/dialog-addons.md)
+adds after the dialog loads. To select a tab of a dialog that is already open, call `selectDialogTab(dialog, "Notes")`.
+
 The [Audit Log](../startsharp/features/data-audit-log.md) opens the records of its events with them.

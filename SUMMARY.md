@@ -207,6 +207,7 @@
     * [Exception Log](startsharp/features/exception-log.md)
     * [Translations and Languages](startsharp/features/translations-languages.md)
     * [Notes on Records](startsharp/features/entity-notes.md)
+    * [Notifications](startsharp/features/notifications.md)
     * [Product Picker Dialog](startsharp/features/product-picker-dialog.md)
     * [Split Master Detail](startsharp/features/split-master-detail.md)
     * [Background Jobs](startsharp/features/background-task-system.md)

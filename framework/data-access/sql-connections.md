@@ -301,6 +301,20 @@ void CreateATask(IUnitOfWork uow, TaskRow task)
 }
   ```
 
+If your method is only given the connection, the transaction itself has a similar event, `Committed`. It is not raised when the transaction is rolled back:
+
+```cs
+void AfterCommit(IDbConnection connection, Action action)
+{
+    if (connection is IHasCurrentTransaction { CurrentTransaction: WrappedTransaction transaction })
+        transaction.Committed += action;
+    else
+        action(); // there is no transaction to wait for
+}
+```
+
+The handlers of `Committed` run before the ones of `OnCommit`, and should not throw, as the changes are already saved. Prefer `OnCommit` when you have the unit of work.
+
 For code that owns a `UnitOfWork` directly, asynchronous paths can explicitly await `CommitAsync` and `DisposeAsync`:
 
 ```cs

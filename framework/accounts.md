@@ -211,6 +211,17 @@ The [AccountSessionOptions](../api/dotnet/Serenity.Extensions/Serenity.Extension
 | `Concurrent` | `Allow` | `SignOutOthers` lets a user have one session only: a new sign-in ends the others. |
 | `RetentionDays` | `90` | How long the sessions that ended are kept. `0` keeps them forever. |
 
+If your pages call a service by themselves, e.g. every minute to check for something new, an open page would keep its user
+signed in. Put `[PassiveRequest]` on the action, and call `services.AddPassiveRequests()`:
+
+```cs
+[HttpPost, PassiveRequest]
+public OrderCountResponse WaitingOrders(ServiceRequest request, IDbConnection connection)
+```
+
+A call of such an action is authorized like any other, but it doesn't extend the sign-in cookie, or change when the session
+was last used. `AddNotifications()` of [Notifications](../startsharp/features/notifications.md) calls `AddPassiveRequests()` too.
+
 The sessions are stored by an `IAccountSessionStore` that the application registers; without one, nothing changes.
 StartSharp registers the `acc_Sessions` table with `AddAccountSessionStore()`. The pages use
 [IAccountSessionManager](../api/dotnet/Serenity.Extensions/Serenity.Extensions/IAccountSessionManager.md) to list the active

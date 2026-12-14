@@ -35,6 +35,31 @@ Because it is loaded after the other `appsettings` files, any value it contains 
 
 If a value should take effect for everyone, put it in `appsettings.json` (or `appsettings.{Environment}.json`) instead.
 
+## Environment Variables
+
+Any setting can also come from an environment variable. Write `__` (two underscores) between the levels of its name, e.g. `SmtpSettings__Host` for the `Host` in the `SmtpSettings` section. This is a good place for passwords and API keys, as they are not in a file of the project.
+
+Such a variable is for every application that can see it, and `appsettings.machine.json` overrides it. To set a value only for one application, start the name with the name of the project and `_` (a single underscore):
+
+| Variable | Used by | Overrides `appsettings.machine.json` |
+| -------- | ------- | ------------------------------------ |
+| `SmtpSettings__Host` | every application | no |
+| `StartSharp_SmtpSettings__Host` | only the `StartSharp` project | yes |
+
+The prefix is in `Program.cs`, after the settings files:
+
+```cs
+builder.Configuration.AddJsonFile("appsettings.machine.json", optional: true);
+builder.Configuration.AddEnvironmentVariables("StartSharp_");
+```
+
+New projects have this line with their own name. Add it to an existing project to use such variables. In a project whose `Program.cs` has `ConfigureAppConfiguration`, like the ones created from Serene, it is `config.AddEnvironmentVariables("Serene_");`.
+
+- If the name of the project has a dot or a dash, e.g. `Acme.Crm`, change the prefix to one like `AcmeCrm_`, as most shells don't allow these in the names of variables.
+- The prefix keeps the settings of the applications apart, but it doesn't hide them. Other programs of the same user can read the variable.
+- A program sees a new variable only after it is started again, also the terminal or the IDE that you start the application from.
+- Sergen doesn't read the variables with the prefix.
+
 ## Options Pattern
 
 Here is a sample of configuration classes that are using the options pattern:

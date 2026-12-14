@@ -75,13 +75,28 @@ The page can translate the texts with an AI service that has an OpenAI compatibl
 Don't keep the API key in this file. Set it in an environment variable named `Translation__ApiKey`, or in the user secrets
 while developing.
 
+If you use more than one provider or model, describe them in the `AIConnections` section, and choose one by its name. Each has
+its own key then, so they can't be mixed up. See [AI Connections](ai-assistant.md#ai-connections).
+
+```json
+"Translation": {
+  "Enabled": true,
+  "AIConnection": "Claude"
+}
+```
+
+Without a connection, change the key together with the endpoint. A key of Claude is never sent to another provider in that case, and
+no other key is sent to Claude. The log has the reason.
+
 | Setting | Default | What it is |
 | --- | --- | --- |
 | `Enabled` | `false` | Shows the AI buttons. The setting is read when the application starts. |
+| `AIConnection` | | The name of the connection to use. `Endpoint`, `ApiKey` and `Headers` are not used then, and a warning is logged if they are set here. |
 | `Endpoint` | `https://api.openai.com/v1/` | The address of the API. |
 | `ApiKey` | | The key of the API. |
 | `Model` | `gpt-4o-mini` | The model that translates. |
 | `Headers` | | More HTTP headers to send, if the service needs them. |
+| `ExtraBody` | | More fields for the body of the requests, e.g. to turn thinking off. See [AI Assistant](ai-assistant.md#limits). |
 | `UseStructuredOutput` | `false` | Asks for an answer in a JSON schema. Turn it on if the model supports it. |
 | `BatchSize` | `1` | The number of texts in one request. |
 | `ParallelRequests` | `1` | The number of requests that run at the same time. |
@@ -91,6 +106,36 @@ are unsaved changes, so read them before you save. The texts of your application
 
 The same setting adds a translate button to the *Localizations* tab of the entity dialogs, for the
 [translations of your data](../../services/data-localization.md).
+
+#### Limits
+
+Everyone with the translation permission can use the AI service, and there are no limits by default. To control the cost,
+add these to the `Translation` section:
+
+```json
+"RequestsPerMinute": 30,
+"MaxTextsPerRequest": 20,
+"MaxTextLength": 2000,
+"MaxOutputTokens": 4000,
+"SiteCharactersPerDay": 5000000
+```
+
+| Setting | What it is |
+| --- | --- |
+| `RequestsPerMinute` | Requests of a user in a minute. |
+| `LimitByAddress` | Set to `true` to use the IP address instead of the user, for a site whose visitors share a user. |
+| `MaxTextsPerRequest` | Texts in one request. Don't set it lower than `BatchSize`. |
+| `MaxTextLength` | Characters in a text. |
+| `MaxOutputTokens` | Tokens the model can write for a text, including the ones it thinks with. A translation that is cut is refused. |
+| `SiteCharactersPerDay` | Characters all users can translate in a day (UTC). Each text counts for 1,500 more, for the instructions sent with it. |
+
+`0` means no limit. The counters are in memory, so they start again with the application, and each server has its own. Set a
+spending limit at the provider too. With `LimitByAddress` behind a proxy, configure the forwarded headers, or all the
+visitors have the address of the proxy.
+
+*AI Translate* stops when it reaches the limit of the minute or the day, and keeps the texts translated so far.
+
+The limits are not applied to your own `ITranslateTextHandler`.
 
 To translate in another way, e.g. with a translation service that has its own API, register your own
 `ITranslateTextHandler` before `AddAITextTranslation`.

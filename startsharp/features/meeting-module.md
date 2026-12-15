@@ -55,6 +55,40 @@ The buttons at the top:
 - **Cancel Meeting** asks for a reason. The meeting stays in the list as cancelled, and can be restored. A meeting that has agenda items or decisions can't
   be deleted, so cancel it instead.
 
+## Repeating Meetings
+
+Choose **Repeat** when you add a meeting to create a series of meetings:
+
+- **Every Work Day**, Monday to Friday
+- **Weekly**, or **Every 2 Weeks**, on the day of the first meeting
+- **Monthly on the Same Day**, e.g. on the 15th, or **Monthly on the Same Weekday**, e.g. on the third Tuesday. A fifth weekday becomes the last one of
+  the month.
+
+Set the **Number of Meetings**, from 2 to 24, or **Until** a day, for at most 100 meetings. All of them are created at once, with the fields and the
+attendees of the first one. They repeat at the same time of day in the time zone of the browser of the one who creates the series, also across daylight
+saving time.
+
+Each meeting of a series is a meeting of its own, with its own agenda, minutes, decisions and notes. The page of a meeting shows how it repeats, which one
+of the series it is, and links to the one before and after it.
+
+When you change the name, the type, the time, the location, the people or the privacy of a meeting of a series, you are asked whether the change is for
+**This Meeting** or for **This and Following**. The following ones get the same change, and the ones that have no agenda get the agenda of the changed
+one. A new time moves them by as much as this one moved, or, when you change the day of the first meeting, starts the series again from that day. Moving a
+meeting in the calendar asks the same question, and so does **Cancel Meeting**. Restoring and deleting are only for one meeting.
+
+**Add Meetings to the Series...** in the actions menu adds meetings after the last one, as copies of the meeting you are on, with its people and its agenda.
+
+The action items of earlier meetings that are not resolved yet are listed under **Open Actions of Earlier Meetings** on the later ones, so you can follow
+them up and complete them there. They are not copied.
+
+A series is a single repeating event in the calendars of the people in it. Its invitation has the repeat rule, leaves out the meetings that a person is
+not in, or that are cancelled or deleted, and has the meetings that are changed as exceptions of the series. Each change sends the whole series again, so
+calendars stay the same as the app.
+
+To create a series from code, set `Repeat` with `RepeatCount` or `RepeatUntil` on a new `MeetingRow`, and `TimeZone` of `MeetingSaveRequest` to an IANA
+time zone. Set `SeriesScope` of `MeetingSaveRequest` or `MeetingCancelRequest` to `Following` to change the following ones too. The service also has
+`AddToSeries` and `ListEarlierActions`.
+
 ## Replies
 
 The attendees that are linked to a user see **Are you coming?** on the page of the meeting, and reply with Accept, Maybe or Decline. Nobody else can reply

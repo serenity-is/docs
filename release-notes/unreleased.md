@@ -51,6 +51,7 @@ A click opens the page of the meeting, where you prepare the agenda, write the m
 - **Conflicts.** You get a warning when a person or a room is already in another meeting at that time.
 - **Cancel and restore.** A cancelled meeting stays in the list with its reason.
 - **Who can edit.** Everybody who sees a meeting can edit it, as before. Choose a permission in the **Settings** page to leave it to the ones who run it.
+- **Repeating meetings.** A new meeting can repeat every work day, every week or two, or every month on the same day or weekday. Changes and cancellations go to this meeting or to the following ones too, open actions of earlier meetings show on the later ones, and calendars get one repeating event.
 - **Notifications and calendar invitations.** People are told when they are invited, when a meeting moves or is cancelled, and when an action is assigned to them. Users get a notification whose email adds the meeting to their calendar. Attendees without a user get an email invitation, after you choose **Send** when you save.
 
 To try it with sample meetings, see [Sample Meetings](../startsharp/features/meeting-module.md#sample-meetings).
@@ -138,6 +139,7 @@ If you have your own copy of one of these projects, turn that module off in the 
 - `MeetingListHandler` now has `MeetingListRequest` as its request type. Change it if you derive from it.
 
 - Add `services.AddMeetingNotifications();` after `services.AddNotifications();` in `Startup.cs` for the notifications and calendar invitations of the meetings. A migration adds the columns that they need.
+- A migration adds the `MeetingSeries` table, and `SeriesId` and `SeriesIndex` columns to `Meetings`, for repeating meetings.
 
 ### Adding the Notifications to an Existing Project
 

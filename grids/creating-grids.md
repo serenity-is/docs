@@ -150,7 +150,8 @@ Some options are set globally (in a script init file) or in `getSlickOptions()`:
   On its own, it shrinks them down to their minimum width, so they can become unreadable on a narrow screen, and the
   fitted widths replace the widths of the columns. `forceFitLimits` bounds it: `minRatio` / `minWidth` give how far a column
   may shrink (`minRatio: 1` never shrinks it, so the grid scrolls instead), `maxRatio` / `maxWidth` how far it may grow, and
-  `minGridWidth`, pixels or a breakpoint name like `"md"`, turns fitting off while the grid is narrower. With limits, each
+  `minGridWidth`, pixels or a breakpoint name like `"md"`, turns fitting off while the grid is narrower. Set `minFitWidth`
+  of a column to keep fitting from shrinking it below a width, e.g. the one its values need. With limits, each
   fitting starts from the width a column had before it (`getColumnBaseWidth(column)`), a resized column keeps its width
   while the others fit around it, and the header menu of the Pro grids has a *Fit Columns to View* toggle (the `fitColumns`
   option of `HeaderMenuPlugin`), whose choice is saved with the settings of the grid. StartSharp sets

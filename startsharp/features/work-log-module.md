@@ -47,7 +47,18 @@ The module doesn't create the invoice document or send it.
 
 ## Removing the Module
 
-The module is the `Serenity.Pro.WorkLog` package. Remove its reference from the project file of your application if you don't need it.
+The module is in the `Serenity.Pro.Apps` package, together with the [Meeting module](meeting-module.md). To only use the other one, turn the
+work log off in `appsettings.json`:
+
+```json
+"FeatureToggles": {
+  "WorkLog": false
+}
+```
+
+Its pages, services and permissions are then not available, and its tables are not created in a new database. If you need neither of them, remove
+the package reference from the project file of your application. Existing tables and their data are not deleted in either case.
+
 Its tables, whose names start with `wlog_`, use the `ProWorkLog` connection key, which is the same database as the other
 StartSharp modules by default.
 

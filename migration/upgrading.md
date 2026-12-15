@@ -36,7 +36,7 @@ For Serene, use `Serene.Templates` and `dotnet new serene`.
 The features are the switches of the template. `dotnet new startsharp --help` lists them, e.g. `--dashboards false` or `--meeting false`. Pass the same switches to both commands:
 
 - Projects created from 10.14.0 or later list them in `sergen.json`, under `UpgradeInfo:Features`.
-- For older projects, look at the package references: e.g. no `Serenity.Pro.Meeting` means `--meeting false`, no `Serenity.Demo.Northwind` means `--demo-modules false`.
+- For older projects, look at the package references: e.g. no `Serenity.Pro.Meeting` (before it was merged into `Serenity.Pro.Apps`) means `--meeting false`, no `Serenity.Demo.Northwind` means `--demo-modules false`.
 - Serene has only one switch, `--DemoModules`.
 
 A feature that is new in the target version, like Dashboards in 10.7.0, is not in your project yet. Leave it out of both (`--dashboards false`) unless you want to add it. To add a feature, turn it on only for the new project.

@@ -173,8 +173,33 @@ files are dragged over it (see [Uploads](../services/upload.md)).
 | [Recaptcha](../api/js/corelib/classes/Recaptcha.md) | reCAPTCHA widget. |
 | [CascadedWidgetLink](../api/js/corelib/classes/CascadedWidgetLink.md) | Links a parent editor to a child editor (cascading). |
 
-> `ColorEditor` (with a `ColorPickerPanel` popover) and `DateRangeEditor` (with predefined ranges) are part of StartSharp's
-> pro extensions, not of corelib.
+> `ColorEditor` (with a `ColorPickerPanel` popover), `DateRangeEditor` (with predefined ranges) and `IconEditor` are part of
+> StartSharp's pro extensions, not of corelib.
+
+### Choosing an Icon or a Permission (StartSharp)
+
+`[IconEditor]` lists the icons that the style sheets of the page have, with the icons themselves. It saves the classes, e.g. `fa fa-users`. Classes that are not in
+the list can be typed too.
+
+`[PermissionKeyEditor]` lists the permissions and the roles, for records whose permission is chosen by the users. The list comes from an action of
+your own endpoint, so you decide who can see it:
+
+```cs
+[DisplayText("Permission"), Size(100), PermissionKeyEditor(typeof(MyEndpoint))]
+public partial string? Permission { get; set; }
+```
+
+```cs
+[HttpPost, ServiceAuthorize("MyModule:Management"), ListRequestCapabilities(ListRequestCapabilities.SourceAdapter)]
+public ListResponse<PermissionKeyItem> ListPermissions(ListRequest request,
+    [FromServices] IListRequestSourceAdapter<PermissionKeyItem> sourceAdapter,
+    [FromServices] IPermissionKeyLister permissionKeyLister)
+{
+    return PermissionKeyItem.List(request, sourceAdapter, permissionKeyLister);
+}
+```
+
+Use `PermissionKeyItem.ListWithSpecialKeys` to also offer *logged-in users*, *public* and *nobody*.
 
 ## How Editors Are Selected
 

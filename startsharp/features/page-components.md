@@ -109,6 +109,57 @@ this.route = new DetailRoute(id => id == null ? this.showList() : this.showRecor
 
 Call its `destroy` method when the page is destroyed. `route.current()` gives the ID that the address has when the page opens.
 
+## Showing Records in a Calendar
+
+`EventCalendar` shows records that have a start and an end by month, week or day, or as an agenda. The calendar of the
+[Meeting module](meeting-module.md#calendar) is made with it.
+
+![A calendar in the month view, with the small month and the groups beside it](img/meeting-calendar.png)
+
+```tsx
+import { Criteria, formatISODateTimeUTC, parseISODateTime } from "@serenity-is/corelib";
+import { EventCalendar } from "@serenity-is/pro.extensions";
+
+new EventCalendar({
+    element: el => host.append(el),
+    load: async (start, end) => {
+        const response = await VisitService.List({
+            Criteria: Criteria.and(
+                Criteria(VisitRow.Fields.StartDate).lt(formatISODateTimeUTC(end)),
+                Criteria(VisitRow.Fields.EndDate).gt(formatISODateTimeUTC(start)))
+        });
+        return response.Entities.map(x => ({
+            id: x.VisitId,
+            title: x.CustomerName,
+            start: parseISODateTime(x.StartDate),
+            end: parseISODateTime(x.EndDate),
+            color: "#2563eb",
+            item: x
+        }));
+    },
+    onOpen: event => VisitDialog.open(event.id),
+    onMove: (event, start, end) => VisitService.Update({
+        EntityId: event.id,
+        Entity: { StartDate: formatISODateTimeUTC(start), EndDate: formatISODateTimeUTC(end) }
+    })
+}).init();
+```
+
+| Option | Use |
+| --- | --- |
+| `load` | Returns the events between two dates. Include the ones that start before or end after them. |
+| `onOpen` | Opens an event, from its quick view. |
+| `onMove` | Saves the new time after a drag. The event goes back if it fails. Without this option, the events can't be moved. |
+| `onCreate` | Adds an event, after a double click on a day or a time. |
+| `groups` | The groups listed beside the calendar, which the user can hide, e.g. the types of the records. |
+| `view`, `date`, `firstHour` | The view, the day and the hour it starts with. |
+
+- An event can also have an `icon`, a line under its title (`sub`), and `details` for its quick view. Set `locked` if it can't be moved, and
+  `lockedReason` to tell why.
+- Call `refresh` after you save a record somewhere else, and `show(date, view)` to go to a day.
+- The calendar fills its element, so give that a height.
+- The first day of the week and the formats of the dates are the ones of the culture of the user.
+
 ## Grids of Rows You Already Have
 
 `ClientGrid` is a grid whose rows you give, instead of loading them from a list service. It sorts, searches and groups them in the browser,

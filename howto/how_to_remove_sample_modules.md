@@ -297,6 +297,8 @@ Remove the following package reference from the project file:
 
 ### Removing `Meeting`
 
+> Newer versions have this module in the `Serenity.Pro.Apps` package. See [Removing the Module](../startsharp/features/meeting-module.md#removing-the-module).
+
 The `Meeting` module should be removed if you don't use any of the meeting pages under `Pro Features/Meeting`.
 
 Remove the following lines from the `Initialization\TypeSource.cs` or `Startup.cs` file:
@@ -346,6 +348,8 @@ Remove the following package reference from the project file:
 ```
 
 ## Removing WorkLog
+
+> Newer versions have this module in the `Serenity.Pro.Apps` package. See [Removing the Module](../startsharp/features/work-log-module.md#removing-the-module).
 
 The `WorkLog` module can be removed If you are not using the time tracking / work log pages.
 

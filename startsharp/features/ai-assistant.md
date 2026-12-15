@@ -22,6 +22,8 @@ choose a model for it.
 - The conversation goes on in the next page, with what is typed and not sent yet. It is kept in the tab
   of the browser only, and is not stored in the server.
 - On a narrow screen the panel covers a part of the page, and all of it on a phone. Escape closes it.
+- It can be used beside a modal dialog, which moves to make room for it. The dialogs of records have a button for it in their title
+  bar. On a narrow screen without room for both, the panel closes when a dialog opens, and that button opens it again.
 - Ctrl+J (Cmd+J on a Mac) opens it, also while typing in a form. Pressing it again closes it, and goes back to the form.
 
 ## Turning It On

@@ -76,11 +76,10 @@ dotnet add package Serenity.Pro.DataAuditLog
 dotnet add package Serenity.Pro.DataExplorer
 dotnet add package Serenity.Pro.EmailClient
 dotnet add package Serenity.Pro.EmailQueue
-dotnet add package Serenity.Pro.Meeting
+dotnet add package Serenity.Pro.Apps
 dotnet add package Serenity.Pro.OpenIddict
 dotnet add package Serenity.Pro.Organization
 dotnet add package Serenity.Pro.UI
-dotnet add package Serenity.Pro.WorkLog
 ```
 
 ### Updating Sergen (Serenity Code Generator)

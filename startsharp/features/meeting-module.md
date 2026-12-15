@@ -1,9 +1,204 @@
 ﻿# Meeting Module
 
-StartSharp comes with a full featured meeting management system module, which you can use as is, or take as a sample to develop your own customized version.
+The Meeting module helps people run their meetings: see what is next, prepare the agenda, write the minutes, and follow up the actions. You can use it
+as it is, or copy from it for your own application.
 
-![Meeting Module](img/meeting-module.png)
+![The meetings page, with the upcoming meetings grouped by day](img/meetings.png)
 
-Meetings can have agendas/topics (issues to discuss in meeting), and decisions (notes taken during the meeting) that are optionally linked to relevant agendas.
+## Meetings Page
 
-It is possible to inline add / edit attendees and their attendance status inline in the grid at bottom.
+The **Upcoming** view lists the meetings that are not over, and **Past** the others, the last one first. They are grouped by day, in the time zone of the
+browser. A row shows the type, the place, the people and how many of them accepted, or attended if the meeting is over. A past meeting also shows its
+open actions.
+
+Search, filter by type or location, or turn on **My meetings** to see only the ones you organize, report or attend. This needs a contact that is linked to
+your user, see [Organization & Contacts](organization-contacts-module.md).
+
+## Calendar
+
+The **Calendar** view shows all the meetings, also the past ones, by month, week or day, or as an agenda. They have the colors and icons of their types.
+
+![The meetings in the calendar, with the small month and the meeting types beside it](img/meeting-calendar.png)
+
+- Click a meeting to see its place, organizer and attendees, and to open it.
+- Drag a meeting to another day, or to another time in the week and day views. If one of its people or its location is busy then, you get a
+  warning after it is moved. Press Esc while dragging to leave it where it was.
+- With the keyboard, use **Move one day earlier** and **Move one day later** after you open a meeting with Enter.
+- Double-click a day or a time to add a meeting there.
+- Click a type beside the calendar to hide its meetings, or a day in the small month to go to it.
+
+You can only move the meetings that you can edit and that are not over or cancelled. A narrow screen, like the one of a phone, shows the agenda instead of
+the month and the week.
+
+## Page of a Meeting
+
+Click a meeting to open its page. It has an address of its own, e.g. `/Meeting/Meeting#edit/12`, so you can send a link to it.
+
+![The page of a meeting, with its agenda, minutes, decisions and action items](img/meeting-record.png)
+
+| Card | What you can do there |
+| --- | --- |
+| Agenda | Add items with a duration. A warning shows when they take longer than the meeting. Drag the handle of an item to move it, or press Alt+↑ or Alt+↓ on it. |
+| Minutes | Write them in the rich text editor. If somebody else changes the minutes while you write, yours are not saved over theirs. |
+| Decisions | Record what was decided. |
+| Action Items | Add what is left to do, with a person and a due date, and tick it when it is done. |
+| Attendees | See who is coming, and set who attended after the meeting. |
+
+Click an agenda item, a decision or an action to open its dialog, which has the other fields, the images and the attachments. The **Notes** tab is for
+comments on the meeting, and **History** shows its changes.
+
+The buttons at the top:
+
+- **Join Call** opens the video link of the meeting. Only `https://` and `http://` links are accepted.
+- **Copy Minutes** copies the whole meeting as plain text, e.g. for an email.
+- **Duplicate** opens a new meeting a week later, with the same people and agenda.
+- **Cancel Meeting** asks for a reason. The meeting stays in the list as cancelled, and can be restored. A meeting that has agenda items or decisions can't
+  be deleted, so cancel it instead.
+
+## Replies
+
+The attendees that are linked to a user see **Are you coming?** on the page of the meeting, and reply with Accept, Maybe or Decline. Nobody else can reply
+for them. Whoever can edit the meeting sets the reply of the attendees without a user, e.g. after a phone call.
+
+## Notifications and Calendar Invitations
+
+The people in a meeting are told what changes for them:
+
+- **Invited or taken out.** When someone is added to a meeting, or taken out of it.
+- **Time or place changed.** When the start, the end, the location or the video link changes, or a cancelled meeting is restored.
+- **Cancelled.** With the reason.
+- **Action assigned.** When an action of a meeting is assigned to someone.
+
+Users get these as [notifications](notifications.md) under the bell. Their emails carry a calendar invitation (an `.ics` file), so the meeting lands in
+their calendar, and its updates and cancellation change it there. Each user chooses which ones they get, and by which channel, in **My Account**. Only
+the assigned actions are not emailed by default.
+
+Attendees without a user have no inbox, so they get an email with the calendar invitation. When a save invites them, takes them out, or changes the time
+or the place, the app asks **Send Updates?**, like a calendar does. Choose **Don't Send** to fix something without emailing anyone. The same question comes
+up when you move a meeting in the calendar or restore it, and **Cancel Meeting** has a check box for it. Their replies in Outlook or Gmail go to the
+organizer's mailbox, not into the app, so set their reply on the page of the meeting.
+
+Nothing is sent about a meeting that is over, or about the changes of a cancelled one. The one who makes the change isn't told.
+
+**Add to Calendar** in the actions menu of a meeting downloads its calendar file.
+
+Turn each kind off in the **Meetings** group of the Settings page, or in `appsettings.json`:
+
+```json
+"DbSettings": {
+  "Meeting": {
+    "NotifyInvitations": true,
+    "NotifyChanges": true,
+    "NotifyCancellations": true,
+    "NotifyActions": false
+  }
+}
+```
+
+They need `services.AddNotifications()` and `services.AddMeetingNotifications()` in `Startup.cs`, which the template has. Remove `IMeetingInvitationMailer`
+from the services to never email the attendees without a user, e.g. in a demo.
+
+## Conflicts
+
+The dialog and the page of a meeting warn when one of its people, or its location, is already in another meeting at that time. This is only a warning, so
+you can still save it. If you can't see the other meeting, it says that the person is busy, but not with what.
+
+## Meeting Types
+
+Each type can have its own rules. You need the `Meeting:Management` permission to change them.
+
+![The dialog of a meeting type, with its duration, icon, color and who can see and edit its meetings](img/meeting-type.png)
+
+| Field | Meaning |
+| --- | --- |
+| Default Duration | The length of a new meeting in minutes. It is an hour if empty. |
+| Icon, Color | How its meetings look in the list and the calendar. |
+| Privacy | **Open**, **Private by Default**, which ticks **Private** in a new meeting, or **Always Private**. |
+| View Permission | Needed to see its meetings, for the ones who are not in the meeting. |
+| Edit Permission | Needed to edit its meetings, for the ones who don't run the meeting. |
+
+A permission can also be a role, e.g. `Role:Board`. Except for **Private by Default**, a change here also applies to the existing meetings of the type.
+
+## Who Can See a Meeting
+
+Everybody with the `Meeting:General` permission sees a meeting, unless it is private or its type has a view permission. The following always see it:
+
+- the organizer, the reporter and the attendees, when their contact is linked to a user,
+- the user who created it,
+- users with the `Meeting:Management` permission.
+
+This also applies to its agenda, decisions, notes, files and history, and to the search box, the dashboards and the AI assistant. For the others, the meeting
+doesn't exist.
+
+## Who Can Edit a Meeting
+
+By default, everybody who sees a meeting can edit it. To limit this, choose a permission for **Edit Permission** in the **Meetings** group of the
+[Settings page](../../framework/configuration.md#settings-in-the-database), or in a meeting type, which wins over the setting. You can also set it in `appsettings.json`:
+
+```json
+"DbSettings": {
+  "Meeting": {
+    "EditPermission": "Meeting:Management"
+  }
+}
+```
+
+The organizer, the reporter, the creator and users with the `Meeting:Management` permission can always edit. The others can still reply to the invitation, and
+complete an action that is assigned to them.
+
+## Customizing
+
+The page is the `MeetingsPage` widget of `@serenity-is/pro.apps`. To change it, derive from it and the widgets it creates, and open yours in your own page:
+
+```tsx
+import { MeetingRecordView, MeetingsPage } from "@serenity-is/pro.apps";
+
+class MyMeetingView extends MeetingRecordView {
+    protected override getActions() {
+        // no Duplicate in the menu
+        return super.getActions().filter(x => x.key !== "duplicate");
+    }
+}
+
+export class MyMeetingsPage extends MeetingsPage {
+    protected override createRecordView(element: HTMLElement, meetingId: number) {
+        return new MyMeetingView({ element: el => element.append(el), ...this.getRecordOptions(meetingId) }).init();
+    }
+}
+```
+
+Override `createCalendar` in the same way to use your own `MeetingCalendar`, e.g. with a `toEvent` that shows something else. For a calendar of other records, see
+[Showing Records in a Calendar](page-components.md#showing-records-in-a-calendar).
+
+`MeetingGrid` and `MeetingDialog` are still there for your own pages.
+
+## Sample Meetings
+
+A migration can add 24 sample meetings around today, with their contacts, types and locations, to try the module or show it to others. It doesn't run
+unless you ask for it, so add its tag in `AddMigratorServices` of `DataMigrations.cs`, after the line that sets `options.Tags`:
+
+```csharp
+options.Tags = [.. options.Tags, SampleDataAttribute.GetTag("Meeting")];
+```
+
+One of the contacts, Nancy Davolio, is linked to the **admin** user, so you have meetings to reply to. While the tag is there, the sample meetings are moved
+forward a week at a time when the application starts. There is no button to remove them, so use it with a test database.
+
+## Removing the Module
+
+The module is in the `Serenity.Pro.Apps` package, together with the [Work Log module](work-log-module.md). To only use the other one, turn the
+meetings off in `appsettings.json`:
+
+```json
+"FeatureToggles": {
+  "Organization": false
+}
+```
+
+This also turns off the contacts and the business units, as the `Meeting` feature needs the `Organization` feature. Use `"Meeting": false` to keep them.
+Existing tables and their data are not deleted.
+
+## See Also
+
+- [Organization & Contacts Module](organization-contacts-module.md)
+- [Work Log Module](work-log-module.md)

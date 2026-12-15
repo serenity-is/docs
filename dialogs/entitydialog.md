@@ -176,8 +176,10 @@ saved record leaves the list, Save & Next follows the record that took its place
 reloads the saved record. Override `useSaveSplitButton()` for one dialog. With a split button, Apply Changes is an
 item of Save, not an entry of `getToolbarButtons()`; do not splice an index of -1 when removing it.
 
-Button placement moves Save and Cancel to the footer and the other buttons into the title bar; Delete becomes the
-last danger item in the actions menu. `useButtonPlacement()` can override it per dialog. Any dialog can put a custom
+Button placement moves Save and Cancel to the footer and the other buttons into the title bar; Duplicate, when the
+dialog shows it, and Delete go into the actions menu, Delete as the last danger item. To keep Duplicate in the title
+bar of a dialog, set the `inActionsMenu` of its button (`CommonActionKeys.Clone`) to `false` in `getToolbarButtons()`.
+`useButtonPlacement()` can override the placement per dialog. Any dialog can put a custom
 button in the footer with `placement: "footer"`. In the Pro theme, header buttons move into the actions menu on a
 narrow title bar unless `inActionsMenu: false` is set. A footer save button shows a hotkey hint when Mousetrap is
 available. It prefers Ctrl+S (Command+S on a Mac), or uses the button's first hotkey if it has no Ctrl+S.

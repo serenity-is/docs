@@ -1,0 +1,30 @@
+{
+  "id": "premium-themes-glassy",
+  "title": "The Glassy theme, with frosted panels over a photo",
+  "poster": "premium-themes-glassy-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/dashboard",
+      "chrome": "none",
+      "theme": "glassy",
+      "scheme": "light"
+    },
+    "width": 1440,
+    "height": 810,
+    "moveMs": 450,
+    "steps": [
+      {
+        "caption": "Glassy, light",
+        "hold": 2.2
+      },
+      {
+        "mock": {
+          "scheme": "dark"
+        },
+        "caption": "Glassy, dark",
+        "hold": 2.6
+      }
+    ]
+  }
+}

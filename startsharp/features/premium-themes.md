@@ -11,13 +11,25 @@ StartSharp comes with eight themes. Each has a light and a dark scheme, and user
 
 You can try them in our demo at https://demo.serenity.is.
 
-![The Carbon theme in its light scheme, with the theme menu open](../../release-notes/img/10.8.0/theme-carbon-light.png)
+<video alt="Opening an order and switching themes" controls preload="metadata" poster="img/premium-themes-orders-poster.webp" data-scene="img/premium-themes-orders.scene.json">
+  <source src="img/premium-themes-orders.mp4" type="video/mp4" />
+</video>
 
-![The Carbon theme in its dark scheme](../../release-notes/img/10.8.0/theme-carbon-dark.png)
+<video alt="The Carbon theme in its light scheme, with the theme menu open" controls preload="metadata" poster="img/premium-themes-menu-poster.webp" data-scene="img/premium-themes-menu.scene.json">
+  <source src="img/premium-themes-menu.mp4" type="video/mp4" />
+</video>
 
-![The Lilac, Ember and Tide themes side by side](../../release-notes/img/10.8.0/theme-variants.png)
+<video alt="The Carbon theme in its dark scheme" controls preload="metadata" poster="img/premium-themes-dark-poster.webp" data-scene="img/premium-themes-dark.scene.json">
+  <source src="img/premium-themes-dark.mp4" type="video/mp4" />
+</video>
 
-![The dark scheme of Glassy, with frosted panels over a photo](../../release-notes/img/10.8.0/theme-glassy-dark.png)
+<video alt="The Orders grid in the Slate, Studio, Ember, Tide and Lilac themes, dark" controls preload="metadata" poster="img/premium-themes-variants-poster.webp" data-scene="img/premium-themes-variants.scene.json">
+  <source src="img/premium-themes-variants.mp4" type="video/mp4" />
+</video>
+
+<video alt="The Glassy theme, with frosted panels over a photo" controls preload="metadata" poster="img/premium-themes-glassy-poster.webp" data-scene="img/premium-themes-glassy.scene.json">
+  <source src="img/premium-themes-glassy.mp4" type="video/mp4" />
+</video>
 
 Besides *light* and *dark*, the menu has a *system* scheme, which follows the operating system.
 

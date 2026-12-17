@@ -1,0 +1,23 @@
+# Replaces the still of Lilac, Ember and Tide side by side: the Orders grid in each variant of Carbon, dark.
+extends: _themes
+id: premium-themes-variants
+title: The variants of Carbon, in the dark scheme
+video: { posterAt: 7 }
+
+mock: { screen: startsharp/orders, chrome: none, theme: slate, scheme: dark }
+
+steps:
+  - caption: "Slate"
+    hold: 1.6
+  - mock: { theme: studio }
+    caption: "Studio"
+    hold: 1.6
+  - mock: { theme: ember }
+    caption: "Ember"
+    hold: 1.6
+  - mock: { theme: tide }
+    caption: "Tide"
+    hold: 1.6
+  - mock: { theme: lilac }
+    caption: "Lilac"
+    hold: 1.6

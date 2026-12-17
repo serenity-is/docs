@@ -1,0 +1,19 @@
+# Replaces the still of Carbon dark: the dark scheme on a dashboard, a grid and a dialog.
+extends: _themes
+id: premium-themes-dark
+title: The Carbon theme in its dark scheme
+video: { posterAt: 1 }
+
+mock: { screen: startsharp/dashboard, chrome: none, theme: carbon, scheme: dark }
+
+steps:
+  - caption: "Carbon, dark: dashboards"
+    hold: 2.4
+
+  - mock: { screen: startsharp/orders }
+    caption: "Grids"
+    hold: 2.2
+
+  - mock: { screen: startsharp/order-dialog }
+    caption: "Dialogs"
+    hold: 2.2

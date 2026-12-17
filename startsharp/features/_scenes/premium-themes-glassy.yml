@@ -1,0 +1,14 @@
+# Replaces the still of Glassy dark: frosted panels over a photo, light then dark.
+extends: _themes
+id: premium-themes-glassy
+title: The Glassy theme, with frosted panels over a photo
+video: { posterAt: 4 }
+
+mock: { screen: startsharp/dashboard, chrome: none, theme: glassy, scheme: light }
+
+steps:
+  - caption: "Glassy, light"
+    hold: 2.2
+  - mock: { scheme: dark }
+    caption: "Glassy, dark"
+    hold: 2.6

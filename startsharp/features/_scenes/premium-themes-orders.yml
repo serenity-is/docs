@@ -1,0 +1,50 @@
+# A mock scene: StartSharp screens rendered from JSX with the real application CSS, in a mock browser (media/src/mock).
+# No application runs; `pnpm media --id premium-themes-orders --preview` plays it live.
+id: premium-themes-orders
+title: Opening an order and switching themes
+
+# the first screen; steps patch it
+mock:
+  screen: startsharp/orders
+  theme: carbon
+  scheme: light
+
+video:
+  width: 1400
+  height: 900
+  fps: 24
+  tail: 0.6
+  posterAt: 4
+
+output:
+  mp4: ../img/premium-themes-orders.mp4
+  poster: ../img/premium-themes-orders-poster.webp
+
+budgets:
+  maxDuration: 16
+  maxBytes: 2_000_000
+
+steps:
+  - caption: "The Orders page, styled by StartSharp's own CSS"
+    hold: 2.2
+
+  - spotlight: 'a.s-EditLink:text-is("11077")'
+    caption: "A click on the order number opens the order"
+    hold: 0.6
+
+  - click: 'a.s-EditLink:text-is("11077")'
+    mock: { screen: startsharp/order-dialog }
+    caption: null
+    hold: 2.2
+
+  - mock: { theme: azure }
+    caption: "Azure"
+    hold: 1.6
+
+  - mock: { theme: glassy }
+    caption: "Glassy"
+    hold: 1.6
+
+  - mock: { theme: carbon, scheme: dark }
+    caption: "Carbon, in the dark scheme"
+    hold: 2.2

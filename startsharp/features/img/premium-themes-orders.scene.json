@@ -1,0 +1,57 @@
+{
+  "id": "premium-themes-orders",
+  "title": "Opening an order and switching themes",
+  "poster": "premium-themes-orders-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "theme": "carbon",
+      "scheme": "light"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "caption": "The Orders page, styled by StartSharp's own CSS",
+        "hold": 2.2
+      },
+      {
+        "spotlight": "a.s-EditLink:text-is(\"11077\")",
+        "caption": "A click on the order number opens the order",
+        "hold": 0.6
+      },
+      {
+        "mock": {
+          "screen": "startsharp/order-dialog"
+        },
+        "click": "a.s-EditLink:text-is(\"11077\")",
+        "caption": null,
+        "hold": 2.2
+      },
+      {
+        "mock": {
+          "theme": "azure"
+        },
+        "caption": "Azure",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "theme": "glassy"
+        },
+        "caption": "Glassy",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "theme": "carbon",
+          "scheme": "dark"
+        },
+        "caption": "Carbon, in the dark scheme",
+        "hold": 2.2
+      }
+    ]
+  }
+}

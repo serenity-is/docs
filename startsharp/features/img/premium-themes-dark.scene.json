@@ -1,0 +1,37 @@
+{
+  "id": "premium-themes-dark",
+  "title": "The Carbon theme in its dark scheme",
+  "poster": "premium-themes-dark-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/dashboard",
+      "chrome": "none",
+      "theme": "carbon",
+      "scheme": "dark"
+    },
+    "width": 1440,
+    "height": 810,
+    "moveMs": 450,
+    "steps": [
+      {
+        "caption": "Carbon, dark: dashboards",
+        "hold": 2.4
+      },
+      {
+        "mock": {
+          "screen": "startsharp/orders"
+        },
+        "caption": "Grids",
+        "hold": 2.2
+      },
+      {
+        "mock": {
+          "screen": "startsharp/order-dialog"
+        },
+        "caption": "Dialogs",
+        "hold": 2.2
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "premium-themes-menu",
+  "title": "Picking a theme and a scheme from the theme menu",
+  "poster": "premium-themes-menu-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/dashboard",
+      "chrome": "none",
+      "theme": "carbon",
+      "scheme": "light"
+    },
+    "width": 1440,
+    "height": 810,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "open": "theme-menu"
+        },
+        "click": ".s-app-header .s-theme-selection-link",
+        "spotlight": ".s-theme-selection-menu",
+        "caption": "The theme menu lists the themes and the schemes",
+        "hold": 1.8
+      },
+      {
+        "mock": {
+          "scheme": "dark",
+          "open": null
+        },
+        "click": ".s-theme-selection-menu [data-theme-scheme=\"dark\"]",
+        "spotlight": null,
+        "caption": "Dark",
+        "hold": 1.8
+      },
+      {
+        "mock": {
+          "open": "theme-menu"
+        },
+        "click": ".s-app-header .s-theme-selection-link",
+        "caption": null,
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "scheme": "light",
+          "open": null
+        },
+        "click": ".s-theme-selection-menu [data-theme-scheme=\"light\"]",
+        "caption": "Light",
+        "hold": 1.4
+      }
+    ]
+  }
+}

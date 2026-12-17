@@ -1,0 +1,7 @@
+# Shared settings of the theme scenes of premium-themes.md (`extends: _themes`): StartSharp screens without the
+# browser window, 16:9 like the screenshots they replace.
+video: { width: 1440, height: 810, fps: 24, tail: 0.4 }
+output:
+  mp4: ../img/{id}.mp4
+  poster: ../img/{id}-poster.webp
+budgets: { maxDuration: 20, maxBytes: 2_000_000 }

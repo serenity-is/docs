@@ -1,0 +1,32 @@
+# Replaces the still of Carbon light with the theme menu open: the menu, then the dark scheme picked from it.
+extends: _themes
+id: premium-themes-menu
+title: Picking a theme and a scheme from the theme menu
+video: { posterAt: 3 }
+
+mock: { screen: startsharp/dashboard, chrome: none, theme: carbon, scheme: light }
+
+steps:
+  - hold: 0.8
+
+  - click: ".s-app-header .s-theme-selection-link"
+    mock: { open: theme-menu }
+    spotlight: ".s-theme-selection-menu"
+    caption: "The theme menu lists the themes and the schemes"
+    hold: 1.8
+
+  - click: '.s-theme-selection-menu [data-theme-scheme="dark"]'
+    mock: { scheme: dark, open: null }
+    spotlight: null
+    caption: "Dark"
+    hold: 1.8
+
+  - click: ".s-app-header .s-theme-selection-link"
+    mock: { open: theme-menu }
+    caption: null
+    hold: 0.8
+
+  - click: '.s-theme-selection-menu [data-theme-scheme="light"]'
+    mock: { scheme: light, open: null }
+    caption: "Light"
+    hold: 1.4

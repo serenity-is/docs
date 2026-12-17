@@ -1,0 +1,51 @@
+{
+  "id": "premium-themes-variants",
+  "title": "The variants of Carbon, in the dark scheme",
+  "poster": "premium-themes-variants-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none",
+      "theme": "slate",
+      "scheme": "dark"
+    },
+    "width": 1440,
+    "height": 810,
+    "moveMs": 450,
+    "steps": [
+      {
+        "caption": "Slate",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "theme": "studio"
+        },
+        "caption": "Studio",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "theme": "ember"
+        },
+        "caption": "Ember",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "theme": "tide"
+        },
+        "caption": "Tide",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "theme": "lilac"
+        },
+        "caption": "Lilac",
+        "hold": 1.6
+      }
+    ]
+  }
+}

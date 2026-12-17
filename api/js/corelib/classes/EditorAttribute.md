@@ -2,7 +2,7 @@
 
 # Class: EditorAttribute
 
-Defined in: [src/base/system.ts:607](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L607)
+Defined in: [src/base/system.ts:614](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L614)
 
 Attribute that marks a class as a Serenity editor.
 Added automatically by [registerEditor](../functions/registerEditor.md) / [editorTypeInfo](../functions/editorTypeInfo.md). Can also be applied manually via `classTypeInfo`.
@@ -31,7 +31,7 @@ Added automatically by [registerEditor](../functions/registerEditor.md) / [edito
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/base/system.ts:608](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L608)
+Defined in: [src/base/system.ts:615](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L615)
 
 #### Overrides
 

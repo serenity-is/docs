@@ -4,7 +4,7 @@
 
 > **resolveMinGridWidth**(`value`): `number`
 
-Defined in: [src/core/column-fit.ts:38](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts#L38)
+Defined in: [src/core/column-fit.ts:50](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts#L50)
 
 Converts a `ForceFitLimits.minGridWidth` value to pixels. Unknown names and empty values give `0`.
 

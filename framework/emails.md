@@ -59,6 +59,9 @@ The emails that code builds out of a greeting, paragraphs, a button and notes, e
 [`EmailMessageModel`](../api/dotnet/Serenity.Extensions/Serenity.Extensions/EmailMessageModel.md)s that an
 `IEmailMessageRenderer` renders in the layout of the emails, see [The Emails of the Account](accounts.md#the-emails-of-the-account).
 
+`RazorEmailMessageRenderer` creates a scope when it renders outside a request. A view can therefore use scoped
+services in a background job.
+
 ## What an Email Is For, and Who It Goes To
 
 The message says nothing about what it is for, who its recipients are besides their addresses, or which records it is
@@ -93,7 +96,8 @@ emailSender.Send(message, new EmailSendOptions
 
 - The `Purpose` of an email stays the same when its template changes, unlike the `Template`, so the queue can group and
   filter the emails of a kind. `EmailPurposes` has `AccountChanged`, `PasswordReset`, `Activation`, `Invitation`,
-  `TwoFactorCode`, `ReportSchedule` and `ExceptionLogNotification`; an application is free to use purposes of its own.
+  `TwoFactorCode`, `ReportSchedule`, `ExceptionLogNotification` and `Notification`; an application is free to use
+  purposes of its own.
 - A recipient is an [`EmailRecipient`](../api/dotnet/Serenity.Extensions/Serenity.Extensions/EmailRecipient.md) record: its
   `Address`, a `DisplayName`, the `UserId` and `Username` of the user it is, the header it is in (`Kind`: `To`, `Cc` or
   `Bcc`), the `Culture` of the messages to it, and other `Values` for a personalized message.

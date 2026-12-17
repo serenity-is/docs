@@ -169,6 +169,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [removeCssClass](functions/removeCssClass.md)
 - [resolveForceFitLimits](functions/resolveForceFitLimits.md)
 - [resolveMinGridWidth](functions/resolveMinGridWidth.md)
+- [setColumnBaseWidth](functions/setColumnBaseWidth.md)
 - [titleize](functions/titleize.md)
 - [TopPanel](functions/TopPanel.md)
 - [Viewport](functions/Viewport.md)

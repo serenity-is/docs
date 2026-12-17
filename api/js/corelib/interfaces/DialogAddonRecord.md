@@ -2,7 +2,7 @@
 
 # Interface: DialogAddonRecord
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L75)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L76)
 
 The record that addons are for, see [DialogAddons.createContext](../@serenity-is/namespaces/DialogAddons/functions/createContext.md).
 
@@ -12,7 +12,7 @@ The record that addons are for, see [DialogAddons.createContext](../@serenity-is
 
 > `optional` **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L83)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L84)
 
 The entity dialog of the record, if it is in one.
 
@@ -22,7 +22,7 @@ The entity dialog of the record, if it is in one.
 
 > **entity**: `any`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L81)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L82)
 
 The values of the record, which the placeholders of the texts of the addons are filled from.
 
@@ -32,7 +32,7 @@ The values of the record, which the placeholders of the texts of the addons are 
 
 > **entityId**: `any`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L79)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L80)
 
 The ID of the record, or null for a new one.
 
@@ -42,6 +42,6 @@ The ID of the record, or null for a new one.
 
 > **entityType**: `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L77)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L78)
 
 The entity type, e.g. "Northwind.Order".

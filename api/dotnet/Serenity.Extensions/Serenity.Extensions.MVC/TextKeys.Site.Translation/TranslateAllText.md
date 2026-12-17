@@ -1,6 +1,6 @@
 # TextKeys.Site.Translation.TranslateAllText field
 
-AI Translate
+Translate All with AI
 
 ```csharp
 public const string TranslateAllText;

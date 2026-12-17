@@ -228,6 +228,9 @@ It restores the settings that the grid had before its saved settings were restor
 storage, which is optional in `SettingStorage`, or `setItem` with a `null` value for a storage without it, which a
 grid doesn't restore, and which `UserPreferenceStorage` deletes.
 
+A reset does not hide columns that arrive later. Settings saved before a grid had any columns, e.g. when its columns
+come with its rows, are not applied to its column list.
+
 ## Manually Saving / Restoring Settings
 
 If you need to save / restore settings manually, you may use methods below:

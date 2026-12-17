@@ -2,7 +2,7 @@
 
 # Interface: TiptapToolbarHiddenOption
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L108)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L111)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:108](https://github.com
 
 > `optional` **alignment**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L109)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L112)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:109](https://github.com
 
 > `optional` **alignmentJustify**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L110)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L113)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:110](https://github.com
 
 > `optional` **blockquote**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L111)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L114)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:111](https://github.com
 
 > `optional` **boldItalicUnderline**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L112)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L115)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:112](https://github.com
 
 > `optional` **headings**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L114)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L117)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:114](https://github.com
 
 > `optional` **image**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L115)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L118)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:115](https://github.com
 
 > `optional` **inlineCode**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L113)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L116)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:113](https://github.com
 
 > `optional` **link**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L116)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L119)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:116](https://github.com
 
 > `optional` **listOptions**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L117)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L120)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:117](https://github.com
 
 > `optional` **strike**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L118)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L121)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:118](https://github.com
 
 > `optional` **superSubScript**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L119)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L122)
 
 ***
 
@@ -98,4 +98,4 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:119](https://github.com
 
 > `optional` **undoRedo**: `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L120)
+Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor-tiptap.tsx#L123)

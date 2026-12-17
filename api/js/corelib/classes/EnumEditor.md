@@ -475,7 +475,7 @@ The filter value to apply.
 
 > **get** **flagsValue**(): `number`
 
-Defined in: [src/ui/editors/enumeditor.ts:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L145)
+Defined in: [src/ui/editors/enumeditor.ts:197](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L197)
 
 Gets or sets the value of a set of flags with the multiple option, which is the members selected OR-ed together, or null when
 none is selected. Setting it selects the members that show it:
@@ -494,7 +494,7 @@ saved and loaded.
 
 > **set** **flagsValue**(`value`): `void`
 
-Defined in: [src/ui/editors/enumeditor.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L150)
+Defined in: [src/ui/editors/enumeditor.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L202)
 
 ##### Parameters
 
@@ -1139,7 +1139,7 @@ The callback to run after rendering.
 
 > `protected` **allowClear**(): `boolean`
 
-Defined in: [src/ui/editors/enumeditor.ts:242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L242)
+Defined in: [src/ui/editors/enumeditor.ts:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L296)
 
 Whether the editor allows clearing the selection.
 
@@ -1535,7 +1535,7 @@ The matching element, or null if not found.
 
 > `protected` **flagsSelectionOf**(`flags`): `string`[]
 
-Defined in: [src/ui/editors/enumeditor.ts:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L158)
+Defined in: [src/ui/editors/enumeditor.ts:210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L210)
 
 Returns the members that show a value of a set of flags, see [flagsValue](#flagsvalue), in the order of the members.
 
@@ -1846,9 +1846,9 @@ The text.
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1002](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1002)
+Defined in: [src/ui/editors/enumeditor.ts:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L175)
 
-Returns the current value.
+Gets the value, which is the one set while a lazy loaded enum is loading, see [set\_value](#set_value).
 
 #### Returns
 
@@ -1856,7 +1856,7 @@ Returns the current value.
 
 The value.
 
-#### Inherited from
+#### Overrides
 
 [`ComboboxEditor`](ComboboxEditor.md).[`get_value`](ComboboxEditor.md#get_value)
 
@@ -1866,7 +1866,7 @@ The value.
 
 > `protected` **get\_values**(): `string`[]
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1072](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1072)
+Defined in: [src/ui/editors/enumeditor.ts:181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L181)
 
 Returns the current values.
 
@@ -1876,7 +1876,7 @@ Returns the current values.
 
 The values.
 
-#### Inherited from
+#### Overrides
 
 [`ComboboxEditor`](ComboboxEditor.md).[`get_values`](ComboboxEditor.md#get_values)
 
@@ -2117,7 +2117,7 @@ Defined in: [src/ui/editors/comboboxeditor.tsx:1426](https://github.com/serenity
 
 > **getEditValue**(`property`, `target`): `void`
 
-Defined in: [src/ui/editors/enumeditor.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L231)
+Defined in: [src/ui/editors/enumeditor.ts:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L285)
 
 Gets the edit value into a target object, which is a number for several members of a set of flags.
 
@@ -2501,7 +2501,7 @@ True when auto-complete is enabled.
 
 > `protected` **isFlags**(): `boolean`
 
-Defined in: [src/ui/editors/enumeditor.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L52)
+Defined in: [src/ui/editors/enumeditor.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L61)
 
 Whether the enum is a set of flags, by the flags option, or else by the registration of the enum, when it is already
 loaded.
@@ -2538,7 +2538,7 @@ True when multiple.
 
 > `protected` **isMultipleFlags**(): `boolean`
 
-Defined in: [src/ui/editors/enumeditor.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L64)
+Defined in: [src/ui/editors/enumeditor.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L73)
 
 Whether several members of a set of flags are selected, whose value is the number they make together.
 
@@ -2742,7 +2742,7 @@ or an empty text is no text, which the styles show as an empty cell, not as a mi
 
 > `protected` **mapEnum**(`value`, `opt`): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>
 
-Defined in: [src/ui/editors/enumeditor.ts:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L74)
+Defined in: [src/ui/editors/enumeditor.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L83)
 
 Maps an enum value to a combobox item.
 
@@ -2778,7 +2778,7 @@ The combobox item representing the enum value.
 
 > `protected` **mapIcon**(`value`, `opt`): [`IconClassName`](../type-aliases/IconClassName.md)
 
-Defined in: [src/ui/editors/enumeditor.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L92)
+Defined in: [src/ui/editors/enumeditor.ts:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L101)
 
 Maps an enum value to an icon class name.
 
@@ -2870,7 +2870,7 @@ The combobox items.
 
 > `protected` **normalizeFlags**(): `void`
 
-Defined in: [src/ui/editors/enumeditor.ts:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L191)
+Defined in: [src/ui/editors/enumeditor.ts:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L245)
 
 Shows the selection of a set of flags with the multiple option as it is after its value is saved and loaded, see
 [flagsValue](#flagsvalue), after the user changes it: the value is the one before, with the bits of the members that were
@@ -3130,9 +3130,9 @@ True to enable read-only mode.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:1018](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L1018)
+Defined in: [src/ui/editors/enumeditor.ts:165](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L165)
 
-Sets the current value.
+Sets the value. While a lazy loaded enum is loading, the value is kept and selected when its items arrive.
 
 #### Parameters
 
@@ -3140,13 +3140,13 @@ Sets the current value.
 
 `string`
 
-The value to set.
+The value.
 
 #### Returns
 
 `void`
 
-#### Inherited from
+#### Overrides
 
 [`ComboboxEditor`](ComboboxEditor.md).[`set_value`](ComboboxEditor.md#set_value)
 
@@ -3156,7 +3156,7 @@ The value to set.
 
 > `protected` **set\_values**(`value`): `void`
 
-Defined in: [src/ui/editors/enumeditor.ts:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L180)
+Defined in: [src/ui/editors/enumeditor.ts:232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L232)
 
 Sets the current values.
 
@@ -3234,7 +3234,7 @@ The dialog.
 
 > **setEditValue**(`source`, `property`): `void`
 
-Defined in: [src/ui/editors/enumeditor.ts:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L219)
+Defined in: [src/ui/editors/enumeditor.ts:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L273)
 
 Sets the edit value from a source object, which is a number for several members of a set of flags.
 
@@ -3349,7 +3349,7 @@ The continuation invoked with the result.
 
 > `protected` **updateItems**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/editors/enumeditor.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L100)
+Defined in: [src/ui/editors/enumeditor.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/enumeditor.ts#L109)
 
 Loads the enum values into the editor.
 

@@ -1,6 +1,6 @@
 # TextKeys.Forms.Membership.ResetPassword.Success field
 
-Your password is changed. Please login with your new password.
+Your password has been changed. Please sign in with your new password.
 
 ```csharp
 public const string Success;

@@ -2,7 +2,7 @@
 
 # Interface: LazyLoadInclude\<TGroup\>
 
-Defined in: [src/base/system.ts:881](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L881)
+Defined in: [src/base/system.ts:888](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L888)
 
 Marker interface used to include a registered class in the lazy type loader during code generation
 (sergen servertypings / clienttypes), so that it is loaded when it is first requested by its key from a type

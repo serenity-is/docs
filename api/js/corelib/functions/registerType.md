@@ -4,7 +4,7 @@
 
 > **registerType**(`type`): `void`
 
-Defined in: [src/base/system.ts:849](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L849)
+Defined in: [src/base/system.ts:856](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L856)
 
 Registers a type that already has a `static [Symbol.typeInfo]` declaration.
 Called automatically by the `static { registerType(this); }` block that follows the typeInfo declaration.

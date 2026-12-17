@@ -158,6 +158,24 @@ protected override getToolbarButtons(): ToolButton[] {
 
 A `hint` replaces the whole tooltip, so include the shortcut in it if you want to show it.
 
+To change the buttons of all entity dialogs, set `EntityDialog.defaultOptions.entityToolbarButtons` in your script
+initialization. It gets the standard buttons and the dialog, and can change them in place or return other ones:
+
+```ts
+EntityDialog.defaultOptions.entityToolbarButtons = (buttons, dialog) => {
+    const apply = buttons.find(x => x.action === CommonActionKeys.ApplyChanges);
+    apply && (apply.title = "Apply Changes");
+};
+```
+
+It runs before the split button and the button placement below, so a title given to Apply Changes is also its title in
+the split button's menu, and the placement still decides where each button goes. It also runs for the dialogs of
+`EntityGridDialog`. A dialog's own `getToolbarButtons()` override gets the buttons after it.
+
+`EntityDialog.defaultOptions`, like `DataGrid.defaultOptions` for grids, are settings that are read when one is
+needed. They are not merged into the options of each instance. A dialog or grid that needs another value for itself
+overrides the related method, e.g. `useSaveSplitButton()` or `useButtonPlacement()` for a dialog.
+
 ### Split Save and Button Placement
 
 Both options are off by default in corelib and enabled by the StartSharp template in
@@ -285,6 +303,17 @@ The modal layout rules are included in the built themes used by Serene and Start
 On a narrow screen a dialog can open as a **panel** instead of a modal (`openDialogsAsPanel`), which takes the place of the
 page content. A panel is scrolled into view when it opens, and the scroll position of the page, saved before the content is
 hidden, is restored when it closes, so the user returns to the row that opened it.
+
+Entity dialogs open as panels when the application turns panels on, but a dialog with a small form, no tabs and at most
+6 visible fields like the ones of lookup tables, opens as a modal dialog, which suits such a form better than a whole
+page. Change the limit with `EntityDialog.defaultOptions.smallFormFields` in your script initialization, or set it to 0
+to turn this off. A dialog class with a panel attribute of its own, `dialogOpen(true)`, or `OpenDialogAsPanel = true`
+of an inplace add still opens a panel; `OpenDialogAsPanel = false` opens a modal for any form, and leaving it unset
+lets the dialog decide. A dialog can decide for itself by overriding `getPreferPanel`, or change what counts as a
+small form by overriding `isSmallForm`.
+
+A panel that is opened from a modal dialog, e.g. by inplace add, hides the modal and its backdrop, and lets the page
+scroll, until it closes.
 
 ## See Also
 

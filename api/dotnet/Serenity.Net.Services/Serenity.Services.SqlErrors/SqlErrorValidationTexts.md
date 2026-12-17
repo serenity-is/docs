@@ -20,4 +20,4 @@ public static class SqlErrorValidationTexts
 
 ## See Also
 
-* **Source:** *[SqlErrorValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/129785379640a01aa65d383053b7eb95a1f6890d/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/SqlErrorValidationTexts.cs)*
+* **Source:** *[SqlErrorValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/9bca15f5e1ce3c2d1de8eabd73b022dcec290294/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/SqlErrorValidationTexts.cs)*

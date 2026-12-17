@@ -3,11 +3,23 @@
 The assistant answers the questions of your users about the records of the application, e.g. "Who are our top 5 customers by
 order total?". It opens beside the page from a button in the header.
 
+![The assistant beside the customers page, with a table of the top 5 customers by order total](../../release-notes/img/unreleased/ai-assistant.png)
+
 It only reads. It can find, sort, count, group and add up records, but it can't change anything, and it has no access to
 SQL, files or the web. It is told to turn down questions that are not about the application.
 
 The assistant is in the `Serenity.Pro.BusinessExtensions` package, which needs the `Business` level or above. It is off until you
 choose a model for it.
+
+The package also has the authenticator app for [two-factor authentication](two-factor-auth.md). If you use it only for that, turn the
+assistant off under `FeatureToggles` in `appsettings.json`, as the template does when it is created without the *AI Assistant* option.
+This also leaves out its permission, its table and its service:
+
+```json
+"FeatureToggles": {
+  "AIAssistant": false
+}
+```
 
 ## The Panel
 

@@ -2,7 +2,7 @@
 
 # Interface: MessageDialogOptions
 
-Defined in: [src/base/dialogs.tsx:1102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1102)
+Defined in: [src/base/dialogs.tsx:1126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1126)
 
 Options for helper message dialogs (`alertDialog`, `confirmDialog`, etc.).
 
@@ -231,7 +231,7 @@ Bootstrap modals.
 
 > `optional` **htmlEncode**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1107)
+Defined in: [src/base/dialogs.tsx:1131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1131)
 
 Whether to HTML-encode string messages.
 
@@ -347,7 +347,7 @@ Force inline panel mode even when modal / jQuery UI providers are available.
 
 > `optional` **preWrap**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1112)
+Defined in: [src/base/dialogs.tsx:1136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1136)
 
 Whether to preserve line breaks via `white-space: pre-wrap` on the message container.
 

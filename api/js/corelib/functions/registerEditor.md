@@ -4,7 +4,7 @@
 
 > **registerEditor**(`type`, `name`, `intfAndAttr?`): `void`
 
-Defined in: [src/base/system.ts:635](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L635)
+Defined in: [src/base/system.ts:642](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L642)
 
 Register an editor type. Adds EditorAttribute if not already present.
 

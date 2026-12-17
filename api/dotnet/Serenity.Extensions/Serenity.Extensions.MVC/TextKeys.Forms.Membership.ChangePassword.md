@@ -16,7 +16,7 @@ public static class ChangePassword
 | const [NewPassword](TextKeys.Forms.Membership.ChangePassword/NewPassword.md) | New Password |
 | const [OldPassword](TextKeys.Forms.Membership.ChangePassword/OldPassword.md) | Current Password |
 | const [SubmitButton](TextKeys.Forms.Membership.ChangePassword/SubmitButton.md) | Change Password |
-| const [Success](TextKeys.Forms.Membership.ChangePassword/Success.md) | Your password is changed. |
+| const [Success](TextKeys.Forms.Membership.ChangePassword/Success.md) | Your password has been changed. |
 
 ## See Also
 

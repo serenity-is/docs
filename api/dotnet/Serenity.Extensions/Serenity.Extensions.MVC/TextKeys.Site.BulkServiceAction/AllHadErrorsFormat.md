@@ -1,6 +1,6 @@
 # TextKeys.Site.BulkServiceAction.AllHadErrorsFormat field
 
-All {0} record(s) that are processed had errors!
+All {0} records failed to process.
 
 ```csharp
 public const string AllHadErrorsFormat;

@@ -1,6 +1,6 @@
 # TextKeys.Forms.Membership.ForgotPassword.FormInfo field
 
-Please enter the email you used to signup.
+Please enter the email address you used to sign up.
 
 ```csharp
 public const string FormInfo;

@@ -161,6 +161,9 @@ public static class PermissionKeys
 
 [EnumKeyAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/EnumKeyAttribute.md) overrides the prefix used to generate local text keys for an enum (or a `Serenity.StringEnum`). `[EnumKey(InferKey = true)]`, or the parameterless `[EnumKey]`, derives the key from the `[Module]` attribute or the namespace instead of a spelled-out string. See [Localization](../localization.md#enumkey-attribute).
 
+With `LazyLoadInclude = true`, the generator also generates the enum for lazy loading, even when no generated type
+uses it. See [Lazy Loading Enums](../ui/type-registration.md#lazy-loading-enums).
+
 ### `[JsonLocalTextAssets]`
 
 [JsonLocalTextAssetsAttribute](../../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/JsonLocalTextAssetsAttribute.md) is an assembly-level attribute that registers a folder of JSON local text files packed as static web assets for the assembly.

@@ -19,4 +19,4 @@ public static class ValidationRuleMessage
 
 ## See Also
 
-* **Source:** *[ValidationRuleMessage.cs](https://github.com/serenity-is/Serenity/blob/3667efc070731b24eb4c550d5deb814ec080a088/src/core/ComponentModel/Validation/ValidationRuleMessage.cs)*
+* **Source:** *[ValidationRuleMessage.cs](https://github.com/serenity-is/Serenity/blob/6aa12753504b1cbc57474c71ef65a9efb0e3e552/src/core/ComponentModel/Validation/ValidationRuleMessage.cs)*

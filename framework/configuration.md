@@ -122,6 +122,11 @@ public class SiteDbSettings
 
 - The public read/write properties of simple types (texts, numbers, booleans, enumerations, dates) are the settings. A
   property with `[Ignore]` is left out, and one that is read-only is shown but not changed.
+- An enumeration is shown as a list of its values, with their texts from the server, so its TypeScript enum doesn't need to be
+  in the scripts of the Settings page; this also works for one of .NET, like `DayOfWeek`. One with
+  `[EnumKey(LazyLoadInclude = true)]` keeps the enum editor, which loads it, see
+  [Lazy Loading Enums](ui/type-registration.md#lazy-loading-enums), and so does a `[Flags]` enumeration, which needs its
+  TypeScript enum.
 - A value is only ever provided under the `DbSettings` section, so a row of the table can't set a connection string, a secret
   or any other key: the provider reads only the rows of the settings that the classes declare, and not the read-only ones.
   [`[OverlayConfig]`](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/OverlayConfigAttribute.md) on a property also

@@ -4,7 +4,7 @@
 
 > **getAddons**(`entityType`): `Promise`\<[`DialogAddon`](../../../../interfaces/DialogAddon.md)[]\>
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:458](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L458)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:464](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L464)
 
 Gets the addons of an entity type from the sources, in their order, for a page that shows a record without an
 entity dialog and places the addons itself. It should show the components that [supportsPages](supportsPages.md) only. The

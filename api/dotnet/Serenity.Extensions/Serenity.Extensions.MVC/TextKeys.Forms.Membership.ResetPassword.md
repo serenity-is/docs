@@ -18,7 +18,7 @@ public static class ResetPassword
 | const [NewPassword](TextKeys.Forms.Membership.ResetPassword/NewPassword.md) | New Password |
 | const [NewPassword_Placeholder](TextKeys.Forms.Membership.ResetPassword/NewPassword_Placeholder.md) | password |
 | const [SubmitButton](TextKeys.Forms.Membership.ResetPassword/SubmitButton.md) | Reset Password |
-| const [Success](TextKeys.Forms.Membership.ResetPassword/Success.md) | Your password is changed. Please login with your new password. |
+| const [Success](TextKeys.Forms.Membership.ResetPassword/Success.md) | Your password has been changed. Please sign in with your new password. |
 
 ## See Also
 

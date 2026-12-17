@@ -1,6 +1,6 @@
 # TextKeys.Validation.MinRequiredPasswordLength field
 
-Entered password doesn't have enough characters (min {0})!
+The password must contain at least {0} characters.
 
 ```csharp
 public const string MinRequiredPasswordLength;

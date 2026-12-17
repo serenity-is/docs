@@ -15,9 +15,11 @@ public class EnumKeyAttribute : Attribute
 | [EnumKeyAttribute](EnumKeyAttribute/EnumKeyAttribute.md)() | Initializes a new instance of the [`EnumKeyAttribute`](./EnumKeyAttribute.md) class with the key inferred from module attribute, if available and namespace. |
 | [EnumKeyAttribute](EnumKeyAttribute/EnumKeyAttribute.md)(…) | Initializes a new instance of the [`EnumKeyAttribute`](./EnumKeyAttribute.md) class with the specified key. |
 | [InferKey](EnumKeyAttribute/InferKey.md) { get; } | Gets a value indicating whether the key should be inferred. |
+| [LazyLoadGroup](EnumKeyAttribute/LazyLoadGroup.md) { get; set; } | The group of a lazy loaded enum, see [`LazyLoadInclude`](./EnumKeyAttribute/LazyLoadInclude.md), whose types are loaded together in one chunk, like `LazyLoadInclude<"Group">` of a class. Setting it also makes the enum lazy loaded. |
+| [LazyLoadInclude](EnumKeyAttribute/LazyLoadInclude.md) { get; set; } | Makes the enum loaded in the browser when it is first needed, by its key, like a class implementing the `LazyLoadInclude` marker of corelib, e.g. by an enum editor on a page whose scripts don't have the enum, like the Settings page. The server typings generator then generates it even if no other generated type uses it, and the lazy type loader of the project loads it. The layout needs `@Html.LazyTypes()`. Only for an enum, not a [`StringEnum`](../Serenity/StringEnum.md). |
 | [Value](EnumKeyAttribute/Value.md) { get; } | Gets the enum key. |
 | static [AutoEnumKeyFor](EnumKeyAttribute/AutoEnumKeyFor.md)(…) | Automatically generates an enum key for the specified type based on its module and name. |
 
 ## See Also
 
-* **Source:** *[EnumKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/1ae08f36779a1f22f8f4600e4e68d4a9c8a89382/src/core/ComponentModel/Extensibility/EnumKeyAttribute.cs)*
+* **Source:** *[EnumKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/bcd0febea28dce21b414d86ef3034eeda072130a/src/core/ComponentModel/Extensibility/EnumKeyAttribute.cs)*

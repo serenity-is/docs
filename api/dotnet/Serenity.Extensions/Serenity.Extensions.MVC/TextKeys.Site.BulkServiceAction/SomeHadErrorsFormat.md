@@ -1,6 +1,6 @@
 # TextKeys.Site.BulkServiceAction.SomeHadErrorsFormat field
 
-Finished processing on {0} record(s) with success. {1} record(s) had errors!
+Successfully processed {0} records. Failed to process {1} records.
 
 ```csharp
 public const string SomeHadErrorsFormat;

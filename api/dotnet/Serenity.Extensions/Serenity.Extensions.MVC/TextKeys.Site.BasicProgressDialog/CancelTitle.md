@@ -1,6 +1,6 @@
 # TextKeys.Site.BasicProgressDialog.CancelTitle field
 
-Operation cancelled. Waiting for in progress calls to complete...
+Operation cancelled. Waiting for active requests to finish…
 
 ```csharp
 public const string CancelTitle;

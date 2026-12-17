@@ -37,4 +37,4 @@ public static class FileUploadTexts
 
 ## See Also
 
-* **Source:** *[FileUploadTexts.cs](https://github.com/serenity-is/Serenity/blob/244265eb1bcb5ff3eb6cdf3fba1eb84bff50c9b1/src/services/Upload/FileUploadTexts.cs)*
+* **Source:** *[FileUploadTexts.cs](https://github.com/serenity-is/Serenity/blob/9bca15f5e1ce3c2d1de8eabd73b022dcec290294/src/services/Upload/FileUploadTexts.cs)*

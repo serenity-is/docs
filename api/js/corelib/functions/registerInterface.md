@@ -4,7 +4,7 @@
 
 > **registerInterface**(`type`, `name`, `intf?`): `void`
 
-Defined in: [src/base/system.ts:373](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L373)
+Defined in: [src/base/system.ts:380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L380)
 
 Register an interface with the type system. There is no runtime representation of interfaces
 in JavaScript, so Serenity uses classes decorated with some special symbols to emulate

@@ -28,4 +28,4 @@ public static class DataValidationTexts
 
 ## See Also
 
-* **Source:** *[DataValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/7301074ec15322646ac6e8f6eededa740961d5e7/src/services/texts/DataValidationTexts.cs)*
+* **Source:** *[DataValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/9bca15f5e1ce3c2d1de8eabd73b022dcec290294/src/services/texts/DataValidationTexts.cs)*

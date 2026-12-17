@@ -87,8 +87,8 @@ public class MySMSService : ISMSService
 
 ### Authenticator App
 
-This method is in the `Serenity.Pro.TwoFactorAuthenticator` package. The template registers it when the project is created with the
-*Two-factor Authenticator* option:
+This method is in the `Serenity.Pro.BusinessExtensions` package (`Serenity.Pro.TwoFactorAuthenticator` before 10.17.0). The template
+registers it when the project is created with the *Two-factor Authenticator* option:
 
 ```cs
 services.AddTwoFactorAuth();

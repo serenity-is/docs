@@ -1,6 +1,6 @@
 # TextKeys.Validation.PasswordStrengthRequireLowercase field
 
-Password must contain a lowercase (a-z) letter.
+The password must contain at least one lowercase letter (a–z).
 
 ```csharp
 public const string PasswordStrengthRequireLowercase;

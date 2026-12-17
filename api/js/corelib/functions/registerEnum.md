@@ -28,7 +28,7 @@ Alternative enum key or options for the enum registration, including alternative
 
 `string` |
 
-\{ `enumFlags?`: `boolean`; `enumIcons?`: `Record`\<`string` \| `number`, `string`\>; `enumKey?`: `string`; `enumTextKeys?`: `Record`\<`string` \| `number`, `string`\>; `enumTexts?`: `Record`\<`string` \| `number`, `string`\>; \}
+\{ `enumFlags?`: `boolean`; `enumIcons?`: `Record`\<`string` \| `number`, `string`\>; `enumKey?`: `string`; `enumTextKeys?`: `Record`\<`string` \| `number`, `string`\>; `enumTexts?`: `Record`\<`string` \| `number`, `string`\>; `lazyLoadInclude?`: `string` \| `boolean`; \}
 
 Alternative enum key or options for the enum registration, including alternative key and icon classes.
 
@@ -63,6 +63,15 @@ Local text keys of the members that do not use the one their enum implies, i.e. 
 
 Texts of the members that are shown as they are, i.e. the ones that have no local text key, e.g.
 `{ '2': 'Read' }`. A member with a key does not need one, as its text comes from the local texts.
+
+#### lazyLoadInclude?
+
+`string` \| `boolean`
+
+Makes the enum loaded when it is first needed, by its enum key, like a class implementing `LazyLoadInclude`: true, or
+the name of its group, like `LazyLoadInclude<"Group">`. It is read by the type lister of sergen, which adds the enum to the
+lazy type loader of the project, and has no effect at runtime. The server typings generator writes it for an enum with
+`[EnumKey(LazyLoadInclude = true)]`.
 
 ## Returns
 

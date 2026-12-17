@@ -144,7 +144,7 @@ initialization turns it on in its script init, before any widget is created.
 
 > `static` **getTimeOptions**: (`fromHour`, `fromMin`, `toHour`, `toMin`, `stepMins`) => `string`[]
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L487)
+Defined in: [src/ui/editors/datetimeeditor.tsx:489](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L489)
 
 Generates a list of time strings at a fixed step.
 
@@ -379,7 +379,7 @@ The date-time value.
 
 > **set** **valueAsDate**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:347](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L347)
+Defined in: [src/ui/editors/datetimeeditor.tsx:349](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L349)
 
 Sets the date-time value as a Date.
 
@@ -690,7 +690,7 @@ The matching element, or null if not found.
 
 > **get\_maxDate**(): `Date`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:403](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L403)
+Defined in: [src/ui/editors/datetimeeditor.tsx:405](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L405)
 
 Returns the maximum allowed date-time as a Date.
 
@@ -706,7 +706,7 @@ The maximum date-time.
 
 > **get\_maxValue**(): `string`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:371](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L371)
+Defined in: [src/ui/editors/datetimeeditor.tsx:373](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L373)
 
 Returns the maximum allowed date-time value.
 
@@ -722,7 +722,7 @@ The maximum value.
 
 > **get\_minDate**(): `Date`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:387](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L387)
+Defined in: [src/ui/editors/datetimeeditor.tsx:389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L389)
 
 Returns the minimum allowed date-time as a Date.
 
@@ -738,7 +738,7 @@ The minimum date-time.
 
 > **get\_minValue**(): `string`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:355](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L355)
+Defined in: [src/ui/editors/datetimeeditor.tsx:357](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L357)
 
 Returns the minimum allowed date-time value.
 
@@ -754,7 +754,7 @@ The minimum value.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:442](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L442)
+Defined in: [src/ui/editors/datetimeeditor.tsx:444](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L444)
 
 Returns whether the editor is read-only.
 
@@ -774,7 +774,7 @@ True when read-only.
 
 > **get\_sqlMinMax**(): `boolean`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:419](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L419)
+Defined in: [src/ui/editors/datetimeeditor.tsx:421](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L421)
 
 Whether SQL min/max date-time bounds are applied.
 
@@ -1047,7 +1047,7 @@ The rendered contents.
 
 > **set\_maxDate**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:411](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L411)
+Defined in: [src/ui/editors/datetimeeditor.tsx:413](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L413)
 
 Sets the maximum allowed date-time as a Date.
 
@@ -1069,7 +1069,7 @@ The maximum date-time.
 
 > **set\_maxValue**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L379)
+Defined in: [src/ui/editors/datetimeeditor.tsx:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L381)
 
 Sets the maximum allowed date-time value.
 
@@ -1091,7 +1091,7 @@ The maximum value.
 
 > **set\_minDate**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:395](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L395)
+Defined in: [src/ui/editors/datetimeeditor.tsx:397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L397)
 
 Sets the minimum allowed date-time as a Date.
 
@@ -1113,7 +1113,7 @@ The minimum date-time.
 
 > **set\_minValue**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:363](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L363)
+Defined in: [src/ui/editors/datetimeeditor.tsx:365](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L365)
 
 Sets the minimum allowed date-time value.
 
@@ -1135,7 +1135,7 @@ The minimum value.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:450](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L450)
+Defined in: [src/ui/editors/datetimeeditor.tsx:452](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L452)
 
 Sets whether the editor is read-only.
 
@@ -1161,7 +1161,7 @@ True to enable read-only mode.
 
 > **set\_sqlMinMax**(`value`): `void`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:427](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L427)
+Defined in: [src/ui/editors/datetimeeditor.tsx:429](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L429)
 
 Sets whether SQL min/max date-time bounds are applied.
 
@@ -1500,7 +1500,7 @@ The editor type info.
 
 > `static` **roundToMinutes**(`date`, `minutesStep`): `Date`
 
-Defined in: [src/ui/editors/datetimeeditor.tsx:470](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L470)
+Defined in: [src/ui/editors/datetimeeditor.tsx:472](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/datetimeeditor.tsx#L472)
 
 Rounds a date to the nearest minute step.
 

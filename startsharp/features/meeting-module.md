@@ -51,9 +51,35 @@ The buttons at the top:
 
 - **Join Call** opens the video link of the meeting. Only `https://` and `http://` links are accepted.
 - **Copy Minutes** copies the whole meeting as plain text, e.g. for an email.
+- **Print Minutes**, **Download Minutes (PDF)** and **Send Minutes...** are in the **...** menu, see [Printing and Sending the Minutes](#printing-and-sending-the-minutes).
 - **Duplicate** opens a new meeting a week later, with the same people and agenda.
 - **Cancel Meeting** asks for a reason. The meeting stays in the list as cancelled, and can be restored. A meeting that has agenda items or decisions can't
   be deleted, so cancel it instead.
+
+## Printing and Sending the Minutes
+
+The **...** menu of a meeting has three items for its minutes:
+
+- **Print Minutes** opens them in a new tab, to print or save from the browser.
+- **Download Minutes (PDF)** downloads them as a PDF, e.g. `Minutes Weekly Planning 2026-12-14.pdf`.
+- **Send Minutes...** emails the PDF to the people in the meeting. Only the ones who can edit the meeting see it.
+
+The minutes have the date, time, place, type, organizer and reporter of the meeting, then its attendees with their attendance, the agenda, the minutes,
+the decisions, and the action items with who does them, their due date and whether they are done. The notes are not in them. The times are in the time
+zone of your browser.
+
+**Send Minutes...** lists the people in the meeting who have an email address: the attendees, the organizer and the reporter. All of them are ticked;
+untick the ones who shouldn't get it. Each one gets an email with the PDF attached, and the action items assigned to them that are not done. The users
+among them also get a notification in the app, without an email, as they already get one. The emails go through the email queue, with the purpose
+`MeetingMinutes`.
+
+Only the users who can see the meeting can print or download its minutes. The minutes are the `Meeting.Minutes` report, which
+is unlisted, so no reports page shows it, with its view in
+`Areas/Serenity.Pro.Apps/Meeting/MeetingMinutesReport.cshtml` of the package. To change how they look, add a view with the same path to your project.
+The HTML written in the meeting is cleaned before it is put in the page: only text, lists, tables and web or email links stay, and the page loads nothing
+from elsewhere.
+
+The PDF is made by the HTML to PDF converter of the site, as the other PDF reports are.
 
 ## Repeating Meetings
 
@@ -137,6 +163,22 @@ from the services to never email the attendees without a user, e.g. in a demo.
 The dialog and the page of a meeting warn when one of its people, or its location, is already in another meeting at that time. This is only a warning, so
 you can still save it. If you can't see the other meeting, it says that the person is busy, but not with what.
 
+## Setup
+
+The pickers of the meetings, e.g. the types, locations and contacts, read their services, not lookup scripts, so they load only what is
+looked for, and each list applies the rights of the user. Users of the meetings can list the contacts with only their names and whether
+they have a user; their emails and other fields, and the *Contacts* page, are for those with `Meeting:Contacts:Management`.
+
+The meeting types, locations and agenda types are tabs of the **Setup** page, in the menu and as a button on the meetings page, for those
+with the `Meeting:Management` permission. The tab is in the address, e.g. `Meeting/Setup/locations`, and an open record after it, e.g.
+`Meeting/Setup/locations#edit/3`, so a link opens the same record. The old addresses of these lists, e.g. `Meeting/MeetingLocation#edit/3`,
+take you to their tab.
+
+![The setup page of meetings, with the locations tab](img/meeting-setup.png)
+
+To add a list of your own as a tab, or to use your own grid for one, subclass `MeetingSetupPage`, override `getTabs`, and serve it from a
+page of yours. `AppsSetupPage` of Pro.Apps is the base of both setup pages, which you can use for a module of your own too.
+
 ## Meeting Types
 
 Each type can have its own rules. You need the `Meeting:Management` permission to change them.
@@ -205,6 +247,22 @@ Override `createCalendar` in the same way to use your own `MeetingCalendar`, e.g
 [Showing Records in a Calendar](page-components.md#showing-records-in-a-calendar).
 
 `MeetingGrid` and `MeetingDialog` are still there for your own pages.
+
+### Changing the Emails
+
+The emails of the module are Razor views of the `Serenity.Pro.Apps` package, on the email layout of `Serenity.Extensions`. To change one, add a view
+with the same path to your project, e.g. by copying it from the package's source:
+
+| View | Sent | Model |
+| --- | --- | --- |
+| `~/Areas/Serenity.Pro.Apps/Meeting/MeetingInvitationEmail.cshtml` | To attendees without a user: an invitation, an update, a cancellation, or that they are taken out, with the calendar file | `MeetingInvitationEmailModel` |
+| `~/Areas/Serenity.Pro.Apps/Meeting/MeetingMinutesEmail.cshtml` | By **Send Minutes...**, with the PDF and the open action items of the person | `MeetingMinutesEmailModel` |
+| `~/Areas/Serenity.Pro.Apps/Meeting/MeetingMinutesReport.cshtml` | The minutes to print and the PDF | `MeetingMinutesData` |
+
+The models have the texts ready to show, e.g. the time of the meeting in its time zone, and the meeting itself for anything else. The emails of the
+notifications that users get are not among them, as they come from the notification system, with the shared `EmailMessage.cshtml` of
+`Serenity.Extensions` for all kinds of notifications. To change how an email of the module is built, derive from `MeetingInvitationMailer` or
+`MeetingSendMinutesHandler` and override `CreateModel` or `Render`.
 
 ## Sample Meetings
 

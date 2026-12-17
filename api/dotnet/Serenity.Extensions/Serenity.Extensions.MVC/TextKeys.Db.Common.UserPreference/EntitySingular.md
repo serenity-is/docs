@@ -1,6 +1,6 @@
 # TextKeys.Db.Common.UserPreference.EntitySingular field
 
-UserPreference
+User Preference
 
 ```csharp
 public const string EntitySingular;

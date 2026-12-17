@@ -31,6 +31,10 @@ are read when a toolbar is rendered, so an application can replace them in its s
 
 > **bold**: `string`
 
+### bulletList
+
+> **bulletList**: `string`
+
 ### code
 
 > **code**: `string`
@@ -38,6 +42,14 @@ are read when a toolbar is rendered, so an application can replace them in its s
 ### italic
 
 > **italic**: `string`
+
+### link
+
+> **link**: `string`
+
+### orderedList
+
+> **orderedList**: `string`
 
 ### redo
 

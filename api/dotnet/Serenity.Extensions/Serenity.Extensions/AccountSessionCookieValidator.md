@@ -36,4 +36,4 @@ public class AccountSessionCookieValidator
 
 ## See Also
 
-* **Source:** *[AccountSessionCookieValidator.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/AccountSessions/AccountSessionCookieValidator.cs)*
+* **Source:** *[AccountSessionCookieValidator.cs](https://github.com/serenity-is/Serenity/blob/8025826e575bf8130aad802ad86062a525cebfd7/common-features/src/extensions/Modules/AccountSessions/AccountSessionCookieValidator.cs)*

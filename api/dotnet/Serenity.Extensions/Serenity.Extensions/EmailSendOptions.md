@@ -22,7 +22,8 @@ public class EmailSendOptions
 | [ScheduledDate](EmailSendOptions/ScheduledDate.md) { get; set; } | The UTC time the email queue sends the message at, or null to send it as soon as it can. |
 | [Sensitive](EmailSendOptions/Sensitive.md) { get; set; } | Whether the message has something secret in it, e.g. the link of a password reset or a sign-in code, which the email queue doesn't show as it is. |
 | [Template](EmailSendOptions/Template.md) { get; set; } | The template the message was rendered from, if any, e.g. the path of a view or the key of an email template, which the email queue shows. |
+| [Uid](EmailSendOptions/Uid.md) { get; set; } | The ID of the message, when what sends it may have to send it again without knowing whether it was sent before, e.g. after the server stopped. The email queue doesn't add a message with an ID that it has, and a message that is sent directly has it in its Message-Id, by which many mail servers leave out a second one. |
 
 ## See Also
 
-* **Source:** *[EmailSendOptions.cs](https://github.com/serenity-is/Serenity/blob/e768fb1a49dd2e1bb1b07b731a35b980f050888b/common-features/src/extensions/Modules/EmailSender/EmailSendOptions.cs)*
+* **Source:** *[EmailSendOptions.cs](https://github.com/serenity-is/Serenity/blob/8025826e575bf8130aad802ad86062a525cebfd7/common-features/src/extensions/Modules/EmailSender/EmailSendOptions.cs)*

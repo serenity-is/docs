@@ -4,7 +4,7 @@
 
 > **getTitle**(`addon`): `string`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:481](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L481)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L487)
 
 Gets the title of an addon in the current language, or its key if it has none.
 

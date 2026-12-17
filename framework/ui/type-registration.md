@@ -140,6 +140,28 @@ export class MyCustomEditor extends Widget<MyCustomEditorOptions> implements Laz
   and handlers until the real widget is ready, and `PropertyGrid.getEditorsLoading()` reports editors that are still
   loading.
 
+#### Lazy Loading Enums
+
+An enum can't implement an interface, so a server-side enum opts in with its `[EnumKey]` attribute:
+
+```csharp
+[EnumKey("WorkLog.OverlapRule", LazyLoadInclude = true)]
+public enum WorkLogOverlapRule { ... }
+```
+
+- The server typings generator then generates the enum even if no generated type uses it, and writes
+  `lazyLoadInclude: true` into its `registerEnum` options. The type lister reads that option and adds the enum to
+  `LazyTypeLoader.mts` and `LazyLoadTypes`, by its **enum key**, the one enum editors and formatters ask for.
+- `LazyLoadGroup = "Settings"` puts it into a group, like `LazyLoadInclude<"Settings">` of a class.
+- A hand-written TypeScript enum opts in with the same option: `registerEnum(MyEnum, "MyApp.MyEnum", { enumKey:
+  "MyApp.Key", lazyLoadInclude: true })`. The option has no effect at runtime.
+- `EnumEditor` keeps a value set while its enum is loading, and selects it when the items arrive.
+- Enums of .NET, like `DayOfWeek`, have no TypeScript counterpart. To edit one by key, declare your own copy with
+  `[EnumKey]` and texts for its members.
+
+Like the marker of a class, the option isn't needed in the `.d.ts` files of a package: each project declares its own lazy
+types in its own assembly, and `@Html.LazyTypes()` collects them from every assembly.
+
 ## Legacy Decorators
 
 The `@Decorators.*` decorators (`@Decorators.registerClass`, `@Decorators.registerEditor`, `@Decorators.registerFormatter`, `@Decorators.registerEnum`) are deprecated. Prefer the direct `[Symbol.typeInfo]` patterns above for new code. The decorators are kept for migration and legacy code.

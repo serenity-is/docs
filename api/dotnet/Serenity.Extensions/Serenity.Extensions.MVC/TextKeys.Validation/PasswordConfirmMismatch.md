@@ -1,6 +1,6 @@
 # TextKeys.Validation.PasswordConfirmMismatch field
 
-The passwords entered doesn't match!
+The passwords you entered don't match!
 
 ```csharp
 public const string PasswordConfirmMismatch;

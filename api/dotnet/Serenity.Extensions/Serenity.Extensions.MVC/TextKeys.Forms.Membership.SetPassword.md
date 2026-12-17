@@ -11,9 +11,9 @@ public static class SetPassword
 
 | name | description |
 | --- | --- |
-| const [ElevatedActionsMessage](TextKeys.Forms.Membership.SetPassword/ElevatedActionsMessage.md) | You need to set a password for your account to make elevated actions. |
+| const [ElevatedActionsMessage](TextKeys.Forms.Membership.SetPassword/ElevatedActionsMessage.md) | You must set a password for your account before performing sensitive actions. |
 | const [EmailSentMessage](TextKeys.Forms.Membership.SetPassword/EmailSentMessage.md) | We have sent you an email with password reset instructions. |
-| const [EmailToSetPasswordMessage](TextKeys.Forms.Membership.SetPassword/EmailToSetPasswordMessage.md) | Looks like you don't have a password set in your account. Click button to get an email for setting your password. |
+| const [EmailToSetPasswordMessage](TextKeys.Forms.Membership.SetPassword/EmailToSetPasswordMessage.md) | Your account doesn't have a password yet. Click the button below to receive an email with instructions for setting one. |
 | const [PageTitle](TextKeys.Forms.Membership.SetPassword/PageTitle.md) | Set Password |
 | const [SendEmailButton](TextKeys.Forms.Membership.SetPassword/SendEmailButton.md) | Send email to reset password |
 

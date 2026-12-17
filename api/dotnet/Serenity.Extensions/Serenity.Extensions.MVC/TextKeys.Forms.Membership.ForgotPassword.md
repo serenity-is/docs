@@ -13,7 +13,7 @@ public static class ForgotPassword
 | --- | --- |
 | const [Email](TextKeys.Forms.Membership.ForgotPassword/Email.md) | Email Address |
 | const [Email_Placeholder](TextKeys.Forms.Membership.ForgotPassword/Email_Placeholder.md) | email |
-| const [FormInfo](TextKeys.Forms.Membership.ForgotPassword/FormInfo.md) | Please enter the email you used to signup. |
+| const [FormInfo](TextKeys.Forms.Membership.ForgotPassword/FormInfo.md) | Please enter the email address you used to sign up. |
 | const [FormTitle](TextKeys.Forms.Membership.ForgotPassword/FormTitle.md) | Forgot My Password |
 | const [SubmitButton](TextKeys.Forms.Membership.ForgotPassword/SubmitButton.md) | Reset My Password |
 | const [SuccessMessage](TextKeys.Forms.Membership.ForgotPassword/SuccessMessage.md) | If this user exists, we have sent you an email with password reset instructions. |

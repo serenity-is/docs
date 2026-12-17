@@ -4,7 +4,7 @@
 
 > **nowOrThen**\<`T`, `TResult`\>(`value`, `then`): `TResult` \| `PromiseLike`\<`TResult`\>
 
-Defined in: [src/base/system.ts:590](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L590)
+Defined in: [src/base/system.ts:597](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L597)
 
 Runs a callback with a value at once when it is not a promise, or once it resolves when it is, so that the code after
 a call that may or may not wait doesn't wait when it doesn't, which `await` would, as it always yields. E.g. a widget

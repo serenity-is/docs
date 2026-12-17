@@ -13,8 +13,8 @@ public static class DialogAddonPlacements
 | --- | --- |
 | const [Button](DialogAddonPlacements/Button.md) | A button of the toolbar, e.g. a link to a page. |
 | const [Menu](DialogAddonPlacements/Menu.md) | An item of a menu of the toolbar, which collects the menu items of a dialog. |
-| const [Tab](DialogAddonPlacements/Tab.md) | A tab after the tabs of the form, e.g. the history of the record. In a dialog without tabs, it is a toolbar button that opens it in a dialog. |
+| const [Tab](DialogAddonPlacements/Tab.md) | A tab after the tabs of the form, or of the template of the dialog, e.g. the history of the record. In a dialog without tabs, it is a toolbar button that opens it in a dialog. |
 
 ## See Also
 
-* **Source:** *[DialogAddonPlacements.cs](https://github.com/serenity-is/Serenity/blob/e46c4273fea3262d6f99ad1ae4ee81e50ff46d17/common-features/src/extensions/Modules/DialogAddons/DialogAddonPlacements.cs)*
+* **Source:** *[DialogAddonPlacements.cs](https://github.com/serenity-is/Serenity/blob/8025826e575bf8130aad802ad86062a525cebfd7/common-features/src/extensions/Modules/DialogAddons/DialogAddonPlacements.cs)*

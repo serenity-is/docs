@@ -4,7 +4,7 @@
 
 > **destroy**(`tabs`): `void`
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:265](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L265)
+Defined in: [src/ui/helpers/tabsextensions.tsx:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L287)
 
 Destroys a tabs control, cleaning up jQuery UI or Bootstrap tab instances.
 

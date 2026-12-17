@@ -13,7 +13,7 @@ public static class MigrationUtils
 | --- | --- |
 | static [AddConcurrencyVersionTrigger](MigrationUtils/AddConcurrencyVersionTrigger.md)(…) | Adds a database trigger that increments this column on every update, providing optimistic concurrency support for rows implementing `Serenity.Data.IConcurrencyVersionRow`. (2 methods) |
 | static [AddOracleIdentity](MigrationUtils/AddOracleIdentity.md)(…) | Adds an Oracle sequence and trigger to generate identity values for the specified column. |
-| static [AsUserIdType](MigrationUtils/AsUserIdType.md)(…) | Sets the column type based on the UserEntityOptions.IdFieldType, which can be Int32Field, Int64Field, StringField, or GuidField. |
+| static [AsUserIdType](MigrationUtils/AsUserIdType.md)(…) | Sets the column type based on the UserEntityOptions.IdFieldType, which can be Int32Field, Int64Field, StringField, or GuidField. (2 methods) |
 | static [AutoIncrement](MigrationUtils/AutoIncrement.md)(…) | Declares column as auto increment (e.g. Identity()) if the database is something other than Oracle, defines an Oracle sequence otherwise. It also calls NotNullable() as it is not possible for auto increment / sequence columns to be nullable. This assumes the column will NOT be set as PrimaryKey(), just as an auto incrementing value. As MySql does not support AUTO_INCREMENT without primary key or an index, this first creates the column as a regular one, then creates an index and modifies it to be an AUTO_INCREMENT. |
 | static [ClearAllPools](MigrationUtils/ClearAllPools.md)(…) | Clears the connection pools of the database provider for the specified connection key, so that connections opened before the database was created are not reused. Does nothing if the provider is not registered, or its connection type has no static ClearAllPools method. |
 | static [CreateTableWithId32](MigrationUtils/CreateTableWithId32.md)(…) | Please prefer IdentityKey(this) on the fluent column builder |
@@ -39,4 +39,4 @@ public static class MigrationUtils
 
 ## See Also
 
-* **Source:** *[MigrationUtils.cs](https://github.com/serenity-is/Serenity/blob/aab75cea931a5cb4bf3e3be49c31543373944904/common-features/src/extensions/Modules/MigrationUtils/MigrationUtils.cs)*
+* **Source:** *[MigrationUtils.cs](https://github.com/serenity-is/Serenity/blob/9d9efb256184294a8ca33e1527e0c7a7bd6694f3/common-features/src/extensions/Modules/MigrationUtils/MigrationUtils.cs)*

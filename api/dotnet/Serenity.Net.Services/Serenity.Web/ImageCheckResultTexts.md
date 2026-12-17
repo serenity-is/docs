@@ -24,4 +24,4 @@ public static class ImageCheckResultTexts
 
 ## See Also
 
-* **Source:** *[ImageCheckResultTexts.cs](https://github.com/serenity-is/Serenity/blob/e70f72898a2a32ea35ed2bc06be42e63f57750bc/src/services/Upload/ImageCheckResultTexts.cs)*
+* **Source:** *[ImageCheckResultTexts.cs](https://github.com/serenity-is/Serenity/blob/9bca15f5e1ce3c2d1de8eabd73b022dcec290294/src/services/Upload/ImageCheckResultTexts.cs)*

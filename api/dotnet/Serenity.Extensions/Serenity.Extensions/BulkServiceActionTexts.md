@@ -21,4 +21,4 @@ public static class BulkServiceActionTexts
 
 ## See Also
 
-* **Source:** *[BulkServiceActionTexts.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/common-features/src/extensions/Modules/BulkActions/BulkServiceActionTexts.cs)*
+* **Source:** *[BulkServiceActionTexts.cs](https://github.com/serenity-is/Serenity/blob/a474d2372aabbc22949106a424aafdcf03c2b797/common-features/src/extensions/Modules/BulkActions/BulkServiceActionTexts.cs)*

@@ -97,6 +97,20 @@ names for your own hints, e.g. `["Ctrl", "Shift", "S"]` outside a Mac.
 `toolbar.setHotkeyContext(element)` binds its hotkeys to another element. Dialogs use their root, so their shortcuts
 work throughout the dialog, including panels.
 
+## Tab Stops
+
+With the `tabStops` option of a `Toolbar`, the Tab key also reaches its buttons:
+
+```ts
+new Toolbar({ tabStops: true, buttons });
+```
+
+A button gets `tabIndex` 0 and `role="button"`. Enter and Space press it. When it has no title, its `hint` becomes
+its `aria-label`, and `aria-disabled` follows its disabled state.
+
+It is off by default, so that Tab keeps moving between the fields of a dialog and buttons keep their hotkeys. Turn it
+on for a toolbar whose actions you want to reach with the keyboard, e.g. at the top of a page.
+
 ## Button State and Actions
 
 `CommonActionKeys` names framework actions such as `Refresh`, `ColumnPicker`, `SaveAndClose` and `Clone`; application

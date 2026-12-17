@@ -532,7 +532,8 @@ services.Configure<UserEntityOptions>(options =>
 
 Mark user ID properties on other rows with [`UserIdFieldType`](../../api/dotnet/Serenity.Net.Services/Serenity.Data.Mapping/UserIdFieldTypeAttribute.md) and declare their `RowFields` member as `Field`, so the field type follows this configuration. Use [`UserIdJoinKey`](../../api/dotnet/Serenity.Net.Services/Serenity.Data.Mapping/UserIdJoinKeyAttribute.md) instead of a hard-coded `[ForeignKey("Users", "UserId")]` when a join targets the configured user row; it uses the configured table and ID column names.
 
-Migrations should use the same options: `.AsUserIdType(userEntityOptions)` selects the user ID column type, and `.UserIdForeignKey(userEntityOptions, "FK_Name")` targets the configured user table and ID column. For `Guid` or `string` IDs, use a primary key rather than an auto-incrementing identity and supply IDs through the application's chosen strategy.
+Migrations should use the same options: `.AsUserIdType(userEntityOptions)` selects the user ID column type, both when
+a table is created and when a column is added with `AddColumn(...)`, and `.UserIdForeignKey(userEntityOptions, "FK_Name")` targets the configured user table and ID column. For `Guid` or `string` IDs, use a primary key rather than an auto-incrementing identity and supply IDs through the application's chosen strategy.
 
 ### SystemUserId
 

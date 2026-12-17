@@ -28,7 +28,7 @@ Requires an address, as the url class of the validator does.
 
 ### defaultText
 
-> **defaultText**: `string` = `"Please enter a valid URL (e.g. http://www.site.com)."`
+> **defaultText**: `string` = `"Please enter a valid URL (e.g. https://www.example.com)."`
 
 Defined in: [src/ui/helpers/builtinvalidationrules.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L100)
 

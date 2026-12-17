@@ -39,7 +39,7 @@ Partial options merged with [AutoTooltips.defaults](#defaults).
 
 > **pluginName**: `string` = `"AutoTooltips"`
 
-Defined in: [src/plugins/autotooltips.ts:101](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L101)
+Defined in: [src/plugins/autotooltips.ts:104](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L104)
 
 Plugin name for lookup via `grid.getPluginByName()`.
 

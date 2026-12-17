@@ -1,6 +1,6 @@
 # TextKeys.Site.Translation.CopyFailMessage field
 
-Failed to Copy to clipboard! It might be due to not having HTTPS or necessary permissions.
+Couldn't copy the texts to the clipboard. HTTPS or clipboard permissions may be required.
 
 ```csharp
 public const string CopyFailMessage;

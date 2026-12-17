@@ -4,7 +4,7 @@
 
 > `const` **Enum**: `object`
 
-Defined in: [src/base/system.ts:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L381)
+Defined in: [src/base/system.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L388)
 
 Enum utilities
 

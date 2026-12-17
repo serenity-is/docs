@@ -1,6 +1,6 @@
 # TextKeys.Forms.Membership.SetPassword.ElevatedActionsMessage field
 
-You need to set a password for your account to make elevated actions.
+You must set a password for your account before performing sensitive actions.
 
 ```csharp
 public const string ElevatedActionsMessage;

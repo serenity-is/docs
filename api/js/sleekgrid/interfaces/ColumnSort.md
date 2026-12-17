@@ -2,7 +2,7 @@
 
 # Interface: ColumnSort
 
-Defined in: [src/core/column.ts:164](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L164)
+Defined in: [src/core/column.ts:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L169)
 
 Describes a single active sort criterion.
 
@@ -12,7 +12,7 @@ Describes a single active sort criterion.
 
 > **columnId**: `string`
 
-Defined in: [src/core/column.ts:166](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L166)
+Defined in: [src/core/column.ts:171](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L171)
 
 Column `id` to sort by.
 
@@ -22,6 +22,6 @@ Column `id` to sort by.
 
 > `optional` **sortAsc**: `boolean`
 
-Defined in: [src/core/column.ts:168](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L168)
+Defined in: [src/core/column.ts:173](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L173)
 
 Sort direction; `true` for ascending, `false` for descending.

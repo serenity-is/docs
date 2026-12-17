@@ -1,6 +1,6 @@
 # TextKeys.Site.Translation.SaveSuccessMessage field
 
-User translations in target language are saved to {0}
+User translations for the target language were saved to {0}.
 
 ```csharp
 public const string SaveSuccessMessage;

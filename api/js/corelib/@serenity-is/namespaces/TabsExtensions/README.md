@@ -8,6 +8,7 @@ tabs and Bootstrap-style tabs.
 ## Functions
 
 - [activeTabKey](functions/activeTabKey.md)
+- [addTab](functions/addTab.md)
 - [destroy](functions/destroy.md)
 - [indexByKey](functions/indexByKey.md)
 - [initialize](functions/initialize.md)

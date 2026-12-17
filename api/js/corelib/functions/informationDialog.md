@@ -4,7 +4,7 @@
 
 > **informationDialog**(`message`, `onOk?`, `options?`): `Partial`\<[`Dialog`](../classes/Dialog.md)\>
 
-Defined in: [src/base/dialogs.tsx:1329](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1329)
+Defined in: [src/base/dialogs.tsx:1353](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1353)
 
 Displays an informational dialog with a single OK button.
 

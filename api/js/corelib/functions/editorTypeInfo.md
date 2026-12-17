@@ -4,7 +4,7 @@
 
 > **editorTypeInfo**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/base/system.ts:787](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L787)
+Defined in: [src/base/system.ts:794](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L794)
 
 Creates [EditorTypeInfo](../type-aliases/EditorTypeInfo.md) for an editor class. Like [classTypeInfo](classTypeInfo.md) but automatically adds [EditorAttribute](../classes/EditorAttribute.md).
 

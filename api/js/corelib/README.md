@@ -801,6 +801,7 @@ If you have a version number for this package in package.json, it should be equa
 - [round](functions/round.md)
 - [safeCast](functions/safeCast.md)
 - [sanitizeHtml](functions/sanitizeHtml.md)
+- [sanitizeHtmlToFragment](functions/sanitizeHtmlToFragment.md)
 - [sanitizeUrl](functions/sanitizeUrl.md)
 - [saveAndCloseToolButton](functions/saveAndCloseToolButton.md)
 - [saveAndNewToolButton](functions/saveAndNewToolButton.md)

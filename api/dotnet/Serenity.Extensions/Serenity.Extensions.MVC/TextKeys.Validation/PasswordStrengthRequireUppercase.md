@@ -1,6 +1,6 @@
 # TextKeys.Validation.PasswordStrengthRequireUppercase field
 
-Password must contain an uppercase (A-Z) letter.
+The password must contain at least one uppercase letter (A–Z).
 
 ```csharp
 public const string PasswordStrengthRequireUppercase;

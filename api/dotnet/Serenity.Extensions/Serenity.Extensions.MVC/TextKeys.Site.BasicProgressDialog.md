@@ -11,7 +11,7 @@ public static class BasicProgressDialog
 
 | name | description |
 | --- | --- |
-| const [CancelTitle](TextKeys.Site.BasicProgressDialog/CancelTitle.md) | Operation cancelled. Waiting for in progress calls to complete... |
+| const [CancelTitle](TextKeys.Site.BasicProgressDialog/CancelTitle.md) | Operation cancelled. Waiting for active requests to finish… |
 | const [PleaseWait](TextKeys.Site.BasicProgressDialog/PleaseWait.md) | Please wait... |
 
 ## See Also

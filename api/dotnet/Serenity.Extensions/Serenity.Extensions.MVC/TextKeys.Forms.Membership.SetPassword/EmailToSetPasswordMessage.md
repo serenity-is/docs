@@ -1,6 +1,6 @@
 # TextKeys.Forms.Membership.SetPassword.EmailToSetPasswordMessage field
 
-Looks like you don't have a password set in your account. Click button to get an email for setting your password.
+Your account doesn't have a password yet. Click the button below to receive an email with instructions for setting one.
 
 ```csharp
 public const string EmailToSetPasswordMessage;

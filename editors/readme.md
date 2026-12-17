@@ -67,6 +67,9 @@ The `PropertyGrid` uses these interfaces to load entity values into editors and 
 | [DateYearEditor](../api/js/corelib/classes/DateYearEditor.md) | Year picker. |
 | [TimeEditor](../api/js/corelib/classes/TimeEditor.md) | Time picker. |
 
+With `useUtc: true`, `DateTimeEditor` also sends a value set through `valueAsDate` with its UTC offset. The server
+reads such a value as UTC, so it gets the date that was set, not that date shifted by the offset of the browser.
+
 ### Selection Editors
 
 | Editor | Description |
@@ -166,6 +169,43 @@ files are dragged over it (see [Uploads](../services/upload.md)).
 | [HtmlNoteContentEditor](../api/js/corelib/classes/HtmlNoteContentEditor.md) | Rich HTML editor for notes. |
 | [HtmlReportContentEditor](../api/js/corelib/classes/HtmlReportContentEditor.md) | Rich HTML editor for reports. |
 
+With Tiptap, the toolbar of `HtmlContentEditor` has buttons for links and for bullet and numbered lists. The link
+button adds a link, changes the link at the cursor, or removes it. A typed address like `serenity.is` or
+`someone@example.com` becomes a web or mail link. Invalid addresses, e.g. a `javascript:` URL, are refused. A
+click on a link no longer opens it while editing; in a read-only editor, links still open.
+
+Return `link: true` or `listOptions: true` from `getTiptapToolbarHidden()` in a subclass to hide these buttons:
+
+```ts
+protected override getTiptapToolbarHidden(editor: any) {
+    return { link: true, listOptions: true };
+}
+```
+
+The editor returns the value that was set, not the HTML the rich text editor made of it, until the content is
+edited. Opening a form therefore does not mark it changed when nothing was edited. Clicking into the editor also no
+longer adds an empty paragraph after a list or a table to its value. A text that only has an image or a horizontal
+rule counts as content, so a required field does not reject it as empty.
+
+### Showing HTML Written by Users
+
+Use [`sanitizeHtmlToFragment`](../api/js/corelib/functions/sanitizeHtmlToFragment.md) from corelib to show HTML
+written by users, e.g. in a formatter or in JSX,
+instead of setting it as `innerHTML`:
+
+```tsx
+<div>{sanitizeHtmlToFragment(html)}</div>
+```
+
+It sanitizes the HTML and returns a fragment you can append. Inline styles are set by script, so text alignment also
+works under a content security policy that blocks inline styles, without an error in the console for each style.
+Only styles for formatted text are kept, e.g. colors, alignment and fonts. Layout styles like `position` are
+dropped, so content cannot cover the page. Content of `style` elements is removed, and links that open in another window (with a `target`) get
+`rel="noopener noreferrer"`.
+
+`StaticTextBlock` and `PromptDialog` show their HTML with this function. Put layout styles for them in CSS classes
+instead of a `style` attribute.
+
 ### Other Editors
 
 | Editor | Description |
@@ -173,8 +213,32 @@ files are dragged over it (see [Uploads](../services/upload.md)).
 | [Recaptcha](../api/js/corelib/classes/Recaptcha.md) | reCAPTCHA widget. |
 | [CascadedWidgetLink](../api/js/corelib/classes/CascadedWidgetLink.md) | Links a parent editor to a child editor (cascading). |
 
-> `ColorEditor` (with a `ColorPickerPanel` popover), `DateRangeEditor` (with predefined ranges) and `IconEditor` are part of
-> StartSharp's pro extensions, not of corelib.
+> `ColorEditor` (with a `ColorPickerPanel` popover), `DateRangeEditor` (with predefined ranges), `IconEditor` and
+> `TimeZoneEditor` are part of StartSharp's pro extensions, not of corelib.
+
+### Typing a Date Range (StartSharp)
+
+`DateRangeEditor` picks a range from a calendar, with ranges such as *Last 30 Days* next to it, and a range can be typed too:
+
+| Typed | Range |
+| --- | --- |
+| `Last Month`, `lm`, `tq`, `ty`, `last 14 days`, `l6m` | A range that follows the current date, saved by its name. |
+| `2025` | The days of the year. |
+| `Q2 2025`, `2025-Q2` | The days of the quarter. |
+| `2025-05`, `05/2025`, `May 2025`, `Oct. 2025`, `2025 October` | The days of the month, its name in the language of the user or in English. |
+| `2024 - 2025`, `Jan 2025 - Mar 2025` | From the first day of one to the last day of the other, also when typed the other way around. |
+| `2025-01-05 - 2025-01-10`, `2025-01-05 -` | Two dates, in the format of the culture or as `yyyy-MM-dd`, or an open end. |
+
+A year, a quarter or a month is read once into its dates, which the editor then shows and saves, so it stays the same days. A filter
+that a grid saved with two date editors before, as dates and times, loads as the days they are in the time zone of the browser.
+Only the whole text is read as a period, so `foo 2025` is not a date range.
+
+In your code, `parseDatePeriod(text)` reads a typed year, quarter or month. It returns its first and last day, or
+`null` when the text is none of those.
+
+For a date and time field, use `DateRangeEditor.dateTimeQuickFilter(field, title, useUtc)` to make a quick filter
+that edits a range of days in this editor. With `useUtc`, the days go to the server in UTC, for a field stored in
+UTC.
 
 ### Choosing an Icon or a Permission (StartSharp)
 
@@ -200,6 +264,12 @@ public ListResponse<PermissionKeyItem> ListPermissions(ListRequest request,
 ```
 
 Use `PermissionKeyItem.ListWithSpecialKeys` to also offer *logged-in users*, *public* and *nobody*.
+
+### Choosing a Time Zone (StartSharp)
+
+`[TimeZoneEditor]` saves a time zone by its IANA ID, e.g. `Europe/Istanbul`. It is a text input whose known time
+zones the browser suggests while typing, so a Windows ID like `Turkey Standard Time` can be entered too. The
+`placeholder` option shows what an empty value means.
 
 ## How Editors Are Selected
 

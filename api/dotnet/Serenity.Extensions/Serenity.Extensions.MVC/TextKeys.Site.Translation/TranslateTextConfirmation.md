@@ -1,6 +1,6 @@
 # TextKeys.Site.Translation.TranslateTextConfirmation field
 
-AI translate {0} of the texts which has no translation in the target language?
+Use AI to translate {0} texts that have no translation in the target language?
 
 ```csharp
 public const string TranslateTextConfirmation;

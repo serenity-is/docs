@@ -4,7 +4,7 @@
 
 > **addCustomAttribute**(`type`, `attr`): `void`
 
-Defined in: [src/base/system.ts:651](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L651)
+Defined in: [src/base/system.ts:658](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L658)
 
 Attaches a custom attribute instance to a type's metadata.
 JavaScript has no native attribute support, so Serenity stores attributes on `typeInfo.customAttributes`.

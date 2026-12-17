@@ -13,6 +13,7 @@ public class WrappedTransaction : DbTransaction, IHasActualTransaction
 | --- | --- |
 | [ActualTransaction](WrappedTransaction/ActualTransaction.md) { get; } | Returns the actual transaction. |
 | override [IsolationLevel](WrappedTransaction/IsolationLevel.md) { get; } | Returns the transaction isolation level |
+| event [Committed](WrappedTransaction/Committed.md) | Occurs once after the transaction is committed, and is detached from its connection, e.g. to do something in another database only when this one is saved. It doesn't occur when the transaction is rolled back, or disposed without a commit. The handlers should not throw, as what they follow is already saved. |
 | override [Commit](WrappedTransaction/Commit.md)() | Commits actual transaction and sets wrapped transaction for related connection to null. |
 | override [CommitAsync](WrappedTransaction/CommitAsync.md)(…) | Commits actual transaction asynchronously and sets wrapped transaction for related connection to null. |
 | override [DisposeAsync](WrappedTransaction/DisposeAsync.md)() | Disposes actual transaction asynchronously and sets wrapped transaction for related connection to null. |
@@ -29,4 +30,4 @@ public class WrappedTransaction : DbTransaction, IHasActualTransaction
 ## See Also
 
 * interface [IHasActualTransaction](./IHasActualTransaction.md)
-* **Source:** *[WrappedTransaction.cs](https://github.com/serenity-is/Serenity/blob/0ecdd6666300147eb7b98189e3ebb71954692e8c/src/services/Data/Connections/WrappedTransaction.cs)*
+* **Source:** *[WrappedTransaction.cs](https://github.com/serenity-is/Serenity/blob/8025826e575bf8130aad802ad86062a525cebfd7/src/services/Data/Connections/WrappedTransaction.cs)*

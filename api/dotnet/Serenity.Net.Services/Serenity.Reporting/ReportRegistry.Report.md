@@ -20,6 +20,7 @@ public class Report
 | [Permission](ReportRegistry.Report/Permission.md) { get; } | Gets the report permission. |
 | [Title](ReportRegistry.Report/Title.md) { get; } | Gets the report title. |
 | [Type](ReportRegistry.Report/Type.md) { get; } | Gets the type of the report. |
+| [Unlisted](ReportRegistry.Report/Unlisted.md) { get; } | Gets whether the report is left out of the lists of reports, from its [`ReportAttribute`](./ReportAttribute.md). It is still found by its key. |
 
 ## See Also
 

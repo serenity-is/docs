@@ -21,6 +21,8 @@
 
 | public type | description |
 | --- | --- |
+| class [AIAssistantDataAttribute](./Serenity.Data/AIAssistantDataAttribute.md) | Lets the assistant read the records of the entity for the users who can read them, to answer their questions. The records come from the list handler of the row, with the permissions of the user. What only the endpoint of the row has, e.g. another permission on its action, does not apply, so don't add it to a row like that. |
+| class [AIAssistantIncludeAttribute](./Serenity.Data/AIAssistantIncludeAttribute.md) | Lets the assistant read, filter, sort, group and sum by the property of a row that has an [`AIAssistantDataAttribute`](./Serenity.Data/AIAssistantDataAttribute.md). Its values are sent to the provider of the model, only for the users who have the permission to read them. The ID and the name of the record are always included, so they don't need it. This feature is only available in premium app. |
 | class [Alias](./Serenity.Data/Alias.md) | Used to define aliases like (T0). |
 | static class [AliasedFields](./Serenity.Data/AliasedFields.md) | Contains extension methods to create aliased fields. |
 | static class [AliasExtensions](./Serenity.Data/AliasExtensions.md) | Contains extension methods for Alias objects. |

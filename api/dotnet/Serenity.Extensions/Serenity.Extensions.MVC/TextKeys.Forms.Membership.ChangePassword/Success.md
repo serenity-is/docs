@@ -1,6 +1,6 @@
 # TextKeys.Forms.Membership.ChangePassword.Success field
 
-Your password is changed.
+Your password has been changed.
 
 ```csharp
 public const string Success;

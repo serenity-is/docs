@@ -12,9 +12,9 @@ public static class UserPreference
 | name | description |
 | --- | --- |
 | const [EntityPlural](TextKeys.Db.Common.UserPreference/EntityPlural.md) | User Preferences |
-| const [EntitySingular](TextKeys.Db.Common.UserPreference/EntitySingular.md) | UserPreference |
+| const [EntitySingular](TextKeys.Db.Common.UserPreference/EntitySingular.md) | User Preference |
 | const [Name](TextKeys.Db.Common.UserPreference/Name.md) | Name |
-| const [PreferenceType](TextKeys.Db.Common.UserPreference/PreferenceType.md) | PreferenceType |
+| const [PreferenceType](TextKeys.Db.Common.UserPreference/PreferenceType.md) | Preference Type |
 | const [UserId](TextKeys.Db.Common.UserPreference/UserId.md) | User ID |
 | const [UserPreferenceId](TextKeys.Db.Common.UserPreference/UserPreferenceId.md) | ID |
 | const [Value](TextKeys.Db.Common.UserPreference/Value.md) | Value |

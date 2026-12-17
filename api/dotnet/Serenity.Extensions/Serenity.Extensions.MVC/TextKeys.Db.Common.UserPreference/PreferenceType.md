@@ -1,6 +1,6 @@
 # TextKeys.Db.Common.UserPreference.PreferenceType field
 
-PreferenceType
+Preference Type
 
 ```csharp
 public const string PreferenceType;

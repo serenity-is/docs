@@ -2,7 +2,7 @@
 
 # Interface: ItemMetadata\<TItem\>
 
-Defined in: [src/core/column.ts:176](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L176)
+Defined in: [src/core/column.ts:181](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L181)
 
 Row-level metadata that can influence rendering and interaction.
 Returned by `DataView.getItemMetadata(row)`.
@@ -21,7 +21,7 @@ Row item type.
 
 > `optional` **columns**: `object`
 
-Defined in: [src/core/column.ts:180](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L180)
+Defined in: [src/core/column.ts:185](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L185)
 
 Per-column metadata overrides for this row.
 
@@ -35,7 +35,7 @@ Per-column metadata overrides for this row.
 
 > `optional` **cssClasses**: `string`
 
-Defined in: [src/core/column.ts:178](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L178)
+Defined in: [src/core/column.ts:183](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L183)
 
 Extra CSS classes applied to the row node.
 
@@ -45,7 +45,7 @@ Extra CSS classes applied to the row node.
 
 > `optional` **focusable**: `boolean`
 
-Defined in: [src/core/column.ts:182](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L182)
+Defined in: [src/core/column.ts:187](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L187)
 
 Whether any cell in the row can receive focus.
 
@@ -55,7 +55,7 @@ Whether any cell in the row can receive focus.
 
 > `optional` **format**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:184](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L184)
+Defined in: [src/core/column.ts:189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L189)
 
 Default formatter for all cells in the row.
 
@@ -65,7 +65,7 @@ Default formatter for all cells in the row.
 
 > `optional` **formatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L189)
+Defined in: [src/core/column.ts:194](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L194)
 
 Legacy default formatter for the row.
 
@@ -79,7 +79,7 @@ Use [ItemMetadata.format](#format) instead.
 
 > `optional` **selectable**: `boolean`
 
-Defined in: [src/core/column.ts:191](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L191)
+Defined in: [src/core/column.ts:196](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L196)
 
 Whether any cell in the row can be selected.
 
@@ -89,6 +89,6 @@ Whether any cell in the row can be selected.
 
 > `optional` **tabbable**: `boolean`
 
-Defined in: [src/core/column.ts:193](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L193)
+Defined in: [src/core/column.ts:198](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L198)
 
 Whether any cell in the row participates in tab navigation.

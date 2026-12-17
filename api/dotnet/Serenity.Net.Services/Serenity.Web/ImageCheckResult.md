@@ -26,4 +26,4 @@ public enum ImageCheckResult
 
 ## See Also
 
-* **Source:** *[ImageCheckResult.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/src/services/Upload/ImageCheckResult.cs)*
+* **Source:** *[ImageCheckResult.cs](https://github.com/serenity-is/Serenity/blob/9bca15f5e1ce3c2d1de8eabd73b022dcec290294/src/services/Upload/ImageCheckResult.cs)*

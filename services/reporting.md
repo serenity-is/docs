@@ -199,6 +199,18 @@ Its `Title` defaults to the last segment of the key, its `Description` and `Icon
 that have none, and `Order` places it among its siblings. `Report.Category.{Key}` texts (with dots in place of the slashes)
 override the title and description.
 
+### Unlisted Reports
+
+A report that needs a record to run, e.g. the details of an order or the minutes of a meeting, is opened from the page of that
+record, not from a list of reports. `Unlisted` of `[Report]` leaves it out of every list, including a page that lists all
+reports, while it still runs by its key:
+
+```cs
+[Report("Northwind.OrderDetail", Unlisted = true)]
+```
+
+`IReportRegistry.GetAvailableReportsInCategory` and `HasAvailableReportsInCategory` skip it, and `GetReport` finds it.
+
 ## Cell Decorators
 
 [`ICellDecorator`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ICellDecorator.md) lets you style individual cells during Excel export (background, foreground, format). Derive from [`BaseCellDecorator`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/BaseCellDecorator.md) and attach it to a column with [`[CellDecorator]`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/CellDecoratorAttribute.md) — see the `AmountDecorator` example above. [`EnumDecorator`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/EnumDecorator.md) is a built-in decorator that displays enum values by their description.
@@ -256,7 +268,7 @@ asynchronous callbacks too, so a report that renders in the background keeps the
 [`IHtmlToPdfConverter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IHtmlToPdfConverter.md) converts HTML to PDF using an [`IHtmlToPdfOptions`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IHtmlToPdfOptions.md) (URL, cookies, page size, margins, etc.). An HTML report implements [`ICustomizeHtmlToPdf`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ICustomizeHtmlToPdf.md) to tweak those options:
 
 ```cs
-[Report("Northwind.OrderDetail")]
+[Report("Northwind.OrderDetail", Unlisted = true)]
 [ReportDesign(MVC.Views.Order.OrderDetailReport)]
 [RequiredPermission(PermissionKeys.General)]
 public class OrderDetailReport(ISqlConnections sqlConnections) : IReport, ICustomizeHtmlToPdf

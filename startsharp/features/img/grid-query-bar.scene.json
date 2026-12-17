@@ -1,0 +1,68 @@
+{
+  "id": "grid-query-bar",
+  "title": "Typing a query in the query bar of the Orders grid",
+  "poster": "grid-query-bar-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.6
+      },
+      {
+        "mock": {
+          "open": "query-bar"
+        },
+        "click": ".s-grid-query-bar-input",
+        "caption": "The list starts with the quick filters and the fields",
+        "hold": 1.6,
+        "pointerAt": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      {
+        "type": "customer = \"Ernst Handel\" and status = ",
+        "into": ".s-grid-query-bar-input",
+        "caption": "Each part suggests what can come next",
+        "hold": 0.4,
+        "typeSpeed": 65,
+        "pointerAt": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      {
+        "spotlight": ".s-grid-query-bar-pop",
+        "caption": "The values of Status",
+        "hold": 1.6
+      },
+      {
+        "type": "\"Not Shipped\" ",
+        "into": ".s-grid-query-bar-input",
+        "spotlight": null,
+        "caption": "Tab accepts the first one",
+        "hold": 1.4,
+        "typeSpeed": 6,
+        "pointerAt": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      {
+        "mock": {
+          "screen": "startsharp/orders-query",
+          "open": null
+        },
+        "caption": "Enter applies the query",
+        "hold": 2.2
+      }
+    ]
+  }
+}

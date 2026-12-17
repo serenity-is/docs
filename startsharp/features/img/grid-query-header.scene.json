@@ -1,0 +1,55 @@
+{
+  "id": "grid-query-header",
+  "title": "The header filter of the Order Date column, with its periods",
+  "poster": "grid-query-header-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "header-menu:OrderDate"
+        },
+        "click": ".slick-header-column[data-id=\"OrderDate\"] .s-header-menu-button:not(.s-header-filter-button)",
+        "hold": 0.7
+      },
+      {
+        "mock": {
+          "open": "header-filter:OrderDate"
+        },
+        "click": ".s-header-menu [data-action=\"edit-column-filter\"]",
+        "spotlight": ".s-header-filter-menu",
+        "caption": "The filters of dates and numbers open with a condition",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "screen": "startsharp/orders-last-year",
+          "open": null
+        },
+        "click": ".s-header-filter-menu [data-period=\"last_year\"]",
+        "spotlight": ".s-grid-query-bar",
+        "caption": "A period applies with one click, and its condition is in the text",
+        "hold": 2
+      },
+      {
+        "mock": {
+          "open": "header-filter:OrderDate"
+        },
+        "click": ".slick-header-column[data-id=\"OrderDate\"] .s-header-filter-button",
+        "spotlight": ".s-header-filter-menu",
+        "caption": "Opened again, the filter shows the condition of the text",
+        "hold": 2
+      }
+    ]
+  }
+}

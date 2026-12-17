@@ -10,7 +10,9 @@ class gives the actions.
 
 Each row gets a `⋯` button that opens a menu, e.g. to open, ship or delete an order.
 
-![The menu of actions of a row in the Northwind orders grid](../../release-notes/img/10.8.0/row-actions-menu.png)
+<video alt="The menu of actions of a row in the Northwind orders grid" controls preload="metadata" poster="img/row-actions-menu-poster.webp" data-scene="img/row-actions-menu.scene.json">
+  <source src="img/row-actions-menu.mp4" type="video/mp4" />
+</video>
 
 A grid class gives the actions in the `autoRegisteringPlugin` method:
 
@@ -108,7 +110,9 @@ public string RowActions { get; set; }
 A grid with check boxes shows a bar below its rows while some are checked. It tells how many are checked, has a button that
 clears them, and offers the actions you give.
 
-![The Northwind orders grid with check boxes and the bar of the checked orders](../../release-notes/img/10.8.0/northwind-orders-pro.png)
+<video alt="The Northwind orders grid with check boxes and the bar of the checked orders" controls preload="metadata" poster="img/row-actions-checked-poster.webp" data-scene="img/row-actions-checked.scene.json">
+  <source src="img/row-actions-checked.mp4" type="video/mp4" />
+</video>
 
 First add the column of the check boxes to the columns class. The property must be named `RowSelection`:
 

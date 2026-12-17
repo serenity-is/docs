@@ -1,0 +1,22 @@
+# Replaces the still of an order expanded under its row (row-details.md; the 10.15.0 release notes keep theirs).
+extends: _features
+id: row-details
+title: An order of the orders grid expanded under its row
+video: { posterAt: 3.2 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - click: ".grid-canvas.sg-start > .slick-row:nth-child(2) .s-row-details-toggle"
+    mock: { open: "row-details:11076" }
+    spotlight: ".s-row-detail-overlay"
+    caption: "The lines, totals and shipping address of the order open under its row"
+    hold: 2.8
+
+  - click: ".grid-canvas.sg-start > .slick-row:nth-child(2) .s-row-details-toggle"
+    mock: { open: null }
+    spotlight: null
+    caption: null
+    hold: 1

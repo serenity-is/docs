@@ -3,7 +3,9 @@
 The rows of a grid can be expanded to show details under them, e.g. the lines, the totals and the address of an
 order. A button at the start of each row opens and closes its details.
 
-![An order of the order grid expanded, with its lines, totals and shipping address under its row](img/row-details.png)
+<video alt="An order of the order grid expanded, with its lines, totals and shipping address under its row" controls preload="metadata" poster="img/row-details-poster.webp" data-scene="img/row-details.scene.json">
+  <source src="img/row-details.mp4" type="video/mp4" />
+</video>
 
 It is the `RowDetailsMixin` of Pro.Extensions. The Orders page of the Northwind sample in StartSharp uses it, see
 `ProOrderGrid.tsx` and `OrderRowDetails.tsx`. The **Infinite & Virtual Scroll** page under Advanced Samples / Grids shows the same

@@ -1,0 +1,38 @@
+{
+  "id": "row-actions-menu",
+  "title": "The menu of actions of a row in the orders grid",
+  "poster": "row-actions-menu-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "hover": ".grid-canvas.sg-start > .slick-row:nth-child(2) .order-customer-cell",
+        "caption": "The row under the mouse shows its actions button",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "open": "row-actions:11076"
+        },
+        "click": ".grid-canvas.sg-end > .slick-row:nth-child(2) .s-row-actions-button",
+        "spotlight": ".s-row-actions-menu",
+        "caption": null,
+        "hold": 1.2
+      },
+      {
+        "hover": ".s-row-actions-menu [data-action=\"mark-shipped\"]",
+        "hold": 1.8
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+# Replaces the still of the query bar with a wrong value of Status and its error under the toolbar.
+extends: _features
+id: grid-query-error
+title: A query with a wrong value of Status, and its error
+video: { posterAt: 5.2 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - click: ".s-grid-query-bar-input"
+    pointerAt: { x: 0.6, y: 0.5 }
+    mock: { open: query-bar }
+    hold: 0.3
+
+  - into: ".s-grid-query-bar-input"
+    pointerAt: { x: 0.6, y: 0.5 }
+    type: 'customer = "Ernst Handel" and status = late'
+    typeSpeed: 55
+    hold: 0.6
+
+  - mock: { screen: startsharp/orders-query-error, open: null }
+    spotlight: ".s-grid-query-bar-message"
+    caption: "Enter: the error tells what is wrong, and the list keeps the last valid filter"
+    hold: 2.6

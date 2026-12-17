@@ -1,0 +1,18 @@
+# Replaces the still of the list of the empty query bar with a saved query.
+extends: _features
+id: grid-query-saved
+title: The list of the empty query bar, with a saved query
+video: { posterAt: 2.4 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - click: ".s-grid-query-bar-input"
+    mock: { open: query-bar-saved }
+    hold: 0.8
+
+  - spotlight: ".s-grid-query-bar-group.kind-saved"
+    caption: "Saved queries are listed with their conditions"
+    hold: 2.4

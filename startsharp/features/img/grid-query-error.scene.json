@@ -1,0 +1,50 @@
+{
+  "id": "grid-query-error",
+  "title": "A query with a wrong value of Status, and its error",
+  "poster": "grid-query-error-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "query-bar"
+        },
+        "click": ".s-grid-query-bar-input",
+        "hold": 0.3,
+        "pointerAt": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      {
+        "type": "customer = \"Ernst Handel\" and status = late",
+        "into": ".s-grid-query-bar-input",
+        "hold": 0.6,
+        "typeSpeed": 55,
+        "pointerAt": {
+          "x": 0.6,
+          "y": 0.5
+        }
+      },
+      {
+        "mock": {
+          "screen": "startsharp/orders-query-error",
+          "open": null
+        },
+        "spotlight": ".s-grid-query-bar-message",
+        "caption": "Enter: the error tells what is wrong, and the list keeps the last valid filter",
+        "hold": 2.6
+      }
+    ]
+  }
+}

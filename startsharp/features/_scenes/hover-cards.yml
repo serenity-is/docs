@@ -1,0 +1,18 @@
+# Replaces the still of the hover card of an order's customer (hover-cards.md; the 10.8.0 release notes keep it).
+extends: _features
+id: hover-cards
+title: The hover card of the customer of an order in the orders grid
+video: { posterAt: 3.0 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - hover: ".grid-canvas.sg-start > .slick-row:nth-child(3) .order-customer-cell a"
+    hold: 0.5
+
+  - mock: { open: "hover-card:11075" }
+    spotlight: ".s-record-popup"
+    caption: "Resting the mouse on a customer shows its card"
+    hold: 2.8

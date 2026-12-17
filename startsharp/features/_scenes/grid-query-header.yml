@@ -1,0 +1,33 @@
+# Replaces the still of the header filter of Order Date with its periods: picking Last Year writes its condition into
+# the bar, and the filter opened again shows the condition of the text.
+extends: _features
+id: grid-query-header
+title: The header filter of the Order Date column, with its periods
+video: { posterAt: 9.6 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - click: '.slick-header-column[data-id="OrderDate"] .s-header-menu-button:not(.s-header-filter-button)'
+    mock: { open: "header-menu:OrderDate" }
+    hold: 0.7
+
+  - click: '.s-header-menu [data-action="edit-column-filter"]'
+    mock: { open: "header-filter:OrderDate" }
+    spotlight: ".s-header-filter-menu"
+    caption: "The filters of dates and numbers open with a condition"
+    hold: 1.6
+
+  - click: '.s-header-filter-menu [data-period="last_year"]'
+    mock: { screen: startsharp/orders-last-year, open: null }
+    spotlight: ".s-grid-query-bar"
+    caption: "A period applies with one click, and its condition is in the text"
+    hold: 2
+
+  - click: '.slick-header-column[data-id="OrderDate"] .s-header-filter-button'
+    mock: { open: "header-filter:OrderDate" }
+    spotlight: ".s-header-filter-menu"
+    caption: "Opened again, the filter shows the condition of the text"
+    hold: 2

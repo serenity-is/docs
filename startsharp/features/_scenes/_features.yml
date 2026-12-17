@@ -1,0 +1,7 @@
+# Shared settings of the feature scenes (`extends: _features`): StartSharp screens without the browser window, 16:9,
+# smaller than the theme scenes so that the text of lists and menus stays readable in the page.
+video: { width: 1280, height: 720, fps: 24, tail: 0.4 }
+output:
+  mp4: ../img/{id}.mp4
+  poster: ../img/{id}-poster.webp
+budgets: { maxDuration: 20, maxBytes: 2_000_000 }

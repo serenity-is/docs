@@ -1,0 +1,23 @@
+# Replaces the still of the menu of a row's actions (row-actions.md; the 10.8.0 release notes keep it).
+extends: _features
+id: row-actions-menu
+title: The menu of actions of a row in the orders grid
+video: { posterAt: 4.2 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - hover: ".grid-canvas.sg-start > .slick-row:nth-child(2) .order-customer-cell"
+    caption: "The row under the mouse shows its actions button"
+    hold: 1.2
+
+  - click: ".grid-canvas.sg-end > .slick-row:nth-child(2) .s-row-actions-button"
+    mock: { open: "row-actions:11076" }
+    spotlight: ".s-row-actions-menu"
+    caption: null
+    hold: 1.2
+
+  - hover: '.s-row-actions-menu [data-action="mark-shipped"]'
+    hold: 1.8

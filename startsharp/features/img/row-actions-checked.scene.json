@@ -1,0 +1,43 @@
+{
+  "id": "row-actions-checked",
+  "title": "Checking orders, and the bar of their actions",
+  "poster": "row-actions-checked-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "checked:11076"
+        },
+        "click": ".grid-canvas.sg-start > .slick-row:nth-child(2) .select-item",
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "checked:11076,11074"
+        },
+        "click": ".grid-canvas.sg-start > .slick-row:nth-child(4) .select-item",
+        "hold": 0.4
+      },
+      {
+        "mock": {
+          "open": "checked:11076,11074,11071"
+        },
+        "click": ".grid-canvas.sg-start > .slick-row:nth-child(7) .select-item",
+        "spotlight": ".checked-row-actions-bar",
+        "caption": "The checked orders get a bar with the actions for all of them",
+        "hold": 2.4
+      }
+    ]
+  }
+}

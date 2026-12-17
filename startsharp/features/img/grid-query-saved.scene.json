@@ -1,0 +1,32 @@
+{
+  "id": "grid-query-saved",
+  "title": "The list of the empty query bar, with a saved query",
+  "poster": "grid-query-saved-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "query-bar-saved"
+        },
+        "click": ".s-grid-query-bar-input",
+        "hold": 0.8
+      },
+      {
+        "spotlight": ".s-grid-query-bar-group.kind-saved",
+        "caption": "Saved queries are listed with their conditions",
+        "hold": 2.4
+      }
+    ]
+  }
+}

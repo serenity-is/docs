@@ -3,7 +3,9 @@
 A hover card shows who or what is behind a name in a grid, without opening its dialog. Point at the customer of an order, and
 a small card tells the contact, the city, and how much they ordered.
 
-![A hover card of the customer of an order in the orders grid](../../release-notes/img/10.8.0/record-view-hover-card.png)
+<video alt="A hover card of the customer of an order in the orders grid" controls preload="metadata" poster="img/hover-cards-poster.webp" data-scene="img/hover-cards.scene.json">
+  <source src="img/hover-cards.mp4" type="video/mp4" />
+</video>
 
 The card opens when the pointer stays on the value, when the keyboard moves to its cell in a grid with cell navigation, or with a
 long press on a touch screen.

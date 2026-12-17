@@ -10,7 +10,9 @@ customer = "Ernst Handel" and status = "Not Shipped" berlin
 As they type, it suggests the fields, then the operators of the field, then its values, which it reads from the list
 service of the grid:
 
-![The query bar of the Orders grid, suggesting the values of the Status field](img/grid-query-bar.png)
+<video alt="Typing a query in the query bar of the Orders grid, with the values of the Status field suggested" controls preload="metadata" poster="img/grid-query-bar-poster.webp" data-scene="img/grid-query-bar.scene.json">
+  <source src="img/grid-query-bar.mp4" type="video/mp4" />
+</video>
 
 It is the `GridQueryBarMixin` of Pro.Extensions. The StartSharp template uses it for the main grid of every page, and
 `ProOrderGrid.tsx` of the Northwind sample shows its options.
@@ -137,7 +139,9 @@ lookup editor, e.g. `[LookupEditor]`, as the filter dialog uses it too.
 The bar shows the error of a query under the toolbar, e.g. an unknown field or a value of the wrong type. The list keeps
 showing the rows of the last query that was valid:
 
-![The query bar with a wrong value of the Status field, and its error under the toolbar](img/grid-query-error.png)
+<video alt="The query bar with a wrong value of the Status field, and its error under the toolbar" controls preload="metadata" poster="img/grid-query-error-poster.webp" data-scene="img/grid-query-error.scene.json">
+  <source src="img/grid-query-error.mp4" type="video/mp4" />
+</video>
 
 For a mistyped field, it offers the field that it meant, e.g. **Use customer**.
 
@@ -242,7 +246,9 @@ filter of the header, outside the text, as before the bar. The bar shows it as a
 The header filters of the date and number columns open with a condition, instead of the list of their values, in all the
 grids that have them, with or without the query bar:
 
-![The header filter of the Order Date column, with the periods and the text of the query](img/grid-query-header.png)
+<video alt="The header filter of the Order Date column, picking Last Year, and the text of the query" controls preload="metadata" poster="img/grid-query-header-poster.webp" data-scene="img/grid-query-header.scene.json">
+  <source src="img/grid-query-header.mp4" type="video/mp4" />
+</video>
 
 **Pick values** shows the values to check, as before. Without the query bar, the condition is added to the criteria of the
 list request, and is not saved with the settings of the grid, as the other header filters are not. The hint of the filter
@@ -263,7 +269,9 @@ HeaderFiltersMixin.enableAutoRegister(args => {
 **Save this query…**, at the end of the list, asks for a name and saves the query in the bar. It is shown while the query
 is applied, and is not saved yet.
 
-![The list of the empty query bar, with the quick filters, a saved query and the fields](img/grid-query-saved.png)
+<video alt="The list of the empty query bar, with the quick filters, a saved query and the fields" controls preload="metadata" poster="img/grid-query-saved-poster.webp" data-scene="img/grid-query-saved.scene.json">
+  <source src="img/grid-query-saved.mp4" type="video/mp4" />
+</video>
 
 The list shows the saved queries with their conditions, and typing a part of a name finds it. Picking one replaces the
 text. The bin button of a query, or `Shift+Delete` on it, deletes it after asking.

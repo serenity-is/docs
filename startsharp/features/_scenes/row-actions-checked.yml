@@ -1,0 +1,25 @@
+# Replaces the still of the orders grid with check boxes and the bar of the checked orders (row-actions.md; the
+# 10.8.0 release notes keep it).
+extends: _features
+id: row-actions-checked
+title: Checking orders, and the bar of their actions
+video: { posterAt: 4.6 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - click: ".grid-canvas.sg-start > .slick-row:nth-child(2) .select-item"
+    mock: { open: "checked:11076" }
+    hold: 0.5
+
+  - click: ".grid-canvas.sg-start > .slick-row:nth-child(4) .select-item"
+    mock: { open: "checked:11076,11074" }
+    hold: 0.4
+
+  - click: ".grid-canvas.sg-start > .slick-row:nth-child(7) .select-item"
+    mock: { open: "checked:11076,11074,11071" }
+    spotlight: ".checked-row-actions-bar"
+    caption: "The checked orders get a bar with the actions for all of them"
+    hold: 2.4

@@ -1,0 +1,38 @@
+{
+  "id": "row-details",
+  "title": "An order of the orders grid expanded under its row",
+  "poster": "row-details-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "row-details:11076"
+        },
+        "click": ".grid-canvas.sg-start > .slick-row:nth-child(2) .s-row-details-toggle",
+        "spotlight": ".s-row-detail-overlay",
+        "caption": "The lines, totals and shipping address of the order open under its row",
+        "hold": 2.8
+      },
+      {
+        "mock": {
+          "open": null
+        },
+        "click": ".grid-canvas.sg-start > .slick-row:nth-child(2) .s-row-details-toggle",
+        "spotlight": null,
+        "caption": null,
+        "hold": 1
+      }
+    ]
+  }
+}

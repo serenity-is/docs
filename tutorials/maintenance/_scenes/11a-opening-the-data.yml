@@ -1,0 +1,53 @@
+# "Opening the Data" of tutorials/maintenance/11-a-dashboard-for-the-team.md
+#
+# Preview:  pnpm media --id maintenance/11a-opening-the-data --preview
+# Render:   pnpm media --id maintenance/11a-opening-the-data --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 11a-opening-the-data
+title: Allowing the dashboards to read the rows
+
+edits: "11"
+files:
+  appsettings.json: { stage: before, fixture: appsettings.json }
+
+video:
+  posterAt: 6
+
+budgets:
+  maxDuration: 30
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules"] }
+    treeScroll: top
+    open: appsettings.json
+    editorLine: 1
+    highlight: ["10-10"]
+    spotlight: "line:10"
+    caption: "A dashboard can't read anything until you allow it"
+    hold: 2.2
+
+  - editorLine: 25
+    edit:
+      file: appsettings.json
+      find: '      "ConnectionKeys": {}'
+      replace: "      \"ConnectionKeys\": {\n        \"Default\": {\n          \"Permission\": \"Maintenance:General\",\n          \"Entities\": {\n            \"Permission\": \"Maintenance:General\",\n            \"DefaultModule\": \"Maintenance\"\n          }\n        }\n      }"
+    editMs: 2600
+    highlight: ["10-18"]
+    spotlight: "line:10"
+    caption: "Allow the connection of the application"
+    hold: 1.6
+
+  - editorLine: 22
+    highlight: ["13-15"]
+    spotlight: "line:13"
+    caption: "Entities are the rows, with their names and permissions"
+    hold: 2.8
+
+  - editorLine: 19
+    highlight: ["12-12"]
+    spotlight: "line:12"
+    caption: "Only the users with this permission can read them"
+    hold: 2.4

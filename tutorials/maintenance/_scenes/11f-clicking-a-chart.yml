@@ -1,0 +1,108 @@
+# "Clicking a Chart" of tutorials/maintenance/11-a-dashboard-for-the-team.md
+#
+# Preview:  pnpm media --id maintenance/11f-clicking-a-chart --preview
+# Render:   pnpm media --id maintenance/11f-clicking-a-chart --publish
+
+extends: ["_defaults", "_app-11"]
+id: 11f-clicking-a-chart
+title: A chart that filters the dashboard, and a table that opens the work orders
+
+video:
+  posterAt: 42
+
+budgets:
+  maxDuration: 62
+  maxBytes: 3_500_000
+
+app: { menu: { Maintenance: { items: { Overview: { title: Overview, icon: svbg-gcp-performance-dashboard, page: overview } } } } }
+
+mock: { page: overview }
+
+steps:
+  - click: .dashboard-edit-button
+    mock: { design: {} }
+    caption: "The dashboard is in the menu now. Edit it once more"
+    hold: 1.0
+
+  - click: '[gs-id="status"] .dashboard-widget-tool:has(.fa-cog)'
+    mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Status, ChartType: Doughnut, LabelColumn: Status, Aggregate: Count } } }
+    caption: "First the doughnut: what does a click do?"
+    hold: 1.0
+
+  - click: '[data-dialog="chart"] [data-field="ClickAction"]'
+    mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Status, ChartType: Doughnut, LabelColumn: Status, Aggregate: Count }, dropdown: { field: ClickAction, items: [Nothing, Set a Filter, Open a Link, Open a Dialog], current: Nothing } } }
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Set a Filter")'
+    mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Status, ChartType: Doughnut, LabelColumn: Status, Aggregate: Count, ClickAction: Set a Filter }, focus: ClickAction } }
+    hold: 0.5
+
+  - click: '[data-dialog="chart"] [data-field="ClickFilter"]'
+    mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Status, ChartType: Doughnut, LabelColumn: Status, Aggregate: Count, ClickAction: Set a Filter }, focus: ClickAction, dropdown: { field: ClickFilter, items: [Status (Status)], current: Status (Status) } } }
+    caption: "It sets the Status filter"
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Status (Status)")'
+    mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Status, ChartType: Doughnut, LabelColumn: Status, Aggregate: Count, ClickAction: Set a Filter, ClickFilter: Status (Status) }, focus: ClickFilter } }
+    hold: 0.9
+
+  - mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Status, ChartType: Doughnut, LabelColumn: Status, Aggregate: Count, ClickAction: Set a Filter, ClickFilter: Status (Status) }, focus: ClickFilter, scrolled: 200 } }
+    caption: null
+    hold: 0.3
+
+  - click: '[data-dialog="chart"] .modal-footer .btn-info'
+    mock: { dialog: null }
+    hold: 0.5
+
+  - click: '[gs-id="technician"] .dashboard-widget-tool:has(.fa-cog)'
+    mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Technician, ChartType: Bar, LabelColumn: Technician, Aggregate: Count, Horizontal: 1 } } }
+    caption: "The other widgets use the filter, with @ before its key"
+    hold: 0.8
+
+  - into: '[data-dialog="chart"] [name="DatasetFilter"]'
+    type: "Status = @Status"
+    typeSpeed: 70
+    hold: 0.9
+
+  - mock: { dialog: { id: chart, title: Chart, new: false, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] }, values: { DatasetCode: Open Work Orders, Title: By Technician, ChartType: Bar, LabelColumn: Technician, Aggregate: Count, Horizontal: 1, DatasetFilter: "Status = @Status" }, scrolled: 300 } }
+    caption: null
+    hold: 0.3
+
+  - click: '[data-dialog="chart"] .modal-footer .btn-info'
+    mock: { dialog: null }
+    hold: 0.4
+
+  - click: '[gs-id="late"] .dashboard-widget-tool:has(.fa-cog)'
+    mock: { dialog: { id: table, title: Table, new: false, lists: { Columns: [{ Name: WorkOrderId, Title: Work Order Id }, { Name: Title, Title: Title }, { Name: EquipmentName, Title: Equipment }, { Name: DueDate, Title: Due Date }, { Name: Technician, Title: Technician }] }, values: { DatasetCode: Open Work Orders, Title: Overdue Work Orders, DatasetFilter: Overdue = 1 } } }
+    caption: "The table too, besides the filter that it has"
+    hold: 0.7
+
+  - into: '[data-dialog="table"] [name="DatasetFilter"]'
+    type: "Overdue = 1 AND Status = @Status"
+    typeSpeed: 50
+    hold: 0.7
+
+  - spotlight: '[data-dialog="table"] .field.ClickAction'
+    mock: { dialog: { id: table, title: Table, new: false, lists: { Columns: [{ Name: WorkOrderId, Title: Work Order Id }, { Name: Title, Title: Title }, { Name: EquipmentName, Title: Equipment }, { Name: DueDate, Title: Due Date }, { Name: Technician, Title: Technician }] }, values: { DatasetCode: Open Work Orders, Title: Overdue Work Orders, DatasetFilter: "Overdue = 1 AND Status = @Status", ClickAction: Open a Dialog, ClickValueColumn: WorkOrderId, ClickDialogType: MaintenanceTutorial.Maintenance.WorkOrderDialog }, scrolled: 300 } }
+    caption: "A click on a row opens the dialog of the work order"
+    hold: 2.6
+
+  - click: '[data-dialog="table"] .modal-footer .btn-info'
+    spotlight: null
+    mock: { dialog: null }
+    caption: null
+    hold: 0.4
+
+  - click: .dashboard-save-button
+    mock: { design: null, toast: The dashboard is saved. }
+    hold: 0.8
+
+  - click: 'path[data-label="In Progress"]'
+    mock: { toast: null, filter: { values: { Status: In Progress } } }
+    caption: "Click a slice, and the others show only those"
+    hold: 3.0
+
+  - click: '[gs-id="late"] .slick-row'
+    mock: { dialog: { id: work-order, record: 7 } }
+    caption: "And a row opens its work order"
+    hold: 2.8

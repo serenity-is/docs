@@ -1,0 +1,110 @@
+# "The Dashboard" of tutorials/maintenance/11-a-dashboard-for-the-team.md
+#
+# Preview:  pnpm media --id maintenance/11d-adding-a-chart --preview
+# Render:   pnpm media --id maintenance/11d-adding-a-chart --publish
+
+extends: ["_defaults", "_app-11"]
+id: 11d-adding-a-chart
+title: Adding a chart of the statuses, and saving the dashboard
+
+video:
+  posterAt: 42
+
+budgets:
+  maxDuration: 62
+  maxBytes: 3_500_000
+
+mock: { page: designing, design: { only: [open, overdue] } }
+
+steps:
+  - click: .dashboard-add-button
+    mock: { design: { menu: true, only: [open, overdue] } }
+    caption: "Now a chart of the statuses"
+    hold: 0.6
+
+  - click: '[data-widget="chart"]'
+    mock: { design: { only: [open, overdue] }, dialog: { id: chart, title: Chart, new: true, values: { ChartType: Line } } }
+    hold: 0.8
+
+  - click: '[data-dialog="chart"] [data-field="DatasetCode"]'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Line }, dropdown: { field: DatasetCode, items: [Open Work Orders], current: Open Work Orders } } }
+    caption: null
+    hold: 0.4
+
+  - click: '.select2-result-label:text-is("Open Work Orders")'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Line, DatasetCode: Open Work Orders }, focus: DatasetCode } }
+    hold: 0.3
+
+  - into: '[data-dialog="chart"] [name="Title"]'
+    type: By Status
+    typeSpeed: 60
+    hold: 0.3
+
+  - click: '[data-dialog="chart"] [data-field="ChartType"]'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Line, DatasetCode: Open Work Orders, Title: By Status }, focus: DatasetCode, dropdown: { field: ChartType, items: [Line, Area, Bar, Doughnut, Pie, Scatter, Bubble, Radar, Polar Area], current: Line } } }
+    hold: 0.6
+
+  - click: '.select2-result-label:text-is("Doughnut")'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status }, focus: ChartType } }
+    hold: 0.4
+
+  - click: '[data-dialog="chart"] [data-field="LabelColumn"]'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status }, focus: ChartType, dropdown: { field: LabelColumn, items: [DueDate, EquipmentName, Overdue, Status, Technician, Title, WorkOrderId], current: DueDate } } }
+    caption: "A slice for each status..."
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Status")'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status }, focus: LabelColumn } }
+    hold: 0.5
+
+  - click: '[data-dialog="chart"] [data-field="Aggregate"]'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status }, focus: LabelColumn, dropdown: { field: Aggregate, items: [Sum, Average, Count, Minimum, Maximum], current: Sum } } }
+    caption: "...with the number of its records"
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Count")'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status, Aggregate: Count }, focus: Aggregate } }
+    hold: 0.9
+
+  - click: '[data-dialog="chart"] .add-series-button'
+    mock: { dialog: [{ id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status, Aggregate: Count }, focus: Aggregate }, { id: series, title: Add Series, new: true }] }
+    caption: "The series is the column to count"
+    hold: 0.7
+
+  - click: '[data-dialog="series"] [data-field="Column"]'
+    mock: { dialog: [{ id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status, Aggregate: Count }, focus: Aggregate }, { id: series, title: Add Series, new: true, dropdown: { field: Column, items: [DueDate, EquipmentName, Overdue, Status, Technician, Title, WorkOrderId], current: DueDate } }] }
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("WorkOrderId")'
+    mock: { dialog: [{ id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status, Aggregate: Count }, focus: Aggregate }, { id: series, title: Add Series, new: true, values: { Column: WorkOrderId }, focus: Column }] }
+    hold: 0.4
+
+  - into: '[data-dialog="series"] [name="Title"]'
+    type: Work orders
+    typeSpeed: 60
+    hold: 0.5
+
+  - click: '[data-dialog="series"] .modal-footer .btn-info'
+    mock: { dialog: { id: chart, title: Chart, new: true, values: { ChartType: Doughnut, DatasetCode: Open Work Orders, Title: By Status, LabelColumn: Status, Aggregate: Count }, focus: Aggregate, lists: { Series: [{ Column: WorkOrderId, Title: Work orders }] } } }
+    caption: null
+    hold: 0.9
+
+  - click: '[data-dialog="chart"] .modal-footer .btn-info'
+    mock: { dialog: null, design: { only: [open, overdue, status] } }
+    caption: "Most of the open work has not started yet"
+    hold: 2.2
+
+  - spotlight: '[gs-id="technician"]'
+    mock: { design: {} }
+    caption: "By Technician is a Bar chart, with Horizontal checked"
+    hold: 2.8
+
+  - spotlight: '[gs-id="late"]'
+    caption: "And the table has the filter Overdue = 1"
+    hold: 2.6
+
+  - click: .dashboard-save-button
+    spotlight: null
+    mock: { design: null, toast: The dashboard is saved. }
+    caption: "Save it, when they are where you want them"
+    hold: 2.4

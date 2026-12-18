@@ -1,0 +1,9 @@
+# The application in chapter 12: the assistant is turned on, and the dashboard of
+# chapter 11 is in the menu.
+
+extends: "_app-11"
+
+app:
+  assistant: true
+  menu:
+    Maintenance: { items: { Overview: { title: Overview, icon: svbg-gcp-performance-dashboard, page: overview } } }

@@ -1,0 +1,84 @@
+# "Who Sees It, and Where" of tutorials/maintenance/11-a-dashboard-for-the-team.md
+#
+# Preview:  pnpm media --id maintenance/11e-who-sees-it --preview
+# Render:   pnpm media --id maintenance/11e-who-sees-it --publish
+
+extends: ["_defaults", "_app-11"]
+id: 11e-who-sees-it
+title: Giving the dashboard a permission, a place in the menu and a filter
+
+video:
+  posterAt: 31
+
+budgets:
+  maxDuration: 45
+  maxBytes: 3_500_000
+
+mock: { page: designing }
+
+steps:
+  - click: .dashboard-edit-button
+    mock: { design: {} }
+    hold: 0.5
+
+  - click: .dashboard-properties-button
+    mock: { dialog: { id: dashboard, record: 1 } }
+    caption: "The gear has the settings of the dashboard"
+    hold: 1.2
+
+  - click: '[data-dialog="dashboard"] [data-field="Permission"]'
+    mock: { dialog: { id: dashboard, record: 1, dropdown: { field: Permission, items: ["Administration:General", "Dashboards:Management", "Maintenance:General"], current: "Administration:General" } } }
+    caption: "Everyone who can see the work orders may see it"
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Maintenance:General")'
+    mock: { dialog: { id: dashboard, record: 1, values: { Permission: "Maintenance:General" }, focus: Permission } }
+    hold: 1.4
+
+  - click: '[data-tabkey="Navigation"]'
+    mock: { dialog: { id: dashboard, record: 1, values: { Permission: "Maintenance:General" }, focus: NavigationPath, tab: Navigation } }
+    caption: "Put it in the Maintenance menu"
+    hold: 0.6
+
+  - into: '[data-dialog="dashboard"] [name="NavigationPath"]'
+    type: Maintenance
+    typeSpeed: 60
+    hold: 0.2
+
+  - into: '[data-dialog="dashboard"] [name="NavigationTitle"]'
+    type: Overview
+    typeSpeed: 60
+    hold: 0.7
+
+  - click: '[data-tabkey="Filters"]'
+    mock: { dialog: { id: dashboard, record: 1, values: { Permission: "Maintenance:General", NavigationPath: Maintenance, NavigationTitle: Overview }, tab: Filters } }
+    caption: "And a filter, which the widgets can share"
+    hold: 0.7
+
+  - click: .add-filter-button
+    mock: { dialog: [{ id: dashboard, record: 1, values: { Permission: "Maintenance:General", NavigationPath: Maintenance, NavigationTitle: Overview }, tab: Filters }, { id: filter, title: Add Filter, new: true }] }
+    hold: 0.5
+
+  - into: '[data-dialog="filter"] [name="Key"]'
+    type: Status
+    typeSpeed: 60
+    hold: 0.2
+
+  - into: '[data-dialog="filter"] [name="Title"]'
+    type: Status
+    typeSpeed: 60
+    hold: 0.5
+
+  - click: '[data-dialog="filter"] .modal-footer .btn-info'
+    mock: { dialog: { id: dashboard, record: 1, values: { Permission: "Maintenance:General", NavigationPath: Maintenance, NavigationTitle: Overview }, tab: Filters, lists: { Filters: [{ Key: Status, Title: Status }] } } }
+    caption: null
+    hold: 0.8
+
+  - click: '[data-dialog="dashboard"] .save-and-close-button'
+    mock: { dialog: null, toast: Save success, app: { pages: { designing: { parameters: [Status] } } } }
+    hold: 0.6
+
+  - spotlight: .dashboard-filters
+    mock: { toast: null }
+    caption: "Its box is at the top, but nothing uses it yet"
+    hold: 2.6

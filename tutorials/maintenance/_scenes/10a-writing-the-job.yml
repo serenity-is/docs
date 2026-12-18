@@ -1,0 +1,169 @@
+# "Writing the Job" of tutorials/maintenance/10-reminding-of-overdue-work.md
+#
+# Preview:  pnpm media --id maintenance/10a-writing-the-job --preview
+# Render:   pnpm media --id maintenance/10a-writing-the-job --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 10a-writing-the-job
+title: A background job that sends each technician a list
+
+edits: "10"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  OverdueWorkOrdersJob.cs: { fixture: Modules/Maintenance/WorkOrder/Jobs/OverdueWorkOrdersJob.cs }
+  Startup.cs: { stage: before, fixture: Initialization/Startup.cs }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/Jobs/OverdueWorkOrdersJob.cs: { snippet: OverdueWorkOrdersJob.cs }
+
+video:
+  posterAt: 24
+
+budgets:
+  maxDuration: 55
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Jobs"], exclude: ["Modules/Maintenance/WorkOrder/Jobs/OverdueWorkOrdersJob.cs"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The application can look for overdue work by itself"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Jobs"], exclude: ["Modules/Maintenance/WorkOrder/Jobs/OverdueWorkOrdersJob.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add the job, in a new Jobs folder"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: Jobs/OverdueWorkOrdersJob.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Jobs"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: OverdueWorkOrdersJob.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - code: 28
+    codeMs: 180
+    editorLine: 19
+    hold: 0
+
+  - code: 32
+    codeMs: 180
+    editorLine: 23
+    hold: 0
+
+  - code: 36
+    codeMs: 180
+    editorLine: 27
+    hold: 0
+
+  - code: 40
+    codeMs: 180
+    editorLine: 31
+    hold: 0
+
+  - code: 44
+    codeMs: 180
+    editorLine: 35
+    hold: 0
+
+  - code: 48
+    codeMs: 180
+    editorLine: 39
+    hold: 0
+
+  - code: 52
+    codeMs: 180
+    editorLine: 43
+    hold: 0
+
+  - code: 56
+    codeMs: 180
+    editorLine: 47
+    hold: 0
+
+  - code: 58
+    codeMs: 90
+    editorLine: 49
+    hold: 0.4
+
+  - editorLine: 20
+    highlight: ["13-13"]
+    spotlight: "line:13"
+    caption: "It runs at 7 in the morning, until someone changes it"
+    hold: 2.4
+
+  - editorLine: 30
+    highlight: ["21-23"]
+    spotlight: "line:21"
+    caption: "It finds the work orders that are late, and have a technician"
+    hold: 2.6
+
+  - editorLine: 44
+    highlight: ["36-37"]
+    spotlight: "line:36"
+    caption: "Each technician gets one email, with their own list"
+    hold: 2.4
+
+  - editorLine: 50
+    highlight: ["43-43"]
+    spotlight: "line:43"
+    caption: "The message is what the page of the jobs shows"
+    hold: 2.2
+
+  - tree: { expand: ["Modules", "Initialization"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:Startup.cs"
+    tree: { expand: ["Modules", "Initialization"] }
+    treeScroll: keep
+    open: Startup.cs
+    reveal: null
+    editorLine: 105
+    highlight: []
+    spotlight: "line:98"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Register it"
+    hold: 0.7
+
+  - editorLine: 106
+    edit:
+      file: Startup.cs
+      find: "            .AddBackgroundJobStore();\n"
+      replace: "            .AddBackgroundJobStore();\n        services.AddBackgroundJob<Maintenance.OverdueWorkOrdersJob>();\n"
+    editMs: 900
+    highlight: ["99-99"]
+    spotlight: "line:99"
+    caption: "Below the lines that add the background jobs"
+    hold: 2.6

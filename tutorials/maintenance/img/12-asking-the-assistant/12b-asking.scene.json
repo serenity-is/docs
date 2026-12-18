@@ -1,0 +1,3718 @@
+{
+  "id": "12b-asking",
+  "title": "Asking the assistant about the work orders, and opening one from its answer",
+  "poster": "12b-asking-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "app": {
+        "product": "startsharp",
+        "title": "MaintenanceTutorial",
+        "today": "2026-12-18",
+        "menu": [
+          {
+            "title": "Dashboard",
+            "icon": "fa fa-tachometer"
+          },
+          {
+            "title": "Maintenance",
+            "icon": "fa fa-wrench",
+            "items": [
+              {
+                "title": "Work Orders",
+                "icon": "fa fa-clipboard",
+                "page": "work-orders"
+              },
+              {
+                "title": "Equipment",
+                "icon": "fa fa-cogs"
+              },
+              {
+                "title": "Overview",
+                "icon": "svbg-gcp-performance-dashboard",
+                "page": "overview"
+              }
+            ]
+          },
+          {
+            "title": "Dashboards",
+            "icon": "svbg-gcp-performance-dashboard",
+            "section": "Pro Features",
+            "items": [
+              {
+                "title": "All Dashboards",
+                "icon": "svbg-gcp-performance-dashboard",
+                "page": "dashboards"
+              },
+              {
+                "title": "Management",
+                "icon": "svbg-gcp-gce-systems-management",
+                "items": [
+                  {
+                    "title": "Connections",
+                    "icon": "svbg-gcp-connectors",
+                    "page": "connections"
+                  },
+                  {
+                    "title": "Datasets",
+                    "icon": "svbg-gcp-database-migration-service",
+                    "page": "datasets"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "pages": {
+          "sign-in": {
+            "type": "sign-in",
+            "path": "/Account/Login/"
+          },
+          "work-orders": {
+            "title": "Work Orders",
+            "path": "/Maintenance/WorkOrder",
+            "entity": "Maintenance.WorkOrder",
+            "add": "New Work Order",
+            "columns": [
+              {
+                "field": "WorkOrderId",
+                "title": "ID",
+                "width": 85,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Title",
+                "title": "Title",
+                "width": 311,
+                "link": "quiet"
+              },
+              {
+                "field": "EquipmentName",
+                "title": "Equipment",
+                "width": 225,
+                "cards": {
+                  "Hydraulic Press": {
+                    "subtitle": "HPR-0117 · Hall A",
+                    "hue": 0,
+                    "status": "1 overdue",
+                    "kind": "danger",
+                    "stats": {
+                      "Open work orders": "2",
+                      "Last completed": "—"
+                    }
+                  }
+                }
+              },
+              {
+                "field": "DueDate",
+                "title": "Due Date",
+                "width": 123,
+                "type": "date",
+                "sorted": "asc"
+              },
+              {
+                "field": "Status",
+                "title": "Status",
+                "width": 182,
+                "values": [
+                  "Open",
+                  "In Progress",
+                  "Waiting for Parts",
+                  "Completed"
+                ]
+              },
+              {
+                "field": "Priority",
+                "title": "Priority",
+                "width": 101,
+                "values": [
+                  "Low",
+                  "Normal",
+                  "High",
+                  "Critical"
+                ]
+              },
+              {
+                "field": "AssignedUserDisplayName",
+                "title": "Assigned To",
+                "width": 171
+              },
+              {
+                "field": "CompletedDate",
+                "title": "Completed Date",
+                "width": 123,
+                "type": "date"
+              }
+            ],
+            "rows": [
+              {
+                "WorkOrderId": 12,
+                "Title": "Clean the condenser",
+                "EquipmentName": "Rooftop Air Conditioner",
+                "DueDate": "11/03/2026",
+                "Status": "Completed",
+                "Priority": "Low",
+                "AssignedUserDisplayName": "Kevin Moore",
+                "CompletedDate": "11/01/2026"
+              },
+              {
+                "WorkOrderId": 6,
+                "Title": "Change the oil and the air filter",
+                "EquipmentName": "Air Compressor",
+                "DueDate": "11/18/2026",
+                "Status": "Completed",
+                "Priority": "Normal",
+                "AssignedUserDisplayName": "Kevin Moore",
+                "CompletedDate": "11/16/2026"
+              },
+              {
+                "WorkOrderId": 8,
+                "Title": "Left fork is bent",
+                "EquipmentName": "Forklift",
+                "DueDate": "11/20/2026",
+                "Status": "Completed",
+                "Priority": "High",
+                "AssignedUserDisplayName": "Maria Lopez",
+                "CompletedDate": "11/23/2026"
+              },
+              {
+                "WorkOrderId": 14,
+                "Title": "Battery does not hold its charge",
+                "EquipmentName": "Backup Generator",
+                "DueDate": "11/30/2026",
+                "Status": "Completed",
+                "Priority": "High",
+                "AssignedUserDisplayName": "Maria Lopez",
+                "CompletedDate": "11/29/2026"
+              },
+              {
+                "WorkOrderId": 3,
+                "Title": "Pressure drops while pressing",
+                "EquipmentName": "Hydraulic Press",
+                "DueDate": "12/14/2026",
+                "Status": "Waiting for Parts",
+                "Priority": "Critical",
+                "AssignedUserDisplayName": "Maria Lopez"
+              },
+              {
+                "WorkOrderId": 7,
+                "Title": "Brakes are weak with a full load",
+                "EquipmentName": "Forklift",
+                "DueDate": "12/17/2026",
+                "Status": "In Progress",
+                "Priority": "Critical",
+                "AssignedUserDisplayName": "Maria Lopez"
+              },
+              {
+                "WorkOrderId": 11,
+                "Title": "Meeting room on the 2nd floor is too warm",
+                "EquipmentName": "Rooftop Air Conditioner",
+                "DueDate": "12/17/2026",
+                "Status": "Open",
+                "Priority": "Normal",
+                "AssignedUserDisplayName": "Maria Lopez"
+              },
+              {
+                "WorkOrderId": 1,
+                "Title": "Spindle makes a grinding noise",
+                "EquipmentName": "CNC Milling Machine",
+                "DueDate": "12/18/2026",
+                "Status": "In Progress",
+                "Priority": "Critical",
+                "AssignedUserDisplayName": "Kevin Moore"
+              },
+              {
+                "WorkOrderId": 15,
+                "Title": "Remote control loses its connection",
+                "EquipmentName": "Overhead Crane",
+                "DueDate": "12/19/2026",
+                "Status": "In Progress",
+                "Priority": "High",
+                "AssignedUserDisplayName": "Maria Lopez"
+              },
+              {
+                "WorkOrderId": 2,
+                "Title": "Coolant is leaking under the machine",
+                "EquipmentName": "CNC Milling Machine",
+                "DueDate": "12/20/2026",
+                "Status": "Open",
+                "Priority": "High",
+                "AssignedUserDisplayName": "Kevin Moore"
+              },
+              {
+                "WorkOrderId": 10,
+                "Title": "Windshield has a crack",
+                "EquipmentName": "Delivery Van",
+                "DueDate": "12/21/2026",
+                "Status": "Waiting for Parts",
+                "Priority": "Normal",
+                "AssignedUserDisplayName": "Maria Lopez"
+              },
+              {
+                "WorkOrderId": 4,
+                "Title": "Replace the safety light curtain",
+                "EquipmentName": "Hydraulic Press",
+                "DueDate": "12/23/2026",
+                "Status": "Open",
+                "Priority": "High",
+                "AssignedUserDisplayName": "Maria Lopez"
+              },
+              {
+                "WorkOrderId": 13,
+                "Title": "Monthly test run",
+                "EquipmentName": "Backup Generator",
+                "DueDate": "12/24/2026",
+                "Status": "Open",
+                "Priority": "Normal",
+                "AssignedUserDisplayName": "Kevin Moore"
+              },
+              {
+                "WorkOrderId": 5,
+                "Title": "Yearly inspection of the pressure tank",
+                "EquipmentName": "Air Compressor",
+                "DueDate": "12/30/2026",
+                "Status": "Open",
+                "Priority": "Normal",
+                "AssignedUserDisplayName": "Kevin Moore"
+              },
+              {
+                "WorkOrderId": 9,
+                "Title": "Winter tires",
+                "EquipmentName": "Delivery Van",
+                "DueDate": "01/07/2027",
+                "Status": "Open",
+                "Priority": "Low"
+              },
+              {
+                "WorkOrderId": 16,
+                "Title": "Yearly inspection of the steel cable",
+                "EquipmentName": "Overhead Crane",
+                "DueDate": "01/17/2027",
+                "Status": "Open",
+                "Priority": "Normal"
+              }
+            ],
+            "quickFilters": [
+              "Status",
+              "Assigned To"
+            ],
+            "details": {
+              "3": {
+                "height": 252,
+                "html": "<div class=\"work-order-details\"><p>No description.</p><p class=\"text-muted\">Reported Date: 12/06/2026</p><table class=\"table table-sm\"><thead><tr><th>Part Name</th><th class=\"text-end\">Quantity</th><th class=\"text-end\">Unit Price</th><th class=\"text-end\">Line Total</th></tr></thead><tbody><tr><td>Pressure valve</td><td class=\"text-end\">2</td><td class=\"text-end\">86.00</td><td class=\"text-end\">172.00</td></tr><tr class=\"fw-bold\"><td colspan=\"3\">Total</td><td class=\"text-end\">172.00</td></tr></tbody></table></div>"
+              }
+            },
+            "rowActions": [
+              {
+                "title": "Open",
+                "icon": "fa-pencil"
+              },
+              {
+                "title": "Assign…",
+                "icon": "fa-user"
+              },
+              {
+                "title": "Mark as completed",
+                "icon": "fa-check"
+              },
+              {
+                "title": "Delete…",
+                "icon": "fa-trash",
+                "kind": "danger",
+                "separator": true
+              }
+            ],
+            "checkedActions": [
+              {
+                "title": "Assign…",
+                "icon": "fa-user",
+                "kind": "primary"
+              },
+              {
+                "title": "Mark as completed",
+                "icon": "fa-check"
+              }
+            ]
+          },
+          "jobs": {
+            "type": "jobs",
+            "title": "Background Jobs",
+            "path": "/Administration/BackgroundJob",
+            "jobs": [
+              {
+                "name": "Audit log cleanup",
+                "description": "Removes expired audit entries. Account events follow the account activity retention period.",
+                "schedule": "Every hour",
+                "next": "in 59 minutes",
+                "last": "1 minute ago"
+              },
+              {
+                "name": "Audit log import",
+                "description": "Imports account activity and data audit entries from earlier versions in batches.",
+                "schedule": "Every 10 minutes",
+                "next": "in 9 minutes",
+                "last": "1 minute ago"
+              },
+              {
+                "name": "Clean up notifications",
+                "description": "Removes the old and the archived notifications.",
+                "schedule": "Every 6 hours",
+                "next": "in 4 hours"
+              },
+              {
+                "name": "Email queue",
+                "description": "Sends the emails that wait in the queue.",
+                "schedule": "Every 30 seconds",
+                "next": "now",
+                "last": "now"
+              },
+              {
+                "name": "Email queue cleanup",
+                "description": "Removes sent, failed and cancelled emails from the queue when their retention period expires.",
+                "schedule": "Every 6 hours",
+                "next": "in 4 hours"
+              },
+              {
+                "name": "Exception log cleanup",
+                "description": "Removes events, counters and issues from the exception log when their retention period expires.",
+                "schedule": "Every 6 hours",
+                "next": "in 4 hours"
+              },
+              {
+                "name": "Exception log notifications",
+                "description": "Notifies the configured recipients by email about new and recurring issues in the exception log.",
+                "schedule": "Every 5 minutes",
+                "next": "in 4 minutes",
+                "last": "1 minute ago"
+              },
+              {
+                "name": "Overdue work orders",
+                "description": "Sends each technician a list of their overdue work orders.",
+                "schedule": "Daily at 7:00 AM",
+                "next": "in 16 hours"
+              },
+              {
+                "name": "Report schedules",
+                "description": "Runs the reports that users scheduled, and sends them by email.",
+                "schedule": "Only when started",
+                "more": true
+              },
+              {
+                "name": "Send notifications",
+                "description": "Shows new notifications to users and delivers scheduled notifications when due, for example by email.",
+                "schedule": "Every minute",
+                "next": "now",
+                "last": "now"
+              },
+              {
+                "name": "Session cleanup",
+                "description": "Removes user sessions that ended or expired some time ago.",
+                "schedule": "Every hour",
+                "next": "in 59 minutes",
+                "last": "1 minute ago"
+              }
+            ],
+            "runs": [
+              {
+                "job": "Send notifications",
+                "started": "now",
+                "duration": "36 ms",
+                "by": "Schedule",
+                "count": 5
+              },
+              {
+                "job": "Email queue",
+                "started": "now",
+                "duration": "34 ms",
+                "by": "Schedule",
+                "count": 6
+              },
+              {
+                "job": "Audit log import",
+                "started": "1 minute ago",
+                "duration": "39 ms",
+                "by": "Schedule",
+                "count": 3
+              },
+              {
+                "job": "Session cleanup",
+                "started": "1 minute ago",
+                "duration": "3 ms",
+                "by": "Schedule",
+                "count": 2
+              },
+              {
+                "job": "Audit log cleanup",
+                "started": "1 minute ago",
+                "duration": "14 ms",
+                "by": "Schedule",
+                "count": 2
+              },
+              {
+                "job": "Exception log notifications",
+                "started": "1 minute ago",
+                "duration": "3 ms",
+                "by": "Schedule",
+                "count": 3
+              }
+            ]
+          },
+          "connections": {
+            "title": "Connections",
+            "path": "/Pro/DataSources/Connections",
+            "entity": "Pro.DataSources.Connection",
+            "add": "New Connection",
+            "columns": [
+              {
+                "field": "Name",
+                "title": "Name",
+                "width": 193,
+                "link": true
+              },
+              {
+                "field": "ConnectionCode",
+                "title": "Code",
+                "width": 193
+              },
+              {
+                "field": "ConnectorType",
+                "title": "Connector Type",
+                "width": 193
+              }
+            ],
+            "rows": []
+          },
+          "datasets": {
+            "title": "Datasets",
+            "path": "/Pro/DataSources/Datasets",
+            "entity": "Pro.DataSources.Dataset",
+            "add": "New Dataset",
+            "columns": [
+              {
+                "field": "DatasetCode",
+                "title": "Code",
+                "width": 193,
+                "link": true
+              },
+              {
+                "field": "Name",
+                "title": "Name",
+                "width": 193,
+                "link": "quiet"
+              },
+              {
+                "field": "ConnectionName",
+                "title": "Connection",
+                "width": 300
+              },
+              {
+                "field": "SourceType",
+                "title": "Source Type",
+                "width": 193
+              },
+              {
+                "field": "Permission",
+                "title": "Permission",
+                "width": 193
+              }
+            ],
+            "rows": []
+          },
+          "dashboards": {
+            "type": "dashboards",
+            "title": "Dashboards",
+            "path": "/Pro/Dashboards"
+          },
+          "designing": {
+            "type": "dashboard",
+            "menuPage": "dashboards",
+            "title": "Maintenance",
+            "path": "/Pro/Dashboards/View/maintenance",
+            "widgets": [
+              {
+                "name": "open",
+                "type": "number",
+                "x": 0,
+                "y": 0,
+                "w": 3,
+                "h": 2,
+                "value": "12",
+                "caption": "Open work orders"
+              },
+              {
+                "name": "overdue",
+                "type": "number",
+                "x": 3,
+                "y": 0,
+                "w": 3,
+                "h": 2,
+                "value": "3",
+                "caption": "Overdue"
+              },
+              {
+                "name": "status",
+                "type": "doughnut",
+                "x": 6,
+                "y": 0,
+                "w": 6,
+                "h": 4,
+                "title": "By Status",
+                "data": {
+                  "In Progress": 3,
+                  "Open": 7,
+                  "Waiting for Parts": 2
+                },
+                "sets": "Status"
+              },
+              {
+                "name": "technician",
+                "type": "bar",
+                "x": 0,
+                "y": 2,
+                "w": 6,
+                "h": 4,
+                "title": "By Technician",
+                "data": {
+                  "Kevin Moore": 4,
+                  "Maria Lopez": 6,
+                  "Nobody": 2
+                },
+                "max": 6,
+                "step": 2,
+                "filtered": {
+                  "In Progress": {
+                    "data": {
+                      "Kevin Moore": 1,
+                      "Maria Lopez": 2
+                    },
+                    "max": 2,
+                    "step": 1
+                  }
+                }
+              },
+              {
+                "name": "late",
+                "type": "table",
+                "x": 6,
+                "y": 4,
+                "w": 6,
+                "h": 5,
+                "title": "Overdue Work Orders",
+                "columns": [
+                  {
+                    "field": "WorkOrderId",
+                    "title": "Work Order Id",
+                    "width": 117,
+                    "align": "right"
+                  },
+                  {
+                    "field": "Title",
+                    "title": "Title",
+                    "width": 117
+                  },
+                  {
+                    "field": "EquipmentName",
+                    "title": "Equipment",
+                    "width": 117
+                  },
+                  {
+                    "field": "DueDate",
+                    "title": "Due Date",
+                    "width": 100
+                  },
+                  {
+                    "field": "Technician",
+                    "title": "Technician",
+                    "width": 111
+                  },
+                  {
+                    "field": "Status",
+                    "title": "Status",
+                    "width": 117
+                  }
+                ],
+                "rows": [
+                  {
+                    "WorkOrderId": 3,
+                    "Title": "Pressure drops while pressing",
+                    "EquipmentName": "Hydraulic Press",
+                    "DueDate": "12/14/2026",
+                    "Technician": "Maria Lopez",
+                    "Status": "Waiting for Parts"
+                  },
+                  {
+                    "WorkOrderId": 7,
+                    "Title": "Brakes are weak with a full load",
+                    "EquipmentName": "Forklift",
+                    "DueDate": "12/17/2026",
+                    "Technician": "Maria Lopez",
+                    "Status": "In Progress"
+                  },
+                  {
+                    "WorkOrderId": 11,
+                    "Title": "Meeting room on the 2nd floor is too warm",
+                    "EquipmentName": "Rooftop Air Conditioner",
+                    "DueDate": "12/17/2026",
+                    "Technician": "Maria Lopez",
+                    "Status": "Open"
+                  }
+                ],
+                "filtered": {
+                  "In Progress": {
+                    "rows": [
+                      {
+                        "WorkOrderId": 7,
+                        "Title": "Brakes are weak with a full load",
+                        "EquipmentName": "Forklift",
+                        "DueDate": "12/17/2026",
+                        "Technician": "Maria Lopez",
+                        "Status": "In Progress"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "overview": {
+            "type": "dashboard",
+            "title": "Maintenance",
+            "path": "/Pro/Dashboards/View/maintenance",
+            "parameters": [
+              "Status"
+            ],
+            "widgets": [
+              {
+                "name": "open",
+                "type": "number",
+                "x": 0,
+                "y": 0,
+                "w": 3,
+                "h": 2,
+                "value": "12",
+                "caption": "Open work orders"
+              },
+              {
+                "name": "overdue",
+                "type": "number",
+                "x": 3,
+                "y": 0,
+                "w": 3,
+                "h": 2,
+                "value": "3",
+                "caption": "Overdue"
+              },
+              {
+                "name": "status",
+                "type": "doughnut",
+                "x": 6,
+                "y": 0,
+                "w": 6,
+                "h": 4,
+                "title": "By Status",
+                "data": {
+                  "In Progress": 3,
+                  "Open": 7,
+                  "Waiting for Parts": 2
+                },
+                "sets": "Status"
+              },
+              {
+                "name": "technician",
+                "type": "bar",
+                "x": 0,
+                "y": 2,
+                "w": 6,
+                "h": 4,
+                "title": "By Technician",
+                "data": {
+                  "Kevin Moore": 4,
+                  "Maria Lopez": 6,
+                  "Nobody": 2
+                },
+                "max": 6,
+                "step": 2,
+                "filtered": {
+                  "In Progress": {
+                    "data": {
+                      "Kevin Moore": 1,
+                      "Maria Lopez": 2
+                    },
+                    "max": 2,
+                    "step": 1
+                  }
+                }
+              },
+              {
+                "name": "late",
+                "type": "table",
+                "x": 6,
+                "y": 4,
+                "w": 6,
+                "h": 5,
+                "title": "Overdue Work Orders",
+                "columns": [
+                  {
+                    "field": "WorkOrderId",
+                    "title": "Work Order Id",
+                    "width": 117,
+                    "align": "right"
+                  },
+                  {
+                    "field": "Title",
+                    "title": "Title",
+                    "width": 117
+                  },
+                  {
+                    "field": "EquipmentName",
+                    "title": "Equipment",
+                    "width": 117
+                  },
+                  {
+                    "field": "DueDate",
+                    "title": "Due Date",
+                    "width": 100
+                  },
+                  {
+                    "field": "Technician",
+                    "title": "Technician",
+                    "width": 111
+                  },
+                  {
+                    "field": "Status",
+                    "title": "Status",
+                    "width": 117
+                  }
+                ],
+                "rows": [
+                  {
+                    "WorkOrderId": 3,
+                    "Title": "Pressure drops while pressing",
+                    "EquipmentName": "Hydraulic Press",
+                    "DueDate": "12/14/2026",
+                    "Technician": "Maria Lopez",
+                    "Status": "Waiting for Parts"
+                  },
+                  {
+                    "WorkOrderId": 7,
+                    "Title": "Brakes are weak with a full load",
+                    "EquipmentName": "Forklift",
+                    "DueDate": "12/17/2026",
+                    "Technician": "Maria Lopez",
+                    "Status": "In Progress"
+                  },
+                  {
+                    "WorkOrderId": 11,
+                    "Title": "Meeting room on the 2nd floor is too warm",
+                    "EquipmentName": "Rooftop Air Conditioner",
+                    "DueDate": "12/17/2026",
+                    "Technician": "Maria Lopez",
+                    "Status": "Open"
+                  }
+                ],
+                "filtered": {
+                  "In Progress": {
+                    "rows": [
+                      {
+                        "WorkOrderId": 7,
+                        "Title": "Brakes are weak with a full load",
+                        "EquipmentName": "Forklift",
+                        "DueDate": "12/17/2026",
+                        "Technician": "Maria Lopez",
+                        "Status": "In Progress"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "dialogs": {
+          "work-order": {
+            "entity": "Maintenance.WorkOrder",
+            "singular": "Work Order",
+            "nameField": "Title",
+            "panel": true,
+            "fields": [
+              {
+                "name": "Title",
+                "title": "Title",
+                "required": true,
+                "tab": "General"
+              },
+              {
+                "name": "Description",
+                "title": "Description",
+                "editor": "textarea",
+                "rows": 3
+              },
+              {
+                "name": "EquipmentId",
+                "title": "Equipment",
+                "editor": "lookup",
+                "required": true,
+                "half": true,
+                "inplace": true
+              },
+              {
+                "name": "AssignedUserId",
+                "title": "Assigned To",
+                "editor": "lookup",
+                "half": true
+              },
+              {
+                "name": "Status",
+                "title": "Status",
+                "editor": "enum",
+                "required": true,
+                "half": true,
+                "default": "Open"
+              },
+              {
+                "name": "Priority",
+                "title": "Priority",
+                "editor": "enum",
+                "required": true,
+                "half": true,
+                "default": "Normal"
+              },
+              {
+                "name": "ReportedDate",
+                "title": "Reported Date",
+                "editor": "date",
+                "required": true,
+                "half": true
+              },
+              {
+                "name": "DueDate",
+                "title": "Due Date",
+                "editor": "date",
+                "half": true
+              },
+              {
+                "name": "PartList",
+                "title": "Parts",
+                "editor": "grid",
+                "entity": "Maintenance.WorkOrderPartsEditor",
+                "columns": [
+                  {
+                    "field": "PartName",
+                    "title": "Part Name",
+                    "width": 246
+                  },
+                  {
+                    "field": "Quantity",
+                    "title": "Quantity",
+                    "width": 139,
+                    "align": "right"
+                  },
+                  {
+                    "field": "UnitPrice",
+                    "title": "Unit Price",
+                    "width": 139,
+                    "align": "right"
+                  },
+                  {
+                    "field": "LineTotal",
+                    "title": "Line Total",
+                    "width": 160,
+                    "align": "right"
+                  }
+                ]
+              }
+            ],
+            "addons": true,
+            "records": {
+              "3": {
+                "values": {
+                  "WorkOrderId": 3,
+                  "Title": "Pressure drops while pressing",
+                  "EquipmentId": "Hydraulic Press",
+                  "AssignedUserId": "Maria Lopez",
+                  "Status": "Waiting for Parts",
+                  "Priority": "Critical",
+                  "ReportedDate": "12/06/2026",
+                  "DueDate": "12/14/2026"
+                },
+                "lists": {
+                  "PartList": [
+                    {
+                      "PartName": "Pressure valve",
+                      "Quantity": 2,
+                      "UnitPrice": "86.00",
+                      "LineTotal": "172.00"
+                    }
+                  ]
+                },
+                "history": [
+                  {
+                    "action": "Update",
+                    "summary": "Changed assigned to",
+                    "by": "admin",
+                    "at": "14:00:05",
+                    "changes": [
+                      [
+                        "Assigned To",
+                        null,
+                        "maria"
+                      ]
+                    ]
+                  },
+                  {
+                    "action": "Update",
+                    "summary": "Changed assigned to, Work Order Part Pressure valve",
+                    "by": "admin",
+                    "at": "12:44:59",
+                    "changes": [
+                      [
+                        "Assigned To",
+                        null,
+                        "kevin"
+                      ],
+                      [
+                        "Pressure valve · Work Order Part Id",
+                        "1"
+                      ],
+                      [
+                        "Pressure valve · Work Order",
+                        "Pressure drops while pressing"
+                      ],
+                      [
+                        "Pressure valve · Part Name",
+                        "Pressure valve"
+                      ],
+                      [
+                        "Pressure valve · Quantity",
+                        "2"
+                      ],
+                      [
+                        "Pressure valve · Unit Price",
+                        "86"
+                      ]
+                    ]
+                  }
+                ]
+              },
+              "7": {
+                "values": {
+                  "WorkOrderId": 7,
+                  "Title": "Brakes are weak with a full load",
+                  "EquipmentId": "Forklift",
+                  "AssignedUserId": "Maria Lopez",
+                  "Status": "In Progress",
+                  "Priority": "Critical",
+                  "ReportedDate": "12/16/2026",
+                  "DueDate": "12/17/2026"
+                },
+                "history": [
+                  {
+                    "action": "Update",
+                    "summary": "Changed assigned to",
+                    "by": "admin",
+                    "at": "12:44:46",
+                    "changes": [
+                      [
+                        "Assigned To",
+                        null,
+                        "maria"
+                      ]
+                    ]
+                  }
+                ],
+                "notes": [
+                  {
+                    "by": "You",
+                    "name": "admin",
+                    "hue": 1,
+                    "when": "1 hour ago",
+                    "mention": "Maria Lopez",
+                    "text": "the brake pads are in stock, can you change them today?"
+                  }
+                ]
+              },
+              "13": {
+                "values": {
+                  "WorkOrderId": 13,
+                  "Title": "Monthly test run",
+                  "EquipmentId": "Backup Generator",
+                  "Status": "Open",
+                  "Priority": "Normal",
+                  "ReportedDate": "12/17/2026",
+                  "DueDate": "12/24/2026"
+                }
+              }
+            }
+          },
+          "assign": {
+            "entity": "Maintenance.WorkOrderAssign",
+            "singular": "Work Order",
+            "nameField": "AssignedUserId",
+            "property": true,
+            "fields": [
+              {
+                "name": "AssignedUserId",
+                "title": "Assigned To",
+                "editor": "lookup",
+                "required": true
+              }
+            ]
+          },
+          "equipment": {
+            "entity": "Maintenance.Equipment",
+            "singular": "Equipment",
+            "nameField": "Name",
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true,
+                "tab": "General"
+              },
+              {
+                "name": "SerialNo",
+                "title": "Serial No",
+                "required": true
+              },
+              {
+                "name": "Category",
+                "title": "Category",
+                "editor": "enum",
+                "required": true
+              },
+              {
+                "name": "Location",
+                "title": "Location"
+              },
+              {
+                "name": "PurchaseDate",
+                "title": "Purchase Date",
+                "editor": "date"
+              },
+              {
+                "name": "Photo",
+                "title": "Photo",
+                "editor": "image"
+              }
+            ],
+            "addons": true
+          },
+          "connection": {
+            "entity": "Pro.DataSources.Connection",
+            "singular": "Connection",
+            "nameField": "Name",
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true
+              },
+              {
+                "name": "ConnectionCode",
+                "title": "Code",
+                "required": true,
+                "button": "fa-magic"
+              },
+              {
+                "name": "ConnectorType",
+                "title": "Connector Type",
+                "editor": "lookup",
+                "required": true,
+                "icon": "fa fa-plug",
+                "icons": {
+                  "SQL Database": "sv-mdi-sql-query text-orange"
+                },
+                "group": true
+              },
+              {
+                "name": "ConnectionKey",
+                "title": "Connection Key",
+                "editor": "lookup",
+                "icon": "sv-carbon-surrogate-key-database",
+                "group": true,
+                "when": {
+                  "ConnectorType": []
+                }
+              }
+            ]
+          },
+          "dataset": {
+            "entity": "Pro.DataSources.Dataset",
+            "singular": "Dataset",
+            "nameField": "Name",
+            "panel": true,
+            "tools": {
+              "Preview": "fa fa-table text-purple"
+            },
+            "records": {
+              "1": {}
+            },
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true
+              },
+              {
+                "name": "DatasetCode",
+                "title": "Code",
+                "required": true
+              },
+              {
+                "name": "Permission",
+                "title": "Permission",
+                "editor": "lookup",
+                "placeholder": "DataSources:Management if left empty"
+              },
+              {
+                "name": "TransientGrants",
+                "title": "Transient Grants"
+              },
+              {
+                "name": "SourceType",
+                "title": "Source Type",
+                "editor": "lookup",
+                "required": true,
+                "icons": {
+                  "Entity": "sv-mdi-cube-outline",
+                  "Entity Query": "sv-mdi-sql-query",
+                  "JSON": "sv-tdesign-file-json",
+                  "List Service": "sv-carbon-web-services-container",
+                  "SQL Query": "sv-energy-database-search",
+                  "Table": "sv-iconoven-data-table",
+                  "View": "sv-carbon-data-view"
+                }
+              },
+              {
+                "name": "ConnectionId",
+                "title": "Connection",
+                "editor": "lookup",
+                "required": true,
+                "icon": "svbg-gcp-connectors",
+                "inplace": true,
+                "group": true,
+                "when": {
+                  "SourceType": []
+                }
+              },
+              {
+                "name": "Query",
+                "title": "Query",
+                "editor": "sql",
+                "rows": 12,
+                "required": true,
+                "group": true,
+                "when": {
+                  "SourceType": []
+                }
+              },
+              {
+                "name": "Parameters",
+                "title": "Parameters",
+                "editor": "list",
+                "noLabel": true,
+                "entity": "Pro.DataSources.DatasetParametersEditor",
+                "when": {
+                  "SourceType": []
+                },
+                "actions": {
+                  "Update Parameters": "fa fa-refresh"
+                },
+                "columns": [
+                  {
+                    "field": "Name",
+                    "title": "Name",
+                    "width": 200
+                  },
+                  {
+                    "field": "Title",
+                    "title": "Title",
+                    "width": 200
+                  }
+                ]
+              },
+              {
+                "name": "IdColumn",
+                "title": "ID Column",
+                "editor": "lookup",
+                "part": "third",
+                "section": "Lookup",
+                "placeholder": "Use the data source’s default, if available"
+              },
+              {
+                "name": "TextColumn",
+                "title": "Text Column",
+                "editor": "lookup",
+                "part": "third",
+                "placeholder": "Use the data source’s default, if available"
+              },
+              {
+                "name": "LookupColumns",
+                "title": "Lookup Columns",
+                "part": "third"
+              }
+            ]
+          },
+          "preview": {
+            "entity": "Pro.DataSources.DatasetPreview",
+            "singular": "Preview",
+            "nameField": "Name",
+            "size": "xl",
+            "fields": [],
+            "grid": {
+              "total": 12,
+              "columns": [
+                {
+                  "field": "WorkOrderId",
+                  "title": "Work Order Id",
+                  "width": 132,
+                  "align": "right"
+                },
+                {
+                  "field": "Title",
+                  "title": "Title",
+                  "width": 301
+                },
+                {
+                  "field": "EquipmentName",
+                  "title": "Equipment",
+                  "width": 174
+                },
+                {
+                  "field": "DueDate",
+                  "title": "Due Date",
+                  "width": 100
+                },
+                {
+                  "field": "Technician",
+                  "title": "Technician",
+                  "width": 111
+                },
+                {
+                  "field": "Status",
+                  "title": "Status",
+                  "width": 129
+                },
+                {
+                  "field": "Overdue",
+                  "title": "Overdue",
+                  "width": 96
+                }
+              ],
+              "rows": [
+                {
+                  "WorkOrderId": 1,
+                  "Title": "Spindle makes a grinding noise",
+                  "EquipmentName": "CNC Milling Machine",
+                  "DueDate": "12/18/2026",
+                  "Technician": "Kevin Moore",
+                  "Status": "In Progress",
+                  "Overdue": 0
+                },
+                {
+                  "WorkOrderId": 2,
+                  "Title": "Coolant is leaking under the machine",
+                  "EquipmentName": "CNC Milling Machine",
+                  "DueDate": "12/20/2026",
+                  "Technician": "Kevin Moore",
+                  "Status": "Open",
+                  "Overdue": 0
+                },
+                {
+                  "WorkOrderId": 3,
+                  "Title": "Pressure drops while pressing",
+                  "EquipmentName": "Hydraulic Press",
+                  "DueDate": "12/14/2026",
+                  "Technician": "Maria Lopez",
+                  "Status": "Waiting for Parts",
+                  "Overdue": 1
+                },
+                {
+                  "WorkOrderId": 4,
+                  "Title": "Replace the safety light curtain",
+                  "EquipmentName": "Hydraulic Press",
+                  "DueDate": "12/23/2026",
+                  "Technician": "Maria Lopez",
+                  "Status": "Open",
+                  "Overdue": 0
+                },
+                {
+                  "WorkOrderId": 5,
+                  "Title": "Yearly inspection of the pressure tank",
+                  "EquipmentName": "Air Compressor",
+                  "DueDate": "12/30/2026",
+                  "Technician": "Kevin Moore",
+                  "Status": "Open",
+                  "Overdue": 0
+                },
+                {
+                  "WorkOrderId": 7,
+                  "Title": "Brakes are weak with a full load",
+                  "EquipmentName": "Forklift",
+                  "DueDate": "12/17/2026",
+                  "Technician": "Maria Lopez",
+                  "Status": "In Progress",
+                  "Overdue": 1
+                },
+                {
+                  "WorkOrderId": 9,
+                  "Title": "Winter tires",
+                  "EquipmentName": "Delivery Van",
+                  "DueDate": "01/07/2027",
+                  "Technician": "Nobody",
+                  "Status": "Open",
+                  "Overdue": 0
+                },
+                {
+                  "WorkOrderId": 10,
+                  "Title": "Windshield has a crack",
+                  "EquipmentName": "Delivery Van",
+                  "DueDate": "12/21/2026",
+                  "Technician": "Maria Lopez",
+                  "Status": "Waiting for Parts",
+                  "Overdue": 0
+                },
+                {
+                  "WorkOrderId": 11,
+                  "Title": "Meeting room on the 2nd floor is too warm",
+                  "EquipmentName": "Rooftop Air Conditioner",
+                  "DueDate": "12/17/2026",
+                  "Technician": "Maria Lopez",
+                  "Status": "Open",
+                  "Overdue": 1
+                }
+              ]
+            }
+          },
+          "new-dashboard": {
+            "entity": "Pro.Dashboards.NewDashboard",
+            "singular": "Dashboard",
+            "nameField": "Name",
+            "property": true,
+            "ok": "Create",
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true
+              },
+              {
+                "name": "DashboardCode",
+                "title": "Code",
+                "required": true,
+                "button": "fa-magic"
+              },
+              {
+                "name": "Category",
+                "title": "Category",
+                "editor": "lookup"
+              },
+              {
+                "name": "StartFrom",
+                "title": "Start From",
+                "editor": "lookup",
+                "placeholder": "Blank dashboard"
+              }
+            ]
+          },
+          "number": {
+            "entity": "Pro.Dashboards.WidgetOptions",
+            "singular": "Number",
+            "nameField": "Title",
+            "property": true,
+            "localization": true,
+            "size": "xl",
+            "fields": [
+              {
+                "name": "DatasetCode",
+                "title": "Dataset",
+                "editor": "lookup",
+                "required": true
+              },
+              {
+                "name": "DatasetFilter",
+                "title": "Filter",
+                "editor": "sql",
+                "part": "two-thirds",
+                "placeholder": "e.g. Category IN @Category"
+              },
+              {
+                "name": "WaitForFilterValues",
+                "title": "Wait for Filter Values",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true
+              },
+              {
+                "name": "Title",
+                "title": "Title",
+                "half": true
+              },
+              {
+                "name": "TitleKey",
+                "title": "Title Key",
+                "editor": "lookup",
+                "half": true,
+                "noLabel": true,
+                "icon": "fa fa-language",
+                "placeholder": "A local text key, to translate the title"
+              },
+              {
+                "name": "ValueColumn",
+                "title": "Value Column",
+                "editor": "lookup",
+                "half": true,
+                "placeholder": "The first column with a number"
+              },
+              {
+                "name": "Aggregate",
+                "title": "Aggregate",
+                "editor": "enum",
+                "half": true,
+                "placeholder": "First row, or the sum with a date column"
+              },
+              {
+                "name": "Format",
+                "title": "Format",
+                "part": "third",
+                "placeholder": "#,##0.##"
+              },
+              {
+                "name": "Icon",
+                "title": "Icon",
+                "editor": "lookup",
+                "part": "third",
+                "placeholder": "fa fa-shopping-cart"
+              },
+              {
+                "name": "BackgroundColor",
+                "title": "Background Color",
+                "editor": "color",
+                "part": "third",
+                "placeholder": "#d9e6ff"
+              },
+              {
+                "name": "Caption",
+                "title": "Caption",
+                "part": "third"
+              },
+              {
+                "name": "MoreLinkUrl",
+                "title": "More Link",
+                "part": "third",
+                "placeholder": "~/Northwind/Order"
+              },
+              {
+                "name": "MoreLinkText",
+                "title": "More Link Text",
+                "part": "third",
+                "placeholder": "More info"
+              },
+              {
+                "name": "DateColumn",
+                "title": "Date Column",
+                "editor": "lookup",
+                "half": true,
+                "section": "Comparison"
+              },
+              {
+                "name": "PreviousValueColumn",
+                "title": "Previous Value Column",
+                "editor": "lookup",
+                "half": true,
+                "labelWidth": 180
+              },
+              {
+                "name": "LowerIsBetter",
+                "title": "Lower Is Better",
+                "editor": "boolean",
+                "part": "third"
+              }
+            ]
+          },
+          "chart": {
+            "entity": "Pro.Dashboards.WidgetOptions",
+            "singular": "Chart",
+            "nameField": "Title",
+            "property": true,
+            "localization": true,
+            "size": "xl",
+            "fields": [
+              {
+                "name": "DatasetCode",
+                "title": "Dataset",
+                "editor": "lookup",
+                "required": true
+              },
+              {
+                "name": "DatasetFilter",
+                "title": "Filter",
+                "editor": "sql",
+                "part": "two-thirds",
+                "placeholder": "e.g. Category IN @Category"
+              },
+              {
+                "name": "WaitForFilterValues",
+                "title": "Wait for Filter Values",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true
+              },
+              {
+                "name": "Title",
+                "title": "Title",
+                "half": true
+              },
+              {
+                "name": "TitleKey",
+                "title": "Title Key",
+                "editor": "lookup",
+                "half": true,
+                "noLabel": true,
+                "icon": "fa fa-language",
+                "placeholder": "A local text key, to translate the title"
+              },
+              {
+                "name": "ChartType",
+                "title": "Chart Type",
+                "editor": "enum",
+                "half": true,
+                "required": true,
+                "icons": {
+                  "Line": "sv-ph-chart-line-up",
+                  "Area": "sv-lucide-extended-chart-area-duotone",
+                  "Bar": "sv-ph-chart-bar-duotone",
+                  "Doughnut": "sv-ph-chart-donut-duotone",
+                  "Pie": "sv-ph-chart-pie-duotone",
+                  "Scatter": "sv-ph-chart-scatter-duotone",
+                  "Bubble": "sv-ph-circles-three-duotone",
+                  "Radar": "sv-ph-hexagon-duotone",
+                  "Polar Area": "sv-ph-chart-polar-duotone"
+                }
+              },
+              {
+                "name": "LabelColumn",
+                "title": "Label Column",
+                "editor": "lookup",
+                "half": true,
+                "placeholder": "The first column"
+              },
+              {
+                "name": "Aggregate",
+                "title": "Aggregate",
+                "editor": "enum",
+                "part": "third"
+              },
+              {
+                "name": "DateInterval",
+                "title": "Date Interval",
+                "editor": "enum",
+                "part": "third"
+              },
+              {
+                "name": "TopGroups",
+                "title": "Top Groups",
+                "part": "third"
+              },
+              {
+                "name": "Format",
+                "title": "Format",
+                "part": "third",
+                "placeholder": "#,##0.##"
+              },
+              {
+                "name": "TargetLine",
+                "title": "Target Line",
+                "part": "third",
+                "when": {
+                  "ChartType": [
+                    "Line",
+                    "Bar"
+                  ]
+                }
+              },
+              {
+                "name": "TargetLineLabel",
+                "title": "Target Line Label",
+                "part": "third",
+                "placeholder": "Target",
+                "when": {
+                  "ChartType": [
+                    "Line",
+                    "Bar"
+                  ]
+                }
+              },
+              {
+                "name": "Stacked",
+                "title": "Stacked",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true,
+                "when": {
+                  "ChartType": [
+                    "Line",
+                    "Bar"
+                  ]
+                }
+              },
+              {
+                "name": "Horizontal",
+                "title": "Horizontal",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true,
+                "when": {
+                  "ChartType": [
+                    "Bar"
+                  ]
+                }
+              },
+              {
+                "name": "ComparePrevious",
+                "title": "Compare with Previous Period",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true,
+                "when": {
+                  "ChartType": [
+                    "Line",
+                    "Bar"
+                  ]
+                }
+              },
+              {
+                "name": "Series",
+                "title": "Series",
+                "editor": "list",
+                "noLabel": true,
+                "section": "Series",
+                "entity": "Pro.Dashboards.ChartWidgetSeriesEditor",
+                "actions": {
+                  "Add Series": "fa fa-plus text-green",
+                  "Reset": "fa fa-refresh"
+                },
+                "columns": [
+                  {
+                    "field": "Column",
+                    "title": "Column",
+                    "width": 199
+                  },
+                  {
+                    "field": "Title",
+                    "title": "Title",
+                    "width": 199
+                  },
+                  {
+                    "field": "Type",
+                    "title": "Type",
+                    "width": 199,
+                    "default": "Use the chart type"
+                  },
+                  {
+                    "field": "Color",
+                    "title": "Color",
+                    "width": 199,
+                    "default": "Of the theme"
+                  },
+                  {
+                    "field": "RightAxis",
+                    "title": "Right Axis",
+                    "width": 117,
+                    "type": "boolean"
+                  }
+                ]
+              },
+              {
+                "name": "ClickAction",
+                "title": "On Click",
+                "editor": "enum",
+                "half": true,
+                "section": "Interaction",
+                "placeholder": "Nothing"
+              },
+              {
+                "name": "ClickFilter",
+                "title": "Filter to Set",
+                "editor": "lookup",
+                "half": true,
+                "required": true,
+                "placeholder": "Select a filter",
+                "when": {
+                  "ClickAction": [
+                    "Set a Filter"
+                  ]
+                }
+              },
+              {
+                "name": "ClickValueColumn",
+                "title": "Value Column",
+                "editor": "lookup",
+                "half": true,
+                "placeholder": "The label column",
+                "when": {
+                  "ClickAction": [
+                    "Set a Filter"
+                  ]
+                }
+              }
+            ]
+          },
+          "series": {
+            "entity": "Pro.Dashboards.ChartWidgetSeries",
+            "singular": "Series",
+            "nameField": "Title",
+            "property": true,
+            "localization": true,
+            "size": "xl",
+            "fields": [
+              {
+                "name": "Column",
+                "title": "Column",
+                "editor": "lookup",
+                "required": true
+              },
+              {
+                "name": "Title",
+                "title": "Title",
+                "half": true,
+                "placeholder": "The name of the column"
+              },
+              {
+                "name": "TitleKey",
+                "title": "Title Key",
+                "editor": "lookup",
+                "half": true,
+                "noLabel": true,
+                "icon": "fa fa-language",
+                "placeholder": "A local text key, to translate the title"
+              },
+              {
+                "name": "Type",
+                "title": "Type",
+                "editor": "enum",
+                "placeholder": "Use the chart type"
+              },
+              {
+                "name": "Color",
+                "title": "Color",
+                "editor": "color",
+                "placeholder": "Of the theme"
+              },
+              {
+                "name": "RightAxis",
+                "title": "Right Axis",
+                "editor": "boolean"
+              },
+              {
+                "name": "Format",
+                "title": "Format",
+                "placeholder": "The format of the chart"
+              }
+            ]
+          },
+          "table": {
+            "entity": "Pro.Dashboards.WidgetOptions",
+            "singular": "Table",
+            "nameField": "Title",
+            "property": true,
+            "localization": true,
+            "size": "xl",
+            "fields": [
+              {
+                "name": "DatasetCode",
+                "title": "Dataset",
+                "editor": "lookup",
+                "required": true
+              },
+              {
+                "name": "DatasetFilter",
+                "title": "Filter",
+                "editor": "sql",
+                "part": "two-thirds",
+                "placeholder": "e.g. Category IN @Category"
+              },
+              {
+                "name": "WaitForFilterValues",
+                "title": "Wait for Filter Values",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true
+              },
+              {
+                "name": "Title",
+                "title": "Title",
+                "half": true
+              },
+              {
+                "name": "TitleKey",
+                "title": "Title Key",
+                "editor": "lookup",
+                "half": true,
+                "noLabel": true,
+                "icon": "fa fa-language",
+                "placeholder": "A local text key, to translate the title"
+              },
+              {
+                "name": "PageSize",
+                "title": "Rows per Page",
+                "part": "third"
+              },
+              {
+                "name": "PagingMode",
+                "title": "Paging Mode",
+                "editor": "enum",
+                "part": "third",
+                "placeholder": "Infinite Scroll"
+              },
+              {
+                "name": "ShowStatusBar",
+                "title": "Show Status Bar",
+                "editor": "boolean",
+                "part": "third",
+                "labelOnEnd": true
+              },
+              {
+                "name": "Style",
+                "title": "Table Style",
+                "half": true,
+                "placeholder": "Like Other Grids"
+              },
+              {
+                "name": "KeepColumnWidths",
+                "title": "Keep Column Widths",
+                "editor": "boolean",
+                "half": true,
+                "labelOnEnd": true
+              },
+              {
+                "name": "Columns",
+                "title": "Columns",
+                "editor": "list",
+                "noLabel": true,
+                "section": "Columns",
+                "bodyHeight": 186,
+                "entity": "Pro.Dashboards.TableWidgetColumnsEditor",
+                "actions": {
+                  "Add Column": "fa fa-plus text-green"
+                },
+                "columns": [
+                  {
+                    "field": "Name",
+                    "title": "Name",
+                    "width": 202
+                  },
+                  {
+                    "field": "Title",
+                    "title": "Title",
+                    "width": 202
+                  },
+                  {
+                    "field": "Alignment",
+                    "title": "Alignment",
+                    "width": 202
+                  },
+                  {
+                    "field": "Hidden",
+                    "title": "Hidden",
+                    "width": 106,
+                    "type": "boolean"
+                  },
+                  {
+                    "field": "DisplayFormat",
+                    "title": "Display Format",
+                    "width": 201
+                  }
+                ]
+              },
+              {
+                "name": "ClickAction",
+                "title": "On Click",
+                "editor": "enum",
+                "half": true,
+                "section": "Interaction",
+                "placeholder": "Nothing"
+              },
+              {
+                "name": "ClickValueColumn",
+                "title": "Value Column",
+                "editor": "lookup",
+                "half": true,
+                "placeholder": "The first displayed column",
+                "when": {
+                  "ClickAction": [
+                    "Open a Dialog"
+                  ]
+                }
+              },
+              {
+                "name": "ClickDialogType",
+                "title": "Dialog",
+                "editor": "lookup",
+                "half": true,
+                "required": true,
+                "placeholder": "Select a dialog",
+                "when": {
+                  "ClickAction": [
+                    "Open a Dialog"
+                  ]
+                }
+              },
+              {
+                "name": "ClickOpenAs",
+                "title": "Open As",
+                "editor": "enum",
+                "half": true,
+                "placeholder": "Default",
+                "when": {
+                  "ClickAction": [
+                    "Open a Dialog"
+                  ]
+                }
+              }
+            ]
+          },
+          "dashboard": {
+            "entity": "Pro.Dashboards.Dashboard",
+            "singular": "Dashboard",
+            "nameField": "Name",
+            "addons": "history",
+            "tools": {
+              "Localization": ""
+            },
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true,
+                "tab": "General"
+              },
+              {
+                "name": "DashboardCode",
+                "title": "Code",
+                "required": true,
+                "button": "fa-magic"
+              },
+              {
+                "name": "Description",
+                "title": "Description",
+                "editor": "textarea"
+              },
+              {
+                "name": "Category",
+                "title": "Category",
+                "editor": "lookup"
+              },
+              {
+                "name": "IsTemplate",
+                "title": "Template",
+                "editor": "boolean"
+              },
+              {
+                "name": "Permission",
+                "title": "Permission",
+                "editor": "lookup",
+                "placeholder": "Dashboards:Management if left empty"
+              },
+              {
+                "name": "NavigationPath",
+                "title": "Navigation Path",
+                "placeholder": "Not in the menu if left empty",
+                "tab": "Navigation"
+              },
+              {
+                "name": "NavigationTitle",
+                "title": "Navigation Title",
+                "placeholder": "The name of the dashboard if left empty"
+              },
+              {
+                "name": "NavigationOrder",
+                "title": "Navigation Order"
+              },
+              {
+                "name": "NavigationIcon",
+                "title": "Navigation Icon",
+                "editor": "lookup",
+                "placeholder": "The default icon if left empty"
+              },
+              {
+                "name": "Filters",
+                "title": "Filters",
+                "editor": "list",
+                "noLabel": true,
+                "tab": "Filters",
+                "entity": "Pro.Dashboards.DashboardFiltersEditor",
+                "actions": {
+                  "Add Filter": "fa fa-plus text-green"
+                },
+                "columns": [
+                  {
+                    "field": "Key",
+                    "title": "Key",
+                    "width": 117
+                  },
+                  {
+                    "field": "Title",
+                    "title": "Title",
+                    "width": 117
+                  },
+                  {
+                    "field": "EditorType",
+                    "title": "Editor",
+                    "width": 117
+                  },
+                  {
+                    "field": "DefaultValue",
+                    "title": "Default Value",
+                    "width": 116
+                  },
+                  {
+                    "field": "Hidden",
+                    "title": "Hidden",
+                    "width": 106,
+                    "type": "boolean"
+                  }
+                ]
+              },
+              {
+                "name": "DefaultForAll",
+                "title": "Default For Everyone",
+                "editor": "boolean",
+                "tab": "Defaults"
+              }
+            ],
+            "panel": false,
+            "records": {
+              "1": {
+                "values": {
+                  "Name": "Maintenance",
+                  "DashboardCode": "maintenance"
+                },
+                "history": [
+                  {
+                    "action": "Update",
+                    "summary": "Changed layout",
+                    "by": "admin",
+                    "at": "15:20:11",
+                    "changes": []
+                  },
+                  {
+                    "action": "Insert",
+                    "summary": "Added",
+                    "by": "admin",
+                    "at": "15:02:40",
+                    "changes": []
+                  }
+                ]
+              }
+            }
+          },
+          "filter": {
+            "entity": "Pro.Dashboards.DashboardFilter",
+            "singular": "Filter",
+            "nameField": "Title",
+            "property": true,
+            "fields": [
+              {
+                "name": "Key",
+                "title": "Key",
+                "required": true
+              },
+              {
+                "name": "Title",
+                "title": "Title",
+                "half": true,
+                "button": "Label",
+                "placeholder": "No title"
+              },
+              {
+                "name": "TitleKey",
+                "title": "Title Key",
+                "editor": "lookup",
+                "half": true,
+                "noLabel": true,
+                "icon": "fa fa-language",
+                "placeholder": "A local text key, to translate the title"
+              },
+              {
+                "name": "Editor",
+                "title": "Editor",
+                "editor": "lookup",
+                "placeholder": "Text box"
+              },
+              {
+                "name": "DefaultValue",
+                "title": "Default Value"
+              },
+              {
+                "name": "Hidden",
+                "title": "Hidden",
+                "editor": "boolean"
+              }
+            ]
+          }
+        },
+        "css": ".work-order-details { max-width: 700px; padding: 12px 16px; --bs-table-bg: transparent; }",
+        "globalSearchHint": "work order:",
+        "globalSearch": {
+          "": {
+            "selected": 1,
+            "groups": [
+              [
+                "",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Search in Work Orders",
+                    "",
+                    "kbd:Tab"
+                  ]
+                ]
+              ],
+              [
+                "Pages",
+                [
+                  [
+                    "fa fa-tachometer",
+                    "Dashboard"
+                  ],
+                  [
+                    "fa fa-cogs",
+                    "Equipment",
+                    "Maintenance"
+                  ],
+                  [
+                    "svbg-gcp-performance-dashboard",
+                    "All Dashboards",
+                    "Pro Features › Dashboards"
+                  ],
+                  [
+                    "svbg-gcp-connectors",
+                    "Connections",
+                    "Pro Features › Dashboards › Management"
+                  ],
+                  [
+                    "svbg-gcp-database-migration-service",
+                    "Datasets",
+                    "Pro Features › Dashboards › Management"
+                  ],
+                  [
+                    "fa fa-clock-o",
+                    "Background Jobs",
+                    "Administration › General"
+                  ]
+                ]
+              ],
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "New Work Order",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "New Equipment",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "New User",
+                    "Administration"
+                  ],
+                  [
+                    "fa fa-id-card",
+                    "My account"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "f": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-language",
+                    "Language: <mark>F</mark>arsi"
+                  ],
+                  [
+                    "fa fa-language",
+                    "Language: <mark>F</mark>rench"
+                  ]
+                ]
+              ],
+              [
+                "Pages",
+                [
+                  [
+                    "svbg-gcp-performance-dashboard",
+                    "All Dashboards",
+                    "Pro <mark>F</mark>eatures › Dashboards"
+                  ],
+                  [
+                    "svbg-gcp-connectors",
+                    "Connections",
+                    "Pro <mark>F</mark>eatures › Dashboards › Management"
+                  ],
+                  [
+                    "svbg-gcp-database-migration-service",
+                    "Datasets",
+                    "Pro <mark>F</mark>eatures › Dashboards › Management"
+                  ]
+                ]
+              ],
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-link",
+                    "2<mark>F</mark>A Settings"
+                  ],
+                  [
+                    "fa fa-language",
+                    "Language: Chinese (Simpli<mark>f</mark>ied)"
+                  ],
+                  [
+                    "fa fa-id-card",
+                    "My account"
+                  ],
+                  [
+                    "fa fa-key",
+                    "Change Password"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "fo": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>Fo</mark>rklift · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left <mark>fo</mark>rk is bent",
+                    "<mark>Fo</mark>rklift · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>Fo</mark>rklift",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "for": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>For</mark>klift · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left <mark>for</mark>k is bent",
+                    "<mark>For</mark>klift · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>For</mark>klift",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "fork": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>Fork</mark>lift · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left <mark>fork</mark> is bent",
+                    "<mark>Fork</mark>lift · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>Fork</mark>lift",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "forkl": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>Forkl</mark>ift",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ],
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>Forkl</mark>ift · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left fork is bent",
+                    "<mark>Forkl</mark>ift · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "forkli": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>Forkli</mark>ft",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ],
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>Forkli</mark>ft · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left fork is bent",
+                    "<mark>Forkli</mark>ft · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "forklif": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>Forklif</mark>t",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ],
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>Forklif</mark>t · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left fork is bent",
+                    "<mark>Forklif</mark>t · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "forklift": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "<mark>Forklift</mark>",
+                    "FLT-0098 · Warehouse"
+                  ]
+                ]
+              ],
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "<mark>Forklift</mark> · Maria Lopez",
+                    "In Progress"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Left fork is bent",
+                    "<mark>Forklift</mark> · Maria Lopez",
+                    "Completed"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "H": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-columns",
+                    "S<mark>h</mark>ow or <mark>h</mark>ide t<mark>h</mark>e sidebar"
+                  ],
+                  [
+                    "fa fa-language",
+                    "Language: <mark>H</mark>indi"
+                  ]
+                ]
+              ],
+              [
+                "Pages",
+                [
+                  [
+                    "fa fa-tachometer",
+                    "Das<mark>h</mark>board"
+                  ],
+                  [
+                    "svbg-gcp-performance-dashboard",
+                    "All Das<mark>h</mark>boards",
+                    "Pro Features › Das<mark>h</mark>boards"
+                  ],
+                  [
+                    "svbg-gcp-connectors",
+                    "Connections",
+                    "Pro Features › Das<mark>h</mark>boards › Management"
+                  ],
+                  [
+                    "svbg-gcp-database-migration-service",
+                    "Datasets",
+                    "Pro Features › Das<mark>h</mark>boards › Management"
+                  ]
+                ]
+              ],
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-key",
+                    "C<mark>h</mark>ange Password"
+                  ],
+                  [
+                    "fa fa-moon",
+                    "T<mark>h</mark>eme: Dark"
+                  ],
+                  [
+                    "fa fa-adjust",
+                    "T<mark>h</mark>eme: System"
+                  ],
+                  [
+                    "fa fa-fill-drip",
+                    "T<mark>h</mark>eme: Azure"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HP": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HP</mark>R-0117 · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HPR": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HPR</mark>-0117 · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HPR-": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HPR-</mark>0117 · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HPR-0": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HPR-0</mark>117 · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HPR-01": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HPR-01</mark>17 · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HPR-011": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HPR-011</mark>7 · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "HPR-0117": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Pressure drops while pressing",
+                    "Hydraulic Press",
+                    "Waiting for Parts"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Replace the safety light curtain",
+                    "Hydraulic Press",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Hydraulic Press",
+                    "<mark>HPR-0117</mark> · Hall A"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "n": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>N</mark>ew Work Order",
+                    "Mai<mark>n</mark>te<mark>n</mark>a<mark>n</mark>ce"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>N</mark>ew Equipme<mark>n</mark>t",
+                    "Mai<mark>n</mark>te<mark>n</mark>a<mark>n</mark>ce"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>N</mark>ew User",
+                    "Admi<mark>n</mark>istratio<mark>n</mark>"
+                  ]
+                ]
+              ],
+              [
+                "Pages",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Equipme<mark>n</mark>t",
+                    "Mai<mark>n</mark>te<mark>n</mark>a<mark>n</mark>ce"
+                  ],
+                  [
+                    "svbg-gcp-connectors",
+                    "Co<mark>nn</mark>ectio<mark>n</mark>s",
+                    "Pro Features › Dashboards › Ma<mark>n</mark>ageme<mark>n</mark>t"
+                  ],
+                  [
+                    "fa fa-clock-o",
+                    "Backgrou<mark>n</mark>d Jobs",
+                    "Admi<mark>n</mark>istratio<mark>n</mark> › Ge<mark>n</mark>eral"
+                  ],
+                  [
+                    "fa fa-bug",
+                    "Exceptio<mark>n</mark> Log",
+                    "Admi<mark>n</mark>istratio<mark>n</mark> › Ge<mark>n</mark>eral"
+                  ]
+                ]
+              ],
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-id-card",
+                    "My accou<mark>n</mark>t"
+                  ],
+                  [
+                    "fa fa-key",
+                    "Cha<mark>n</mark>ge Password"
+                  ],
+                  [
+                    "fa fa-link",
+                    "2FA Setti<mark>n</mark>gs"
+                  ],
+                  [
+                    "fa fa-sign-out-alt",
+                    "Sig<mark>n</mark> Out"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "ne": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>Ne</mark>w Work Order",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>Ne</mark>w Equipment",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>Ne</mark>w User",
+                    "Administration"
+                  ]
+                ]
+              ],
+              [
+                "Work Orders …",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Battery does not hold its charge",
+                    "Backup Ge<mark>ne</mark>rator · Maria Lopez",
+                    "Completed"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Clean the condenser",
+                    "Rooftop Air Conditio<mark>ne</mark>r · Kevin Moore",
+                    "Completed"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Coolant is leaking under the machi<mark>ne</mark>",
+                    "CNC Milling Machi<mark>ne</mark>",
+                    "Open"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Meeting room on the 2nd floor is too warm",
+                    "Rooftop Air Conditio<mark>ne</mark>r",
+                    "Open"
+                  ],
+                  [
+                    "fa fa-clipboard",
+                    "Monthly test run",
+                    "Backup Ge<mark>ne</mark>rator",
+                    "Open"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Backup Ge<mark>ne</mark>rator",
+                    "GEN-5520 · Utility Room"
+                  ],
+                  [
+                    "fa fa-cogs",
+                    "CNC Milling Machi<mark>ne</mark>",
+                    "CNC-2041 · Hall A"
+                  ],
+                  [
+                    "fa fa-cogs",
+                    "Overhead Cra<mark>ne</mark>",
+                    "CRN-0012 · Hall B"
+                  ],
+                  [
+                    "fa fa-cogs",
+                    "Rooftop Air Conditio<mark>ne</mark>r",
+                    "HVC-7710 · Office Building"
+                  ]
+                ]
+              ],
+              [
+                "Pages",
+                [
+                  [
+                    "svbg-gcp-connectors",
+                    "Con<mark>ne</mark>ctions",
+                    "Pro Features › Dashboards › Management"
+                  ],
+                  [
+                    "fa fa-clock-o",
+                    "Background Jobs",
+                    "Administration › Ge<mark>ne</mark>ral"
+                  ],
+                  [
+                    "fa fa-history premium-feature",
+                    "Audit Log",
+                    "Administration › Ge<mark>ne</mark>ral"
+                  ],
+                  [
+                    "fa fa-envelope-o premium-feature",
+                    "Email Queue",
+                    "Administration › Ge<mark>ne</mark>ral"
+                  ]
+                ]
+              ],
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-language",
+                    "Language: Chi<mark>ne</mark>se (Simplified)"
+                  ],
+                  [
+                    "fa fa-language",
+                    "Language: Chi<mark>ne</mark>se (Traditional)"
+                  ],
+                  [
+                    "fa fa-language",
+                    "Language: Indo<mark>ne</mark>sian"
+                  ],
+                  [
+                    "fa fa-language",
+                    "Language: Japa<mark>ne</mark>se"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "new": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> Work Order",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> Equipment",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> User",
+                    "Administration"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "new ": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> Work Order",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> Equipment",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> User",
+                    "Administration"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "new w": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> <mark>W</mark>ork Order",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> Equipment",
+                    "Maintenance"
+                  ],
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> User",
+                    "Administration"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "new wo": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> <mark>Wo</mark>rk Order",
+                    "Maintenance"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "new wor": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> <mark>Wor</mark>k Order",
+                    "Maintenance"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "new work": {
+            "selected": 0,
+            "groups": [
+              [
+                "Commands",
+                [
+                  [
+                    "fa fa-plus",
+                    "<mark>New</mark> <mark>Work</mark> Order",
+                    "Maintenance"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "#7": {
+            "filters": [
+              [
+                "",
+                "All"
+              ],
+              [
+                "Maintenance.WorkOrder",
+                "Work Orders"
+              ],
+              [
+                "Maintenance.Equipment",
+                "Equipment"
+              ]
+            ],
+            "selected": 0,
+            "groups": [
+              [
+                "Work Orders",
+                [
+                  [
+                    "fa fa-clipboard",
+                    "Brakes are weak with a full load",
+                    "Forklift · Maria Lopez",
+                    "In Progress"
+                  ]
+                ]
+              ],
+              [
+                "Equipment",
+                [
+                  [
+                    "fa fa-cogs",
+                    "Backup Generator",
+                    "GEN-5520 · Utility Room"
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        "people": [
+          {
+            "name": "admin"
+          },
+          {
+            "name": "Kevin Moore",
+            "username": "kevin"
+          },
+          {
+            "name": "Maria Lopez",
+            "username": "maria"
+          }
+        ],
+        "adminMenu": [
+          {
+            "title": "Background Jobs",
+            "icon": "fa fa-clock-o",
+            "section": "General",
+            "page": "jobs"
+          },
+          {
+            "title": "Audit Log",
+            "icon": "fa fa-history premium-feature",
+            "section": "General"
+          },
+          {
+            "title": "Email Queue",
+            "icon": "fa fa-envelope-o premium-feature",
+            "section": "General"
+          },
+          {
+            "title": "Exception Log",
+            "icon": "fa fa-bug",
+            "section": "General"
+          },
+          {
+            "title": "Settings",
+            "icon": "fa fa-cog",
+            "section": "General"
+          },
+          {
+            "title": "Languages",
+            "icon": "fa fa-comments",
+            "section": "Localization"
+          },
+          {
+            "title": "Translations",
+            "icon": "fa fa-comment-o",
+            "section": "Localization"
+          },
+          {
+            "title": "Roles",
+            "icon": "fa fa-lock",
+            "section": "Security"
+          },
+          {
+            "title": "User Management",
+            "icon": "fa fa-users",
+            "section": "Security"
+          }
+        ],
+        "assistant": true
+      },
+      "page": "work-orders"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "mock": {
+          "assistant": {}
+        },
+        "click": ".s-assistant-toggle",
+        "caption": "The button opens the assistant, and so does Ctrl+J",
+        "hold": 1.8
+      },
+      {
+        "type": "What is Maria working on, and which one is the most urgent?",
+        "into": ".s-assistant textarea",
+        "caption": "Ask in your own words",
+        "hold": 0.4,
+        "typeSpeed": 38
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?"
+            ]
+          }
+        },
+        "click": ".s-assistant-send",
+        "caption": null,
+        "hold": 1.1
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.12
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.22
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.34
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.46
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.58
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.7
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.82
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ],
+            "part": 0.92
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"
+            ]
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "spotlight": ".s-assistant-message.is-answer",
+        "caption": "It looked the work orders up, as you would",
+        "hold": 3
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "record": 3
+          }
+        },
+        "click": ".s-assistant-link:text-is(\"Pressure drops while pressing\")",
+        "spotlight": null,
+        "caption": "The names are links that open the records",
+        "hold": 2.4
+      },
+      {
+        "mock": {
+          "dialog": null
+        },
+        "click": ".panel-titlebar-close",
+        "caption": "It knows the page too. Filter the list...",
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "search": {
+            "list": true
+          }
+        },
+        "click": ".s-grid-query-bar-input",
+        "hold": 0.3
+      },
+      {
+        "type": "status = \"In Progress\"",
+        "into": ".s-grid-query-bar-input",
+        "hold": 0.3,
+        "typeSpeed": 60
+      },
+      {
+        "mock": {
+          "search": {
+            "text": "status = \"In Progress\"",
+            "applied": true,
+            "only": [
+              7,
+              1,
+              15
+            ],
+            "filtered": [
+              "Status"
+            ]
+          }
+        },
+        "hold": 1
+      },
+      {
+        "type": "How many of these are critical?",
+        "into": ".s-assistant textarea",
+        "caption": "...and ask about these",
+        "hold": 0.4,
+        "typeSpeed": 38
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026",
+              "How many of these are critical?"
+            ]
+          }
+        },
+        "click": ".s-assistant-send",
+        "caption": null,
+        "hold": 1.1
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026",
+              "How many of these are critical?",
+              "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."
+            ],
+            "part": 0.3
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026",
+              "How many of these are critical?",
+              "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."
+            ],
+            "part": 0.6
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026",
+              "How many of these are critical?",
+              "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."
+            ],
+            "part": 0.85
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "mock": {
+          "assistant": {
+            "messages": [
+              "What is Maria working on, and which one is the most urgent?",
+              "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026",
+              "How many of these are critical?",
+              "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."
+            ]
+          }
+        },
+        "hold": 0.16
+      },
+      {
+        "caption": "Two of the three in the list are critical",
+        "hold": 2.8
+      }
+    ]
+  }
+}

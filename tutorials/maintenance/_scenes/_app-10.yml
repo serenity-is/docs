@@ -1,0 +1,41 @@
+# The application at the end of chapter 10: the Background Jobs page, with the
+# job of the chapter in it. Read from the tutorial's application on StartSharp
+# 10.17. The scene runs the job, so it never ran yet.
+
+extends: "_app-09"
+
+app:
+  adminMenu:
+    - { title: Background Jobs, icon: fa fa-clock-o, section: General, page: jobs }
+    - { title: Audit Log, icon: fa fa-history premium-feature, section: General }
+    - { title: Email Queue, icon: fa fa-envelope-o premium-feature, section: General }
+    - { title: Exception Log, icon: fa fa-bug, section: General }
+    - { title: Settings, icon: fa fa-cog, section: General }
+    - { title: Languages, icon: fa fa-comments, section: Localization }
+    - { title: Translations, icon: fa fa-comment-o, section: Localization }
+    - { title: Roles, icon: fa fa-lock, section: Security }
+    - { title: User Management, icon: fa fa-users, section: Security }
+  pages:
+    jobs:
+      type: jobs
+      title: Background Jobs
+      path: /Administration/BackgroundJob
+      jobs:
+        - { name: Audit log cleanup, description: Removes expired audit entries. Account events follow the account activity retention period., schedule: Every hour, next: in 59 minutes, last: 1 minute ago }
+        - { name: Audit log import, description: Imports account activity and data audit entries from earlier versions in batches., schedule: Every 10 minutes, next: in 9 minutes, last: 1 minute ago }
+        - { name: Clean up notifications, description: Removes the old and the archived notifications., schedule: Every 6 hours, next: in 4 hours }
+        - { name: Email queue, description: Sends the emails that wait in the queue., schedule: Every 30 seconds, next: now, last: now }
+        - { name: Email queue cleanup, description: "Removes sent, failed and cancelled emails from the queue when their retention period expires.", schedule: Every 6 hours, next: in 4 hours }
+        - { name: Exception log cleanup, description: "Removes events, counters and issues from the exception log when their retention period expires.", schedule: Every 6 hours, next: in 4 hours }
+        - { name: Exception log notifications, description: Notifies the configured recipients by email about new and recurring issues in the exception log., schedule: Every 5 minutes, next: in 4 minutes, last: 1 minute ago }
+        - { name: Overdue work orders, description: Sends each technician a list of their overdue work orders., schedule: "Daily at 7:00 AM", next: in 16 hours }
+        - { name: Report schedules, description: "Runs the reports that users scheduled, and sends them by email.", schedule: Only when started, more: true }
+        - { name: Send notifications, description: "Shows new notifications to users and delivers scheduled notifications when due, for example by email.", schedule: Every minute, next: now, last: now }
+        - { name: Session cleanup, description: Removes user sessions that ended or expired some time ago., schedule: Every hour, next: in 59 minutes, last: 1 minute ago }
+      runs:
+        - { job: Send notifications, started: now, duration: 36 ms, by: Schedule, count: 5 }
+        - { job: Email queue, started: now, duration: 34 ms, by: Schedule, count: 6 }
+        - { job: Audit log import, started: 1 minute ago, duration: 39 ms, by: Schedule, count: 3 }
+        - { job: Session cleanup, started: 1 minute ago, duration: 3 ms, by: Schedule, count: 2 }
+        - { job: Audit log cleanup, started: 1 minute ago, duration: 14 ms, by: Schedule, count: 2 }
+        - { job: Exception log notifications, started: 1 minute ago, duration: 3 ms, by: Schedule, count: 3 }

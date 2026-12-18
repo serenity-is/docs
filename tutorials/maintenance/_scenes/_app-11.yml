@@ -1,0 +1,337 @@
+# The application in chapter 11: the pages of the data sources, the dialogs of the
+# widgets, and the dashboard with its five widgets and what they show while the
+# chart sets the Status filter. `designing` is the dashboard before it is in the
+# Maintenance menu, and `overview` the one after; a scene that adds the widgets
+# names the ones that are there so far with `design: { only: [...] }`.
+#
+# Read from the tutorial's application on StartSharp 10.17. The dialogs of the
+# widgets are of Serenity.Pro.Dashboards 10.17.0.1.
+
+extends: "_app-10"
+
+app:
+  menu:
+    Dashboards:
+      items:
+        - { title: All Dashboards, icon: svbg-gcp-performance-dashboard, page: dashboards }
+        - title: Management
+          icon: svbg-gcp-gce-systems-management
+          items:
+            - { title: Connections, icon: svbg-gcp-connectors, page: connections }
+            - { title: Datasets, icon: svbg-gcp-database-migration-service, page: datasets }
+
+  pages:
+    connections:
+      title: Connections
+      path: /Pro/DataSources/Connections
+      entity: Pro.DataSources.Connection
+      add: New Connection
+      columns:
+        - { field: Name, title: Name, width: 193, link: true }
+        - { field: ConnectionCode, title: Code, width: 193 }
+        - { field: ConnectorType, title: Connector Type, width: 193 }
+      rows: []
+    datasets:
+      title: Datasets
+      path: /Pro/DataSources/Datasets
+      entity: Pro.DataSources.Dataset
+      add: New Dataset
+      columns:
+        - { field: DatasetCode, title: Code, width: 193, link: true }
+        - { field: Name, title: Name, width: 193, link: quiet }
+        - { field: ConnectionName, title: Connection, width: 300 }
+        - { field: SourceType, title: Source Type, width: 193 }
+        - { field: Permission, title: Permission, width: 193 }
+      rows: []
+    dashboards: { type: dashboards, title: Dashboards, path: /Pro/Dashboards }
+    # the dashboard opens from the list at first, so the menu still shows the list as the open page
+    designing:
+      type: dashboard
+      menuPage: dashboards
+      title: Maintenance
+      path: /Pro/Dashboards/View/maintenance
+      widgets: &widgets
+        - { name: open, type: number, x: 0, y: 0, w: 3, h: 2, value: "12", caption: Open work orders }
+        - { name: overdue, type: number, x: 3, y: 0, w: 3, h: 2, value: "3", caption: Overdue }
+        - { name: status, type: doughnut, x: 6, y: 0, w: 6, h: 4, title: By Status, data: { In Progress: 3, Open: 7, Waiting for Parts: 2 }, sets: Status }
+        - name: technician
+          type: bar
+          x: 0
+          y: 2
+          w: 6
+          h: 4
+          title: By Technician
+          data: { Kevin Moore: 4, Maria Lopez: 6, Nobody: 2 }
+          max: 6
+          step: 2
+          filtered:
+            In Progress: { data: { Kevin Moore: 1, Maria Lopez: 2 }, max: 2, step: 1 }
+        - name: late
+          type: table
+          x: 6
+          y: 4
+          w: 6
+          h: 5
+          title: Overdue Work Orders
+          columns:
+            - { field: WorkOrderId, title: Work Order Id, width: 117, align: right }
+            - { field: Title, title: Title, width: 117 }
+            - { field: EquipmentName, title: Equipment, width: 117 }
+            - { field: DueDate, title: Due Date, width: 100 }
+            - { field: Technician, title: Technician, width: 111 }
+            - { field: Status, title: Status, width: 117 }
+          rows:
+            - { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentName: Hydraulic Press, DueDate: 12/14/2026, Technician: Maria Lopez, Status: Waiting for Parts }
+            - { WorkOrderId: 7, Title: Brakes are weak with a full load, EquipmentName: Forklift, DueDate: 12/17/2026, Technician: Maria Lopez, Status: In Progress }
+            - { WorkOrderId: 11, Title: Meeting room on the 2nd floor is too warm, EquipmentName: Rooftop Air Conditioner, DueDate: 12/17/2026, Technician: Maria Lopez, Status: Open }
+          filtered:
+            In Progress:
+              rows:
+                - { WorkOrderId: 7, Title: Brakes are weak with a full load, EquipmentName: Forklift, DueDate: 12/17/2026, Technician: Maria Lopez, Status: In Progress }
+    overview:
+      type: dashboard
+      title: Maintenance
+      path: /Pro/Dashboards/View/maintenance
+      parameters: [Status]
+      widgets: *widgets
+
+  dialogs:
+    connection:
+      entity: Pro.DataSources.Connection
+      singular: Connection
+      nameField: Name
+      fields:
+        - { name: Name, title: Name, required: true }
+        - { name: ConnectionCode, title: Code, required: true, button: fa-magic }
+        - { name: ConnectorType, title: Connector Type, editor: lookup, required: true, icon: fa fa-plug, icons: { SQL Database: sv-mdi-sql-query text-orange }, group: true }
+        - { name: ConnectionKey, title: Connection Key, editor: lookup, icon: sv-carbon-surrogate-key-database, group: true, when: { ConnectorType: [] } }
+
+    dataset:
+      entity: Pro.DataSources.Dataset
+      singular: Dataset
+      nameField: Name
+      panel: true
+      tools: { Preview: fa fa-table text-purple }
+      records: { 1: {} }
+      fields:
+        - { name: Name, title: Name, required: true }
+        - { name: DatasetCode, title: Code, required: true }
+        - { name: Permission, title: Permission, editor: lookup, placeholder: "DataSources:Management if left empty" }
+        - { name: TransientGrants, title: Transient Grants }
+        - { name: SourceType, title: Source Type, editor: lookup, required: true, icons: { Entity: sv-mdi-cube-outline, Entity Query: sv-mdi-sql-query, JSON: sv-tdesign-file-json, List Service: sv-carbon-web-services-container, SQL Query: sv-energy-database-search, Table: sv-iconoven-data-table, View: sv-carbon-data-view } }
+        - { name: ConnectionId, title: Connection, editor: lookup, required: true, icon: svbg-gcp-connectors, inplace: true, group: true, when: { SourceType: [] } }
+        - { name: Query, title: Query, editor: sql, rows: 12, required: true, group: true, when: { SourceType: [] } }
+        - { name: Parameters, title: Parameters, editor: list, noLabel: true, entity: Pro.DataSources.DatasetParametersEditor, when: { SourceType: [] }, actions: { Update Parameters: fa fa-refresh }, columns: [{ field: Name, title: Name, width: 200 }, { field: Title, title: Title, width: 200 }] }
+        - { name: IdColumn, title: ID Column, editor: lookup, part: third, section: Lookup, placeholder: "Use the data source’s default, if available" }
+        - { name: TextColumn, title: Text Column, editor: lookup, part: third, placeholder: "Use the data source’s default, if available" }
+        - { name: LookupColumns, title: Lookup Columns, part: third }
+
+    preview:
+      entity: Pro.DataSources.DatasetPreview
+      singular: Preview
+      nameField: Name
+      size: xl
+      fields: []
+      grid:
+        total: 12
+        columns:
+          - { field: WorkOrderId, title: Work Order Id, width: 132, align: right }
+          - { field: Title, title: Title, width: 301 }
+          - { field: EquipmentName, title: Equipment, width: 174 }
+          - { field: DueDate, title: Due Date, width: 100 }
+          - { field: Technician, title: Technician, width: 111 }
+          - { field: Status, title: Status, width: 129 }
+          - { field: Overdue, title: Overdue, width: 96 }
+        rows:
+          - { WorkOrderId: 1, Title: Spindle makes a grinding noise, EquipmentName: CNC Milling Machine, DueDate: 12/18/2026, Technician: Kevin Moore, Status: In Progress, Overdue: 0 }
+          - { WorkOrderId: 2, Title: Coolant is leaking under the machine, EquipmentName: CNC Milling Machine, DueDate: 12/20/2026, Technician: Kevin Moore, Status: Open, Overdue: 0 }
+          - { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentName: Hydraulic Press, DueDate: 12/14/2026, Technician: Maria Lopez, Status: Waiting for Parts, Overdue: 1 }
+          - { WorkOrderId: 4, Title: Replace the safety light curtain, EquipmentName: Hydraulic Press, DueDate: 12/23/2026, Technician: Maria Lopez, Status: Open, Overdue: 0 }
+          - { WorkOrderId: 5, Title: Yearly inspection of the pressure tank, EquipmentName: Air Compressor, DueDate: 12/30/2026, Technician: Kevin Moore, Status: Open, Overdue: 0 }
+          - { WorkOrderId: 7, Title: Brakes are weak with a full load, EquipmentName: Forklift, DueDate: 12/17/2026, Technician: Maria Lopez, Status: In Progress, Overdue: 1 }
+          - { WorkOrderId: 9, Title: Winter tires, EquipmentName: Delivery Van, DueDate: 01/07/2027, Technician: Nobody, Status: Open, Overdue: 0 }
+          - { WorkOrderId: 10, Title: Windshield has a crack, EquipmentName: Delivery Van, DueDate: 12/21/2026, Technician: Maria Lopez, Status: Waiting for Parts, Overdue: 0 }
+          - { WorkOrderId: 11, Title: Meeting room on the 2nd floor is too warm, EquipmentName: Rooftop Air Conditioner, DueDate: 12/17/2026, Technician: Maria Lopez, Status: Open, Overdue: 1 }
+
+    new-dashboard:
+      entity: Pro.Dashboards.NewDashboard
+      singular: Dashboard
+      nameField: Name
+      property: true
+      ok: Create
+      fields:
+        - { name: Name, title: Name, required: true }
+        - { name: DashboardCode, title: Code, required: true, button: fa-magic }
+        - { name: Category, title: Category, editor: lookup }
+        - { name: StartFrom, title: Start From, editor: lookup, placeholder: Blank dashboard }
+
+    number:
+      entity: Pro.Dashboards.WidgetOptions
+      singular: Number
+      nameField: Title
+      property: true
+      localization: true
+      size: xl
+      fields:
+        - { name: DatasetCode, title: Dataset, editor: lookup, required: true }
+        - { name: DatasetFilter, title: Filter, editor: sql, part: two-thirds, placeholder: "e.g. Category IN @Category" }
+        - { name: WaitForFilterValues, title: Wait for Filter Values, editor: boolean, part: third, labelOnEnd: true }
+        - { name: Title, title: Title, half: true }
+        - { name: TitleKey, title: Title Key, editor: lookup, half: true, noLabel: true, icon: fa fa-language, placeholder: "A local text key, to translate the title" }
+        - { name: ValueColumn, title: Value Column, editor: lookup, half: true, placeholder: The first column with a number }
+        - { name: Aggregate, title: Aggregate, editor: enum, half: true, placeholder: "First row, or the sum with a date column" }
+        - { name: Format, title: Format, part: third, placeholder: "#,##0.##" }
+        - { name: Icon, title: Icon, editor: lookup, part: third, placeholder: fa fa-shopping-cart }
+        - { name: BackgroundColor, title: Background Color, editor: color, part: third, placeholder: "#d9e6ff" }
+        - { name: Caption, title: Caption, part: third }
+        - { name: MoreLinkUrl, title: More Link, part: third, placeholder: ~/Northwind/Order }
+        - { name: MoreLinkText, title: More Link Text, part: third, placeholder: More info }
+        - { name: DateColumn, title: Date Column, editor: lookup, half: true, section: Comparison }
+        - { name: PreviousValueColumn, title: Previous Value Column, editor: lookup, half: true, labelWidth: 180 }
+        - { name: LowerIsBetter, title: Lower Is Better, editor: boolean, part: third }
+
+    chart:
+      entity: Pro.Dashboards.WidgetOptions
+      singular: Chart
+      nameField: Title
+      property: true
+      localization: true
+      size: xl
+      fields:
+        - { name: DatasetCode, title: Dataset, editor: lookup, required: true }
+        - { name: DatasetFilter, title: Filter, editor: sql, part: two-thirds, placeholder: "e.g. Category IN @Category" }
+        - { name: WaitForFilterValues, title: Wait for Filter Values, editor: boolean, part: third, labelOnEnd: true }
+        - { name: Title, title: Title, half: true }
+        - { name: TitleKey, title: Title Key, editor: lookup, half: true, noLabel: true, icon: fa fa-language, placeholder: "A local text key, to translate the title" }
+        - { name: ChartType, title: Chart Type, editor: enum, half: true, required: true, icons: { Line: sv-ph-chart-line-up, Area: sv-lucide-extended-chart-area-duotone, Bar: sv-ph-chart-bar-duotone, Doughnut: sv-ph-chart-donut-duotone, Pie: sv-ph-chart-pie-duotone, Scatter: sv-ph-chart-scatter-duotone, Bubble: sv-ph-circles-three-duotone, Radar: sv-ph-hexagon-duotone, Polar Area: sv-ph-chart-polar-duotone } }
+        - { name: LabelColumn, title: Label Column, editor: lookup, half: true, placeholder: The first column }
+        - { name: Aggregate, title: Aggregate, editor: enum, part: third }
+        - { name: DateInterval, title: Date Interval, editor: enum, part: third }
+        - { name: TopGroups, title: Top Groups, part: third }
+        - { name: Format, title: Format, part: third, placeholder: "#,##0.##" }
+        - { name: TargetLine, title: Target Line, part: third, when: { ChartType: [Line, Bar] } }
+        - { name: TargetLineLabel, title: Target Line Label, part: third, placeholder: Target, when: { ChartType: [Line, Bar] } }
+        - { name: Stacked, title: Stacked, editor: boolean, part: third, labelOnEnd: true, when: { ChartType: [Line, Bar] } }
+        - { name: Horizontal, title: Horizontal, editor: boolean, part: third, labelOnEnd: true, when: { ChartType: [Bar] } }
+        - { name: ComparePrevious, title: Compare with Previous Period, editor: boolean, part: third, labelOnEnd: true, when: { ChartType: [Line, Bar] } }
+        - name: Series
+          title: Series
+          editor: list
+          noLabel: true
+          section: Series
+          entity: Pro.Dashboards.ChartWidgetSeriesEditor
+          actions: { Add Series: fa fa-plus text-green, Reset: fa fa-refresh }
+          columns:
+            - { field: Column, title: Column, width: 199 }
+            - { field: Title, title: Title, width: 199 }
+            - { field: Type, title: Type, width: 199, default: Use the chart type }
+            - { field: Color, title: Color, width: 199, default: Of the theme }
+            - { field: RightAxis, title: Right Axis, width: 117, type: boolean }
+        - { name: ClickAction, title: On Click, editor: enum, half: true, section: Interaction, placeholder: Nothing }
+        - { name: ClickFilter, title: Filter to Set, editor: lookup, half: true, required: true, placeholder: Select a filter, when: { ClickAction: [Set a Filter] } }
+        - { name: ClickValueColumn, title: Value Column, editor: lookup, half: true, placeholder: The label column, when: { ClickAction: [Set a Filter] } }
+
+    series:
+      entity: Pro.Dashboards.ChartWidgetSeries
+      singular: Series
+      nameField: Title
+      property: true
+      localization: true
+      size: xl
+      fields:
+        - { name: Column, title: Column, editor: lookup, required: true }
+        - { name: Title, title: Title, half: true, placeholder: The name of the column }
+        - { name: TitleKey, title: Title Key, editor: lookup, half: true, noLabel: true, icon: fa fa-language, placeholder: "A local text key, to translate the title" }
+        - { name: Type, title: Type, editor: enum, placeholder: Use the chart type }
+        - { name: Color, title: Color, editor: color, placeholder: Of the theme }
+        - { name: RightAxis, title: Right Axis, editor: boolean }
+        - { name: Format, title: Format, placeholder: The format of the chart }
+
+    table:
+      entity: Pro.Dashboards.WidgetOptions
+      singular: Table
+      nameField: Title
+      property: true
+      localization: true
+      size: xl
+      fields:
+        - { name: DatasetCode, title: Dataset, editor: lookup, required: true }
+        - { name: DatasetFilter, title: Filter, editor: sql, part: two-thirds, placeholder: "e.g. Category IN @Category" }
+        - { name: WaitForFilterValues, title: Wait for Filter Values, editor: boolean, part: third, labelOnEnd: true }
+        - { name: Title, title: Title, half: true }
+        - { name: TitleKey, title: Title Key, editor: lookup, half: true, noLabel: true, icon: fa fa-language, placeholder: "A local text key, to translate the title" }
+        - { name: PageSize, title: Rows per Page, part: third }
+        - { name: PagingMode, title: Paging Mode, editor: enum, part: third, placeholder: Infinite Scroll }
+        - { name: ShowStatusBar, title: Show Status Bar, editor: boolean, part: third, labelOnEnd: true }
+        - { name: Style, title: Table Style, half: true, placeholder: Like Other Grids }
+        - { name: KeepColumnWidths, title: Keep Column Widths, editor: boolean, half: true, labelOnEnd: true }
+        - name: Columns
+          title: Columns
+          editor: list
+          noLabel: true
+          section: Columns
+          bodyHeight: 186
+          entity: Pro.Dashboards.TableWidgetColumnsEditor
+          actions: { Add Column: fa fa-plus text-green }
+          columns:
+            - { field: Name, title: Name, width: 202 }
+            - { field: Title, title: Title, width: 202 }
+            - { field: Alignment, title: Alignment, width: 202 }
+            - { field: Hidden, title: Hidden, width: 106, type: boolean }
+            - { field: DisplayFormat, title: Display Format, width: 201 }
+        - { name: ClickAction, title: On Click, editor: enum, half: true, section: Interaction, placeholder: Nothing }
+        - { name: ClickValueColumn, title: Value Column, editor: lookup, half: true, placeholder: The first displayed column, when: { ClickAction: [Open a Dialog] } }
+        - { name: ClickDialogType, title: Dialog, editor: lookup, half: true, required: true, placeholder: Select a dialog, when: { ClickAction: [Open a Dialog] } }
+        - { name: ClickOpenAs, title: Open As, editor: enum, half: true, placeholder: Default, when: { ClickAction: [Open a Dialog] } }
+
+    dashboard:
+      entity: Pro.Dashboards.Dashboard
+      singular: Dashboard
+      nameField: Name
+      addons: history
+      tools: { Localization: "" }
+      fields:
+        - { name: Name, title: Name, required: true, tab: General }
+        - { name: DashboardCode, title: Code, required: true, button: fa-magic }
+        - { name: Description, title: Description, editor: textarea }
+        - { name: Category, title: Category, editor: lookup }
+        - { name: IsTemplate, title: Template, editor: boolean }
+        - { name: Permission, title: Permission, editor: lookup, placeholder: "Dashboards:Management if left empty" }
+        - { name: NavigationPath, title: Navigation Path, placeholder: Not in the menu if left empty, tab: Navigation }
+        - { name: NavigationTitle, title: Navigation Title, placeholder: The name of the dashboard if left empty }
+        - { name: NavigationOrder, title: Navigation Order }
+        - { name: NavigationIcon, title: Navigation Icon, editor: lookup, placeholder: The default icon if left empty }
+        - name: Filters
+          title: Filters
+          editor: list
+          noLabel: true
+          tab: Filters
+          entity: Pro.Dashboards.DashboardFiltersEditor
+          actions: { Add Filter: fa fa-plus text-green }
+          columns:
+            - { field: Key, title: Key, width: 117 }
+            - { field: Title, title: Title, width: 117 }
+            - { field: EditorType, title: Editor, width: 117 }
+            - { field: DefaultValue, title: Default Value, width: 116 }
+            - { field: Hidden, title: Hidden, width: 106, type: boolean }
+        - { name: DefaultForAll, title: Default For Everyone, editor: boolean, tab: Defaults }
+      panel: false
+      records:
+        1:
+          values: { Name: Maintenance, DashboardCode: maintenance }
+          history:
+            - { action: Update, summary: Changed layout, by: admin, at: "15:20:11", changes: [] }
+            - { action: Insert, summary: Added, by: admin, at: "15:02:40", changes: [] }
+
+    filter:
+      entity: Pro.Dashboards.DashboardFilter
+      singular: Filter
+      nameField: Title
+      property: true
+      fields:
+        - { name: Key, title: Key, required: true }
+        - { name: Title, title: Title, half: true, button: Label, placeholder: No title }
+        - { name: TitleKey, title: Title Key, editor: lookup, half: true, noLabel: true, icon: fa fa-language, placeholder: "A local text key, to translate the title" }
+        - { name: Editor, title: Editor, editor: lookup, placeholder: Text box }
+        - { name: DefaultValue, title: Default Value }
+        - { name: Hidden, title: Hidden, editor: boolean }

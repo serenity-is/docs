@@ -1,0 +1,86 @@
+# "The Dashboard" of tutorials/maintenance/11-a-dashboard-for-the-team.md
+#
+# Preview:  pnpm media --id maintenance/11c-a-dashboard-with-a-number --preview
+# Render:   pnpm media --id maintenance/11c-a-dashboard-with-a-number --publish
+
+extends: ["_defaults", "_app-11"]
+id: 11c-a-dashboard-with-a-number
+title: Creating a dashboard, and adding a number to it
+
+video:
+  posterAt: 22
+
+budgets:
+  maxDuration: 45
+  maxBytes: 3_500_000
+
+mock: { page: dashboards }
+
+steps:
+  - click: .new-dashboard-button
+    mock: { dialog: { id: new-dashboard, title: New Dashboard, new: true } }
+    hold: 0.7
+
+  - into: '[data-dialog="new-dashboard"] [name="Name"]'
+    type: Maintenance
+    typeSpeed: 60
+    hold: 0.2
+
+  - mock: { dialog: { id: new-dashboard, title: New Dashboard, new: true, values: { Name: Maintenance, DashboardCode: maintenance } } }
+    hold: 0.5
+
+  - click: '[data-dialog="new-dashboard"] .modal-footer .btn-info'
+    mock: { dialog: null, page: designing, design: { only: [] } }
+    caption: "It opens empty, ready to be designed"
+    hold: 1.8
+
+  - click: .dashboard-add-button
+    mock: { design: { menu: true, only: [] } }
+    caption: "Add Widget has the types of the widgets"
+    hold: 1.8
+
+  - click: '[data-widget="number"]'
+    mock: { design: { only: [] }, dialog: { id: number, title: Number, new: true } }
+    caption: "A number first: how many work orders are open?"
+    hold: 1.2
+
+  - click: '[data-dialog="number"] [data-field="DatasetCode"]'
+    mock: { dialog: { id: number, title: Number, new: true, dropdown: { field: DatasetCode, items: [Open Work Orders], current: Open Work Orders } } }
+    caption: "All the widgets use the dataset"
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Open Work Orders")'
+    mock: { dialog: { id: number, title: Number, new: true, values: { DatasetCode: Open Work Orders }, focus: DatasetCode } }
+    hold: 0.4
+
+  - click: '[data-dialog="number"] [data-field="ValueColumn"]'
+    mock: { dialog: { id: number, title: Number, new: true, values: { DatasetCode: Open Work Orders }, focus: DatasetCode, dropdown: { field: ValueColumn, items: [DueDate, EquipmentName, Overdue, Status, Technician, Title, WorkOrderId], current: DueDate } } }
+    caption: null
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("WorkOrderId")'
+    mock: { dialog: { id: number, title: Number, new: true, values: { DatasetCode: Open Work Orders, ValueColumn: WorkOrderId }, focus: ValueColumn } }
+    hold: 0.4
+
+  - click: '[data-dialog="number"] [data-field="Aggregate"]'
+    mock: { dialog: { id: number, title: Number, new: true, values: { DatasetCode: Open Work Orders, ValueColumn: WorkOrderId }, focus: ValueColumn, dropdown: { field: Aggregate, items: [Sum, Average, Count, Minimum, Maximum], current: Sum } } }
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Count")'
+    mock: { dialog: { id: number, title: Number, new: true, values: { DatasetCode: Open Work Orders, ValueColumn: WorkOrderId, Aggregate: Count }, focus: Aggregate } }
+    hold: 0.5
+
+  - into: '[data-dialog="number"] [name="Caption"]'
+    type: Open work orders
+    typeSpeed: 60
+    hold: 0.6
+
+  - click: '[data-dialog="number"] .modal-footer .btn-info'
+    mock: { dialog: null, design: { only: [open] } }
+    caption: "Twelve of them"
+    hold: 1.2
+
+  - spotlight: '[gs-id="overdue"]'
+    mock: { design: { only: [open, overdue] } }
+    caption: "The second one is the sum of the Overdue column, in the same way"
+    hold: 2.8

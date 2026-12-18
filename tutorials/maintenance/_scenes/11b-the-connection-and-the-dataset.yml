@@ -1,0 +1,119 @@
+# "Opening the Data" and "The Dataset" of tutorials/maintenance/11-a-dashboard-for-the-team.md
+#
+# Preview:  pnpm media --id maintenance/11b-the-connection-and-the-dataset --preview
+# Render:   pnpm media --id maintenance/11b-the-connection-and-the-dataset --publish
+
+extends: ["_defaults", "_app-11"]
+id: 11b-the-connection-and-the-dataset
+title: Creating a connection, and a dataset with a query
+
+video:
+  posterAt: 46
+
+budgets:
+  maxDuration: 62
+  maxBytes: 3_500_000
+
+mock: { page: connections }
+
+steps:
+  - click: .add-button
+    mock: { dialog: { id: connection, new: true } }
+    caption: "First a connection, which names the database"
+    hold: 0.7
+
+  - into: '[data-dialog="connection"] [name="Name"]'
+    type: Maintenance
+    typeSpeed: 60
+    hold: 0.2
+
+  - mock: { dialog: { id: connection, new: true, values: { Name: Maintenance, ConnectionCode: maintenance } } }
+    caption: "The code is filled in by itself"
+    hold: 0.9
+
+  - click: '[data-dialog="connection"] [data-field="ConnectorType"]'
+    mock: { dialog: { id: connection, new: true, values: { Name: Maintenance, ConnectionCode: maintenance }, dropdown: { field: ConnectorType, items: [SQL Database], current: SQL Database } } }
+    caption: null
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("SQL Database")'
+    mock: { dialog: { id: connection, new: true, values: { Name: Maintenance, ConnectionCode: maintenance, ConnectorType: SQL Database }, focus: ConnectorType } }
+    hold: 0.4
+
+  - click: '[data-dialog="connection"] [data-field="ConnectionKey"]'
+    mock: { dialog: { id: connection, new: true, values: { Name: Maintenance, ConnectionCode: maintenance, ConnectorType: SQL Database }, focus: ConnectorType, dropdown: { field: ConnectionKey, items: [Default], current: Default } } }
+    caption: "Only the keys of appsettings.json are here"
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Default")'
+    mock: { dialog: { id: connection, new: true, values: { Name: Maintenance, ConnectionCode: maintenance, ConnectorType: SQL Database, ConnectionKey: Default }, focus: ConnectionKey } }
+    hold: 1.2
+
+  - click: .save-and-close-button
+    mock: { dialog: null, toast: Save success, app: { pages: { connections: { rows: [{ Name: Maintenance, ConnectionCode: maintenance, ConnectorType: SQL Database }] } } } }
+    caption: null
+    hold: 0.8
+
+  - click: '.s-sidebar-link-text:text-is("Datasets")'
+    mock: { page: datasets, toast: null }
+    caption: "Then a dataset, the query that the widgets read from"
+    hold: 0.8
+
+  - click: .add-button
+    mock: { dialog: { id: dataset, new: true } }
+    caption: null
+    hold: 0.5
+
+  - into: '[data-dialog="dataset"] [name="Name"]'
+    type: Open Work Orders
+    typeSpeed: 60
+    hold: 0.2
+
+  - mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders } } }
+    hold: 0.3
+
+  - click: '[data-dialog="dataset"] [data-field="Permission"]'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders }, dropdown: { field: Permission, items: ["Administration:General", "Dashboards:Management", "Maintenance:General"], current: "Administration:General" } } }
+    caption: "So that the technicians can see the data"
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Maintenance:General")'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General" }, focus: Permission } }
+    hold: 0.9
+
+  - click: '[data-dialog="dataset"] [data-field="SourceType"]'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General" }, focus: Permission, dropdown: { field: SourceType, items: [Entity, Entity Query, JSON, List Service, SQL Query, Table, View], current: Entity } } }
+    caption: null
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Entity Query")'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General", SourceType: Entity Query }, focus: SourceType } }
+    hold: 0.5
+
+  - click: '[data-dialog="dataset"] [data-field="ConnectionId"]'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General", SourceType: Entity Query }, focus: SourceType, dropdown: { field: ConnectionId, items: [Maintenance], current: Maintenance } } }
+    hold: 0.5
+
+  - click: '.select2-result-label:text-is("Maintenance")'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General", SourceType: Entity Query, ConnectionId: Maintenance }, focus: ConnectionId } }
+    hold: 0.4
+
+  - click: '[data-dialog="dataset"] .sql-editor'
+    mock: { dialog: { id: dataset, new: true, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General", SourceType: Entity Query, ConnectionId: Maintenance, Query: "SELECT\n    w.WorkOrderId,\n    w.Title,\n    w.EquipmentName,\n    w.DueDate,\n    COALESCE(w.AssignedUserDisplayName, 'Nobody') AS Technician,\n    CASE w.Status\n        WHEN 1 THEN 'Open'\n        WHEN 2 THEN 'In Progress'\n        WHEN 3 THEN 'Waiting for Parts'\n    END AS Status,\n    CASE WHEN w.DueDate < CAST(GETDATE() AS DATE) THEN 1 ELSE 0 END AS Overdue\nFROM WorkOrder w\nWHERE w.Status <> 4" }, focus: Query } }
+    caption: "Paste the query"
+    hold: 1.0
+
+  - spotlight: '[data-dialog="dataset"] .sql-editor'
+    caption: "It looks like SQL, but it reads the rows: their joined fields need no join"
+    hold: 3.2
+
+  - click: '[data-dialog="dataset"] .preview-button'
+    spotlight: null
+    mock: { toast: Save success, dialog: [{ id: dataset, values: { Name: Open Work Orders, DatasetCode: open-work-orders, Permission: "Maintenance:General", SourceType: Entity Query, ConnectionId: Maintenance, Query: "SELECT\n    w.WorkOrderId,\n    w.Title,\n    w.EquipmentName,\n    w.DueDate,\n    COALESCE(w.AssignedUserDisplayName, 'Nobody') AS Technician,\n    CASE w.Status\n        WHEN 1 THEN 'Open'\n        WHEN 2 THEN 'In Progress'\n        WHEN 3 THEN 'Waiting for Parts'\n    END AS Status,\n    CASE WHEN w.DueDate < CAST(GETDATE() AS DATE) THEN 1 ELSE 0 END AS Overdue\nFROM WorkOrder w\nWHERE w.Status <> 4" }, focus: Query, record: 1 }, { id: preview, title: "Preview: open-work-orders" }] }
+    caption: "Preview saves it, and shows what it finds"
+    hold: 0.8
+
+  - spotlight: '[data-dialog="preview"] .grid-container'
+    mock: { toast: null }
+    caption: "The open work orders, with their technician and status"
+    hold: 2.8

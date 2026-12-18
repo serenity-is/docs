@@ -1,0 +1,50 @@
+# "Running It" of tutorials/maintenance/10-reminding-of-overdue-work.md
+#
+# Preview:  pnpm media --id maintenance/10b-running-it --preview
+# Render:   pnpm media --id maintenance/10b-running-it --publish
+
+extends: ["_defaults", "_app-10"]
+id: 10b-running-it
+title: Running the job from the Background Jobs page
+
+video:
+  posterAt: 12
+
+budgets:
+  maxDuration: 30
+  maxBytes: 3_500_000
+
+mock: { page: jobs }
+
+steps:
+  - spotlight: '.s-jobs-list .slick-row[data-id="Overdue work orders"]'
+    caption: "The page of the jobs has yours, with its next run"
+    hold: 2.6
+
+  - click: '.s-jobs-list .slick-row[data-id="Overdue work orders"] [data-act="run"]'
+    spotlight: null
+    mock: { confirm: 'Run "Overdue work orders" now?' }
+    caption: "You don't need to wait until the morning"
+    hold: 1.4
+
+  - click: .s-ConfirmDialog .btn-primary
+    mock: { confirm: null, app: { pages: { jobs: { jobs: { Overdue work orders: { running: true } } } } } }
+    caption: null
+    hold: 0.9
+
+  - mock: { app: { pages: { jobs: { jobs: { Overdue work orders: { running: false, last: now, message: "1 email(s)" } }, runs: [{ job: Overdue work orders, started: now, duration: "146 ms", by: admin, result: "1 email(s)", log: "1 log lines" }, { job: Send notifications, started: now, duration: "36 ms", by: Schedule, count: 5 }, { job: Email queue, started: now, duration: "34 ms", by: Schedule, count: 6 }, { job: Audit log import, started: "1 minute ago", duration: "39 ms", by: Schedule, count: 3 }, { job: Session cleanup, started: "1 minute ago", duration: "3 ms", by: Schedule, count: 2 }, { job: Audit log cleanup, started: "1 minute ago", duration: "14 ms", by: Schedule, count: 2 }, { job: Exception log notifications, started: "1 minute ago", duration: "3 ms", by: Schedule, count: 3 }] } } } }
+    caption: null
+    hold: 0.3
+
+  - spotlight: '.s-jobs-list .slick-row[data-id="Overdue work orders"]'
+    caption: "It succeeded, and its message tells what it did"
+    hold: 2.6
+
+  - spotlight: null
+    mock: { scroll: end }
+    caption: null
+    hold: 0.5
+
+  - spotlight: .s-jobs-runs
+    caption: "The latest runs are below. Click one to see its log"
+    hold: 2.8

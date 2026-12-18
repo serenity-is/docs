@@ -1,0 +1,230 @@
+# "Turning It On" and "Choosing What It Can Read" of tutorials/maintenance/12-asking-the-assistant.md
+#
+# Preview:  pnpm media --id maintenance/12a-choosing-what-it-can-read --preview
+# Render:   pnpm media --id maintenance/12a-choosing-what-it-can-read --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 12a-choosing-what-it-can-read
+title: Turning the assistant on, and choosing what it can read
+
+edits: "12"
+files:
+  appsettings.json: { stage: before, fixture: appsettings.json }
+  EquipmentRow.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentRow.cs }
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+
+video:
+  posterAt: 14
+
+budgets:
+  maxDuration: 55
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules"] }
+    treeScroll: top
+    open: appsettings.json
+    editorLine: 40
+    highlight: ["28-29"]
+    spotlight: "line:28"
+    caption: "The template has the assistant, but it is off"
+    hold: 1.8
+
+  - editorLine: 36
+    edit:
+      file: appsettings.json
+      find: "    \"Enabled\": false,\n    \"AIConnection\": null"
+      replace: "    \"Enabled\": true,\n    \"AIConnection\": \"Claude\""
+    editMs: 700
+    highlight: ["28-29"]
+    spotlight: "line:28"
+    caption: "Turn it on, with one of the connections below"
+    hold: 2.2
+
+  - editorLine: 41
+    highlight: ["32-34"]
+    spotlight: "line:32"
+    caption: "The API key is not here: it goes to an environment variable"
+    hold: 2.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:EquipmentRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: keep
+    open: EquipmentRow.cs
+    editorLine: 17
+    highlight: []
+    spotlight: "line:10"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "It can't read any row yet"
+    hold: 0.9
+
+  - editorLine: 18
+    edit:
+      file: EquipmentRow.cs
+      find: 'public sealed partial class EquipmentRow'
+      replace: "[AIAssistantData]\npublic sealed partial class EquipmentRow"
+    editMs: 600
+    highlight: ["10-11"]
+    spotlight: "line:10"
+    caption: "This attribute lets it read the equipment"
+    hold: 1.8
+
+  - editorLine: 28
+    edit:
+      file: EquipmentRow.cs
+      find: '    public string? SerialNo { get => fields.SerialNo[this]; set => fields.SerialNo[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public string? SerialNo { get => fields.SerialNo[this]; set => fields.SerialNo[this] = value; }"
+    editMs: 600
+    highlight: ["20-21"]
+    spotlight: "line:20"
+    caption: "And this one a property: only the ones that you choose"
+    hold: 2.2
+
+  - editorLine: 32
+    edit:
+      file: EquipmentRow.cs
+      find: '    public EquipmentCategory? Category { get => fields.Category[this]; set => fields.Category[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public EquipmentCategory? Category { get => fields.Category[this]; set => fields.Category[this] = value; }"
+    editMs: 400
+    highlight: ["24-25"]
+    spotlight: "line:24"
+    hold: 0.2
+
+  - editorLine: 36
+    edit:
+      file: EquipmentRow.cs
+      find: '    public string? Location { get => fields.Location[this]; set => fields.Location[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public string? Location { get => fields.Location[this]; set => fields.Location[this] = value; }"
+    editMs: 400
+    highlight: ["28-29"]
+    spotlight: "line:28"
+    hold: 0.2
+
+  - editorLine: 38
+    edit:
+      file: EquipmentRow.cs
+      find: '    public DateTime? PurchaseDate { get => fields.PurchaseDate[this]; set => fields.PurchaseDate[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public DateTime? PurchaseDate { get => fields.PurchaseDate[this]; set => fields.PurchaseDate[this] = value; }"
+    editMs: 400
+    highlight: ["32-33"]
+    spotlight: "line:32"
+    hold: 1.0
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:WorkOrderRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderRow.cs
+    editorLine: 17
+    highlight: []
+    spotlight: "line:10"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The same for the work orders"
+    hold: 0.6
+
+  - editorLine: 18
+    edit:
+      file: WorkOrderRow.cs
+      find: 'public sealed partial class WorkOrderRow'
+      replace: "[AIAssistantData(Description = \"A work order is open until its status is Completed, and overdue when it is open and its due date has passed.\")]\npublic sealed partial class WorkOrderRow"
+    editMs: 1200
+    highlight: ["10-11"]
+    spotlight: "line:10"
+    caption: "With what it can't guess from the names"
+    hold: 2.8
+
+  - editorLine: 31
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public string? Description { get => fields.Description[this]; set => fields.Description[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public string? Description { get => fields.Description[this]; set => fields.Description[this] = value; }"
+    editMs: 300
+    highlight: ["23-24"]
+    spotlight: "line:23"
+    caption: "And the properties it may read"
+    hold: 0.3
+
+  - editorLine: 39
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public WorkOrderStatus? Status { get => fields.Status[this]; set => fields.Status[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public WorkOrderStatus? Status { get => fields.Status[this]; set => fields.Status[this] = value; }"
+    editMs: 300
+    highlight: ["31-32"]
+    spotlight: "line:31"
+    hold: 0.2
+
+  - editorLine: 43
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public WorkOrderPriority? Priority { get => fields.Priority[this]; set => fields.Priority[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public WorkOrderPriority? Priority { get => fields.Priority[this]; set => fields.Priority[this] = value; }"
+    editMs: 300
+    highlight: ["35-36"]
+    spotlight: "line:35"
+    hold: 0.2
+
+  - editorLine: 52
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public DateTime? ReportedDate { get => fields.ReportedDate[this]; set => fields.ReportedDate[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public DateTime? ReportedDate { get => fields.ReportedDate[this]; set => fields.ReportedDate[this] = value; }"
+    editMs: 300
+    highlight: ["44-45"]
+    spotlight: "line:44"
+    hold: 0.2
+
+  - editorLine: 56
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public DateTime? DueDate { get => fields.DueDate[this]; set => fields.DueDate[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public DateTime? DueDate { get => fields.DueDate[this]; set => fields.DueDate[this] = value; }"
+    editMs: 300
+    highlight: ["48-49"]
+    spotlight: "line:48"
+    hold: 0.2
+
+  - editorLine: 60
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public DateTime? CompletedDate { get => fields.CompletedDate[this]; set => fields.CompletedDate[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public DateTime? CompletedDate { get => fields.CompletedDate[this]; set => fields.CompletedDate[this] = value; }"
+    editMs: 300
+    highlight: ["52-53"]
+    spotlight: "line:52"
+    hold: 0.2
+
+  - editorLine: 64
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public string? EquipmentName { get => fields.EquipmentName[this]; set => fields.EquipmentName[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public string? EquipmentName { get => fields.EquipmentName[this]; set => fields.EquipmentName[this] = value; }"
+    editMs: 300
+    highlight: ["56-57"]
+    spotlight: "line:56"
+    hold: 0.2
+
+  - editorLine: 68
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public string? AssignedUserDisplayName { get => fields.AssignedUserDisplayName[this]; set => fields.AssignedUserDisplayName[this] = value; }'
+      replace: "    [AIAssistantInclude]\n    public string? AssignedUserDisplayName { get => fields.AssignedUserDisplayName[this]; set => fields.AssignedUserDisplayName[this] = value; }"
+    editMs: 300
+    highlight: ["63-64"]
+    spotlight: "line:63"
+    caption: "The names instead of the IDs"
+    hold: 2.2

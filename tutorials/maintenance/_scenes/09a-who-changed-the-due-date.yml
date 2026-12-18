@@ -62,7 +62,7 @@ steps:
               3:
                 values: { Priority: High, DueDate: 12/22/2026 }
                 history:
-                  - { action: Update, summary: "Changed priority, due date", by: admin, at: "14:48:39", changes: [[Priority, Critical, High], [Due Date, "2026-12-14", "2026-12-22"]] }
+                  - { action: Update, summary: "Changed priority, due date", by: admin, at: "14:48:39", changes: [[Priority, Critical, High], [Due Date, 12/14/2026, 12/22/2026]] }
                   - { action: Update, summary: Changed assigned to, by: admin, at: "14:00:05", changes: [[Assigned To, null, maria]] }
                   - action: Update
                     summary: Changed assigned to, Work Order Part Pressure valve

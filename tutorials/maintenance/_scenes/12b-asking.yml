@@ -1,0 +1,114 @@
+# "Asking" of tutorials/maintenance/12-asking-the-assistant.md
+#
+# Preview:  pnpm media --id maintenance/12b-asking --preview
+# Render:   pnpm media --id maintenance/12b-asking --publish
+
+extends: ["_defaults", "_app-12"]
+id: 12b-asking
+title: Asking the assistant about the work orders, and opening one from its answer
+
+video:
+  posterAt: 24
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - click: .s-assistant-toggle
+    mock: { assistant: {} }
+    caption: "The button opens the assistant, and so does Ctrl+J"
+    hold: 1.8
+
+  - into: .s-assistant textarea
+    type: "What is Maria working on, and which one is the most urgent?"
+    typeSpeed: 38
+    caption: "Ask in your own words"
+    hold: 0.4
+
+  - click: .s-assistant-send
+    mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?"] } }
+    caption: null
+    hold: 1.1
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.12 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.22 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.34 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.46 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.58 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.7 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.82 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"], part: 0.92 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026"] } }
+    hold: 0.16
+
+  - spotlight: .s-assistant-message.is-answer
+    caption: "It looked the work orders up, as you would"
+    hold: 3.0
+
+  - click: '.s-assistant-link:text-is("Pressure drops while pressing")'
+    spotlight: null
+    mock: { dialog: { id: work-order, record: 3 } }
+    caption: "The names are links that open the records"
+    hold: 2.4
+
+  - click: .panel-titlebar-close
+    mock: { dialog: null }
+    caption: "It knows the page too. Filter the list..."
+    hold: 0.5
+
+  - click: .s-grid-query-bar-input
+    mock: { search: { list: true } }
+    hold: 0.3
+
+  - into: .s-grid-query-bar-input
+    type: 'status = "In Progress"'
+    typeSpeed: 60
+    hold: 0.3
+
+  - mock: { search: { text: 'status = "In Progress"', applied: true, only: [7, 1, 15], filtered: [Status] } }
+    hold: 1.0
+
+  - into: .s-assistant textarea
+    type: How many of these are critical?
+    typeSpeed: 38
+    caption: "...and ask about these"
+    hold: 0.4
+
+  - click: .s-assistant-send
+    mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026", How many of these are critical?] } }
+    caption: null
+    hold: 1.1
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026", How many of these are critical?, "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."], part: 0.3 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026", How many of these are critical?, "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."], part: 0.6 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026", How many of these are critical?, "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."], part: 0.85 } }
+    hold: 0.16
+
+  - mock: { assistant: { messages: ["What is Maria working on, and which one is the most urgent?", "Maria has 6 open work orders. The most urgent one is [Pressure drops while pressing](3): it is critical, and was due on 12/14/2026.\n\nTwo others are overdue too:\n\n- [Brakes are weak with a full load](7), critical, due 12/17/2026\n- [Meeting room on the 2nd floor is too warm](11), normal, due 12/17/2026", How many of these are critical?, "2 of these 3 work orders are critical: [Spindle makes a grinding noise](1) and [Brakes are weak with a full load](7)."] } }
+    hold: 0.16
+
+  - caption: "Two of the three in the list are critical"
+    hold: 2.8

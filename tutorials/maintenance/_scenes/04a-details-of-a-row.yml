@@ -1,0 +1,182 @@
+# "Expanding a Row" of tutorials/maintenance/04-seeing-more-in-the-grid.md
+#
+# Preview:  pnpm media --id maintenance/04a-details-of-a-row --preview
+# Render:   pnpm media --id maintenance/04a-details-of-a-row --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 04a-details-of-a-row
+title: Telling the grid what a row shows when it expands
+
+edits: "04"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderRowDetails.tsx: { fixture: Modules/Maintenance/WorkOrder/WorkOrderRowDetails.tsx }
+  WorkOrderRowDetails.css: { fixture: Modules/Maintenance/WorkOrder/WorkOrderRowDetails.css }
+  WorkOrderGrid.tsx: { fixture: Modules/Maintenance/WorkOrder/WorkOrderGrid.tsx }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/WorkOrderRowDetails.tsx: { snippet: WorkOrderRowDetails.tsx }
+  Modules/Maintenance/WorkOrder/WorkOrderRowDetails.css: { snippet: WorkOrderRowDetails.css }
+  Modules/Maintenance/WorkOrder/WorkOrderGrid.tsx: { snippet: WorkOrderGrid_04.tsx }
+
+video:
+  posterAt: 22
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderRowDetails.tsx", "Modules/Maintenance/WorkOrder/WorkOrderRowDetails.css"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The rows can expand, once the grid tells what to show"
+    hold: 1.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderRowDetails.tsx", "Modules/Maintenance/WorkOrder/WorkOrderRowDetails.css"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add a file for the details"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderRowDetails.tsx
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderRowDetails.css"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderRowDetails.tsx
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - code: 28
+    codeMs: 180
+    editorLine: 19
+    hold: 0
+
+  - code: 32
+    codeMs: 180
+    editorLine: 23
+    hold: 0
+
+  - code: 36
+    codeMs: 180
+    editorLine: 27
+    hold: 0
+
+  - code: 40
+    codeMs: 180
+    editorLine: 31
+    hold: 0
+
+  - code: 41
+    codeMs: 45
+    editorLine: 32
+    hold: 0.4
+
+  - editorLine: 16
+    highlight: ["9-9"]
+    spotlight: "line:9"
+    caption: "It gets the record, and returns an element"
+    hold: 2.2
+
+  - editorLine: 20
+    highlight: ["10-13"]
+    spotlight: "line:10"
+    caption: "Retrieve also returns the parts, which are not in the list"
+    hold: 2.4
+
+  - editorLine: 40
+    highlight: ["28-33"]
+    spotlight: "line:28"
+    caption: "The rest is plain markup: the parts, and their total"
+    hold: 2.2
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderRowDetails.css"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "And a small style file next to it"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderRowDetails.css
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderRowDetails.css
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 5
+    codeMs: 225
+    hold: 0.3
+
+  - click: "node:WorkOrderGrid.tsx"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderGrid.tsx
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderGrid.tsx"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Then give the details to the grid"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 23
+    codeMs: 1035
+    hold: 0.3
+
+  - editorLine: 23
+    highlight: ["15-16"]
+    spotlight: "line:15"
+    caption: "Called before each feature of StartSharp is added to the grid"
+    hold: 2.4
+
+  - editorLine: 24
+    highlight: ["18-20"]
+    spotlight: "line:18"
+    caption: "The rows expand when there is a render option"
+    hold: 2.6

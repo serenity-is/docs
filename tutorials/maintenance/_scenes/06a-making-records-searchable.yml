@@ -1,0 +1,146 @@
+# "Making the Records Searchable" and "Opening a Record in Place" of tutorials/maintenance/06-searching-everywhere.md
+#
+# Preview:  pnpm media --id maintenance/06a-making-records-searchable --preview
+# Render:   pnpm media --id maintenance/06a-making-records-searchable --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 06a-making-records-searchable
+title: Making the equipment and the work orders searchable
+
+edits: "06"
+files:
+  EquipmentRow.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentRow.cs }
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderDialog.tsx: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderDialog.tsx }
+  EquipmentDialog.tsx: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentDialog.tsx }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/WorkOrderDialog.tsx: { snippet: WorkOrderDialog_06a.tsx }
+
+video:
+  posterAt: 5
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: top
+    open: EquipmentRow.cs
+    editorLine: 8
+    highlight: ["8-8"]
+    spotlight: "line:8"
+    caption: "The search finds the pages, but not your records yet"
+    hold: 1.6
+
+  - editorLine: 16
+    edit:
+      file: EquipmentRow.cs
+      find: 'public sealed partial class EquipmentRow'
+      replace: "[GlobalSearch(DisplayFields = [nameof(SerialNo), nameof(Location)])]\npublic sealed partial class EquipmentRow"
+    editMs: 1000
+    highlight: ["8-9"]
+    spotlight: "line:8"
+    caption: "Add the GlobalSearch attribute. It searches the QuickSearch fields"
+    hold: 2.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:WorkOrderRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderRow.cs
+    editorLine: 15
+    highlight: []
+    spotlight: "line:8"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The same for the work orders"
+    hold: 0.6
+
+  - editorLine: 16
+    edit:
+      file: WorkOrderRow.cs
+      find: 'public sealed partial class WorkOrderRow'
+      replace: "[GlobalSearch(DisplayFields = [nameof(EquipmentName), nameof(AssignedUserDisplayName)], ValueField = nameof(Status))]\npublic sealed partial class WorkOrderRow"
+    editMs: 1200
+    highlight: ["8-9"]
+    spotlight: "line:8"
+    caption: "DisplayFields are under the name, and the status is at the end of the line"
+    hold: 2.8
+
+  - click: "node:WorkOrderDialog.tsx"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderDialog.tsx
+    editorLine: 8
+    highlight: []
+    spotlight: "line:1"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Then let every page open the dialog of a record"
+    hold: 0.7
+
+  - editorLine: 8
+    edit:
+      file: WorkOrderDialog.tsx
+      find: 'import { EntityDialog } from "@serenity-is/corelib";'
+      replace: 'import { EntityDialog, type LazyLoadInclude } from "@serenity-is/corelib";'
+    editMs: 600
+    highlight: ["1-1"]
+    spotlight: "line:1"
+    hold: 0.4
+
+  - editorLine: 11
+    edit:
+      file: WorkOrderDialog.tsx
+      find: 'extends EntityDialog<WorkOrderRow, any> {'
+      replace: 'extends EntityDialog<WorkOrderRow, any> implements LazyLoadInclude {'
+    editMs: 800
+    highlight: ["4-4"]
+    spotlight: "line:4"
+    caption: "LazyLoadInclude loads its script when someone opens it"
+    hold: 2.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:EquipmentDialog.tsx"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: keep
+    open: EquipmentDialog.tsx
+    editorLine: 8
+    highlight: []
+    spotlight: "line:1"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "And in the other dialog"
+    hold: 0.5
+
+  - editorLine: 8
+    edit:
+      file: EquipmentDialog.tsx
+      find: 'import { EntityDialog } from "@serenity-is/corelib";'
+      replace: 'import { EntityDialog, type LazyLoadInclude } from "@serenity-is/corelib";'
+    editMs: 600
+    highlight: ["1-1"]
+    spotlight: "line:1"
+    hold: 0.4
+
+  - editorLine: 11
+    edit:
+      file: EquipmentDialog.tsx
+      find: 'extends EntityDialog<EquipmentRow, any> {'
+      replace: 'extends EntityDialog<EquipmentRow, any> implements LazyLoadInclude {'
+    editMs: 800
+    highlight: ["4-4"]
+    spotlight: "line:4"
+    hold: 2.0

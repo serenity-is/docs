@@ -1,0 +1,56 @@
+# The application at the end of chapter 02: names in place of the numbers, the
+# technicians, and the parts in the dialog. Nobody is assigned to a work order
+# yet, as the chapter does it.
+
+extends: "_app"
+
+app:
+  pages:
+    work-orders:
+      columns:
+        - { field: WorkOrderId, title: ID, width: 85, align: right, link: true }
+        - { field: Title, title: Title, width: 311, link: quiet }
+        - { field: EquipmentName, title: Equipment, width: 225 }
+        - { field: DueDate, title: Due Date, width: 123, type: date, sorted: asc }
+        - { field: Status, title: Status, width: 182, values: [Open, In Progress, Waiting for Parts, Completed] }
+        - { field: Priority, title: Priority, width: 101, values: [Low, Normal, High, Critical] }
+        - { field: AssignedUserDisplayName, title: Assigned To, width: 171 }
+        - { field: CompletedDate, title: Completed Date, width: 123, type: date }
+      rows:
+        - { WorkOrderId: 12, Title: Clean the condenser, EquipmentName: Rooftop Air Conditioner, DueDate: 11/03/2026, Status: Completed, Priority: Low, CompletedDate: 11/01/2026 }
+        - { WorkOrderId: 6, Title: Change the oil and the air filter, EquipmentName: Air Compressor, DueDate: 11/18/2026, Status: Completed, Priority: Normal, CompletedDate: 11/16/2026 }
+        - { WorkOrderId: 8, Title: Left fork is bent, EquipmentName: Forklift, DueDate: 11/20/2026, Status: Completed, Priority: High, CompletedDate: 11/23/2026 }
+        - { WorkOrderId: 14, Title: Battery does not hold its charge, EquipmentName: Backup Generator, DueDate: 11/30/2026, Status: Completed, Priority: High, CompletedDate: 11/29/2026 }
+        - { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentName: Hydraulic Press, DueDate: 12/14/2026, Status: Waiting for Parts, Priority: Critical }
+        - { WorkOrderId: 7, Title: Brakes are weak with a full load, EquipmentName: Forklift, DueDate: 12/17/2026, Status: In Progress, Priority: Critical }
+        - { WorkOrderId: 11, Title: Meeting room on the 2nd floor is too warm, EquipmentName: Rooftop Air Conditioner, DueDate: 12/17/2026, Status: Open, Priority: Normal }
+        - { WorkOrderId: 1, Title: Spindle makes a grinding noise, EquipmentName: CNC Milling Machine, DueDate: 12/18/2026, Status: In Progress, Priority: Critical }
+        - { WorkOrderId: 15, Title: Remote control loses its connection, EquipmentName: Overhead Crane, DueDate: 12/19/2026, Status: In Progress, Priority: High }
+        - { WorkOrderId: 2, Title: Coolant is leaking under the machine, EquipmentName: CNC Milling Machine, DueDate: 12/20/2026, Status: Open, Priority: High }
+        - { WorkOrderId: 10, Title: Windshield has a crack, EquipmentName: Delivery Van, DueDate: 12/21/2026, Status: Waiting for Parts, Priority: Normal }
+        - { WorkOrderId: 4, Title: Replace the safety light curtain, EquipmentName: Hydraulic Press, DueDate: 12/23/2026, Status: Open, Priority: High }
+        - { WorkOrderId: 13, Title: Monthly test run, EquipmentName: Backup Generator, DueDate: 12/24/2026, Status: Open, Priority: Normal }
+        - { WorkOrderId: 5, Title: Yearly inspection of the pressure tank, EquipmentName: Air Compressor, DueDate: 12/30/2026, Status: Open, Priority: Normal }
+        - { WorkOrderId: 9, Title: Winter tires, EquipmentName: Delivery Van, DueDate: 01/07/2027, Status: Open, Priority: Low }
+        - { WorkOrderId: 16, Title: Yearly inspection of the steel cable, EquipmentName: Overhead Crane, DueDate: 01/17/2027, Status: Open, Priority: Normal }
+
+  dialogs:
+    work-order:
+      fields:
+        - { name: Title, title: Title, required: true }
+        - { name: Description, title: Description, editor: textarea, rows: 3 }
+        - { name: EquipmentId, title: Equipment, editor: lookup, required: true, half: true, inplace: true }
+        - { name: AssignedUserId, title: Assigned To, editor: lookup, half: true }
+        - { name: Status, title: Status, editor: enum, required: true, half: true, default: Open }
+        - { name: Priority, title: Priority, editor: enum, required: true, half: true, default: Normal }
+        - { name: ReportedDate, title: Reported Date, editor: date, required: true, half: true }
+        - { name: DueDate, title: Due Date, editor: date, half: true }
+        - name: PartList
+          title: Parts
+          editor: grid
+          entity: Maintenance.WorkOrderPartsEditor
+          columns:
+            - { field: PartName, title: Part Name, width: 246 }
+            - { field: Quantity, title: Quantity, width: 139, align: right }
+            - { field: UnitPrice, title: Unit Price, width: 139, align: right }
+            - { field: LineTotal, title: Line Total, width: 160, align: right }

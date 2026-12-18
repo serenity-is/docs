@@ -1,0 +1,61 @@
+# The "What Maria Sees" part of tutorials/maintenance/07-notes-and-mentions.md
+#
+# Preview:  pnpm media --id maintenance/07c-what-maria-sees --preview
+# Render:   pnpm media --id maintenance/07c-what-maria-sees --publish
+
+extends: ["_defaults", "_app-07"]
+id: 07c-what-maria-sees
+title: The bell of the technician, and the note it opens
+
+video:
+  posterAt: 5
+
+budgets:
+  maxDuration: 18
+  maxBytes: 2_500_000
+
+# what a technician sees: no administration, and no dashboards
+app:
+  administration: false
+  menu:
+    - { title: Dashboard, icon: fa fa-tachometer }
+    - title: Maintenance
+      icon: fa fa-wrench
+      items:
+        - { title: Work Orders, icon: fa fa-clipboard, page: work-orders }
+        - { title: Equipment, icon: fa fa-cogs }
+  notifications:
+    - { by: admin, hue: 5, text: "**admin** mentioned you in a note on **Brakes are weak with a full load**", excerpt: "@Maria Lopez the brake pads are in stock, can you change them today?", when: now, source: Notes }
+  dialogs:
+    work-order:
+      records:
+        7:
+          notes:
+            - { by: admin, hue: 1, when: 1 minute ago, mention: Maria Lopez, text: "the brake pads are in stock, can you change them today?" }
+
+mock: { page: work-orders }
+
+steps:
+  - spotlight: ".s-notifications-bell"
+    caption: "Maria has a new notification"
+    hold: 1.8
+
+  - click: ".s-notifications-bell"
+    mock: { inbox: true }
+    spotlight: null
+    caption: null
+    hold: 0.3
+
+  - spotlight: ".s-notifications"
+    caption: "Who mentioned her, where, and the note itself"
+    hold: 2.8
+
+  - click: ".s-notification-open"
+    mock: { inbox: null, dialog: { id: work-order, record: 7, tab: Notes }, app: { notifications: [] } }
+    spotlight: null
+    caption: null
+    hold: 0.4
+
+  - spotlight: ".s-comment-list"
+    caption: "It opens the note in the work order"
+    hold: 2.6

@@ -1,0 +1,277 @@
+# "Editing the Parts in the Grid" to "Setting the Completed Date" of tutorials/maintenance/02-statuses-technicians-and-parts.md
+#
+# Preview:  pnpm media --id maintenance/02d-editing-the-parts --preview
+# Render:   pnpm media --id maintenance/02d-editing-the-parts --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 02d-editing-the-parts
+title: Editing the parts in the grid of the dialog
+
+edits: "02"
+files:
+  WorkOrderPartRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrderPart/WorkOrderPartRow.cs }
+  WorkOrderPartColumns.cs: { fixture: Modules/Maintenance/WorkOrderPart/WorkOrderPartColumns.cs }
+  WorkOrderPartsEditor.ts: { fixture: Modules/Maintenance/WorkOrderPart/WorkOrderPartsEditor.ts }
+  WorkOrderForm.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderForm.cs }
+  WorkOrderDialog.tsx: { fixture: Modules/Maintenance/WorkOrder/WorkOrderDialog.tsx }
+  WorkOrderColumns.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderColumns.cs }
+  WorkOrderSaveHandler.cs: { fixture: Modules/Maintenance/WorkOrder/RequestHandlers/WorkOrderSaveHandler.cs }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrderPart/WorkOrderPartColumns.cs: { snippet: WorkOrderPartColumns.cs }
+  Modules/Maintenance/WorkOrderPart/WorkOrderPartsEditor.ts: { snippet: WorkOrderPartsEditor.ts }
+  Modules/Maintenance/WorkOrder/WorkOrderForm.cs: { snippet: WorkOrderForm_02.cs }
+  Modules/Maintenance/WorkOrder/WorkOrderDialog.tsx: { snippet: WorkOrderDialog_02.tsx }
+  Modules/Maintenance/WorkOrder/WorkOrderColumns.cs: { snippet: WorkOrderColumns_02d.cs }
+  Modules/Maintenance/WorkOrder/RequestHandlers/WorkOrderSaveHandler.cs: { snippet: WorkOrderSaveHandler_02.cs }
+
+video:
+  posterAt: 16
+
+budgets:
+  maxDuration: 70
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"], exclude: ["Modules/Maintenance/WorkOrderPart/WorkOrderPartColumns.cs", "Modules/Maintenance/WorkOrderPart/WorkOrderPartsEditor.ts"] }
+    treeScroll: top
+    open: WorkOrderPartRow.cs
+    spotlight: "node:WorkOrderPart"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The parts are edited in a grid, which needs its columns first"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"], exclude: ["Modules/Maintenance/WorkOrderPart/WorkOrderPartColumns.cs", "Modules/Maintenance/WorkOrderPart/WorkOrderPartsEditor.ts"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrderPart", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add the columns"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrderPart\\" }
+    type: WorkOrderPartColumns.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"], exclude: ["Modules/Maintenance/WorkOrderPart/WorkOrderPartsEditor.ts"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderPartColumns.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 17
+    codeMs: 765
+    hold: 0.3
+
+  - editorLine: 18
+    highlight: ["15-16"]
+    spotlight: "line:15"
+    caption: "RowEditActions is the column of the delete button"
+    hold: 2.2
+
+  - bottomTab: Output
+    output:
+      - "Build succeeded."
+      - "    0 Warning(s)"
+      - "    0 Error(s)"
+    highlight: []
+    spotlight: output
+    caption: "Build the project, which makes the TypeScript classes of the columns"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"], exclude: ["Modules/Maintenance/WorkOrderPart/WorkOrderPartsEditor.ts"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrderPart", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Then the editor, in TypeScript"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrderPart\\" }
+    type: WorkOrderPartsEditor.ts
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderPartsEditor.ts
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - code: 28
+    codeMs: 180
+    editorLine: 19
+    hold: 0
+
+  - code: 32
+    codeMs: 180
+    editorLine: 23
+    hold: 0
+
+  - code: 34
+    codeMs: 90
+    editorLine: 25
+    hold: 0.4
+
+  - editorLine: 26
+    highlight: ["16-19"]
+    spotlight: "line:16"
+    caption: "GridEditController makes the cells editable, with an empty row at the end"
+    hold: 2.2
+
+  - editorLine: 32
+    highlight: ["24-25"]
+    spotlight: "line:24"
+    caption: "The total is updated as you type"
+    hold: 2.0
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: top
+    bottomTab: Error List
+    highlight: []
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Now put the dialog together"
+    hold: 0.7
+
+  - click: "node:WorkOrderForm.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: keep
+    open: WorkOrderForm.cs
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderForm.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Replace the form"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 20
+    codeMs: 900
+    hold: 0.3
+
+  - editorLine: 17
+    highlight: ["10-10"]
+    spotlight: "line:10"
+    caption: "Two columns, and the parts at the end"
+    hold: 2.2
+
+  - editorLine: 21
+    highlight: ["18-19"]
+    spotlight: "line:18"
+    caption: "The attribute of the editor is generated from the TypeScript class"
+    hold: 2.2
+
+  - click: "node:WorkOrderDialog.tsx"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: keep
+    open: WorkOrderDialog.tsx
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderDialog.tsx"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Finish an open cell before saving"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 19
+    codeMs: 855
+    hold: 0.3
+
+  - editorLine: 20
+    highlight: ["13-17"]
+    spotlight: "line:13"
+    caption: "Save waits for a cell that is still being edited"
+    hold: 2.2
+
+  - click: "node:WorkOrderColumns.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: keep
+    open: WorkOrderColumns.cs
+    reveal: null
+    editorLine: 22
+    highlight: []
+    spotlight: "line:16"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The columns have the names now"
+    hold: 0.4
+
+  - editorLine: 22
+    edit:
+      file: WorkOrderColumns.cs
+      find: 'public int? Status {'
+      replace: 'public WorkOrderStatus? Status {'
+    editMs: 500
+    highlight: ["16-16"]
+    spotlight: "line:16"
+    hold: 0.3
+
+  - editorLine: 22
+    edit:
+      file: WorkOrderColumns.cs
+      find: 'public int? Priority {'
+      replace: 'public WorkOrderPriority? Priority {'
+    editMs: 500
+    highlight: ["17-17"]
+    spotlight: "line:17"
+    hold: 1.0
+
+  - click: "node:WorkOrderSaveHandler.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: keep
+    open: WorkOrderSaveHandler.cs
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderSaveHandler.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Set the completed date on the server"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 20
+    codeMs: 900
+    hold: 0.3
+
+  - editorLine: 21
+    highlight: ["18-18"]
+    spotlight: "line:18"
+    caption: "It is today when a work order gets completed, and empty when it is reopened"
+    hold: 2.2

@@ -1,0 +1,156 @@
+# The migrations of tutorials/maintenance/01-equipment-and-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/01a-creating-the-tables --preview
+# Render:   pnpm media --id maintenance/01a-creating-the-tables --publish
+
+extends: "_defaults"
+id: 01a-creating-the-tables
+title: Creating the tables and their sample data with migrations
+
+edits: "01"
+files:
+  DefaultDB_20141103_1400_Initial.cs: { fixture: Migrations/DefaultDB/DefaultDB_20141103_1400_Initial.cs }
+  DefaultDB_20261218_1145_Maintenance.cs: { fixture: Migrations/DefaultDB/DefaultDB_20261218_1145_Maintenance.cs }
+  DefaultDB_20261218_1150_MaintenanceData.cs: { fixture: Migrations/DefaultDB/DefaultDB_20261218_1150_MaintenanceData.cs }
+
+video:
+  posterAt: 15
+
+budgets:
+  maxDuration: 46
+  maxBytes: 2_500_000
+
+steps:
+  - tree: { exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1145_Maintenance.cs", "Migrations/DefaultDB/DefaultDB_20261218_1150_MaintenanceData.cs", "Modules/Maintenance"] }
+    treeScroll: top
+    open: DefaultDB_20141103_1400_Initial.cs
+    spotlight: "node:DefaultDB"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The migrations of the application are in Migrations/DefaultDB"
+    hold: 1.8
+
+  - contextMenu: { target: "node:DefaultDB", menu: folder }
+    spotlight: "node:DefaultDB"
+    pointerAt: { x: 0.42, y: 0.5 }
+    click: true
+    caption: "Add a new item to the folder"
+    hold: 0.7
+
+  - contextMenu: { target: "node:DefaultDB", menu: folder, focus: "Add", submenu: true }
+    spotlight: "menuitem:Add"
+    pointerAt: { x: 0.42, y: 0.5 }
+    hold: 0.6
+
+  - contextMenu: { target: "node:DefaultDB", menu: folder, focus: "New Item...", submenu: true }
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    hold: 0.7
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "" }
+    type: DefaultDB_20261218_1145_Maintenance.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    caption: "The date and time in the name keep the migrations in order"
+    hold: 1.0
+
+  - tree: { exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1150_MaintenanceData.cs", "Modules/Maintenance"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: DefaultDB_20261218_1145_Maintenance.cs
+    reveal: 0
+    highlight: []
+    spotlight: "node:DefaultDB_20261218_1145_Maintenance.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The first migration creates the tables"
+    hold: 0.8
+
+  - code: 18
+    codeMs: 1500
+    spotlight: null
+    caption: null
+    hold: 0.4
+
+  - highlight: ["10-17"]
+    spotlight: "line:10"
+    caption: "The machines, with a unique serial number"
+    hold: 2.0
+
+  - code: 33
+    codeMs: 1300
+    editorLine: 33
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.4
+
+  - highlight: ["23-24", "27-28"]
+    spotlight: "line:27"
+    caption: "A work order refers to a machine, and to the user who does the job"
+    hold: 2.6
+
+  # the second file, without walking through the menus again
+  - contextMenu: { target: "node:DefaultDB", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add a second migration for the sample data"
+    hold: 0.8
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "" }
+    type: DefaultDB_20261218_1150_MaintenanceData.cs
+    typeSpeed: 18
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    caption: "Its time is later, so it runs after the first one"
+    hold: 0.8
+
+  - tree: { exclude: ["Modules/Maintenance"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: DefaultDB_20261218_1150_MaintenanceData.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.3
+
+  - code: 39
+    codeMs: 1800
+    hold: 0.4
+
+  - highlight: ["22-26"]
+    spotlight: "line:25"
+    caption: "The dates are days from today, so some work orders are always overdue"
+    hold: 2.6
+
+  - click: "#tb-start"
+    highlight: []
+    debug: running
+    spotlight: "#tb-start"
+    pointerAt: { x: 0.5, y: 0.5 }
+    caption: "Run the application once"
+    hold: 1.0
+
+  - bottomTab: Output
+    output:
+      - "20261218114500: DefaultDB_20261218_1145_Maintenance migrating"
+      - "CreateTable Equipment"
+      - "CreateTable WorkOrders"
+      - "20261218114500: DefaultDB_20261218_1145_Maintenance migrated"
+      - "20261218115000: DefaultDB_20261218_1150_MaintenanceData migrating"
+      - "-> 24 Insert operations completed"
+      - "20261218115000: DefaultDB_20261218_1150_MaintenanceData migrated"
+      - "Now listening on: http://localhost:5000"
+      - "Application started. Press Ctrl+C to shut down."
+    caption: "It runs both migrations when it starts. Then stop it again"
+    spotlight: output
+    hold: 3.0

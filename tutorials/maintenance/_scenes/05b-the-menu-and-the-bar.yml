@@ -1,0 +1,181 @@
+# "The Menu and the Bar" of tutorials/maintenance/05-acting-on-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/05b-the-menu-and-the-bar --preview
+# Render:   pnpm media --id maintenance/05b-the-menu-and-the-bar --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 05b-the-menu-and-the-bar
+title: Adding a menu to the rows, and a bar for the checked ones
+
+edits: "05"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderGrid.tsx: { fixture: Modules/Maintenance/WorkOrder/WorkOrderGrid.tsx }
+  WorkOrderColumns.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderColumns.cs }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/WorkOrderGrid.tsx: { snippet: WorkOrderGrid_05.tsx }
+  Modules/Maintenance/WorkOrder/WorkOrderColumns.cs: { snippet: WorkOrderColumns_05b.cs }
+
+video:
+  posterAt: 14
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:WorkOrderGrid.tsx"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The grid gets a menu for a row, and a bar for the checked rows"
+    hold: 1.6
+
+  - click: "node:WorkOrderGrid.tsx"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderGrid.tsx
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderGrid.tsx"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Replace the grid"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - code: 28
+    codeMs: 180
+    editorLine: 19
+    hold: 0
+
+  - code: 32
+    codeMs: 180
+    editorLine: 23
+    hold: 0
+
+  - code: 36
+    codeMs: 180
+    editorLine: 27
+    hold: 0
+
+  - code: 40
+    codeMs: 180
+    editorLine: 31
+    hold: 0
+
+  - code: 44
+    codeMs: 180
+    editorLine: 35
+    hold: 0
+
+  - code: 48
+    codeMs: 180
+    editorLine: 39
+    hold: 0
+
+  - code: 52
+    codeMs: 180
+    editorLine: 43
+    hold: 0
+
+  - code: 56
+    codeMs: 180
+    editorLine: 47
+    hold: 0
+
+  - code: 60
+    codeMs: 180
+    editorLine: 51
+    hold: 0
+
+  - code: 64
+    codeMs: 180
+    editorLine: 55
+    hold: 0
+
+  - code: 68
+    codeMs: 180
+    editorLine: 59
+    hold: 0
+
+  - code: 72
+    codeMs: 180
+    editorLine: 63
+    hold: 0
+
+  - code: 76
+    codeMs: 180
+    editorLine: 67
+    hold: 0
+
+  - code: 80
+    codeMs: 180
+    editorLine: 71
+    hold: 0
+
+  - code: 81
+    codeMs: 45
+    editorLine: 72
+    hold: 0.4
+
+  - editorLine: 35
+    highlight: ["23-28"]
+    spotlight: "line:23"
+    caption: "Both features are enabled, and wait for their actions"
+    hold: 2.2
+
+  - editorLine: 44
+    highlight: ["34-37"]
+    spotlight: "line:34"
+    caption: "A completed work order does not have this one"
+    hold: 2.2
+
+  - editorLine: 61
+    highlight: ["49-54"]
+    spotlight: "line:49"
+    caption: "The bar has the same actions, for all the checked rows"
+    hold: 2.4
+
+  - editorLine: 74
+    highlight: ["63-67"]
+    spotlight: "line:63"
+    caption: "Both call the same methods, with one ID or many"
+    hold: 2.4
+
+  - editorLine: 82
+    highlight: ["74-77"]
+    spotlight: "line:74"
+    caption: "And the service updates them all at once"
+    hold: 2.2
+
+  - click: "node:WorkOrderColumns.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderColumns.cs
+    reveal: null
+    editorLine: 12
+    highlight: []
+    spotlight: "line:5"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The rows need check boxes"
+    hold: 0.6
+
+  - editorLine: 15
+    edit:
+      file: WorkOrderColumns.cs
+      find: "public class WorkOrderColumns\n{\n"
+      replace: "public class WorkOrderColumns\n{\n    [RowSelectionColumn, PinToStart]\n    public string? RowSelection { get; set; }\n"
+    editMs: 800
+    highlight: ["7-8"]
+    spotlight: "line:7"
+    caption: "PinToStart keeps them in view when the grid scrolls"
+    hold: 2.8

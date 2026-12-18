@@ -1,0 +1,63 @@
+# "Quick Filters" of tutorials/maintenance/03-finding-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/03c-quick-filters --preview
+# Render:   pnpm media --id maintenance/03c-quick-filters --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 03c-quick-filters
+title: Adding quick filters for the status and the technician
+
+edits: "03"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderColumns.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderColumns.cs }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/WorkOrderColumns.cs: { snippet: WorkOrderColumns_03.cs }
+
+video:
+  posterAt: 6
+
+budgets:
+  maxDuration: 30
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:WorkOrderColumns.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The quick filters are attributes of the columns"
+    hold: 1.2
+
+  - click: "node:WorkOrderColumns.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderColumns.cs
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderColumns.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Replace the columns"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 21
+    codeMs: 945
+    hold: 0.3
+
+  - editorLine: 22
+    highlight: ["15-16"]
+    spotlight: "line:15"
+    caption: "A filter for the status, with the names of the enumeration"
+    hold: 2.2
+
+  - editorLine: 22
+    highlight: ["18-19"]
+    spotlight: "line:18"
+    caption: "And one for the technician, with the same list as the dialog"
+    hold: 2.8

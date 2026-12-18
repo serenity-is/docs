@@ -1,0 +1,33 @@
+# The "The Hover Card" part of tutorials/maintenance/04-seeing-more-in-the-grid.md
+#
+# Preview:  pnpm media --id maintenance/04d-the-hover-card --preview
+# Render:   pnpm media --id maintenance/04d-the-hover-card --publish
+
+extends: ["_defaults", "_app-04"]
+id: 04d-the-hover-card
+title: The card of a machine over the list
+
+video:
+  posterAt: 5
+
+budgets:
+  maxDuration: 12
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - hover: ".sg-main.grid-canvas .slick-row:nth-child(5) .s-record-trigger"
+    caption: "Wait on the name of a machine"
+    hold: 1.2
+
+  - mock: { row: { card: 3 } }
+    spotlight: ".s-record-popup"
+    caption: "The press has two open work orders, and one of them is overdue"
+    hold: 3.4
+
+  - hover: ".s-page-header .title-text"
+    mock: { row: null }
+    spotlight: null
+    caption: null
+    hold: 0.8

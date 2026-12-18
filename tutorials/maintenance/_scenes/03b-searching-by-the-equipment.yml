@@ -1,0 +1,52 @@
+# "Searching by the Equipment" of tutorials/maintenance/03-finding-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/03b-searching-by-the-equipment --preview
+# Render:   pnpm media --id maintenance/03b-searching-by-the-equipment --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 03b-searching-by-the-equipment
+title: Searching the work orders by their equipment
+
+edits: "03"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+
+video:
+  posterAt: 4
+
+budgets:
+  maxDuration: 30
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    editorLine: 46
+    highlight: ["46-47"]
+    spotlight: "line:46"
+    caption: "The search looks at the title only"
+    hold: 1.6
+
+  - editorLine: 53
+    edit:
+      file: WorkOrderRow.cs
+      find: '[DisplayText("Equipment"), Origin(jEquipment, nameof(EquipmentRow.Name))]'
+      replace: '[DisplayText("Equipment"), Origin(jEquipment, nameof(EquipmentRow.Name)), QuickSearch]'
+    editMs: 800
+    highlight: ["46-46"]
+    spotlight: "line:46"
+    caption: "QuickSearch makes it look at the name of the equipment too"
+    hold: 2.0
+
+  - editorLine: 57
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public string? EquipmentName { get => fields.EquipmentName[this]; set => fields.EquipmentName[this] = value; }'
+      replace: "    public string? EquipmentName { get => fields.EquipmentName[this]; set => fields.EquipmentName[this] = value; }\n\n    [DisplayText(\"Serial No\"), Origin(jEquipment, nameof(EquipmentRow.SerialNo)), QuickSearch]\n    public string? EquipmentSerialNo { get => fields.EquipmentSerialNo[this]; set => fields.EquipmentSerialNo[this] = value; }"
+    editMs: 1100
+    highlight: ["49-50"]
+    spotlight: "line:49"
+    caption: "And at its serial number, which needs no column in the grid"
+    hold: 2.8

@@ -1,0 +1,120 @@
+# "Publishing It" and "The Address in the Emails" of tutorials/maintenance/08-telling-the-technician.md
+#
+# Preview:  pnpm media --id maintenance/08b-publishing-it --preview
+# Render:   pnpm media --id maintenance/08b-publishing-it --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 08b-publishing-it
+title: Publishing the notification when a work order gets another technician
+
+edits: "08"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderSaveHandler.cs: { fixture: Modules/Maintenance/WorkOrder/RequestHandlers/WorkOrderSaveHandler.cs }
+  appsettings.Development.json: { stage: before, fixture: appsettings.Development.json }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/RequestHandlers/WorkOrderSaveHandler.cs: { snippet: WorkOrderSaveHandler_08.cs }
+
+video:
+  posterAt: 12
+
+budgets:
+  maxDuration: 50
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:WorkOrderSaveHandler.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The save handler knows when the technician changes"
+    hold: 1.6
+
+  - click: "node:WorkOrderSaveHandler.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/RequestHandlers"] }
+    treeScroll: keep
+    open: WorkOrderSaveHandler.cs
+    editorLine: 1
+    highlight: []
+    reveal: 0
+    spotlight: "node:WorkOrderSaveHandler.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Replace its content"
+    hold: 0.9
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - code: 28
+    codeMs: 180
+    editorLine: 19
+    hold: 0
+
+  - code: 32
+    codeMs: 180
+    editorLine: 23
+    hold: 0
+
+  - code: 36
+    codeMs: 180
+    editorLine: 27
+    hold: 0
+
+  - code: 39
+    codeMs: 135
+    editorLine: 30
+    hold: 0.4
+
+  - editorLine: 30
+    highlight: ["21-23"]
+    spotlight: "line:21"
+    caption: "AfterSaveAsync runs when the record is written"
+    hold: 2.0
+
+  - editorLine: 34
+    highlight: ["25-27"]
+    spotlight: "line:25"
+    caption: "Nobody hears of it unless the technician is another one"
+    hold: 2.4
+
+  - editorLine: 40
+    highlight: ["30-33"]
+    spotlight: "line:30"
+    caption: "It is published with the save, so a rollback cancels it"
+    hold: 2.4
+
+  - tree: { expand: ["Modules"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:appsettings.Development.json"
+    tree: { expand: ["Modules"] }
+    treeScroll: keep
+    open: appsettings.Development.json
+    reveal: null
+    editorLine: 16
+    highlight: []
+    spotlight: "line:14"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The links of the emails need the address of the site"
+    hold: 0.9
+
+  - editorLine: 19
+    edit:
+      file: appsettings.Development.json
+      find: '  "StartNodeScripts"'
+      replace: "  \"EnvironmentSettings\": {\n    \"SiteExternalUrl\": \"http://localhost:5000\"\n  },\n  \"StartNodeScripts\""
+    editMs: 1200
+    highlight: ["14-17"]
+    spotlight: "line:14"
+    caption: "They are sent in the background, with no request to take it from"
+    hold: 2.8

@@ -1,0 +1,68 @@
+# The "Trying It" part of tutorials/maintenance/01-equipment-and-work-orders.md
+#
+# Preview:  pnpm media --id 01d-trying-the-pages --preview
+# Render:   pnpm media --id 01d-trying-the-pages --publish
+
+extends: ["_defaults", "_app"]
+id: 01d-trying-the-pages
+title: Opening the generated work orders page
+
+video:
+  posterAt: 5.5
+
+budgets:
+  maxDuration: 30
+  maxBytes: 2_500_000
+
+mock: { page: work-orders, theme: carbon }
+
+steps:
+  - spotlight: '.s-sidebar-link-text:text-is("Work Orders")'
+    caption: "The generated page is in the menu"
+    hold: 2.0
+
+  - spotlight: ".s-DataGrid"
+    caption: "The sample work orders, the ones that are due first at the top"
+    hold: 2.4
+
+  # opens in place of the grid
+  - click: '.slick-row .l1 a:text-is("Pressure drops while pressing")'
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: 2, Status: 3, Priority: 4, ReportedDate: 12/06/2026, DueDate: 12/14/2026 } } }
+    spotlight: null
+    caption: "A click on the title opens it in the place of the grid"
+    hold: 2.0
+
+  - click: ".next-record-button"
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 7, Title: Brakes are weak with a full load, EquipmentId: 4, Status: 2, Priority: 4, ReportedDate: 12/16/2026, DueDate: 12/17/2026 } } }
+    spotlight: ".record-navigation-button"
+    caption: "The arrows go to the next work order of the list"
+    hold: 1.8
+
+  - click: ".panel-titlebar-close"
+    mock: { dialog: null }
+    spotlight: null
+    caption: null
+    hold: 0.8
+
+  - click: '.slick-header-column[data-id="Priority"] .s-header-menu-button:not(.s-header-filter-button)'
+    mock: { search: { menu: Priority } }
+    caption: "The menu of a column sorts, groups, pins and filters"
+    hold: 2.2
+
+  - click: ".s-app-header .s-theme-selection-link"
+    mock: { search: null, open: theme-menu }
+    caption: "The brush icon changes the theme"
+    hold: 1.2
+
+  - click: '.s-app-header [data-theme="azure"]'
+    mock: { theme: azure, open: null }
+    hold: 1.6
+
+  - click: ".s-app-header .s-theme-selection-link"
+    mock: { open: theme-menu }
+    hold: 0.4
+
+  - click: '.s-app-header [data-theme="carbon"]'
+    mock: { theme: carbon, open: null }
+    caption: null
+    hold: 1.0

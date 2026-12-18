@@ -1,0 +1,94 @@
+# The "Trying It" part of tutorials/maintenance/05-acting-on-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/05c-assigning-many --preview
+# Render:   pnpm media --id maintenance/05c-assigning-many --publish
+
+extends: ["_defaults", "_app-05"]
+id: 05c-assigning-many
+title: Assigning one work order from its menu, and three with the bar
+
+video:
+  posterAt: 17
+
+budgets:
+  maxDuration: 38
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - hover: ".sg-end.grid-canvas .slick-row:nth-child(10) .s-row-actions-button"
+    caption: "Point at a row, and click the button at its end"
+    hold: 0.9
+
+  - click: ".sg-end.grid-canvas .slick-row:nth-child(10) .s-row-actions-button"
+    mock: { row: { menu: 2 } }
+    spotlight: ".s-row-actions-menu"
+    caption: "The menu of a work order"
+    hold: 1.4
+
+  - click: ".s-row-actions-menu .dropdown-item:nth-child(2)"
+    mock: { row: null, dialog: { id: assign, title: Assign Work Order, new: false } }
+    spotlight: null
+    caption: "Assign it to Kevin"
+    hold: 0.7
+
+  - click: '[data-field="AssignedUserId"]'
+    mock: { row: null, dialog: { id: assign, title: Assign Work Order, new: false, dropdown: { field: AssignedUserId, items: [admin, Kevin Moore, Maria Lopez], current: Kevin Moore } } }
+    hold: 0.8
+
+  - click: '.select2-result-label:text-is("Kevin Moore")'
+    mock: { row: null, dialog: { id: assign, title: Assign Work Order, values: { AssignedUserId: Kevin Moore }, focus: AssignedUserId } }
+    hold: 0.6
+
+  - click: ".modal .btn-info"
+    mock:
+      row: null
+      dialog: null
+      toast: 1 work order assigned.
+      app: { pages: { work-orders: { rows: { 2: { AssignedUserDisplayName: Kevin Moore } } } } }
+    spotlight: null
+    caption: null
+    hold: 1.4
+
+  - click: ".sg-start.grid-canvas .slick-row:nth-child(5) .select-item"
+    mock: { row: { checked: [3] }, toast: null }
+    hold: 0.4
+
+  - click: ".sg-start.grid-canvas .slick-row:nth-child(7) .select-item"
+    mock: { row: { checked: [3, 11] }, toast: null }
+    hold: 0.4
+
+  - click: ".sg-start.grid-canvas .slick-row:nth-child(12) .select-item"
+    mock: { row: { checked: [3, 11, 4] }, toast: null }
+    spotlight: ".checked-row-actions-bar"
+    caption: "Check a few rows, and the bar appears"
+    hold: 1.8
+
+  - click: ".checked-row-actions-bar .btn-primary"
+    mock: { row: { checked: [3, 11, 4] }, dialog: { id: assign, title: Assign 3 Work Orders, new: false } }
+    spotlight: null
+    caption: "The same dialog, for three of them"
+    hold: 1.0
+
+  - click: '[data-field="AssignedUserId"]'
+    mock: { row: { checked: [3, 11, 4] }, dialog: { id: assign, title: Assign 3 Work Orders, new: false, dropdown: { field: AssignedUserId, items: [admin, Kevin Moore, Maria Lopez], current: Maria Lopez } } }
+    hold: 0.8
+
+  - click: '.select2-result-label:text-is("Maria Lopez")'
+    mock: { row: { checked: [3, 11, 4] }, dialog: { id: assign, title: Assign 3 Work Orders, values: { AssignedUserId: Maria Lopez }, focus: AssignedUserId } }
+    hold: 0.6
+
+  - click: ".modal .btn-info"
+    mock:
+      row: null
+      dialog: null
+      toast: 3 work orders assigned.
+      app: { pages: { work-orders: { rows: { 3: { AssignedUserDisplayName: Maria Lopez }, 11: { AssignedUserDisplayName: Maria Lopez }, 4: { AssignedUserDisplayName: Maria Lopez } } } } }
+    spotlight: null
+    caption: null
+    hold: 1.4
+
+  - mock: { scroll: end, toast: null }
+    caption: "All of them are assigned, and the check boxes stay in view"
+    hold: 3.0

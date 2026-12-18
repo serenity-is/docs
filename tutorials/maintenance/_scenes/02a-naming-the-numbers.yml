@@ -1,0 +1,326 @@
+# "Naming the Numbers" of tutorials/maintenance/02-statuses-technicians-and-parts.md
+#
+# Preview:  pnpm media --id maintenance/02a-naming-the-numbers --preview
+# Render:   pnpm media --id maintenance/02a-naming-the-numbers --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 02a-naming-the-numbers
+title: Giving names to the numbers with enumerations
+
+edits: "02"
+files:
+  EquipmentRow.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentRow.cs }
+  EquipmentCategory.cs: { fixture: Modules/Maintenance/Equipment/EquipmentCategory.cs }
+  EquipmentColumns.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentColumns.cs }
+  EquipmentForm.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentForm.cs }
+  WorkOrderStatus.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderStatus.cs }
+  WorkOrderPriority.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderPriority.cs }
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+
+fixtureFiles:
+  Modules/Maintenance/Equipment/EquipmentCategory.cs: { snippet: EquipmentCategory.cs }
+  Modules/Maintenance/WorkOrder/WorkOrderStatus.cs: { snippet: WorkOrderStatus.cs }
+  Modules/Maintenance/WorkOrder/WorkOrderPriority.cs: { snippet: WorkOrderPriority.cs }
+
+# SQLite has no sizes, see 01b-generating-the-pages.yml
+fixtureEdits:
+  - file: Modules/Maintenance/WorkOrderPart/WorkOrderPartRow.cs
+    find: '[DisplayText("Part Name"), NotNull'
+    replace: '[DisplayText("Part Name"), Size(100), NotNull'
+  - file: Modules/Maintenance/WorkOrderPart/WorkOrderPartRow.cs
+    find: '[DisplayText("Quantity"), NotNull]'
+    replace: '[DisplayText("Quantity"), Size(18), Scale(2), NotNull]'
+  - file: Modules/Maintenance/WorkOrderPart/WorkOrderPartRow.cs
+    find: '[DisplayText("Unit Price"), NotNull]'
+    replace: '[DisplayText("Unit Price"), Size(18), Scale(2), NotNull]'
+
+video:
+  posterAt: 9
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/Equipment/EquipmentCategory.cs", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: top
+    open: EquipmentRow.cs
+    highlight: ["19-20"]
+    spotlight: "line:20"
+    caption: "The category is only a number"
+    hold: 1.8
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/Equipment/EquipmentCategory.cs", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:Equipment", menu: folder }
+    click: true
+    spotlight: "node:Equipment"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add an enumeration next to the row"
+    hold: 0.7
+
+  - contextMenu: { target: "node:Equipment", menu: folder, focus: "Add", submenu: true }
+    spotlight: "menuitem:Add"
+    pointerAt: { x: 0.42, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/Equipment/EquipmentCategory.cs", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:Equipment", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add an enumeration next to the row"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "Equipment\\" }
+    type: EquipmentCategory.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: EquipmentCategory.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 11
+    codeMs: 495
+    hold: 0.3
+
+  - editorLine: 12
+    highlight: ["7-10"]
+    spotlight: "line:7"
+    caption: "The values are the numbers in the database, with a name for each"
+    hold: 2.2
+
+  - click: "node:EquipmentRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    open: EquipmentRow.cs
+    reveal: null
+    editorLine: 26
+    highlight: []
+    spotlight: "line:19"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Use it in the row"
+    hold: 1.1
+
+  - editorLine: 27
+    edit:
+      file: EquipmentRow.cs
+      find: 'public int? Category {'
+      replace: 'public EquipmentCategory? Category {'
+    editMs: 800
+    highlight: ["20-20"]
+    spotlight: "line:20"
+    caption: "The category is an EquipmentCategory now"
+    hold: 1.4
+
+  - editorLine: 23
+    edit:
+      file: EquipmentRow.cs
+      find: 'Size(30), NotNull]'
+      replace: 'Size(30), NotNull, QuickSearch]'
+    editMs: 800
+    highlight: ["16-16"]
+    spotlight: "line:16"
+    caption: "QuickSearch finds a machine by its serial number"
+    hold: 1.4
+
+  - editorLine: 31
+    edit:
+      file: EquipmentRow.cs
+      find: '[DisplayText("Photo"), Size(200)]'
+      replace: "[DisplayText(\"Photo\"), Size(200)]\n    [ImageUploadEditor(FilenameFormat = \"Equipment/Photo/~\")]"
+    editMs: 800
+    highlight: ["29-29"]
+    spotlight: "line:29"
+    caption: "The photo can be uploaded"
+    hold: 1.6
+
+  - click: "node:EquipmentColumns.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    open: EquipmentColumns.cs
+    editorLine: 16
+    highlight: []
+    spotlight: "line:12"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The columns and the form have the type too"
+    hold: 0.5
+
+  - editorLine: 16
+    edit:
+      file: EquipmentColumns.cs
+      find: 'public int? Category {'
+      replace: 'public EquipmentCategory? Category {'
+    editMs: 500
+    highlight: ["12-12"]
+    spotlight: "line:12"
+    hold: 0.3
+
+  - editorLine: 15
+    edit:
+      file: EquipmentColumns.cs
+      find: "    public string? Photo { get; set; }\n"
+      replace: ''
+    editMs: 500
+    highlight: ["14-14"]
+    spotlight: "line:14"
+    caption: "Leave out the name of the photo file"
+    hold: 0.9
+
+  - click: "node:EquipmentForm.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    open: EquipmentForm.cs
+    editorLine: 13
+    highlight: []
+    spotlight: "line:9"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "And the same in the form"
+    hold: 0.3
+
+  - editorLine: 13
+    edit:
+      file: EquipmentForm.cs
+      find: 'public int? Category {'
+      replace: 'public EquipmentCategory? Category {'
+    editMs: 500
+    highlight: ["9-9"]
+    spotlight: "line:9"
+    hold: 0.8
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: top
+    highlight: []
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The same for the work orders"
+    hold: 0.8
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderStatus.cs", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "One for the statuses..."
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderStatus.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderStatus.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 12
+    codeMs: 540
+    hold: 0.3
+
+  - editorLine: 13
+    highlight: ["7-8"]
+    spotlight: "line:7"
+    caption: "DescriptionText is what the users see"
+    hold: 2.2
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart", "Modules/Maintenance/WorkOrder/WorkOrderPriority.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "...and one for the priorities"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderPriority.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderPriority.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 10
+    codeMs: 450
+    hold: 0.3
+
+  - click: "node:WorkOrderRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: keep
+    open: WorkOrderRow.cs
+    reveal: null
+    editorLine: 32
+    highlight: []
+    spotlight: "line:25"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Use both in WorkOrderRow.cs"
+    hold: 0.7
+
+  - editorLine: 33
+    edit:
+      file: WorkOrderRow.cs
+      find: "[DisplayText(\"Status\"), NotNull]\n    public int? Status"
+      replace: "[DisplayText(\"Status\"), NotNull, DefaultValue(WorkOrderStatus.Open)]\n    public WorkOrderStatus? Status"
+    editMs: 800
+    highlight: ["25-26"]
+    spotlight: "line:25"
+    caption: "A new work order is open..."
+    hold: 1.4
+
+  - editorLine: 36
+    edit:
+      file: WorkOrderRow.cs
+      find: "[DisplayText(\"Priority\"), NotNull]\n    public int? Priority"
+      replace: "[DisplayText(\"Priority\"), NotNull, DefaultValue(WorkOrderPriority.Normal)]\n    public WorkOrderPriority? Priority"
+    editMs: 800
+    highlight: ["28-29"]
+    spotlight: "line:28"
+    caption: "...and has a normal priority"
+    hold: 2.4

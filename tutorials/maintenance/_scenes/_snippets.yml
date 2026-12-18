@@ -1,0 +1,29 @@
+# Where each snippet comes from, see tutorials/movies/_scenes/_snippets.yml.
+
+DefaultDB_20261218_1145_Maintenance.cs: 01-equipment-and-work-orders.md#maintenance-migration-snippet
+DefaultDB_20261218_1150_MaintenanceData.cs: 01-equipment-and-work-orders.md#maintenance-data-migration-snippet
+MaintenanceNavigation.cs: 01-equipment-and-work-orders.md#maintenance-navigation-snippet
+WorkOrderColumns_01.cs: 01-equipment-and-work-orders.md#work-order-columns-01-snippet
+EquipmentCategory.cs: 02-statuses-technicians-and-parts.md#equipment-category-snippet
+WorkOrderStatus.cs: 02-statuses-technicians-and-parts.md#work-order-status-snippet
+WorkOrderPriority.cs: 02-statuses-technicians-and-parts.md#work-order-priority-snippet
+DefaultDB_20261218_1200_WorkOrderParts.cs: 02-statuses-technicians-and-parts.md#work-order-parts-migration-snippet
+WorkOrderPartColumns.cs: 02-statuses-technicians-and-parts.md#work-order-part-columns-snippet
+WorkOrderPartsEditor.ts: 02-statuses-technicians-and-parts.md#work-order-parts-editor-snippet
+WorkOrderForm_02.cs: 02-statuses-technicians-and-parts.md#work-order-form-02-snippet
+WorkOrderDialog_02.tsx: 02-statuses-technicians-and-parts.md#work-order-dialog-02-snippet
+WorkOrderSaveHandler_02.cs: 02-statuses-technicians-and-parts.md#work-order-save-handler-02-snippet
+WorkOrderColumns_03.cs: 03-finding-work-orders.md#work-order-columns-03-snippet
+WorkOrderRowDetails.tsx: 04-seeing-more-in-the-grid.md#work-order-row-details-snippet
+WorkOrderRowDetails.css: 04-seeing-more-in-the-grid.md#work-order-row-details-css-snippet
+WorkOrderGrid_04.tsx: 04-seeing-more-in-the-grid.md#work-order-grid-04-snippet
+EquipmentSummaryRequest.cs: 04-seeing-more-in-the-grid.md#equipment-summary-request-snippet
+EquipmentSummaryResponse.cs: 04-seeing-more-in-the-grid.md#equipment-summary-response-snippet
+EquipmentHoverCard.ts: 04-seeing-more-in-the-grid.md#equipment-hover-card-snippet
+WorkOrderBulkUpdateRequest.cs: 05-acting-on-work-orders.md#work-order-bulk-update-request-snippet
+WorkOrderAssignForm.cs: 05-acting-on-work-orders.md#work-order-assign-form-snippet
+WorkOrderAssignDialog.tsx: 05-acting-on-work-orders.md#work-order-assign-dialog-snippet
+WorkOrderGrid_05.tsx: 05-acting-on-work-orders.md#work-order-grid-05-snippet
+WorkOrderAssignedData.cs: 08-telling-the-technician.md#work-order-assigned-data-snippet
+WorkOrderAssignedNotification.cs: 08-telling-the-technician.md#work-order-assigned-notification-snippet
+WorkOrderSaveHandler_08.cs: 08-telling-the-technician.md#work-order-save-handler-08-snippet

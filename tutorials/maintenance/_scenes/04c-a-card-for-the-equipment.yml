@@ -1,0 +1,245 @@
+# "A Summary of the Equipment" and "The Hover Card" of tutorials/maintenance/04-seeing-more-in-the-grid.md
+#
+# Preview:  pnpm media --id maintenance/04c-a-card-for-the-equipment --preview
+# Render:   pnpm media --id maintenance/04c-a-card-for-the-equipment --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 04c-a-card-for-the-equipment
+title: A service for the summary of the equipment, and the card that shows it
+
+edits: "04"
+files:
+  EquipmentEndpoint.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentEndpoint.cs }
+  EquipmentSummaryRequest.cs: { fixture: Modules/Maintenance/Equipment/EquipmentSummaryRequest.cs }
+  EquipmentSummaryResponse.cs: { fixture: Modules/Maintenance/Equipment/EquipmentSummaryResponse.cs }
+  EquipmentHoverCard.ts: { fixture: Modules/Maintenance/Equipment/EquipmentHoverCard.ts }
+  WorkOrderColumns.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderColumns.cs }
+
+fixtureFiles:
+  Modules/Maintenance/Equipment/EquipmentSummaryRequest.cs: { snippet: EquipmentSummaryRequest.cs }
+  Modules/Maintenance/Equipment/EquipmentSummaryResponse.cs: { snippet: EquipmentSummaryResponse.cs }
+  Modules/Maintenance/Equipment/EquipmentHoverCard.ts: { snippet: EquipmentHoverCard.ts }
+  Modules/Maintenance/WorkOrder/WorkOrderColumns.cs: { snippet: WorkOrderColumns_04c.cs }
+
+video:
+  posterAt: 22
+
+budgets:
+  maxDuration: 75
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentSummaryRequest.cs", "Modules/Maintenance/Equipment/EquipmentSummaryResponse.cs", "Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: top
+    open: EquipmentEndpoint.cs
+    spotlight: "node:Equipment"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The card needs a service, with a request and a response"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentSummaryRequest.cs", "Modules/Maintenance/Equipment/EquipmentSummaryResponse.cs", "Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: keep
+    contextMenu: { target: "node:Equipment", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The request has the ID of the equipment"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "Equipment\\" }
+    type: EquipmentSummaryRequest.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentSummaryResponse.cs", "Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: EquipmentSummaryRequest.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 6
+    codeMs: 270
+    hold: 0.3
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentSummaryResponse.cs", "Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: keep
+    contextMenu: { target: "node:Equipment", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The response has what the card shows"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "Equipment\\" }
+    type: EquipmentSummaryResponse.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: EquipmentSummaryResponse.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 11
+    codeMs: 495
+    hold: 0.3
+
+  - click: "node:EquipmentEndpoint.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: keep
+    open: EquipmentEndpoint.cs
+    reveal: null
+    editorLine: 57
+    highlight: []
+    spotlight: "node:EquipmentEndpoint.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add a method to the endpoint"
+    hold: 1.0
+
+  - editorLine: 65
+    edit:
+      file: EquipmentEndpoint.cs
+      find: "\".xlsx\");\n    }\n"
+      replace: "\".xlsx\");\n    }\n\n    [HttpPost, AuthorizeRetrieve(typeof(MyRow))]\n    public async Task<EquipmentSummaryResponse> Summary(IDbConnection connection, EquipmentSummaryRequest request,\n        CancellationToken cancellationToken = default)\n    {\n        var response = new EquipmentSummaryResponse();\n        var equipment = request.EquipmentId == null ? null :\n            await connection.TryByIdAsync<MyRow>(request.EquipmentId, cancellationToken);\n        if (equipment == null)\n            return response;\n\n        var fld = WorkOrderRow.Fields;\n        var workOrders = await connection.ListAsync<WorkOrderRow>(q => q\n            .Select(fld.Status, fld.DueDate, fld.CompletedDate)\n            .Where(fld.EquipmentId == request.EquipmentId.Value), cancellationToken);\n        var open = workOrders.Where(x => x.Status != WorkOrderStatus.Completed);\n\n        response.Name = equipment.Name;\n        response.SerialNo = equipment.SerialNo;\n        response.Location = equipment.Location;\n        response.OpenCount = open.Count();\n        response.OverdueCount = open.Count(x => x.DueDate < DateTime.Today);\n        response.LastCompleted = workOrders.Max(x => x.CompletedDate);\n        return response;\n    }\n"
+    editMs: 2600
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.5
+
+  - editorLine: 65
+    highlight: ["58-58"]
+    spotlight: "line:58"
+    caption: "Open to the same users as the dialog"
+    hold: 2.2
+
+  - editorLine: 79
+    highlight: ["69-72"]
+    spotlight: "line:69"
+    caption: "It loads the work orders of the equipment, and counts them"
+    hold: 2.4
+
+  - bottomTab: Output
+    output:
+      - "Build succeeded."
+      - "    0 Warning(s)"
+      - "    0 Error(s)"
+    highlight: []
+    spotlight: output
+    caption: "Build the project, which makes the TypeScript types of the service"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"], exclude: ["Modules/Maintenance/Equipment/EquipmentHoverCard.ts"] }
+    treeScroll: keep
+    contextMenu: { target: "node:Equipment", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Now the card, in TypeScript"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "Equipment\\" }
+    type: EquipmentHoverCard.ts
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: EquipmentHoverCard.ts
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - editorLine: 16
+    highlight: ["8-9"]
+    spotlight: "line:8"
+    caption: "load calls the service by the ID"
+    hold: 2.2
+
+  - editorLine: 27
+    highlight: ["17-22"]
+    spotlight: "line:17"
+    caption: "getContent tells what to show; the layout is the one of all cards"
+    hold: 2.6
+
+  - bottomTab: Output
+    output:
+      - "Build succeeded."
+      - "    0 Warning(s)"
+      - "    0 Error(s)"
+    highlight: []
+    spotlight: output
+    caption: "Build once more, which makes an attribute for the card"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    bottomTab: Error List
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:WorkOrderColumns.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderColumns.cs
+    reveal: null
+    editorLine: 18
+    highlight: []
+    spotlight: "line:11"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add it to the column of the equipment"
+    hold: 0.7
+
+  - editorLine: 18
+    edit:
+      file: WorkOrderColumns.cs
+      find: '[Width(180)]'
+      replace: '[Width(180), EquipmentHoverCard]'
+    editMs: 800
+    highlight: ["11-11"]
+    spotlight: "line:11"
+    caption: "It gets the ID from EquipmentId, as the column is joined through it"
+    hold: 2.8

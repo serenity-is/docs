@@ -1,0 +1,187 @@
+# "Creating the Parts Table" of tutorials/maintenance/02-statuses-technicians-and-parts.md
+#
+# Preview:  pnpm media --id maintenance/02c-creating-the-parts --preview
+# Render:   pnpm media --id maintenance/02c-creating-the-parts --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 02c-creating-the-parts
+title: Creating the table of the parts and its row
+
+edits: "02"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  DefaultDB_20261218_1200_WorkOrderParts.cs: { fixture: Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs }
+  WorkOrderPartRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrderPart/WorkOrderPartRow.cs }
+
+fixtureFiles:
+  Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs: { snippet: DefaultDB_20261218_1200_WorkOrderParts.cs }
+
+video:
+  posterAt: 30
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Migrations", "Migrations/DefaultDB"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:DefaultDB"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "A work order can have any number of parts, so they need a table"
+    hold: 1.8
+
+  - tree: { expand: ["Migrations", "Migrations/DefaultDB"], exclude: ["Migrations/DefaultDB/DefaultDB_20261218_1200_WorkOrderParts.cs", "Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: keep
+    contextMenu: { target: "node:DefaultDB", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add a migration"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "DefaultDB\\" }
+    type: DefaultDB_20261218_1200_WorkOrderParts.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Migrations", "Migrations/DefaultDB"], exclude: ["Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: DefaultDB_20261218_1200_WorkOrderParts.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 18
+    codeMs: 810
+    hold: 0.3
+
+  - editorLine: 19
+    highlight: ["12-13"]
+    spotlight: "line:12"
+    caption: "Each part belongs to a work order"
+    hold: 2.2
+
+  - click: "#tb-start"
+    highlight: []
+    debug: running
+    spotlight: "#tb-start"
+    pointerAt: { x: 0.5, y: 0.5 }
+    caption: "Run the application once, to create the table"
+    hold: 0.8
+
+  - bottomTab: Output
+    output:
+      - "20261218120000: DefaultDB_20261218_1200_WorkOrderParts migrating"
+      - "CreateTable WorkOrderParts"
+      - "20261218120000: DefaultDB_20261218_1200_WorkOrderParts migrated"
+      - "Now listening on: http://localhost:5000"
+      - "Application started. Press Ctrl+C to shut down."
+    spotlight: output
+    hold: 1.8
+
+  - debug: "off"
+    terminal: { open: true }
+    bottomHeight: 430
+    reveal: null
+    type: dotnet sergen g --connection-key Default --table dbo.WorkOrderParts --module Maintenance --identifier WorkOrderPart --permission Maintenance:General --what R
+    typeSpeed: 22
+    spotlight: terminal
+    caption: "Stop it, and generate only the row: the parts need no page of their own"
+    hold: 1.2
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"] }
+    terminal: { open: false }
+    bottomHeight: null
+    bottomTab: Error List
+    treeScroll: top
+    spotlight: "node:WorkOrderPart"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Sergen added the row class"
+    hold: 0.9
+
+  - click: "node:WorkOrderPartRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrderPart"] }
+    treeScroll: keep
+    open: WorkOrderPartRow.cs
+    editorLine: 28
+    highlight: []
+    spotlight: "line:21"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "A few things to add to the numbers"
+    hold: 0.8
+
+  - editorLine: 28
+    edit:
+      file: WorkOrderPartRow.cs
+      find: '[DisplayText("Quantity"), Size(18), Scale(2), NotNull]'
+      replace: '[DisplayText("Quantity"), Size(18), Scale(2), NotNull, DefaultValue(1), AlignRight]'
+    editMs: 800
+    highlight: ["21-21"]
+    spotlight: "line:21"
+    caption: "One part, unless told otherwise"
+    hold: 1.2
+
+  - editorLine: 29
+    edit:
+      file: WorkOrderPartRow.cs
+      find: '[DisplayText("Unit Price"), Size(18), Scale(2), NotNull]'
+      replace: '[DisplayText("Unit Price"), Size(18), Scale(2), NotNull, DisplayFormat("#,##0.00"), AlignRight]'
+    editMs: 800
+    highlight: ["24-24"]
+    spotlight: "line:24"
+    caption: "The format of the price"
+    hold: 1.0
+
+  - editorLine: 33
+    edit:
+      file: WorkOrderPartRow.cs
+      find: "    public decimal? UnitPrice { get => fields.UnitPrice[this]; set => fields.UnitPrice[this] = value; }\n"
+      replace: "    public decimal? UnitPrice { get => fields.UnitPrice[this]; set => fields.UnitPrice[this] = value; }\n\n    [DisplayText(\"Line Total\"), Expression(\"(T0.[Quantity] * T0.[UnitPrice])\"), MinSelectLevel(SelectLevel.List)]\n    [DisplayFormat(\"#,##0.00\"), AlignRight]\n    public decimal? LineTotal { get => fields.LineTotal[this]; set => fields.LineTotal[this] = value; }\n"
+    editMs: 1200
+    highlight: ["27-29"]
+    spotlight: "line:27"
+    caption: "The total is not in the table: the database calculates it when it reads the parts"
+    hold: 2.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:WorkOrderRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderRow.cs
+    editorLine: 51
+    highlight: []
+    spotlight: "line:50"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Then add the list of the parts to the work order"
+    hold: 0.7
+
+  - editorLine: 54
+    edit:
+      file: WorkOrderRow.cs
+      find: '    public string? AssignedUserDisplayName { get => fields.AssignedUserDisplayName[this]; set => fields.AssignedUserDisplayName[this] = value; }'
+      replace: "    public string? AssignedUserDisplayName { get => fields.AssignedUserDisplayName[this]; set => fields.AssignedUserDisplayName[this] = value; }\n\n    [DisplayText(\"Parts\"), MasterDetailRelation(nameof(WorkOrderPartRow.WorkOrderId)), NotMapped]\n    public List<WorkOrderPartRow>? PartList { get => fields.PartList[this]; set => fields.PartList[this] = value; }"
+    editMs: 1100
+    highlight: ["52-53"]
+    spotlight: "line:52"
+    caption: "MasterDetailRelation loads, saves and deletes the parts with their work order"
+    hold: 2.8

@@ -1,0 +1,31 @@
+# Defaults shared by the maintenance tutorial scenes, see
+# tutorials/movies/_scenes/_defaults.yml for how `extends` works.
+
+projectFixture:
+  template: startsharp
+  package: Serenity.Pro.Templates
+  name: MaintenanceTutorial
+  directory: MaintenanceTutorial.Web
+  solution: "Solution 'MaintenanceTutorial' (1 of 1 project)"
+  project: MaintenanceTutorial.Web
+  # for the template snapshot of 00, the same as in _fixture.yml
+  args: ["-dm", "false", "-ec", "false", "-mt", "false", "-wl", "false", "-dx", "false"]
+
+stage:
+  theme: vs-dark
+  title: MaintenanceTutorial - Microsoft Visual Studio
+  solution: MaintenanceTutorial.Web
+
+video:
+  width: 1400
+  height: 900
+  fps: 24
+  tail: 0.8
+
+# each page has a folder of its own in img
+output:
+  mp4: ../img/{page}/{id}.mp4
+  webp: null
+  poster: ../img/{page}/{id}-poster.webp
+
+chrome: browser

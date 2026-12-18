@@ -1,0 +1,31 @@
+# The application in chapter 09, which changes nothing in it: the history of the
+# work order that the parts were added to in chapter 02, and assigned in 02 and 05.
+
+extends: "_app-08"
+
+app:
+  pages:
+    work-orders:
+      rows:
+        13: { AssignedUserDisplayName: Kevin Moore }
+  dialogs:
+    work-order:
+      records:
+        3:
+          values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, AssignedUserId: Maria Lopez, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }
+          lists:
+            PartList:
+              - { PartName: Pressure valve, Quantity: 2, UnitPrice: "86.00", LineTotal: "172.00" }
+          history:
+            - { action: Update, summary: Changed assigned to, by: admin, at: "14:00:05", changes: [[Assigned To, null, maria]] }
+            - action: Update
+              summary: Changed assigned to, Work Order Part Pressure valve
+              by: admin
+              at: "12:44:59"
+              changes:
+                - [Assigned To, null, kevin]
+                - [Pressure valve · Work Order Part Id, "1"]
+                - [Pressure valve · Work Order, Pressure drops while pressing]
+                - [Pressure valve · Part Name, Pressure valve]
+                - [Pressure valve · Quantity, "2"]
+                - [Pressure valve · Unit Price, "86"]

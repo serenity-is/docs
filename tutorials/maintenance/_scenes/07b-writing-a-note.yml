@@ -1,0 +1,63 @@
+# The "Writing a Note" part of tutorials/maintenance/07-notes-and-mentions.md
+#
+# Preview:  pnpm media --id maintenance/07b-writing-a-note --preview
+# Render:   pnpm media --id maintenance/07b-writing-a-note --publish
+
+extends: ["_defaults", "_app-07"]
+id: 07b-writing-a-note
+title: Writing a note that mentions a technician
+
+video:
+  posterAt: 11
+
+budgets:
+  maxDuration: 30
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - click: '.s-EditLink:text-is("Brakes are weak with a full load")'
+    mock: { dialog: { id: work-order, record: 7 } }
+    hold: 0.3
+
+  - spotlight: ".property-tabs"
+    caption: "The dialog has tabs for its notes and history"
+    hold: 2.0
+
+  - click: '[data-tabkey="Notes"]'
+    mock: { dialog: { id: work-order, record: 7, tab: Notes } }
+    spotlight: null
+    caption: null
+    hold: 0.6
+
+  - click: ".mock-note-input"
+    mock: { dialog: { id: work-order, record: 7, tab: Notes, draft: {} } }
+    pointerAt: { x: 0.5, y: 0.75 }
+    hold: 0.3
+
+  - into: ".mock-note-input"
+    pointerAt: { x: 0.5, y: 0.75 }
+    type: "@@mar"
+    typeSpeed: 220
+    caption: "Type @ and a few letters, to mention someone"
+    hold: 1.2
+
+  - mock: { dialog: { id: work-order, record: 7, tab: Notes, draft: { mention: Maria Lopez } } }
+    caption: "Enter accepts her"
+    hold: 0.8
+
+  - into: ".mock-note-input"
+    pointerAt: { x: 0.5, y: 0.75 }
+    type: "the brake pads are in stock, can you change them today?"
+    typeSpeed: 38
+    caption: null
+    hold: 0.5
+
+  - click: ".s-comment-submit"
+    mock: { dialog: { id: work-order, record: 7, tab: Notes, draft: {} }, app: { dialogs: { work-order: { records: { 7: { notes: [{ by: You, name: admin, hue: 1, when: just now, mention: Maria Lopez, text: "the brake pads are in stock, can you change them today?" }] } } } } } }
+    hold: 0.2
+
+  - spotlight: ".s-comment-list"
+    caption: "It is saved at once, and Maria is told"
+    hold: 2.8

@@ -1,0 +1,150 @@
+# "The Type of the Notification" of tutorials/maintenance/08-telling-the-technician.md
+#
+# Preview:  pnpm media --id maintenance/08a-a-notification-of-your-own --preview
+# Render:   pnpm media --id maintenance/08a-a-notification-of-your-own --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 08a-a-notification-of-your-own
+title: The type of a notification, with its data and its text
+
+edits: "08"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderAssignedData.cs: { fixture: Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedData.cs }
+  WorkOrderAssignedNotification.cs: { fixture: Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedNotification.cs }
+  Startup.cs: { stage: before, fixture: Initialization/Startup.cs }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedData.cs: { snippet: WorkOrderAssignedData.cs }
+  Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedNotification.cs: { snippet: WorkOrderAssignedNotification.cs }
+
+video:
+  posterAt: 18
+
+budgets:
+  maxDuration: 50
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Notifications"], exclude: ["Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedData.cs", "Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedNotification.cs"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The technician should hear of a new work order"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Notifications"], exclude: ["Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedData.cs", "Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedNotification.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add its data, in a new Notifications folder"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: Notifications/WorkOrderAssignedData.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Notifications"], exclude: ["Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedNotification.cs"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderAssignedData.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 6
+    codeMs: 270
+    hold: 0.3
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Notifications"], exclude: ["Modules/Maintenance/WorkOrder/Notifications/WorkOrderAssignedNotification.cs"] }
+    treeScroll: keep
+    contextMenu: { target: "node:Notifications", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Then the type of the notification"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "Notifications\\" }
+    type: WorkOrderAssignedNotification.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder", "Modules/Maintenance/WorkOrder/Notifications"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderAssignedNotification.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 18
+    codeMs: 810
+    hold: 0.3
+
+  - editorLine: 18
+    highlight: ["11-11"]
+    spotlight: "line:11"
+    caption: "The email is off for a new type, and this turns it on"
+    hold: 2.4
+
+  - editorLine: 19
+    highlight: ["13-16"]
+    spotlight: "line:13"
+    caption: "The text is written when someone reads it, with the current title"
+    hold: 2.6
+
+  - tree: { expand: ["Modules", "Initialization"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:Startup.cs"
+    tree: { expand: ["Modules", "Initialization"] }
+    treeScroll: keep
+    open: Startup.cs
+    reveal: null
+    editorLine: 129
+    highlight: []
+    spotlight: "line:122"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Register it"
+    hold: 0.6
+
+  - editorLine: 130
+    edit:
+      file: Startup.cs
+      find: "        services.AddNotifications();\n"
+      replace: "        services.AddNotifications();\n        services.AddNotificationType<Maintenance.WorkOrderAssignedNotification>();\n"
+    editMs: 900
+    highlight: ["123-123"]
+    spotlight: "line:123"
+    caption: "Below the line that adds the notifications"
+    hold: 2.4

@@ -1,0 +1,53 @@
+# The "Trying It" part of tutorials/maintenance/08-telling-the-technician.md
+#
+# Preview:  pnpm media --id maintenance/08c-what-kevin-sees --preview
+# Render:   pnpm media --id maintenance/08c-what-kevin-sees --publish
+
+extends: ["_defaults", "_app-08"]
+id: 08c-what-kevin-sees
+title: Assigning a work order, and the notification of the technician
+
+video:
+  posterAt: 13
+
+budgets:
+  maxDuration: 26
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - click: '.s-EditLink:text-is("Monthly test run")'
+    mock: { dialog: { id: work-order, record: 13 } }
+    caption: "Assign a work order to Kevin"
+    hold: 0.8
+
+  - click: '[data-field="AssignedUserId"]'
+    mock: { dialog: { id: work-order, record: 13, dropdown: { field: AssignedUserId, items: [admin, Kevin Moore, Maria Lopez], current: Kevin Moore } } }
+    hold: 0.7
+
+  - click: '.select2-result-label:text-is("Kevin Moore")'
+    mock: { dialog: { id: work-order, record: 13, values: { AssignedUserId: Kevin Moore }, focus: AssignedUserId } }
+    hold: 0.5
+
+  - click: ".save-and-close-button"
+    mock: { dialog: null, app: { pages: { work-orders: { rows: { 13: { AssignedUserDisplayName: Kevin Moore } } } } } }
+    caption: null
+    hold: 0.8
+
+  - mock:
+      app: { administration: false, notifications: [{ by: admin, hue: 5, text: "**admin** assigned **Monthly test run** to you", when: now }],
+        menu: [{ title: Dashboard, icon: fa fa-tachometer }, { title: Maintenance, icon: fa fa-wrench, items: [{ title: Work Orders, icon: fa fa-clipboard, page: work-orders }, { title: Equipment, icon: fa fa-cogs }] }] }
+    spotlight: ".s-notifications-bell"
+    caption: "This is the screen of Kevin, after a moment"
+    hold: 2.2
+
+  - click: ".s-notifications-bell"
+    mock: { inbox: true }
+    spotlight: null
+    caption: null
+    hold: 0.3
+
+  - spotlight: ".s-notifications"
+    caption: "Your own notification, with the title of the work order"
+    hold: 3.0

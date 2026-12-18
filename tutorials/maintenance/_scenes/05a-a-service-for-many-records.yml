@@ -1,0 +1,202 @@
+# "A Service for Many Records" and "A Dialog to Choose the Technician" of tutorials/maintenance/05-acting-on-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/05a-a-service-for-many-records --preview
+# Render:   pnpm media --id maintenance/05a-a-service-for-many-records --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 05a-a-service-for-many-records
+title: A service that updates many work orders, and a dialog to choose the technician
+
+edits: "05"
+files:
+  WorkOrderEndpoint.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderEndpoint.cs }
+  WorkOrderBulkUpdateRequest.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderBulkUpdateRequest.cs }
+  WorkOrderAssignForm.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs }
+  WorkOrderAssignDialog.tsx: { fixture: Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/WorkOrderBulkUpdateRequest.cs: { snippet: WorkOrderBulkUpdateRequest.cs }
+  Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs: { snippet: WorkOrderAssignForm.cs }
+  Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx: { snippet: WorkOrderAssignDialog.tsx }
+
+video:
+  posterAt: 20
+
+budgets:
+  maxDuration: 60
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderBulkUpdateRequest.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: top
+    open: WorkOrderEndpoint.cs
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "One service assigns or completes any number of work orders"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderBulkUpdateRequest.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Its request has the IDs, and what to change"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderBulkUpdateRequest.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderBulkUpdateRequest.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 8
+    codeMs: 360
+    hold: 0.3
+
+  - click: "node:WorkOrderEndpoint.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: keep
+    open: WorkOrderEndpoint.cs
+    reveal: null
+    editorLine: 57
+    highlight: []
+    spotlight: "node:WorkOrderEndpoint.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Add a method to the endpoint"
+    hold: 1.0
+
+  - editorLine: 65
+    edit:
+      file: WorkOrderEndpoint.cs
+      find: "\".xlsx\");\n    }\n"
+      replace: "\".xlsx\");\n    }\n\n    [HttpPost, AuthorizeUpdate(typeof(MyRow))]\n    public async Task<ServiceResponse> BulkUpdate(IUnitOfWork uow, WorkOrderBulkUpdateRequest request,\n        [FromServices] IWorkOrderSaveHandler handler, CancellationToken cancellationToken = default)\n    {\n        foreach (var id in request.WorkOrderIds ?? [])\n        {\n            var row = new MyRow();\n            if (request.AssignedUserId != null)\n                row.AssignedUserId = request.AssignedUserId;\n            if (request.Status != null)\n                row.Status = request.Status;\n\n            await handler.UpdateAsync(uow, new SaveRequest<MyRow> { EntityId = id, Entity = row }, cancellationToken);\n        }\n\n        return new ServiceResponse();\n    }\n"
+    editMs: 2600
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.5
+
+  - editorLine: 75
+    highlight: ["70-70"]
+    spotlight: "line:70"
+    caption: "Each record is saved by the save handler, so its rules apply"
+    hold: 2.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderAssignForm.cs", "Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The dialog has a form with one field"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderAssignForm.cs
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderAssignForm.cs
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 9
+    codeMs: 405
+    hold: 0.3
+
+  - editorLine: 10
+    highlight: ["7-8"]
+    spotlight: "line:7"
+    caption: "Required here, though the row allows a work order without a technician"
+    hold: 2.2
+
+  - bottomTab: Output
+    output:
+      - "Build succeeded."
+      - "    0 Warning(s)"
+      - "    0 Error(s)"
+    highlight: []
+    spotlight: output
+    caption: "Build the project, which makes the TypeScript types"
+    hold: 1.6
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"], exclude: ["Modules/Maintenance/WorkOrder/WorkOrderAssignDialog.tsx"] }
+    treeScroll: keep
+    contextMenu: { target: "node:WorkOrder", menu: folder, focus: "New Item...", submenu: true }
+    highlight: []
+    spotlight: "menuitem:New Item..."
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Then the dialog"
+    hold: 0.6
+
+  - contextMenu: null
+    click: "menuitem:New Item..."
+    addItem: { name: "", folder: "WorkOrder\\" }
+    type: WorkOrderAssignDialog.tsx
+    typeSpeed: 22
+    into: addItem.name
+    spotlight: "#ai-name"
+    pointerAt: { x: 0.5, y: 0.5 }
+    hold: 0.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    click: "#ai-add"
+    addItem: null
+    open: WorkOrderAssignDialog.tsx
+    editorLine: 1
+    reveal: 0
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - spotlight: null
+    caption: null
+    code: 24
+    codeMs: 1080
+    hold: 0.3
+
+  - editorLine: 16
+    highlight: ["9-9"]
+    spotlight: "line:9"
+    caption: "A PropertyDialog has OK and Cancel, and saves nothing"
+    hold: 2.2
+
+  - editorLine: 25
+    highlight: ["21-21"]
+    spotlight: "line:21"
+    caption: "It gives the technician to the code that opened it"
+    hold: 2.6

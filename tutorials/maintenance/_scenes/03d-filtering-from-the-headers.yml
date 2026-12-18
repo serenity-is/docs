@@ -1,0 +1,45 @@
+# The "Filtering from the Headers" part of tutorials/maintenance/03-finding-work-orders.md
+#
+# Preview:  pnpm media --id 03d-filtering-from-the-headers --preview
+# Render:   pnpm media --id 03d-filtering-from-the-headers --publish
+
+extends: ["_defaults", "_app-03"]
+id: 03d-filtering-from-the-headers
+title: Filtering by the priority from its column header
+
+video:
+  posterAt: 6
+
+budgets:
+  maxDuration: 20
+  maxBytes: 2_000_000
+
+mock: { page: work-orders }
+
+steps:
+  - hover: '.slick-header-column[data-id="Priority"]'
+    caption: "Point at the header, and open its menu"
+    hold: 0.8
+
+  - click: '.slick-header-column[data-id="Priority"] .s-header-menu-button:not(.s-header-filter-button)'
+    mock: { search: { menu: Priority } }
+    hold: 1.4
+
+  - click: '.s-header-menu [data-action="edit-column-filter"]'
+    mock: { search: { filter: { column: Priority } } }
+    caption: "The funnel lists the values of the column"
+    hold: 1.0
+
+  - click: '.s-header-filter-menu [data-value="High"]'
+    mock: { search: { filter: { column: Priority, checked: [High] } } }
+    hold: 0.3
+
+  - click: '.s-header-filter-menu [data-value="Critical"]'
+    mock: { search: { filter: { column: Priority, checked: [High, Critical] } } }
+    hold: 0.6
+
+  - click: ".s-header-filter-menu .btn-success"
+    mock: { search: { text: "priority in (High, Critical)", only: [8, 14, 3, 7, 1, 15, 2, 4], filtered: [Priority] } }
+    spotlight: ".s-grid-query-bar"
+    caption: "The query bar has the same filter as text"
+    hold: 3.0

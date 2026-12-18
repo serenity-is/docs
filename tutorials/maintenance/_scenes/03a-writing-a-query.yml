@@ -1,0 +1,71 @@
+# The "Writing a Query" part of tutorials/maintenance/03-finding-work-orders.md
+#
+# Preview:  pnpm media --id 03a-writing-a-query --preview
+# Render:   pnpm media --id 03a-writing-a-query --publish
+#
+# The list under the bar is generated as the query bar makes it, see
+# packages/app-mock/app/startsharp-query-list.ts.
+
+extends: ["_defaults", "_app-03"]
+id: 03a-writing-a-query
+title: Finding the overdue work orders with a query
+
+video:
+  posterAt: 10
+
+budgets:
+  maxDuration: 34
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - click: ".s-grid-query-bar-input"
+    mock: { search: { list: true } }
+    caption: "The query bar lists the fields you can filter by"
+    hold: 2.2
+
+  - into: ".s-grid-query-bar-input"
+    type: "status "
+    typeSpeed: 110
+    caption: "It suggests what can come next: the operators..."
+    hold: 1.4
+
+  - into: ".s-grid-query-bar-input"
+    type: "!= "
+    typeSpeed: 130
+    caption: "...then the values, here the statuses"
+    hold: 1.6
+
+  - into: ".s-grid-query-bar-input"
+    type: "completed and "
+    typeSpeed: 80
+    hold: 0.8
+
+  - into: ".s-grid-query-bar-input"
+    type: "due_date < today"
+    typeSpeed: 100
+    caption: "Dates can be relative, so this is right every day"
+    hold: 1.4
+
+  # Enter
+  - mock: { search: { text: "status != completed and due_date < today", applied: true, only: [3, 7, 11], filtered: [DueDate, Status] } }
+    spotlight: ".s-DataGrid"
+    caption: "Enter applies it: three work orders are overdue"
+    hold: 2.6
+
+  - click: ".s-grid-query-bar-clear"
+    mock: { search: { list: true } }
+    spotlight: null
+    caption: "When a query has a mistake..."
+    hold: 0.5
+
+  - into: ".s-grid-query-bar-input"
+    type: "status = opne"
+    typeSpeed: 90
+    hold: 0.6
+
+  - mock: { search: { text: "status = opne", error: 'Unknown Status "opne". Use one of: Open, In Progress, Waiting for Parts, Completed.' } }
+    spotlight: ".s-grid-query-bar-message"
+    caption: "...the bar tells what is wrong, and what you can write there"
+    hold: 3.0

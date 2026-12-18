@@ -1,0 +1,14 @@
+# The application at the end of chapter 08. The chapter adds no screen, only the
+# notification that the scene shows.
+
+extends: "_app-07"
+
+app:
+  dialogs:
+    work-order:
+      records:
+        7:
+          notes:
+            - { by: You, name: admin, hue: 1, when: 1 hour ago, mention: Maria Lopez, text: "the brake pads are in stock, can you change them today?" }
+        13:
+          values: { WorkOrderId: 13, Title: Monthly test run, EquipmentId: Backup Generator, Status: Open, Priority: Normal, ReportedDate: 12/17/2026, DueDate: 12/24/2026 }

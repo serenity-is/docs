@@ -1,0 +1,52 @@
+# The "Saving a Query" part of tutorials/maintenance/03-finding-work-orders.md
+#
+# Preview:  pnpm media --id 03e-saving-a-query --preview
+# Render:   pnpm media --id 03e-saving-a-query --publish
+
+extends: ["_defaults", "_app-03"]
+id: 03e-saving-a-query
+title: Saving the query of the overdue work orders
+
+video:
+  posterAt: 6
+
+budgets:
+  maxDuration: 24
+  maxBytes: 2_000_000
+
+mock: { page: work-orders, search: { text: "status != completed and due_date < today", only: [3, 7, 11], filtered: [DueDate, Status] } }
+
+steps:
+  - click: ".s-grid-query-bar-input"
+    mock: { search: { text: "status != completed and due_date < today", applied: true, list: true, only: [3, 7, 11], filtered: [DueDate, Status] } }
+    spotlight: ".s-grid-query-bar-option.kind-save"
+    caption: "Click the applied query again, and save it"
+    hold: 1.8
+
+  - click: ".s-grid-query-bar-option.kind-save"
+    mock: { search: { text: "status != completed and due_date < today", save: {}, only: [3, 7, 11], filtered: [DueDate, Status] } }
+    spotlight: ".s-grid-query-bar-save"
+    caption: "Give it a name"
+    hold: 0.5
+
+  - into: ".s-grid-query-bar-save input"
+    type: Overdue
+    typeSpeed: 90
+    hold: 0.6
+
+  - click: ".s-grid-query-bar-save .btn-primary"
+    mock: { search: { text: "status != completed and due_date < today", only: [3, 7, 11], filtered: [DueDate, Status], saved: [{ name: Overdue, query: "status != Completed and due_date < today" }], toast: 'Saved "Overdue". Pick it from the list of the search bar, or type its name.' } }
+    spotlight: null
+    caption: null
+    hold: 2.0
+
+  - click: ".s-grid-query-bar-clear"
+    mock: { search: { list: true, saved: [{ name: Overdue, query: "status != Completed and due_date < today" }] } }
+    spotlight: ".s-grid-query-bar-group.kind-saved"
+    caption: "Tomorrow morning, it is one click away"
+    hold: 2.0
+
+  - click: ".s-grid-query-bar-option.kind-saved"
+    mock: { search: { text: "status != Completed and due_date < today", only: [3, 7, 11], filtered: [DueDate, Status] } }
+    spotlight: null
+    hold: 2.0

@@ -1,0 +1,586 @@
+{
+  "id": "02e-parts-of-a-work-order",
+  "title": "Assigning a work order and adding a part to it",
+  "poster": "02e-parts-of-a-work-order-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "app": {
+        "product": "startsharp",
+        "title": "MaintenanceTutorial",
+        "today": "2026-12-18",
+        "menu": [
+          {
+            "title": "Dashboard",
+            "icon": "fa fa-tachometer"
+          },
+          {
+            "title": "Maintenance",
+            "icon": "fa fa-wrench",
+            "items": [
+              {
+                "title": "Work Orders",
+                "icon": "fa fa-clipboard",
+                "page": "work-orders"
+              },
+              {
+                "title": "Equipment",
+                "icon": "fa fa-cogs"
+              }
+            ]
+          },
+          {
+            "title": "Dashboards",
+            "icon": "svbg-gcp-performance-dashboard",
+            "section": "Pro Features",
+            "items": [
+              {
+                "title": "All Dashboards",
+                "icon": "svbg-gcp-performance-dashboard"
+              }
+            ]
+          }
+        ],
+        "pages": {
+          "sign-in": {
+            "type": "sign-in",
+            "path": "/Account/Login/"
+          },
+          "work-orders": {
+            "title": "Work Orders",
+            "path": "/Maintenance/WorkOrder",
+            "entity": "Maintenance.WorkOrder",
+            "add": "New Work Order",
+            "columns": [
+              {
+                "field": "WorkOrderId",
+                "title": "ID",
+                "width": 85,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Title",
+                "title": "Title",
+                "width": 311,
+                "link": "quiet"
+              },
+              {
+                "field": "EquipmentName",
+                "title": "Equipment",
+                "width": 225
+              },
+              {
+                "field": "DueDate",
+                "title": "Due Date",
+                "width": 123,
+                "type": "date",
+                "sorted": "asc"
+              },
+              {
+                "field": "Status",
+                "title": "Status",
+                "width": 182,
+                "values": [
+                  "Open",
+                  "In Progress",
+                  "Waiting for Parts",
+                  "Completed"
+                ]
+              },
+              {
+                "field": "Priority",
+                "title": "Priority",
+                "width": 101,
+                "values": [
+                  "Low",
+                  "Normal",
+                  "High",
+                  "Critical"
+                ]
+              },
+              {
+                "field": "AssignedUserDisplayName",
+                "title": "Assigned To",
+                "width": 171
+              },
+              {
+                "field": "CompletedDate",
+                "title": "Completed Date",
+                "width": 123,
+                "type": "date"
+              }
+            ],
+            "rows": [
+              {
+                "WorkOrderId": 12,
+                "Title": "Clean the condenser",
+                "EquipmentName": "Rooftop Air Conditioner",
+                "DueDate": "11/03/2026",
+                "Status": "Completed",
+                "Priority": "Low",
+                "CompletedDate": "11/01/2026"
+              },
+              {
+                "WorkOrderId": 6,
+                "Title": "Change the oil and the air filter",
+                "EquipmentName": "Air Compressor",
+                "DueDate": "11/18/2026",
+                "Status": "Completed",
+                "Priority": "Normal",
+                "CompletedDate": "11/16/2026"
+              },
+              {
+                "WorkOrderId": 8,
+                "Title": "Left fork is bent",
+                "EquipmentName": "Forklift",
+                "DueDate": "11/20/2026",
+                "Status": "Completed",
+                "Priority": "High",
+                "CompletedDate": "11/23/2026"
+              },
+              {
+                "WorkOrderId": 14,
+                "Title": "Battery does not hold its charge",
+                "EquipmentName": "Backup Generator",
+                "DueDate": "11/30/2026",
+                "Status": "Completed",
+                "Priority": "High",
+                "CompletedDate": "11/29/2026"
+              },
+              {
+                "WorkOrderId": 3,
+                "Title": "Pressure drops while pressing",
+                "EquipmentName": "Hydraulic Press",
+                "DueDate": "12/14/2026",
+                "Status": "Waiting for Parts",
+                "Priority": "Critical"
+              },
+              {
+                "WorkOrderId": 7,
+                "Title": "Brakes are weak with a full load",
+                "EquipmentName": "Forklift",
+                "DueDate": "12/17/2026",
+                "Status": "In Progress",
+                "Priority": "Critical"
+              },
+              {
+                "WorkOrderId": 11,
+                "Title": "Meeting room on the 2nd floor is too warm",
+                "EquipmentName": "Rooftop Air Conditioner",
+                "DueDate": "12/17/2026",
+                "Status": "Open",
+                "Priority": "Normal"
+              },
+              {
+                "WorkOrderId": 1,
+                "Title": "Spindle makes a grinding noise",
+                "EquipmentName": "CNC Milling Machine",
+                "DueDate": "12/18/2026",
+                "Status": "In Progress",
+                "Priority": "Critical"
+              },
+              {
+                "WorkOrderId": 15,
+                "Title": "Remote control loses its connection",
+                "EquipmentName": "Overhead Crane",
+                "DueDate": "12/19/2026",
+                "Status": "In Progress",
+                "Priority": "High"
+              },
+              {
+                "WorkOrderId": 2,
+                "Title": "Coolant is leaking under the machine",
+                "EquipmentName": "CNC Milling Machine",
+                "DueDate": "12/20/2026",
+                "Status": "Open",
+                "Priority": "High"
+              },
+              {
+                "WorkOrderId": 10,
+                "Title": "Windshield has a crack",
+                "EquipmentName": "Delivery Van",
+                "DueDate": "12/21/2026",
+                "Status": "Waiting for Parts",
+                "Priority": "Normal"
+              },
+              {
+                "WorkOrderId": 4,
+                "Title": "Replace the safety light curtain",
+                "EquipmentName": "Hydraulic Press",
+                "DueDate": "12/23/2026",
+                "Status": "Open",
+                "Priority": "High"
+              },
+              {
+                "WorkOrderId": 13,
+                "Title": "Monthly test run",
+                "EquipmentName": "Backup Generator",
+                "DueDate": "12/24/2026",
+                "Status": "Open",
+                "Priority": "Normal"
+              },
+              {
+                "WorkOrderId": 5,
+                "Title": "Yearly inspection of the pressure tank",
+                "EquipmentName": "Air Compressor",
+                "DueDate": "12/30/2026",
+                "Status": "Open",
+                "Priority": "Normal"
+              },
+              {
+                "WorkOrderId": 9,
+                "Title": "Winter tires",
+                "EquipmentName": "Delivery Van",
+                "DueDate": "01/07/2027",
+                "Status": "Open",
+                "Priority": "Low"
+              },
+              {
+                "WorkOrderId": 16,
+                "Title": "Yearly inspection of the steel cable",
+                "EquipmentName": "Overhead Crane",
+                "DueDate": "01/17/2027",
+                "Status": "Open",
+                "Priority": "Normal"
+              }
+            ]
+          }
+        },
+        "dialogs": {
+          "work-order": {
+            "entity": "Maintenance.WorkOrder",
+            "singular": "Work Order",
+            "nameField": "Title",
+            "panel": true,
+            "fields": [
+              {
+                "name": "Title",
+                "title": "Title",
+                "required": true
+              },
+              {
+                "name": "Description",
+                "title": "Description",
+                "editor": "textarea",
+                "rows": 3
+              },
+              {
+                "name": "EquipmentId",
+                "title": "Equipment",
+                "editor": "lookup",
+                "required": true,
+                "half": true,
+                "inplace": true
+              },
+              {
+                "name": "AssignedUserId",
+                "title": "Assigned To",
+                "editor": "lookup",
+                "half": true
+              },
+              {
+                "name": "Status",
+                "title": "Status",
+                "editor": "enum",
+                "required": true,
+                "half": true,
+                "default": "Open"
+              },
+              {
+                "name": "Priority",
+                "title": "Priority",
+                "editor": "enum",
+                "required": true,
+                "half": true,
+                "default": "Normal"
+              },
+              {
+                "name": "ReportedDate",
+                "title": "Reported Date",
+                "editor": "date",
+                "required": true,
+                "half": true
+              },
+              {
+                "name": "DueDate",
+                "title": "Due Date",
+                "editor": "date",
+                "half": true
+              },
+              {
+                "name": "PartList",
+                "title": "Parts",
+                "editor": "grid",
+                "entity": "Maintenance.WorkOrderPartsEditor",
+                "columns": [
+                  {
+                    "field": "PartName",
+                    "title": "Part Name",
+                    "width": 246
+                  },
+                  {
+                    "field": "Quantity",
+                    "title": "Quantity",
+                    "width": 139,
+                    "align": "right"
+                  },
+                  {
+                    "field": "UnitPrice",
+                    "title": "Unit Price",
+                    "width": 139,
+                    "align": "right"
+                  },
+                  {
+                    "field": "LineTotal",
+                    "title": "Line Total",
+                    "width": 160,
+                    "align": "right"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "page": "work-orders"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "spotlight": ".s-DataGrid",
+        "caption": "The statuses and priorities have names now",
+        "hold": 2
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            }
+          }
+        },
+        "click": ".slick-row .l1 a:text-is(\"Pressure drops while pressing\")",
+        "spotlight": null,
+        "caption": "The form has two columns, and the parts at its end",
+        "hold": 1.8
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            },
+            "dropdown": {
+              "field": "AssignedUserId",
+              "items": [
+                "admin",
+                "Kevin Moore",
+                "Maria Lopez"
+              ],
+              "current": "Kevin Moore"
+            }
+          }
+        },
+        "click": "[data-field=\"AssignedUserId\"]",
+        "caption": "The technicians are users of the application",
+        "hold": 1.4
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "AssignedUserId": "Kevin Moore",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            },
+            "focus": "AssignedUserId"
+          }
+        },
+        "click": ".select2-result-label:text-is(\"Kevin Moore\")",
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "AssignedUserId": "Kevin Moore",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            },
+            "lists": {
+              "PartList": [
+                {
+                  "Quantity": 1
+                }
+              ]
+            },
+            "edit": {
+              "list": "PartList",
+              "column": "PartName"
+            }
+          }
+        },
+        "click": ".PartList .slick-row .l0",
+        "spotlight": ".PartList .s-DataGrid",
+        "caption": "Click the empty row and type, as in a spreadsheet",
+        "hold": 0.6
+      },
+      {
+        "type": "Pressure valve",
+        "into": ".s-cell-editor",
+        "hold": 0.4,
+        "typeSpeed": 60
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "AssignedUserId": "Kevin Moore",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            },
+            "lists": {
+              "PartList": [
+                {
+                  "PartName": "Pressure valve",
+                  "Quantity": 1
+                }
+              ]
+            },
+            "edit": {
+              "list": "PartList",
+              "column": "Quantity",
+              "dirty": [
+                "PartName"
+              ]
+            }
+          }
+        },
+        "caption": "Tab goes to the next cell",
+        "hold": 0.7
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "AssignedUserId": "Kevin Moore",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            },
+            "lists": {
+              "PartList": [
+                {
+                  "PartName": "Pressure valve",
+                  "Quantity": 2,
+                  "LineTotal": "0.00"
+                }
+              ]
+            },
+            "edit": {
+              "list": "PartList",
+              "column": "UnitPrice",
+              "dirty": [
+                "PartName",
+                "Quantity",
+                "LineTotal"
+              ]
+            }
+          }
+        },
+        "type": 2,
+        "into": ".s-cell-editor",
+        "hold": 0.5,
+        "typeSpeed": 120
+      },
+      {
+        "type": 86,
+        "into": ".s-cell-editor",
+        "hold": 0.6,
+        "typeSpeed": 120
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": "Hydraulic Press",
+              "AssignedUserId": "Kevin Moore",
+              "Status": "Waiting for Parts",
+              "Priority": "Critical",
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            },
+            "lists": {
+              "PartList": [
+                {
+                  "PartName": "Pressure valve",
+                  "Quantity": 2,
+                  "UnitPrice": "86.00",
+                  "LineTotal": "172.00"
+                }
+              ]
+            },
+            "active": {
+              "list": "PartList",
+              "column": "LineTotal"
+            }
+          }
+        },
+        "caption": "The total is calculated, and a new empty row is ready",
+        "hold": 2.4
+      },
+      {
+        "mock": {
+          "dialog": null
+        },
+        "click": ".save-and-close-button",
+        "spotlight": null,
+        "caption": "Save stores the work order and its parts together",
+        "hold": 2
+      }
+    ]
+  }
+}

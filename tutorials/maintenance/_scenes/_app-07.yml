@@ -1,0 +1,33 @@
+# The application at the end of chapter 07: the dialogs have tabs, with the notes
+# and the history. Only the work orders that the scenes open have their records
+# here. The scene writes the note, so there is none yet.
+
+extends: "_app-06"
+
+app:
+  people:
+    - { name: admin }
+    - { name: Kevin Moore, username: kevin }
+    - { name: Maria Lopez, username: maria }
+  pages:
+    work-orders:
+      # as chapter 05 assigned them
+      rows:
+        2: { AssignedUserDisplayName: Kevin Moore }
+        3: { AssignedUserDisplayName: Maria Lopez }
+        4: { AssignedUserDisplayName: Maria Lopez }
+        11: { AssignedUserDisplayName: Maria Lopez }
+  dialogs:
+    equipment:
+      addons: true
+      fields:
+        Name: { tab: General }
+    work-order:
+      addons: true
+      fields:
+        Title: { tab: General }
+      records:
+        7:
+          values: { WorkOrderId: 7, Title: Brakes are weak with a full load, EquipmentId: Forklift, AssignedUserId: Maria Lopez, Status: In Progress, Priority: Critical, ReportedDate: 12/16/2026, DueDate: 12/17/2026 }
+          history:
+            - { action: Update, summary: Changed assigned to, by: admin, at: "12:44:46", changes: [[Assigned To, null, maria]] }

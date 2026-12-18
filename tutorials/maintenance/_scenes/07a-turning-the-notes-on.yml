@@ -1,0 +1,132 @@
+# "Turning the Notes On" and "Adding a Tab" of tutorials/maintenance/07-notes-and-mentions.md
+#
+# Preview:  pnpm media --id maintenance/07a-turning-the-notes-on --preview
+# Render:   pnpm media --id maintenance/07a-turning-the-notes-on --publish
+# Project:  pnpm media app-fixture --scenario <this file> --stages
+
+extends: "_defaults"
+id: 07a-turning-the-notes-on
+title: Turning on the notes, and putting the form on a tab
+
+edits: "07"
+files:
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  EquipmentRow.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentRow.cs }
+  WorkOrderForm.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderForm.cs }
+  EquipmentForm.cs: { stage: before, fixture: Modules/Maintenance/Equipment/EquipmentForm.cs }
+
+fixtureFiles:
+  Modules/Maintenance/WorkOrder/WorkOrderForm.cs: { snippet: WorkOrderForm_07a.cs }
+
+video:
+  posterAt: 5
+
+budgets:
+  maxDuration: 50
+  maxBytes: 3_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    open: WorkOrderRow.cs
+    editorLine: 9
+    highlight: ["9-9"]
+    spotlight: "line:9"
+    caption: "The tables and the service of the notes are in the template already"
+    hold: 1.8
+
+  - editorLine: 17
+    edit:
+      file: WorkOrderRow.cs
+      find: 'public sealed partial class WorkOrderRow'
+      replace: "[EntityNotes]\npublic sealed partial class WorkOrderRow"
+    editMs: 600
+    highlight: ["9-10"]
+    spotlight: "line:9"
+    caption: "An attribute turns them on for a row"
+    hold: 2.2
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:EquipmentRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: keep
+    open: EquipmentRow.cs
+    editorLine: 16
+    highlight: []
+    spotlight: "line:9"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "And for the equipment"
+    hold: 0.5
+
+  - editorLine: 17
+    edit:
+      file: EquipmentRow.cs
+      find: 'public sealed partial class EquipmentRow'
+      replace: "[EntityNotes]\npublic sealed partial class EquipmentRow"
+    editMs: 600
+    highlight: ["9-10"]
+    spotlight: "line:9"
+    hold: 1.2
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:WorkOrderForm.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderForm.cs
+    editorLine: 14
+    highlight: []
+    spotlight: "line:7"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The notes are in a tab, so the form needs one too"
+    hold: 0.9
+
+  - editorLine: 15
+    edit:
+      file: WorkOrderForm.cs
+      find: '    public string? Title { get; set; }'
+      replace: "    [Tab(\"General\")]\n    public string? Title { get; set; }"
+    editMs: 600
+    highlight: ["7-8"]
+    spotlight: "line:7"
+    caption: "All the fields are on it, until the next Tab attribute"
+    hold: 2.4
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: top
+    highlight: []
+    spotlight: null
+    caption: null
+    hold: 0.2
+
+  - click: "node:EquipmentForm.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/Equipment"] }
+    treeScroll: keep
+    open: EquipmentForm.cs
+    editorLine: 13
+    highlight: []
+    spotlight: "line:7"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The same for the other form"
+    hold: 0.5
+
+  - editorLine: 14
+    edit:
+      file: EquipmentForm.cs
+      find: '    public string? Name { get; set; }'
+      replace: "    [Tab(\"General\")]\n    public string? Name { get; set; }"
+    editMs: 600
+    highlight: ["7-8"]
+    spotlight: "line:7"
+    hold: 1.8

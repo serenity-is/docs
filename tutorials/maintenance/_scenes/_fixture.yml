@@ -1,0 +1,37 @@
+# How `pnpm media app-fixture` builds this tutorial's application, see
+# tutorials/movies/_scenes/_fixture.yml for what the keys mean.
+#
+# The StartSharp templates come from the package source of serenity.is, so a
+# build needs a StartSharp subscription.
+
+template:
+  package: Serenity.Pro.Templates
+  name: startsharp
+  version: 10.17.0
+  # the command of 00-introduction.md
+  args: ["-dm", "false", "-ec", "false", "-mt", "false", "-wl", "false", "-dx", "false"]
+
+install: ["install"]
+
+sqlite:
+  connectionString: "Data Source=App_Data/fixture.db"
+  providerName: "Microsoft.Data.Sqlite"
+
+# StartSharp ships SQLite commented out
+patches:
+  - file: Initialization/Startup.cs
+    find: '// DbProviderFactories.RegisterFactory("Microsoft.Data.Sqlite"'
+    replace: 'DbProviderFactories.RegisterFactory("Microsoft.Data.Sqlite"'
+  - file: MaintenanceTutorial.Web.csproj
+    find: '<PackageReference Include="FluentMigrator.Runner.SQLite"'
+    replace: '<PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" /><PackageReference Include="FluentMigrator.Runner.SQLite"'
+
+migrations:
+  - { file: DefaultDB_20261218_1145_Maintenance.cs, target: Migrations/DefaultDB }
+  - { file: DefaultDB_20261218_1150_MaintenanceData.cs, target: Migrations/DefaultDB }
+  - { file: DefaultDB_20261218_1200_WorkOrderParts.cs, target: Migrations/DefaultDB, minProfile: 2 }
+
+generate:
+  - { table: Equipment, module: Maintenance, identifier: Equipment, permission: "Maintenance:General", what: "*", minProfile: 1 }
+  - { table: WorkOrders, module: Maintenance, identifier: WorkOrder, permission: "Maintenance:General", what: "*", minProfile: 1, removeModule: false }
+  - { table: WorkOrderParts, module: Maintenance, identifier: WorkOrderPart, permission: "Maintenance:General", what: "R", minProfile: 2, removeModule: false }

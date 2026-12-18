@@ -1,0 +1,83 @@
+# "Tidying Up the Menu and the Grid" of tutorials/maintenance/01-equipment-and-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/01c-tidying-up --preview
+# Render:   pnpm media --id maintenance/01c-tidying-up --publish
+
+extends: "_defaults"
+id: 01c-tidying-up
+title: Tidying up the menu and the grid
+
+edits: "01"
+files:
+  MaintenanceNavigation.cs: { fixture: Modules/Maintenance/MaintenanceNavigation.cs }
+  WorkOrderRow.cs: { stage: before, fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+  WorkOrderColumns.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderColumns.cs }
+
+# the chapter replaces these two as a whole
+fixtureFiles:
+  Modules/Maintenance/MaintenanceNavigation.cs: { snippet: MaintenanceNavigation.cs }
+  Modules/Maintenance/WorkOrder/WorkOrderColumns.cs: { snippet: WorkOrderColumns_01.cs }
+
+video:
+  posterAt: 4
+
+budgets:
+  maxDuration: 30
+  maxBytes: 2_500_000
+
+steps:
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: top
+    open: MaintenanceNavigation.cs
+    reveal: 0
+    spotlight: "node:MaintenanceNavigation.cs"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "Replace the links that Sergen added to the menu"
+    hold: 1.2
+
+  - code: 6
+    codeMs: 1200
+    spotlight: null
+    caption: null
+    hold: 0.4
+
+  - highlight: ["4-6"]
+    spotlight: "line:5"
+    caption: "Both pages are in one Maintenance menu, with icons"
+    hold: 2.4
+
+  - click: "node:WorkOrderRow.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderRow.cs
+    reveal: null
+    highlight: []
+    spotlight: "line:4"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The title of the page comes from the row"
+    hold: 1.4
+
+  - edit: { file: WorkOrderRow.cs, find: 'DisplayText("Work Order")', replace: 'DisplayText("Work Orders")', animation: replace }
+    editMs: 900
+    spotlight: "line:4"
+    caption: "Make it plural, and keep InstanceName for a single one"
+    hold: 2.2
+
+  - click: "node:WorkOrderColumns.cs"
+    tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    open: WorkOrderColumns.cs
+    reveal: 0
+    spotlight: null
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: null
+    hold: 0.3
+
+  - code: 21
+    codeMs: 1500
+    hold: 0.4
+
+  - highlight: ["13-14"]
+    spotlight: "line:13"
+    caption: "Fewer columns, and the ones that are due first at the top"
+    hold: 2.8

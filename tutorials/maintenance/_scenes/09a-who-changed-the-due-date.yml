@@ -1,0 +1,97 @@
+# The "The History Tab" part of tutorials/maintenance/09-history-of-a-work-order.md
+#
+# Preview:  pnpm media --id maintenance/09a-who-changed-the-due-date --preview
+# Render:   pnpm media --id maintenance/09a-who-changed-the-due-date --publish
+
+extends: ["_defaults", "_app-09"]
+id: 09a-who-changed-the-due-date
+title: Changing a work order, and finding the change in its history
+
+video:
+  posterAt: 18
+
+budgets:
+  maxDuration: 36
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - click: '.s-EditLink:text-is("Pressure drops while pressing")'
+    mock: { dialog: { id: work-order, record: 3 } }
+    hold: 0.6
+
+  - click: '[data-tabkey="History"]'
+    mock: { dialog: { id: work-order, record: 3, tab: History } }
+    hold: 0.3
+
+  - spotlight: ".s-audit-history"
+    caption: "The parts, and the technicians it was assigned to"
+    hold: 2.6
+
+  - click: '[data-tabkey="General"]'
+    mock: { dialog: { id: work-order, record: 3 } }
+    spotlight: null
+    caption: "Now change two of its fields"
+    hold: 0.6
+
+  - click: '[data-field="Priority"]'
+    mock: { dialog: { id: work-order, record: 3, dropdown: { field: Priority, items: [Low, Normal, High, Critical], current: High } } }
+    hold: 0.6
+
+  - click: '.select2-result-label:text-is("High")'
+    mock: { dialog: { id: work-order, record: 3, values: { Priority: High }, focus: DueDate } }
+    hold: 0.3
+
+  - into: 'input[name="DueDate"]'
+    type: 12/22/2026
+    typeSpeed: 70
+    hold: 0.5
+
+  - caption: "Ctrl+S saves it, and leaves the dialog open"
+    hold: 1.0
+
+  - mock:
+      toast: Save success
+      dialog: { id: work-order, record: 3 }
+      app:
+        pages: { work-orders: { rows: { 3: { Priority: High, DueDate: 12/22/2026 } } } }
+        dialogs:
+          work-order:
+            records:
+              3:
+                values: { Priority: High, DueDate: 12/22/2026 }
+                history:
+                  - { action: Update, summary: "Changed priority, due date", by: admin, at: "14:48:39", changes: [[Priority, Critical, High], [Due Date, "2026-12-14", "2026-12-22"]] }
+                  - { action: Update, summary: Changed assigned to, by: admin, at: "14:00:05", changes: [[Assigned To, null, maria]] }
+                  - action: Update
+                    summary: Changed assigned to, Work Order Part Pressure valve
+                    by: admin
+                    at: "12:44:59"
+                    changes:
+                      - [Assigned To, null, kevin]
+                      - [Pressure valve · Work Order Part Id, "1"]
+                      - [Pressure valve · Work Order, Pressure drops while pressing]
+                      - [Pressure valve · Part Name, Pressure valve]
+                      - [Pressure valve · Quantity, "2"]
+                      - [Pressure valve · Unit Price, "86"]
+    caption: null
+    hold: 1.0
+
+  - click: '[data-tabkey="History"]'
+    mock: { toast: null, dialog: { id: work-order, record: 3, tab: History } }
+    hold: 0.3
+
+  - spotlight: ".s-audit-history-entry"
+    caption: "Both fields, with their old and new values"
+    hold: 2.6
+
+  - click: '[data-filter="field"]'
+    mock: { dialog: { id: work-order, record: 3, tab: History, history: { field: Due Date } } }
+    spotlight: null
+    caption: null
+    hold: 0.3
+
+  - spotlight: ".s-audit-history"
+    caption: "Pick a field, to see who changed it"
+    hold: 2.8

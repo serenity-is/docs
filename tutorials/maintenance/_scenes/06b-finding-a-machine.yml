@@ -1,0 +1,84 @@
+# The "Trying It" part of tutorials/maintenance/06-searching-everywhere.md
+#
+# Preview:  pnpm media --id maintenance/06b-finding-a-machine --preview
+# Render:   pnpm media --id maintenance/06b-finding-a-machine --publish
+
+extends: ["_defaults", "_app-06"]
+id: 06b-finding-a-machine
+title: Finding a machine by its serial number from another page
+
+video:
+  posterAt: 9
+
+budgets:
+  maxDuration: 36
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - click: ".s-header-search"
+    mock: { find: {} }
+    spotlight: ".s-global-search"
+    caption: "Ctrl+K opens the search on any page"
+    hold: 1.8
+
+  - into: ".s-global-search-input"
+    type: forklift
+    typeSpeed: 110
+    spotlight: null
+    caption: null
+    hold: 0.1
+  - spotlight: ".s-global-search"
+    caption: "The forklift, and its two work orders"
+    hold: 2.4
+
+  - mock: { find: { again: 1 } }
+    caption: null
+    hold: 0.4
+
+  - into: ".s-global-search-input"
+    type: HPR-0117
+    typeSpeed: 110
+    spotlight: null
+    caption: null
+    hold: 0.1
+  - spotlight: ".s-global-search"
+    caption: "The serial number finds the press"
+    hold: 1.8
+
+  - click: '.s-global-search-option-title:text-is("Hydraulic Press")'
+    mock: { find: null, dialog: { id: equipment, values: { Name: Hydraulic Press, SerialNo: HPR-0117, Category: Machine Tool, Location: Hall A, PurchaseDate: 03/15/2016 } } }
+    spotlight: null
+    caption: null
+    hold: 0.2
+  - spotlight: ".modal-content"
+    caption: "It opens over the page you are on"
+    hold: 2.6
+
+  - click: ".modal .btn-close"
+    mock: { dialog: null }
+    spotlight: null
+    caption: null
+    hold: 0.5
+
+  - click: ".s-header-search"
+    mock: { find: { again: 2 } }
+    spotlight: ".s-global-search"
+    hold: 0.5
+
+  - into: ".s-global-search-input"
+    type: new work
+    typeSpeed: 110
+    spotlight: null
+    caption: null
+    hold: 0.1
+  - spotlight: ".s-global-search"
+    caption: "The attribute adds a command for a new record too"
+    hold: 1.6
+
+  - click: ".s-global-search-option"
+    mock: { find: null, dialog: { id: work-order } }
+    spotlight: null
+    caption: null
+    hold: 1.8

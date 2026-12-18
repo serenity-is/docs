@@ -1,0 +1,201 @@
+# Storyboard for tutorials/maintenance/01-equipment-and-work-orders.md
+#
+# Preview:  pnpm media --id maintenance/01b-generating-the-pages --preview
+# Render:   pnpm media --id maintenance/01b-generating-the-pages --publish
+#
+# Two tables in one `dotnet sergen g`: the questions are asked for each, and
+# the answers of the first table are the defaults of the second.
+
+extends: "_defaults"
+id: 01b-generating-the-pages
+title: Generating the pages of two tables at once
+
+edits: "01"
+files:
+  DefaultDB_20261218_1145_Maintenance.cs: { fixture: Migrations/DefaultDB/DefaultDB_20261218_1145_Maintenance.cs }
+  WorkOrderRow.cs: { fixture: Modules/Maintenance/WorkOrder/WorkOrderRow.cs }
+
+# The code as Sergen writes it on SQL Server for both tables at once: SQLite has
+# no sizes, and a project that was built before already has the other class
+fixtureEdits:
+  - file: Modules/Maintenance/WorkOrder/WorkOrderRow.cs
+    find: 'ForeignKey(typeof(EquipmentRow)), LeftJoin(jEquipment), TextualField'
+    replace: 'ForeignKey("Equipment", "EquipmentId"), LeftJoin(jEquipment), TextualField'
+  - file: Modules/Maintenance/WorkOrder/WorkOrderRow.cs
+    find: 'Origin(jEquipment, nameof(EquipmentRow.Name))'
+    replace: 'Expression($"{jEquipment}.[Name]")'
+  - file: Modules/Maintenance/WorkOrder/WorkOrderRow.cs
+    find: '[DisplayText("Title"), NotNull'
+    replace: '[DisplayText("Title"), Size(200), NotNull'
+  - file: Modules/Maintenance/WorkOrder/WorkOrderRow.cs
+    find: '[DisplayText("Description")]'
+    replace: '[DisplayText("Description"), Size(2000)]'
+  - file: Modules/Maintenance/Equipment/EquipmentRow.cs
+    find: '[DisplayText("Name"), NotNull'
+    replace: '[DisplayText("Name"), Size(100), NotNull'
+  - file: Modules/Maintenance/Equipment/EquipmentRow.cs
+    find: '[DisplayText("Serial No"), NotNull]'
+    replace: '[DisplayText("Serial No"), Size(30), NotNull]'
+  - file: Modules/Maintenance/Equipment/EquipmentRow.cs
+    find: '[DisplayText("Location")]'
+    replace: '[DisplayText("Location"), Size(100)]'
+  - file: Modules/Maintenance/Equipment/EquipmentRow.cs
+    find: '[DisplayText("Photo")]'
+    replace: '[DisplayText("Photo"), Size(200)]'
+
+video:
+  posterAt: 9
+
+budgets:
+  maxDuration: 40
+  maxBytes: 2_500_000
+
+steps:
+  - tree: {}
+    treeScroll: top
+    open: DefaultDB_20261218_1145_Maintenance.cs
+    highlight: ["11-18"]
+    spotlight: "line:11"
+    caption: "One migration creates both tables"
+    hold: 2.2
+
+  - terminal: { open: true }
+    bottomHeight: 430
+    type: dotnet sergen g
+    typeSpeed: 55
+    spotlight: terminal
+    caption: "Run sergen from the project folder"
+    hold: 0.6
+
+  - terminal:
+      reset: true
+      lines:
+        - { text: "Table Code Generation", kind: title }
+        - { text: "" }
+        - { text: "Select tables for code generation (single/multiple)", kind: section }
+        - { text: "" }
+        - { text: "  [ ] dbo.DataAuditLog", kind: row }
+        - { text: "  [ ] dbo.DataProtectionKeys", kind: row }
+        - { text: "  [ ] dbo.DistributedCache", kind: row }
+        - { text: "  [ ] dbo.dsrc_Connections", kind: row }
+        - { text: "  [ ] dbo.dsrc_Datasets", kind: row }
+        - { text: "> [X] dbo.Equipment", kind: picked }
+        - { text: "  [ ] dbo.exc_Counters", kind: row }
+        - { text: "  [ ] dbo.exc_Events", kind: row }
+        - { text: "  [ ] dbo.exc_Issues", kind: row }
+        - { text: "  [ ] dbo.exc_Rules", kind: row }
+        - { text: "" }
+        - { text: "(Move up and down to reveal more tables)", kind: dim }
+        - { text: "(Press <space> to select/unselect, <enter> to accept)", kind: dim }
+    spotlight: terminal
+    caption: "Space selects the Equipment table..."
+    hold: 1.5
+
+  - terminal:
+      reset: true
+      lines:
+        - { text: "Table Code Generation", kind: title }
+        - { text: "" }
+        - { text: "Select tables for code generation (single/multiple)", kind: section }
+        - { text: "" }
+        - { text: "  [ ] dbo.openid_Tokens", kind: row }
+        - { text: "  [ ] dbo.RolePermissions", kind: row }
+        - { text: "  [ ] dbo.Roles", kind: row }
+        - { text: "  [ ] dbo.UserExternalLogins", kind: row }
+        - { text: "  [ ] dbo.UserPermissions", kind: row }
+        - { text: "  [ ] dbo.UserPreferences", kind: row }
+        - { text: "  [ ] dbo.UserRoles", kind: row }
+        - { text: "  [ ] dbo.Users", kind: row }
+        - { text: "  [ ] dbo.VersionInfo", kind: row }
+        - { text: "> [X] dbo.WorkOrders", kind: picked }
+        - { text: "" }
+        - { text: "(Move up and down to reveal more tables)", kind: dim }
+        - { text: "(Press <space> to select/unselect, <enter> to accept)", kind: dim }
+    caption: "...and WorkOrders, before you press Enter"
+    hold: 1.8
+
+  - terminal:
+      reset: true
+      lines:
+        - { text: "Table Code Generation", kind: title }
+        - { text: "" }
+        - { text: "Enter a Module name for table **dbo.Equipment** (**Default**): ", kind: row }
+    caption: "Both tables go to the Maintenance module"
+    hold: 0.3
+    typeTail: Maintenance
+    tailSpeed: 60
+
+  - terminal:
+      reset: true
+      lines:
+        - { text: "Table Code Generation", kind: title }
+        - { text: "" }
+        - { text: "Enter a Module name for table **dbo.Equipment** (**Default**): Maintenance", kind: row }
+        - { text: "" }
+        - { text: "Enter a class Identifier for table **dbo.Equipment** (**Equipment**): Equipment", kind: row }
+        - { text: "" }
+        - { text: "Enter a Permission Key for table **dbo.Equipment** (**Administration:General**): ", kind: row }
+    caption: "A new permission, to give to the technicians later"
+    hold: 0.6
+    typeTail: Maintenance:General
+    tailSpeed: 50
+
+  - terminal:
+      reset: true
+      lines:
+        - { text: "Table Code Generation", kind: title }
+        - { text: "" }
+        - { text: "Enter a Module name for table **dbo.Equipment** (**Default**): Maintenance", kind: row }
+        - { text: "" }
+        - { text: "Enter a class Identifier for table **dbo.Equipment** (**Equipment**): Equipment", kind: row }
+        - { text: "" }
+        - { text: "Enter a Permission Key for table **dbo.Equipment** (**Administration:General**): Maintenance:General", kind: row }
+        - { text: "" }
+        - { text: "Enter a Module name for table **dbo.WorkOrders** (**Maintenance**): Maintenance", kind: row }
+        - { text: "" }
+        - { text: "Enter a class Identifier for table **dbo.WorkOrders** (**WorkOrders**): ", kind: row }
+    caption: "The second table proposes the same answers"
+    hold: 0.9
+    typeTail: WorkOrder
+    tailSpeed: 80
+
+  - terminal:
+      reset: true
+      lines:
+        - { text: "Table Code Generation", kind: title }
+        - { text: "" }
+        - { text: "Enter a Permission Key for table **dbo.Equipment** (**Administration:General**): Maintenance:General", kind: row }
+        - { text: "" }
+        - { text: "Enter a Module name for table **dbo.WorkOrders** (**Maintenance**): Maintenance", kind: row }
+        - { text: "" }
+        - { text: "Enter a class Identifier for table **dbo.WorkOrders** (**WorkOrders**): WorkOrder", kind: row }
+        - { text: "" }
+        - { text: "Enter a Permission Key for table **dbo.WorkOrders** (**Maintenance:General**): Maintenance:General", kind: row }
+        - { text: "" }
+        - { text: "Choose What to Generate", kind: section }
+        - { text: "> [X] All", kind: picked }
+        - { text: "  [X] Row", kind: row }
+        - { text: "  [X] Services", kind: row }
+        - { text: "  [X] User Interface", kind: row }
+        - { text: "  [X] Custom", kind: row }
+    caption: "One work order is a WorkOrder, and everything is generated"
+    hold: 2.0
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    bottomHeight: null
+    terminal: { open: false }
+    treeScroll: top
+    spotlight: "node:WorkOrder"
+    pointerAt: { x: 0.42, y: 0.5 }
+    caption: "The module has a folder for each table"
+    hold: 1.8
+
+  - tree: { expand: ["Modules", "Modules/Maintenance", "Modules/Maintenance/WorkOrder"] }
+    treeScroll: keep
+    click: "node:WorkOrderRow.cs"
+    open: WorkOrderRow.cs
+    highlight: ["22-23"]
+    spotlight: "line:22"
+    pointerAt: { x: 0.42, y: 0.57 }
+    caption: "Sergen found the foreign keys, and joined both tables"
+    hold: 3.0

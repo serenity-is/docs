@@ -1,0 +1,37 @@
+# The "Expanding a Row" part of tutorials/maintenance/04-seeing-more-in-the-grid.md
+#
+# Preview:  pnpm media --id maintenance/04b-expanding-a-row --preview
+# Render:   pnpm media --id maintenance/04b-expanding-a-row --publish
+
+extends: ["_defaults", "_app-04"]
+id: 04b-expanding-a-row
+title: Expanding a work order to see its parts
+
+video:
+  posterAt: 5
+
+budgets:
+  maxDuration: 14
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - spotlight: ".sg-main.slick-viewport .s-row-details-toggle"
+    caption: "Each row has an arrow now"
+    hold: 1.6
+
+  - click: ".sg-main.grid-canvas .slick-row:nth-child(5) .s-row-details-toggle"
+    mock: { row: { expanded: 3 } }
+    spotlight: null
+    caption: null
+    hold: 0.2
+  - spotlight: ".s-row-detail-overlay"
+    caption: "The parts and their total, without opening the dialog"
+    hold: 3.0
+
+  - click: ".sg-main.grid-canvas .slick-row:nth-child(5) .s-row-details-toggle"
+    mock: { row: null }
+    spotlight: null
+    caption: null
+    hold: 1.0

@@ -1,0 +1,18 @@
+# The application at the end of chapter 04: the rows expand, and the equipment has
+# a card. Only what the scenes open is here.
+
+extends: "_app-03"
+
+app:
+  # WorkOrderRowDetails.css
+  css: ".work-order-details { max-width: 700px; padding: 12px 16px; --bs-table-bg: transparent; }"
+  pages:
+    work-orders:
+      details:
+        3:
+          height: 252
+          html: '<div class="work-order-details"><p>No description.</p><p class="text-muted">Reported Date: 12/06/2026</p><table class="table table-sm"><thead><tr><th>Part Name</th><th class="text-end">Quantity</th><th class="text-end">Unit Price</th><th class="text-end">Line Total</th></tr></thead><tbody><tr><td>Pressure valve</td><td class="text-end">2</td><td class="text-end">86.00</td><td class="text-end">172.00</td></tr><tr class="fw-bold"><td colspan="3">Total</td><td class="text-end">172.00</td></tr></tbody></table></div>'
+      columns:
+        EquipmentName:
+          cards:
+            Hydraulic Press: { subtitle: HPR-0117 · Hall A, hue: 0, status: 1 overdue, kind: danger, stats: { Open work orders: "2", Last completed: "—" } }

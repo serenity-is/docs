@@ -1,0 +1,410 @@
+{
+  "id": "01d-trying-the-pages",
+  "title": "Opening the generated work orders page",
+  "poster": "01d-trying-the-pages-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "app": {
+        "product": "startsharp",
+        "title": "MaintenanceTutorial",
+        "today": "2026-12-18",
+        "menu": [
+          {
+            "title": "Dashboard",
+            "icon": "fa fa-tachometer"
+          },
+          {
+            "title": "Maintenance",
+            "icon": "fa fa-wrench",
+            "items": [
+              {
+                "title": "Work Orders",
+                "icon": "fa fa-clipboard",
+                "page": "work-orders"
+              },
+              {
+                "title": "Equipment",
+                "icon": "fa fa-cogs"
+              }
+            ]
+          },
+          {
+            "title": "Dashboards",
+            "icon": "svbg-gcp-performance-dashboard",
+            "section": "Pro Features",
+            "items": [
+              {
+                "title": "All Dashboards",
+                "icon": "svbg-gcp-performance-dashboard"
+              }
+            ]
+          }
+        ],
+        "pages": {
+          "sign-in": {
+            "type": "sign-in",
+            "path": "/Account/Login/"
+          },
+          "work-orders": {
+            "title": "Work Orders",
+            "path": "/Maintenance/WorkOrder",
+            "entity": "Maintenance.WorkOrder",
+            "add": "New Work Order",
+            "columns": [
+              {
+                "field": "WorkOrderId",
+                "title": "ID",
+                "width": 85,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Title",
+                "title": "Title",
+                "width": 311,
+                "link": "quiet"
+              },
+              {
+                "field": "EquipmentName",
+                "title": "Equipment Name",
+                "width": 225
+              },
+              {
+                "field": "DueDate",
+                "title": "Due Date",
+                "width": 123,
+                "type": "date",
+                "sorted": "asc"
+              },
+              {
+                "field": "Status",
+                "title": "Status",
+                "width": 182,
+                "footer": "35"
+              },
+              {
+                "field": "Priority",
+                "title": "Priority",
+                "width": 101,
+                "footer": "41"
+              },
+              {
+                "field": "AssignedUserDisplayName",
+                "title": "Assigned User Username",
+                "width": 171
+              },
+              {
+                "field": "CompletedDate",
+                "title": "Completed Date",
+                "width": 123,
+                "type": "date"
+              }
+            ],
+            "rows": [
+              {
+                "WorkOrderId": 12,
+                "Title": "Clean the condenser",
+                "EquipmentName": "Rooftop Air Conditioner",
+                "DueDate": "11/03/2026",
+                "Status": 4,
+                "Priority": 1,
+                "CompletedDate": "11/01/2026"
+              },
+              {
+                "WorkOrderId": 6,
+                "Title": "Change the oil and the air filter",
+                "EquipmentName": "Air Compressor",
+                "DueDate": "11/18/2026",
+                "Status": 4,
+                "Priority": 2,
+                "CompletedDate": "11/16/2026"
+              },
+              {
+                "WorkOrderId": 8,
+                "Title": "Left fork is bent",
+                "EquipmentName": "Forklift",
+                "DueDate": "11/20/2026",
+                "Status": 4,
+                "Priority": 3,
+                "CompletedDate": "11/23/2026"
+              },
+              {
+                "WorkOrderId": 14,
+                "Title": "Battery does not hold its charge",
+                "EquipmentName": "Backup Generator",
+                "DueDate": "11/30/2026",
+                "Status": 4,
+                "Priority": 3,
+                "CompletedDate": "11/29/2026"
+              },
+              {
+                "WorkOrderId": 3,
+                "Title": "Pressure drops while pressing",
+                "EquipmentName": "Hydraulic Press",
+                "DueDate": "12/14/2026",
+                "Status": 3,
+                "Priority": 4
+              },
+              {
+                "WorkOrderId": 7,
+                "Title": "Brakes are weak with a full load",
+                "EquipmentName": "Forklift",
+                "DueDate": "12/17/2026",
+                "Status": 2,
+                "Priority": 4
+              },
+              {
+                "WorkOrderId": 11,
+                "Title": "Meeting room on the 2nd floor is too warm",
+                "EquipmentName": "Rooftop Air Conditioner",
+                "DueDate": "12/17/2026",
+                "Status": 1,
+                "Priority": 2
+              },
+              {
+                "WorkOrderId": 1,
+                "Title": "Spindle makes a grinding noise",
+                "EquipmentName": "CNC Milling Machine",
+                "DueDate": "12/18/2026",
+                "Status": 2,
+                "Priority": 4
+              },
+              {
+                "WorkOrderId": 15,
+                "Title": "Remote control loses its connection",
+                "EquipmentName": "Overhead Crane",
+                "DueDate": "12/19/2026",
+                "Status": 2,
+                "Priority": 3
+              },
+              {
+                "WorkOrderId": 2,
+                "Title": "Coolant is leaking under the machine",
+                "EquipmentName": "CNC Milling Machine",
+                "DueDate": "12/20/2026",
+                "Status": 1,
+                "Priority": 3
+              },
+              {
+                "WorkOrderId": 10,
+                "Title": "Windshield has a crack",
+                "EquipmentName": "Delivery Van",
+                "DueDate": "12/21/2026",
+                "Status": 3,
+                "Priority": 2
+              },
+              {
+                "WorkOrderId": 4,
+                "Title": "Replace the safety light curtain",
+                "EquipmentName": "Hydraulic Press",
+                "DueDate": "12/23/2026",
+                "Status": 1,
+                "Priority": 3
+              },
+              {
+                "WorkOrderId": 13,
+                "Title": "Monthly test run",
+                "EquipmentName": "Backup Generator",
+                "DueDate": "12/24/2026",
+                "Status": 1,
+                "Priority": 2
+              },
+              {
+                "WorkOrderId": 5,
+                "Title": "Yearly inspection of the pressure tank",
+                "EquipmentName": "Air Compressor",
+                "DueDate": "12/30/2026",
+                "Status": 1,
+                "Priority": 2
+              },
+              {
+                "WorkOrderId": 9,
+                "Title": "Winter tires",
+                "EquipmentName": "Delivery Van",
+                "DueDate": "01/07/2027",
+                "Status": 1,
+                "Priority": 1
+              },
+              {
+                "WorkOrderId": 16,
+                "Title": "Yearly inspection of the steel cable",
+                "EquipmentName": "Overhead Crane",
+                "DueDate": "01/17/2027",
+                "Status": 1,
+                "Priority": 2
+              }
+            ]
+          }
+        },
+        "dialogs": {
+          "work-order": {
+            "entity": "Maintenance.WorkOrder",
+            "singular": "Work Order",
+            "nameField": "Title",
+            "panel": true,
+            "fields": [
+              {
+                "name": "Title",
+                "title": "Title",
+                "required": true
+              },
+              {
+                "name": "Description",
+                "title": "Description"
+              },
+              {
+                "name": "EquipmentId",
+                "title": "Equipment",
+                "editor": "integer",
+                "required": true
+              },
+              {
+                "name": "Status",
+                "title": "Status",
+                "editor": "integer",
+                "required": true
+              },
+              {
+                "name": "Priority",
+                "title": "Priority",
+                "editor": "integer",
+                "required": true
+              },
+              {
+                "name": "AssignedUserId",
+                "title": "Assigned User",
+                "editor": "lookup"
+              },
+              {
+                "name": "ReportedDate",
+                "title": "Reported Date",
+                "editor": "date",
+                "required": true
+              },
+              {
+                "name": "DueDate",
+                "title": "Due Date",
+                "editor": "date"
+              },
+              {
+                "name": "CompletedDate",
+                "title": "Completed Date",
+                "editor": "date"
+              }
+            ]
+          }
+        }
+      },
+      "page": "work-orders",
+      "theme": "carbon"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "spotlight": ".s-sidebar-link-text:text-is(\"Work Orders\")",
+        "caption": "The generated page is in the menu",
+        "hold": 2
+      },
+      {
+        "spotlight": ".s-DataGrid",
+        "caption": "The sample work orders, the ones that are due first at the top",
+        "hold": 2.4
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 3,
+              "Title": "Pressure drops while pressing",
+              "EquipmentId": 2,
+              "Status": 3,
+              "Priority": 4,
+              "ReportedDate": "12/06/2026",
+              "DueDate": "12/14/2026"
+            }
+          }
+        },
+        "click": ".slick-row .l1 a:text-is(\"Pressure drops while pressing\")",
+        "spotlight": null,
+        "caption": "A click on the title opens it in the place of the grid",
+        "hold": 2
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "work-order",
+            "values": {
+              "WorkOrderId": 7,
+              "Title": "Brakes are weak with a full load",
+              "EquipmentId": 4,
+              "Status": 2,
+              "Priority": 4,
+              "ReportedDate": "12/16/2026",
+              "DueDate": "12/17/2026"
+            }
+          }
+        },
+        "click": ".next-record-button",
+        "spotlight": ".record-navigation-button",
+        "caption": "The arrows go to the next work order of the list",
+        "hold": 1.8
+      },
+      {
+        "mock": {
+          "dialog": null
+        },
+        "click": ".panel-titlebar-close",
+        "spotlight": null,
+        "caption": null,
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "search": {
+            "menu": "Priority"
+          }
+        },
+        "click": ".slick-header-column[data-id=\"Priority\"] .s-header-menu-button:not(.s-header-filter-button)",
+        "caption": "The menu of a column sorts, groups, pins and filters",
+        "hold": 2.2
+      },
+      {
+        "mock": {
+          "search": null,
+          "open": "theme-menu"
+        },
+        "click": ".s-app-header .s-theme-selection-link",
+        "caption": "The brush icon changes the theme",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "theme": "azure",
+          "open": null
+        },
+        "click": ".s-app-header [data-theme=\"azure\"]",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "open": "theme-menu"
+        },
+        "click": ".s-app-header .s-theme-selection-link",
+        "hold": 0.4
+      },
+      {
+        "mock": {
+          "theme": "carbon",
+          "open": null
+        },
+        "click": ".s-app-header [data-theme=\"carbon\"]",
+        "caption": null,
+        "hold": 1
+      }
+    ]
+  }
+}

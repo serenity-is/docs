@@ -1,0 +1,24 @@
+# The application at the end of chapter 05: the menu of the rows, and the bar of
+# the checked ones. The scene assigns the work orders, so they are as before here.
+
+extends: "_app-04"
+
+app:
+  pages:
+    work-orders:
+      rowActions:
+        - { title: Open, icon: fa-pencil }
+        - { title: Assign…, icon: fa-user }
+        - { title: Mark as completed, icon: fa-check }
+        - { title: Delete…, icon: fa-trash, kind: danger, separator: true }
+      checkedActions:
+        - { title: Assign…, icon: fa-user, kind: primary }
+        - { title: Mark as completed, icon: fa-check }
+  dialogs:
+    assign:
+      entity: Maintenance.WorkOrderAssign
+      singular: Work Order
+      nameField: AssignedUserId
+      property: true
+      fields:
+        - { name: AssignedUserId, title: Assigned To, editor: lookup, required: true }

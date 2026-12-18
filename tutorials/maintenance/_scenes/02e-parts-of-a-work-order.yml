@@ -1,0 +1,77 @@
+# The "Trying It" part of tutorials/maintenance/02-statuses-technicians-and-parts.md
+#
+# Preview:  pnpm media --id 02e-parts-of-a-work-order --preview
+# Render:   pnpm media --id 02e-parts-of-a-work-order --publish
+
+extends: ["_defaults", "_app-02"]
+id: 02e-parts-of-a-work-order
+title: Assigning a work order and adding a part to it
+
+video:
+  posterAt: 19
+
+budgets:
+  maxDuration: 34
+  maxBytes: 2_500_000
+
+mock: { page: work-orders }
+
+steps:
+  - spotlight: ".s-DataGrid"
+    caption: "The statuses and priorities have names now"
+    hold: 2.0
+
+  - click: '.slick-row .l1 a:text-is("Pressure drops while pressing")'
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 } } }
+    spotlight: null
+    caption: "The form has two columns, and the parts at its end"
+    hold: 1.8
+
+  - click: '[data-field="AssignedUserId"]'
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }, dropdown: { field: AssignedUserId, items: [admin, Kevin Moore, Maria Lopez], current: Kevin Moore } } }
+    caption: "The technicians are users of the application"
+    hold: 1.4
+
+  - click: '.select2-result-label:text-is("Kevin Moore")'
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, AssignedUserId: Kevin Moore, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }, focus: AssignedUserId } }
+    hold: 0.8
+
+  # a click in the empty row starts a part, with the quantity of addRowInit
+  - click: ".PartList .slick-row .l0"
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, AssignedUserId: Kevin Moore, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }, lists: { PartList: [{ Quantity: 1 }] }, edit: { list: PartList, column: PartName } } }
+    spotlight: ".PartList .s-DataGrid"
+    caption: "Click the empty row and type, as in a spreadsheet"
+    hold: 0.6
+
+  - into: ".s-cell-editor"
+    type: Pressure valve
+    typeSpeed: 60
+    hold: 0.4
+
+  # Tab
+  - mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, AssignedUserId: Kevin Moore, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }, lists: { PartList: [{ PartName: Pressure valve, Quantity: 1 }] }, edit: { list: PartList, column: Quantity, dirty: [PartName] } } }
+    caption: "Tab goes to the next cell"
+    hold: 0.7
+
+  - into: ".s-cell-editor"
+    mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, AssignedUserId: Kevin Moore, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }, lists: { PartList: [{ PartName: Pressure valve, Quantity: 2, LineTotal: "0.00" }] }, edit: { list: PartList, column: UnitPrice, dirty: [PartName, Quantity, LineTotal] } } }
+    type: 2
+    typeSpeed: 120
+    hold: 0.5
+
+  - into: ".s-cell-editor"
+    type: 86
+    typeSpeed: 120
+    hold: 0.6
+
+  - mock: { dialog: { id: work-order, values: { WorkOrderId: 3, Title: Pressure drops while pressing, EquipmentId: Hydraulic Press, AssignedUserId: Kevin Moore, Status: Waiting for Parts, Priority: Critical, ReportedDate: 12/06/2026, DueDate: 12/14/2026 }, lists: { PartList: [{ PartName: Pressure valve, Quantity: 2, UnitPrice: "86.00", LineTotal: "172.00" }] }, active: { list: PartList, column: LineTotal } } }
+    caption: "The total is calculated, and a new empty row is ready"
+    hold: 2.4
+
+  # the parts are saved with their work order
+  - click: ".save-and-close-button"
+    mock:
+      dialog: null
+    spotlight: null
+    caption: "Save stores the work order and its parts together"
+    hold: 2.0

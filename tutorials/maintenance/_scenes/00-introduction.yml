@@ -1,0 +1,114 @@
+# Storyboard for tutorials/maintenance/00-introduction.md
+#
+# Preview:  pnpm media --id maintenance/00-introduction --preview
+# Render:   pnpm media --id maintenance/00-introduction --publish
+#
+# The explorer at the end is the pristine template, created with:
+#   pnpm media app-fixture --scenario <this file> --template-only
+
+extends: "_defaults"
+id: 00-introduction
+title: Creating a new project named MaintenanceTutorial
+
+stage:
+  title: Microsoft Visual Studio
+  solution: ""
+
+files:
+  tsconfig.json: { fromTemplate: tsconfig.json }
+
+video:
+  posterAt: 15
+
+budgets:
+  maxDuration: 32
+  maxBytes: 2_500_000
+
+steps:
+  - startWindow: true
+    spotlight: "#start-create"
+    caption: "Create a new project"
+    hold: 1.4
+
+  - startWindow: false
+    click: "#start-create"
+    wizard: { step: templates }
+    spotlight: "#wiz-search"
+    caption: "Search for the StartSharp template"
+    hold: 0.5
+
+  - type: StartSharp
+    typeSpeed: 80
+    into: wizard.search
+    spotlight: "#wiz-search"
+    hold: 0.7
+
+  - click: "#template-startsharp"
+    wizard: { template: StartSharp }
+    spotlight: "#template-startsharp"
+    caption: "It is there when Serenity.Pro.Templates is installed"
+    hold: 1.6
+
+  - click: "#wiz-next"
+    wizard: { step: configure }
+    spotlight: "#wiz-name"
+    caption: "Name the project MaintenanceTutorial"
+    hold: 0.6
+
+  - wizard: { projectName: "" }
+    type: MaintenanceTutorial
+    typeSpeed: 70
+    into: wizard.projectName
+    spotlight: "#wiz-name"
+    hold: 0.8
+
+  - click: "#wiz-next"
+    wizard: { step: additional }
+    spotlight: "#wiz-modules"
+    caption: "Every module is selected at first"
+    hold: 1.2
+
+  - click: "#wiz-option-DemoModules"
+    wizard: { off: [DemoModules] }
+    spotlight: "#wiz-modules"
+    caption: "Clear the ones this tutorial doesn't use"
+    hold: 0.15
+
+  - click: "#wiz-option-DataExplorer"
+    wizard: { off: [DemoModules, DataExplorer] }
+    spotlight: "#wiz-modules"
+    hold: 0.1
+
+  - click: "#wiz-option-EmailClient"
+    wizard: { off: [DemoModules, DataExplorer, EmailClient] }
+    spotlight: "#wiz-modules"
+    hold: 0.1
+
+  - click: "#wiz-option-Meeting"
+    wizard: { off: [DemoModules, DataExplorer, EmailClient, Meeting] }
+    spotlight: "#wiz-modules"
+    hold: 0.1
+
+  - click: "#wiz-option-WorkLog"
+    wizard: { off: [DemoModules, DataExplorer, EmailClient, Meeting, WorkLog] }
+    spotlight: "#wiz-modules"
+    caption: "OpenID stays: it is off until you enable it in the settings"
+    hold: 2.0
+
+  - click: "#wiz-create"
+    wizard: { step: creating, progress: 0 }
+    progress: 1400
+    spotlight: "#wiz-create"
+    caption: "Visual Studio creates the project"
+    hold: 0.4
+
+  - startWindow: false
+    wizard: null
+    solution: MaintenanceTutorial.Web
+    tree: { expand: ["Migrations", "Modules"] }
+    treeScroll: top
+    open: tsconfig.json
+    spotlight: tree
+    pointerAt: { x: 0.5, y: 0.22 }
+    caption: "MaintenanceTutorial.Web is ready to run"
+    hold: 2.6

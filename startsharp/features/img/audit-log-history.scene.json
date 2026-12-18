@@ -1,0 +1,40 @@
+{
+  "id": "audit-log-history",
+  "title": "The History tab of an order",
+  "poster": "audit-log-history-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/order-dialog",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "open": "order-history"
+        },
+        "click": "[data-tabkey=\"History\"]",
+        "caption": "The changes of the order and its lines",
+        "hold": 2.6
+      },
+      {
+        "mock": {
+          "open": "order-history:Order Detail · Quantity"
+        },
+        "click": "select[data-filter=\"field\"]",
+        "caption": "Or only the ones of a field, or by a person",
+        "hold": 2.6,
+        "pointerAt": {
+          "x": 0.9,
+          "y": 0.6
+        }
+      }
+    ]
+  }
+}

@@ -34,7 +34,7 @@ tasks again with one click; **New timer** opens the work logs page for anything 
 other tabs show the same timer: a change in one shows in the others at once. A change on another device shows within a minute,
 or when you come back to the tab.
 
-![The timer in the header, with its popup](../../release-notes/img/unreleased/worklog-header-timer.png)
+![The timer in the header, with its popup](../../release-notes/img/10.17.0/worklog-header-timer.png)
 
 The header has it for users with `WorkLog:Employee` or `WorkLog:Management`, and hides it for those without an employee record.
 It is in `Views/Shared/_Sidebar.cshtml` of the template:
@@ -71,7 +71,7 @@ greyed out while the current week or month is shown.
 be too narrow. A click on a cell opens the timesheet of that week, where you see and edit the days. The arrows move by a month in this
 view, and the entries tab shows the work logs of the month.
 
-![The month view of the timesheet, with a column for each week](../../release-notes/img/unreleased/worklog-month.png)
+![The month view of the timesheet, with a column for each week](../../release-notes/img/10.17.0/worklog-month.png)
 
 The work logs of the day are saved together, so moving one into the place of another in the same popup is no overlap.
 
@@ -86,7 +86,7 @@ and changing the end changes the duration.
 The timeline shows the week, or with **Month** the whole month, as a row for each day with the hours across, and a bar for each work
 log in a color of its project. It shows the working day, 08:00 to 18:00, and more when a work log is earlier or later.
 
-![The timeline of a week, with a bar for each work log](../../release-notes/img/unreleased/worklog-timeline.png)
+![The timeline of a week, with a bar for each work log](../../release-notes/img/10.17.0/worklog-timeline.png)
 
 - **Move** a work log by dragging it, also up or down to another day, and **change its times** by dragging one of its ends. The times
   are rounded to the rounding step while you drag, and shown over the bar with the duration, so you see them on a short one too. They
@@ -146,7 +146,7 @@ records:
 5. the hourly rate of the employee, on the **Employees** tab,
 6. the **Default Hourly Rate** of the Work Log settings, else 0.
 
-![The order of the rates above the records of the Pricing tab](../../release-notes/img/unreleased/worklog-pricing-order.png)
+![The order of the rates above the records of the Pricing tab](../../release-notes/img/10.17.0/worklog-pricing-order.png)
 
 An empty rate is skipped, while 0 is a rate, e.g. for a customer whose work is free, such as your own internal work. A price and an
 employee's rate are in their own currency, the others in the currency of the project; an employee's rate without one too.
@@ -174,7 +174,7 @@ everybody for this month that aren't on an invoice, oldest first, so a copy or a
 are the customers with such work, with their hours and amounts (when you have `WorkLog:Pricing`). Click a card to filter the list to
 that customer, and again, or **All customers**, to clear it.
 
-![The invoicing page, with a card for each customer and the work logs of the chosen one](../../release-notes/img/unreleased/worklog-invoicing.png)
+![The invoicing page, with a card for each customer and the work logs of the chosen one](../../release-notes/img/10.17.0/worklog-invoicing.png)
 
 **Assign to Invoice** needs a customer, as an invoice has the work of one customer, and `WorkLog:Pricing` as well as the management
 permission. After you pick another customer, the buttons wait until its work logs are listed, and the work logs you checked for the
@@ -215,7 +215,7 @@ and the *Billing Address* of each customer.
 email of the customer's user when there are none, and you choose which of them get it. The emails are queued with the purpose
 `WorkLogInvoice`, and the email queue page lists them with the invoice.
 
-![A printed invoice](../../release-notes/img/unreleased/worklog-invoice-print.png)
+![A printed invoice](../../release-notes/img/10.17.0/worklog-invoice-print.png)
 
 To change the invoice, add a view at `Areas/Serenity.Pro.Apps/WorkLog/WorkLogInvoiceReport.cshtml` to your project, e.g. to add your
 logo; its model is a `WorkLogInvoiceData`. The email is `Areas/Serenity.Pro.Apps/WorkLog/WorkLogInvoiceEmail.cshtml`, with a
@@ -241,7 +241,7 @@ don't need it.
 The pickers of the module read their services, not lookup scripts, so each list applies the rights of the user: a customer user's
 invoice filter offers only their own issued invoices, and the tasks picker offers an employee only the tasks of their own work logs.
 
-![An issued invoice as a customer user sees it, with its work logs](../../release-notes/img/unreleased/worklog-customer-invoice.png)
+![An issued invoice as a customer user sees it, with its work logs](../../release-notes/img/10.17.0/worklog-customer-invoice.png)
 
 ## Reports
 

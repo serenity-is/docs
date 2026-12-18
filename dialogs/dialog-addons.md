@@ -4,7 +4,9 @@ A feature often needs to add something to the dialogs of entities it doesn't own
 the record, a button that opens a related page. Dialog addons let it do so without a change in the dialogs: the server
 says which addons a dialog has for the user, and the client adds them as tabs, toolbar buttons or menu items.
 
-![The History tab of an order](../startsharp/features/img/audit-log-history.png)
+<video alt="The History tab of an order, with all the changes, then only the ones of a field" controls preload="metadata" poster="../startsharp/features/img/audit-log-history-poster.webp">
+  <source src="../startsharp/features/img/audit-log-history.mp4" type="video/mp4" />
+</video>
 
 ## Turning Them On
 

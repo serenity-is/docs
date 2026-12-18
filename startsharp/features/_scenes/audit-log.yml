@@ -1,0 +1,23 @@
+# Replaces the still of the Audit Log page (data-audit-log.md): the page, then the details of two events. Higher than
+# the other feature scenes, as the events are under the activity chart.
+extends: _features
+id: audit-log
+title: The events of the Audit Log page and their details
+video: { height: 960, posterAt: 3.6 }
+
+mock: { screen: startsharp/audit-log, chrome: none }
+
+steps:
+  - hold: 1
+
+  - click: '[data-mock-event="order"]'
+    pointerAt: { x: 0.7, y: 0.6 }
+    mock: { open: "audit-event:order" }
+    caption: "A click shows the old and new values, who and from where"
+    hold: 2.8
+
+  - click: '[data-mock-event="role"]'
+    pointerAt: { x: 0.7, y: 0.6 }
+    mock: { open: "audit-event:role" }
+    caption: "The changes of the permissions are there too"
+    hold: 2.6

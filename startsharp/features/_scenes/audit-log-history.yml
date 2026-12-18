@@ -1,0 +1,22 @@
+# Replaces the still of the History tab of an order (data-audit-log.md, and dialogs/dialog-addons.md): the tab, then
+# only the changes of a field.
+extends: _features
+id: audit-log-history
+title: The History tab of an order
+video: { posterAt: 2.6 }
+
+mock: { screen: startsharp/order-dialog, chrome: none }
+
+steps:
+  - hold: 0.8
+
+  - click: '[data-tabkey="History"]'
+    mock: { open: order-history }
+    caption: "The changes of the order and its lines"
+    hold: 2.6
+
+  - click: 'select[data-filter="field"]'
+    pointerAt: { x: 0.9, y: 0.6 }
+    mock: { open: "order-history:Order Detail · Quantity" }
+    caption: "Or only the ones of a field, or by a person"
+    hold: 2.6

@@ -5,7 +5,9 @@ with the old and new values of their fields, the changes of the permissions and 
 accounts, e.g. the sign-ins, the failed sign-ins and the password changes. An administrator sees them all on the Audit Log page, and a user who may see the history of a
 record sees it on the History tab of its dialog.
 
-![The Audit Log page](img/audit-log.png)
+<video alt="The Audit Log page, with the details of a change of an order and of the permissions of a role" controls preload="metadata" poster="img/audit-log-poster.webp" data-scene="img/audit-log.scene.json">
+  <source src="img/audit-log.mp4" type="video/mp4" />
+</video>
 
 ## Setup
 
@@ -116,7 +118,9 @@ record, and open the record.
 The dialog of a logged row, and the page of a user or a role, has a History tab, with the events of its record grouped by day, the changes of each, and
 filters by field and by person.
 
-![The History tab of an order](img/audit-log-history.png)
+<video alt="The History tab of an order, with all the changes, then only the ones of a field" controls preload="metadata" poster="img/audit-log-history-poster.webp" data-scene="img/audit-log-history.scene.json">
+  <source src="img/audit-log-history.mp4" type="video/mp4" />
+</video>
 
 The history of a record needs the permission of its row: its `[HistoryPermission]`, else its `[ReadPermission]`, see
 [Authorization](../../framework/authorization.md#history-permission), and `AuditLog:HistoryPermission` when it is set.

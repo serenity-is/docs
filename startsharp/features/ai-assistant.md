@@ -3,7 +3,7 @@
 The assistant answers the questions of your users about the records of the application, e.g. "Who are our top 5 customers by
 order total?". It opens beside the page from a button in the header.
 
-![The assistant beside the customers page, with a table of the top 5 customers by order total](../../release-notes/img/unreleased/ai-assistant.png)
+![The assistant beside the customers page, with a table of the top 5 customers by order total](../../release-notes/img/10.17.0/ai-assistant.png)
 
 It only reads. It can find, sort, count, group and add up records, but it can't change anything, and it has no access to
 SQL, files or the web. It is told to turn down questions that are not about the application.

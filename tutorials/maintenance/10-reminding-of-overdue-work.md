@@ -83,6 +83,10 @@ services.AddBackgroundJobs()
 services.AddBackgroundJob<Maintenance.OverdueWorkOrdersJob>();
 ```
 
+<video alt="The file of the job is added in a Jobs folder, and the job is registered in Startup.cs" controls preload="metadata" poster="img/10-reminding-of-overdue-work/10a-writing-the-job-poster.webp" data-scene="img/10-reminding-of-overdue-work/10a-writing-the-job.scene.json">
+  <source src="img/10-reminding-of-overdue-work/10a-writing-the-job.mp4" type="video/mp4" />
+</video>
+
 ## Running It
 
 Build and run the application, and prepare some data:
@@ -92,10 +96,15 @@ Build and run the application, and prepare some data:
 
 You don't need to wait until 7 o'clock:
 
-1. Open *Administration / Background Jobs*. *Overdue work orders* is in the list, with its next run.
+1. Open *Administration / Background Jobs*. *Overdue work orders* is in the list, with its next run. If the next run and the buttons
+   aren't there yet, click **Refresh** after a few seconds, as the application has just found the new job.
 2. Click **Run now** in its row, and then **Yes**.
 
 After a moment, its last run says *Succeeded*, with the message of the job: `1 email(s)`. The list below the jobs has all the latest runs.
+
+<video alt="Run now starts the job on the Background Jobs page, and its last run says Succeeded" controls preload="metadata" poster="img/10-reminding-of-overdue-work/10b-running-it-poster.webp" data-scene="img/10-reminding-of-overdue-work/10b-running-it.scene.json">
+  <source src="img/10-reminding-of-overdue-work/10b-running-it.mp4" type="video/mp4" />
+</video>
 
 ## Where Is the Email?
 
@@ -108,7 +117,9 @@ the `App_Data/Mail` folder. Wait half a minute, as they go through a queue, and 
 >
 > These work orders are past their due date: …
 
-The links go to the work orders, with the address that you set in chapter 8. *Administration / Email Queue* lists the emails too.
+The links go to the work orders, with the address that you set in chapter 8. *Administration / Email Queue* lists the emails too:
+
+![The email to Maria in the email queue](img/10-reminding-of-overdue-work/10-email-queue.webp)
 
 In production, set the `Host` and the other values of `SmtpSettings`, and the same code sends real emails.
 

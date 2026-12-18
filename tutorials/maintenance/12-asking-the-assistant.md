@@ -59,6 +59,10 @@ Add it to these:
 
 The ID and the name of a record are always included.
 
+<video alt="The assistant is turned on, and the attributes are added to the two rows" controls preload="metadata" poster="img/12-asking-the-assistant/12a-choosing-what-it-can-read-poster.webp" data-scene="img/12-asking-the-assistant/12a-choosing-what-it-can-read.scene.json">
+  <source src="img/12-asking-the-assistant/12a-choosing-what-it-can-read.mp4" type="video/mp4" />
+</video>
+
 > What the assistant reads is sent to the provider of the model. Think of it when you choose the properties, e.g. whether a description
 > may have something private.
 
@@ -72,6 +76,10 @@ Build and run the application, and open the work orders. The header has an **Ass
 
 The work orders in an answer are links that open them. The assistant also knows the page: filter the list, and ask "How many of these
 are critical?".
+
+<video alt="The assistant answers two questions about the work orders, with links to them" controls preload="metadata" poster="img/12-asking-the-assistant/12b-asking-poster.webp" data-scene="img/12-asking-the-assistant/12b-asking.scene.json">
+  <source src="img/12-asking-the-assistant/12b-asking.mp4" type="video/mp4" />
+</video>
 
 It only reads. It can't assign or complete a work order, and it doesn't find anything that the user who asks may not see.
 

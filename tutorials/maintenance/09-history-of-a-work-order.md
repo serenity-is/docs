@@ -16,6 +16,8 @@ The lists at the top filter the history by field and by person, so the question 
   <source src="img/09-history-of-a-work-order/09a-who-changed-the-due-date.mp4" type="video/mp4" />
 </video>
 
+Then set the priority and the due date back, as the next chapters look for the overdue work orders.
+
 There is no code for this. The template logs the changes of every row that has an ID, as `appsettings.json` says:
 
 ```json

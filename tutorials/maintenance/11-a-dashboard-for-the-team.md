@@ -28,6 +28,10 @@ A dashboard can't read anything from your database until you allow it. Set the `
 
 `Entities` allows queries over the rows of the application, with their permissions. Queries over the tables themselves stay off.
 
+<video alt="The DataSources section of appsettings.json allows the connection and the rows" controls preload="metadata" poster="img/11-a-dashboard-for-the-team/11a-opening-the-data-poster.webp" data-scene="img/11-a-dashboard-for-the-team/11a-opening-the-data.scene.json">
+  <source src="img/11-a-dashboard-for-the-team/11a-opening-the-data.mp4" type="video/mp4" />
+</video>
+
 Restart the application, and create a connection for it:
 
 1. Open *Dashboards / Management / Connections*, and click **New Connection**.
@@ -66,6 +70,10 @@ there without a join. The numbers are the values of `WorkOrderStatus`, where 4 i
 
 Click **Preview**. It saves the dataset, and shows its rows. Close the preview and the dataset.
 
+<video alt="A connection, then a dataset with the query of the open work orders, and its preview" controls preload="metadata" poster="img/11-a-dashboard-for-the-team/11b-the-connection-and-the-dataset-poster.webp" data-scene="img/11-a-dashboard-for-the-team/11b-the-connection-and-the-dataset.scene.json">
+  <source src="img/11-a-dashboard-for-the-team/11b-the-connection-and-the-dataset.mp4" type="video/mp4" />
+</video>
+
 ## The Dashboard
 
 Open *Dashboards / All Dashboards*, and click **New dashboard**. Enter `Maintenance` as the name, and click **Create**. The empty dashboard
@@ -84,7 +92,15 @@ Click **Add Widget** for each of these. All of them use the dataset *Open Work O
 The charts need a series too. Click **Add Series** in their options, select *WorkOrderId* as the column, and enter `Work orders` as the
 title.
 
+<video alt="A new dashboard, and a Number widget with the count of the open work orders" controls preload="metadata" poster="img/11-a-dashboard-for-the-team/11c-a-dashboard-with-a-number-poster.webp" data-scene="img/11-a-dashboard-for-the-team/11c-a-dashboard-with-a-number.scene.json">
+  <source src="img/11-a-dashboard-for-the-team/11c-a-dashboard-with-a-number.mp4" type="video/mp4" />
+</video>
+
 Drag a widget by its title to move it, and by its corner to resize it. Then click **Save** at the top of the dashboard.
+
+<video alt="The doughnut chart of the statuses with its series, then the other widgets, and the saved dashboard" controls preload="metadata" poster="img/11-a-dashboard-for-the-team/11d-adding-a-chart-poster.webp" data-scene="img/11-a-dashboard-for-the-team/11d-adding-a-chart.scene.json">
+  <source src="img/11-a-dashboard-for-the-team/11d-adding-a-chart.mp4" type="video/mp4" />
+</video>
 
 ## Who Sees It, and Where
 
@@ -94,6 +110,10 @@ A new dashboard is only for the users who can manage dashboards. To change that,
 2. On the **Navigation** tab, enter `Maintenance` as the path, and `Overview` as the title. This puts it in the *Maintenance* menu.
 3. On the **Filters** tab, click **Add Filter**, enter `Status` as the key and the title, and click **OK**.
 4. Click **Save** in the dialog.
+
+<video alt="The permission, the place in the menu and the Status filter of the dashboard" controls preload="metadata" poster="img/11-a-dashboard-for-the-team/11e-who-sees-it-poster.webp" data-scene="img/11-a-dashboard-for-the-team/11e-who-sees-it.scene.json">
+  <source src="img/11-a-dashboard-for-the-team/11e-who-sees-it.mp4" type="video/mp4" />
+</video>
 
 ## Clicking a Chart
 
@@ -110,6 +130,10 @@ The dialog is in the list because of `LazyLoadInclude`, from chapter 6.
 Save the dashboard, and click *In Progress* in the doughnut. The other chart and the table now only have the work orders in progress.
 Click it again to see all of them: a condition whose filter is empty is left out. Click a row of the table, and the work order opens
 over the dashboard.
+
+<video alt="A click on the doughnut filters the other widgets, and a click on a row opens its work order" controls preload="metadata" poster="img/11-a-dashboard-for-the-team/11f-clicking-a-chart-poster.webp" data-scene="img/11-a-dashboard-for-the-team/11f-clicking-a-chart.scene.json">
+  <source src="img/11-a-dashboard-for-the-team/11f-clicking-a-chart.mp4" type="video/mp4" />
+</video>
 
 Impersonate Kevin to see that *Overview* is in his menu too, without the button to edit it.
 

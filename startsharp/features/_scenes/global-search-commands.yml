@@ -1,0 +1,32 @@
+# Replaces the still of the search box with the commands (global-search.md; the 10.16.0 release notes keep it): the
+# commands, then the one that changes the theme to dark.
+extends: _features
+id: global-search-commands
+title: Running a command from the search box
+video: { posterAt: 3.2 }
+
+# the scheme is set, as the scene ends with the dark one
+mock: { screen: startsharp/orders, chrome: none, scheme: light }
+
+steps:
+  - hold: 0.5
+
+  - click: ".s-header-search"
+    mock: { open: global-search }
+    hold: 0.5
+
+  - into: ".s-global-search-input"
+    pointerAt: { x: 0.7, y: 0.5 }
+    type: ">"
+    caption: "> lists only the commands"
+    hold: 2
+
+  - into: ".s-global-search-input"
+    pointerAt: { x: 0.7, y: 0.5 }
+    type: " dark"
+    typeSpeed: 150
+    hold: 1
+
+  - mock: { scheme: dark, open: null }
+    caption: "Enter runs the selected one"
+    hold: 2.2

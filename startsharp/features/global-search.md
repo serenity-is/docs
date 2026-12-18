@@ -3,7 +3,9 @@
 The search in the header finds the pages, the records and the commands of the application in one place.
 `Ctrl+K` (`Cmd+K` on a Mac) and `/` open it from anywhere in a page.
 
-![The search box over the Orders page, with the customers and orders found for "alfreds"](../../release-notes/img/10.16.0/global-search.png)
+<video alt="The search box over the Orders page, with the customers and orders found for alfreds, then only the orders" controls preload="metadata" poster="img/global-search-poster.webp" data-scene="img/global-search.scene.json">
+  <source src="img/global-search.mp4" type="video/mp4" />
+</video>
 
 It takes the place of the input in the sidebar, and what you type still filters the menus there, which you can click while
 the search is open. All the menus are shown when none of them matches, e.g. for the number of an order.
@@ -25,7 +27,9 @@ The search box is a feature of Pro.Extensions, and new StartSharp projects have 
 | `order: #10248` | The order with that number. |
 | `> dark` | Only the commands. |
 
-![The search box with the commands, such as New Order and New Customer](../../release-notes/img/10.16.0/global-search-commands.png)
+<video alt="The search box with the commands, such as New Order and New Customer, and the one that changes the theme to dark" controls preload="metadata" poster="img/global-search-commands-poster.webp" data-scene="img/global-search-commands.scene.json">
+  <source src="img/global-search-commands.mp4" type="video/mp4" />
+</video>
 
 The same name can be used by two modules, e.g. the customers of Northwind and of Work Log. `customer:` searches both
 then, and their titles show the module, e.g. *Customers · Northwind*.

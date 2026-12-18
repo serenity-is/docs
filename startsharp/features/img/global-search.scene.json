@@ -1,0 +1,51 @@
+{
+  "id": "global-search",
+  "title": "Searching for a customer and its orders from the header",
+  "poster": "global-search-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "global-search"
+        },
+        "click": ".s-header-search",
+        "caption": "Ctrl+K opens the search, with the recent records",
+        "hold": 1.6
+      },
+      {
+        "type": "alfreds",
+        "into": ".s-global-search-input",
+        "caption": "It finds pages, records and commands",
+        "hold": 1.8,
+        "typeSpeed": 130,
+        "pointerAt": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      },
+      {
+        "mock": {
+          "open": "global-search:Northwind.Order"
+        },
+        "click": ".s-global-search-filter[data-search-scope=\"Northwind.Order\"]",
+        "caption": "The filters limit it to one type",
+        "hold": 2.4,
+        "pointerAt": {
+          "x": 0.85,
+          "y": 0.8
+        }
+      }
+    ]
+  }
+}

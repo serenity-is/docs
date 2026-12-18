@@ -1,0 +1,56 @@
+{
+  "id": "global-search-commands",
+  "title": "Running a command from the search box",
+  "poster": "global-search-commands-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "screen": "startsharp/orders",
+      "chrome": "none",
+      "scheme": "light"
+    },
+    "width": 1280,
+    "height": 720,
+    "moveMs": 450,
+    "steps": [
+      {
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "open": "global-search"
+        },
+        "click": ".s-header-search",
+        "hold": 0.5
+      },
+      {
+        "type": ">",
+        "into": ".s-global-search-input",
+        "caption": "> lists only the commands",
+        "hold": 2,
+        "pointerAt": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      },
+      {
+        "type": " dark",
+        "into": ".s-global-search-input",
+        "hold": 1,
+        "typeSpeed": 150,
+        "pointerAt": {
+          "x": 0.7,
+          "y": 0.5
+        }
+      },
+      {
+        "mock": {
+          "scheme": "dark",
+          "open": null
+        },
+        "caption": "Enter runs the selected one",
+        "hold": 2.2
+      }
+    ]
+  }
+}

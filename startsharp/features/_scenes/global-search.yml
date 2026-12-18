@@ -1,0 +1,29 @@
+# Replaces the still of the search box with the results of "alfreds" (global-search.md; the 10.16.0 release notes keep
+# it): the results while typing, then only the orders.
+extends: _features
+id: global-search
+title: Searching for a customer and its orders from the header
+video: { posterAt: 5.6 }
+
+mock: { screen: startsharp/orders, chrome: none }
+
+steps:
+  - hold: 0.5
+
+  - click: ".s-header-search"
+    mock: { open: global-search }
+    caption: "Ctrl+K opens the search, with the recent records"
+    hold: 1.6
+
+  - into: ".s-global-search-input"
+    pointerAt: { x: 0.7, y: 0.5 }
+    type: "alfreds"
+    typeSpeed: 130
+    caption: "It finds pages, records and commands"
+    hold: 1.8
+
+  - click: '.s-global-search-filter[data-search-scope="Northwind.Order"]'
+    pointerAt: { x: 0.85, y: 0.8 }
+    mock: { open: "global-search:Northwind.Order" }
+    caption: "The filters limit it to one type"
+    hold: 2.4

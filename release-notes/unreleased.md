@@ -1,5 +1,30 @@
 # Unreleased
 
+## Personal Dashboards (StartSharp Enterprise)
+
+Your users can now make dashboards of their own, without managing the shared ones. Give them the new `Dashboards:Personal` permission, and
+they can start from scratch or use **Copy to my dashboards** on a shared dashboard, change the copy as they like, and make it their home
+page. Nobody else sees it.
+
+![Your dashboards and the shared ones](../startsharp/features/img/dashboards-personal.webp)
+
+A copy never shows more than the user can already see: the widgets whose dataset they can't view are left out. Set the new **Copy
+Permission** of a shared dashboard to choose who can copy it, or leave it empty for everyone who can view it. See
+[Personal Dashboards](../startsharp/features/dashboards.md#personal-dashboards).
+
+Managers can turn their own dashboard into a shared one with **Share…**. The dialog tells which widgets need another permission than the
+one you choose, so nobody gets a dashboard with empty widgets by surprise.
+
+![Sharing a personal dashboard](../startsharp/features/img/dashboards-share.webp)
+
+The dashboards of deleted users are removed by a new background job, once a day.
+
+Nobody has the new permission by default. If you use these in your own code, two things are different now:
+
+- The names of the shared dashboards are still unique, but this is checked when a dashboard is saved and not by an index of the database,
+  as two users can have dashboards with the same name.
+- `DashboardPage.CanView` refuses a personal dashboard, as it doesn't know the user. Use the new `DashboardAccess` class instead.
+
 ## Saved Report Views (StartSharp)
 
 Users can save the parameters of a structured report with a name, e.g. *Beverages this month*, and run the report with them again from the
@@ -34,3 +59,11 @@ A report can have its own permission for scheduling, with `SchedulePermission` o
 `SpecialPermissionKeys.Deny`. Decide in code with an `IReportSchedulePolicy`, e.g. for reports that need an approval, or turn scheduling
 off completely with `AddStructuredReports(enableScheduling: false)`. See
 [Scheduled Reports](../startsharp/features/background-pdf-reports.md#choosing-the-reports-that-can-be-scheduled).
+
+## Bug Fixes
+
+- Two users who save their timesheets or switch their timers at the same moment no longer get a deadlock error on SQL Server. These saves
+  of the Work Log wait for each other now (Pro.Apps).
+- `Esc` cancels a drag with the mouse on the timeline of the Work Log too. It only worked when the timeline had the focus (Pro.Apps).
+- A work log that you move on the timeline with the arrow keys stays on its day when you go to another week right after it. It could move
+  to the other week (Pro.Apps).

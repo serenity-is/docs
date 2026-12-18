@@ -67,6 +67,52 @@ Every chart, list, funnel and table can react to a click:
 - Save conflict detection, so two designers cannot overwrite each other's changes by accident.
 - Duplicate a dashboard as a starting point, or start from scratch.
 
+## Personal Dashboards
+
+![Your dashboards and the shared ones](img/dashboards-personal.webp)
+
+Users with the `Dashboards:Personal` permission can have dashboards of their own, which nobody else sees, without managing the shared ones:
+
+- The **Dashboards** page lists them under **Your dashboards**, above the shared ones.
+- **New dashboard** creates one, from scratch or from another dashboard, and *My Home Page* opens it when they sign in.
+- **Copy to my dashboards** in the menu of a shared dashboard makes a copy they can change. The copy doesn't follow later changes of the shared one.
+- **Start from a template**, at the end of the page, has the shared dashboards that are marked as a template and that they can copy.
+- They design it like any other dashboard, with the widgets and the datasets they have the permission to view.
+
+Nobody has the permission by default, so nothing changes until you give it to a user or a role. The managers of the dashboards can have personal ones too.
+
+**Copying never gives access to more data.** The widgets whose dataset the user can't view are left out of the copy, and the user is told how many. To stop the copies of a shared dashboard, or to allow them only for some users, set its **Copy Permission**:
+
+| Copy Permission | Who can copy the dashboard |
+| --- | --- |
+| Empty (default) | Everyone who can view it and can have personal dashboards |
+| A permission, e.g. `Sales:CopyDashboards` | The ones of them who also have that permission |
+| `Dashboards:Management` | Only the managers |
+
+The managers can always copy a dashboard, as they can change it anyway. The setting is about copies and not about the data: what a user can see is still decided by the permissions of the dashboard and its datasets.
+
+**Managers don't see the personal dashboards of others.** When a dataset they delete is used by some, they only see how many, and can delete it anyway. The widgets that used it then ask for another dataset, and the rest of those dashboards keeps working. A shared dashboard that uses the dataset still prevents deleting it. Give `Dashboards:ManagePersonal` to the managers who should also list, open and delete the personal dashboards of the users. They can't edit them.
+
+### Sharing a Personal Dashboard
+
+![Sharing a personal dashboard](img/dashboards-share.webp)
+
+A manager can prepare a dashboard as a personal one, and share it when it is ready. **Share…** in its menu asks for its name, code, category and permissions, and makes the same dashboard a shared one:
+
+- Nobody loses anything: its widgets and history stay, and it stays the home page of the manager if it was.
+- Its address has the new code, so the old address doesn't work anymore.
+- The dialog lists the widgets and filters whose data needs another permission than the one you choose. You can share it anyway. The viewers without that permission don't see the data of those widgets.
+
+A shared dashboard can't be made personal again, but you can copy it to your dashboards.
+
+Managers who also have `Dashboards:ManagePersonal` see **Copy as shared…** in the menu of a dashboard of another user. It creates a separate shared dashboard, and the user keeps theirs.
+
+### Deleted Users
+
+The **Personal dashboard cleanup** background job deletes the personal dashboards of the users who are deleted, once a day. The ones of disabled users are kept. Until it runs, a manager can still save one with *Copy as shared…*.
+
+You don't need to register the job. It only runs when the background jobs are enabled, and it deletes nothing if your application has no `IUserListService` or `IUserRetrieveService`, as it can't tell who is deleted then. Turn it off or change its time on the *Background Jobs* page.
+
 ## Datasets
 
 ![Dataset dialog](img/dashboards-dataset.png)
@@ -122,17 +168,31 @@ Table and SQL access is opt-in per connection key. The keys listed under `DataSo
 - `Tables` controls the table/view and SQL data sources; `Entities` controls the entity and entity-query data sources. Both are off unless their permission is set.
 - `CommandTimeout` and `MaxRows` (per key or globally under `SqlDataConnector`) bound how much a single request may do.
 
-The module uses three permissions:
+The module uses these permissions:
 
 | Permission | Purpose |
 | --- | --- |
-| `Dashboards:Management` | Create, edit and delete dashboards |
+| `Dashboards:Management` | Create, edit and delete the shared dashboards |
+| `Dashboards:Personal` | Have [personal dashboards](#personal-dashboards), which the managers can without it |
+| `Dashboards:ManagePersonal` | List, open and delete the personal dashboards of other users, and create shared copies of them, together with `Dashboards:Management` |
 | `DataSources:Management` | Create, edit and delete connections and datasets |
 | `DataSources:TransientGranting` | Save a dataset that grants permissions while it runs |
 
-The `Dashboards` section controls designer defaults, such as which columns a widget offers when it is populated from a dataset (`SkipColumnsRegex`), and whether the site has a built-in dashboard of its own (`HasBuiltInDashboard`).
+The `Dashboards` section controls designer defaults, such as which columns a widget offers when it is populated from a dataset (`SkipColumnsRegex`), and whether the site has a built-in dashboard of its own (`HasBuiltInDashboard`). Two of its settings are for the personal dashboards:
 
-The *All Dashboards* link of the menu is for the users who can view at least one dashboard, or manage them. `BrowsePermission` of the same section sets a permission for that page, its link and the *All Dashboards* item in the menu of a dashboard instead, e.g. `Dashboards:Management`, or `DENY` to have no such page.
+```json
+{
+  "Dashboards": {
+    "MaxPersonalDashboards": 20,
+    "PersonalAccessWithoutPermission": "ReadOnly"
+  }
+}
+```
+
+- `MaxPersonalDashboards` is how many a user can have.
+- `PersonalAccessWithoutPermission` tells what happens to the dashboards of a user who loses the `Dashboards:Personal` permission. With `ReadOnly` they can still open and delete them, and with `Hidden` they can't see them until they get the permission back.
+
+The *All Dashboards* link of the menu is for the users who can view at least one dashboard, can have personal ones, or manage them. `BrowsePermission` of the same section sets a permission for that page, its link and the *All Dashboards* item in the menu of a dashboard instead, e.g. `Dashboards:Management`, or `DENY` to have no such page.
 
 ### Menu Refresh in Existing Projects
 

@@ -32,6 +32,19 @@ Because it is part of the application, it shares everything the application alre
 
 Charts and numbers can **aggregate in the database** (sum, count, average, minimum, maximum), group dates by hour, day, week, month, quarter or year, and keep only the top groups. Totals are always computed from all the data, not just the rows that were loaded.
 
+### Downloading the Data of a Widget
+
+![The menu of a widget](img/dashboards-download.webp)
+
+Managers can download what a widget shows from the `…` button at its top right corner, which appears when they point at the widget, and is always there on a touch screen:
+
+- A **chart**, **list**, **funnel** or **activity feed** downloads what it displays as an Excel or CSV file, with the same titles and labels. A chart can also be downloaded as an image.
+- A **table** opens the [export dialog](grid-export-dialog.md) of the grids, to choose the columns and the format. It downloads all the rows that the filters match, not only the page on the screen.
+
+An Excel file has a second sheet with the name of the dashboard and the widget, the filters, and when the file was made. If a dataset has more rows than its [row limit](#configuration), the first ones are downloaded, and the dialog, the name of the file and that sheet say so.
+
+To let other users download too, set `DownloadPermission` in the [configuration](#configuration). To leave the menu out of a single widget, turn on its **Hide Download** option. Each Excel or CSV download is an *Export* event in the [audit log](data-audit-log.md), with the code of the dataset. An image is made in the browser from what is on the screen, so it is not logged.
+
 ## Filters
 
 ![Dashboard filters](img/dashboard-filters.png)
@@ -193,6 +206,18 @@ The `Dashboards` section controls designer defaults, such as which columns a wid
 - `PersonalAccessWithoutPermission` tells what happens to the dashboards of a user who loses the `Dashboards:Personal` permission. With `ReadOnly` they can still open and delete them, and with `Hidden` they can't see them until they get the permission back.
 
 The *All Dashboards* link of the menu is for the users who can view at least one dashboard, can have personal ones, or manage them. `BrowsePermission` of the same section sets a permission for that page, its link and the *All Dashboards* item in the menu of a dashboard instead, e.g. `Dashboards:Management`, or `DENY` to have no such page.
+
+`DownloadPermission` of the same section is the permission to [download the data of the widgets](#downloading-the-data-of-a-widget), which is `Dashboards:Management` by default. Set it to a permission of your own, to `?` for everyone who can view a dashboard, or to `DENY` for nobody:
+
+```json
+{
+  "Dashboards": {
+    "DownloadPermission": "Dashboards:Download"
+  }
+}
+```
+
+It decides who has the download menu. It doesn't hide data: a user who views a widget already gets its rows, so use the permission of the dataset for that.
 
 ### Menu Refresh in Existing Projects
 

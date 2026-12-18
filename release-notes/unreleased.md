@@ -25,6 +25,17 @@ Nobody has the new permission by default. If you use these in your own code, two
   as two users can have dashboards with the same name.
 - `DashboardPage.CanView` refuses a personal dashboard, as it doesn't know the user. Use the new `DashboardAccess` class instead.
 
+## Download the Data of a Dashboard Widget (StartSharp Enterprise)
+
+Point at a chart, list, funnel or activity feed and use the new **…** button to download what it shows as Excel or CSV, or a chart as an
+image. A table opens the export dialog of the grids, and downloads all the filtered rows.
+
+![The menu of a widget](../startsharp/features/img/dashboards-download.webp)
+
+The Excel file also tells which dashboard, filters and time it is from, so it still makes sense in a month. Only the dashboard managers
+have the menu by default: set `DownloadPermission` in the `Dashboards` section to give it to others, or turn on **Hide Download** for a
+widget. See [Downloading the Data of a Widget](../startsharp/features/dashboards.md#downloading-the-data-of-a-widget).
+
 ## Saved Report Views (StartSharp)
 
 Users can save the parameters of a structured report with a name, e.g. *Beverages this month*, and run the report with them again from the

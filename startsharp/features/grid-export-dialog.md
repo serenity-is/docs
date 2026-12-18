@@ -94,6 +94,10 @@ It also shows the error of the server, e.g. when the user may not export the lis
 | `defaultFormat` | The format chosen when the dialog opens, unless the user chose another one before. Excel by default. |
 | `columnsKey` | The columns key for the server export, the one of the grid by default. `null` writes the files in the browser. |
 | `services` | Your own endpoints for `csv` and `xlsx`, e.g. `{ xlsx: "Northwind/Order/ListExcel" }`. |
+| `title` | The title for the dialog, the file and the sheet, instead of the title of the grid. |
+| `loadInfo` | Gets the number of the rows and the limit, instead of the request of the dialog, for a list service with a limit of its own. |
+| `partial` | Exports the first rows when there are more than the limit, and says so in the dialog and the file name. Such an export is refused by default. Only for files written in the browser. |
+| `info` | Labels and values for a second sheet of an Excel file written in the browser, e.g. the filters. `infoSheetName` is its name. |
 | `allRows` | `false` to hide "All rows", or a function that returns the request of all the rows. |
 | `selectedKeys` | Returns the ids of the selected rows, the checked rows of the grid by default. |
 | `fileName` | The name of the file, the title of the grid and the date by default. |

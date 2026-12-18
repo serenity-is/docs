@@ -2,8 +2,8 @@
 
 To add primary and gallery images to both Movie and Person records, start with a database migration:
 
-<video alt="Adding Primary and Gallery Images Animation" controls preload="metadata" poster="img/12-adding-primary-and-gallery-images-poster.png">
-  <source src="img/12-adding-primary-and-gallery-images.mp4" type="video/mp4" />
+<video alt="Adding Primary and Gallery Images Animation" controls preload="metadata" poster="img/12-adding-primary-and-gallery-images/12-adding-primary-and-gallery-images-poster.webp" data-scene="img/12-adding-primary-and-gallery-images/12-adding-primary-and-gallery-images.scene.json">
+  <source src="img/12-adding-primary-and-gallery-images/12-adding-primary-and-gallery-images.mp4" type="video/mp4" />
 </video>
 
 <a id="person-movie-images-snippet"></a>
@@ -133,7 +133,7 @@ public class MovieForm
 
 This results in the following user interface:
 
-![Movie Images](img/movie-images.png)
+![Person Images](img/12-adding-primary-and-gallery-images/movie-images.webp)
 
 ## Removing Northwind and Other Samples
 

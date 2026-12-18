@@ -1,0 +1,14 @@
+# The movie application after chapter 06: the Kind of a movie. The dialog has more
+# than 6 fields now, so it opens as a panel.
+
+extends: _app-05
+
+app:
+  pages:
+    movie:
+      columns:
+        Kind: { title: Kind, width: 80, default: Film }
+  dialogs:
+    movie:
+      fields:
+        Kind: { title: Kind, editor: enum, required: true, default: Film }

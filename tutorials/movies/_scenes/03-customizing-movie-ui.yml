@@ -3,17 +3,19 @@
 # Fixture:  pnpm media app-fixture --scenario ../web/Docs/tutorials/movies/_scenes/03-customizing-movie-ui.yml --stages
 # Render + publish:  pnpm media --id 03-customizing-movie-ui --publish
 #
-# This is the first mixed clip: editor steps come from the wireframe stage, and
-# each app step runs the application at that point in the chapter. `appStages`
-# builds one app copy per checkpoint, so the app really reflects the edits.
+# This is the first mixed clip: editor steps come from the IDE wireframe, and
+# the application steps show the application of _app.yml, which each of them
+# patches with what the edits before it changed. The fixture is only needed to
+# read the files the editor shows; no application runs, and the docs page plays
+# the scene live.
 
-extends: "_defaults"
+extends: ["_defaults", "_app"]
 id: 03-customizing-movie-ui
 title: Customizing field captions, columns, editors and CSS
 edits: "03"          # the fixture must be built with this profile
 
 # the files come from the generated application itself, so the editor shows
-# exactly the code that is running -- including this chapter's edits
+# exactly the code that is running
 files:
   MovieRow.cs: { stage: before, fixture: Modules/MovieDB/Movie/MovieRow.cs }
   MovieColumns.cs: { stage: before, fixture: Modules/MovieDB/Movie/MovieColumns.cs }
@@ -28,7 +30,8 @@ verify:
   MovieDialog.tsx: Modules/MovieDB/Movie/MovieDialog.tsx
 
 # The chapter's editor steps above are also its fixture edits; app-fixture
-# applies them to the generated files. Only the new CSS file is fixture-only.
+# applies them to the generated files. Only the new CSS file is fixture-only; the
+# `css` the application steps patch into the mock is the same rule.
 fixtureFiles:
   Modules/MovieDB/Movie/MovieDialog.css: |
     /* caption width for the movie form */
@@ -36,22 +39,10 @@ fixtureFiles:
         width: 150px;
     }
 
-# Checkpoints for the app frames. Each id is built from the first N edits;
-# the scene switches to that app copy when it runs the app.
-appStages:
-  - id: runtime
-    edits: 1
-  - id: columns
-    edits: 2
-  - id: form
-    edits: 4
-  - id: css
-    edits: 5
-  - id: final
-    edits: 6
-
 video:
-  posterAt: 30
+  posterAt: 21
+
+mock: { page: movie }
 
 budgets:
   maxDuration: 56
@@ -82,13 +73,13 @@ steps:
     caption: "The field title now says it is in minutes"
     hold: 1.2
 
-  - screen: app
-    appStage: runtime
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    spotlight: ".s-GridContainer, #GridDiv"
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
-    caption: "Run the app: the grid shows Runtime (mins)"
+  - screen: mock
+    mock:
+      scroll: end
+      app:
+        pages: { movie: { columns: { Runtime: { title: Runtime (mins) } } } }
+    spotlight: "#GridDiv"
+    caption: "The grid title changed too, but its column is too narrow for it"
     hold: 2.2
 
   # 2. the grid column can override it
@@ -102,17 +93,16 @@ steps:
       find: '    public int? Runtime { get; set; }'
       replace: "    [DisplayText(\"Runtime in Minutes\"), Width(150), AlignRight]\n    public int? Runtime { get; set; }"
     editMs: 1000
-    highlight: ["14-16"]
-    spotlight: "line:14"
+    highlight: ["15-16"]
+    spotlight: "line:15"
     caption: "Add a display name, a width and right alignment"
     hold: 1.2
 
-  - screen: app
-    appStage: columns
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    spotlight: ".s-GridContainer, #GridDiv"
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
+  - screen: mock
+    mock:
+      app:
+        pages: { movie: { columns: { Runtime: { title: Runtime in Minutes, width: 172, align: right } } } }
+    spotlight: "#GridDiv"
     caption: "The grid column is now Runtime in Minutes"
     hold: 2.0
 
@@ -142,12 +132,19 @@ steps:
     caption: "Storyline becomes an eight-row textarea"
     hold: 1.0
 
-  - screen: app
-    appStage: form
-    goto: /MovieDB/Movie
+  - screen: mock
     click: ".add-button"
-    waitFor: ".s-MovieDialog"
-    spotlight: ".s-MovieDialog"
+    mock:
+      scroll: null
+      dialog: movie
+      app:
+        dialogs:
+          movie:
+            fields:
+              Description: { editor: textarea, rows: 3 }
+              Storyline: { editor: textarea, rows: 8 }
+              Runtime: { title: Runtime (mins) }
+    spotlight: ".s-MovieDialog .modal-content"
     caption: "The dialog now has two textareas"
     hold: 2.2
 
@@ -169,12 +166,11 @@ steps:
     caption: "Import the stylesheet next to the dialog"
     hold: 1.0
 
-  - screen: app
-    appStage: css
-    goto: /MovieDB/Movie
-    click: ".add-button"
-    waitFor: ".s-MovieDialog"
-    spotlight: ".s-MovieDialog"
+  - screen: mock
+    mock:
+      app:
+        css: ".s-MovieDB-MovieDialog .caption { width: 150px; }"
+    spotlight: ".s-MovieDialog .modal-content"
     caption: "Labels are 150px wide, so the fields line up"
     hold: 2.2
 
@@ -195,11 +191,11 @@ steps:
     caption: "Movie becomes Movies"
     hold: 0.8
 
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    spotlight: ".s-GridContainer, #GridDiv"
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
+  - screen: mock
+    mock:
+      dialog: null
+      scroll: end
+      app: { pages: { movie: { title: Movies } } }
+    spotlight: "#GridDiv"
     caption: "The page is Movies now, with every customization still in place"
     hold: 2.4

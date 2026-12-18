@@ -56,6 +56,49 @@ The limits are in the `ReportSchedules` section of `appsettings.json`:
 The values above are the defaults: a schedule has at most 20 recipients, a user has at most 10 schedules, and a report is sent at
 most once in 60 minutes.
 
+### Choosing the Reports That Can Be Scheduled
+
+By default, a user with the `Reports:Schedule` permission can schedule every structured report they can run. To limit a report,
+set its `SchedulePermission`, which the user then needs too:
+
+```cs
+// only for the users with this permission
+[Report("Northwind.SalesByPeriod", SchedulePermission = "Northwind:ScheduleSales")]
+
+// for no one, also not for the super administrators
+[Report("Northwind.SalesByPeriod", SchedulePermission = SpecialPermissionKeys.Deny)]
+```
+
+To decide in code, e.g. with a list of approved reports, derive from `ReportSchedulePolicy`, and register it as a singleton before
+`AddStructuredReports`:
+
+```cs
+public class ApprovedReportsPolicy(IPermissionService permissions, IApprovedReports approved)
+    : ReportSchedulePolicy(permissions)
+{
+    public override bool CanSchedule(ReportRegistry.Report report) =>
+        approved.Contains(report.Key) && base.CanSchedule(report);
+}
+
+services.AddSingleton<IReportSchedulePolicy, ApprovedReportsPolicy>();
+services.AddStructuredReports();
+```
+
+`base.CanSchedule` checks the `SchedulePermission` of the report. Leave it out to allow a report whatever its attribute says.
+
+A report that can't be scheduled has no **Schedule** button, and saving a schedule for it is rejected. The policy is also asked
+before each run, as the owner of the schedule. So when an approval is withdrawn, or the owner loses the permission, the schedules
+of the report fail instead of sending it, and their owners can still delete them. This is also true for a schedule that you
+create in code.
+
+To turn off scheduling for all reports, leave its job out:
+
+```cs
+services.AddStructuredReports(enableScheduling: false);
+```
+
+The reports still run on the page. The schedules that were saved before are kept, but not run.
+
 ## Sending a PDF from Your Own Job
 
 A report with its own design, e.g. an invoice, is rendered to PDF in a [background job](background-task-system.md). This one

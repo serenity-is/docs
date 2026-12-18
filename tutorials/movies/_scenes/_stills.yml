@@ -1,0 +1,304 @@
+# The pictures of the pages, besides their clips: `pnpm media stills --publish`
+# takes them from the mock screens and writes img/<name>.webp. See media/README.md,
+# "Stills". Each shows the application as it is at that place of the page, which
+# can be between two _app-NN.yml.
+
+extends: _defaults
+mock: { page: movie }
+
+stills:
+  # ---- 00: Visual Studio
+  - name: 00-introduction/vs_new_search
+    ide: { wizard: { step: templates } }
+    clip: { of: .wizard, height: 180 }
+  - name: 00-introduction/vs_new_serene
+    ide: { wizard: { step: templates, search: Serene, template: "Serene (serenity.is)" } }
+    clip: { of: .wizard, height: 360 }
+  - name: 00-introduction/vs_new_project_name
+    ide: { wizard: { step: configure, template: "Serene (serenity.is)", projectName: MovieTutorial } }
+    clip: .wizard
+  - name: 00-introduction/vs_new_feature_select
+    ide: { wizard: { step: additional, template: "Serene (serenity.is)", projectName: MovieTutorial } }
+    clip: .wizard
+  - name: 00-introduction/vs_new_serene_solution
+    files: { tsconfig.json: { fromTemplate: tsconfig.json } }
+    ide: { open: tsconfig.json, tree: { expand: [Imports, Modules, Views] }, treeScroll: top }
+
+  # ---- 01: the migrations
+  - name: 01-creating-movie-table/initial_migration_folder
+    chapter: 00-introduction # the project before this chapter adds its migration
+    ide: { tree: { expand: [Migrations, Migrations/DefaultDB] }, treeScroll: top }
+    clip: { of: .explorer, height: 420 }
+  - name: 01-creating-movie-table/movie-migration-check
+    width: 1560
+    ide:
+      sqlExplorer:
+        tables: [dbo.Movie, dbo.UserPreferences]
+        selected: dbo.VersionInfo
+        data:
+          title: "dbo.VersionInfo [Data]"
+          columns: [Version, AppliedOn, Description]
+          rows:
+            - ["20141103140000", "11/14/2022 12:05:11", DefaultDB_20141103_1400_Initial]
+            - ["20141111113000", "11/14/2022 12:05:11", DefaultDB_20141111_1130_Permissions]
+            - ["20160515072600", "11/14/2022 12:05:11", DefaultDB_20160515_0726_UserPreferences]
+            - ["20161029130000", "11/14/2022 12:05:11", DefaultDB_20161029_1300_ExceptionLog]
+            - ["20221114150500", "11/14/2022 15:12:40", DefaultDB_20221114_1505_MovieTable]
+    clip: { of: ".sql-col", to: ".doc-tabs", height: 400 }
+
+  # ---- 02: as sergen generated it
+  - name: 02-generating-code-for-movie-table/movie_first_gen_nav
+    extends: [_defaults, _app]
+    height: 400
+
+  # ---- 03: the column, the dialog
+  - name: 03-customizing-movie-ui/runtime_mins_dots
+    extends: [_defaults, _app]
+    width: 1520
+    app: { pages: { movie: { columns: { Runtime: { title: Runtime (mins) } } } } }
+    clip: { of: "#GridDiv", height: 170 }
+  - name: 03-customizing-movie-ui/movies_runtime_col_fixed
+    extends: [_defaults, _app-03]
+    width: 1640
+    app: { pages: { movie: { title: Movie } } }
+    clip: { of: "#GridDiv", height: 170 }
+  - name: 03-customizing-movie-ui/movie_text_area_editors
+    extends: [_defaults, _app-03]
+    app: { css: null }
+    mock: { page: movie, dialog: movie }
+    clip: { of: ".s-MovieDialog .modal-content", pad: 0 }
+  - name: 03-customizing-movie-ui/movie-dialog-caption-150px
+    extends: [_defaults, _app-03]
+    mock: { page: movie, dialog: movie }
+    clip: { of: ".s-MovieDialog .modal-content", pad: 0 }
+
+  # ---- 04: the menu
+  - name: 04-handling-movie-navigation/movies-nav-title-icon
+    extends: [_defaults, _app-03]
+    height: 400
+    app:
+      menu:
+        - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+        - { title: Administration, icon: fa fa-wrench, items: [{ title: Languages }] }
+        - { title: Movie Database, items: [{ title: Movies, icon: fa fa-video-camera, page: movie }] }
+  - name: 04-handling-movie-navigation/movie_nav_moved
+    extends: [_defaults, _app-04]
+    height: 400
+
+  # ---- 05: the quick search
+  - name: 05-customizing-quick-search/movie-data-entered
+    extends: [_defaults, _app-05]
+    app: { pages: { movie: { quickSearchFields: null } } }
+    clip: { of: "#GridDiv", height: 360 }
+  - name: 05-customizing-quick-search/search-gandalf
+    extends: [_defaults, _app-05]
+    app: { pages: { movie: { quickSearchFields: null } } }
+    mock: { page: movie, search: { text: gandalf } }
+    clip: { of: "#GridDiv", height: 180 }
+  - name: 05-customizing-quick-search/movies-quick-search-fields
+    extends: [_defaults, _app-05]
+    mock: { page: movie, search: { open: true } }
+    clip: { of: "#GridDiv", height: 300 }
+
+  # ---- 06: the kind
+  - name: 06-adding-movie-kind-field/movies-kind-in-form
+    extends: [_defaults, _app-06]
+    app: { dialogs: { movie: { fields: { Kind: { default: null, items: [Film, TV Series, Mini Series] } } } } }
+    mock: { page: movie, dialog: { id: movie, new: true, values: { Title: Pulp Fiction }, lookup: Kind } }
+    height: 860
+    clip: .s-MovieDialog
+  - name: 06-adding-movie-kind-field/movie-kind-pre-filled
+    extends: [_defaults, _app-06]
+    mock: { page: movie, dialog: movie }
+    clip: .s-MovieDialog
+
+  # ---- 07: the genres
+  - name: 07-adding-movie-genres/genre-initial-page
+    extends: [_defaults, _app-07]
+    height: 480
+    app:
+      menu:
+        - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+        - { title: Movie Database, icon: fa fa-film, items: [{ title: Movies, icon: fa fa-video-camera, page: movie }] }
+        - { title: Administration, icon: fa fa-wrench, items: [{ title: Languages }] }
+        - { title: MovieDB, items: [{ title: Genre, page: genre }] }
+    mock: { page: genre }
+  - name: 07-adding-movie-genres/sql-logging-debug-console
+    ide:
+      bottomTab: Output
+      outputFrom: Debug
+      bottomHeight: 400
+      output:
+        - "Serenity.Data.ISqlConnections: Debug: SQL - ExecuteReader[45937921] - START"
+        - ""
+        - "SELECT "
+        - "T0.[MovieId] AS [MovieId],"
+        - "T0.[Title] AS [Title],"
+        - "T0.[Description] AS [Description],"
+        - "T0.[Storyline] AS [Storyline],"
+        - "T0.[Year] AS [Year],"
+        - "T0.[ReleaseDate] AS [ReleaseDate],"
+        - "T0.[Runtime] AS [Runtime],"
+        - "T0.[Kind] AS [Kind],"
+        - "T0.[GenreId] AS [GenreId],"
+        - "jGenre.Name AS [GenreName] "
+        - "FROM [Movie] T0 "
+        - "LEFT JOIN [Genre] jGenre ON (jGenre.[GenreId] = T0.[GenreId]) "
+        - "ORDER BY T0.[Title], T0.[MovieId]"
+        - ""
+        - "Serenity.Data.ISqlConnections: Debug: SQL - ExecuteReader[45937921] - END - 2 ms"
+    clip: ".toolwindow.bottom"
+  - name: 07-adding-movie-genres/movies-genre-int
+    extends: [_defaults, _app-07]
+    app: { dialogs: { movie: { fields: { GenreId: { editor: integer, inplaceAdd: null } } } } }
+    mock: { page: movie, dialog: { id: movie, record: 4, values: { GenreId: 1 }, focus: GenreId } }
+    clip: .s-MovieDialog
+  - name: 07-adding-movie-genres/movie-form-with-genre-editor
+    extends: [_defaults, _app-07]
+    app: { dialogs: { movie: { fields: { GenreId: { inplaceAdd: null } } } } }
+    height: 900
+    mock: { page: movie, dialog: { id: movie, record: 4, lookup: GenreId } }
+    clip: .s-MovieDialog
+  - name: 07-adding-movie-genres/inplace-genre-dialog
+    extends: [_defaults, _app-07]
+    mock: { page: movie, dialog: [{ id: movie, record: 4 }, { id: genre, new: true }] }
+  - name: 07-adding-movie-genres/genre_inplace_search
+    extends: [_defaults, _app-07]
+    mock: { page: movie, dialog: { id: movie, record: 4, lookup: GenreId, lookupText: Western } }
+    clip: .s-MovieDialog
+  - name: 07-adding-movie-genres/movies-genre-quick-filter
+    extends: [_defaults, _app-07]
+    app:
+      pages:
+        movie:
+          columns: { GenreName: { width: 120 } }
+          filters: [{ field: GenreName, title: Genre, items: [Action, Comedy, Documentary, Drama, Fantasy, Sci-fi] }]
+    mock: { page: movie, filter: { lookup: GenreName } }
+    clip: { of: "#GridDiv", height: 420 }
+
+  # ---- 08: several genres
+  - name: 08-multiple-genres-per-movie/multiple-genre-list-movie-form
+    extends: [_defaults, _app-08]
+    height: 900
+    mock: { page: movie, dialog: { id: movie, record: 7, lookup: GenreList } }
+    clip: .s-MovieDialog
+  - name: 08-multiple-genres-per-movie/movies-genre-list-formatted
+    extends: [_defaults, _app-08]
+    mock: { page: movie, scroll: end }
+    clip: { of: "#GridDiv", height: 360 }
+
+  # ---- 10: the cast
+  - name: 10-keeping-record-of-the-cast/person-editing-carrie
+    extends: [_defaults, _app-10]
+    app: { dialogs: { person: { nameField: FirstName } } }
+    mock: { page: person, dialog: { id: person, record: 2 } }
+    clip: { of: ".s-PersonDialog .modal-content", pad: 0 }
+  - name: 10-keeping-record-of-the-cast/movie-cast-editor-initial
+    extends: [_defaults, _app-10]
+    app:
+      dialogs:
+        movie:
+          fields:
+            CastList:
+              add: New Movie Cast
+              columns: &generated
+                - { field: MovieCastId, title: ID, width: 80, align: right, link: true }
+                - { field: MovieTitle, title: Movie Title, width: 200 }
+                - { field: PersonFullName, title: Person First Name, width: 200 }
+                - { field: Character, title: Character, width: 200, link: true }
+    mock: { page: movie, dialog: { id: movie, record: 7 } }
+    clip: .s-MovieDialog
+  - name: 10-keeping-record-of-the-cast/mdb-cast-edit-initial
+    extends: [_defaults, _app-10]
+    app:
+      css: null
+      dialogs:
+        movie: { fields: { CastList: { columns: *generated } } }
+        cast:
+          fields:
+            - { name: MovieId, title: Movie, editor: integer, required: true }
+            - { name: PersonId, title: Person, editor: integer, required: true }
+            - { name: Character, title: Character }
+    mock: { page: movie, dialog: [{ id: movie, record: 7 }, { id: cast, list: CastList, new: true }] }
+    clip: { of: ".s-MovieCastEditDialog .modal-content", pad: 0 }
+  - name: 10-keeping-record-of-the-cast/movie-cast-dialog-narrow
+    extends: [_defaults, _app-10]
+    app:
+      dialogs:
+        movie:
+          fields:
+            CastList:
+              columns:
+                - { field: MovieCastId, title: ID, width: 80, align: right, link: true }
+                - { field: MovieTitle, title: Movie Title, width: 200 }
+                - { field: PersonFullName, title: Actor/Actress, width: 200 }
+                - { field: Character, title: Character, width: 200, link: true }
+    mock: { page: movie, dialog: [{ id: movie, record: 7 }, { id: cast, list: CastList, new: true }] }
+    clip: .s-MovieDialog
+  - name: 10-keeping-record-of-the-cast/cast-grid-better-cols
+    extends: [_defaults, _app-10]
+    mock: { page: movie, dialog: { id: movie, record: 1, focus: CastList } }
+    clip: .field.CastList
+  - name: 10-keeping-record-of-the-cast/castgrid-empty-actor
+    extends: [_defaults, _app-10]
+    mock:
+      page: movie
+      dialog: { id: movie, record: 1, focus: CastList, lists: { CastList: [{ PersonFullName: "", Character: Neo }] } }
+    clip: .field.CastList
+  - name: 10-keeping-record-of-the-cast/mdb_castgrid_saveerror
+    extends: [_defaults, _app-10]
+    mock:
+      page: movie
+      dialog: { id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } }
+      alert: "Could not find field 'CastList' on row of type 'MovieRow'"
+    clip: { of: ".s-AlertDialog .modal-content", pad: 0 }
+
+  # ---- 11: the movies of a person
+  - name: 11-listing-movies-in-person-dialog/mdb-person-tabs-initial
+    extends: [_defaults, _app-11]
+    app:
+      dialogs: { person: { fields: { MoviesGrid: { editor: null, noLabel: null } } } }
+    mock: { page: person, dialog: { id: person, record: 1, tab: Movies, focus: none } }
+    clip: { of: .s-PersonDialog, height: 220 }
+  - name: 11-listing-movies-in-person-dialog/person-with-movies-unfiltered
+    extends: [_defaults, _app-11]
+    app:
+      dialogs:
+        person:
+          fields:
+            MoviesGrid: { noLabel: null, toolbar: true, gridTitle: Movie Cast, add: New Movie Cast, bodyHeight: 120 }
+    mock:
+      page: person
+      dialog:
+        id: person
+        record: 2
+        tab: Movies
+        lists:
+          MoviesGrid: &unfiltered
+            - { MovieTitle: The Matrix, Character: Morpheus }
+            - { MovieTitle: The Matrix, Character: Neo }
+            - { MovieTitle: The Matrix, Character: Trinity }
+    clip: { of: ".s-PersonDialog .panel-titlebar", to: ".s-PersonMovieGrid" }
+  - name: 11-listing-movies-in-person-dialog/person-with-movies-hidden-label
+    extends: [_defaults, _app-11]
+    app:
+      dialogs: { person: { fields: { MoviesGrid: { toolbar: true, gridTitle: Movie Cast, add: New Movie Cast, bodyHeight: 120 } } } }
+    mock: { page: person, dialog: { id: person, record: 2, tab: Movies, lists: { MoviesGrid: *unfiltered } } }
+    clip: { of: ".s-PersonDialog .panel-titlebar", to: ".s-PersonMovieGrid" }
+  - name: 11-listing-movies-in-person-dialog/person-dialog-movies-filtered
+    extends: [_defaults, _app-11]
+    app: { dialogs: { person: { fields: { MoviesGrid: { bodyHeight: 120 } } } } }
+    mock: { page: person, dialog: { id: person, record: 2, tab: Movies, lists: { MoviesGrid: [{ MovieTitle: The Matrix, Character: Trinity }] } } }
+    clip: { of: ".s-PersonDialog .panel-titlebar", to: ".s-PersonMovieGrid" }
+
+  # ---- 12: the images
+  - name: 12-adding-primary-and-gallery-images/movie-images
+    extends: [_defaults, _app-12]
+    mock:
+      page: person
+      dialog:
+        id: person
+        record: 1
+        values: { PrimaryImage: keanu-primary.png, GalleryImages: "keanu-gallery-1.png, keanu-gallery-2.png" }
+        scroll: end
+    clip: { of: ".field.PrimaryImage", to: ".field.GalleryImages" }

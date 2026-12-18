@@ -1,0 +1,347 @@
+{
+  "id": "02b-running-the-application",
+  "title": "Running the application and managing movies",
+  "poster": "02b-running-the-application-poster.webp",
+  "scene": {
+    "mock": {
+      "frame": "none",
+      "app": {
+        "product": "serene",
+        "title": "MovieTutorial",
+        "menu": [
+          {
+            "title": "Dashboard",
+            "icon": "fa fa-tachometer",
+            "page": "dashboard"
+          },
+          {
+            "title": "Administration",
+            "icon": "fa fa-wrench",
+            "items": [
+              {
+                "title": "Languages",
+                "icon": "fa fa-comments"
+              },
+              {
+                "title": "Translations",
+                "icon": "fa fa-comment-o"
+              },
+              {
+                "title": "Roles",
+                "icon": "fa fa-lock"
+              },
+              {
+                "title": "User Management",
+                "icon": "fa fa-users"
+              }
+            ]
+          },
+          {
+            "title": "MovieDB",
+            "items": [
+              {
+                "title": "Movie",
+                "page": "movie"
+              }
+            ]
+          }
+        ],
+        "pages": {
+          "sign-in": {
+            "type": "sign-in",
+            "path": "/Account/Login/"
+          },
+          "dashboard": {
+            "type": "dashboard",
+            "title": "Dashboard",
+            "path": "/"
+          },
+          "movie": {
+            "title": "Movie",
+            "path": "/MovieDB/Movie",
+            "entity": "MovieDB.Movie",
+            "add": "New Movie",
+            "columns": [
+              {
+                "field": "MovieId",
+                "title": "ID",
+                "width": 80,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Title",
+                "title": "Title",
+                "width": 279,
+                "link": true
+              },
+              {
+                "field": "Description",
+                "title": "Description",
+                "width": 279
+              },
+              {
+                "field": "Storyline",
+                "title": "Storyline",
+                "width": 279
+              },
+              {
+                "field": "Year",
+                "title": "Year",
+                "width": 80
+              },
+              {
+                "field": "ReleaseDate",
+                "title": "Release Date",
+                "width": 102
+              },
+              {
+                "field": "Runtime",
+                "title": "Runtime",
+                "width": 80
+              }
+            ],
+            "rows": []
+          }
+        },
+        "dialogs": {
+          "movie": {
+            "entity": "MovieDB.Movie",
+            "singular": "Movie",
+            "nameField": "Title",
+            "fields": [
+              {
+                "name": "Title",
+                "title": "Title",
+                "required": true
+              },
+              {
+                "name": "Description",
+                "title": "Description"
+              },
+              {
+                "name": "Storyline",
+                "title": "Storyline"
+              },
+              {
+                "name": "Year",
+                "title": "Year",
+                "editor": "integer"
+              },
+              {
+                "name": "ReleaseDate",
+                "title": "Release Date",
+                "editor": "date"
+              },
+              {
+                "name": "Runtime",
+                "title": "Runtime",
+                "editor": "integer"
+              }
+            ]
+          }
+        }
+      },
+      "page": "sign-in"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "spotlight": "[name=Username]",
+        "caption": "The site asks you to sign in",
+        "hold": 2.6
+      },
+      {
+        "type": "admin",
+        "into": "[name=Username]",
+        "hold": 0.4,
+        "typeSpeed": 90
+      },
+      {
+        "type": "serenity",
+        "into": "[name=Password]",
+        "spotlight": "[name=Password]",
+        "caption": "The template creates an admin / serenity account",
+        "hold": 1.6,
+        "typeSpeed": 70
+      },
+      {
+        "mock": {
+          "page": "dashboard"
+        },
+        "click": "[type=submit]",
+        "spotlight": null,
+        "caption": "Signing in returns to the Dashboard",
+        "hold": 2.2
+      },
+      {
+        "spotlight": ".s-sidebar-link-text:text-is(\"MovieDB\")",
+        "caption": "sergen added the MovieDB module to the navigation",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "expand": [
+            "MovieDB"
+          ]
+        },
+        "click": ".s-sidebar-link-text:text-is(\"MovieDB\")",
+        "caption": "Expand MovieDB",
+        "hold": 1
+      },
+      {
+        "mock": {
+          "page": "movie",
+          "expand": null
+        },
+        "click": ".s-sidebar-link-text:text-is(\"Movie\")",
+        "spotlight": "#GridDiv",
+        "caption": "The Movie page lists the records in the table",
+        "hold": 1.8
+      },
+      {
+        "mock": {
+          "dialog": "movie"
+        },
+        "click": ".add-button",
+        "spotlight": null,
+        "caption": "New Movie opens an empty form",
+        "hold": 1.2
+      },
+      {
+        "type": "The Matrix",
+        "into": "[name=Title]",
+        "spotlight": "[name=Title]",
+        "caption": "Title is the only required field",
+        "hold": 0.6,
+        "typeSpeed": 60
+      },
+      {
+        "type": 1999,
+        "into": "[name=Year]",
+        "spotlight": "[name=Year]",
+        "hold": 0.4,
+        "typeSpeed": 70
+      },
+      {
+        "type": 136,
+        "into": "[name=Runtime]",
+        "spotlight": "[name=Runtime]",
+        "caption": "Year and runtime are optional numbers",
+        "hold": 0.6,
+        "typeSpeed": 70
+      },
+      {
+        "mock": {
+          "dialog": null,
+          "app": {
+            "pages": {
+              "movie": {
+                "rows": [
+                  {
+                    "MovieId": 1,
+                    "Title": "The Matrix",
+                    "Year": 1999,
+                    "Runtime": 136
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "click": ".save-and-close-button",
+        "spotlight": null,
+        "caption": "Save writes the record and returns to the grid",
+        "hold": 2
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "values": {
+              "MovieId": 1,
+              "Title": "The Matrix",
+              "Year": 1999,
+              "Runtime": 136
+            }
+          }
+        },
+        "click": ".slick-row .l1 .s-EditLink",
+        "caption": "Clicking a record opens it for editing",
+        "hold": 1.4
+      },
+      {
+        "type": "The Matrix (1999)",
+        "into": "[name=Title]",
+        "spotlight": "[name=Title]",
+        "hold": 0.6,
+        "typeSpeed": 45
+      },
+      {
+        "mock": {
+          "dialog": null,
+          "app": {
+            "pages": {
+              "movie": {
+                "rows": [
+                  {
+                    "MovieId": 1,
+                    "Title": "The Matrix (1999)",
+                    "Year": 1999,
+                    "Runtime": 136
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "click": ".save-and-close-button",
+        "spotlight": null,
+        "caption": "Saving again updates the same record",
+        "hold": 1.8
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "values": {
+              "MovieId": 1,
+              "Title": "The Matrix (1999)",
+              "Year": 1999,
+              "Runtime": 136
+            }
+          }
+        },
+        "click": ".slick-row .l1 .s-EditLink",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "confirm": "Delete record?"
+        },
+        "click": ".delete-button",
+        "caption": "Delete asks for confirmation",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "confirm": null,
+          "dialog": null,
+          "app": {
+            "pages": {
+              "movie": {
+                "rows": []
+              }
+            }
+          }
+        },
+        "click": ".s-ConfirmDialog .btn-primary",
+        "spotlight": "#GridDiv",
+        "caption": "The grid is empty again",
+        "hold": 2.4
+      }
+    ]
+  }
+}

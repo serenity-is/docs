@@ -4,8 +4,8 @@
 
 Before we dive into the upcoming sections, it's essential to have some sample data. You have two options: manually entering data or saving time by using the sample data provided in a migration file. You can find the migration file [here](https://gist.github.com/volkanceylan/0b3e71de6247ad9963e33889f85003bc).
 
-<video alt="Customizing Quick Search Animation" controls preload="metadata" poster="img/05-customizing-quick-search-poster.png">
-  <source src="img/05-customizing-quick-search.mp4" type="video/mp4" />
+<video alt="Customizing Quick Search Animation" controls preload="metadata" poster="img/05-customizing-quick-search/05-customizing-quick-search-poster.webp" data-scene="img/05-customizing-quick-search/05-customizing-quick-search.scene.json">
+  <source src="img/05-customizing-quick-search/05-customizing-quick-search.mp4" type="video/mp4" />
 </video>
 
 If you opt for the migration file, create a new migration with a suitable name, like `DefaultDB_20221114_1703_MovieData.cs`. In the `Up` method of this migration, paste the code from the provided gist:
@@ -34,7 +34,7 @@ After creating the migration, restart your application to execute it.
 
 With this movie data added, you'll have a set of sample entries to work with, as displayed in the image:
 
-![Movie Data Entered](img/movie-data-entered.png)
+![Movie Data Entered](img/05-customizing-quick-search/movie-data-entered.webp)
 
 Now, let's explore the quick search functionality. If you were to enter "go" into the search box, you'd get two movies: "The Good, the Bad and the Ugly" and "The Godfather," which match the search query.
 
@@ -63,7 +63,7 @@ public sealed class MovieRow : Row<MovieRow.RowFields>, IIdRow, INameRow
 
 By adding the `QuickSearch` attribute to the "Description" and "Storyline" fields, you enable text searches in these columns. Now, if you search for "Gandalf," you'll get an entry for "The Lord of the Rings."
 
-![Movies Search Gandalf](img/search-gandalf.png)
+![Movies Search Gandalf](img/05-customizing-quick-search/search-gandalf.webp)
 
 The `QuickSearch` attribute, by default, performs a search using a "contains" filter. However, you can adjust its behavior by using different search types. For example, if you want to show rows that start with the typed text, you can modify the attribute like this:
 
@@ -105,7 +105,7 @@ export class MovieGrid extends EntityGrid<MovieRow, any> {
 
 After saving this file, a dropdown will appear in the quick search input, allowing users to select the field they want to search on.
 
-![Movies Quick Search Fields](img/movies-quick-search-fields.png)
+![Movies Quick Search Fields](img/05-customizing-quick-search/movies-quick-search-fields.webp)
 
 Unlike previous examples where we modified server-side code, this time we made changes on the client side by modifying JavaScript (TypeScript) code.
 

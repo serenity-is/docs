@@ -1,0 +1,22 @@
+# The movie application after chapter 08: a movie has several genres, and Fight
+# Club has the two the chapter picks.
+
+extends: _app-07
+
+app:
+  pages:
+    movie:
+      columns:
+        GenreName: null
+        GenreList: { title: Genres, width: 225 }
+      rows:
+        7: { GenreList: "Action, Drama" }
+  dialogs:
+    movie:
+      fields:
+        GenreId: null
+        GenreList:
+          title: Genres
+          editor: lookup
+          multiple: true
+          items: [Action, Comedy, Documentary, Drama, Fantasy, Sci-fi]

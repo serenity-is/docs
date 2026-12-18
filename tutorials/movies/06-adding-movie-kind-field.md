@@ -2,8 +2,8 @@
 
 To include TV series and mini-series in your movie database, you'll need to add a new field called "MovieKind." Since we didn't include it during the initial table creation, we'll create a new migration to add it to our database.
 
-<video alt="Adding a Movie Kind Field Animation" controls preload="metadata" poster="img/06-adding-movie-kind-field-poster.png">
-  <source src="img/06-adding-movie-kind-field.mp4" type="video/mp4" />
+<video alt="Adding a Movie Kind Field Animation" controls preload="metadata" poster="img/06-adding-movie-kind-field/06-adding-movie-kind-field-poster.webp" data-scene="img/06-adding-movie-kind-field/06-adding-movie-kind-field.scene.json">
+  <source src="img/06-adding-movie-kind-field/06-adding-movie-kind-field.mp4" type="video/mp4" />
 </video>
 
 **Note:** Do not modify existing migrations, as they will not run again.
@@ -94,7 +94,7 @@ To include TV series and mini-series in your movie database, you'll need to add 
 
 7. Rebuild your solution to ensure there are no build errors and run your application. Now, in the "Add Movie" dialog, you'll have a dropdown to select the movie kind.
 
-![Movie Kind Selection](img/movies-kind-in-form.png)
+![Movie Kind Selection](img/06-adding-movie-kind-field/movies-kind-in-form.webp)
 
 8. Since "Kind" is a required field, you need to provide a default value in the "Add Movie" dialog to avoid validation errors. Most movies will likely be feature films, so let's set "Film" as the default value for the "Kind" property. To add a default value for the "Kind" property, modify the `MovieRow.cs` file by adding a `DefaultValue` attribute like this:
 
@@ -105,4 +105,4 @@ To include TV series and mini-series in your movie database, you'll need to add 
 
 Now, when you open the "Add Movie" dialog, the "Kind" field will be pre-filled with "Film".
 
-![Movie Kind Pre-filled](img/movie-kind-pre-filled.png)
+![Movie Kind Pre-filled](img/06-adding-movie-kind-field/movie-kind-pre-filled.webp)

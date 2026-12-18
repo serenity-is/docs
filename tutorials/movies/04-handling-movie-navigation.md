@@ -2,8 +2,8 @@
 
 When Sergen generated code for the Movie table, it also created a navigation item entry. In Serene, navigation items are created using special assembly attributes.
 
-<video alt="Handling Movie Navigation Animation" controls preload="metadata" poster="img/04-handling-movie-navigation-poster.png">
-  <source src="img/04-handling-movie-navigation.mp4" type="video/mp4" />
+<video alt="Handling Movie Navigation Animation" controls preload="metadata" poster="img/04-handling-movie-navigation/04-handling-movie-navigation-poster.webp" data-scene="img/04-handling-movie-navigation/04-handling-movie-navigation.scene.json">
+  <source src="img/04-handling-movie-navigation/04-handling-movie-navigation.mp4" type="video/mp4" />
 </video>
 
 Open the `MovieDBNavigation.cs` file in the `MovieDB` module folder. You'll find this line in the file:
@@ -24,7 +24,7 @@ Let's change it to `Movie Database/Movies` and set the icon to `fa-video-camera`
     typeof(MyPages.MoviePage), icon: "fa-video-camera")]
 ```
 
-![Movies Nav Title and Icon](img/movies-nav-title-icon.png)
+![Movies Nav Title and Icon](img/04-handling-movie-navigation/movies-nav-title-icon.webp)
 
 The Serene and StartSharp templates include Line Awesome, which is a modern alternative to Font Awesome. You can find a comprehensive list of icons and their corresponding CSS classes on [this page](https://demo.serenity.is/UIElements/Icons).
 
@@ -46,7 +46,7 @@ We've set the display order of the `Movie Database/Movies` link to `6100`. Howev
 
 After making these changes, the navigation menu will look like this:
 
-![Movie Database Nav Moved](img/movie_nav_moved.png)
+![Movie Database Nav Moved](img/04-handling-movie-navigation/movie_nav_moved.webp)
 
 ## Troubleshooting Some Issues with Visual Studio
 
@@ -60,4 +60,4 @@ However, if you modify CSHTML or CS files, you will need to rerun the applicatio
 
 Additionally, you might notice a top blue progress bar on your site that appears to keep running as if it's still loading something. This behavior is due to the `Browser Link` feature in Visual Studio. To disable it, locate the button in the Visual Studio toolbar that resembles a refresh icon (next to the play icon with the browser name like Chrome), click the dropdown, and uncheck the "Enable Browser Link" option.
 
-![Visual Studio Browser Link](img/visual-studio-browser-link.png)
+![Visual Studio Browser Link](img/04-handling-movie-navigation/visual-studio-browser-link.png)

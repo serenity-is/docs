@@ -1,0 +1,46 @@
+# The movie application after chapter 07: the genres, and the Genre of a movie.
+
+extends: _app-06
+
+app:
+  menu:
+    - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+    - title: Movie Database
+      icon: fa fa-film
+      items:
+        - { title: Movies, icon: fa fa-video-camera, page: movie }
+        - { title: Genres, icon: fa fa-thumb-tack, page: genre }
+    - { title: Administration, icon: fa fa-wrench, items: [{ title: Languages }] }
+  pages:
+    genre:
+      title: Genre
+      path: /MovieDB/Genre
+      entity: MovieDB.Genre
+      add: New Genre
+      columns:
+        - { field: GenreId, title: ID, width: 80, align: right, link: true }
+        - { field: Name, title: Name, width: 279, link: true }
+      rows:
+        - { GenreId: 1, Name: Action }
+        - { GenreId: 3, Name: Comedy }
+        - { GenreId: 6, Name: Documentary }
+        - { GenreId: 2, Name: Drama }
+        - { GenreId: 5, Name: Fantasy }
+        - { GenreId: 4, Name: Sci-fi }
+    movie:
+      columns:
+        GenreName: { title: Genre, width: 279 }
+  dialogs:
+    genre:
+      entity: MovieDB.Genre
+      singular: Genre
+      nameField: Name
+      fields:
+        - { name: Name, title: Name, required: true }
+    movie:
+      fields:
+        GenreId:
+          title: Genre
+          editor: lookup
+          inplaceAdd: true
+          items: [Action, Comedy, Documentary, Drama, Fantasy, Sci-fi]

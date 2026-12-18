@@ -2,8 +2,11 @@
 #
 # Fixture:  pnpm media app-fixture --scenario ../web/Docs/tutorials/movies/_scenes/11-listing-movies-in-person-dialog.yml --stages
 # Render + publish:  pnpm media --id 11-listing-movies-in-person-dialog --publish
+#
+# The application is the mock of _app-11.yml, read from the chapter's application
+# on Serene 10.17. Carrie-Anne Moss is in the cast of The Matrix since chapter 10.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-11"]
 id: 11-listing-movies-in-person-dialog
 title: Listing movies in person dialog
 edits: "11"
@@ -32,12 +35,15 @@ verify:
   PersonDialog.css: Modules/MovieDB/Person/PersonDialog.css
 
 video:
-  posterAt: 73.5
+  posterAt: 60
+
+mock: { page: person }
 
 budgets:
   maxDuration: 120
   maxBytes: 5_000_000
 
+# the state of the project the result is compared with (verifyStage)
 appStages:
   - id: final
     edits: 5
@@ -304,73 +310,22 @@ steps:
     caption: "A fixed 500px height for the movie grid"
     hold: 1.1
 
-  # 8. add a cast row, then see the person's movies
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv a:has-text('The Matrix')"
-    caption: "Open the movies grid"
-    hold: 1.0
-
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('The Matrix')"
-    waitFor: .s-MovieDialog
-    caption: "Give The Matrix a cast member"
-    hold: 1.0
-
-  - screen: app
-    appStage: final
-    click: .s-MovieDialog .add-button
-    waitFor: .s-MovieCastEditDialog
-    caption: "Add a cast row"
-    hold: 0.7
-
-  - screen: app
-    appStage: final
-    select2: { input: ".s-MovieCastEditDialog [name=PersonId]", text: "Carrie-Anne Moss", multi: false }
-    caption: "Choose Carrie-Anne Moss"
-    hold: 0.7
-
-  - screen: app
-    appStage: final
-    type: Trinity
-    into: ".s-MovieCastEditDialog [name=Character]"
-    caption: "She played Trinity"
-    hold: 0.6
-
-  - screen: app
-    appStage: final
-    click: .s-MovieCastEditDialog .save-and-close-button
-    waitGone: .s-MovieCastEditDialog
-    caption: "Add the cast row"
-    hold: 0.8
-
-  - screen: app
-    appStage: final
-    click: .s-MovieDialog .save-and-close-button
-    waitGone: .s-MovieDialog
-    caption: "Save The Matrix and its cast"
-    hold: 1.2
-
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Person
-    waitFor: "#GridDiv a:has-text('Carrie-Anne')"
+  # 8. see the person's movies
+  - screen: mock
+    spotlight: "#GridDiv"
     caption: "Open the Person page"
     hold: 1.0
 
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('Carrie-Anne')"
-    waitFor: .s-PersonDialog
-    caption: "Open Carrie-Anne Moss"
-    hold: 1.3
+  - screen: mock
+    click: '#GridDiv a:text-is("Carrie-Anne")'
+    mock: { dialog: { id: person, record: 2 } }
+    spotlight: null
+    caption: "The form now has two tabs"
+    hold: 1.4
 
-  - screen: app
-    appStage: final
-    click: ".s-PersonDialog a:has-text('Movies')"
-    waitFor: ".s-PersonMovieGrid .slick-row:has-text('The Matrix'):has-text('Trinity')"
-    spotlight: ".s-PersonMovieGrid"
+  - screen: mock
+    click: '.s-PersonDialog .nav-link:text-is("Movies")'
+    mock: { dialog: { id: person, record: 2, tab: Movies, lists: { MoviesGrid: [{ MovieTitle: The Matrix, Character: Trinity }] } } }
+    spotlight: .s-PersonDialog
     caption: "The Movies tab lists her films"
-    hold: 2.2
+    hold: 2.4

@@ -4,9 +4,12 @@
 # Render + publish:  pnpm media --id 07-adding-movie-genres --publish
 #
 # The chapter adds a Genre table and Movie.GenreId, generates the Genre module,
-# maps the join, and turns the numeric GenreId into a lookup editor.
+# maps the join, and turns the numeric GenreId into a lookup editor. The
+# application is the mock of _app-07.yml, read from the chapter's application on
+# Serene 10.17. The lookup is shown on a saved movie, as a new one would show the
+# error of its empty title once the focus leaves it.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-07"]
 id: 07-adding-movie-genres
 title: Adding movie genres
 edits: "07"
@@ -28,24 +31,26 @@ verify:
   MovieColumns.cs: Modules/MovieDB/Movie/MovieColumns.cs
   GenreRow.cs: Modules/MovieDB/Genre/GenreRow.cs
 
+# the application before the chapter's edits
+app:
+  menu:
+    Movie Database: { items: [{ title: Movies, icon: fa fa-video-camera, page: movie }] }
+  pages: { movie: { columns: { GenreName: null } } }
+  dialogs: { movie: { fields: { GenreId: null } } }
+
 video:
   posterAt: 72
+
+mock: { page: movie }
 
 budgets:
   maxDuration: 140
   maxBytes: 6_000_000
 
+# the states of the project the files are read from (files, verifyStage)
 appStages:
-  - id: genre
-    edits: 0
-  - id: nav
-    edits: 1
-  - id: mapped
-    edits: 6
-  - id: editor
-    edits: 8
-  - id: inplace
-    edits: 9
+  - { id: genre, edits: 0 }
+  - { id: inplace, edits: 9 }
 
 steps:
   # 1. add the Genre migration
@@ -113,10 +118,7 @@ steps:
     hold: 2.2
 
   # 2. run the app once, so the migration is applied to the database
-  - screen: app
-    appStage: genre
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
+  - screen: mock
     spotlight: null
     caption: "Start the app so the new migration creates the Genre table"
     hold: 2.2
@@ -219,10 +221,10 @@ steps:
     hold: 1.4
 
   # 4. show the generated Genres page
-  - screen: app
-    appStage: genre
-    goto: /MovieDB/Genre
-    waitFor: "#GridDiv"
+  - screen: mock
+    mock:
+      page: genre
+      app: { menu: { MovieDB: { items: [{ title: Genre, page: genre }] } } }
     spotlight: "#GridDiv"
     caption: "The generated Genres page lists the sample genres"
     hold: 2.2
@@ -245,11 +247,13 @@ steps:
     caption: "Move Genres below Movies"
     hold: 1.4
 
-  - screen: app
-    appStage: nav
-    goto: /MovieDB/Genre
-    waitFor: "#GridDiv"
-    spotlight: "#GridDiv"
+  - screen: mock
+    mock:
+      app:
+        menu:
+          MovieDB: null
+          Movie Database: { items: { Genres: { icon: fa fa-thumb-tack, page: genre } } }
+    spotlight: '.s-sidebar-link:has-text("Genres")'
     caption: "Genres now lives under Movie Database"
     hold: 2.0
 
@@ -315,21 +319,21 @@ steps:
     hold: 1.0
 
   # 7. see the integer field before adding the lookup editor
-  - screen: app
-    appStage: mapped
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
+  - screen: mock
+    mock:
+      page: movie
+      scroll: end
+      app:
+        pages: { movie: { columns: { GenreName: { title: Genre, width: 279 } } } }
+        dialogs: { movie: { fields: { GenreId: { title: Genre, editor: integer } } } }
     spotlight: "#GridDiv"
     caption: "The grid now has a Genre column"
     hold: 2.0
 
-  - screen: app
-    appStage: mapped
-    goto: /MovieDB/Movie
-    click: .add-button
-    waitFor: .s-MovieDialog
-    spotlight: ".s-MovieDialog [name=GenreId]"
+  - screen: mock
+    click: ".add-button"
+    mock: { dialog: movie }
+    spotlight: ".s-MovieDialog .field.GenreId"
     caption: "At first GenreId is just an integer input"
     hold: 2.2
 
@@ -359,19 +363,30 @@ steps:
     caption: "Use the Genre lookup for GenreId"
     hold: 1.2
 
-  - screen: app
-    appStage: editor
-    goto: /MovieDB/Movie
-    click: .add-button
-    waitFor: .s-MovieDialog
-    spotlight: ".s-MovieDialog [name=GenreId]"
+  - screen: mock
+    mock:
+      dialog: null
+      scroll: null
+      app:
+        dialogs:
+          movie:
+            fields:
+              GenreId: { editor: lookup, items: [Action, Comedy, Documentary, Drama, Fantasy, Sci-fi] }
+    spotlight: null
+    caption: "Run it again and open a movie"
+    hold: 0.8
+
+  - screen: mock
+    click: '#GridDiv a:text-is("Fight Club")'
+    mock: { dialog: { id: movie, record: 7 } }
+    spotlight: ".s-MovieDialog .field.GenreId"
     caption: "GenreId is now a searchable dropdown"
     hold: 1.2
 
-  - screen: app
-    appStage: editor
-    select2: { input: ".s-MovieDialog [name=GenreId]", multi: false }
-    spotlight: ".select2-drop-active"
+  - screen: mock
+    click: ".field.GenreId .select2-choice"
+    mock: { dialog: { id: movie, record: 7, lookup: GenreId } }
+    spotlight: ".s-MovieDialog"
     caption: "The dropdown lists the genres from the lookup"
     hold: 2.4
 
@@ -393,19 +408,17 @@ steps:
     caption: "InplaceAdd shows the star button"
     hold: 1.0
 
-  - screen: app
-    appStage: inplace
-    goto: /MovieDB/Movie
-    click: .add-button
-    waitFor: .s-MovieDialog
-    spotlight: ".s-MovieDialog [name=GenreId] + .inplace-button"
+  - screen: mock
+    mock:
+      dialog: { id: movie, record: 7 }
+      app: { dialogs: { movie: { fields: { GenreId: { inplaceAdd: true } } } } }
+    spotlight: ".s-MovieDialog .field.GenreId"
     caption: "InplaceAdd puts a star button next to the dropdown"
     hold: 1.6
 
-  - screen: app
-    appStage: inplace
-    click: ".s-MovieDialog [name=GenreId] + .inplace-button"
-    waitFor: ".s-GenreDialog"
-    spotlight: ".s-GenreDialog"
+  - screen: mock
+    click: ".field.GenreId .inplace-button"
+    mock: { dialog: [{ id: movie, record: 7 }, genre] }
+    spotlight: ".s-GenreDialog .modal-content"
     caption: "The star button opens a Genre dialog without leaving the movie"
     hold: 2.4

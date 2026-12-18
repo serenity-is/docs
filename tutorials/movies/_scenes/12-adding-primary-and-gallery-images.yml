@@ -2,7 +2,9 @@
 # Fixture: pnpm media app-fixture --scenario ../web/Docs/tutorials/movies/_scenes/12-adding-primary-and-gallery-images.yml --stages --force
 # Render: pnpm media --id 12-adding-primary-and-gallery-images --publish
 # Upload assets are cropped from the existing chapter 12 recording.
-extends: "_defaults"
+# The application is the mock of _app-12.yml, read from the chapter's application
+# on Serene 10.17.
+extends: ["_defaults", "_app-12"]
 id: 12-adding-primary-and-gallery-images
 title: Managing Primary and Gallery Images
 edits: "12"
@@ -36,7 +38,9 @@ verify:
   MovieForm.cs: Modules/MovieDB/Movie/MovieForm.cs
 
 video: { width: 1400, height: 900, fps: 24, tail: 0.8, posterAt: 47 }
+mock: { page: person }
 budgets: { maxDuration: 150, maxBytes: 6000000 }
+# the state of the project the result is compared with (verifyStage)
 appStages:
   - { id: final, edits: 7 }
 
@@ -164,71 +168,63 @@ steps:
     caption: "Both forms now support primary and gallery images"
     hold: 1.2
 
-  # Exercise real uploads and persistence through the Serene application.
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Person
-    waitFor: "#GridDiv a:has-text('Keanu')"
+  # Upload the images and see that they are saved.
+  - screen: mock
+    spotlight: "#GridDiv"
     caption: "Open the Person page"
+    hold: 1.0
+
+  - screen: mock
+    click: '#GridDiv a:text-is("Keanu")'
+    mock: { dialog: { id: person, record: 1 } }
     spotlight: null
-    hold: 1.0
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('Keanu')"
-    waitFor: ".s-PersonDialog .field.PrimaryImage input[type=file]"
-    caption: "Open Keanu Reeves"
-    hold: 1.0
-  - screen: app
-    appStage: final
-    upload:
-      input: ".s-PersonDialog .field.PrimaryImage input[type=file]"
-      button: ".s-PersonDialog .field.PrimaryImage .add-file-button"
-      file: "_assets/keanu-primary.png"
-    waitFor: ".s-PersonDialog .field.PrimaryImage .file-items .thumb"
-    waitForImages: ".s-PersonDialog .field.PrimaryImage .file-items .thumb"
+    caption: "The form has two upload editors"
+    captionPosition: top
+    hold: 1.3
+
+  - screen: mock
+    click: ".field.PrimaryImage .file-drop-hint"
+    mock: { dialog: { id: person, record: 1, values: { PrimaryImage: keanu-primary.png }, focus: PrimaryImage } }
     caption: "Upload a primary image"
     captionPosition: top
-    hold: 1.1
-  - screen: app
-    appStage: final
-    scroll: { selector: ".s-PersonDialog .tab-pane.active .categories", top: 1000 }
-    caption: "Add images to the gallery"
+    hold: 1.2
+
+  - screen: mock
+    mock: { dialog: { id: person, record: 1, values: { PrimaryImage: keanu-primary.png }, focus: PrimaryImage, scroll: end } }
+    caption: "The gallery is next"
     captionPosition: top
     hold: 0.8
-  - screen: app
-    appStage: final
-    upload:
-      input: ".s-PersonDialog .field.GalleryImages input[type=file]"
-      button: ".s-PersonDialog .field.GalleryImages .add-file-button"
-      file: "_assets/keanu-gallery-1.png"
-    waitFor: ".s-PersonDialog .field.GalleryImages .file-items li:nth-child(1) .thumb"
-    waitForImages: ".s-PersonDialog .field.GalleryImages .file-items .thumb"
+
+  - screen: mock
+    click: ".field.GalleryImages .file-drop-hint"
+    mock: { dialog: { id: person, record: 1, values: { PrimaryImage: keanu-primary.png, GalleryImages: keanu-gallery-1.png }, focus: GalleryImages, scroll: end } }
     caption: "Add an image to the gallery"
     captionPosition: top
-    hold: 1.0
-  - screen: app
-    appStage: final
-    upload:
-      input: ".s-PersonDialog .field.GalleryImages input[type=file]"
-      button: ".s-PersonDialog .field.GalleryImages .add-file-button"
-      file: "_assets/keanu-gallery-2.png"
-    waitFor: ".s-PersonDialog .field.GalleryImages .file-items li:nth-child(2) .thumb"
-    waitForImages: ".s-PersonDialog .field.GalleryImages .file-items .thumb"
+    hold: 1.1
+
+  - screen: mock
+    click: ".field.GalleryImages .file-add-tile"
+    mock: { dialog: { id: person, record: 1, values: { PrimaryImage: keanu-primary.png, GalleryImages: "keanu-gallery-1.png, keanu-gallery-2.png" }, focus: GalleryImages, scroll: end } }
     caption: "The gallery accepts multiple images"
     captionPosition: top
-    hold: 1.2
-  - screen: app
-    appStage: final
+    hold: 1.3
+
+  - screen: mock
     click: ".s-PersonDialog .save-and-close-button"
-    waitGone: ".s-PersonDialog"
-    caption: "Save the person and uploaded images"
-    hold: 1.0
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('Keanu')"
-    waitFor: ".s-PersonDialog .field.GalleryImages .file-items li:nth-child(2) .thumb"
-    waitForImages: ".s-PersonDialog .file-items .thumb"
-    scroll: { selector: ".s-PersonDialog .tab-pane.active .categories", top: 1000 }
-    caption: "Reopen the person to verify the images were saved"
+    mock: { dialog: null }
+    caption: "Save the person and the images"
+    captionPosition: null
+    hold: 0.9
+
+  - screen: mock
+    click: '#GridDiv a:text-is("Keanu")'
+    mock: { dialog: { id: person, record: 1, values: { PrimaryImage: keanu-primary.png, GalleryImages: "keanu-gallery-1.png, keanu-gallery-2.png" } } }
+    caption: "Reopen the person: the images are saved"
     captionPosition: top
-    hold: 2.0
+    hold: 1.0
+
+  - screen: mock
+    mock: { dialog: { id: person, record: 1, values: { PrimaryImage: keanu-primary.png, GalleryImages: "keanu-gallery-1.png, keanu-gallery-2.png" }, scroll: end } }
+    caption: "Reopen the person: the images are saved"
+    captionPosition: top
+    hold: 2.2

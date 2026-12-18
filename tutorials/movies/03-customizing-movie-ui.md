@@ -4,8 +4,8 @@
 
 In our movie grid and form, there is a field named "Runtime." This field expects an integer number in minutes, but its title doesn't indicate this. Let's change its title to "Runtime (mins)."
 
-<video alt="Customizing Movie UI Animation" controls preload="metadata" poster="img/03-customizing-movie-ui-poster.png">
-  <source src="img/03-customizing-movie-ui.mp4" type="video/mp4" />
+<video alt="Customizing Movie UI Animation" controls preload="metadata" poster="img/03-customizing-movie-ui/03-customizing-movie-ui-poster.webp" data-scene="img/03-customizing-movie-ui/03-customizing-movie-ui.scene.json">
+  <source src="img/03-customizing-movie-ui/03-customizing-movie-ui.mp4" type="video/mp4" />
 </video>
 
 You can make this change by updating the entity itself, ensuring that its title changes everywhere. When Sergen generated code for the Movie table, it created an entity class named MovieRow. You can find it in the "Modules/MovieDB/Movie" directory.
@@ -42,7 +42,7 @@ public sealed class MovieRow : Row<MovieRow.RowFields>, IIdRow, INameRow
 
 After making this change, rebuild the solution and run the application. You will notice that the field title is updated in both the grid and the dialog.
 
-![Movies Runtime (Mins) with Dots](img/runtime_mins_dots.png)
+![Movies Runtime (Mins) with Dots](img/03-customizing-movie-ui/runtime_mins_dots.webp)
 
 ## Overriding Column Title and Width
 
@@ -79,7 +79,7 @@ public class MovieColumns
 
 After making these changes, rebuild and run the application. You'll see that the column title is updated, and the width and alignment are adjusted.
 
-![Movies Runtime Column Fixed](img/movies_runtime_col_fixed.png)
+![Movies Runtime Column Fixed](img/03-customizing-movie-ui/movies_runtime_col_fixed.webp)
 
 If you wanted to override the form field title, you could follow similar steps in the `MovieForm.cs` file.
 
@@ -119,7 +119,7 @@ public class MovieForm
 
 Rebuild and run the application. You'll see that the Description and Storyline fields are now displayed as textareas with the specified number of rows.
 
-![Movies TextArea Editors](img/movie_text_area_editors.png)
+![Movies TextArea Editors](img/03-customizing-movie-ui/movie_text_area_editors.webp)
 
 Serenity provides various editor types, and some are automatically selected based on the field data type, while others need to be set explicitly.
 
@@ -145,7 +145,7 @@ Rebuild the application, and when you refresh the browser, you will immediately 
 
 > **Note:** If you need to update the global style for the application, you can use the `MovieTutorial.Web/wwwroot/Content/site/site.css` file instead.
 
-![Movie Dialog Caption 150px](img/movie-dialog-caption-150px.png)
+![Movie Dialog Caption 150px](img/03-customizing-movie-ui/movie-dialog-caption-150px.webp)
 
 Serenity forms are responsive by default. Even though we set a specific width, the form will adjust its size in response to the device's screen size, eliminating the need for CSS `@media` queries.
 

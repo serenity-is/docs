@@ -1,0 +1,55 @@
+# The movie application, described as data: what the mock application steps of
+# the chapters show (media/README.md, "Applications described as data"). It is
+# the application as sergen generated it in chapter 02; a later chapter patches
+# what it changes, in its own `app:` or in a step's `mock: { app: ... }`, and
+# the chapters after it start from its result, e.g. _app-03.yml.
+#
+# Read from the tutorial's application on Serene 10.17.
+
+app:
+  product: serene
+  title: MovieTutorial
+
+  menu:
+    - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+    - title: Administration
+      icon: fa fa-wrench
+      items:
+        - { title: Languages, icon: fa fa-comments }
+        - { title: Translations, icon: fa fa-comment-o }
+        - { title: Roles, icon: fa fa-lock }
+        - { title: User Management, icon: fa fa-users }
+    - title: MovieDB
+      items:
+        - { title: Movie, page: movie }
+
+  pages:
+    sign-in: { type: sign-in, path: /Account/Login/ }
+    dashboard: { type: dashboard, title: Dashboard, path: / }
+    movie:
+      title: Movie
+      path: /MovieDB/Movie
+      entity: MovieDB.Movie
+      add: New Movie
+      columns:
+        - { field: MovieId, title: ID, width: 80, align: right, link: true }
+        - { field: Title, title: Title, width: 279, link: true }
+        - { field: Description, title: Description, width: 279 }
+        - { field: Storyline, title: Storyline, width: 279 }
+        - { field: Year, title: Year, width: 80 }
+        - { field: ReleaseDate, title: Release Date, width: 102 }
+        - { field: Runtime, title: Runtime, width: 80 }
+      rows: []
+
+  dialogs:
+    movie:
+      entity: MovieDB.Movie
+      singular: Movie
+      nameField: Title
+      fields:
+        - { name: Title, title: Title, required: true }
+        - { name: Description, title: Description }
+        - { name: Storyline, title: Storyline }
+        - { name: Year, title: Year, editor: integer }
+        - { name: ReleaseDate, title: Release Date, editor: date }
+        - { name: Runtime, title: Runtime, editor: integer }

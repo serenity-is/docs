@@ -1,0 +1,735 @@
+{
+  "id": "02-generating-code-for-movie-table",
+  "title": "Generating code for the Movie table",
+  "poster": "02-generating-code-for-movie-table-poster.webp",
+  "scene": {
+    "ide": {
+      "files": {
+        "DefaultDB_20221114_1505_MovieTable.cs": {
+          "lang": "csharp",
+          "content": "using FluentMigrator;\n\nnamespace MovieTutorial.Migrations.DefaultDB;\n\n[DefaultDB, MigrationKey(20221114_1505)]\npublic class DefaultDB_20221114_1505_MovieTable : AutoReversingMigration\n{\n    public override void Up()\n    {\n        Create.Table(\"Movie\")\n            .WithColumn(\"MovieId\").AsInt32().IdentityKey(this)\n            .WithColumn(\"Title\").AsString(200).NotNullable()\n            .WithColumn(\"Description\").AsString(1000).Nullable()\n            .WithColumn(\"Storyline\").AsString(int.MaxValue).Nullable()\n            .WithColumn(\"Year\").AsInt32().Nullable()\n            .WithColumn(\"ReleaseDate\").AsDateTime().Nullable()\n            .WithColumn(\"Runtime\").AsInt32().Nullable();\n    }\n}\n"
+        },
+        "MovieRow.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB;\n\n[ConnectionKey(\"Default\"), Module(\"MovieDB\"), TableName(\"Movie\")]\n[DisplayText(\"Movie\"), InstanceName(\"Movie\")]\n[ReadPermission(\"Administration:General\")]\n[ModifyPermission(\"Administration:General\")]\n[ServiceLookupPermission(\"Administration:General\")]\npublic sealed class MovieRow : Row<MovieRow.RowFields>, IIdRow, INameRow\n{\n    [DisplayText(\"Movie Id\"), Identity, IdProperty]\n    public int? MovieId { get => fields.MovieId[this]; set => fields.MovieId[this] = value; }\n\n    [DisplayText(\"Title\"), NotNull, QuickSearch, NameProperty]\n    public string? Title { get => fields.Title[this]; set => fields.Title[this] = value; }\n\n    [DisplayText(\"Description\")]\n    public string? Description { get => fields.Description[this]; set => fields.Description[this] = value; }\n\n    [DisplayText(\"Storyline\")]\n    public string? Storyline { get => fields.Storyline[this]; set => fields.Storyline[this] = value; }\n\n    [DisplayText(\"Year\")]\n    public int? Year { get => fields.Year[this]; set => fields.Year[this] = value; }\n\n    [DisplayText(\"Release Date\")]\n    public DateTime? ReleaseDate { get => fields.ReleaseDate[this]; set => fields.ReleaseDate[this] = value; }\n\n    [DisplayText(\"Runtime\")]\n    public int? Runtime { get => fields.Runtime[this]; set => fields.Runtime[this] = value; }\n\n    public class RowFields : RowFieldsBase\n    {\n        public Int32Field MovieId = null!;\n        public StringField Title = null!;\n        public StringField Description = null!;\n        public StringField Storyline = null!;\n        public Int32Field Year = null!;\n        public DateTimeField ReleaseDate = null!;\n        public Int32Field Runtime = null!;\n\n    }\n}"
+        }
+      },
+      "tree": [],
+      "theme": "vs-dark",
+      "title": "MovieTutorial - Microsoft Visual Studio",
+      "solution": "MovieTutorial.Web",
+      "project": {
+        "name": "MovieTutorial",
+        "directory": "MovieTutorial.Web"
+      }
+    },
+    "mock": {
+      "frame": "none"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "screen": "ide",
+        "open": "DefaultDB_20221114_1505_MovieTable.cs",
+        "highlight": [
+          "10-17"
+        ],
+        "caption": "The Movie table comes from a migration",
+        "spotlight": "line:10",
+        "tree": [
+          {"label":"Solution 'MovieTutorial' (1 of 1 project)","level":0,"kind":"solution","derived":true},
+          {"label":"MovieTutorial.Web","level":1,"kind":"project","derived":true},
+          {"label":"Dependencies","level":2,"kind":"folder","derived":true,"icon":"dependencies","path":"Dependencies"},
+          {"label":"App_Data","level":2,"kind":"folder","derived":true,"path":"App_Data"},
+          {"label":"Imports","level":2,"kind":"folder","derived":true,"path":"Imports"},
+          {"label":"ClientTypes","level":3,"kind":"folder","derived":true,"path":"Imports/ClientTypes"},
+          {"label":"Administration.PermissionCheckEditorAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/Administration.PermissionCheckEditorAttribute.cs","lang":"csharp"},
+          {"label":"Administration.RoleCheckEditorAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/Administration.RoleCheckEditorAttribute.cs","lang":"csharp"},
+          {"label":"MVC","level":3,"kind":"folder","derived":true,"path":"Imports/MVC"},
+          {"label":"ESM.cs","level":4,"kind":"file","derived":true,"path":"Imports/MVC/ESM.cs","lang":"csharp"},
+          {"label":"MVC.cs","level":4,"kind":"file","derived":true,"path":"Imports/MVC/MVC.cs","lang":"csharp"},
+          {"label":"Initialization","level":2,"kind":"folder","derived":true,"path":"Initialization"},
+          {"label":"Program.cs","level":3,"kind":"file","derived":true,"path":"Initialization/Program.cs","lang":"csharp"},
+          {"label":"Startup.cs","level":3,"kind":"file","derived":true,"path":"Initialization/Startup.cs","lang":"csharp"},
+          {"label":"Migrations","level":2,"kind":"folder","derived":true,"path":"Migrations"},
+          {"label":"DefaultDB","level":3,"kind":"folder","derived":true,"path":"Migrations/DefaultDB"},
+          {"label":"DefaultDB_20141103_1400_Initial.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20141103_1400_Initial.cs","lang":"csharp"},
+          {"label":"DefaultDB_20141111_1130_Permissions.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20141111_1130_Permissions.cs","lang":"csharp"},
+          {"label":"DefaultDB_20160515_0726_UserPreferences.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20160515_0726_UserPreferences.cs","lang":"csharp"},
+          {"label":"DefaultDB_20161029_1300_ExceptionLog.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20161029_1300_ExceptionLog.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1505_MovieTable.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1505_MovieTable.cs","file":"DefaultDB_20221114_1505_MovieTable.cs","lang":"csharp"},
+          {"label":"Modules","level":2,"kind":"folder","derived":true,"path":"Modules"},
+          {"label":"Administration","level":3,"kind":"folder","derived":true,"path":"Modules/Administration"},
+          {"label":"Language","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Language"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/Language/RequestHandlers"},
+          {"label":"LanguageDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageDeleteHandler.cs","lang":"csharp"},
+          {"label":"LanguageListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageListHandler.cs","lang":"csharp"},
+          {"label":"LanguageRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageRetrieveHandler.cs","lang":"csharp"},
+          {"label":"LanguageSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageSaveHandler.cs","lang":"csharp"},
+          {"label":"LanguageColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageColumns.cs","lang":"csharp"},
+          {"label":"LanguageDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageDialog.ts","lang":"typescript"},
+          {"label":"LanguageEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageEndpoint.cs","lang":"csharp"},
+          {"label":"LanguageForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageForm.cs","lang":"csharp"},
+          {"label":"LanguageGrid.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageGrid.ts","lang":"typescript"},
+          {"label":"LanguagePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguagePage.cs","lang":"csharp"},
+          {"label":"LanguagePage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguagePage.ts","lang":"typescript"},
+          {"label":"LanguageRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageRow.cs","lang":"csharp"},
+          {"label":"Role","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Role"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/Role/RequestHandlers"},
+          {"label":"RoleDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleDeleteHandler.cs","lang":"csharp"},
+          {"label":"RoleListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleListHandler.cs","lang":"csharp"},
+          {"label":"RoleRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleRetrieveHandler.cs","lang":"csharp"},
+          {"label":"RoleSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleSaveHandler.cs","lang":"csharp"},
+          {"label":"RoleColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleColumns.cs","lang":"csharp"},
+          {"label":"RoleDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleDialog.ts","lang":"typescript"},
+          {"label":"RoleEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleEndpoint.cs","lang":"csharp"},
+          {"label":"RoleForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleForm.cs","lang":"csharp"},
+          {"label":"RoleGrid.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleGrid.ts","lang":"typescript"},
+          {"label":"RoleHelper.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleHelper.cs","lang":"csharp"},
+          {"label":"RolePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RolePage.cs","lang":"csharp"},
+          {"label":"RolePage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RolePage.ts","lang":"typescript"},
+          {"label":"RoleRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleRow.cs","lang":"csharp"},
+          {"label":"RolePermission","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/RolePermission"},
+          {"label":"RolePermissionDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionDialog.tsx","lang":"typescript"},
+          {"label":"RolePermissionDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionDialogTexts.cs","lang":"csharp"},
+          {"label":"RolePermissionEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionEndpoint.cs","lang":"csharp"},
+          {"label":"RolePermissionListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionListRequest.cs","lang":"csharp"},
+          {"label":"RolePermissionListResponse.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionListResponse.cs","lang":"csharp"},
+          {"label":"RolePermissionRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionRepository.cs","lang":"csharp"},
+          {"label":"RolePermissionRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionRow.cs","lang":"csharp"},
+          {"label":"RolePermissionUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionUpdateRequest.cs","lang":"csharp"},
+          {"label":"Translation","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Translation"},
+          {"label":"TranslationEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationEndpoint.cs","lang":"csharp"},
+          {"label":"TranslationGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationGrid.tsx","lang":"typescript"},
+          {"label":"TranslationItem.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationItem.cs","lang":"csharp"},
+          {"label":"TranslationListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationListRequest.cs","lang":"csharp"},
+          {"label":"TranslationPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationPage.cs","lang":"csharp"},
+          {"label":"TranslationPage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationPage.ts","lang":"typescript"},
+          {"label":"TranslationRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationRepository.cs","lang":"csharp"},
+          {"label":"TranslationUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationUpdateRequest.cs","lang":"csharp"},
+          {"label":"User","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/User"},
+          {"label":"Authentication","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/User/Authentication"},
+          {"label":"Authorization.ts","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/Authentication/Authorization.ts","lang":"typescript"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/User/RequestHandlers"},
+          {"label":"UserDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserDeleteHandler.cs","lang":"csharp"},
+          {"label":"UserListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserListHandler.cs","lang":"csharp"},
+          {"label":"UserRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserRetrieveHandler.cs","lang":"csharp"},
+          {"label":"UserSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserSaveHandler.cs","lang":"csharp"},
+          {"label":"UserColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserColumns.cs","lang":"csharp"},
+          {"label":"UserDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDataScript.cs","lang":"csharp"},
+          {"label":"UserDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDialog.ts","lang":"typescript"},
+          {"label":"UserDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDialogTexts.cs","lang":"csharp"},
+          {"label":"UserEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserEndpoint.cs","lang":"csharp"},
+          {"label":"UserForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserForm.cs","lang":"csharp"},
+          {"label":"UserGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserGrid.tsx","lang":"typescript"},
+          {"label":"UserHelper.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserHelper.cs","lang":"csharp"},
+          {"label":"UserListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserListRequest.cs","lang":"csharp"},
+          {"label":"UserPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserPage.cs","lang":"csharp"},
+          {"label":"UserPage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserPage.ts","lang":"typescript"},
+          {"label":"UserRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserRow.cs","lang":"csharp"},
+          {"label":"UserPermission","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/UserPermission"},
+          {"label":"ImplicitPermissionsDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/ImplicitPermissionsDataScript.cs","lang":"csharp"},
+          {"label":"PermissionCheckEditor.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/PermissionCheckEditor.tsx","lang":"typescript"},
+          {"label":"PermissionKeysDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/PermissionKeysDataScript.cs","lang":"csharp"},
+          {"label":"UserPermissionDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionDialog.tsx","lang":"typescript"},
+          {"label":"UserPermissionDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionDialogTexts.cs","lang":"csharp"},
+          {"label":"UserPermissionEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionEndpoint.cs","lang":"csharp"},
+          {"label":"UserPermissionListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionListRequest.cs","lang":"csharp"},
+          {"label":"UserPermissionRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionRepository.cs","lang":"csharp"},
+          {"label":"UserPermissionRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionRow.cs","lang":"csharp"},
+          {"label":"UserPermissionUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionUpdateRequest.cs","lang":"csharp"},
+          {"label":"UserRole","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/UserRole"},
+          {"label":"RoleCheckEditor.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/RoleCheckEditor.ts","lang":"typescript"},
+          {"label":"UserRoleEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleEndpoint.cs","lang":"csharp"},
+          {"label":"UserRoleListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleListRequest.cs","lang":"csharp"},
+          {"label":"UserRoleListResponse.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleListResponse.cs","lang":"csharp"},
+          {"label":"UserRoleRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleRepository.cs","lang":"csharp"},
+          {"label":"UserRoleRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleRow.cs","lang":"csharp"},
+          {"label":"UserRoleUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleUpdateRequest.cs","lang":"csharp"},
+          {"label":"AdministrationModuleAttribute.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationModuleAttribute.cs","lang":"csharp"},
+          {"label":"AdministrationNavigation.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationNavigation.cs","lang":"csharp"},
+          {"label":"AdministrationPermissionKeys.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationPermissionKeys.cs","lang":"csharp"},
+          {"label":"Common","level":3,"kind":"folder","derived":true,"path":"Modules/Common"},
+          {"label":"AppServices","level":4,"kind":"folder","derived":true,"path":"Modules/Common/AppServices"},
+          {"label":"Abstractions","level":5,"kind":"folder","derived":true,"path":"Modules/Common/AppServices/Abstractions"},
+          {"label":"IDirectoryService.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Abstractions/IDirectoryService.cs","lang":"csharp"},
+          {"label":"Models","level":5,"kind":"folder","derived":true,"path":"Modules/Common/AppServices/Models"},
+          {"label":"DirectoryEntry.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/DirectoryEntry.cs","lang":"csharp"},
+          {"label":"ScriptUserDefinition.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/ScriptUserDefinition.cs","lang":"csharp"},
+          {"label":"UserDefinition.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/UserDefinition.cs","lang":"csharp"},
+          {"label":"DataMigrations.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/DataMigrations.cs","lang":"csharp"},
+          {"label":"DynamicDataGenerator.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/DynamicDataGenerator.cs","lang":"csharp"},
+          {"label":"PermissionKeyLister.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/PermissionKeyLister.cs","lang":"csharp"},
+          {"label":"PermissionService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/PermissionService.cs","lang":"csharp"},
+          {"label":"RolePermissionService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/RolePermissionService.cs","lang":"csharp"},
+          {"label":"SkiaSharpImageProcessor.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/SkiaSharpImageProcessor.cs","lang":"csharp"},
+          {"label":"UserAccessor.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserAccessor.cs","lang":"csharp"},
+          {"label":"UserCultureProvider.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserCultureProvider.cs","lang":"csharp"},
+          {"label":"UserPasswordValidator.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserPasswordValidator.cs","lang":"csharp"},
+          {"label":"UserRetrieveService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserRetrieveService.cs","lang":"csharp"},
+          {"label":"Dashboard","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Dashboard"},
+          {"label":"DashboardIndex.cshtml","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardIndex.cshtml","lang":"text"},
+          {"label":"DashboardPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardPage.cs","lang":"csharp"},
+          {"label":"DashboardPageModel.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardPageModel.cs","lang":"csharp"},
+          {"label":"File","level":4,"kind":"folder","derived":true,"path":"Modules/Common/File"},
+          {"label":"FilePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/File/FilePage.cs","lang":"csharp"},
+          {"label":"Helpers","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Helpers"},
+          {"label":"LanguageList.ts","level":5,"kind":"file","derived":true,"path":"Modules/Common/Helpers/LanguageList.ts","lang":"typescript"},
+          {"label":"Navigation","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Navigation"},
+          {"label":"NavigationItems.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationItems.cs","lang":"csharp"},
+          {"label":"NavigationModel.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationModel.cs","lang":"csharp"},
+          {"label":"NavigationModelFactory.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationModelFactory.cs","lang":"csharp"},
+          {"label":"ScriptInit.ts","level":4,"kind":"file","derived":true,"path":"Modules/Common/ScriptInit.ts","lang":"typescript"},
+          {"label":"Membership","level":3,"kind":"folder","derived":true,"path":"Modules/Membership"},
+          {"label":"Account","level":4,"kind":"folder","derived":true,"path":"Modules/Membership/Account"},
+          {"label":"Login","level":5,"kind":"folder","derived":true,"path":"Modules/Membership/Account/Login"},
+          {"label":"LoginFormTexts.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginFormTexts.cs","lang":"csharp"},
+          {"label":"LoginPage.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginPage.cshtml","lang":"text"},
+          {"label":"LoginPage.tsx","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginPage.tsx","lang":"typescript"},
+          {"label":"LoginRequest.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginRequest.cs","lang":"csharp"},
+          {"label":"SignUp","level":5,"kind":"folder","derived":true,"path":"Modules/Membership/Account/SignUp"},
+          {"label":"AccountPage.SignUp.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/AccountPage.SignUp.cs","lang":"csharp"},
+          {"label":"ActivateEmail.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/ActivateEmail.cshtml","lang":"text"},
+          {"label":"ActivateEmailModel.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/ActivateEmailModel.cs","lang":"csharp"},
+          {"label":"SignUpForm.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpForm.cs","lang":"csharp"},
+          {"label":"SignUpFormTexts.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpFormTexts.cs","lang":"csharp"},
+          {"label":"SignUpPage.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpPage.cshtml","lang":"text"},
+          {"label":"SignUpPage.tsx","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpPage.tsx","lang":"typescript"},
+          {"label":"SignUpRequest.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpRequest.cs","lang":"csharp"},
+          {"label":"SignUpResponse.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpResponse.cs","lang":"csharp"},
+          {"label":"AccountPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPage.cs","lang":"csharp"},
+          {"label":"AccountPanelTitle.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPanelTitle.tsx","lang":"typescript"},
+          {"label":"AccountPasswordActionsPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPasswordActionsPage.cs","lang":"csharp"},
+          {"label":"MembershipValidationTexts.cs","level":4,"kind":"file","derived":true,"path":"Modules/Membership/MembershipValidationTexts.cs","lang":"csharp"},
+          {"label":"MovieDB","level":3,"kind":"folder","derived":true,"path":"Modules/MovieDB"},
+          {"label":"Movie","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/Movie"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers"},
+          {"label":"MovieDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieDeleteHandler.cs","lang":"csharp"},
+          {"label":"MovieListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieListHandler.cs","lang":"csharp"},
+          {"label":"MovieRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieRetrieveHandler.cs","lang":"csharp"},
+          {"label":"MovieSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieSaveHandler.cs","lang":"csharp"},
+          {"label":"MovieColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieColumns.cs","lang":"csharp"},
+          {"label":"MovieDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieDialog.tsx","lang":"typescript"},
+          {"label":"MovieEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieEndpoint.cs","lang":"csharp"},
+          {"label":"MovieForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieForm.cs","lang":"csharp"},
+          {"label":"MovieGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieGrid.tsx","lang":"typescript"},
+          {"label":"MoviePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MoviePage.cs","lang":"csharp"},
+          {"label":"MoviePage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MoviePage.tsx","lang":"typescript"},
+          {"label":"MovieRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieRow.cs","file":"MovieRow.cs","lang":"csharp"},
+          {"label":"MovieDBNavigation.cs","level":4,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieDBNavigation.cs","lang":"csharp"},
+          {"label":"ServerTypes","level":3,"kind":"folder","derived":true,"path":"Modules/ServerTypes"},
+          {"label":"Administration","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/Administration"},
+          {"label":"LanguageColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageColumns.ts","lang":"typescript"},
+          {"label":"LanguageForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageForm.ts","lang":"typescript"},
+          {"label":"LanguageRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageRow.ts","lang":"typescript"},
+          {"label":"LanguageService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageService.ts","lang":"typescript"},
+          {"label":"PermissionKeys.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/PermissionKeys.ts","lang":"typescript"},
+          {"label":"RoleColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleColumns.ts","lang":"typescript"},
+          {"label":"RoleForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleForm.ts","lang":"typescript"},
+          {"label":"RolePermissionListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionListRequest.ts","lang":"typescript"},
+          {"label":"RolePermissionListResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionListResponse.ts","lang":"typescript"},
+          {"label":"RolePermissionRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionRow.ts","lang":"typescript"},
+          {"label":"RolePermissionService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionService.ts","lang":"typescript"},
+          {"label":"RolePermissionUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionUpdateRequest.ts","lang":"typescript"},
+          {"label":"RoleRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleRow.ts","lang":"typescript"},
+          {"label":"RoleService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleService.ts","lang":"typescript"},
+          {"label":"TranslationItem.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationItem.ts","lang":"typescript"},
+          {"label":"TranslationListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationListRequest.ts","lang":"typescript"},
+          {"label":"TranslationService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationService.ts","lang":"typescript"},
+          {"label":"TranslationUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserColumns.ts","lang":"typescript"},
+          {"label":"UserForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserForm.ts","lang":"typescript"},
+          {"label":"UserListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserListRequest.ts","lang":"typescript"},
+          {"label":"UserPermissionListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionListRequest.ts","lang":"typescript"},
+          {"label":"UserPermissionRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionRow.ts","lang":"typescript"},
+          {"label":"UserPermissionService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionService.ts","lang":"typescript"},
+          {"label":"UserPermissionUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserRoleListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleListRequest.ts","lang":"typescript"},
+          {"label":"UserRoleListResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleListResponse.ts","lang":"typescript"},
+          {"label":"UserRoleRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleRow.ts","lang":"typescript"},
+          {"label":"UserRoleService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleService.ts","lang":"typescript"},
+          {"label":"UserRoleUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRow.ts","lang":"typescript"},
+          {"label":"UserService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserService.ts","lang":"typescript"},
+          {"label":"Membership","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/Membership"},
+          {"label":"LoginForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/LoginForm.ts","lang":"typescript"},
+          {"label":"LoginRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/LoginRequest.ts","lang":"typescript"},
+          {"label":"SignUpForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpForm.ts","lang":"typescript"},
+          {"label":"SignUpRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpRequest.ts","lang":"typescript"},
+          {"label":"SignUpResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpResponse.ts","lang":"typescript"},
+          {"label":"MovieDB","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/MovieDB"},
+          {"label":"MovieColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieColumns.ts","lang":"typescript"},
+          {"label":"MovieForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieForm.ts","lang":"typescript"},
+          {"label":"MovieRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieRow.ts","lang":"typescript"},
+          {"label":"MovieService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieService.ts","lang":"typescript"},
+          {"label":"Administration.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration.ts","lang":"typescript"},
+          {"label":"Membership.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership.ts","lang":"typescript"},
+          {"label":"MovieDB.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB.ts","lang":"typescript"},
+          {"label":"Namespaces.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Namespaces.ts","lang":"typescript"},
+          {"label":"RemoteDataKeys.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/RemoteDataKeys.ts","lang":"typescript"},
+          {"label":"ScriptUserDefinition.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/ScriptUserDefinition.ts","lang":"typescript"},
+          {"label":"Texts.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Texts.ts","lang":"typescript"},
+          {"label":"_ViewImports.cshtml","level":3,"kind":"file","derived":true,"path":"Modules/_ViewImports.cshtml","lang":"text"},
+          {"label":"_ViewStart.cshtml","level":3,"kind":"file","derived":true,"path":"Modules/_ViewStart.cshtml","lang":"text"},
+          {"label":"Properties","level":2,"kind":"folder","derived":true,"path":"Properties"},
+          {"label":"launchSettings.json","level":3,"kind":"file","derived":true,"path":"Properties/launchSettings.json","lang":"json"},
+          {"label":"texts","level":2,"kind":"folder","derived":true,"path":"texts"},
+          {"label":"resources","level":3,"kind":"folder","derived":true,"path":"texts/resources"},
+          {"label":"site.texts.de.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.de.json","lang":"json"},
+          {"label":"site.texts.es.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.es.json","lang":"json"},
+          {"label":"site.texts.fa.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.fa.json","lang":"json"},
+          {"label":"site.texts.it.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.it.json","lang":"json"},
+          {"label":"site.texts.pt-BR.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.pt-BR.json","lang":"json"},
+          {"label":"site.texts.pt.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.pt.json","lang":"json"},
+          {"label":"site.texts.ru.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.ru.json","lang":"json"},
+          {"label":"site.texts.tr.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.tr.json","lang":"json"},
+          {"label":"site.texts.vi-VN.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.vi-VN.json","lang":"json"},
+          {"label":"site.texts.zh-CN.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.zh-CN.json","lang":"json"},
+          {"label":"SiteFormTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteFormTexts.cs","lang":"csharp"},
+          {"label":"SiteLayoutTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteLayoutTexts.cs","lang":"csharp"},
+          {"label":"SiteNavigationTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteNavigationTexts.cs","lang":"csharp"},
+          {"label":"Views","level":2,"kind":"folder","derived":true,"path":"Views"},
+          {"label":"Errors","level":3,"kind":"folder","derived":true,"path":"Views/Errors"},
+          {"label":"AccessDenied.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Errors/AccessDenied.cshtml","lang":"text"},
+          {"label":"AccessDeniedViewTexts.cs","level":4,"kind":"file","derived":true,"path":"Views/Errors/AccessDeniedViewTexts.cs","lang":"csharp"},
+          {"label":"ValidationError.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Errors/ValidationError.cshtml","lang":"text"},
+          {"label":"ValidationErrorViewTexts.cs","level":4,"kind":"file","derived":true,"path":"Views/Errors/ValidationErrorViewTexts.cs","lang":"csharp"},
+          {"label":"Shared","level":3,"kind":"folder","derived":true,"path":"Views/Shared"},
+          {"label":"_Layout.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_Layout.cshtml","lang":"text"},
+          {"label":"_LayoutHead.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_LayoutHead.cshtml","lang":"text"},
+          {"label":"_LayoutNoNavigation.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_LayoutNoNavigation.cshtml","lang":"text"},
+          {"label":"_Sidebar.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_Sidebar.cshtml","lang":"text"},
+          {"label":"Error.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/Error.cshtml","lang":"text"},
+          {"label":"_ViewImports.cshtml","level":3,"kind":"file","derived":true,"path":"Views/_ViewImports.cshtml","lang":"text"},
+          {"label":"_ViewStart.cshtml","level":3,"kind":"file","derived":true,"path":"Views/_ViewStart.cshtml","lang":"text"},
+          {"label":"wwwroot","level":2,"kind":"folder","derived":true,"path":"wwwroot","icon":"web"},
+          {"label":"Content","level":3,"kind":"folder","derived":true,"path":"wwwroot/Content"},
+          {"label":"site","level":4,"kind":"folder","derived":true,"path":"wwwroot/Content/site"},
+          {"label":"site.css","level":5,"kind":"file","derived":true,"path":"wwwroot/Content/site/site.css","lang":"text"},
+          {"label":"site.htmlcontent.css","level":5,"kind":"file","derived":true,"path":"wwwroot/Content/site/site.htmlcontent.css","lang":"text"},
+          {"label":"favicon.ico","level":3,"kind":"file","derived":true,"path":"wwwroot/favicon.ico","lang":"text"},
+          {"label":".editorconfig","level":2,"kind":"file","derived":true,"path":".editorconfig","lang":"text"},
+          {"label":".gitignore","level":2,"kind":"file","derived":true,"path":".gitignore","lang":"text"},
+          {"label":"appsettings.json","level":2,"kind":"file","derived":true,"path":"appsettings.json","group":true,"lang":"json"},
+          {"label":"appsettings.bundles.json","level":3,"kind":"file","derived":true,"path":"appsettings.bundles.json","parent":"appsettings.json","lang":"json"},
+          {"label":"appsettings.Development.json","level":3,"kind":"file","derived":true,"path":"appsettings.Development.json","parent":"appsettings.json","lang":"json"},
+          {"label":"package.json","level":2,"kind":"file","derived":true,"path":"package.json","group":true,"lang":"json"},
+          {"label":"package-lock.json","level":3,"kind":"file","derived":true,"path":"package-lock.json","parent":"package.json","lang":"json"},
+          {"label":"pnpm-lock.yaml","level":2,"kind":"file","derived":true,"path":"pnpm-lock.yaml","lang":"text"},
+          {"label":"pnpm-workspace.yaml","level":2,"kind":"file","derived":true,"path":"pnpm-workspace.yaml","lang":"text"},
+          {"label":"sergen.json","level":2,"kind":"file","derived":true,"path":"sergen.json","lang":"json"},
+          {"label":"tsbuild.js","level":2,"kind":"file","derived":true,"path":"tsbuild.js","lang":"javascript"},
+          {"label":"tsconfig.json","level":2,"kind":"file","derived":true,"path":"tsconfig.json","lang":"json"},
+          {"label":"tslint.json","level":2,"kind":"file","derived":true,"path":"tslint.json","lang":"json"},
+          {"label":"web.config","level":2,"kind":"file","derived":true,"path":"web.config","lang":"text"},
+          {"label":"Welcome.htm","level":2,"kind":"file","derived":true,"path":"Welcome.htm","lang":"text"}
+        ],
+        "treeScroll": "top",
+        "hold": 2.2
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:MovieTutorial.Web"
+        },
+        "caption": "Right-click the web project",
+        "spotlight": "node:MovieTutorial.Web",
+        "click": true,
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1.6
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:MovieTutorial.Web",
+          "focus": "Open in Terminal"
+        },
+        "caption": "Pick Open in Terminal",
+        "spotlight": "menuItem:Open in Terminal",
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1.4
+      },
+      {
+        "screen": "ide",
+        "contextMenu": null,
+        "caption": "A PowerShell starts in the project folder",
+        "spotlight": "terminal",
+        "terminal": {
+          "open": true
+        },
+        "bottomHeight": 430,
+        "click": "menuItem:Open in Terminal",
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1.6
+      },
+      {
+        "screen": "ide",
+        "caption": "Run sergen from the project folder",
+        "spotlight": "terminal",
+        "pointerAt": {
+          "x": 0.34,
+          "y": 0.29
+        },
+        "type": "dotnet sergen g",
+        "typeSpeed": 55,
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "caption": "Pick the Default connection",
+        "spotlight": "terminal",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Available Connections",
+              "kind": "section"
+            },
+            {
+              "text": "> Default",
+              "kind": "picked"
+            },
+            {
+              "text": "  Northwind",
+              "kind": "row"
+            }
+          ]
+        },
+        "hold": 1.8
+      },
+      {
+        "screen": "ide",
+        "caption": "Space selects the table you want",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Select tables for code generation (single/multiple)",
+              "kind": "section"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "> [ ] dbo.Exceptions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Languages",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Movie",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.RolePermissions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Roles",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.UserPermissions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.UserPreferences",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.UserRoles",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Users",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.VersionInfo",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "(Press <space> to select/unselect, <enter> to accept)",
+              "kind": "dim"
+            }
+          ]
+        },
+        "hold": 2
+      },
+      {
+        "screen": "ide",
+        "caption": "dbo.Movie is selected",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Select tables for code generation (single/multiple)",
+              "kind": "section"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  [ ] dbo.Exceptions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Languages",
+              "kind": "row"
+            },
+            {
+              "text": "> [X] dbo.Movie",
+              "kind": "picked"
+            },
+            {
+              "text": "  [ ] dbo.RolePermissions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Roles",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.UserPermissions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.UserPreferences",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.UserRoles",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Users",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.VersionInfo",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "(Press <space> to select/unselect, <enter> to accept)",
+              "kind": "dim"
+            }
+          ]
+        },
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "caption": "Name the module MovieDB",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Enter a Module name for table **dbo.Movie** (**Default**): ",
+              "kind": "row"
+            }
+          ]
+        },
+        "typeTail": "MovieDB",
+        "tailSpeed": 70,
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "caption": "The class and permission key follow the defaults",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Enter a Module name for table **dbo.Movie** (**Default**): MovieDB",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Enter a class Identifier for table **dbo.Movie** (**Movie**): Movie",
+              "kind": "row"
+            },
+            {
+              "text": "Enter a Permission Key for table **dbo.Movie** (**Administration:General**): ",
+              "kind": "row"
+            }
+          ]
+        },
+        "typeTail": "Administration:General",
+        "tailSpeed": 45,
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "caption": "Everything is selected by default",
+        "terminal": {
+          "lines": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Choose What to Generate",
+              "kind": "section"
+            },
+            {
+              "text": "> [X] All",
+              "kind": "picked"
+            },
+            {
+              "text": "  [X] Row",
+              "kind": "row"
+            },
+            {
+              "text": "  [X] Services",
+              "kind": "row"
+            },
+            {
+              "text": "  [X] User Interface",
+              "kind": "row"
+            },
+            {
+              "text": "  [X] Custom",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "(Press <space> to select/unselect, up and down to navigate, <enter> to accept)",
+              "kind": "dim"
+            }
+          ]
+        },
+        "hold": 2.2
+      },
+      {
+        "screen": "ide",
+        "caption": "Sergen added the module under Modules",
+        "spotlight": "node:Modules",
+        "tree": {
+          "expand": [
+            "Modules"
+          ]
+        },
+        "treeScroll": "top",
+        "bottomHeight": null,
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "caption": "The MovieDB module holds every table of the database",
+        "spotlight": "node:MovieDB",
+        "tree": {
+          "expand": [
+            "Modules",
+            "Modules/MovieDB"
+          ]
+        },
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "caption": "One folder per table: row, columns, form, grid and page",
+        "spotlight": "node:Movie",
+        "tree": {
+          "expand": [
+            "Modules",
+            "Modules/MovieDB",
+            "Modules/MovieDB/Movie"
+          ]
+        },
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRow.cs",
+        "highlight": [
+          "13-14"
+        ],
+        "caption": "Attributes describe the field for every layer",
+        "spotlight": "line:13",
+        "tree": {
+          "expand": [
+            "Modules",
+            "Modules/MovieDB",
+            "Modules/MovieDB/Movie"
+          ]
+        },
+        "treeScroll": "keep",
+        "click": "node:MovieRow.cs",
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.57
+        },
+        "hold": 3
+      }
+    ]
+  }
+}

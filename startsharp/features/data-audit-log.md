@@ -105,6 +105,27 @@ own code changes the `RolePermissions`, `UserPermissions` or `UserRoles` table, 
 auditLog?.WriteUserRoles(uow, added: [(userId, roleId)], removed: []);
 ```
 
+## Exports
+
+The log has an event for each Excel, CSV and PDF export, with the user, the list or the report, the format, and the number of rows when it
+is known:
+
+- The exports of the grids, including the PDF files that the browser writes.
+- The files that your service endpoints return, e.g. by a `ListExcel` action.
+- The downloads of the reports, and the scheduled reports, once for each email, as an export of the user who scheduled them.
+
+An export that is denied, or fails, is logged as a failure with its reason, e.g. *AccessDenied*. This includes a scheduled report that
+could not be sent, once for each try. The parameters of a report are not kept, as they may have
+private data. A report that is only shown or printed in the browser is not an export.
+
+The files of other controllers are not logged by default. Add `[AuditExport]` to the ones that are exports, and `[AuditExport(false)]` to a
+file of a service endpoint that is not one, e.g. an empty template:
+
+```cs
+[AuditExport]
+public ActionResult PriceList() => File(CreatePriceList(), "application/pdf", "PriceList.pdf");
+```
+
 ## The Audit Log Page
 
 The Audit Log page (`Administration/AuditLog`) lists the events, newest first, grouped by day, with a chart of the

@@ -2,8 +2,8 @@
 
 To display a list of movies that a person has acted in, we'll add a tab to the `PersonDialog`.
 
-<video alt="Listing Movies in Person Dialog Animation" controls preload="metadata" poster="img/11-listing-movies-in-person-dialog-poster.png">
-  <source src="img/11-listing-movies-in-person-dialog.mp4" type="video/mp4" />
+<video alt="Listing Movies in Person Dialog Animation" controls preload="metadata" poster="img/11-listing-movies-in-person-dialog/11-listing-movies-in-person-dialog-poster.webp" data-scene="img/11-listing-movies-in-person-dialog/11-listing-movies-in-person-dialog.scene.json">
+  <source src="img/11-listing-movies-in-person-dialog/11-listing-movies-in-person-dialog.mp4" type="video/mp4" />
 </video>
 
 Serenity supports defining tabs in the form script.
@@ -31,7 +31,7 @@ Serenity will open a tab named "Person" and add the properties until it encounte
 
 Now, we have tabs in the `PersonDialog`:
 
-![Person Dialog with Initial Tabs](img/mdb-person-tabs-initial.png)
+![Person Dialog with Initial Tabs](img/11-listing-movies-in-person-dialog/mdb-person-tabs-initial.webp)
 
 ### Creating the PersonMovieGrid
 
@@ -92,7 +92,7 @@ We'll actually use the `MovieCast` service to list movies a person has acted in.
 
 Now, we can see the list of movies in the "Movies" tab, but we need to address some issues:
 
-![Person with Movies Unfiltered](img/person-with-movies-unfiltered.png)
+![Person with Movies Unfiltered](img/11-listing-movies-in-person-dialog/person-with-movies-unfiltered.webp)
 
 ### Removing the Label from MoviesGrid
 
@@ -119,7 +119,7 @@ As you can see, we set "0" as a string. Serenity hides the caption if it sees "0
 
 We hide the label, so now we only have the grid on this tab. However, the grid still has some problems.
 
-![MoviePersonGrid without Label](img/person-with-movies-hidden-label.png)
+![MoviePersonGrid without Label](img/11-listing-movies-in-person-dialog/person-with-movies-hidden-label.webp)
 
 ### Filtering Movies for the Person
 
@@ -211,7 +211,7 @@ The `afterLoadEntity` method is called after an entity or a new entity is loaded
 
 > `afterLoadEntity` and `loadEntity` might be called several times during the dialog's lifetime, so avoid creating some child objects in these events; otherwise, you will have multiple instances of created objects. That's why we prefer to create additional elements and bind the events in the dialog constructor.
 
-![Person Dialog with Movies Filtered](img/person-dialog-movies-filtered.png)
+![Person Dialog with Movies Filtered](img/11-listing-movies-in-person-dialog/person-dialog-movies-filtered.webp)
 
 ### Fixing Movies Tab Size
 

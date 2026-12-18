@@ -4,8 +4,8 @@
 
 To store movie genres in your database, you should create a lookup table. While an enumeration is suitable for the "Kind" field, genres might change over time and are not static. Therefore, it's better to use a table to manage genres. 
 
-<video alt="Adding Movie Genres Animation" controls preload="metadata" poster="img/07-adding-movie-genres-poster.png">
-  <source src="img/07-adding-movie-genres.mp4" type="video/mp4" />
+<video alt="Adding Movie Genres Animation" controls preload="metadata" poster="img/07-adding-movie-genres/07-adding-movie-genres-poster.webp" data-scene="img/07-adding-movie-genres/07-adding-movie-genres.scene.json">
+  <source src="img/07-adding-movie-genres/07-adding-movie-genres.mp4" type="video/mp4" />
 </video>
 
 Let's start by creating a migration to generate the Genre table and add a "GenreId" column to the Movie table.
@@ -66,7 +66,7 @@ Specify the following parameters:
 
 Once you've rebuilt your solution and run it, you'll find a new section in your application named "MovieDB." Within this section, you'll see the "Genres" page, which allows you to manage movie genres.
 
-![Genre Initial Page](img/genre-initial-page.png)
+![Genre Initial Page](img/07-adding-movie-genres/genre-initial-page.webp)
 
 In the screenshot above, you'll notice that the "Genres" page is located under the "MovieDB" section. This organization might differ from the section you recently renamed as "Movie Database." The reason for this distinction is that Sergen isn't aware of the customizations made to your existing navigation items. To rectify the section organization, you'll need to manually move the "Genres" page under the "Movie Database" section.
 
@@ -144,7 +144,7 @@ Additionally, Serene and StartSharp templates enable SQL query logging by defaul
 }
 ```
 
-![SQL logging in debug console](img/sql-logging-debug-console.png)
+![SQL logging in debug console](img/07-adding-movie-genres/sql-logging-debug-console.webp)
 
 # Adding Genre Selection to the Movie Form
 
@@ -172,7 +172,7 @@ public class MovieColumns
 }
 ```
 
-![Movie Dialog Integer Genre](img/movies-genre-int.png)
+![Movie Dialog Integer Genre](img/07-adding-movie-genres/movies-genre-int.webp)
 
 These changes add a `GenreId` field to the Movie form. However, if you build and run your application, you'll notice that this field currently accepts data as an integer input. What we actually want is to provide a dropdown selection for movie genres.
 
@@ -197,9 +197,19 @@ It's important to note that lookups are recommended for small tables that rarely
 
 After making this change, rebuild your project and launch the application. Once you've logged in, open the developer console by pressing F12 in your browser.
 
-Inside the console, type `Serenity.getLookup('MovieDB.Genre')`, and you'll receive an output similar to this:
+Inside the console, type `Serenity.getLookup('MovieDB.Genre').items`, and expand the result to see the genres, sorted by name:
 
-![Movies Genre Lookup from Console](img/mdb_genre_getlookup.png)
+```js
+> Serenity.getLookup('MovieDB.Genre').items
+[
+    { GenreId: 1, Name: 'Action' },
+    { GenreId: 3, Name: 'Comedy' },
+    { GenreId: 6, Name: 'Documentary' },
+    { GenreId: 2, Name: 'Drama' },
+    { GenreId: 5, Name: 'Fantasy' },
+    { GenreId: 4, Name: 'Sci-fi' }
+]
+```
 
 The output displays the lookup data. This step demonstrates how to verify the availability of a lookup script on the client side.
 
@@ -238,7 +248,7 @@ While it is possible to specify the lookup key implicitly like this: `LookupEdit
 
 After building and launching your project, you'll have a searchable dropdown editor for the Genre field in your Movie form.
 
-![Movie Form With Genre Editor](img/movie-form-with-genre-editor.png)
+![Movie Form With Genre Editor](img/07-adding-movie-genres/movie-form-with-genre-editor.webp)
 
 ## Allowing In-Place Definition of a New Genre
 
@@ -253,11 +263,11 @@ public int? GenreId { get => fields.GenreId[this]; set => fields.GenreId[this] =
 
 By adding `InplaceAdd = true` to the `LookupEditor` attribute, you enable the ability to define a new genre directly from the form. Now, you'll see a star icon next to the genre field, which allows you to define a new genre without leaving the movie form.
 
-![Defining Genre In-Place](img/inplace-genre-dialog.png)
+![Defining Genre In-Place](img/07-adding-movie-genres/inplace-genre-dialog.webp)
 
 You can also start typing in the genre editor, and it will provide you with the option to add a new genre, making the process more user-friendly.
 
-![Defining Genre by Searching](img/genre_inplace_search.png)
+![Defining Genre by Searching](img/07-adding-movie-genres/genre_inplace_search.webp)
 
 This feature is quite powerful, as it demonstrates that Serenity applications are composed of self-contained, reusable components, including dialogs, grids, editors, formatters, and more. These components are not tied to any specific page, providing flexibility and modularity to your application.
 
@@ -327,6 +337,6 @@ public class MovieColumns
 
 After making this change, build your project and navigate to the Movies page. You'll notice that a quick filtering dropdown for the genre field is now available:
 
-![Genre Quick Filter](img/movies-genre-quick-filter.png)
+![Genre Quick Filter](img/07-adding-movie-genres/movies-genre-quick-filter.webp)
 
 Keep in mind that the field that is filtered is actually `GenreId`, not `GenreName`, even though we attached the `[QuickFilter]` attribute to the `GenreName` field. Serenity is intelligent enough to understand the relationship and determine the correct editor type to use based on the attributes of the `GenreId` property in the `GenreRow.cs` file. This ensures that filtering movies by genre using the genre name works seamlessly.

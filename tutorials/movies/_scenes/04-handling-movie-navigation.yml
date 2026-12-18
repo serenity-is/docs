@@ -5,9 +5,11 @@
 #
 # The editor starts with the file sergen generated. The chapter changes the
 # link title and icon, runs the app, then adds the Movie Database section while
-# the app is running, before showing the result in the real application.
+# the app is running, before showing the result. The application is the mock of
+# _app.yml after chapter 03; its menu was read from the chapter's application on
+# Serene 10.17, before and after the second part.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-03"]
 id: 04-handling-movie-navigation
 title: Handling movie navigation
 edits: "04"          # the fixture must be built with this profile
@@ -23,8 +25,12 @@ verify:
 
 # same generated project tree as chapter 02, but collapsed so the navigation
 # file is visible without scrolling through migrations and unrelated modules
+tree: { expand: ["Modules", "Modules/MovieDB"] }
+
 video:
-  posterAt: 22
+  posterAt: 29
+
+mock: { page: movie }
 
 budgets:
   maxDuration: 40
@@ -32,13 +38,12 @@ budgets:
 
 steps:
   # 1. open the generated navigation file from the project tree
-  - tree: { expand: ["Modules", "Modules/MovieDB"] }
-    click: "file:MovieDBNavigation.cs"
+  - click: "node:MovieDBNavigation.cs"
     open: MovieDBNavigation.cs
-    spotlight: "file:MovieDBNavigation.cs"
+    spotlight: "node:MovieDBNavigation.cs"
     treeScroll: selected
-    caption: null
-    hold: 0.8
+    caption: "Open the navigation file sergen generated"
+    hold: 1.4
 
   - highlight: ["4-4"]
     spotlight: "line:4"
@@ -86,11 +91,15 @@ steps:
     hold: 2.2
 
   # show the app opened by F5 while the first edits are running
-  - screen: app
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    spotlight: "#GridDiv"
-    caption: "The Movies page opens with the new title and icon"
+  - screen: mock
+    mock:
+      app:
+        menu:
+          - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+          - { title: Administration, icon: fa fa-wrench, items: [{ title: Languages }] }
+          - { title: Movie Database, items: [{ title: Movies, icon: fa fa-video-camera, page: movie }] }
+    spotlight: '.s-sidebar-link:has-text("Movies")'
+    caption: "The link has its new title and icon, in a Movie Database section"
     hold: 2.2
 
   # 5. with the app running, add the section above the link. Insert before the
@@ -122,28 +131,33 @@ steps:
     hold: 1.4
 
   # 6. the running app now shows the Movie Database section
-  - screen: app
-    goto: /
-    waitFor: "#s-sidebar"
-    spotlight: "#s-sidebar"
+  - screen: mock
+    mock:
+      page: dashboard
+      app:
+        menu:
+          - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+          - { title: Movie Database, icon: fa fa-film, items: [{ title: Movies, icon: fa fa-video-camera, page: movie }] }
+          - { title: Administration, icon: fa fa-wrench, items: [{ title: Languages }] }
+    spotlight: '.s-sidebar-link:has-text("Movie Database")'
     caption: "The Movie Database section is now in the left menu"
     hold: 2.4
 
-  - screen: app
-    click: "#s-sidebar-menu li.has-children:has(a[href='/MovieDB/Movie']) > a"
-    waitFor: "#s-sidebar-menu a[href='/MovieDB/Movie']"
-    spotlight: "#s-sidebar-menu li.has-children:has(a[href='/MovieDB/Movie']) > a"
+  - screen: mock
+    click: '.s-sidebar-link-text:text-is("Movie Database")'
+    mock: { expand: [Movie Database] }
+    spotlight: '.s-sidebar-link:has-text("Movies")'
     caption: "Expand it to reveal the Movies link"
     hold: 1.6
 
-  - screen: app
-    click: "#s-sidebar-menu a[href='/MovieDB/Movie']"
-    waitFor: "#GridDiv"
-    spotlight: "#s-sidebar-menu a[href='/MovieDB/Movie']"
+  - screen: mock
+    click: '.s-sidebar-link-text:text-is("Movies")'
+    mock: { page: movie, expand: null }
+    spotlight: '.s-sidebar-link:has-text("Movies")'
     caption: "The Movies link opens the page sergen generated"
     hold: 2.6
 
-  - screen: app
+  - screen: mock
     spotlight: null
     caption: "The icon and title come straight from the attributes"
     hold: 2.2

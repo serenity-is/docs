@@ -18,8 +18,8 @@ For this purpose, you need a table named `MovieCast` with columns such as:
 
 You'll also require a `Person` table to store actors/actresses, as they may take on different roles in the future. It's advisable to name it "Person" since actors/actresses may transition into roles such as directors or screenwriters in the future.
 
-<video alt="Keeping Record of the Cast Animation" controls preload="metadata" poster="img/10-keeping-record-of-the-cast-poster.png">
-  <source src="img/10-keeping-record-of-the-cast.mp4" type="video/mp4" />
+<video alt="Keeping Record of the Cast Animation" controls preload="metadata" poster="img/10-keeping-record-of-the-cast/10-keeping-record-of-the-cast-poster.webp" data-scene="img/10-keeping-record-of-the-cast/10-keeping-record-of-the-cast.scene.json">
+  <source src="img/10-keeping-record-of-the-cast/10-keeping-record-of-the-cast.mp4" type="video/mp4" />
 </video>
 
 ## Creating the Person and MovieCast Tables
@@ -175,7 +175,7 @@ Since you've declared a new enumeration and made these changes, rebuild the solu
 
 After launching your project, you should now be able to enter actors with their gender specified as an enumeration:
 
-![Person Editing](img/person-editing-carrie.png)
+![Person Editing](img/10-keeping-record-of-the-cast/person-editing-carrie.webp)
 
 ## Declaring FullName Field
 
@@ -346,7 +346,7 @@ The `[SkipNameCheck]` attribute is used to instruct the `CheckNames` attribute t
 
 After making these changes, build and launch your application. When you open a movie dialog, you'll see our new editor:
 
-![Movie Cast Editor Initial](img/movie-cast-editor-initial.png)
+![Movie Cast Editor Initial](img/10-keeping-record-of-the-cast/movie-cast-editor-initial.webp)
 
 There's more work to be done. The "New Movie Cast" button doesn't function as a dialog needs to be defined for it, the grid columns may not be configured as desired, and the field and button titles could be made more user-friendly.
 
@@ -408,7 +408,7 @@ With these modifications, we've specified that the `MovieCastEditor` should use 
 
 Now, instead of an error, the "Add" button displays a dialog:
 
-![Movie Cast Edit Dialog Initial](img/mdb-cast-edit-initial.png)
+![Movie Cast Edit Dialog Initial](img/10-keeping-record-of-the-cast/mdb-cast-edit-initial.webp)
 
 ## Editing MovieCastForm.cs
 
@@ -462,7 +462,7 @@ The `s-ModuleName-TypeName` CSS class format allows you to style individual dial
 
 After adding this CSS rule, the `MovieCastEditDialog` will have an improved appearance:
 
-![Movie Cast Dialog Narrower](img/movie-cast-dialog-narrow.png)
+![Movie Cast Dialog Narrower](img/10-keeping-record-of-the-cast/movie-cast-dialog-narrow.webp)
 
 This styling adjustment makes the dialog look better and more visually appealing.
 
@@ -483,11 +483,11 @@ public class MovieCastColumns
 
 After rebuilding, the cast grid will have improved columns:
 
-![Cast Grid with Better Columns](img/cast-grid-better-cols.png)
+![Cast Grid with Better Columns](img/10-keeping-record-of-the-cast/cast-grid-better-cols.webp)
 
 Now, if you try adding an actor/actress, for example, Keanu Reeves as Neo, you might notice that the Actor/Actress column remains empty.
 
-![Movie Cast Grid Empty Actor](img/castgrid-empty-actor.png)
+![Movie Cast Grid Empty Actor](img/10-keeping-record-of-the-cast/castgrid-empty-actor.webp)
 
 ## Resolving the Empty Actor/Actress Column Problem
 
@@ -566,7 +566,7 @@ For this, we need a dictionary that maps `PersonId` to their `FullName` values. 
 
 When you have a Movie dialog open and at least one cast in CastList, clicking the save button will result in the following error:
 
-![Cast Save Error](img/mdb_castgrid_saveerror.png)
+![Cast Save Error](img/10-keeping-record-of-the-cast/mdb_castgrid_saveerror.webp)
 
 This error is raised from the Row deserializer (JsonRowConverter for JSON.NET) on the server side.
 

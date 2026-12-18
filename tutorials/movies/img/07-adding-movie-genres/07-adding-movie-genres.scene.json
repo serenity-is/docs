@@ -1,0 +1,1355 @@
+{
+  "id": "07-adding-movie-genres",
+  "title": "Adding movie genres",
+  "poster": "07-adding-movie-genres-poster.webp",
+  "scene": {
+    "ide": {
+      "files": {
+        "DefaultDB_20221114_1836_GenreTable.cs": {
+          "lang": "csharp",
+          "content": "using FluentMigrator;\n\nnamespace MovieTutorial.Migrations.DefaultDB;\n\n[DefaultDB, MigrationKey(20221114_1836)]\npublic class DefaultDB_20221114_1836_GenreTable : AutoReversingMigration\n{\n    public override void Up()\n    {\n        Create.Table(\"Genre\")\n            .WithColumn(\"GenreId\").AsInt32().NotNullable().IdentityKey(this)\n            .WithColumn(\"Name\").AsString(100).NotNullable();\n\n        Alter.Table(\"Movie\")\n            .AddColumn(\"GenreId\").AsInt32().Nullable()\n                .ForeignKey(\"FK_Movie_GenreId\", \"Genre\", \"GenreId\");\n\n        Insert.IntoTable(\"Genre\")\n            .Row(new { Name = \"Action\" })\n            .Row(new { Name = \"Drama\" })\n            .Row(new { Name = \"Comedy\" })\n            .Row(new { Name = \"Sci-fi\" })\n            .Row(new { Name = \"Fantasy\" })\n            .Row(new { Name = \"Documentary\" });\n    }\n}\n"
+        },
+        "MovieDBNavigation.cs": {
+          "lang": "csharp",
+          "content": "﻿using Serenity.Navigation;\nusing MyPages = MovieTutorial.MovieDB.Pages;\n\n[assembly: NavigationMenu(6000, \"Movie Database\", icon: \"fa-film\")]\n[assembly: NavigationLink(6100, \"Movie Database/Movies\", typeof(MyPages.MoviePage), icon: \"fa-video-camera\")]\n[assembly: NavigationLink(int.MaxValue, \"MovieDB/Genre\", typeof(MyPages.GenrePage), icon: null)]"
+        },
+        "MovieRow.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB;\n\n[ConnectionKey(\"Default\"), Module(\"MovieDB\"), TableName(\"Movie\")]\n[DisplayText(\"Movies\"), InstanceName(\"Movie\")]\n[ReadPermission(\"Administration:General\")]\n[ModifyPermission(\"Administration:General\")]\n[ServiceLookupPermission(\"Administration:General\")]\npublic sealed class MovieRow : Row<MovieRow.RowFields>, IIdRow, INameRow\n{\n    [DisplayText(\"Movie Id\"), Identity, IdProperty]\n    public int? MovieId { get => fields.MovieId[this]; set => fields.MovieId[this] = value; }\n\n    [DisplayText(\"Title\"), NotNull, QuickSearch, NameProperty]\n    public string? Title { get => fields.Title[this]; set => fields.Title[this] = value; }\n\n    [DisplayText(\"Description\"), Size(1000), QuickSearch]\n    public string? Description { get => fields.Description[this]; set => fields.Description[this] = value; }\n\n    [DisplayText(\"Storyline\"), QuickSearch]\n    public string? Storyline { get => fields.Storyline[this]; set => fields.Storyline[this] = value; }\n\n    [DisplayText(\"Year\"), QuickSearch(SearchType.Equals, numericOnly: 1)]\n    public int? Year { get => fields.Year[this]; set => fields.Year[this] = value; }\n\n    [DisplayText(\"Release Date\")]\n    public DateTime? ReleaseDate { get => fields.ReleaseDate[this]; set => fields.ReleaseDate[this] = value; }\n\n    [DisplayText(\"Runtime (mins)\")]\n    public int? Runtime { get => fields.Runtime[this]; set => fields.Runtime[this] = value; }\n\n    [DisplayText(\"Kind\"), NotNull, DefaultValue(MovieKind.Film)]\n    public MovieKind? Kind { get => fields.Kind[this]; set => fields.Kind[this] = value; }\n\n    public class RowFields : RowFieldsBase\n    {\n        public Int32Field MovieId = null!;\n        public StringField Title = null!;\n        public StringField Description = null!;\n        public StringField Storyline = null!;\n        public Int32Field Year = null!;\n        public DateTimeField ReleaseDate = null!;\n        public Int32Field Runtime = null!;\n        public EnumField<MovieKind> Kind = null!;\n\n    }\n}"
+        },
+        "MovieForm.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Forms;\n\n[FormScript(\"MovieDB.Movie\")]\n[BasedOnRow(typeof(MovieRow), CheckNames = true)]\npublic class MovieForm\n{\n    public string? Title { get; set; }\n    [TextAreaEditor(Rows = 3)]\n    public string? Description { get; set; }\n    [TextAreaEditor(Rows = 8)]\n    public string? Storyline { get; set; }\n    public int? Year { get; set; }\n    public DateTime? ReleaseDate { get; set; }\n    public int? Runtime { get; set; }\n    public MovieKind? Kind { get; set; }\n}"
+        },
+        "MovieColumns.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Columns;\n\n[ColumnsScript(\"MovieDB.Movie\")]\n[BasedOnRow(typeof(MovieRow), CheckNames = true)]\npublic class MovieColumns\n{\n    [EditLink, DisplayText(TextKey = \"Db.Shared.RecordId\"), AlignRight]\n    public int? MovieId { get; set; }\n    [EditLink]\n    public string? Title { get; set; }\n    public string? Description { get; set; }\n    public string? Storyline { get; set; }\n    public int? Year { get; set; }\n    public DateTime? ReleaseDate { get; set; }\n    [DisplayText(\"Runtime in Minutes\"), Width(150), AlignRight]\n    public int? Runtime { get; set; }\n    public MovieKind? Kind { get; set; }\n}"
+        },
+        "GenreRow.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB;\n\n[ConnectionKey(\"Default\"), Module(\"MovieDB\"), TableName(\"Genre\")]\n[DisplayText(\"Genre\"), InstanceName(\"Genre\")]\n[ReadPermission(\"Administration:General\")]\n[ModifyPermission(\"Administration:General\")]\n[ServiceLookupPermission(\"Administration:General\")]\npublic sealed class GenreRow : Row<GenreRow.RowFields>, IIdRow, INameRow\n{\n    [DisplayText(\"Genre Id\"), Identity, IdProperty]\n    public int? GenreId { get => fields.GenreId[this]; set => fields.GenreId[this] = value; }\n\n    [DisplayText(\"Name\"), NotNull, QuickSearch, NameProperty]\n    public string? Name { get => fields.Name[this]; set => fields.Name[this] = value; }\n\n    public class RowFields : RowFieldsBase\n    {\n        public Int32Field GenreId = null!;\n        public StringField Name = null!;\n\n    }\n}"
+        }
+      },
+      "tree": [],
+      "theme": "vs-dark",
+      "title": "MovieTutorial - Microsoft Visual Studio",
+      "solution": "MovieTutorial.Web",
+      "project": {
+        "name": "MovieTutorial",
+        "directory": "MovieTutorial.Web"
+      },
+      "open": null
+    },
+    "mock": {
+      "frame": "none",
+      "app": {
+        "product": "serene",
+        "title": "MovieTutorial",
+        "menu": [
+          {
+            "title": "Dashboard",
+            "icon": "fa fa-tachometer",
+            "page": "dashboard"
+          },
+          {
+            "title": "Movie Database",
+            "icon": "fa fa-film",
+            "items": [
+              {
+                "title": "Movies",
+                "icon": "fa fa-video-camera",
+                "page": "movie"
+              }
+            ]
+          },
+          {
+            "title": "Administration",
+            "icon": "fa fa-wrench",
+            "items": [
+              {
+                "title": "Languages"
+              }
+            ]
+          }
+        ],
+        "pages": {
+          "sign-in": {
+            "type": "sign-in",
+            "path": "/Account/Login/"
+          },
+          "dashboard": {
+            "type": "dashboard",
+            "title": "Dashboard",
+            "path": "/"
+          },
+          "movie": {
+            "title": "Movies",
+            "path": "/MovieDB/Movie",
+            "entity": "MovieDB.Movie",
+            "add": "New Movie",
+            "columns": [
+              {
+                "field": "MovieId",
+                "title": "ID",
+                "width": 80,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Title",
+                "title": "Title",
+                "width": 279,
+                "link": true
+              },
+              {
+                "field": "Description",
+                "title": "Description",
+                "width": 172
+              },
+              {
+                "field": "Storyline",
+                "title": "Storyline",
+                "width": 279
+              },
+              {
+                "field": "Year",
+                "title": "Year",
+                "width": 80
+              },
+              {
+                "field": "ReleaseDate",
+                "title": "Release Date",
+                "width": 102
+              },
+              {
+                "field": "Runtime",
+                "title": "Runtime in Minutes",
+                "width": 172,
+                "align": "right"
+              },
+              {
+                "field": "Kind",
+                "title": "Kind",
+                "width": 80,
+                "default": "Film"
+              }
+            ],
+            "rows": [
+              {
+                "MovieId": 7,
+                "Title": "Fight Club",
+                "Description": "An insomniac office worker, looking for a way to change his life, crosses paths with a devil-may-care soap maker, forming an underground fight club that evolves into something much, much more...",
+                "Storyline": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+                "Year": 1999,
+                "ReleaseDate": "10/15/1999",
+                "Runtime": 139
+              },
+              {
+                "MovieId": 5,
+                "Title": "Pulp Fiction",
+                "Description": "The lives of two mob hit men, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+                "Storyline": "Jules Winnfield and Vincent Vega are two hitmen who are out to retrieve a suitcase stolen from their employer, mob boss Marsellus Wallace. Wallace has also asked Vincent to take his wife Mia out a few days later when Wallace himself will be out of town. Butch Coolidge is an aging boxer who is paid by Wallace to lose his next fight. The lives of these seemingly unrelated people are woven together comprising of a series of funny, bizarre and uncalled-for incidents.",
+                "Year": 1994,
+                "ReleaseDate": "10/14/1994",
+                "Runtime": 154
+              },
+              {
+                "MovieId": 4,
+                "Title": "The Godfather",
+                "Description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+                "Storyline": "When the aging head of a famous crime family decides to transfer his position to one of his subalterns, a series of unfortunate events start happening to the family, and a war begins between all the well-known families leading to insolence, deportation, murder and revenge, and ends with the favorable successor being finally chosen.",
+                "Year": 1972,
+                "ReleaseDate": "03/24/1972",
+                "Runtime": 175
+              },
+              {
+                "MovieId": 6,
+                "Title": "The Good, the Bad and the Ugly",
+                "Description": "A bounty hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+                "Storyline": "Blondie (The Good) is a professional gunslinger who is out trying to earn a few dollars. Angel Eyes (The Bad) is a hit man who always commits to a task and sees it through, as long as he is paid to do so. And Tuco (The Ugly) is a wanted outlaw trying to take care of his own hide. Tuco and Blondie share a partnership together making money off Tuco's bounty, but when Blondie unties the partnership, Tuco tries to hunt down Blondie. When Blondie and Tuco come across a horse carriage loaded with dead bodies, they soon learn from the only survivor (Bill Carson) that he and a few other men have buried a stash of gold in a cemetery. Unfortunately Carson dies and Tuco only finds out the name of the cemetery, while Blondie finds out the name on the grave. Now the two must keep each other alive in order to find the gold. Angel Eyes (who had been looking for Bill Carson) discovers that Tuco and Blondie meet with Carson and knows they know the location of the gold. All he needs is for the two to ...",
+                "Year": 1969,
+                "ReleaseDate": "01/13/1969",
+                "Runtime": 161
+              },
+              {
+                "MovieId": 2,
+                "Title": "The Lord of the Rings: The Fellowship of the Ring",
+                "Description": "A meek hobbit of the Shire and eight companions set out on a journey to Mount Doom to destroy the One Ring and the dark lord Sauron.",
+                "Storyline": "An ancient Ring thought lost for centuries has been found, and through a strange twist in fate has been given to a small Hobbit named Frodo. When Gandalf discovers the Ring is in fact the One Ring of the Dark Lord Sauron, Frodo must make an epic quest to the Cracks of Doom in order to destroy it! However he does not go alone. He is joined by Gandalf, Legolas the elf, Gimli the Dwarf, Aragorn, Boromir and his three Hobbit friends Merry, Pippin and Samwise. Through mountains, snow, darkness, forests, rivers and plains, facing evil and danger at every corner the Fellowship of the Ring must go. Their quest to destroy the One Ring is the only hope for the end of the Dark Lords reign!",
+                "Year": 2001,
+                "ReleaseDate": "12/19/2001",
+                "Runtime": 178
+              },
+              {
+                "MovieId": 1,
+                "Title": "The Matrix",
+                "Description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+                "Storyline": "Thomas A. Anderson is a man living two lives. By day he is an average computer programmer and by night a hacker known as Neo. Neo has always questioned his reality, but the truth is far beyond his imagination. Neo finds himself targeted by the police when he is contacted by Morpheus, a legendary computer hacker branded a terrorist by the government. Morpheus awakens Neo to the real world, a ravaged wasteland where most of humanity have been captured by a race of machines that live off of the humans' body heat and electrochemical energy and who imprison their minds within an artificial reality known as the Matrix. As a rebel against the machines, Neo must return to the Matrix and confront the agents: super-powerful computer programs devoted to snuffing out Neo and the entire human rebellion.",
+                "Year": 1999,
+                "ReleaseDate": "03/31/1999",
+                "Runtime": 136
+              },
+              {
+                "MovieId": 3,
+                "Title": "The Shawshank Redemption",
+                "Description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+                "Storyline": "Andy Dufresne is a young and successful banker whose life changes drastically when he is convicted and sentenced to life imprisonment for the murder of his wife and her lover. Set in the 1940s, the film shows how Andy, with the help of his friend Red, the prison entrepreneur, turns out to be a most unconventional prisoner.",
+                "Year": 1994,
+                "ReleaseDate": "10/14/1994",
+                "Runtime": 142
+              }
+            ],
+            "quickSearch": [
+              "Title",
+              "Description",
+              "Storyline",
+              "Year"
+            ],
+            "quickSearchFields": [
+              "Description",
+              "Storyline",
+              "Year"
+            ]
+          },
+          "genre": {
+            "title": "Genre",
+            "path": "/MovieDB/Genre",
+            "entity": "MovieDB.Genre",
+            "add": "New Genre",
+            "columns": [
+              {
+                "field": "GenreId",
+                "title": "ID",
+                "width": 80,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Name",
+                "title": "Name",
+                "width": 279,
+                "link": true
+              }
+            ],
+            "rows": [
+              {
+                "GenreId": 1,
+                "Name": "Action"
+              },
+              {
+                "GenreId": 3,
+                "Name": "Comedy"
+              },
+              {
+                "GenreId": 6,
+                "Name": "Documentary"
+              },
+              {
+                "GenreId": 2,
+                "Name": "Drama"
+              },
+              {
+                "GenreId": 5,
+                "Name": "Fantasy"
+              },
+              {
+                "GenreId": 4,
+                "Name": "Sci-fi"
+              }
+            ]
+          }
+        },
+        "dialogs": {
+          "movie": {
+            "entity": "MovieDB.Movie",
+            "singular": "Movie",
+            "nameField": "Title",
+            "fields": [
+              {
+                "name": "Title",
+                "title": "Title",
+                "required": true
+              },
+              {
+                "name": "Description",
+                "title": "Description",
+                "editor": "textarea",
+                "rows": 3
+              },
+              {
+                "name": "Storyline",
+                "title": "Storyline",
+                "editor": "textarea",
+                "rows": 8
+              },
+              {
+                "name": "Year",
+                "title": "Year",
+                "editor": "integer"
+              },
+              {
+                "name": "ReleaseDate",
+                "title": "Release Date",
+                "editor": "date"
+              },
+              {
+                "name": "Runtime",
+                "title": "Runtime (mins)",
+                "editor": "integer"
+              },
+              {
+                "name": "Kind",
+                "title": "Kind",
+                "editor": "enum",
+                "required": true,
+                "default": "Film"
+              }
+            ]
+          },
+          "genre": {
+            "entity": "MovieDB.Genre",
+            "singular": "Genre",
+            "nameField": "Name",
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true
+              }
+            ]
+          }
+        },
+        "css": ".s-MovieDB-MovieDialog .caption { width: 150px; }"
+      },
+      "page": "movie"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "screen": "ide",
+        "caption": "Add a second migration without touching the existing ones",
+        "spotlight": "node:DefaultDB",
+        "tree": [
+          {"label":"Solution 'MovieTutorial' (1 of 1 project)","level":0,"kind":"solution","derived":true},
+          {"label":"MovieTutorial.Web","level":1,"kind":"project","derived":true},
+          {"label":"Dependencies","level":2,"kind":"folder","derived":true,"icon":"dependencies","path":"Dependencies"},
+          {"label":"App_Data","level":2,"kind":"folder","derived":true,"path":"App_Data"},
+          {"label":"Imports","level":2,"kind":"folder","derived":true,"path":"Imports"},
+          {"label":"ClientTypes","level":3,"kind":"folder","derived":true,"path":"Imports/ClientTypes"},
+          {"label":"Administration.PermissionCheckEditorAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/Administration.PermissionCheckEditorAttribute.cs","lang":"csharp"},
+          {"label":"Administration.RoleCheckEditorAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/Administration.RoleCheckEditorAttribute.cs","lang":"csharp"},
+          {"label":"MVC","level":3,"kind":"folder","derived":true,"path":"Imports/MVC"},
+          {"label":"ESM.cs","level":4,"kind":"file","derived":true,"path":"Imports/MVC/ESM.cs","lang":"csharp"},
+          {"label":"MVC.cs","level":4,"kind":"file","derived":true,"path":"Imports/MVC/MVC.cs","lang":"csharp"},
+          {"label":"Initialization","level":2,"kind":"folder","derived":true,"path":"Initialization"},
+          {"label":"Program.cs","level":3,"kind":"file","derived":true,"path":"Initialization/Program.cs","lang":"csharp"},
+          {"label":"Startup.cs","level":3,"kind":"file","derived":true,"path":"Initialization/Startup.cs","lang":"csharp"},
+          {"label":"Migrations","level":2,"kind":"folder","derived":true,"path":"Migrations","expanded":true},
+          {"label":"DefaultDB","level":3,"kind":"folder","derived":true,"path":"Migrations/DefaultDB","expanded":true},
+          {"label":"DefaultDB_20141103_1400_Initial.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20141103_1400_Initial.cs","lang":"csharp"},
+          {"label":"DefaultDB_20141111_1130_Permissions.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20141111_1130_Permissions.cs","lang":"csharp"},
+          {"label":"DefaultDB_20160515_0726_UserPreferences.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20160515_0726_UserPreferences.cs","lang":"csharp"},
+          {"label":"DefaultDB_20161029_1300_ExceptionLog.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20161029_1300_ExceptionLog.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1505_MovieTable.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1505_MovieTable.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1703_MovieData.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1703_MovieData.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1825_MovieKind.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1825_MovieKind.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1836_GenreTable.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1836_GenreTable.cs","file":"DefaultDB_20221114_1836_GenreTable.cs","lang":"csharp"},
+          {"label":"Modules","level":2,"kind":"folder","derived":true,"path":"Modules"},
+          {"label":"Administration","level":3,"kind":"folder","derived":true,"path":"Modules/Administration"},
+          {"label":"Language","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Language"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/Language/RequestHandlers"},
+          {"label":"LanguageDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageDeleteHandler.cs","lang":"csharp"},
+          {"label":"LanguageListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageListHandler.cs","lang":"csharp"},
+          {"label":"LanguageRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageRetrieveHandler.cs","lang":"csharp"},
+          {"label":"LanguageSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageSaveHandler.cs","lang":"csharp"},
+          {"label":"LanguageColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageColumns.cs","lang":"csharp"},
+          {"label":"LanguageDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageDialog.ts","lang":"typescript"},
+          {"label":"LanguageEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageEndpoint.cs","lang":"csharp"},
+          {"label":"LanguageForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageForm.cs","lang":"csharp"},
+          {"label":"LanguageGrid.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageGrid.ts","lang":"typescript"},
+          {"label":"LanguagePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguagePage.cs","lang":"csharp"},
+          {"label":"LanguagePage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguagePage.ts","lang":"typescript"},
+          {"label":"LanguageRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageRow.cs","lang":"csharp"},
+          {"label":"Role","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Role"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/Role/RequestHandlers"},
+          {"label":"RoleDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleDeleteHandler.cs","lang":"csharp"},
+          {"label":"RoleListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleListHandler.cs","lang":"csharp"},
+          {"label":"RoleRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleRetrieveHandler.cs","lang":"csharp"},
+          {"label":"RoleSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleSaveHandler.cs","lang":"csharp"},
+          {"label":"RoleColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleColumns.cs","lang":"csharp"},
+          {"label":"RoleDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleDialog.ts","lang":"typescript"},
+          {"label":"RoleEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleEndpoint.cs","lang":"csharp"},
+          {"label":"RoleForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleForm.cs","lang":"csharp"},
+          {"label":"RoleGrid.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleGrid.ts","lang":"typescript"},
+          {"label":"RoleHelper.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleHelper.cs","lang":"csharp"},
+          {"label":"RolePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RolePage.cs","lang":"csharp"},
+          {"label":"RolePage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RolePage.ts","lang":"typescript"},
+          {"label":"RoleRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleRow.cs","lang":"csharp"},
+          {"label":"RolePermission","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/RolePermission"},
+          {"label":"RolePermissionDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionDialog.tsx","lang":"typescript"},
+          {"label":"RolePermissionDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionDialogTexts.cs","lang":"csharp"},
+          {"label":"RolePermissionEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionEndpoint.cs","lang":"csharp"},
+          {"label":"RolePermissionListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionListRequest.cs","lang":"csharp"},
+          {"label":"RolePermissionListResponse.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionListResponse.cs","lang":"csharp"},
+          {"label":"RolePermissionRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionRepository.cs","lang":"csharp"},
+          {"label":"RolePermissionRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionRow.cs","lang":"csharp"},
+          {"label":"RolePermissionUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionUpdateRequest.cs","lang":"csharp"},
+          {"label":"Translation","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Translation"},
+          {"label":"TranslationEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationEndpoint.cs","lang":"csharp"},
+          {"label":"TranslationGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationGrid.tsx","lang":"typescript"},
+          {"label":"TranslationItem.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationItem.cs","lang":"csharp"},
+          {"label":"TranslationListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationListRequest.cs","lang":"csharp"},
+          {"label":"TranslationPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationPage.cs","lang":"csharp"},
+          {"label":"TranslationPage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationPage.ts","lang":"typescript"},
+          {"label":"TranslationRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationRepository.cs","lang":"csharp"},
+          {"label":"TranslationUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationUpdateRequest.cs","lang":"csharp"},
+          {"label":"User","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/User"},
+          {"label":"Authentication","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/User/Authentication"},
+          {"label":"Authorization.ts","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/Authentication/Authorization.ts","lang":"typescript"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/User/RequestHandlers"},
+          {"label":"UserDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserDeleteHandler.cs","lang":"csharp"},
+          {"label":"UserListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserListHandler.cs","lang":"csharp"},
+          {"label":"UserRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserRetrieveHandler.cs","lang":"csharp"},
+          {"label":"UserSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserSaveHandler.cs","lang":"csharp"},
+          {"label":"UserColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserColumns.cs","lang":"csharp"},
+          {"label":"UserDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDataScript.cs","lang":"csharp"},
+          {"label":"UserDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDialog.ts","lang":"typescript"},
+          {"label":"UserDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDialogTexts.cs","lang":"csharp"},
+          {"label":"UserEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserEndpoint.cs","lang":"csharp"},
+          {"label":"UserForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserForm.cs","lang":"csharp"},
+          {"label":"UserGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserGrid.tsx","lang":"typescript"},
+          {"label":"UserHelper.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserHelper.cs","lang":"csharp"},
+          {"label":"UserListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserListRequest.cs","lang":"csharp"},
+          {"label":"UserPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserPage.cs","lang":"csharp"},
+          {"label":"UserPage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserPage.ts","lang":"typescript"},
+          {"label":"UserRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserRow.cs","lang":"csharp"},
+          {"label":"UserPermission","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/UserPermission"},
+          {"label":"ImplicitPermissionsDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/ImplicitPermissionsDataScript.cs","lang":"csharp"},
+          {"label":"PermissionCheckEditor.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/PermissionCheckEditor.tsx","lang":"typescript"},
+          {"label":"PermissionKeysDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/PermissionKeysDataScript.cs","lang":"csharp"},
+          {"label":"UserPermissionDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionDialog.tsx","lang":"typescript"},
+          {"label":"UserPermissionDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionDialogTexts.cs","lang":"csharp"},
+          {"label":"UserPermissionEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionEndpoint.cs","lang":"csharp"},
+          {"label":"UserPermissionListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionListRequest.cs","lang":"csharp"},
+          {"label":"UserPermissionRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionRepository.cs","lang":"csharp"},
+          {"label":"UserPermissionRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionRow.cs","lang":"csharp"},
+          {"label":"UserPermissionUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionUpdateRequest.cs","lang":"csharp"},
+          {"label":"UserRole","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/UserRole"},
+          {"label":"RoleCheckEditor.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/RoleCheckEditor.ts","lang":"typescript"},
+          {"label":"UserRoleEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleEndpoint.cs","lang":"csharp"},
+          {"label":"UserRoleListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleListRequest.cs","lang":"csharp"},
+          {"label":"UserRoleListResponse.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleListResponse.cs","lang":"csharp"},
+          {"label":"UserRoleRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleRepository.cs","lang":"csharp"},
+          {"label":"UserRoleRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleRow.cs","lang":"csharp"},
+          {"label":"UserRoleUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleUpdateRequest.cs","lang":"csharp"},
+          {"label":"AdministrationModuleAttribute.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationModuleAttribute.cs","lang":"csharp"},
+          {"label":"AdministrationNavigation.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationNavigation.cs","lang":"csharp"},
+          {"label":"AdministrationPermissionKeys.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationPermissionKeys.cs","lang":"csharp"},
+          {"label":"Common","level":3,"kind":"folder","derived":true,"path":"Modules/Common"},
+          {"label":"AppServices","level":4,"kind":"folder","derived":true,"path":"Modules/Common/AppServices"},
+          {"label":"Abstractions","level":5,"kind":"folder","derived":true,"path":"Modules/Common/AppServices/Abstractions"},
+          {"label":"IDirectoryService.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Abstractions/IDirectoryService.cs","lang":"csharp"},
+          {"label":"Models","level":5,"kind":"folder","derived":true,"path":"Modules/Common/AppServices/Models"},
+          {"label":"DirectoryEntry.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/DirectoryEntry.cs","lang":"csharp"},
+          {"label":"ScriptUserDefinition.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/ScriptUserDefinition.cs","lang":"csharp"},
+          {"label":"UserDefinition.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/UserDefinition.cs","lang":"csharp"},
+          {"label":"DataMigrations.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/DataMigrations.cs","lang":"csharp"},
+          {"label":"DynamicDataGenerator.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/DynamicDataGenerator.cs","lang":"csharp"},
+          {"label":"PermissionKeyLister.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/PermissionKeyLister.cs","lang":"csharp"},
+          {"label":"PermissionService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/PermissionService.cs","lang":"csharp"},
+          {"label":"RolePermissionService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/RolePermissionService.cs","lang":"csharp"},
+          {"label":"SkiaSharpImageProcessor.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/SkiaSharpImageProcessor.cs","lang":"csharp"},
+          {"label":"UserAccessor.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserAccessor.cs","lang":"csharp"},
+          {"label":"UserCultureProvider.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserCultureProvider.cs","lang":"csharp"},
+          {"label":"UserPasswordValidator.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserPasswordValidator.cs","lang":"csharp"},
+          {"label":"UserRetrieveService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserRetrieveService.cs","lang":"csharp"},
+          {"label":"Dashboard","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Dashboard"},
+          {"label":"DashboardIndex.cshtml","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardIndex.cshtml","lang":"text"},
+          {"label":"DashboardPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardPage.cs","lang":"csharp"},
+          {"label":"DashboardPageModel.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardPageModel.cs","lang":"csharp"},
+          {"label":"File","level":4,"kind":"folder","derived":true,"path":"Modules/Common/File"},
+          {"label":"FilePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/File/FilePage.cs","lang":"csharp"},
+          {"label":"Helpers","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Helpers"},
+          {"label":"LanguageList.ts","level":5,"kind":"file","derived":true,"path":"Modules/Common/Helpers/LanguageList.ts","lang":"typescript"},
+          {"label":"Navigation","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Navigation"},
+          {"label":"NavigationItems.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationItems.cs","lang":"csharp"},
+          {"label":"NavigationModel.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationModel.cs","lang":"csharp"},
+          {"label":"NavigationModelFactory.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationModelFactory.cs","lang":"csharp"},
+          {"label":"ScriptInit.ts","level":4,"kind":"file","derived":true,"path":"Modules/Common/ScriptInit.ts","lang":"typescript"},
+          {"label":"Membership","level":3,"kind":"folder","derived":true,"path":"Modules/Membership"},
+          {"label":"Account","level":4,"kind":"folder","derived":true,"path":"Modules/Membership/Account"},
+          {"label":"Login","level":5,"kind":"folder","derived":true,"path":"Modules/Membership/Account/Login"},
+          {"label":"LoginFormTexts.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginFormTexts.cs","lang":"csharp"},
+          {"label":"LoginPage.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginPage.cshtml","lang":"text"},
+          {"label":"LoginPage.tsx","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginPage.tsx","lang":"typescript"},
+          {"label":"LoginRequest.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginRequest.cs","lang":"csharp"},
+          {"label":"SignUp","level":5,"kind":"folder","derived":true,"path":"Modules/Membership/Account/SignUp"},
+          {"label":"AccountPage.SignUp.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/AccountPage.SignUp.cs","lang":"csharp"},
+          {"label":"ActivateEmail.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/ActivateEmail.cshtml","lang":"text"},
+          {"label":"ActivateEmailModel.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/ActivateEmailModel.cs","lang":"csharp"},
+          {"label":"SignUpForm.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpForm.cs","lang":"csharp"},
+          {"label":"SignUpFormTexts.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpFormTexts.cs","lang":"csharp"},
+          {"label":"SignUpPage.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpPage.cshtml","lang":"text"},
+          {"label":"SignUpPage.tsx","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpPage.tsx","lang":"typescript"},
+          {"label":"SignUpRequest.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpRequest.cs","lang":"csharp"},
+          {"label":"SignUpResponse.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpResponse.cs","lang":"csharp"},
+          {"label":"AccountPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPage.cs","lang":"csharp"},
+          {"label":"AccountPanelTitle.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPanelTitle.tsx","lang":"typescript"},
+          {"label":"AccountPasswordActionsPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPasswordActionsPage.cs","lang":"csharp"},
+          {"label":"MembershipValidationTexts.cs","level":4,"kind":"file","derived":true,"path":"Modules/Membership/MembershipValidationTexts.cs","lang":"csharp"},
+          {"label":"MovieDB","level":3,"kind":"folder","derived":true,"path":"Modules/MovieDB"},
+          {"label":"Genre","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/Genre"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers"},
+          {"label":"GenreDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreDeleteHandler.cs","lang":"csharp"},
+          {"label":"GenreListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreListHandler.cs","lang":"csharp"},
+          {"label":"GenreRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreRetrieveHandler.cs","lang":"csharp"},
+          {"label":"GenreSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreSaveHandler.cs","lang":"csharp"},
+          {"label":"GenreColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreColumns.cs","lang":"csharp"},
+          {"label":"GenreDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreDialog.tsx","lang":"typescript"},
+          {"label":"GenreEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreEndpoint.cs","lang":"csharp"},
+          {"label":"GenreForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreForm.cs","lang":"csharp"},
+          {"label":"GenreGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreGrid.tsx","lang":"typescript"},
+          {"label":"GenrePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenrePage.cs","lang":"csharp"},
+          {"label":"GenrePage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenrePage.tsx","lang":"typescript"},
+          {"label":"GenreRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreRow.cs","file":"GenreRow.cs","lang":"csharp"},
+          {"label":"Movie","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/Movie"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers"},
+          {"label":"MovieDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieDeleteHandler.cs","lang":"csharp"},
+          {"label":"MovieListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieListHandler.cs","lang":"csharp"},
+          {"label":"MovieRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieRetrieveHandler.cs","lang":"csharp"},
+          {"label":"MovieSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieSaveHandler.cs","lang":"csharp"},
+          {"label":"MovieColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieColumns.cs","file":"MovieColumns.cs","lang":"csharp"},
+          {"label":"MovieDialog.css","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieDialog.css","lang":"text"},
+          {"label":"MovieDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieDialog.tsx","lang":"typescript"},
+          {"label":"MovieEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieEndpoint.cs","lang":"csharp"},
+          {"label":"MovieForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieForm.cs","file":"MovieForm.cs","lang":"csharp"},
+          {"label":"MovieGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieGrid.tsx","lang":"typescript"},
+          {"label":"MovieKind.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieKind.cs","lang":"csharp"},
+          {"label":"MoviePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MoviePage.cs","lang":"csharp"},
+          {"label":"MoviePage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MoviePage.tsx","lang":"typescript"},
+          {"label":"MovieRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieRow.cs","file":"MovieRow.cs","lang":"csharp"},
+          {"label":"MovieDBNavigation.cs","level":4,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieDBNavigation.cs","file":"MovieDBNavigation.cs","lang":"csharp"},
+          {"label":"ServerTypes","level":3,"kind":"folder","derived":true,"path":"Modules/ServerTypes"},
+          {"label":"Administration","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/Administration"},
+          {"label":"LanguageColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageColumns.ts","lang":"typescript"},
+          {"label":"LanguageForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageForm.ts","lang":"typescript"},
+          {"label":"LanguageRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageRow.ts","lang":"typescript"},
+          {"label":"LanguageService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageService.ts","lang":"typescript"},
+          {"label":"PermissionKeys.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/PermissionKeys.ts","lang":"typescript"},
+          {"label":"RoleColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleColumns.ts","lang":"typescript"},
+          {"label":"RoleForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleForm.ts","lang":"typescript"},
+          {"label":"RolePermissionListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionListRequest.ts","lang":"typescript"},
+          {"label":"RolePermissionListResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionListResponse.ts","lang":"typescript"},
+          {"label":"RolePermissionRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionRow.ts","lang":"typescript"},
+          {"label":"RolePermissionService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionService.ts","lang":"typescript"},
+          {"label":"RolePermissionUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionUpdateRequest.ts","lang":"typescript"},
+          {"label":"RoleRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleRow.ts","lang":"typescript"},
+          {"label":"RoleService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleService.ts","lang":"typescript"},
+          {"label":"TranslationItem.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationItem.ts","lang":"typescript"},
+          {"label":"TranslationListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationListRequest.ts","lang":"typescript"},
+          {"label":"TranslationService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationService.ts","lang":"typescript"},
+          {"label":"TranslationUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserColumns.ts","lang":"typescript"},
+          {"label":"UserForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserForm.ts","lang":"typescript"},
+          {"label":"UserListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserListRequest.ts","lang":"typescript"},
+          {"label":"UserPermissionListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionListRequest.ts","lang":"typescript"},
+          {"label":"UserPermissionRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionRow.ts","lang":"typescript"},
+          {"label":"UserPermissionService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionService.ts","lang":"typescript"},
+          {"label":"UserPermissionUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserRoleListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleListRequest.ts","lang":"typescript"},
+          {"label":"UserRoleListResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleListResponse.ts","lang":"typescript"},
+          {"label":"UserRoleRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleRow.ts","lang":"typescript"},
+          {"label":"UserRoleService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleService.ts","lang":"typescript"},
+          {"label":"UserRoleUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRow.ts","lang":"typescript"},
+          {"label":"UserService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserService.ts","lang":"typescript"},
+          {"label":"Membership","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/Membership"},
+          {"label":"LoginForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/LoginForm.ts","lang":"typescript"},
+          {"label":"LoginRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/LoginRequest.ts","lang":"typescript"},
+          {"label":"SignUpForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpForm.ts","lang":"typescript"},
+          {"label":"SignUpRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpRequest.ts","lang":"typescript"},
+          {"label":"SignUpResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpResponse.ts","lang":"typescript"},
+          {"label":"MovieDB","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/MovieDB"},
+          {"label":"GenreColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreColumns.ts","lang":"typescript"},
+          {"label":"GenreForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreForm.ts","lang":"typescript"},
+          {"label":"GenreRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreRow.ts","lang":"typescript"},
+          {"label":"GenreService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreService.ts","lang":"typescript"},
+          {"label":"MovieColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieColumns.ts","lang":"typescript"},
+          {"label":"MovieForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieForm.ts","lang":"typescript"},
+          {"label":"MovieKind.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieKind.ts","lang":"typescript"},
+          {"label":"MovieRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieRow.ts","lang":"typescript"},
+          {"label":"MovieService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieService.ts","lang":"typescript"},
+          {"label":"Administration.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration.ts","lang":"typescript"},
+          {"label":"Membership.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership.ts","lang":"typescript"},
+          {"label":"MovieDB.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB.ts","lang":"typescript"},
+          {"label":"Namespaces.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Namespaces.ts","lang":"typescript"},
+          {"label":"RemoteDataKeys.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/RemoteDataKeys.ts","lang":"typescript"},
+          {"label":"ScriptUserDefinition.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/ScriptUserDefinition.ts","lang":"typescript"},
+          {"label":"Texts.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Texts.ts","lang":"typescript"},
+          {"label":"_ViewImports.cshtml","level":3,"kind":"file","derived":true,"path":"Modules/_ViewImports.cshtml","lang":"text"},
+          {"label":"_ViewStart.cshtml","level":3,"kind":"file","derived":true,"path":"Modules/_ViewStart.cshtml","lang":"text"},
+          {"label":"Properties","level":2,"kind":"folder","derived":true,"path":"Properties"},
+          {"label":"launchSettings.json","level":3,"kind":"file","derived":true,"path":"Properties/launchSettings.json","lang":"json"},
+          {"label":"texts","level":2,"kind":"folder","derived":true,"path":"texts"},
+          {"label":"resources","level":3,"kind":"folder","derived":true,"path":"texts/resources"},
+          {"label":"site.texts.de.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.de.json","lang":"json"},
+          {"label":"site.texts.es.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.es.json","lang":"json"},
+          {"label":"site.texts.fa.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.fa.json","lang":"json"},
+          {"label":"site.texts.it.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.it.json","lang":"json"},
+          {"label":"site.texts.pt-BR.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.pt-BR.json","lang":"json"},
+          {"label":"site.texts.pt.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.pt.json","lang":"json"},
+          {"label":"site.texts.ru.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.ru.json","lang":"json"},
+          {"label":"site.texts.tr.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.tr.json","lang":"json"},
+          {"label":"site.texts.vi-VN.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.vi-VN.json","lang":"json"},
+          {"label":"site.texts.zh-CN.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.zh-CN.json","lang":"json"},
+          {"label":"SiteFormTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteFormTexts.cs","lang":"csharp"},
+          {"label":"SiteLayoutTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteLayoutTexts.cs","lang":"csharp"},
+          {"label":"SiteNavigationTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteNavigationTexts.cs","lang":"csharp"},
+          {"label":"Views","level":2,"kind":"folder","derived":true,"path":"Views"},
+          {"label":"Errors","level":3,"kind":"folder","derived":true,"path":"Views/Errors"},
+          {"label":"AccessDenied.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Errors/AccessDenied.cshtml","lang":"text"},
+          {"label":"AccessDeniedViewTexts.cs","level":4,"kind":"file","derived":true,"path":"Views/Errors/AccessDeniedViewTexts.cs","lang":"csharp"},
+          {"label":"ValidationError.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Errors/ValidationError.cshtml","lang":"text"},
+          {"label":"ValidationErrorViewTexts.cs","level":4,"kind":"file","derived":true,"path":"Views/Errors/ValidationErrorViewTexts.cs","lang":"csharp"},
+          {"label":"Shared","level":3,"kind":"folder","derived":true,"path":"Views/Shared"},
+          {"label":"_Layout.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_Layout.cshtml","lang":"text"},
+          {"label":"_LayoutHead.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_LayoutHead.cshtml","lang":"text"},
+          {"label":"_LayoutNoNavigation.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_LayoutNoNavigation.cshtml","lang":"text"},
+          {"label":"_Sidebar.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_Sidebar.cshtml","lang":"text"},
+          {"label":"Error.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/Error.cshtml","lang":"text"},
+          {"label":"_ViewImports.cshtml","level":3,"kind":"file","derived":true,"path":"Views/_ViewImports.cshtml","lang":"text"},
+          {"label":"_ViewStart.cshtml","level":3,"kind":"file","derived":true,"path":"Views/_ViewStart.cshtml","lang":"text"},
+          {"label":"wwwroot","level":2,"kind":"folder","derived":true,"path":"wwwroot","icon":"web"},
+          {"label":"Content","level":3,"kind":"folder","derived":true,"path":"wwwroot/Content"},
+          {"label":"site","level":4,"kind":"folder","derived":true,"path":"wwwroot/Content/site"},
+          {"label":"site.css","level":5,"kind":"file","derived":true,"path":"wwwroot/Content/site/site.css","lang":"text"},
+          {"label":"site.htmlcontent.css","level":5,"kind":"file","derived":true,"path":"wwwroot/Content/site/site.htmlcontent.css","lang":"text"},
+          {"label":"__shell.html","level":3,"kind":"file","derived":true,"path":"wwwroot/__shell.html","lang":"text"},
+          {"label":"favicon.ico","level":3,"kind":"file","derived":true,"path":"wwwroot/favicon.ico","lang":"text"},
+          {"label":".editorconfig","level":2,"kind":"file","derived":true,"path":".editorconfig","lang":"text"},
+          {"label":".gitignore","level":2,"kind":"file","derived":true,"path":".gitignore","lang":"text"},
+          {"label":"appsettings.json","level":2,"kind":"file","derived":true,"path":"appsettings.json","group":true,"lang":"json"},
+          {"label":"appsettings.bundles.json","level":3,"kind":"file","derived":true,"path":"appsettings.bundles.json","parent":"appsettings.json","lang":"json"},
+          {"label":"appsettings.Development.json","level":3,"kind":"file","derived":true,"path":"appsettings.Development.json","parent":"appsettings.json","lang":"json"},
+          {"label":"package.json","level":2,"kind":"file","derived":true,"path":"package.json","group":true,"lang":"json"},
+          {"label":"package-lock.json","level":3,"kind":"file","derived":true,"path":"package-lock.json","parent":"package.json","lang":"json"},
+          {"label":"pnpm-lock.yaml","level":2,"kind":"file","derived":true,"path":"pnpm-lock.yaml","lang":"text"},
+          {"label":"pnpm-workspace.yaml","level":2,"kind":"file","derived":true,"path":"pnpm-workspace.yaml","lang":"text"},
+          {"label":"sergen.json","level":2,"kind":"file","derived":true,"path":"sergen.json","lang":"json"},
+          {"label":"tsbuild.js","level":2,"kind":"file","derived":true,"path":"tsbuild.js","lang":"javascript"},
+          {"label":"tsconfig.json","level":2,"kind":"file","derived":true,"path":"tsconfig.json","lang":"json"},
+          {"label":"tslint.json","level":2,"kind":"file","derived":true,"path":"tslint.json","lang":"json"},
+          {"label":"web.config","level":2,"kind":"file","derived":true,"path":"web.config","lang":"text"},
+          {"label":"Welcome.htm","level":2,"kind":"file","derived":true,"path":"Welcome.htm","lang":"text"}
+        ],
+        "treeScroll": "top",
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:DefaultDB",
+          "menu": "folder"
+        },
+        "caption": "Right-click DefaultDB",
+        "spotlight": "node:DefaultDB",
+        "click": true,
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:DefaultDB",
+          "menu": "folder",
+          "focus": "Add",
+          "submenu": true
+        },
+        "caption": "Add a new item",
+        "spotlight": "menuitem:Add",
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:DefaultDB",
+          "menu": "folder",
+          "focus": "New Item...",
+          "submenu": true
+        },
+        "caption": "Create the Genre migration",
+        "spotlight": "menuitem:New Item...",
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "contextMenu": null,
+        "spotlight": "#ai-name",
+        "addItem": {
+          "name": "FileName.cs"
+        },
+        "click": "menuitem:New Item...",
+        "pointerAt": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "spotlight": "#ai-name",
+        "addItem": {
+          "name": ""
+        },
+        "pointerAt": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "type": "DefaultDB_20221114_1836_GenreTable.cs",
+        "into": "addItem.name",
+        "typeSpeed": 17,
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "open": "DefaultDB_20221114_1836_GenreTable.cs",
+        "highlight": [],
+        "caption": "The Genre migration sits after the Movie migrations",
+        "spotlight": "node:DefaultDB_20221114_1836_GenreTable.cs",
+        "tree": {
+          "expand": []
+        },
+        "reveal": 0,
+        "addItem": null,
+        "bottomHeight": 200,
+        "click": "#ai-add",
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 0.9
+      },
+      {
+        "screen": "ide",
+        "caption": null,
+        "spotlight": null,
+        "code": 26,
+        "codeMs": 1800,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "8-22"
+        ],
+        "caption": "Create the Genre table and add Movie.GenreId",
+        "spotlight": null,
+        "hold": 2.2
+      },
+      {
+        "spotlight": null,
+        "caption": "Start the app so the new migration creates the Genre table",
+        "hold": 2.2
+      },
+      {
+        "screen": "ide",
+        "caption": "Now sergen can see the new Genre table",
+        "spotlight": "terminal",
+        "terminal": {
+          "open": true
+        },
+        "bottomHeight": 430,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "caption": "Generate code for the new table",
+        "spotlight": "terminal",
+        "pointerAt": {
+          "x": 0.34,
+          "y": 0.29
+        },
+        "type": "dotnet sergen g",
+        "typeSpeed": 55,
+        "hold": 0.5
+      },
+      {
+        "screen": "ide",
+        "caption": "Pick the Default connection",
+        "spotlight": "terminal",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Available Connections",
+              "kind": "section"
+            },
+            {
+              "text": "> Default",
+              "kind": "picked"
+            },
+            {
+              "text": "  Northwind",
+              "kind": "row"
+            }
+          ]
+        },
+        "hold": 1.4
+      },
+      {
+        "screen": "ide",
+        "caption": "Select Genre",
+        "spotlight": "terminal",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Select tables for code generation (single/multiple)",
+              "kind": "section"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  [ ] dbo.Exceptions",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Genre",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Languages",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Movie",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Roles",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Users",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "(Press <space> to select/unselect, <enter> to accept)",
+              "kind": "dim"
+            }
+          ]
+        },
+        "hold": 1.8
+      },
+      {
+        "screen": "ide",
+        "caption": "dbo.Genre is selected",
+        "spotlight": "terminal",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Select tables for code generation (single/multiple)",
+              "kind": "section"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "  [ ] dbo.Exceptions",
+              "kind": "row"
+            },
+            {
+              "text": "> [X] dbo.Genre",
+              "kind": "picked"
+            },
+            {
+              "text": "  [ ] dbo.Languages",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Movie",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Roles",
+              "kind": "row"
+            },
+            {
+              "text": "  [ ] dbo.Users",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "(Press <space> to select/unselect, <enter> to accept)",
+              "kind": "dim"
+            }
+          ]
+        },
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "caption": "MovieDB / Genre / Administration:General",
+        "spotlight": "terminal",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Enter a Module name for table **dbo.Genre** (**Default**): MovieDB",
+              "kind": "row"
+            },
+            {
+              "text": ""
+            },
+            {
+              "text": "Enter a class Identifier for table **dbo.Genre** (**Genre**): Genre",
+              "kind": "row"
+            },
+            {
+              "text": "Enter a Permission Key for table **dbo.Genre** (**Administration:General**): Administration:General",
+              "kind": "row"
+            }
+          ]
+        },
+        "hold": 2
+      },
+      {
+        "screen": "ide",
+        "caption": "Generate everything",
+        "spotlight": "terminal",
+        "terminal": {
+          "lines": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Choose What to Generate",
+              "kind": "section"
+            },
+            {
+              "text": "> [X] All",
+              "kind": "picked"
+            },
+            {
+              "text": "  [X] Row",
+              "kind": "row"
+            },
+            {
+              "text": "  [X] Services",
+              "kind": "row"
+            },
+            {
+              "text": "  [X] User Interface",
+              "kind": "row"
+            },
+            {
+              "text": "  [X] Custom",
+              "kind": "row"
+            }
+          ]
+        },
+        "hold": 1.6
+      },
+      {
+        "screen": "ide",
+        "open": "GenreRow.cs",
+        "caption": "The Genre files appear in the MovieDB module",
+        "spotlight": "node:GenreRow.cs",
+        "reveal": null,
+        "bottomHeight": null,
+        "hold": 1.4
+      },
+      {
+        "mock": {
+          "page": "genre",
+          "app": {
+            "menu": {
+              "MovieDB": {
+                "items": [
+                  {
+                    "title": "Genre",
+                    "page": "genre"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "spotlight": "#GridDiv",
+        "caption": "The generated Genres page lists the sample genres",
+        "hold": 2.2
+      },
+      {
+        "screen": "ide",
+        "open": "MovieDBNavigation.cs",
+        "highlight": [
+          "5-5"
+        ],
+        "caption": "Sergen used the default MovieDB section",
+        "spotlight": "line:5",
+        "reveal": null,
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "6-6"
+        ],
+        "caption": "Move Genres below Movies",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieDBNavigation.cs",
+          "find": "[assembly: NavigationLink(int.MaxValue, \"MovieDB/Genre\", typeof(MyPages.GenrePage), icon: null)]",
+          "replace": "[assembly: NavigationLink(6200, \"Movie Database/Genres\", typeof(MyPages.GenrePage), icon: \"fa-thumb-tack\")]"
+        },
+        "editMs": 900,
+        "hold": 1.4
+      },
+      {
+        "mock": {
+          "app": {
+            "menu": {
+              "MovieDB": null,
+              "Movie Database": {
+                "items": {
+                  "Genres": {
+                    "icon": "fa fa-thumb-tack",
+                    "page": "genre"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "spotlight": ".s-sidebar-link:has-text(\"Genres\")",
+        "caption": "Genres now lives under Movie Database",
+        "hold": 2
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRow.cs",
+        "caption": "Add the GenreId field and its join",
+        "spotlight": "node:MovieRow.cs",
+        "reveal": null,
+        "hold": 0.9
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "9-10"
+        ],
+        "caption": "The join alias is shared by the attributes",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "insertBefore": "    [DisplayText(\"Movie Id\")",
+          "text": "    const string jGenre = nameof(jGenre);\n\n"
+        },
+        "editMs": 500,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "31-40"
+        ],
+        "caption": "GenreId is the foreign key; GenreName comes from the join",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "find": "    [DisplayText(\"Kind\"), NotNull, DefaultValue(MovieKind.Film)]\n    public MovieKind? Kind { get => fields.Kind[this]; set => fields.Kind[this] = value; }",
+          "replace": "    [DisplayText(\"Kind\"), NotNull, DefaultValue(MovieKind.Film)]\n    public MovieKind? Kind { get => fields.Kind[this]; set => fields.Kind[this] = value; }\n\n    [DisplayText(\"Genre\"), ForeignKey(typeof(GenreRow)), LeftJoin(jGenre)]\n    public int? GenreId { get => fields.GenreId[this]; set => fields.GenreId[this] = value; }\n\n    [DisplayText(\"Genre\"), Expression($\"{jGenre}.Name\")]\n    public string? GenreName { get => fields.GenreName[this]; set => fields.GenreName[this] = value; }"
+        },
+        "editMs": 1200,
+        "hold": 1.6
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "51-53"
+        ],
+        "caption": "Add both fields to RowFields",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "find": "        public EnumField<MovieKind> Kind = null!;",
+          "replace": "        public EnumField<MovieKind> Kind = null!;\n        public Int32Field GenreId = null!;\n        public StringField GenreName = null!;"
+        },
+        "editMs": 700,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieForm.cs",
+        "highlight": [
+          "15-16"
+        ],
+        "caption": "Move GenreId into the movie form",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieForm.cs",
+          "find": "    public MovieKind? Kind { get; set; }",
+          "replace": "    public MovieKind? Kind { get; set; }\n    public int? GenreId { get; set; }"
+        },
+        "editMs": 700,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieColumns.cs",
+        "highlight": [
+          "17-18"
+        ],
+        "caption": "Show the joined genre name in the grid",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieColumns.cs",
+          "find": "    public MovieKind? Kind { get; set; }",
+          "replace": "    public MovieKind? Kind { get; set; }\n    public string? GenreName { get; set; }"
+        },
+        "editMs": 700,
+        "hold": 1
+      },
+      {
+        "mock": {
+          "page": "movie",
+          "scroll": "end",
+          "app": {
+            "pages": {
+              "movie": {
+                "columns": {
+                  "GenreName": {
+                    "title": "Genre",
+                    "width": 279
+                  }
+                }
+              }
+            },
+            "dialogs": {
+              "movie": {
+                "fields": {
+                  "GenreId": {
+                    "title": "Genre",
+                    "editor": "integer"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "spotlight": "#GridDiv",
+        "caption": "The grid now has a Genre column",
+        "hold": 2
+      },
+      {
+        "mock": {
+          "dialog": "movie"
+        },
+        "click": ".add-button",
+        "spotlight": ".s-MovieDialog .field.GenreId",
+        "caption": "At first GenreId is just an integer input",
+        "hold": 2.2
+      },
+      {
+        "screen": "ide",
+        "open": "GenreRow.cs",
+        "highlight": [
+          "8-9"
+        ],
+        "caption": "GenreRow becomes a client-side lookup",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "GenreRow.cs",
+          "insertBefore": "public sealed class GenreRow",
+          "text": "[LookupScript]\n"
+        },
+        "editMs": 550,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRow.cs",
+        "highlight": [
+          "36-38"
+        ],
+        "caption": "Use the Genre lookup for GenreId",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "insertBefore": "    public int? GenreId",
+          "text": "    [LookupEditor(typeof(GenreRow))]\n"
+        },
+        "editMs": 650,
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "dialog": null,
+          "scroll": null,
+          "app": {
+            "dialogs": {
+              "movie": {
+                "fields": {
+                  "GenreId": {
+                    "editor": "lookup",
+                    "items": [
+                      "Action",
+                      "Comedy",
+                      "Documentary",
+                      "Drama",
+                      "Fantasy",
+                      "Sci-fi"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "spotlight": null,
+        "caption": "Run it again and open a movie",
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 7
+          }
+        },
+        "click": "#GridDiv a:text-is(\"Fight Club\")",
+        "spotlight": ".s-MovieDialog .field.GenreId",
+        "caption": "GenreId is now a searchable dropdown",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 7,
+            "lookup": "GenreId"
+          }
+        },
+        "click": ".field.GenreId .select2-choice",
+        "spotlight": ".s-MovieDialog",
+        "caption": "The dropdown lists the genres from the lookup",
+        "hold": 2.4
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRow.cs",
+        "highlight": [
+          "36-38"
+        ],
+        "caption": "Enable InplaceAdd on the lookup editor",
+        "spotlight": "line:37",
+        "reveal": null,
+        "hold": 0.9
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "37-37"
+        ],
+        "caption": "InplaceAdd shows the star button",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "find": "[LookupEditor(typeof(GenreRow))]",
+          "replace": "[LookupEditor(typeof(GenreRow), InplaceAdd = true)]"
+        },
+        "editMs": 600,
+        "hold": 1
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 7
+          },
+          "app": {
+            "dialogs": {
+              "movie": {
+                "fields": {
+                  "GenreId": {
+                    "inplaceAdd": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "spotlight": ".s-MovieDialog .field.GenreId",
+        "caption": "InplaceAdd puts a star button next to the dropdown",
+        "hold": 1.6
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 7
+            },
+            "genre"
+          ]
+        },
+        "click": ".field.GenreId .inplace-button",
+        "spotlight": ".s-GenreDialog .modal-content",
+        "caption": "The star button opens a Genre dialog without leaving the movie",
+        "hold": 2.4
+      }
+    ]
+  }
+}

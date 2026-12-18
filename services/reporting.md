@@ -160,6 +160,84 @@ that have a design while the structured ones get Excel and CSV. The open-source 
 StartSharp, `services.AddStructuredReports()` registers the renderers and the `ReportsPage` of `Serenity.Pro.Extensions`
 lists and runs them.
 
+### Date Ranges
+
+A `DateRangeEditor` parameter keeps the name of a range like *This Month*, not its days, so a scheduled report is for the current month
+at every run. In StartSharp, implement `IReportDateRanges` to show the days beside the name, e.g.
+"Period: This Month (12/1/2026 - 12/31/2026)", on the page, in the PDF and in the email of a schedule. The report tells them itself, as
+only it knows the current day it used, e.g. in the time zone of the business. The Excel, CSV and PDF buttons of the page then send the
+days of the result on the screen, so a file downloaded after the month changes is still for the same month. A run
+that is opened from the *Recently run* list is for the days it had too, while a schedule and a saved view follow the current date:
+
+```cs
+public class SalesReport : IStructuredReport, IReportDateRanges
+{
+    private readonly Dictionary<string, DateRangeValue> dateRanges = [];
+
+    [DisplayText("Period"), DateRangeEditor, Required]
+    public string? Period { get; set; } = "This Month";
+
+    // by the names of the parameters
+    public IReadOnlyDictionary<string, DateRangeValue> GetDateRanges() => dateRanges;
+
+    public async Task<StructuredReportResult> GetResultAsync(CancellationToken cancellationToken = default)
+    {
+        var range = DateRangeValue.Parse(Period) ?? DateRangeValue.Parse("This Month")!;
+        dateRanges[nameof(Period)] = range;
+        // load the rows from range.Start until range.EndExclusive
+    }
+}
+```
+
+### Saved Views
+
+The reports page of StartSharp has a **Views** button for each structured report that has parameters. Users save the parameters in the
+form with a name, e.g. *Beverages this month*, and pick it later to run the report with them again. They can rename, replace and delete
+their views, which are kept in their user preferences, so the views of a user are not shown to the others. A view keeps the name of a
+range like *This Month*, so it follows the current date.
+
+![The saved views of a report](img/report-saved-views.webp)
+
+### Extending the Reports Page
+
+`ReportsPage` runs a structured report with a `ReportRunner`. To open a report with parameters, e.g. from a link of another page, call
+`open` with its key. It can be called as soon as the page is created, and the report is run once, when the list is loaded:
+
+```ts
+export default () => {
+    const page = panelPageInit(ReportsPage, { category: "Northwind" });
+    const period = new URLSearchParams(location.search).get("period");
+    if (period)
+        page.open("Northwind.SalesByPeriod", { Period: period });
+    return page;
+};
+```
+
+A report that is not a structured one opens in its dialog with the parameters. Open the dialog yourself with
+`new ReportDialog({ reportKey, params })`.
+
+Override `createRunner` to use a class of your own, or to set the options of the runner. Keep the ones the page gives, as they have its
+callbacks. `onReady` is called when the form is loaded, before the first run, also if a required parameter has no value yet:
+
+```ts
+export class MyReportsPage extends ReportsPage {
+    protected override createRunner(options: WidgetProps<ReportRunnerOptions>) {
+        return new ReportRunner({
+            ...options,
+            // fill in the form; the first run uses it
+            onReady: runner => void runner.setParams({ ...runner.getParams(), GroupBy: "Week" }, false)
+        });
+    }
+}
+```
+
+- `runner.getParams()` returns the parameters in the form, also the ones that are changed after the last run.
+- `runner.setParams(params)` fills in the form, and runs the report. The parameters that are not given get their initial values. Pass
+  `false` as the second argument to leave the result as it is.
+- A derived page finds the runner of the report that is shown in `this.runner`.
+
+If you create a `ReportRunner` yourself, set its `views` option to a `new ReportSavedViews(reportKey)` to add the **Views** button.
+
 ### Report Column Options
 
 The [ReportColumnOptionsAttribute](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumnOptionsAttribute.md) on a

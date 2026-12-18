@@ -1,0 +1,19 @@
+# The movie application after chapter 03, which the later chapters start from:
+# what the chapter's edits changed in _app.yml, as a patch (see _app.yml).
+# The grid scales the Width(150) of the column with its font, to 172.
+
+extends: _app
+
+app:
+  pages:
+    movie:
+      title: Movies
+      columns:
+        Runtime: { title: Runtime in Minutes, width: 172, align: right }
+  dialogs:
+    movie:
+      fields:
+        Description: { editor: textarea, rows: 3 }
+        Storyline: { editor: textarea, rows: 8 }
+        Runtime: { title: Runtime (mins) }
+  css: ".s-MovieDB-MovieDialog .caption { width: 150px; }"

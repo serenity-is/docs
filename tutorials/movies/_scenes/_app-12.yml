@@ -1,0 +1,15 @@
+# The movie application after chapter 12: the images of a person. The pictures are
+# the thumbnails the application made of the .png files in _assets.
+
+extends: _app-11
+
+app:
+  images:
+    keanu-primary.png: _assets/keanu-primary.thumb.jpg
+    keanu-gallery-1.png: _assets/keanu-gallery-1.thumb.jpg
+    keanu-gallery-2.png: _assets/keanu-gallery-2.thumb.jpg
+  dialogs:
+    person:
+      fields:
+        PrimaryImage: { title: Primary Image, editor: image, after: Height }
+        GalleryImages: { title: Gallery Images, editor: image, multiple: true, after: PrimaryImage }

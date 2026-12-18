@@ -1,0 +1,22 @@
+# The movie application after chapter 11: the movies of a person, in a tab of its
+# dialog. A step lists the ones of the person it opens
+# (dialog: { lists: { MoviesGrid: [...] } }).
+
+extends: _app-10
+
+app:
+  dialogs:
+    person:
+      fields:
+        FirstName: { tab: Person }
+        MoviesGrid:
+          tab: Movies
+          title: MoviesGrid
+          noLabel: true
+          editor: grid
+          entity: MovieDB.PersonMovieGrid
+          toolbar: false
+          bodyHeight: 466
+          columns:
+            - { field: MovieTitle, title: Movie Title, width: 247 }
+            - { field: Character, title: Character, width: 225 }

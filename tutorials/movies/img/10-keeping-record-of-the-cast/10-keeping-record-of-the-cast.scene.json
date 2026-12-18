@@ -1,0 +1,2121 @@
+{
+  "id": "10-keeping-record-of-the-cast",
+  "title": "Keeping record of the cast",
+  "poster": "10-keeping-record-of-the-cast-poster.webp",
+  "scene": {
+    "ide": {
+      "files": {
+        "DefaultDB_20221115_1612_PersonAndMovieCast.cs": {
+          "lang": "csharp",
+          "content": "using FluentMigrator;\n\nnamespace MovieTutorial.Migrations.DefaultDB;\n\n[DefaultDB, MigrationKey(20221115_1612)]\npublic class DefaultDB_20221115_1612_PersonAndMovieCast : AutoReversingMigration\n{\n    public override void Up()\n    {\n        Create.Table(\"Person\")\n            .WithColumn(\"PersonId\").AsInt32().IdentityKey(this)\n            .WithColumn(\"FirstName\").AsString(50).NotNullable()\n            .WithColumn(\"LastName\").AsString(50).NotNullable()\n            .WithColumn(\"BirthDate\").AsDateTime().Nullable()\n            .WithColumn(\"BirthPlace\").AsString(100).Nullable()\n            .WithColumn(\"Gender\").AsInt32().Nullable()\n            .WithColumn(\"Height\").AsInt32().Nullable();\n\n        Create.Table(\"MovieCast\")\n            .WithColumn(\"MovieCastId\").AsInt32().IdentityKey(this)\n            .WithColumn(\"MovieId\").AsInt32().NotNullable()\n                .ForeignKey(\"FK_MovieCast_MovieId\", \"Movie\", \"MovieId\")\n            .WithColumn(\"PersonId\").AsInt32().NotNullable()\n                .ForeignKey(\"FK_MovieCast_PersonId\", \"Person\", \"PersonId\")\n            .WithColumn(\"Character\").AsString(50).Nullable();\n\n        Insert.IntoTable(\"Person\")\n            .Row(new\n            {\n                FirstName = \"Keanu\",\n                LastName = \"Reeves\",\n                BirthDate = new DateTime(1964, 9, 2),\n                BirthPlace = \"Beirut, Lebanon\",\n                Gender = 1,\n                Height = 186\n            })\n            .Row(new\n            {\n                FirstName = \"Carrie-Anne\",\n                LastName = \"Moss\",\n                BirthDate = new DateTime(1967, 8, 21),\n                BirthPlace = \"Burnaby, BC, Canada\",\n                Gender = 2,\n                Height = 174\n            })\n            .Row(new\n            {\n                FirstName = \"Laurence John\",\n                LastName = \"Fishburne\",\n                BirthDate = new DateTime(1961, 7, 30),\n                BirthPlace = \"Augusta, Georgia, US\",\n                Gender = 1,\n                Height = 184\n            });\n    }\n}\n"
+        },
+        "MovieDBNavigation.cs": {
+          "lang": "csharp",
+          "content": "﻿using Serenity.Navigation;\nusing MyPages = MovieTutorial.MovieDB.Pages;\n\n[assembly: NavigationMenu(6000, \"Movie Database\", icon: \"fa-film\")]\n[assembly: NavigationLink(6100, \"Movie Database/Movies\", typeof(MyPages.MoviePage), icon: \"fa-video-camera\")]\n[assembly: NavigationLink(6200, \"Movie Database/Genres\", typeof(MyPages.GenrePage), icon: \"fa-thumb-tack\")]\n[assembly: NavigationLink(int.MaxValue, \"MovieDB/Person\", typeof(MyPages.PersonPage), icon: null)]\n[assembly: NavigationLink(int.MaxValue, \"MovieDB/Movie Cast\", typeof(MyPages.MovieCastPage), icon: null)]"
+        },
+        "Gender.cs": {
+          "lang": "csharp",
+          "content": "namespace MovieTutorial.MovieDB;\n\npublic enum Gender\n{\n    [DescriptionText(\"Male\")]\n    Male = 1,\n    [DescriptionText(\"Female\")]\n    Female = 2\n}\n"
+        },
+        "PersonRow.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB;\n\n[ConnectionKey(\"Default\"), Module(\"MovieDB\"), TableName(\"Person\")]\n[DisplayText(\"Person\"), InstanceName(\"Person\")]\n[ReadPermission(\"Administration:General\")]\n[ModifyPermission(\"Administration:General\")]\n[ServiceLookupPermission(\"Administration:General\")]\npublic sealed class PersonRow : Row<PersonRow.RowFields>, IIdRow, INameRow\n{\n    [DisplayText(\"Person Id\"), Identity, IdProperty]\n    public int? PersonId { get => fields.PersonId[this]; set => fields.PersonId[this] = value; }\n\n    [DisplayText(\"First Name\"), NotNull, QuickSearch, NameProperty]\n    public string? FirstName { get => fields.FirstName[this]; set => fields.FirstName[this] = value; }\n\n    [DisplayText(\"Last Name\"), NotNull]\n    public string? LastName { get => fields.LastName[this]; set => fields.LastName[this] = value; }\n\n    [DisplayText(\"Birth Date\")]\n    public DateTime? BirthDate { get => fields.BirthDate[this]; set => fields.BirthDate[this] = value; }\n\n    [DisplayText(\"Birth Place\")]\n    public string? BirthPlace { get => fields.BirthPlace[this]; set => fields.BirthPlace[this] = value; }\n\n    [DisplayText(\"Gender\")]\n    public int? Gender { get => fields.Gender[this]; set => fields.Gender[this] = value; }\n\n    [DisplayText(\"Height\")]\n    public int? Height { get => fields.Height[this]; set => fields.Height[this] = value; }\n\n    public class RowFields : RowFieldsBase\n    {\n        public Int32Field PersonId = null!;\n        public StringField FirstName = null!;\n        public StringField LastName = null!;\n        public DateTimeField BirthDate = null!;\n        public StringField BirthPlace = null!;\n        public Int32Field Gender = null!;\n        public Int32Field Height = null!;\n\n    }\n}"
+        },
+        "PersonForm.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Forms;\n\n[FormScript(\"MovieDB.Person\")]\n[BasedOnRow(typeof(PersonRow), CheckNames = true)]\npublic class PersonForm\n{\n    public string? FirstName { get; set; }\n    public string? LastName { get; set; }\n    public DateTime? BirthDate { get; set; }\n    public string? BirthPlace { get; set; }\n    public int? Gender { get; set; }\n    public int? Height { get; set; }\n}"
+        },
+        "PersonColumns.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Columns;\n\n[ColumnsScript(\"MovieDB.Person\")]\n[BasedOnRow(typeof(PersonRow), CheckNames = true)]\npublic class PersonColumns\n{\n    [EditLink, DisplayText(TextKey = \"Db.Shared.RecordId\"), AlignRight]\n    public int? PersonId { get; set; }\n    [EditLink]\n    public string? FirstName { get; set; }\n    public string? LastName { get; set; }\n    public DateTime? BirthDate { get; set; }\n    public string? BirthPlace { get; set; }\n    public int? Gender { get; set; }\n    public int? Height { get; set; }\n}"
+        },
+        "MovieCastEditor.tsx": {
+          "lang": "typescript",
+          "content": "import { GridEditorBase } from \"@serenity-is/extensions\";\nimport { MovieCastColumns, MovieCastRow, PersonRow } from \"../../ServerTypes/MovieDB\";\nimport { MovieCastEditDialog } from \"./MovieCastEditDialog\";\n\nexport class MovieCastEditor extends GridEditorBase<MovieCastRow> {\n    static override [Symbol.typeInfo] = this.registerEditor(\"MovieTutorial.MovieDB.MovieCastEditor\");\n\n    protected override getColumnsKey() { return MovieCastColumns.columnsKey; }\n    protected override getLocalTextPrefix() { return MovieCastRow.localTextPrefix; }\n    protected override getDialogType() { return MovieCastEditDialog; }\n    protected override getAddButtonCaption() { return \"Add\"; }\n\n    protected override validateEntity(row: MovieCastRow, id: number) {\n        if (!super.validateEntity(row, id))\n            return false;\n\n        const itemId = id ?? row[this.getIdProperty()];\n        PersonRow.getLookupAsync().then(lookup => {\n            const item = this.view?.getItemById(itemId);\n            if (item) {\n                item.PersonFullName = lookup.itemById[row.PersonId].FullName;\n                this.view.updateItem(itemId, item);\n            }\n        });\n        return true;\n    }\n}\n"
+        },
+        "MovieCastEditDialog.tsx": {
+          "lang": "typescript",
+          "content": "import { GridEditorDialog } from \"@serenity-is/extensions\";\nimport { MovieCastForm, MovieCastRow } from \"../../ServerTypes/MovieDB\";\nimport \"./MovieCastEditDialog.css\";\n\nexport class MovieCastEditDialog extends GridEditorDialog<MovieCastRow> {\n    static override [Symbol.typeInfo] = this.registerClass(\"MovieTutorial.MovieDB.MovieCastEditDialog\");\n\n    protected override getFormKey() { return MovieCastForm.formKey; }\n    protected override getNameProperty() { return MovieCastRow.nameProperty; }\n    protected override getLocalTextPrefix() { return MovieCastRow.localTextPrefix; }\n\n    protected form = new MovieCastForm(this);\n}\n"
+        },
+        "MovieCastEditDialog.css": {
+          "lang": "text",
+          "content": ".s-MovieDB-MovieCastEditDialog > .modal-dialog {\n    width: 450px;\n}\n"
+        },
+        "MovieCastRow.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB;\n\n[ConnectionKey(\"Default\"), Module(\"MovieDB\"), TableName(\"MovieCast\")]\n[DisplayText(\"Movie Cast\"), InstanceName(\"Movie Cast\")]\n[ReadPermission(\"Administration:General\")]\n[ModifyPermission(\"Administration:General\")]\n[ServiceLookupPermission(\"Administration:General\")]\npublic sealed class MovieCastRow : Row<MovieCastRow.RowFields>, IIdRow, INameRow\n{\n    const string jMovie = nameof(jMovie);\n    const string jPerson = nameof(jPerson);\n\n    [DisplayText(\"Movie Cast Id\"), Identity, IdProperty]\n    public int? MovieCastId { get => fields.MovieCastId[this]; set => fields.MovieCastId[this] = value; }\n\n    [DisplayText(\"Movie\"), NotNull, ForeignKey(typeof(MovieRow)), LeftJoin(jMovie), TextualField(nameof(MovieTitle))]\n    public int? MovieId { get => fields.MovieId[this]; set => fields.MovieId[this] = value; }\n\n    [DisplayText(\"Person\"), NotNull, ForeignKey(\"Person\", \"PersonId\"), LeftJoin(jPerson), TextualField(nameof(PersonFirstName))]\n    public int? PersonId { get => fields.PersonId[this]; set => fields.PersonId[this] = value; }\n\n    [DisplayText(\"Character\"), QuickSearch, NameProperty]\n    public string? Character { get => fields.Character[this]; set => fields.Character[this] = value; }\n\n    [DisplayText(\"Movie Title\"), Origin(jMovie, nameof(MovieRow.Title))]\n    public string? MovieTitle { get => fields.MovieTitle[this]; set => fields.MovieTitle[this] = value; }\n\n    [DisplayText(\"Person First Name\"), Expression($\"{jPerson}.[FirstName]\")]\n    public string? PersonFirstName { get => fields.PersonFirstName[this]; set => fields.PersonFirstName[this] = value; }\n\n    public class RowFields : RowFieldsBase\n    {\n        public Int32Field MovieCastId = null!;\n        public Int32Field MovieId = null!;\n        public Int32Field PersonId = null!;\n        public StringField Character = null!;\n\n        public StringField MovieTitle = null!;\n        public StringField PersonFirstName = null!;\n    }\n}"
+        },
+        "MovieCastForm.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Forms;\n\n[FormScript(\"MovieDB.MovieCast\")]\n[BasedOnRow(typeof(MovieCastRow), CheckNames = true)]\npublic class MovieCastForm\n{\n    public int? MovieId { get; set; }\n    public int? PersonId { get; set; }\n    public string? Character { get; set; }\n}"
+        },
+        "MovieCastColumns.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Columns;\n\n[ColumnsScript(\"MovieDB.MovieCast\")]\n[BasedOnRow(typeof(MovieCastRow), CheckNames = true)]\npublic class MovieCastColumns\n{\n    [EditLink, DisplayText(TextKey = \"Db.Shared.RecordId\"), AlignRight]\n    public int? MovieCastId { get; set; }\n    public string? MovieTitle { get; set; }\n    public string? PersonFirstName { get; set; }\n    [EditLink]\n    public string? Character { get; set; }\n}"
+        },
+        "MovieRow.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB;\n\n[ConnectionKey(\"Default\"), Module(\"MovieDB\"), TableName(\"Movie\")]\n[DisplayText(\"Movies\"), InstanceName(\"Movie\")]\n[ReadPermission(\"Administration:General\")]\n[ModifyPermission(\"Administration:General\")]\n[ServiceLookupPermission(\"Administration:General\")]\npublic sealed class MovieRow : Row<MovieRow.RowFields>, IIdRow, INameRow\n{\n    [DisplayText(\"Movie Id\"), Identity, IdProperty]\n    public int? MovieId { get => fields.MovieId[this]; set => fields.MovieId[this] = value; }\n\n    [DisplayText(\"Title\"), NotNull, QuickSearch, NameProperty]\n    public string? Title { get => fields.Title[this]; set => fields.Title[this] = value; }\n\n    [DisplayText(\"Description\"), Size(1000), QuickSearch]\n    public string? Description { get => fields.Description[this]; set => fields.Description[this] = value; }\n\n    [DisplayText(\"Storyline\"), QuickSearch]\n    public string? Storyline { get => fields.Storyline[this]; set => fields.Storyline[this] = value; }\n\n    [DisplayText(\"Year\"), QuickSearch(SearchType.Equals, numericOnly: 1)]\n    public int? Year { get => fields.Year[this]; set => fields.Year[this] = value; }\n\n    [DisplayText(\"Release Date\")]\n    public DateTime? ReleaseDate { get => fields.ReleaseDate[this]; set => fields.ReleaseDate[this] = value; }\n\n    [DisplayText(\"Runtime (mins)\")]\n    public int? Runtime { get => fields.Runtime[this]; set => fields.Runtime[this] = value; }\n\n    [DisplayText(\"Kind\"), NotNull, DefaultValue(MovieKind.Film)]\n    public MovieKind? Kind { get => fields.Kind[this]; set => fields.Kind[this] = value; }\n\n    [DisplayText(\"Genres\"), LookupEditor(typeof(GenreRow), Multiple = true), NotMapped]\n    [LinkingSetRelation(typeof(MovieGenresRow), nameof(MovieGenresRow.MovieId), nameof(MovieGenresRow.GenreId))]\n    public List<int>? GenreList { get => fields.GenreList[this]; set => fields.GenreList[this] = value; }\n\n    public class RowFields : RowFieldsBase\n    {\n        public Int32Field MovieId = null!;\n        public StringField Title = null!;\n        public StringField Description = null!;\n        public StringField Storyline = null!;\n        public Int32Field Year = null!;\n        public DateTimeField ReleaseDate = null!;\n        public Int32Field Runtime = null!;\n        public EnumField<MovieKind> Kind = null!;\n        public ListField<int> GenreList = null!;\n\n    }\n}"
+        },
+        "MovieForm.cs": {
+          "lang": "csharp",
+          "content": "﻿namespace MovieTutorial.MovieDB.Forms;\n\n[FormScript(\"MovieDB.Movie\")]\n[BasedOnRow(typeof(MovieRow), CheckNames = true)]\npublic class MovieForm\n{\n    public string? Title { get; set; }\n    [TextAreaEditor(Rows = 3)]\n    public string? Description { get; set; }\n    [TextAreaEditor(Rows = 8)]\n    public string? Storyline { get; set; }\n    public int? Year { get; set; }\n    public DateTime? ReleaseDate { get; set; }\n    public int? Runtime { get; set; }\n    public MovieKind? Kind { get; set; }\n    public List<int>? GenreList { get; set; }\n}"
+        },
+        "MovieDialog.tsx": {
+          "lang": "typescript",
+          "content": "﻿import { EntityDialog } from \"@serenity-is/corelib\";\nimport \"./MovieDialog.css\";\nimport { MovieForm, MovieRow, MovieService } from \"../../ServerTypes/MovieDB\";\n\nexport class MovieDialog extends EntityDialog<MovieRow, any> {\n    static override [Symbol.typeInfo] = this.registerClass(\"MovieTutorial.MovieDB.\");\n\n    protected override getFormKey() { return MovieForm.formKey; }\n    protected override getRowDefinition() { return MovieRow; }\n    protected override getService() { return MovieService.baseUrl; }\n\n    protected form = new MovieForm(this);\n}"
+        },
+        "MovieDeleteHandler.cs": {
+          "lang": "csharp",
+          "content": "﻿using MyRow = MovieTutorial.MovieDB.MovieRow;\n\nnamespace MovieTutorial.MovieDB;\n\npublic interface IMovieDeleteHandler : IDeleteHandlerAsync<MyRow, DeleteRequest, DeleteResponse> { }\n\npublic class MovieDeleteHandler(IRequestContext context) :\n    DeleteRequestHandlerAsync<MyRow, DeleteRequest, DeleteResponse>(context),\n    IMovieDeleteHandler\n{\n}"
+        },
+        "MovieRetrieveHandler.cs": {
+          "lang": "csharp",
+          "content": "﻿using MyRow = MovieTutorial.MovieDB.MovieRow;\n\nnamespace MovieTutorial.MovieDB;\n\npublic interface IMovieRetrieveHandler : IRetrieveHandlerAsync<MyRow, RetrieveRequest, RetrieveResponse<MyRow>> { }\n\npublic class MovieRetrieveHandler(IRequestContext context) :\n    RetrieveRequestHandlerAsync<MyRow, RetrieveRequest, RetrieveResponse<MyRow>>(context),\n    IMovieRetrieveHandler\n{\n}"
+        },
+        "MovieSaveHandler.cs": {
+          "lang": "csharp",
+          "content": "﻿using MyRow = MovieTutorial.MovieDB.MovieRow;\n\nnamespace MovieTutorial.MovieDB;\n\npublic interface IMovieSaveHandler : ISaveHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse> { }\n\npublic class MovieSaveHandler(IRequestContext context) :\n    SaveRequestHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse>(context),\n    IMovieSaveHandler\n{\n}"
+        }
+      },
+      "tree": [],
+      "theme": "vs-dark",
+      "title": "MovieTutorial - Microsoft Visual Studio",
+      "solution": "MovieTutorial.Web",
+      "project": {
+        "name": "MovieTutorial",
+        "directory": "MovieTutorial.Web"
+      },
+      "open": null
+    },
+    "mock": {
+      "frame": "none",
+      "app": {
+        "product": "serene",
+        "title": "MovieTutorial",
+        "menu": [
+          {
+            "title": "Dashboard",
+            "icon": "fa fa-tachometer",
+            "page": "dashboard"
+          },
+          {
+            "title": "Movie Database",
+            "icon": "fa fa-film",
+            "items": [
+              {
+                "title": "Movies",
+                "icon": "fa fa-video-camera",
+                "page": "movie"
+              },
+              {
+                "title": "Genres",
+                "icon": "fa fa-thumb-tack",
+                "page": "genre"
+              },
+              {
+                "title": "Person",
+                "icon": "fa fa-users",
+                "page": "person"
+              }
+            ]
+          },
+          {
+            "title": "Administration",
+            "icon": "fa fa-wrench",
+            "items": [
+              {
+                "title": "Languages"
+              }
+            ]
+          }
+        ],
+        "pages": {
+          "sign-in": {
+            "type": "sign-in",
+            "path": "/Account/Login/"
+          },
+          "dashboard": {
+            "type": "dashboard",
+            "title": "Dashboard",
+            "path": "/"
+          },
+          "movie": {
+            "title": "Movies",
+            "path": "/MovieDB/Movie",
+            "entity": "MovieDB.Movie",
+            "add": "New Movie",
+            "columns": [
+              {
+                "field": "MovieId",
+                "title": "ID",
+                "width": 80,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Title",
+                "title": "Title",
+                "width": 279,
+                "link": true
+              },
+              {
+                "field": "Description",
+                "title": "Description",
+                "width": 172
+              },
+              {
+                "field": "Storyline",
+                "title": "Storyline",
+                "width": 279
+              },
+              {
+                "field": "Year",
+                "title": "Year",
+                "width": 80
+              },
+              {
+                "field": "ReleaseDate",
+                "title": "Release Date",
+                "width": 102
+              },
+              {
+                "field": "Runtime",
+                "title": "Runtime in Minutes",
+                "width": 172,
+                "align": "right"
+              },
+              {
+                "field": "Kind",
+                "title": "Kind",
+                "width": 80,
+                "default": "Film"
+              },
+              {
+                "field": "GenreList",
+                "title": "Genres",
+                "width": 225
+              }
+            ],
+            "rows": [
+              {
+                "MovieId": 7,
+                "Title": "Fight Club",
+                "Description": "An insomniac office worker, looking for a way to change his life, crosses paths with a devil-may-care soap maker, forming an underground fight club that evolves into something much, much more...",
+                "Storyline": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+                "Year": 1999,
+                "ReleaseDate": "10/15/1999",
+                "Runtime": 139,
+                "GenreList": "Action, Drama"
+              },
+              {
+                "MovieId": 5,
+                "Title": "Pulp Fiction",
+                "Description": "The lives of two mob hit men, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+                "Storyline": "Jules Winnfield and Vincent Vega are two hitmen who are out to retrieve a suitcase stolen from their employer, mob boss Marsellus Wallace. Wallace has also asked Vincent to take his wife Mia out a few days later when Wallace himself will be out of town. Butch Coolidge is an aging boxer who is paid by Wallace to lose his next fight. The lives of these seemingly unrelated people are woven together comprising of a series of funny, bizarre and uncalled-for incidents.",
+                "Year": 1994,
+                "ReleaseDate": "10/14/1994",
+                "Runtime": 154
+              },
+              {
+                "MovieId": 4,
+                "Title": "The Godfather",
+                "Description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+                "Storyline": "When the aging head of a famous crime family decides to transfer his position to one of his subalterns, a series of unfortunate events start happening to the family, and a war begins between all the well-known families leading to insolence, deportation, murder and revenge, and ends with the favorable successor being finally chosen.",
+                "Year": 1972,
+                "ReleaseDate": "03/24/1972",
+                "Runtime": 175
+              },
+              {
+                "MovieId": 6,
+                "Title": "The Good, the Bad and the Ugly",
+                "Description": "A bounty hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+                "Storyline": "Blondie (The Good) is a professional gunslinger who is out trying to earn a few dollars. Angel Eyes (The Bad) is a hit man who always commits to a task and sees it through, as long as he is paid to do so. And Tuco (The Ugly) is a wanted outlaw trying to take care of his own hide. Tuco and Blondie share a partnership together making money off Tuco's bounty, but when Blondie unties the partnership, Tuco tries to hunt down Blondie. When Blondie and Tuco come across a horse carriage loaded with dead bodies, they soon learn from the only survivor (Bill Carson) that he and a few other men have buried a stash of gold in a cemetery. Unfortunately Carson dies and Tuco only finds out the name of the cemetery, while Blondie finds out the name on the grave. Now the two must keep each other alive in order to find the gold. Angel Eyes (who had been looking for Bill Carson) discovers that Tuco and Blondie meet with Carson and knows they know the location of the gold. All he needs is for the two to ...",
+                "Year": 1969,
+                "ReleaseDate": "01/13/1969",
+                "Runtime": 161
+              },
+              {
+                "MovieId": 2,
+                "Title": "The Lord of the Rings: The Fellowship of the Ring",
+                "Description": "A meek hobbit of the Shire and eight companions set out on a journey to Mount Doom to destroy the One Ring and the dark lord Sauron.",
+                "Storyline": "An ancient Ring thought lost for centuries has been found, and through a strange twist in fate has been given to a small Hobbit named Frodo. When Gandalf discovers the Ring is in fact the One Ring of the Dark Lord Sauron, Frodo must make an epic quest to the Cracks of Doom in order to destroy it! However he does not go alone. He is joined by Gandalf, Legolas the elf, Gimli the Dwarf, Aragorn, Boromir and his three Hobbit friends Merry, Pippin and Samwise. Through mountains, snow, darkness, forests, rivers and plains, facing evil and danger at every corner the Fellowship of the Ring must go. Their quest to destroy the One Ring is the only hope for the end of the Dark Lords reign!",
+                "Year": 2001,
+                "ReleaseDate": "12/19/2001",
+                "Runtime": 178
+              },
+              {
+                "MovieId": 1,
+                "Title": "The Matrix",
+                "Description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+                "Storyline": "Thomas A. Anderson is a man living two lives. By day he is an average computer programmer and by night a hacker known as Neo. Neo has always questioned his reality, but the truth is far beyond his imagination. Neo finds himself targeted by the police when he is contacted by Morpheus, a legendary computer hacker branded a terrorist by the government. Morpheus awakens Neo to the real world, a ravaged wasteland where most of humanity have been captured by a race of machines that live off of the humans' body heat and electrochemical energy and who imprison their minds within an artificial reality known as the Matrix. As a rebel against the machines, Neo must return to the Matrix and confront the agents: super-powerful computer programs devoted to snuffing out Neo and the entire human rebellion.",
+                "Year": 1999,
+                "ReleaseDate": "03/31/1999",
+                "Runtime": 136
+              },
+              {
+                "MovieId": 3,
+                "Title": "The Shawshank Redemption",
+                "Description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+                "Storyline": "Andy Dufresne is a young and successful banker whose life changes drastically when he is convicted and sentenced to life imprisonment for the murder of his wife and her lover. Set in the 1940s, the film shows how Andy, with the help of his friend Red, the prison entrepreneur, turns out to be a most unconventional prisoner.",
+                "Year": 1994,
+                "ReleaseDate": "10/14/1994",
+                "Runtime": 142
+              }
+            ],
+            "quickSearch": [
+              "Title",
+              "Description",
+              "Storyline",
+              "Year"
+            ],
+            "quickSearchFields": [
+              "Description",
+              "Storyline",
+              "Year"
+            ],
+            "filters": [
+              {
+                "field": "GenreList",
+                "title": "Genres",
+                "multiple": true,
+                "items": [
+                  "Action",
+                  "Comedy",
+                  "Documentary",
+                  "Drama",
+                  "Fantasy",
+                  "Sci-fi"
+                ]
+              }
+            ]
+          },
+          "genre": {
+            "title": "Genre",
+            "path": "/MovieDB/Genre",
+            "entity": "MovieDB.Genre",
+            "add": "New Genre",
+            "columns": [
+              {
+                "field": "GenreId",
+                "title": "ID",
+                "width": 80,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "Name",
+                "title": "Name",
+                "width": 279,
+                "link": true
+              }
+            ],
+            "rows": [
+              {
+                "GenreId": 1,
+                "Name": "Action"
+              },
+              {
+                "GenreId": 3,
+                "Name": "Comedy"
+              },
+              {
+                "GenreId": 6,
+                "Name": "Documentary"
+              },
+              {
+                "GenreId": 2,
+                "Name": "Drama"
+              },
+              {
+                "GenreId": 5,
+                "Name": "Fantasy"
+              },
+              {
+                "GenreId": 4,
+                "Name": "Sci-fi"
+              }
+            ]
+          },
+          "person": {
+            "title": "Person",
+            "path": "/MovieDB/Person",
+            "entity": "MovieDB.Person",
+            "add": "New Person",
+            "columns": [
+              {
+                "field": "PersonId",
+                "title": "ID",
+                "width": 80,
+                "align": "right",
+                "link": true
+              },
+              {
+                "field": "FirstName",
+                "title": "First Name",
+                "width": 279,
+                "link": true
+              },
+              {
+                "field": "LastName",
+                "title": "Last Name",
+                "width": 279
+              },
+              {
+                "field": "BirthDate",
+                "title": "Birth Date",
+                "width": 102
+              },
+              {
+                "field": "BirthPlace",
+                "title": "Birth Place",
+                "width": 279
+              },
+              {
+                "field": "Gender",
+                "title": "Gender",
+                "width": 80
+              },
+              {
+                "field": "Height",
+                "title": "Height",
+                "width": 80
+              }
+            ],
+            "rows": [
+              {
+                "PersonId": 2,
+                "FirstName": "Carrie-Anne",
+                "LastName": "Moss",
+                "FullName": "Carrie-Anne Moss",
+                "BirthDate": "08/21/1967",
+                "BirthPlace": "Burnaby, BC, Canada",
+                "Gender": "Female",
+                "Height": 174
+              },
+              {
+                "PersonId": 1,
+                "FirstName": "Keanu",
+                "LastName": "Reeves",
+                "FullName": "Keanu Reeves",
+                "BirthDate": "09/02/1964",
+                "BirthPlace": "Beirut, Lebanon",
+                "Gender": "Male",
+                "Height": 186
+              },
+              {
+                "PersonId": 3,
+                "FirstName": "Laurence John",
+                "LastName": "Fishburne",
+                "FullName": "Laurence John Fishburne",
+                "BirthDate": "07/30/1961",
+                "BirthPlace": "Augusta, Georgia, US",
+                "Gender": "Male",
+                "Height": 184
+              }
+            ]
+          }
+        },
+        "dialogs": {
+          "movie": {
+            "entity": "MovieDB.Movie",
+            "singular": "Movie",
+            "nameField": "Title",
+            "fields": [
+              {
+                "name": "Title",
+                "title": "Title",
+                "required": true
+              },
+              {
+                "name": "Description",
+                "title": "Description",
+                "editor": "textarea",
+                "rows": 3
+              },
+              {
+                "name": "CastList",
+                "title": "Cast",
+                "editor": "grid",
+                "entity": "MovieDB.MovieCastEditor",
+                "columns": [
+                  {
+                    "field": "PersonFullName",
+                    "title": "Actor/Actress",
+                    "width": 279,
+                    "link": true
+                  },
+                  {
+                    "field": "Character",
+                    "title": "Character",
+                    "width": 279,
+                    "link": true
+                  }
+                ]
+              },
+              {
+                "name": "Storyline",
+                "title": "Storyline",
+                "editor": "textarea",
+                "rows": 8
+              },
+              {
+                "name": "Year",
+                "title": "Year",
+                "editor": "integer"
+              },
+              {
+                "name": "ReleaseDate",
+                "title": "Release Date",
+                "editor": "date"
+              },
+              {
+                "name": "Runtime",
+                "title": "Runtime (mins)",
+                "editor": "integer"
+              },
+              {
+                "name": "Kind",
+                "title": "Kind",
+                "editor": "enum",
+                "required": true,
+                "default": "Film"
+              },
+              {
+                "name": "GenreList",
+                "title": "Genres",
+                "editor": "lookup",
+                "multiple": true,
+                "items": [
+                  "Action",
+                  "Comedy",
+                  "Documentary",
+                  "Drama",
+                  "Fantasy",
+                  "Sci-fi"
+                ]
+              }
+            ]
+          },
+          "genre": {
+            "entity": "MovieDB.Genre",
+            "singular": "Genre",
+            "nameField": "Name",
+            "fields": [
+              {
+                "name": "Name",
+                "title": "Name",
+                "required": true
+              }
+            ]
+          },
+          "person": {
+            "entity": "MovieDB.Person",
+            "singular": "Person",
+            "nameField": "FullName",
+            "fields": [
+              {
+                "name": "FirstName",
+                "title": "First Name",
+                "required": true
+              },
+              {
+                "name": "LastName",
+                "title": "Last Name",
+                "required": true
+              },
+              {
+                "name": "BirthDate",
+                "title": "Birth Date",
+                "editor": "date"
+              },
+              {
+                "name": "BirthPlace",
+                "title": "Birth Place"
+              },
+              {
+                "name": "Gender",
+                "title": "Gender",
+                "editor": "enum",
+                "items": [
+                  "Male",
+                  "Female"
+                ]
+              },
+              {
+                "name": "Height",
+                "title": "Height",
+                "editor": "integer"
+              }
+            ]
+          },
+          "cast": {
+            "entity": "MovieDB.MovieCastEdit",
+            "singular": "Movie Cast",
+            "nameField": "Character",
+            "inMemory": true,
+            "fields": [
+              {
+                "name": "PersonId",
+                "title": "Actor/Actress",
+                "editor": "lookup",
+                "required": true,
+                "items": [
+                  "Carrie-Anne Moss",
+                  "Keanu Reeves",
+                  "Laurence John Fishburne"
+                ]
+              },
+              {
+                "name": "Character",
+                "title": "Character"
+              }
+            ]
+          }
+        },
+        "css": ".s-MovieDB-MovieDialog .caption { width: 150px; } .s-MovieDB-MovieCastEditDialog > .modal-dialog { width: 450px; }"
+      },
+      "page": "person"
+    },
+    "width": 1400,
+    "height": 900,
+    "moveMs": 450,
+    "steps": [
+      {
+        "screen": "ide",
+        "caption": "Add the Person and MovieCast tables",
+        "spotlight": "node:DefaultDB",
+        "tree": [
+          {"label":"Solution 'MovieTutorial' (1 of 1 project)","level":0,"kind":"solution","derived":true},
+          {"label":"MovieTutorial.Web","level":1,"kind":"project","derived":true},
+          {"label":"Dependencies","level":2,"kind":"folder","derived":true,"icon":"dependencies","path":"Dependencies"},
+          {"label":"App_Data","level":2,"kind":"folder","derived":true,"path":"App_Data"},
+          {"label":"Imports","level":2,"kind":"folder","derived":true,"path":"Imports"},
+          {"label":"ClientTypes","level":3,"kind":"folder","derived":true,"path":"Imports/ClientTypes"},
+          {"label":"Administration.PermissionCheckEditorAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/Administration.PermissionCheckEditorAttribute.cs","lang":"csharp"},
+          {"label":"Administration.RoleCheckEditorAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/Administration.RoleCheckEditorAttribute.cs","lang":"csharp"},
+          {"label":"MovieDB.GenreListFormatterAttribute.cs","level":4,"kind":"file","derived":true,"path":"Imports/ClientTypes/MovieDB.GenreListFormatterAttribute.cs","lang":"csharp"},
+          {"label":"MVC","level":3,"kind":"folder","derived":true,"path":"Imports/MVC"},
+          {"label":"ESM.cs","level":4,"kind":"file","derived":true,"path":"Imports/MVC/ESM.cs","lang":"csharp"},
+          {"label":"MVC.cs","level":4,"kind":"file","derived":true,"path":"Imports/MVC/MVC.cs","lang":"csharp"},
+          {"label":"Initialization","level":2,"kind":"folder","derived":true,"path":"Initialization"},
+          {"label":"Program.cs","level":3,"kind":"file","derived":true,"path":"Initialization/Program.cs","lang":"csharp"},
+          {"label":"Startup.cs","level":3,"kind":"file","derived":true,"path":"Initialization/Startup.cs","lang":"csharp"},
+          {"label":"Migrations","level":2,"kind":"folder","derived":true,"path":"Migrations","expanded":true},
+          {"label":"DefaultDB","level":3,"kind":"folder","derived":true,"path":"Migrations/DefaultDB","expanded":true},
+          {"label":"DefaultDB_20141103_1400_Initial.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20141103_1400_Initial.cs","lang":"csharp"},
+          {"label":"DefaultDB_20141111_1130_Permissions.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20141111_1130_Permissions.cs","lang":"csharp"},
+          {"label":"DefaultDB_20160515_0726_UserPreferences.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20160515_0726_UserPreferences.cs","lang":"csharp"},
+          {"label":"DefaultDB_20161029_1300_ExceptionLog.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20161029_1300_ExceptionLog.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1505_MovieTable.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1505_MovieTable.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1703_MovieData.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1703_MovieData.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1825_MovieKind.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1825_MovieKind.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221114_1836_GenreTable.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221114_1836_GenreTable.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221115_1405_MovieGenres.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221115_1405_MovieGenres.cs","lang":"csharp"},
+          {"label":"DefaultDB_20221115_1612_PersonAndMovieCast.cs","level":4,"kind":"file","derived":true,"path":"Migrations/DefaultDB/DefaultDB_20221115_1612_PersonAndMovieCast.cs","file":"DefaultDB_20221115_1612_PersonAndMovieCast.cs","lang":"csharp"},
+          {"label":"Modules","level":2,"kind":"folder","derived":true,"path":"Modules"},
+          {"label":"Administration","level":3,"kind":"folder","derived":true,"path":"Modules/Administration"},
+          {"label":"Language","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Language"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/Language/RequestHandlers"},
+          {"label":"LanguageDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageDeleteHandler.cs","lang":"csharp"},
+          {"label":"LanguageListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageListHandler.cs","lang":"csharp"},
+          {"label":"LanguageRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageRetrieveHandler.cs","lang":"csharp"},
+          {"label":"LanguageSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Language/RequestHandlers/LanguageSaveHandler.cs","lang":"csharp"},
+          {"label":"LanguageColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageColumns.cs","lang":"csharp"},
+          {"label":"LanguageDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageDialog.ts","lang":"typescript"},
+          {"label":"LanguageEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageEndpoint.cs","lang":"csharp"},
+          {"label":"LanguageForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageForm.cs","lang":"csharp"},
+          {"label":"LanguageGrid.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageGrid.ts","lang":"typescript"},
+          {"label":"LanguagePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguagePage.cs","lang":"csharp"},
+          {"label":"LanguagePage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguagePage.ts","lang":"typescript"},
+          {"label":"LanguageRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Language/LanguageRow.cs","lang":"csharp"},
+          {"label":"Role","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Role"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/Role/RequestHandlers"},
+          {"label":"RoleDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleDeleteHandler.cs","lang":"csharp"},
+          {"label":"RoleListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleListHandler.cs","lang":"csharp"},
+          {"label":"RoleRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleRetrieveHandler.cs","lang":"csharp"},
+          {"label":"RoleSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/Role/RequestHandlers/RoleSaveHandler.cs","lang":"csharp"},
+          {"label":"RoleColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleColumns.cs","lang":"csharp"},
+          {"label":"RoleDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleDialog.ts","lang":"typescript"},
+          {"label":"RoleEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleEndpoint.cs","lang":"csharp"},
+          {"label":"RoleForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleForm.cs","lang":"csharp"},
+          {"label":"RoleGrid.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleGrid.ts","lang":"typescript"},
+          {"label":"RoleHelper.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleHelper.cs","lang":"csharp"},
+          {"label":"RolePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RolePage.cs","lang":"csharp"},
+          {"label":"RolePage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RolePage.ts","lang":"typescript"},
+          {"label":"RoleRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Role/RoleRow.cs","lang":"csharp"},
+          {"label":"RolePermission","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/RolePermission"},
+          {"label":"RolePermissionDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionDialog.tsx","lang":"typescript"},
+          {"label":"RolePermissionDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionDialogTexts.cs","lang":"csharp"},
+          {"label":"RolePermissionEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionEndpoint.cs","lang":"csharp"},
+          {"label":"RolePermissionListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionListRequest.cs","lang":"csharp"},
+          {"label":"RolePermissionListResponse.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionListResponse.cs","lang":"csharp"},
+          {"label":"RolePermissionRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionRepository.cs","lang":"csharp"},
+          {"label":"RolePermissionRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionRow.cs","lang":"csharp"},
+          {"label":"RolePermissionUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/RolePermission/RolePermissionUpdateRequest.cs","lang":"csharp"},
+          {"label":"Translation","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/Translation"},
+          {"label":"TranslationEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationEndpoint.cs","lang":"csharp"},
+          {"label":"TranslationGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationGrid.tsx","lang":"typescript"},
+          {"label":"TranslationItem.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationItem.cs","lang":"csharp"},
+          {"label":"TranslationListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationListRequest.cs","lang":"csharp"},
+          {"label":"TranslationPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationPage.cs","lang":"csharp"},
+          {"label":"TranslationPage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationPage.ts","lang":"typescript"},
+          {"label":"TranslationRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationRepository.cs","lang":"csharp"},
+          {"label":"TranslationUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/Translation/TranslationUpdateRequest.cs","lang":"csharp"},
+          {"label":"User","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/User"},
+          {"label":"Authentication","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/User/Authentication"},
+          {"label":"Authorization.ts","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/Authentication/Authorization.ts","lang":"typescript"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/Administration/User/RequestHandlers"},
+          {"label":"UserDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserDeleteHandler.cs","lang":"csharp"},
+          {"label":"UserListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserListHandler.cs","lang":"csharp"},
+          {"label":"UserRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserRetrieveHandler.cs","lang":"csharp"},
+          {"label":"UserSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/Administration/User/RequestHandlers/UserSaveHandler.cs","lang":"csharp"},
+          {"label":"UserColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserColumns.cs","lang":"csharp"},
+          {"label":"UserDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDataScript.cs","lang":"csharp"},
+          {"label":"UserDialog.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDialog.ts","lang":"typescript"},
+          {"label":"UserDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserDialogTexts.cs","lang":"csharp"},
+          {"label":"UserEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserEndpoint.cs","lang":"csharp"},
+          {"label":"UserForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserForm.cs","lang":"csharp"},
+          {"label":"UserGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserGrid.tsx","lang":"typescript"},
+          {"label":"UserHelper.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserHelper.cs","lang":"csharp"},
+          {"label":"UserListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserListRequest.cs","lang":"csharp"},
+          {"label":"UserPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserPage.cs","lang":"csharp"},
+          {"label":"UserPage.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserPage.ts","lang":"typescript"},
+          {"label":"UserRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/User/UserRow.cs","lang":"csharp"},
+          {"label":"UserPermission","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/UserPermission"},
+          {"label":"ImplicitPermissionsDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/ImplicitPermissionsDataScript.cs","lang":"csharp"},
+          {"label":"PermissionCheckEditor.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/PermissionCheckEditor.tsx","lang":"typescript"},
+          {"label":"PermissionKeysDataScript.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/PermissionKeysDataScript.cs","lang":"csharp"},
+          {"label":"UserPermissionDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionDialog.tsx","lang":"typescript"},
+          {"label":"UserPermissionDialogTexts.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionDialogTexts.cs","lang":"csharp"},
+          {"label":"UserPermissionEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionEndpoint.cs","lang":"csharp"},
+          {"label":"UserPermissionListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionListRequest.cs","lang":"csharp"},
+          {"label":"UserPermissionRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionRepository.cs","lang":"csharp"},
+          {"label":"UserPermissionRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionRow.cs","lang":"csharp"},
+          {"label":"UserPermissionUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserPermission/UserPermissionUpdateRequest.cs","lang":"csharp"},
+          {"label":"UserRole","level":4,"kind":"folder","derived":true,"path":"Modules/Administration/UserRole"},
+          {"label":"RoleCheckEditor.ts","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/RoleCheckEditor.ts","lang":"typescript"},
+          {"label":"UserRoleEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleEndpoint.cs","lang":"csharp"},
+          {"label":"UserRoleListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleListRequest.cs","lang":"csharp"},
+          {"label":"UserRoleListResponse.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleListResponse.cs","lang":"csharp"},
+          {"label":"UserRoleRepository.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleRepository.cs","lang":"csharp"},
+          {"label":"UserRoleRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleRow.cs","lang":"csharp"},
+          {"label":"UserRoleUpdateRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/Administration/UserRole/UserRoleUpdateRequest.cs","lang":"csharp"},
+          {"label":"AdministrationModuleAttribute.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationModuleAttribute.cs","lang":"csharp"},
+          {"label":"AdministrationNavigation.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationNavigation.cs","lang":"csharp"},
+          {"label":"AdministrationPermissionKeys.cs","level":4,"kind":"file","derived":true,"path":"Modules/Administration/AdministrationPermissionKeys.cs","lang":"csharp"},
+          {"label":"Common","level":3,"kind":"folder","derived":true,"path":"Modules/Common"},
+          {"label":"AppServices","level":4,"kind":"folder","derived":true,"path":"Modules/Common/AppServices"},
+          {"label":"Abstractions","level":5,"kind":"folder","derived":true,"path":"Modules/Common/AppServices/Abstractions"},
+          {"label":"IDirectoryService.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Abstractions/IDirectoryService.cs","lang":"csharp"},
+          {"label":"Models","level":5,"kind":"folder","derived":true,"path":"Modules/Common/AppServices/Models"},
+          {"label":"DirectoryEntry.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/DirectoryEntry.cs","lang":"csharp"},
+          {"label":"ScriptUserDefinition.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/ScriptUserDefinition.cs","lang":"csharp"},
+          {"label":"UserDefinition.cs","level":6,"kind":"file","derived":true,"path":"Modules/Common/AppServices/Models/UserDefinition.cs","lang":"csharp"},
+          {"label":"DataMigrations.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/DataMigrations.cs","lang":"csharp"},
+          {"label":"DynamicDataGenerator.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/DynamicDataGenerator.cs","lang":"csharp"},
+          {"label":"PermissionKeyLister.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/PermissionKeyLister.cs","lang":"csharp"},
+          {"label":"PermissionService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/PermissionService.cs","lang":"csharp"},
+          {"label":"RolePermissionService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/RolePermissionService.cs","lang":"csharp"},
+          {"label":"SkiaSharpImageProcessor.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/SkiaSharpImageProcessor.cs","lang":"csharp"},
+          {"label":"UserAccessor.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserAccessor.cs","lang":"csharp"},
+          {"label":"UserCultureProvider.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserCultureProvider.cs","lang":"csharp"},
+          {"label":"UserPasswordValidator.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserPasswordValidator.cs","lang":"csharp"},
+          {"label":"UserRetrieveService.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/AppServices/UserRetrieveService.cs","lang":"csharp"},
+          {"label":"Dashboard","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Dashboard"},
+          {"label":"DashboardIndex.cshtml","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardIndex.cshtml","lang":"text"},
+          {"label":"DashboardPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardPage.cs","lang":"csharp"},
+          {"label":"DashboardPageModel.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Dashboard/DashboardPageModel.cs","lang":"csharp"},
+          {"label":"File","level":4,"kind":"folder","derived":true,"path":"Modules/Common/File"},
+          {"label":"FilePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/File/FilePage.cs","lang":"csharp"},
+          {"label":"Helpers","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Helpers"},
+          {"label":"LanguageList.ts","level":5,"kind":"file","derived":true,"path":"Modules/Common/Helpers/LanguageList.ts","lang":"typescript"},
+          {"label":"Navigation","level":4,"kind":"folder","derived":true,"path":"Modules/Common/Navigation"},
+          {"label":"NavigationItems.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationItems.cs","lang":"csharp"},
+          {"label":"NavigationModel.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationModel.cs","lang":"csharp"},
+          {"label":"NavigationModelFactory.cs","level":5,"kind":"file","derived":true,"path":"Modules/Common/Navigation/NavigationModelFactory.cs","lang":"csharp"},
+          {"label":"ScriptInit.ts","level":4,"kind":"file","derived":true,"path":"Modules/Common/ScriptInit.ts","lang":"typescript"},
+          {"label":"Membership","level":3,"kind":"folder","derived":true,"path":"Modules/Membership"},
+          {"label":"Account","level":4,"kind":"folder","derived":true,"path":"Modules/Membership/Account"},
+          {"label":"Login","level":5,"kind":"folder","derived":true,"path":"Modules/Membership/Account/Login"},
+          {"label":"LoginFormTexts.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginFormTexts.cs","lang":"csharp"},
+          {"label":"LoginPage.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginPage.cshtml","lang":"text"},
+          {"label":"LoginPage.tsx","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginPage.tsx","lang":"typescript"},
+          {"label":"LoginRequest.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/Login/LoginRequest.cs","lang":"csharp"},
+          {"label":"SignUp","level":5,"kind":"folder","derived":true,"path":"Modules/Membership/Account/SignUp"},
+          {"label":"AccountPage.SignUp.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/AccountPage.SignUp.cs","lang":"csharp"},
+          {"label":"ActivateEmail.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/ActivateEmail.cshtml","lang":"text"},
+          {"label":"ActivateEmailModel.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/ActivateEmailModel.cs","lang":"csharp"},
+          {"label":"SignUpForm.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpForm.cs","lang":"csharp"},
+          {"label":"SignUpFormTexts.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpFormTexts.cs","lang":"csharp"},
+          {"label":"SignUpPage.cshtml","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpPage.cshtml","lang":"text"},
+          {"label":"SignUpPage.tsx","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpPage.tsx","lang":"typescript"},
+          {"label":"SignUpRequest.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpRequest.cs","lang":"csharp"},
+          {"label":"SignUpResponse.cs","level":6,"kind":"file","derived":true,"path":"Modules/Membership/Account/SignUp/SignUpResponse.cs","lang":"csharp"},
+          {"label":"AccountPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPage.cs","lang":"csharp"},
+          {"label":"AccountPanelTitle.tsx","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPanelTitle.tsx","lang":"typescript"},
+          {"label":"AccountPasswordActionsPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/Membership/Account/AccountPasswordActionsPage.cs","lang":"csharp"},
+          {"label":"MembershipValidationTexts.cs","level":4,"kind":"file","derived":true,"path":"Modules/Membership/MembershipValidationTexts.cs","lang":"csharp"},
+          {"label":"MovieDB","level":3,"kind":"folder","derived":true,"path":"Modules/MovieDB"},
+          {"label":"Genre","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/Genre"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers"},
+          {"label":"GenreDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreDeleteHandler.cs","lang":"csharp"},
+          {"label":"GenreListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreListHandler.cs","lang":"csharp"},
+          {"label":"GenreRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreRetrieveHandler.cs","lang":"csharp"},
+          {"label":"GenreSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/RequestHandlers/GenreSaveHandler.cs","lang":"csharp"},
+          {"label":"GenreColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreColumns.cs","lang":"csharp"},
+          {"label":"GenreDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreDialog.tsx","lang":"typescript"},
+          {"label":"GenreEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreEndpoint.cs","lang":"csharp"},
+          {"label":"GenreForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreForm.cs","lang":"csharp"},
+          {"label":"GenreGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreGrid.tsx","lang":"typescript"},
+          {"label":"GenrePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenrePage.cs","lang":"csharp"},
+          {"label":"GenrePage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenrePage.tsx","lang":"typescript"},
+          {"label":"GenreRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Genre/GenreRow.cs","lang":"csharp"},
+          {"label":"Movie","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/Movie"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers"},
+          {"label":"MovieDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieDeleteHandler.cs","file":"MovieDeleteHandler.cs","lang":"csharp"},
+          {"label":"MovieListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieListHandler.cs","lang":"csharp"},
+          {"label":"MovieRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieRetrieveHandler.cs","file":"MovieRetrieveHandler.cs","lang":"csharp"},
+          {"label":"MovieSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/RequestHandlers/MovieSaveHandler.cs","file":"MovieSaveHandler.cs","lang":"csharp"},
+          {"label":"GenreListFormatter.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/GenreListFormatter.tsx","lang":"typescript"},
+          {"label":"MovieColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieColumns.cs","lang":"csharp"},
+          {"label":"MovieDialog.css","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieDialog.css","lang":"text"},
+          {"label":"MovieDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieDialog.tsx","file":"MovieDialog.tsx","lang":"typescript"},
+          {"label":"MovieEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieEndpoint.cs","lang":"csharp"},
+          {"label":"MovieForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieForm.cs","file":"MovieForm.cs","lang":"csharp"},
+          {"label":"MovieGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieGrid.tsx","lang":"typescript"},
+          {"label":"MovieKind.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieKind.cs","lang":"csharp"},
+          {"label":"MovieListRequest.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieListRequest.cs","lang":"csharp"},
+          {"label":"MoviePage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MoviePage.cs","lang":"csharp"},
+          {"label":"MoviePage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MoviePage.tsx","lang":"typescript"},
+          {"label":"MovieRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Movie/MovieRow.cs","file":"MovieRow.cs","lang":"csharp"},
+          {"label":"MovieCast","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/MovieCast"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/MovieCast/RequestHandlers"},
+          {"label":"MovieCastDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/RequestHandlers/MovieCastDeleteHandler.cs","lang":"csharp"},
+          {"label":"MovieCastListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/RequestHandlers/MovieCastListHandler.cs","lang":"csharp"},
+          {"label":"MovieCastRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/RequestHandlers/MovieCastRetrieveHandler.cs","lang":"csharp"},
+          {"label":"MovieCastSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/RequestHandlers/MovieCastSaveHandler.cs","lang":"csharp"},
+          {"label":"MovieCastColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastColumns.cs","file":"MovieCastColumns.cs","lang":"csharp"},
+          {"label":"MovieCastDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastDialog.tsx","lang":"typescript"},
+          {"label":"MovieCastEditDialog.css","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastEditDialog.css","file":"MovieCastEditDialog.css","lang":"text"},
+          {"label":"MovieCastEditDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastEditDialog.tsx","file":"MovieCastEditDialog.tsx","lang":"typescript"},
+          {"label":"MovieCastEditor.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastEditor.tsx","file":"MovieCastEditor.tsx","lang":"typescript"},
+          {"label":"MovieCastEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastEndpoint.cs","lang":"csharp"},
+          {"label":"MovieCastForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastForm.cs","file":"MovieCastForm.cs","lang":"csharp"},
+          {"label":"MovieCastGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastGrid.tsx","lang":"typescript"},
+          {"label":"MovieCastPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastPage.cs","lang":"csharp"},
+          {"label":"MovieCastPage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastPage.tsx","lang":"typescript"},
+          {"label":"MovieCastRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieCast/MovieCastRow.cs","file":"MovieCastRow.cs","lang":"csharp"},
+          {"label":"MovieGenres","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/MovieGenres"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/MovieGenres/RequestHandlers"},
+          {"label":"MovieGenresDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieGenres/RequestHandlers/MovieGenresDeleteHandler.cs","lang":"csharp"},
+          {"label":"MovieGenresListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieGenres/RequestHandlers/MovieGenresListHandler.cs","lang":"csharp"},
+          {"label":"MovieGenresRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieGenres/RequestHandlers/MovieGenresRetrieveHandler.cs","lang":"csharp"},
+          {"label":"MovieGenresSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieGenres/RequestHandlers/MovieGenresSaveHandler.cs","lang":"csharp"},
+          {"label":"MovieGenresEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieGenres/MovieGenresEndpoint.cs","lang":"csharp"},
+          {"label":"MovieGenresRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieGenres/MovieGenresRow.cs","lang":"csharp"},
+          {"label":"Person","level":4,"kind":"folder","derived":true,"path":"Modules/MovieDB/Person"},
+          {"label":"RequestHandlers","level":5,"kind":"folder","derived":true,"path":"Modules/MovieDB/Person/RequestHandlers"},
+          {"label":"PersonDeleteHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/RequestHandlers/PersonDeleteHandler.cs","lang":"csharp"},
+          {"label":"PersonListHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/RequestHandlers/PersonListHandler.cs","lang":"csharp"},
+          {"label":"PersonRetrieveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/RequestHandlers/PersonRetrieveHandler.cs","lang":"csharp"},
+          {"label":"PersonSaveHandler.cs","level":6,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/RequestHandlers/PersonSaveHandler.cs","lang":"csharp"},
+          {"label":"Gender.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/Gender.cs","file":"Gender.cs","lang":"csharp"},
+          {"label":"PersonColumns.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonColumns.cs","file":"PersonColumns.cs","lang":"csharp"},
+          {"label":"PersonDialog.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonDialog.tsx","lang":"typescript"},
+          {"label":"PersonEndpoint.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonEndpoint.cs","lang":"csharp"},
+          {"label":"PersonForm.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonForm.cs","file":"PersonForm.cs","lang":"csharp"},
+          {"label":"PersonGrid.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonGrid.tsx","lang":"typescript"},
+          {"label":"PersonPage.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonPage.cs","lang":"csharp"},
+          {"label":"PersonPage.tsx","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonPage.tsx","lang":"typescript"},
+          {"label":"PersonRow.cs","level":5,"kind":"file","derived":true,"path":"Modules/MovieDB/Person/PersonRow.cs","file":"PersonRow.cs","lang":"csharp"},
+          {"label":"MovieDBNavigation.cs","level":4,"kind":"file","derived":true,"path":"Modules/MovieDB/MovieDBNavigation.cs","file":"MovieDBNavigation.cs","lang":"csharp"},
+          {"label":"ServerTypes","level":3,"kind":"folder","derived":true,"path":"Modules/ServerTypes"},
+          {"label":"Administration","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/Administration"},
+          {"label":"LanguageColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageColumns.ts","lang":"typescript"},
+          {"label":"LanguageForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageForm.ts","lang":"typescript"},
+          {"label":"LanguageRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageRow.ts","lang":"typescript"},
+          {"label":"LanguageService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/LanguageService.ts","lang":"typescript"},
+          {"label":"PermissionKeys.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/PermissionKeys.ts","lang":"typescript"},
+          {"label":"RoleColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleColumns.ts","lang":"typescript"},
+          {"label":"RoleForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleForm.ts","lang":"typescript"},
+          {"label":"RolePermissionListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionListRequest.ts","lang":"typescript"},
+          {"label":"RolePermissionListResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionListResponse.ts","lang":"typescript"},
+          {"label":"RolePermissionRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionRow.ts","lang":"typescript"},
+          {"label":"RolePermissionService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionService.ts","lang":"typescript"},
+          {"label":"RolePermissionUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RolePermissionUpdateRequest.ts","lang":"typescript"},
+          {"label":"RoleRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleRow.ts","lang":"typescript"},
+          {"label":"RoleService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/RoleService.ts","lang":"typescript"},
+          {"label":"TranslationItem.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationItem.ts","lang":"typescript"},
+          {"label":"TranslationListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationListRequest.ts","lang":"typescript"},
+          {"label":"TranslationService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationService.ts","lang":"typescript"},
+          {"label":"TranslationUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/TranslationUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserColumns.ts","lang":"typescript"},
+          {"label":"UserForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserForm.ts","lang":"typescript"},
+          {"label":"UserListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserListRequest.ts","lang":"typescript"},
+          {"label":"UserPermissionListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionListRequest.ts","lang":"typescript"},
+          {"label":"UserPermissionRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionRow.ts","lang":"typescript"},
+          {"label":"UserPermissionService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionService.ts","lang":"typescript"},
+          {"label":"UserPermissionUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserPermissionUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserRoleListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleListRequest.ts","lang":"typescript"},
+          {"label":"UserRoleListResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleListResponse.ts","lang":"typescript"},
+          {"label":"UserRoleRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleRow.ts","lang":"typescript"},
+          {"label":"UserRoleService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleService.ts","lang":"typescript"},
+          {"label":"UserRoleUpdateRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRoleUpdateRequest.ts","lang":"typescript"},
+          {"label":"UserRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserRow.ts","lang":"typescript"},
+          {"label":"UserService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration/UserService.ts","lang":"typescript"},
+          {"label":"Membership","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/Membership"},
+          {"label":"LoginForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/LoginForm.ts","lang":"typescript"},
+          {"label":"LoginRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/LoginRequest.ts","lang":"typescript"},
+          {"label":"SignUpForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpForm.ts","lang":"typescript"},
+          {"label":"SignUpRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpRequest.ts","lang":"typescript"},
+          {"label":"SignUpResponse.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership/SignUpResponse.ts","lang":"typescript"},
+          {"label":"MovieDB","level":4,"kind":"folder","derived":true,"path":"Modules/ServerTypes/MovieDB"},
+          {"label":"GenreColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreColumns.ts","lang":"typescript"},
+          {"label":"GenreForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreForm.ts","lang":"typescript"},
+          {"label":"GenreRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreRow.ts","lang":"typescript"},
+          {"label":"GenreService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/GenreService.ts","lang":"typescript"},
+          {"label":"MovieCastColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieCastColumns.ts","lang":"typescript"},
+          {"label":"MovieCastForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieCastForm.ts","lang":"typescript"},
+          {"label":"MovieCastRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieCastRow.ts","lang":"typescript"},
+          {"label":"MovieCastService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieCastService.ts","lang":"typescript"},
+          {"label":"MovieColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieColumns.ts","lang":"typescript"},
+          {"label":"MovieForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieForm.ts","lang":"typescript"},
+          {"label":"MovieGenresRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieGenresRow.ts","lang":"typescript"},
+          {"label":"MovieGenresService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieGenresService.ts","lang":"typescript"},
+          {"label":"MovieKind.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieKind.ts","lang":"typescript"},
+          {"label":"MovieListRequest.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieListRequest.ts","lang":"typescript"},
+          {"label":"MovieRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieRow.ts","lang":"typescript"},
+          {"label":"MovieService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/MovieService.ts","lang":"typescript"},
+          {"label":"PersonColumns.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/PersonColumns.ts","lang":"typescript"},
+          {"label":"PersonForm.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/PersonForm.ts","lang":"typescript"},
+          {"label":"PersonRow.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/PersonRow.ts","lang":"typescript"},
+          {"label":"PersonService.ts","level":5,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB/PersonService.ts","lang":"typescript"},
+          {"label":"Administration.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Administration.ts","lang":"typescript"},
+          {"label":"Membership.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Membership.ts","lang":"typescript"},
+          {"label":"MovieDB.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/MovieDB.ts","lang":"typescript"},
+          {"label":"Namespaces.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Namespaces.ts","lang":"typescript"},
+          {"label":"RemoteDataKeys.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/RemoteDataKeys.ts","lang":"typescript"},
+          {"label":"ScriptUserDefinition.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/ScriptUserDefinition.ts","lang":"typescript"},
+          {"label":"Texts.ts","level":4,"kind":"file","derived":true,"path":"Modules/ServerTypes/Texts.ts","lang":"typescript"},
+          {"label":"_ViewImports.cshtml","level":3,"kind":"file","derived":true,"path":"Modules/_ViewImports.cshtml","lang":"text"},
+          {"label":"_ViewStart.cshtml","level":3,"kind":"file","derived":true,"path":"Modules/_ViewStart.cshtml","lang":"text"},
+          {"label":"Properties","level":2,"kind":"folder","derived":true,"path":"Properties"},
+          {"label":"launchSettings.json","level":3,"kind":"file","derived":true,"path":"Properties/launchSettings.json","lang":"json"},
+          {"label":"texts","level":2,"kind":"folder","derived":true,"path":"texts"},
+          {"label":"resources","level":3,"kind":"folder","derived":true,"path":"texts/resources"},
+          {"label":"site.texts.de.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.de.json","lang":"json"},
+          {"label":"site.texts.es.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.es.json","lang":"json"},
+          {"label":"site.texts.fa.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.fa.json","lang":"json"},
+          {"label":"site.texts.it.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.it.json","lang":"json"},
+          {"label":"site.texts.pt-BR.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.pt-BR.json","lang":"json"},
+          {"label":"site.texts.pt.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.pt.json","lang":"json"},
+          {"label":"site.texts.ru.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.ru.json","lang":"json"},
+          {"label":"site.texts.tr.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.tr.json","lang":"json"},
+          {"label":"site.texts.vi-VN.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.vi-VN.json","lang":"json"},
+          {"label":"site.texts.zh-CN.json","level":4,"kind":"file","derived":true,"path":"texts/resources/site.texts.zh-CN.json","lang":"json"},
+          {"label":"SiteFormTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteFormTexts.cs","lang":"csharp"},
+          {"label":"SiteLayoutTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteLayoutTexts.cs","lang":"csharp"},
+          {"label":"SiteNavigationTexts.cs","level":3,"kind":"file","derived":true,"path":"texts/SiteNavigationTexts.cs","lang":"csharp"},
+          {"label":"Views","level":2,"kind":"folder","derived":true,"path":"Views"},
+          {"label":"Errors","level":3,"kind":"folder","derived":true,"path":"Views/Errors"},
+          {"label":"AccessDenied.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Errors/AccessDenied.cshtml","lang":"text"},
+          {"label":"AccessDeniedViewTexts.cs","level":4,"kind":"file","derived":true,"path":"Views/Errors/AccessDeniedViewTexts.cs","lang":"csharp"},
+          {"label":"ValidationError.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Errors/ValidationError.cshtml","lang":"text"},
+          {"label":"ValidationErrorViewTexts.cs","level":4,"kind":"file","derived":true,"path":"Views/Errors/ValidationErrorViewTexts.cs","lang":"csharp"},
+          {"label":"Shared","level":3,"kind":"folder","derived":true,"path":"Views/Shared"},
+          {"label":"_Layout.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_Layout.cshtml","lang":"text"},
+          {"label":"_LayoutHead.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_LayoutHead.cshtml","lang":"text"},
+          {"label":"_LayoutNoNavigation.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_LayoutNoNavigation.cshtml","lang":"text"},
+          {"label":"_Sidebar.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/_Sidebar.cshtml","lang":"text"},
+          {"label":"Error.cshtml","level":4,"kind":"file","derived":true,"path":"Views/Shared/Error.cshtml","lang":"text"},
+          {"label":"_ViewImports.cshtml","level":3,"kind":"file","derived":true,"path":"Views/_ViewImports.cshtml","lang":"text"},
+          {"label":"_ViewStart.cshtml","level":3,"kind":"file","derived":true,"path":"Views/_ViewStart.cshtml","lang":"text"},
+          {"label":"wwwroot","level":2,"kind":"folder","derived":true,"path":"wwwroot","icon":"web"},
+          {"label":"Content","level":3,"kind":"folder","derived":true,"path":"wwwroot/Content"},
+          {"label":"site","level":4,"kind":"folder","derived":true,"path":"wwwroot/Content/site"},
+          {"label":"site.css","level":5,"kind":"file","derived":true,"path":"wwwroot/Content/site/site.css","lang":"text"},
+          {"label":"site.htmlcontent.css","level":5,"kind":"file","derived":true,"path":"wwwroot/Content/site/site.htmlcontent.css","lang":"text"},
+          {"label":"favicon.ico","level":3,"kind":"file","derived":true,"path":"wwwroot/favicon.ico","lang":"text"},
+          {"label":".editorconfig","level":2,"kind":"file","derived":true,"path":".editorconfig","lang":"text"},
+          {"label":".gitignore","level":2,"kind":"file","derived":true,"path":".gitignore","lang":"text"},
+          {"label":"appsettings.json","level":2,"kind":"file","derived":true,"path":"appsettings.json","group":true,"lang":"json"},
+          {"label":"appsettings.bundles.json","level":3,"kind":"file","derived":true,"path":"appsettings.bundles.json","parent":"appsettings.json","lang":"json"},
+          {"label":"appsettings.Development.json","level":3,"kind":"file","derived":true,"path":"appsettings.Development.json","parent":"appsettings.json","lang":"json"},
+          {"label":"package.json","level":2,"kind":"file","derived":true,"path":"package.json","group":true,"lang":"json"},
+          {"label":"package-lock.json","level":3,"kind":"file","derived":true,"path":"package-lock.json","parent":"package.json","lang":"json"},
+          {"label":"pnpm-lock.yaml","level":2,"kind":"file","derived":true,"path":"pnpm-lock.yaml","lang":"text"},
+          {"label":"pnpm-workspace.yaml","level":2,"kind":"file","derived":true,"path":"pnpm-workspace.yaml","lang":"text"},
+          {"label":"sergen.json","level":2,"kind":"file","derived":true,"path":"sergen.json","lang":"json"},
+          {"label":"tsbuild.js","level":2,"kind":"file","derived":true,"path":"tsbuild.js","lang":"javascript"},
+          {"label":"tsconfig.json","level":2,"kind":"file","derived":true,"path":"tsconfig.json","lang":"json"},
+          {"label":"tslint.json","level":2,"kind":"file","derived":true,"path":"tslint.json","lang":"json"},
+          {"label":"web.config","level":2,"kind":"file","derived":true,"path":"web.config","lang":"text"},
+          {"label":"Welcome.htm","level":2,"kind":"file","derived":true,"path":"Welcome.htm","lang":"text"}
+        ],
+        "treeScroll": "top",
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:DefaultDB",
+          "menu": "folder"
+        },
+        "caption": "Right-click the DefaultDB migrations folder",
+        "spotlight": "node:DefaultDB",
+        "click": true,
+        "pointerAt": {
+          "x": 0.42,
+          "y": 0.5
+        },
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:DefaultDB",
+          "menu": "folder",
+          "focus": "Add",
+          "submenu": true
+        },
+        "caption": "Add a new item",
+        "spotlight": "menuitem:Add",
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:DefaultDB",
+          "menu": "folder",
+          "focus": "New Item...",
+          "submenu": true
+        },
+        "spotlight": "menuitem:New Item...",
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "contextMenu": null,
+        "spotlight": "#ai-name",
+        "addItem": {
+          "name": "FileName.cs",
+          "folder": "DefaultDB\\"
+        },
+        "click": "menuitem:New Item...",
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "spotlight": "#ai-name",
+        "addItem": {
+          "name": ""
+        },
+        "type": "DefaultDB_20221115_1612_PersonAndMovieCast.cs",
+        "into": "addItem.name",
+        "typeSpeed": 14,
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "open": "DefaultDB_20221115_1612_PersonAndMovieCast.cs",
+        "caption": "Create the migration",
+        "spotlight": null,
+        "tree": {
+          "expand": []
+        },
+        "reveal": 0,
+        "addItem": null,
+        "click": "#ai-add",
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "spotlight": null,
+        "code": 56,
+        "codeMs": 2000,
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "8-24"
+        ],
+        "caption": "Person stores actors; MovieCast links a person to a movie and character",
+        "spotlight": null,
+        "hold": 2
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "26-45"
+        ],
+        "caption": "Seed the people who played Neo, Trinity and Morpheus",
+        "spotlight": null,
+        "hold": 1.8
+      },
+      {
+        "screen": "ide",
+        "caption": "Generate Person and MovieCast with sergen",
+        "spotlight": "terminal",
+        "terminal": {
+          "open": true
+        },
+        "bottomHeight": 430,
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "spotlight": "terminal",
+        "type": "dotnet sergen g",
+        "typeSpeed": 50,
+        "hold": 0.5
+      },
+      {
+        "screen": "ide",
+        "caption": "Generate both modules in MovieDB",
+        "spotlight": "terminal",
+        "terminal": {
+          "reset": true,
+          "lines": [
+            {
+              "text": "Table Code Generation",
+              "kind": "title"
+            },
+            {
+              "text": "Select tables for code generation",
+              "kind": "section"
+            },
+            {
+              "text": "  [X] dbo.Person",
+              "kind": "picked"
+            },
+            {
+              "text": "  [X] dbo.MovieCast",
+              "kind": "picked"
+            },
+            {
+              "text": "Module: MovieDB     Permission: Administration:General",
+              "kind": "row"
+            },
+            {
+              "text": "Generate: All",
+              "kind": "row"
+            }
+          ]
+        },
+        "hold": 2
+      },
+      {
+        "screen": "ide",
+        "highlight": [],
+        "spotlight": null,
+        "hold": 0.1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieDBNavigation.cs",
+        "caption": "Keep the Person page; cast will be edited inside a movie",
+        "spotlight": null,
+        "terminal": {
+          "open": false
+        },
+        "bottomHeight": null,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "6-6"
+        ],
+        "caption": "Add Person to the Movie Database menu",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieDBNavigation.cs",
+          "find": "[assembly: NavigationLink(int.MaxValue, \"MovieDB/Person\", typeof(MyPages.PersonPage), icon: null)]",
+          "replace": "[assembly: NavigationLink(6300, \"Movie Database/Person\", typeof(MyPages.PersonPage), icon: \"fa-users\")]"
+        },
+        "editMs": 650,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "caption": "Remove the separate Movie Cast navigation entry and page",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieDBNavigation.cs",
+          "find": "[assembly: NavigationLink(int.MaxValue, \"MovieDB/Movie Cast\", typeof(MyPages.MovieCastPage), icon: null)]",
+          "replace": ""
+        },
+        "editMs": 550,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "caption": "Declare Gender next to PersonRow",
+        "spotlight": "node:Person",
+        "treeScroll": "top",
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:Person",
+          "menu": "folder"
+        },
+        "caption": "Right-click the Person folder",
+        "spotlight": "node:Person",
+        "click": true,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:Person",
+          "menu": "folder",
+          "focus": "Add",
+          "submenu": true
+        },
+        "caption": "Add a new item",
+        "spotlight": "menuitem:Add",
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "contextMenu": {
+          "target": "node:Person",
+          "menu": "folder",
+          "focus": "New Item...",
+          "submenu": true
+        },
+        "spotlight": "menuitem:New Item...",
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "contextMenu": null,
+        "spotlight": "#ai-name",
+        "addItem": {
+          "name": "FileName.cs",
+          "folder": "Person\\"
+        },
+        "click": "menuitem:New Item...",
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "spotlight": "#ai-name",
+        "addItem": {
+          "name": ""
+        },
+        "type": "Gender.cs",
+        "into": "addItem.name",
+        "typeSpeed": 18,
+        "hold": 0.4
+      },
+      {
+        "screen": "ide",
+        "open": "Gender.cs",
+        "caption": "Declare the Gender enumeration",
+        "spotlight": null,
+        "reveal": 0,
+        "addItem": null,
+        "click": "#ai-add",
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "spotlight": null,
+        "code": 9,
+        "codeMs": 900,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "open": "PersonRow.cs",
+        "caption": "Use the enumeration in the row",
+        "spotlight": null,
+        "reveal": null,
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "26-26"
+        ],
+        "caption": "Gender becomes an enum",
+        "spotlight": null,
+        "edit": {
+          "file": "PersonRow.cs",
+          "find": "    public int? Gender { get => fields.Gender[this]; set => fields.Gender[this] = value; }",
+          "replace": "    public Gender? Gender { get => fields.Gender[this]; set => fields.Gender[this] = value; }"
+        },
+        "editMs": 650,
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "38-38"
+        ],
+        "caption": "Use an EnumField in RowFields",
+        "spotlight": null,
+        "edit": {
+          "file": "PersonRow.cs",
+          "find": "        public Int32Field Gender = null!;",
+          "replace": "        public EnumField<Gender> Gender = null!;"
+        },
+        "editMs": 500,
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "open": "PersonForm.cs",
+        "highlight": [
+          "11-11"
+        ],
+        "caption": "Use Gender in the form",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "PersonForm.cs",
+          "find": "    public int? Gender { get; set; }",
+          "replace": "    public Gender? Gender { get; set; }"
+        },
+        "editMs": 500,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "open": "PersonColumns.cs",
+        "highlight": [
+          "14-14"
+        ],
+        "caption": "And in the grid columns",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "PersonColumns.cs",
+          "find": "    public int? Gender { get; set; }",
+          "replace": "    public Gender? Gender { get; set; }"
+        },
+        "editMs": 500,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "open": "PersonRow.cs",
+        "highlight": [
+          "13-13"
+        ],
+        "caption": "Move name and search metadata from FirstName",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "PersonRow.cs",
+          "find": "    [DisplayText(\"First Name\"), NotNull, QuickSearch, NameProperty]",
+          "replace": "    [DisplayText(\"First Name\"), NotNull]"
+        },
+        "editMs": 600,
+        "hold": 0.9
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "31-33"
+        ],
+        "caption": "Calculate and search by FullName",
+        "spotlight": null,
+        "edit": {
+          "file": "PersonRow.cs",
+          "find": "    public class RowFields : RowFieldsBase",
+          "replace": "    [DisplayText(\"Full Name\"), Concat(\"t0.FirstName\", \"' '\", \"t0.LastName\"), QuickSearch, NameProperty]\n    public string? FullName { get => fields.FullName[this]; set => fields.FullName[this] = value; }\n\n    public class RowFields : RowFieldsBase"
+        },
+        "editMs": 900,
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "38-39"
+        ],
+        "caption": "Add its field object",
+        "spotlight": null,
+        "edit": {
+          "file": "PersonRow.cs",
+          "find": "        public StringField LastName = null!;",
+          "replace": "        public StringField LastName = null!;\n        public StringField FullName = null!;"
+        },
+        "editMs": 500,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "8-9"
+        ],
+        "caption": "Expose a lookup for selecting actors",
+        "spotlight": null,
+        "edit": {
+          "file": "PersonRow.cs",
+          "find": "public sealed class PersonRow : Row<PersonRow.RowFields>, IIdRow, INameRow",
+          "replace": "[LookupScript]\npublic sealed class PersonRow : Row<PersonRow.RowFields>, IIdRow, INameRow"
+        },
+        "editMs": 500,
+        "hold": 1
+      },
+      {
+        "spotlight": "#GridDiv",
+        "caption": "The Person page displays the Gender enumeration",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "person",
+            "record": 2
+          }
+        },
+        "click": "#GridDiv a:text-is(\"Carrie-Anne\")",
+        "spotlight": null,
+        "caption": "FullName becomes the dialog title",
+        "hold": 1.5
+      },
+      {
+        "screen": "ide",
+        "caption": "Remove the separate page and replace the generated grid and dialog",
+        "spotlight": null,
+        "treeScroll": "top",
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "spotlight": null,
+        "hold": 0.2
+      },
+      {
+        "screen": "ide",
+        "open": "MovieCastEditor.tsx",
+        "caption": "Replace the generated grid with an in-memory editor",
+        "spotlight": null,
+        "reveal": 0,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "spotlight": null,
+        "code": 26,
+        "codeMs": 1800,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "5-12"
+        ],
+        "caption": "GridEditorBase uses the cast edit dialog",
+        "spotlight": null,
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "13-24"
+        ],
+        "caption": "Resolve PersonFullName when a cast member is added",
+        "spotlight": null,
+        "hold": 1.4
+      },
+      {
+        "screen": "ide",
+        "open": "MovieCastEditDialog.tsx",
+        "caption": "The cast dialog edits rows in memory",
+        "spotlight": null,
+        "reveal": 0,
+        "hold": 0.6
+      },
+      {
+        "screen": "ide",
+        "spotlight": null,
+        "code": 13,
+        "codeMs": 900,
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "open": "MovieCastEditDialog.css",
+        "caption": "Keep the dialog compact",
+        "spotlight": null,
+        "reveal": 0,
+        "hold": 0.5
+      },
+      {
+        "screen": "ide",
+        "spotlight": null,
+        "code": 3,
+        "codeMs": 450,
+        "hold": 0.7
+      },
+      {
+        "screen": "ide",
+        "open": "MovieCastForm.cs",
+        "caption": "The movie supplies MovieId; the dialog only asks for actor and character",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieCastForm.cs",
+          "find": "    public int? MovieId { get; set; }\n",
+          "replace": ""
+        },
+        "editMs": 500,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieCastRow.cs",
+        "highlight": [
+          "19-21"
+        ],
+        "caption": "Choose an actor using the Person lookup",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieCastRow.cs",
+          "find": "    [DisplayText(\"Person\"), NotNull, ForeignKey(\"Person\", \"PersonId\"), LeftJoin(jPerson), TextualField(nameof(PersonFirstName))]\n    public int? PersonId { get => fields.PersonId[this]; set => fields.PersonId[this] = value; }",
+          "replace": "    [DisplayText(\"Actor/Actress\"), NotNull, ForeignKey(typeof(PersonRow)), LeftJoin(jPerson), TextualField(nameof(PersonFullName))]\n    [AsyncLookupEditor(typeof(PersonRow))]\n    public int? PersonId { get => fields.PersonId[this]; set => fields.PersonId[this] = value; }"
+        },
+        "editMs": 1000,
+        "hold": 1.1
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "29-30"
+        ],
+        "caption": "Display the joined full name",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieCastRow.cs",
+          "find": "    [DisplayText(\"Person First Name\"), Expression($\"{jPerson}.[FirstName]\")]\n    public string? PersonFirstName { get => fields.PersonFirstName[this]; set => fields.PersonFirstName[this] = value; }",
+          "replace": "    [DisplayText(\"Actor/Actress\"), Origin(jPerson, nameof(PersonRow.FullName))]\n    public string? PersonFullName { get => fields.PersonFullName[this]; set => fields.PersonFullName[this] = value; }"
+        },
+        "editMs": 900,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "40-40"
+        ],
+        "caption": "Rename the field object",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieCastRow.cs",
+          "find": "        public StringField PersonFirstName = null!;",
+          "replace": "        public StringField PersonFullName = null!;"
+        },
+        "editMs": 500,
+        "hold": 0.8
+      },
+      {
+        "screen": "ide",
+        "open": "MovieCastColumns.cs",
+        "highlight": [
+          "7-10"
+        ],
+        "caption": "Show the actor and character in the cast grid",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieCastColumns.cs",
+          "find": "    [EditLink, DisplayText(TextKey = \"Db.Shared.RecordId\"), AlignRight]\n    public int? MovieCastId { get; set; }\n    public string? MovieTitle { get; set; }\n    public string? PersonFirstName { get; set; }\n    [EditLink]\n    public string? Character { get; set; }",
+          "replace": "    [EditLink, Width(250)]\n    public string? PersonFullName { get; set; }\n    [EditLink, Width(250)]\n    public string? Character { get; set; }"
+        },
+        "editMs": 900,
+        "hold": 1.1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieDialog.tsx",
+        "highlight": [
+          "2-3"
+        ],
+        "caption": "Include the editor in the movie bundle",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieDialog.tsx",
+          "find": "import \"./MovieDialog.css\";",
+          "replace": "import \"./MovieDialog.css\";\nimport \"../MovieCast/MovieCastEditor\";"
+        },
+        "editMs": 600,
+        "hold": 0.9
+      },
+      {
+        "screen": "ide",
+        "open": "MovieForm.cs",
+        "highlight": [
+          "9-13"
+        ],
+        "caption": "Place the cast editor in the Movie form",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieForm.cs",
+          "find": "    public string? Description { get; set; }",
+          "replace": "    public string? Description { get; set; }\n\n    [DisplayText(\"Cast\"), MovieCastEditor, SkipNameCheck]\n    public List<MovieCastRow>? CastList { get; set; }\n"
+        },
+        "editMs": 850,
+        "hold": 1.1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRow.cs",
+        "highlight": [
+          "38-40"
+        ],
+        "caption": "Declare a non-mapped list of cast rows",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "find": "    public class RowFields : RowFieldsBase",
+          "replace": "    [DisplayText(\"Cast List\"), NotMapped]\n    public List<MovieCastRow>? CastList { get => fields.CastList[this]; set => fields.CastList[this] = value; }\n\n    public class RowFields : RowFieldsBase"
+        },
+        "editMs": 1000,
+        "hold": 1.5
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "51-52"
+        ],
+        "caption": "A RowListField holds the detail rows",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "find": "        public ListField<int> GenreList = null!;",
+          "replace": "        public ListField<int> GenreList = null!;\n        public RowListField<MovieCastRow> CastList = null!;"
+        },
+        "editMs": 600,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieSaveHandler.cs",
+        "caption": "Save the cast in the same unit of work",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieSaveHandler.cs",
+          "find": "public class MovieSaveHandler(IRequestContext context) :\n    SaveRequestHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse>(context),\n    IMovieSaveHandler\n{\n}",
+          "replace": "public class MovieSaveHandler : SaveRequestHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse>, IMovieSaveHandler\n{\n    private readonly IServiceResolver<IMovieCastDeleteHandler> movieCastDelete;\n    private readonly IServiceResolver<IMovieCastSaveHandler> movieCastSave;\n\n    public MovieSaveHandler(IRequestContext context,\n        IServiceResolver<IMovieCastDeleteHandler> movieCastDelete,\n        IServiceResolver<IMovieCastSaveHandler> movieCastSave) : base(context)\n    {\n        this.movieCastDelete = movieCastDelete ?? throw new ArgumentNullException(nameof(movieCastDelete));\n        this.movieCastSave = movieCastSave ?? throw new ArgumentNullException(nameof(movieCastSave));\n    }\n\n    protected override async Task AfterSaveAsync(CancellationToken cancellationToken = default)\n    {\n        await base.AfterSaveAsync(cancellationToken);\n\n        if (Row.CastList == null)\n            return;\n\n        var mc = MovieCastRow.Fields;\n        var oldList = IsCreate ? new List<MovieCastRow>() \n            : await Connection.ListAsync<MovieCastRow>(mc.MovieId == Row.MovieId.Value, cancellationToken);\n\n        var oldById = oldList.ToDictionary(x => x.MovieCastId.Value);\n        var newById = Row.CastList.ToLookup(x => x.MovieCastId);\n\n        foreach (var row in oldList.Where(x => !newById.Contains(x.MovieCastId)))\n        {\n            await movieCastDelete.Resolve().DeleteAsync(UnitOfWork,\n                new() { EntityId = row.MovieCastId }, cancellationToken);\n        }\n\n        foreach (var row in Row.CastList)\n        {\n            var entity = row.Clone();\n            entity.MovieId = Row.MovieId.Value;\n\n            if (row.MovieCastId == null || !oldById.ContainsKey(row.MovieCastId.Value))\n            {\n                entity.MovieCastId = null;\n                await movieCastSave.Resolve().CreateAsync(UnitOfWork,\n                    new() { Entity = entity }, cancellationToken);\n            }\n            else\n            {\n                await movieCastSave.Resolve().UpdateAsync(UnitOfWork,\n                    new() { Entity = entity }, cancellationToken);\n            }\n        }\n    }\n}"
+        },
+        "editMs": 1800,
+        "hold": 1.4
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "28-37"
+        ],
+        "caption": "Compare the old and new lists and delete removed rows",
+        "spotlight": null,
+        "hold": 1.5
+      },
+      {
+        "screen": "ide",
+        "highlight": [
+          "40-54"
+        ],
+        "caption": "Create or update the remaining cast rows",
+        "spotlight": null,
+        "hold": 1.5
+      },
+      {
+        "screen": "ide",
+        "highlight": [],
+        "spotlight": null,
+        "hold": 0.1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRetrieveHandler.cs",
+        "caption": "Load the cast with the movie",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieRetrieveHandler.cs",
+          "find": "public class MovieRetrieveHandler(IRequestContext context) :\n    RetrieveRequestHandlerAsync<MyRow, RetrieveRequest, RetrieveResponse<MyRow>>(context),\n    IMovieRetrieveHandler\n{\n}",
+          "replace": "public class MovieRetrieveHandler : RetrieveRequestHandlerAsync<MyRow, RetrieveRequest, RetrieveResponse<MyRow>>, IMovieRetrieveHandler\n{\n    public MovieRetrieveHandler(IRequestContext context)\n            : base(context)\n    {\n    }\n\n    protected override async Task OnReturnAsync(CancellationToken cancellationToken = default)\n    {\n        await base.OnReturnAsync(cancellationToken);\n\n        var mc = MovieCastRow.Fields;\n        Row.CastList = await Connection.ListAsync<MovieCastRow>(q => q\n            .SelectTableFields()\n            .Select(mc.PersonFullName)\n            .Where(mc.MovieId == Row.MovieId.Value), cancellationToken);\n    }\n}"
+        },
+        "editMs": 1800,
+        "hold": 1.4
+      },
+      {
+        "screen": "ide",
+        "open": "MovieDeleteHandler.cs",
+        "caption": "Delete cast rows before deleting the movie",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieDeleteHandler.cs",
+          "find": "public class MovieDeleteHandler(IRequestContext context) :\n    DeleteRequestHandlerAsync<MyRow, DeleteRequest, DeleteResponse>(context),\n    IMovieDeleteHandler\n{\n}",
+          "replace": "public class MovieDeleteHandler : DeleteRequestHandlerAsync<MyRow, DeleteRequest, DeleteResponse>, IMovieDeleteHandler\n{\n    public IServiceResolver<IMovieCastDeleteHandler> movieCastDelete;\n\n    public MovieDeleteHandler(IRequestContext context, IServiceResolver<IMovieCastDeleteHandler> movieCastDelete)\n        : base(context)\n    {\n        this.movieCastDelete = movieCastDelete ?? throw new ArgumentNullException(nameof(movieCastDelete));\n    }\n\n    protected override async Task OnBeforeDeleteAsync(CancellationToken cancellationToken = default)\n    {\n        await base.OnBeforeDeleteAsync(cancellationToken);\n\n        var mc = MovieCastRow.Fields;\n        var detailIds = await Connection.QueryAsync<Int32>(\n            new SqlQuery()\n                .From(mc)\n                .Select(mc.MovieCastId)\n                .Where(mc.MovieId == Row.MovieId.Value), cancellationToken: cancellationToken);\n\n        foreach (var detailID in detailIds)\n        {\n            await movieCastDelete.Resolve().DeleteAsync(this.UnitOfWork, new()\n            {\n                EntityId = detailID\n            }, cancellationToken);\n        }\n    }\n}"
+        },
+        "editMs": 1800,
+        "hold": 1.4
+      },
+      {
+        "mock": {
+          "page": "movie",
+          "dialog": null
+        },
+        "spotlight": "#GridDiv",
+        "caption": "Try the manual save and retrieve handlers",
+        "hold": 1
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 1,
+            "lists": {
+              "CastList": []
+            }
+          }
+        },
+        "click": "#GridDiv a:text-is(\"The Matrix\")",
+        "spotlight": null,
+        "caption": "Open The Matrix",
+        "hold": 0.9
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": []
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true
+            }
+          ]
+        },
+        "click": ".field.CastList .add-button",
+        "spotlight": null,
+        "caption": "The cast editor opens its own dialog",
+        "hold": 0.7
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": []
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true,
+              "lookup": "PersonId"
+            }
+          ]
+        },
+        "click": ".s-MovieCastEditDialog .select2-choice",
+        "caption": "Choose Keanu Reeves",
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": []
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true,
+              "values": {
+                "PersonId": "Keanu Reeves"
+              },
+              "focus": "PersonId"
+            }
+          ]
+        },
+        "click": ".select2-result-label:text-is(\"Keanu Reeves\")",
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": []
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true,
+              "values": {
+                "PersonId": "Keanu Reeves",
+                "Character": "Neo"
+              },
+              "focus": "Character"
+            }
+          ]
+        },
+        "click": ".s-MovieCastEditDialog [name=Character]",
+        "type": "Neo",
+        "into": ".s-MovieCastEditDialog [name=Character]",
+        "caption": "He plays Neo",
+        "hold": 0.6,
+        "typeSpeed": 12
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 1,
+            "focus": "CastList",
+            "lists": {
+              "CastList": [
+                {
+                  "PersonFullName": "Keanu Reeves",
+                  "Character": "Neo"
+                }
+              ]
+            }
+          }
+        },
+        "click": ".s-MovieCastEditDialog .save-and-close-button",
+        "caption": "The cast grid displays the actor's full name",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "dialog": null
+        },
+        "click": ".s-MovieDialog .save-and-close-button",
+        "caption": "Save the movie and its cast",
+        "hold": 0.8
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 1,
+            "lists": {
+              "CastList": [
+                {
+                  "PersonFullName": "Keanu Reeves",
+                  "Character": "Neo"
+                }
+              ]
+            }
+          }
+        },
+        "click": "#GridDiv a:text-is(\"The Matrix\")",
+        "spotlight": null,
+        "caption": "The retrieve handler reloads the cast",
+        "hold": 1.6
+      },
+      {
+        "screen": "ide",
+        "open": "MovieSaveHandler.cs",
+        "caption": "The save handler currently manages the cast manually",
+        "spotlight": null,
+        "reveal": null,
+        "hold": 1.4
+      },
+      {
+        "screen": "ide",
+        "caption": "Remove the manual save override",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieSaveHandler.cs",
+          "find": "public class MovieSaveHandler : SaveRequestHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse>, IMovieSaveHandler\n{\n    private readonly IServiceResolver<IMovieCastDeleteHandler> movieCastDelete;\n    private readonly IServiceResolver<IMovieCastSaveHandler> movieCastSave;\n\n    public MovieSaveHandler(IRequestContext context,\n        IServiceResolver<IMovieCastDeleteHandler> movieCastDelete,\n        IServiceResolver<IMovieCastSaveHandler> movieCastSave) : base(context)\n    {\n        this.movieCastDelete = movieCastDelete ?? throw new ArgumentNullException(nameof(movieCastDelete));\n        this.movieCastSave = movieCastSave ?? throw new ArgumentNullException(nameof(movieCastSave));\n    }\n\n    protected override async Task AfterSaveAsync(CancellationToken cancellationToken = default)\n    {\n        await base.AfterSaveAsync(cancellationToken);\n\n        if (Row.CastList == null)\n            return;\n\n        var mc = MovieCastRow.Fields;\n        var oldList = IsCreate ? new List<MovieCastRow>() \n            : await Connection.ListAsync<MovieCastRow>(mc.MovieId == Row.MovieId.Value, cancellationToken);\n\n        var oldById = oldList.ToDictionary(x => x.MovieCastId.Value);\n        var newById = Row.CastList.ToLookup(x => x.MovieCastId);\n\n        foreach (var row in oldList.Where(x => !newById.Contains(x.MovieCastId)))\n        {\n            await movieCastDelete.Resolve().DeleteAsync(UnitOfWork,\n                new() { EntityId = row.MovieCastId }, cancellationToken);\n        }\n\n        foreach (var row in Row.CastList)\n        {\n            var entity = row.Clone();\n            entity.MovieId = Row.MovieId.Value;\n\n            if (row.MovieCastId == null || !oldById.ContainsKey(row.MovieCastId.Value))\n            {\n                entity.MovieCastId = null;\n                await movieCastSave.Resolve().CreateAsync(UnitOfWork,\n                    new() { Entity = entity }, cancellationToken);\n            }\n            else\n            {\n                await movieCastSave.Resolve().UpdateAsync(UnitOfWork,\n                    new() { Entity = entity }, cancellationToken);\n            }\n        }\n    }\n}",
+          "replace": "public class MovieSaveHandler(IRequestContext context) :\n    SaveRequestHandlerAsync<MyRow, SaveRequest<MyRow>, SaveResponse>(context),\n    IMovieSaveHandler\n{\n}",
+          "animation": "replace"
+        },
+        "editMs": 850,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRetrieveHandler.cs",
+        "caption": "The retrieve handler also loads the cast manually",
+        "spotlight": null,
+        "reveal": null,
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "caption": "Remove the manual retrieve override",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieRetrieveHandler.cs",
+          "find": "public class MovieRetrieveHandler : RetrieveRequestHandlerAsync<MyRow, RetrieveRequest, RetrieveResponse<MyRow>>, IMovieRetrieveHandler\n{\n    public MovieRetrieveHandler(IRequestContext context)\n            : base(context)\n    {\n    }\n\n    protected override async Task OnReturnAsync(CancellationToken cancellationToken = default)\n    {\n        await base.OnReturnAsync(cancellationToken);\n\n        var mc = MovieCastRow.Fields;\n        Row.CastList = await Connection.ListAsync<MovieCastRow>(q => q\n            .SelectTableFields()\n            .Select(mc.PersonFullName)\n            .Where(mc.MovieId == Row.MovieId.Value), cancellationToken);\n    }\n}",
+          "replace": "public class MovieRetrieveHandler(IRequestContext context) :\n    RetrieveRequestHandlerAsync<MyRow, RetrieveRequest, RetrieveResponse<MyRow>>(context),\n    IMovieRetrieveHandler\n{\n}",
+          "animation": "replace"
+        },
+        "editMs": 850,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieDeleteHandler.cs",
+        "caption": "The delete handler currently removes cast rows manually",
+        "spotlight": null,
+        "reveal": null,
+        "hold": 1.2
+      },
+      {
+        "screen": "ide",
+        "caption": "Remove the manual delete override",
+        "spotlight": null,
+        "edit": {
+          "file": "MovieDeleteHandler.cs",
+          "find": "public class MovieDeleteHandler : DeleteRequestHandlerAsync<MyRow, DeleteRequest, DeleteResponse>, IMovieDeleteHandler\n{\n    public IServiceResolver<IMovieCastDeleteHandler> movieCastDelete;\n\n    public MovieDeleteHandler(IRequestContext context, IServiceResolver<IMovieCastDeleteHandler> movieCastDelete)\n        : base(context)\n    {\n        this.movieCastDelete = movieCastDelete ?? throw new ArgumentNullException(nameof(movieCastDelete));\n    }\n\n    protected override async Task OnBeforeDeleteAsync(CancellationToken cancellationToken = default)\n    {\n        await base.OnBeforeDeleteAsync(cancellationToken);\n\n        var mc = MovieCastRow.Fields;\n        var detailIds = await Connection.QueryAsync<Int32>(\n            new SqlQuery()\n                .From(mc)\n                .Select(mc.MovieCastId)\n                .Where(mc.MovieId == Row.MovieId.Value), cancellationToken: cancellationToken);\n\n        foreach (var detailID in detailIds)\n        {\n            await movieCastDelete.Resolve().DeleteAsync(this.UnitOfWork, new()\n            {\n                EntityId = detailID\n            }, cancellationToken);\n        }\n    }\n}",
+          "replace": "public class MovieDeleteHandler(IRequestContext context) :\n    DeleteRequestHandlerAsync<MyRow, DeleteRequest, DeleteResponse>(context),\n    IMovieDeleteHandler\n{\n}",
+          "animation": "replace"
+        },
+        "editMs": 850,
+        "hold": 1
+      },
+      {
+        "screen": "ide",
+        "open": "MovieRow.cs",
+        "highlight": [
+          "38-39"
+        ],
+        "caption": "MasterDetailRelation replaces the manual handlers",
+        "spotlight": null,
+        "reveal": null,
+        "edit": {
+          "file": "MovieRow.cs",
+          "find": "    [DisplayText(\"Cast List\"), NotMapped]",
+          "replace": "    [DisplayText(\"Cast List\"), NotMapped]\n    [MasterDetailRelation(foreignKey: nameof(MovieCastRow.MovieId), ColumnsType = typeof(Columns.MovieCastColumns))]"
+        },
+        "editMs": 800,
+        "hold": 1.4
+      },
+      {
+        "mock": {
+          "dialog": null
+        },
+        "spotlight": "#GridDiv",
+        "caption": "Now with MasterDetailRelation",
+        "hold": 1
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 1,
+            "lists": {
+              "CastList": [
+                {
+                  "PersonFullName": "Keanu Reeves",
+                  "Character": "Neo"
+                }
+              ]
+            }
+          }
+        },
+        "click": "#GridDiv a:text-is(\"The Matrix\")",
+        "spotlight": null,
+        "caption": "Neo is still loaded, now by the behavior",
+        "hold": 1.3
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": [
+                  {
+                    "PersonFullName": "Keanu Reeves",
+                    "Character": "Neo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true
+            }
+          ]
+        },
+        "click": ".field.CastList .add-button",
+        "spotlight": null,
+        "caption": "Add Trinity too",
+        "hold": 0.7
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": [
+                  {
+                    "PersonFullName": "Keanu Reeves",
+                    "Character": "Neo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true,
+              "lookup": "PersonId"
+            }
+          ]
+        },
+        "click": ".s-MovieCastEditDialog .select2-choice",
+        "caption": "Choose Carrie-Anne Moss",
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": [
+                  {
+                    "PersonFullName": "Keanu Reeves",
+                    "Character": "Neo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true,
+              "values": {
+                "PersonId": "Carrie-Anne Moss"
+              },
+              "focus": "PersonId"
+            }
+          ]
+        },
+        "click": ".select2-result-label:text-is(\"Carrie-Anne Moss\")",
+        "hold": 0.5
+      },
+      {
+        "mock": {
+          "dialog": [
+            {
+              "id": "movie",
+              "record": 1,
+              "lists": {
+                "CastList": [
+                  {
+                    "PersonFullName": "Keanu Reeves",
+                    "Character": "Neo"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cast",
+              "list": "CastList",
+              "new": true,
+              "values": {
+                "PersonId": "Carrie-Anne Moss",
+                "Character": "Trinity"
+              },
+              "focus": "Character"
+            }
+          ]
+        },
+        "click": ".s-MovieCastEditDialog [name=Character]",
+        "type": "Trinity",
+        "into": ".s-MovieCastEditDialog [name=Character]",
+        "caption": "Enter the character",
+        "hold": 0.6,
+        "typeSpeed": 12
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 1,
+            "focus": "CastList",
+            "lists": {
+              "CastList": [
+                {
+                  "PersonFullName": "Keanu Reeves",
+                  "Character": "Neo"
+                },
+                {
+                  "PersonFullName": "Carrie-Anne Moss",
+                  "Character": "Trinity"
+                }
+              ]
+            }
+          }
+        },
+        "click": ".s-MovieCastEditDialog .save-and-close-button",
+        "caption": "She is only in memory until the movie is saved",
+        "hold": 1.2
+      },
+      {
+        "mock": {
+          "dialog": null
+        },
+        "click": ".s-MovieDialog .save-and-close-button",
+        "caption": "Save the movie and its cast together",
+        "hold": 0.9
+      },
+      {
+        "mock": {
+          "dialog": {
+            "id": "movie",
+            "record": 1,
+            "lists": {
+              "CastList": [
+                {
+                  "PersonFullName": "Keanu Reeves",
+                  "Character": "Neo"
+                },
+                {
+                  "PersonFullName": "Carrie-Anne Moss",
+                  "Character": "Trinity"
+                }
+              ]
+            }
+          }
+        },
+        "click": "#GridDiv a:text-is(\"The Matrix\")",
+        "spotlight": null,
+        "caption": "The cast was saved and loaded with the movie",
+        "hold": 2.4
+      }
+    ]
+  }
+}

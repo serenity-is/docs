@@ -5,8 +5,10 @@
 #
 # The chapter adds a migration for the Kind column, a MovieKind enum, and the
 # matching row/form/columns fields, then shows the new dropdown and its default.
+# The application is the mock of _app-06.yml, read from the chapter's application
+# on Serene 10.17.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-06"]
 id: 06-adding-movie-kind-field
 title: Adding a movie kind field
 edits: "06"
@@ -27,18 +29,17 @@ verify:
 fixtureFiles:
   Modules/MovieDB/Movie/MovieKind.cs: { snippet: MovieKind.cs }
 
+# the first run has no DefaultValue attribute yet
+app: { dialogs: { movie: { fields: { Kind: { default: null } } } } }
+
 video:
-  posterAt: 27
+  posterAt: 46
+
+mock: { page: movie, scroll: end }
 
 budgets:
   maxDuration: 60
   maxBytes: 3_500_000
-
-appStages:
-  - id: withKind
-    edits: 4
-  - id: default
-    edits: 5
 
 steps:
   # 1. add the migration
@@ -213,21 +214,15 @@ steps:
     hold: 1.0
 
   # 5. run the app with the new field
-  - screen: app
-    appStage: withKind
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
-    spotlight: ".s-GridContainer, #GridDiv"
+  - screen: mock
+    spotlight: "#GridDiv"
     caption: "Existing movies get the migration's default: Film"
     hold: 2.2
 
-  - screen: app
-    appStage: withKind
-    goto: /MovieDB/Movie
+  - screen: mock
     click: ".add-button"
-    waitFor: ".s-MovieDialog"
-    spotlight: ".s-MovieDialog [name=Kind]"
+    mock: { dialog: movie }
+    spotlight: ".s-MovieDialog .field.Kind"
     caption: "New Movie asks for Kind, but it starts unselected"
     hold: 2.2
 
@@ -250,11 +245,15 @@ steps:
     caption: "DefaultValue(MovieKind.Film)"
     hold: 1.0
 
-  - screen: app
-    appStage: default
-    goto: /MovieDB/Movie
-    click: .add-button
-    waitFor: .s-MovieDialog
-    spotlight: ".s-MovieDialog [name=Kind]"
+  - screen: mock
+    mock: { dialog: null, scroll: null, app: { dialogs: { movie: { fields: { Kind: { default: Film } } } } } }
+    spotlight: null
+    caption: "Run it again"
+    hold: 0.7
+
+  - screen: mock
+    click: ".add-button"
+    mock: { dialog: movie }
+    spotlight: ".s-MovieDialog .field.Kind"
     caption: "New Movie now starts with Film selected"
     hold: 2.4

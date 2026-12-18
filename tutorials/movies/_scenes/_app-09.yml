@@ -1,0 +1,9 @@
+# The movie application after chapter 09: a quick filter on the genres.
+
+extends: _app-08
+
+app:
+  pages:
+    movie:
+      filters:
+        - { field: GenreList, title: Genres, multiple: true, items: [Action, Comedy, Documentary, Drama, Fantasy, Sci-fi] }

@@ -1,0 +1,9 @@
+# The movie application after chapter 04: the menu section and its icons.
+
+extends: _app-03
+
+app:
+  menu:
+    - { title: Dashboard, icon: fa fa-tachometer, page: dashboard }
+    - { title: Movie Database, icon: fa fa-film, items: [{ title: Movies, icon: fa fa-video-camera, page: movie }] }
+    - { title: Administration, icon: fa fa-wrench, items: [{ title: Languages }] }

@@ -2,8 +2,8 @@
 
 As your requirements evolve, you might find the need to allow the selection of multiple genres for a single movie. To achieve this, you'll require a many-to-many (M-N) mapping table that can associate movies with multiple genres.
 
-<video alt="Multiple Genres per Movie Animation" controls preload="metadata" poster="img/08-multiple-genres-per-movie-poster.png">
-  <source src="img/08-multiple-genres-per-movie.mp4" type="video/mp4" />
+<video alt="Multiple Genres per Movie Animation" controls preload="metadata" poster="img/08-multiple-genres-per-movie/08-multiple-genres-per-movie-poster.webp" data-scene="img/08-multiple-genres-per-movie/08-multiple-genres-per-movie.scene.json">
+  <source src="img/08-multiple-genres-per-movie/08-multiple-genres-per-movie.mp4" type="video/mp4" />
 </video>
 
 Let's begin by creating a migration to set up the `MovieGenres` table. Create a new migration file, `Migrations/DefaultDB/DefaultDB_20221115_1405_MovieGenres.cs`, and include the following content:
@@ -132,7 +132,7 @@ public class MovieForm
 
 Now, you can add multiple genres to a movie using the modified form:
 
-![Multiple Genre List Movie Form](img/multiple-genre-list-movie-form.png)
+![Multiple Genre List Movie Form](img/08-multiple-genres-per-movie/multiple-genre-list-movie-form.webp)
 
 ## Displaying Selected Genres in a Column
 
@@ -289,4 +289,4 @@ public class MovieColumns
 
 With this configuration, you will see Genre names displayed in the Genre column:
 
-![Formatted Movie Genre List](img/movies-genre-list-formatted.png)
+![Formatted Movie Genre List](img/08-multiple-genres-per-movie/movies-genre-list-formatted.webp)

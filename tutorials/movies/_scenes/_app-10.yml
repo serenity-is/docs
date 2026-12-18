@@ -1,0 +1,60 @@
+# The movie application after chapter 10: the persons, and the cast of a movie.
+# The rows of the cast are not here: a step lists the ones of the movie it opens
+# (dialog: { lists: { CastList: [...] } }).
+
+extends: _app-09
+
+app:
+  menu:
+    Movie Database: { items: { Person: { icon: fa fa-users, page: person } } }
+  pages:
+    person:
+      title: Person
+      path: /MovieDB/Person
+      entity: MovieDB.Person
+      add: New Person
+      columns:
+        - { field: PersonId, title: ID, width: 80, align: right, link: true }
+        - { field: FirstName, title: First Name, width: 279, link: true }
+        - { field: LastName, title: Last Name, width: 279 }
+        - { field: BirthDate, title: Birth Date, width: 102 }
+        - { field: BirthPlace, title: Birth Place, width: 279 }
+        - { field: Gender, title: Gender, width: 80 }
+        - { field: Height, title: Height, width: 80 }
+      rows:
+        - { PersonId: 2, FirstName: Carrie-Anne, LastName: Moss, FullName: Carrie-Anne Moss, BirthDate: 08/21/1967, BirthPlace: "Burnaby, BC, Canada", Gender: Female, Height: 174 }
+        - { PersonId: 1, FirstName: Keanu, LastName: Reeves, FullName: Keanu Reeves, BirthDate: 09/02/1964, BirthPlace: "Beirut, Lebanon", Gender: Male, Height: 186 }
+        - { PersonId: 3, FirstName: Laurence John, LastName: Fishburne, FullName: Laurence John Fishburne, BirthDate: 07/30/1961, BirthPlace: "Augusta, Georgia, US", Gender: Male, Height: 184 }
+  dialogs:
+    person:
+      entity: MovieDB.Person
+      singular: Person
+      nameField: FullName
+      fields:
+        - { name: FirstName, title: First Name, required: true }
+        - { name: LastName, title: Last Name, required: true }
+        - { name: BirthDate, title: Birth Date, editor: date }
+        - { name: BirthPlace, title: Birth Place }
+        - { name: Gender, title: Gender, editor: enum, items: [Male, Female] }
+        - { name: Height, title: Height, editor: integer }
+    movie:
+      fields:
+        CastList:
+          after: Description
+          title: Cast
+          editor: grid
+          entity: MovieDB.MovieCastEditor
+          columns:
+            - { field: PersonFullName, title: Actor/Actress, width: 279, link: true }
+            - { field: Character, title: Character, width: 279, link: true }
+    cast:
+      entity: MovieDB.MovieCastEdit
+      singular: Movie Cast
+      nameField: Character
+      inMemory: true
+      fields:
+        - { name: PersonId, title: Actor/Actress, editor: lookup, required: true, items: [Carrie-Anne Moss, Keanu Reeves, Laurence John Fishburne] }
+        - { name: Character, title: Character }
+  css: >-
+    .s-MovieDB-MovieDialog .caption { width: 150px; }
+    .s-MovieDB-MovieCastEditDialog > .modal-dialog { width: 450px; }

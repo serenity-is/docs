@@ -4,9 +4,10 @@
 #                    pnpm media --id 05-customizing-quick-search --publish
 #
 # The chapter adds sample data with a new migration, then broadens quick search
-# on the server and adds a field selector on the client.
+# on the server and adds a field selector on the client. The application is the
+# mock of _app-05.yml, read from the chapter's application on Serene 10.17.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-05"]
 id: 05-customizing-quick-search
 title: Customizing quick search
 edits: "05"          # the fixture must be built with this profile
@@ -23,17 +24,24 @@ verify:
   MovieRow.cs: Modules/MovieDB/Movie/MovieRow.cs
   MovieGrid.tsx: Modules/MovieDB/Movie/MovieGrid.tsx
 
+# the application before the chapter's edits; the sample movies are there when it
+# is first shown
+app:
+  pages:
+    movie:
+      quickSearch: [Title]
+      quickSearchFields: null
+      columns:
+        Description: { width: 279 }
+
 video:
-  posterAt: 38
+  posterAt: 52
+
+mock: { page: movie }
 
 budgets:
   maxDuration: 75
   maxBytes: 4_000_000
-appStages:
-  - { id: before, edits: 0 }
-  - { id: search, edits: 3 }
-  - { id: fields, edits: 5 }
-  - { id: final, edits: 7 }
 
 steps:
   # 1. add the sample data migration
@@ -120,22 +128,18 @@ steps:
     caption: "Press F5: the migration inserts the sample data"
     hold: 2.0
 
-  - screen: app
-    appStage: before
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    spotlight: ".s-GridContainer, #GridDiv"
+  - screen: mock
+    spotlight: "#GridDiv"
     caption: "Seven sample movies are now in the grid"
     hold: 1.8
 
-  - screen: app
-    appStage: before
+  - screen: mock
     type: Gandalf
     into: ".s-QuickSearchInput"
+    pointerAt: { x: 0.68, y: 0.6 }
     typeSpeed: 55
-    executeSearch: true
-    waitGone: "#GridDiv .slick-row"
-    spotlight: ".s-GridContainer, #GridDiv"
+    mock: { search: { text: Gandalf } }
+    spotlight: "#GridDiv"
     caption: "Title-only search finds no Gandalf yet"
     hold: 2.2
 
@@ -176,21 +180,21 @@ steps:
     caption: "Year gets an exact numeric search"
     hold: 1.2
 
-  - screen: app
-    appStage: search
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
+  - screen: mock
+    mock:
+      search: null
+      app: { pages: { movie: { quickSearch: [Title, Description, Storyline, Year], columns: { Description: { width: 172 } } } } }
+    spotlight: null
     caption: "Reload the Movie grid"
     hold: 1.0
 
-  - screen: app
-    appStage: search
+  - screen: mock
     type: Gandalf
     into: ".s-QuickSearchInput"
+    pointerAt: { x: 0.68, y: 0.6 }
     typeSpeed: 55
-    executeSearch: true
-    waitFor: "#GridDiv .slick-row:has-text('The Lord of the Rings')"
-    spotlight: ".s-GridContainer, #GridDiv"
+    mock: { search: { text: Gandalf } }
+    spotlight: "#GridDiv"
     caption: "Gandalf now finds The Lord of the Rings"
     hold: 2.2
 
@@ -232,26 +236,35 @@ steps:
     caption: "Return the fields the user can choose from"
     hold: 1.8
 
-  - screen: app
-    appStage: fields
-    goto: /MovieDB/Movie
-    click: ".quick-search-field-toggle"
-    waitFor: "#GridDiv .dropdown-item"
-    spotlight: ".quick-search-field-toggle"
-    caption: "A field selector appears next to the search box"
-    hold: 1.6
+  - screen: mock
+    mock:
+      search: null
+      app: { pages: { movie: { quickSearchFields: [Description, Storyline, Year] } } }
+    spotlight: ".s-QuickSearchBar"
+    caption: "A field selector appears in the search box"
+    hold: 1.4
 
-  - screen: app
-    appStage: fields
-    click: '#GridDiv .dropdown-item:text-is("Storyline")'
-    waitFor: "#GridDiv"
+  - screen: mock
+    click: ".quick-search-field-toggle"
+    mock: { search: { open: true } }
+    spotlight: "#GridDiv"
+    caption: "It lists the fields the grid returns"
+    hold: 1.4
+
+  - screen: mock
+    click: '.dropdown-item:text-is("Storyline")'
+    mock: { search: { field: Storyline } }
+    spotlight: "#GridDiv"
+    caption: "Search only Storyline"
+    hold: 0.5
+
+  - screen: mock
     type: ticki
     into: ".s-QuickSearchInput"
+    pointerAt: { x: 0.68, y: 0.6 }
     typeSpeed: 60
-    executeSearch: true
-    # the other rows are what proves the field filter ran at all
-    waitGone: "#GridDiv .slick-row:has-text('The Matrix')"
-    spotlight: ".s-GridContainer, #GridDiv"
+    mock: { search: { field: Storyline, text: ticki } }
+    spotlight: "#GridDiv"
     caption: "Search only Storyline: ticki finds Fight Club"
     hold: 2.2
 
@@ -294,10 +307,8 @@ steps:
     caption: "Use MovieRow.Fields and localized titles"
     hold: 2.4
 
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    spotlight: ".s-GridContainer, #GridDiv"
+  - screen: mock
+    mock: { search: null }
+    spotlight: ".s-QuickSearchBar"
     caption: "The same selector, now built from field and local-text metadata"
     hold: 2.4

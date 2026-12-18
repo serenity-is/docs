@@ -5,8 +5,10 @@
 #
 # The chapter replaces Movie.GenreId with a MovieGenres linking table, generates
 # its row and services, and turns GenreList into a multiple lookup + formatter.
+# The application is the mock of _app-08.yml, read from the chapter's application
+# on Serene 10.17. It starts as chapter 07 leaves it, without the old Genre.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-07"]
 id: 08-multiple-genres-per-movie
 title: Multiple genres per movie
 edits: "08"
@@ -28,20 +30,23 @@ verify:
   MovieForm.cs: Modules/MovieDB/Movie/MovieForm.cs
   MovieColumns.cs: Modules/MovieDB/Movie/MovieColumns.cs
 
+# the first time the application is shown, the single genre is gone
+app:
+  pages: { movie: { columns: { GenreName: null } } }
+  dialogs: { movie: { fields: { GenreId: null } } }
+
 video:
-  posterAt: 96
+  posterAt: 89
+
+mock: { page: movie, scroll: end }
 
 budgets:
   maxDuration: 130
   maxBytes: 6_000_000
 
+# the state of the project the result is compared with (verifyStage)
 appStages:
-  - id: removed
-    edits: 5
-  - id: list
-    edits: 9
-  - id: formatted
-    edits: 10
+  - { id: formatted, edits: 10 }
 
 steps:
   # 1. add the MovieGenres migration
@@ -171,10 +176,7 @@ steps:
     hold: 0.9
 
   # 3. verify the page still works before adding the new mapping
-  - screen: app
-    appStage: removed
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
+  - screen: mock
     spotlight: "#GridDiv"
     caption: "The Movies page still works, without the old Genre column"
     hold: 2.2
@@ -330,27 +332,35 @@ steps:
     hold: 1.0
 
   # 6. show the multiple lookup before formatting
-  - screen: app
-    appStage: list
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
+  - screen: mock
+    mock:
+      app:
+        pages: { movie: { columns: { GenreList: { title: Genres, width: 225 } } } }
+        dialogs:
+          movie:
+            fields:
+              GenreList: { title: Genres, editor: lookup, multiple: true, items: [Action, Comedy, Documentary, Drama, Fantasy, Sci-fi] }
     spotlight: "#GridDiv"
     caption: "GenreList holds raw ids, not names, so the grid needs a formatter"
     hold: 2.0
 
-  - screen: app
-    appStage: list
-    click: .add-button
-    waitFor: .s-MovieDialog
-    spotlight: ".s-MovieDialog [name=GenreList]"
+  - screen: mock
+    mock: { scroll: null }
+    spotlight: "#GridDiv"
+    caption: "Open a movie"
+    hold: 0.4
+
+  - screen: mock
+    click: '#GridDiv a:text-is("The Matrix")'
+    mock: { dialog: { id: movie, record: 1 } }
+    spotlight: ".s-MovieDialog .field.GenreList"
     caption: "The form now accepts multiple genres"
     hold: 1.2
 
-  - screen: app
-    appStage: list
-    select2: { input: ".s-MovieDialog [name=GenreList]" }
-    spotlight: ".select2-drop-active"
+  - screen: mock
+    click: ".field.GenreList .select2-choices"
+    mock: { dialog: { id: movie, record: 1, lookup: GenreList } }
+    spotlight: ".s-MovieDialog"
     caption: "Any number of genres can be picked, and removed again"
     hold: 2.4
 
@@ -428,42 +438,50 @@ steps:
     caption: "Use GenreListFormatter for the GenreList column"
     hold: 1.1
 
-  - screen: app
-    appStage: formatted
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
+  - screen: mock
+    mock: { dialog: null }
+    spotlight: null
     caption: "The grid is ready for genre names"
     hold: 1.2
 
-  - screen: app
-    appStage: formatted
-    click: "#GridDiv a:has-text('Fight Club')"
-    waitFor: .s-MovieDialog
+  - screen: mock
+    click: '#GridDiv a:text-is("Fight Club")'
+    mock: { dialog: { id: movie, record: 7 } }
     caption: "Add a few genres to Fight Club"
-    hold: 1.4
+    hold: 1.0
 
-  - screen: app
-    appStage: formatted
-    select2: { input: "[name=GenreList]", text: "Action" }
+  - screen: mock
+    click: ".field.GenreList .select2-choices"
+    mock: { dialog: { id: movie, record: 7, lookup: GenreList } }
     caption: "Choose Action"
-    hold: 1.0
+    captionPosition: top
+    hold: 0.5
 
-  - screen: app
-    appStage: formatted
-    select2: { input: "[name=GenreList]", text: "Drama" }
+  - screen: mock
+    click: '.select2-result-label:text-is("Action")'
+    mock: { dialog: { id: movie, record: 7, values: { GenreList: Action }, focus: GenreList } }
+    hold: 0.5
+
+  - screen: mock
+    click: ".field.GenreList .select2-choices"
+    mock: { dialog: { id: movie, record: 7, values: { GenreList: Action }, lookup: GenreList } }
     caption: "And Drama"
+    captionPosition: top
+    hold: 0.5
+
+  - screen: mock
+    click: '.select2-result-label:text-is("Drama")'
+    mock: { dialog: { id: movie, record: 7, values: { GenreList: "Action, Drama" }, focus: GenreList } }
+    hold: 0.8
+
+  - screen: mock
+    click: ".s-MovieDialog .save-and-close-button"
+    mock: { dialog: null, app: { pages: { movie: { rows: { 7: { GenreList: "Action, Drama" } } } } } }
+    caption: "Save the movie with both genres"
     hold: 1.0
 
-  - screen: app
-    appStage: formatted
-    click: .s-MovieDialog .save-and-close-button
-    waitGone: .s-MovieDialog
-    caption: "Save the movie with both genres"
-    hold: 2.0
-
-  - screen: app
-    appStage: formatted
-    scroll: { selector: "#GridDiv .slick-viewport", left: 10000 }
+  - screen: mock
+    mock: { scroll: end }
     spotlight: "#GridDiv"
     caption: "The grid now shows genre names instead of IDs"
     hold: 2.4

@@ -5,8 +5,10 @@
 #
 # The chapter starts with the built-in QuickFilter for a LinkingSetRelation,
 # then replaces its request with a custom MovieListRequest and EXISTS filter.
+# The application is the mock of _app-09.yml, read from the chapter's application
+# on Serene 10.17. Fight Club has its genres since chapter 08.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-09"]
 id: 09-filtering-with-multiple-genres
 title: Filtering with multiple genres
 edits: "09"
@@ -31,12 +33,15 @@ verify:
   MovieGrid.tsx: Modules/MovieDB/Movie/MovieGrid.tsx
 
 video:
-  posterAt: 56
+  posterAt: 45.5
+
+mock: { page: movie }
 
 budgets:
   maxDuration: 110
   maxBytes: 5_000_000
 
+# the state of the project the result is compared with (verifyStage)
 appStages:
   - id: final
     edits: 8
@@ -60,6 +65,26 @@ steps:
     spotlight: null
     caption: "Enable the Genres quick filter"
     hold: 1.2
+
+  # 2. it works as is, as LinkingSetRelation handles the request
+  - screen: mock
+    spotlight: "#GridDiv"
+    caption: "The list now has a Genres filter"
+    hold: 1.0
+
+  - screen: mock
+    click: ".quick-filter-item .select2-choices"
+    mock: { filter: { lookup: GenreList } }
+    spotlight: "#GridDiv"
+    caption: "Choose Action"
+    hold: 0.6
+
+  - screen: mock
+    click: '.select2-result-label:text-is("Action")'
+    mock: { filter: { values: { GenreList: Action }, lookup: null, focus: GenreList } }
+    spotlight: "#GridDiv"
+    caption: "LinkingSetRelation filters the list for us"
+    hold: 1.8
 
   # 3. declare a custom list request
   - treeScroll: top
@@ -225,49 +250,28 @@ steps:
     hold: 1.8
 
   # 7. run the custom filter
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv"
-    caption: "Start the custom-filter build"
-    hold: 1.2
-
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('Fight Club')"
-    waitFor: .s-MovieDialog
-    caption: "Give Fight Club genres again"
+  - screen: mock
+    mock: { filter: null }
+    spotlight: "#GridDiv"
+    caption: "Try the filter again, now with the custom request"
     hold: 1.0
 
-  - screen: app
-    appStage: final
-    select2: { input: "[name=GenreList]", text: "Action" }
-    caption: "Action"
-    hold: 0.7
-
-  - screen: app
-    appStage: final
-    select2: { input: "[name=GenreList]", text: "Drama" }
-    caption: "Drama"
-    hold: 0.7
-
-  - screen: app
-    appStage: final
-    click: .s-MovieDialog .save-and-close-button
-    waitGone: .s-MovieDialog
-    caption: "Save the movie"
-    hold: 1.3
-
-  - screen: app
-    appStage: final
-    select2: { input: "input[id$='QuickFilter_GenreList']", text: "Action" }
-    waitFor: "#GridDiv"
-    caption: "The custom request filters by MovieGenres"
-    hold: 1.8
-
-  - screen: app
-    appStage: final
-    scroll: { selector: "#GridDiv .slick-viewport", left: 0 }
+  - screen: mock
+    click: ".quick-filter-item .select2-choices"
+    mock: { filter: { lookup: GenreList } }
     spotlight: "#GridDiv"
-    caption: "Only Fight Club remains in the grid"
+    caption: "Choose Action"
+    hold: 0.6
+
+  - screen: mock
+    click: '.select2-result-label:text-is("Action")'
+    mock: { filter: { values: { GenreList: Action }, lookup: null, focus: GenreList } }
+    spotlight: "#GridDiv"
+    caption: "The custom request filters by MovieGenres"
+    hold: 1.4
+
+  - screen: mock
+    mock: { filter: { values: { GenreList: Action }, focus: null }, scroll: end }
+    spotlight: "#GridDiv"
+    caption: "Only Fight Club has the Action genre"
     hold: 2.2

@@ -1,9 +1,11 @@
 # Storyboard for tutorials/movies/10-keeping-record-of-the-cast.md
 # Fixture: pnpm media app-fixture --scenario ../web/Docs/tutorials/movies/_scenes/10-keeping-record-of-the-cast.yml --stages --force
 # Render: pnpm media --id 10-keeping-record-of-the-cast --publish
-# The editor, lookup and master/detail behavior run in the real fixture app.
+# The application is the mock of _app-10.yml, read from the chapter's application
+# on Serene 10.17. Neo is added with the manual handlers, so he is already there
+# when MasterDetailRelation takes over.
 
-extends: "_defaults"
+extends: ["_defaults", "_app-10"]
 id: 10-keeping-record-of-the-cast
 title: Keeping record of the cast
 edits: "10"
@@ -66,10 +68,11 @@ verify:
   MovieRetrieveHandler.cs: Modules/MovieDB/Movie/RequestHandlers/MovieRetrieveHandler.cs
   MovieSaveHandler.cs: Modules/MovieDB/Movie/RequestHandlers/MovieSaveHandler.cs
 
-video: { width: 1400, height: 900, fps: 24, tail: 0.8, posterAt: 158 }
+video: { width: 1400, height: 900, fps: 24, tail: 0.8, posterAt: 132 }
+mock: { page: person }
 budgets: { maxDuration: 210, maxBytes: 8000000 }
+# the state of the project the result is compared with (verifyStage)
 appStages:
-  - { id: manual, edits: 22 }
   - { id: final, edits: 27 }
 
 steps:
@@ -297,18 +300,16 @@ steps:
     hold: 1.0
 
   # See the generated Person page and full-name title in the real app.
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Person
-    waitFor: "#GridDiv a:has-text('Carrie-Anne')"
+  - screen: mock
+    spotlight: "#GridDiv"
     caption: "The Person page displays the Gender enumeration"
     hold: 1.2
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('Carrie-Anne')"
-    waitFor: .s-PersonDialog
+  - screen: mock
+    click: '#GridDiv a:text-is("Carrie-Anne")'
+    mock: { dialog: { id: person, record: 2 } }
+    spotlight: null
     caption: "FullName becomes the dialog title"
-    hold: 1.3
+    hold: 1.5
 
   # Use an in-memory grid and dialog for cast entries.
   - treeScroll: top
@@ -604,53 +605,56 @@ steps:
     hold: 1.4
 
   # Exercise the manual handlers before replacing them.
-  - screen: app
-    appStage: manual
-    goto: /MovieDB/Movie
-    waitFor: "#GridDiv a:has-text('The Matrix')"
+  - screen: mock
+    mock: { page: movie, dialog: null }
+    spotlight: "#GridDiv"
     caption: "Try the manual save and retrieve handlers"
     hold: 1.0
-  - screen: app
-    appStage: manual
-    click: "#GridDiv a:has-text('The Matrix')"
-    waitFor: .s-MovieDialog
+  - screen: mock
+    click: '#GridDiv a:text-is("The Matrix")'
+    mock: { dialog: { id: movie, record: 1, lists: { CastList: [] } } }
+    spotlight: null
     caption: "Open The Matrix"
-    hold: 0.8
-  - screen: app
-    appStage: manual
-    click: .s-MovieDialog .add-button
-    waitFor: .s-MovieCastEditDialog
-    caption: "Add Neo"
+    hold: 0.9
+  - screen: mock
+    click: ".field.CastList .add-button"
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [] } }, { id: cast, list: CastList, new: true }] }
+    spotlight: null
+    caption: "The cast editor opens its own dialog"
     hold: 0.7
-  - screen: app
-    appStage: manual
-    select2: { input: ".s-MovieCastEditDialog [name=PersonId]", text: "Keanu Reeves", multi: false }
+  - screen: mock
+    click: ".s-MovieCastEditDialog .select2-choice"
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [] } }, { id: cast, list: CastList, new: true, lookup: PersonId }] }
     caption: "Choose Keanu Reeves"
-    hold: 0.6
-  - screen: app
-    appStage: manual
+    hold: 0.5
+  - screen: mock
+    click: '.select2-result-label:text-is("Keanu Reeves")'
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [] } }, { id: cast, list: CastList, new: true, values: { PersonId: Keanu Reeves }, focus: PersonId }] }
+    hold: 0.5
+  - screen: mock
+    click: ".s-MovieCastEditDialog [name=Character]"
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [] } }, { id: cast, list: CastList, new: true, values: { PersonId: Keanu Reeves, Character: Neo }, focus: Character }] }
     type: Neo
+    typeSpeed: 12
     into: ".s-MovieCastEditDialog [name=Character]"
-    caption: "Enter the character"
+    caption: "He plays Neo"
     hold: 0.6
-  - screen: app
-    appStage: manual
-    click: .s-MovieCastEditDialog .save-and-close-button
-    waitGone: .s-MovieCastEditDialog
-    caption: "Add the cast row"
-    hold: 0.8
-  - screen: app
-    appStage: manual
-    click: .s-MovieDialog .save-and-close-button
-    waitGone: .s-MovieDialog
+  - screen: mock
+    click: ".s-MovieCastEditDialog .save-and-close-button"
+    mock: { dialog: { id: movie, record: 1, focus: CastList, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } } }
+    caption: "The cast grid displays the actor's full name"
+    hold: 1.2
+  - screen: mock
+    click: ".s-MovieDialog .save-and-close-button"
+    mock: { dialog: null }
     caption: "Save the movie and its cast"
     hold: 0.8
-  - screen: app
-    appStage: manual
-    click: "#GridDiv a:has-text('The Matrix')"
-    waitFor: ".s-MovieDialog .slick-cell:has-text('Keanu Reeves')"
+  - screen: mock
+    click: '#GridDiv a:text-is("The Matrix")'
+    mock: { dialog: { id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } } }
+    spotlight: null
     caption: "The retrieve handler reloads the cast"
-    hold: 1.5
+    hold: 1.6
 
   # The behavior replaces the three request-handler overrides.
   - open: MovieSaveHandler.cs
@@ -708,79 +712,53 @@ steps:
     hold: 1.4
 
   # Exercise real master/detail persistence.
-  - screen: app
-    appStage: final
-    goto: /MovieDB/Movie
-    waitFor: '#GridDiv'
-    caption: "Open The Matrix to edit its cast"
-    hold: 1.2
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('The Matrix')"
-    waitFor: .s-MovieDialog
-    caption: "Add a cast member"
+  - screen: mock
+    mock: { dialog: null }
+    spotlight: "#GridDiv"
+    caption: "Now with MasterDetailRelation"
     hold: 1.0
-  - screen: app
-    appStage: final
-    click: .s-MovieDialog .add-button
-    waitFor: .s-MovieCastEditDialog
-    caption: "The cast editor opens a detail dialog"
-    hold: 0.9
-  - screen: app
-    appStage: final
-    select2: { input: ".s-MovieCastEditDialog [name=PersonId]", text: "Keanu Reeves", multi: false }
-    caption: "Choose Keanu Reeves"
-    hold: 0.8
-  - screen: app
-    appStage: final
-    type: Neo
-    into: ".s-MovieCastEditDialog [name=Character]"
-    caption: "He plays Neo"
-    hold: 0.7
-  - screen: app
-    appStage: final
-    click: .s-MovieCastEditDialog .save-and-close-button
-    waitGone: .s-MovieCastEditDialog
-    caption: "The cast grid displays the actor's full name"
+  - screen: mock
+    click: '#GridDiv a:text-is("The Matrix")'
+    mock: { dialog: { id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } } }
+    spotlight: null
+    caption: "Neo is still loaded, now by the behavior"
     hold: 1.3
-  - screen: app
-    appStage: final
-    click: .s-MovieDialog .add-button
-    waitFor: .s-MovieCastEditDialog
+  - screen: mock
+    click: ".field.CastList .add-button"
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } }, { id: cast, list: CastList, new: true }] }
+    spotlight: null
     caption: "Add Trinity too"
     hold: 0.7
-  - screen: app
-    appStage: final
-    select2: { input: ".s-MovieCastEditDialog [name=PersonId]", text: "Carrie-Anne Moss", multi: false }
+  - screen: mock
+    click: ".s-MovieCastEditDialog .select2-choice"
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } }, { id: cast, list: CastList, new: true, lookup: PersonId }] }
     caption: "Choose Carrie-Anne Moss"
-    hold: 0.7
-  - screen: app
-    appStage: final
+    hold: 0.5
+  - screen: mock
+    click: '.select2-result-label:text-is("Carrie-Anne Moss")'
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } }, { id: cast, list: CastList, new: true, values: { PersonId: Carrie-Anne Moss }, focus: PersonId }] }
+    hold: 0.5
+  - screen: mock
+    click: ".s-MovieCastEditDialog [name=Character]"
+    mock: { dialog: [{ id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }] } }, { id: cast, list: CastList, new: true, values: { PersonId: Carrie-Anne Moss, Character: Trinity }, focus: Character }] }
     type: Trinity
+    typeSpeed: 12
     into: ".s-MovieCastEditDialog [name=Character]"
     caption: "Enter the character"
-    hold: 0.7
-  - screen: app
-    appStage: final
-    click: .s-MovieCastEditDialog .save-and-close-button
-    waitGone: .s-MovieCastEditDialog
-    caption: "Both cast entries are still in memory"
+    hold: 0.6
+  - screen: mock
+    click: ".s-MovieCastEditDialog .save-and-close-button"
+    mock: { dialog: { id: movie, record: 1, focus: CastList, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }, { PersonFullName: Carrie-Anne Moss, Character: Trinity }] } } }
+    caption: "She is only in memory until the movie is saved"
     hold: 1.2
-  - screen: app
-    appStage: final
-    click: .s-MovieDialog .save-and-close-button
-    waitGone: .s-MovieDialog
+  - screen: mock
+    click: ".s-MovieDialog .save-and-close-button"
+    mock: { dialog: null }
     caption: "Save the movie and its cast together"
-    hold: 1.2
-  - screen: app
-    appStage: final
-    click: "#GridDiv a:has-text('The Matrix')"
-    waitFor: .s-MovieDialog
-    caption: "Reopen The Matrix"
-    hold: 1.0
-  - screen: app
-    appStage: final
-    waitFor: ".s-MovieDialog .slick-cell:has-text('Keanu Reeves')"
-    spotlight: ".s-MovieDialog"
+    hold: 0.9
+  - screen: mock
+    click: '#GridDiv a:text-is("The Matrix")'
+    mock: { dialog: { id: movie, record: 1, lists: { CastList: [{ PersonFullName: Keanu Reeves, Character: Neo }, { PersonFullName: Carrie-Anne Moss, Character: Trinity }] } } }
+    spotlight: null
     caption: "The cast was saved and loaded with the movie"
-    hold: 2.2
+    hold: 2.4

@@ -6,8 +6,8 @@ This tutorial will guide you through the process of creating an editing interfac
 
 ## Creating a New Project Named "MovieTutorial"
 
-<video alt="Creating Project Animation" controls>
-  <source src="img/00-introduction.mp4" type="video/mp4" />
+<video alt="Creating Project Animation" controls preload="metadata" poster="img/00-introduction/00-introduction-poster.webp" data-scene="img/00-introduction/00-introduction.scene.json">
+  <source src="img/00-introduction/00-introduction.mp4" type="video/mp4" />
 </video>
 
 To start a new project, launch Visual Studio and click "Create a New Project" on the welcome screen.
@@ -16,23 +16,23 @@ If you are already in the Integrated Development Environment (IDE) and not on th
 
 In the "Create a New Project" dialog, type "Serene" into the search input:
 
-![VS New Project Search](img/vs_new_search.png)
+![VS New Project Search](img/00-introduction/vs_new_search.webp)
 
 Select the "Serene" template and click the "Next" button located at the bottom right.
 
-![VS New Project Serene](img/vs_new_serene.png)
+![VS New Project Serene](img/00-introduction/vs_new_serene.webp)
 
 In the "Configure your new project" dialog, enter "MovieTutorial" as the project name and click the "Next" button once more.
 
-![VS New Project Name](img/vs_new_project_name.png)
+![VS New Project Name](img/00-introduction/vs_new_project_name.webp)
 
 An "Additional information" dialog will appear. This is where you can choose to exclude some demo modules, but for now, leave them as they are and click the "Create" button to proceed.
 
-![VS Additional Information Dialog](img/vs_new_feature_select.png)
+![VS Additional Information Dialog](img/00-introduction/vs_new_feature_select.webp)
 
 In the Solution Explorer, you should now see a project named "MovieTutorial.Web."
 
-![VS New Serene Solution](img/vs_new_serene_solution.png)
+![VS New Serene Solution](img/00-introduction/vs_new_serene_solution.webp)
 
 MovieTutorial.Web is an ASP.NET Core project that contains server-side code as well as static resources like CSS files, images, and more. It also includes a tsconfig.json file at the root, indicating that it is a TypeScript project.
 

@@ -4,8 +4,8 @@
 
 After confirming the existence of the `Movie` table in the database, you can use the Serenity Code Generator (`dotnet sergen`) to create the initial editing interface.
 
-<video alt="Generating Code for Movie Table Animation" controls preload="metadata" poster="img/02-generating-code-for-movie-table-poster.png">
-  <source src="img/02-generating-code-for-movie-table.mp4" type="video/mp4" />
+<video alt="Generating Code for Movie Table Animation" controls preload="metadata" poster="img/02-generating-code-for-movie-table/02-generating-code-for-movie-table-poster.webp" data-scene="img/02-generating-code-for-movie-table/02-generating-code-for-movie-table.scene.json">
+  <source src="img/02-generating-code-for-movie-table/02-generating-code-for-movie-table.mp4" type="video/mp4" />
 </video>
 
 Since ASP.NET Core offers cross-platform support, the .NET version of Sergen can run on macOS, Linux, and Windows. It currently has a console-based user interface.
@@ -111,8 +111,8 @@ You can now exit the command prompt and return to Visual Studio to continue your
 
 ## After Generating Code
 
-<video alt="Running the application and managing movies" controls preload="metadata" poster="img/02b-running-the-application-poster.png">
-  <source src="img/02b-running-the-application.mp4" type="video/mp4" />
+<video alt="Running the application and managing movies" controls preload="metadata" poster="img/02-generating-code-for-movie-table/02b-running-the-application-poster.webp" data-scene="img/02-generating-code-for-movie-table/02b-running-the-application.scene.json">
+  <source src="img/02-generating-code-for-movie-table/02b-running-the-application.mp4" type="video/mp4" />
 </video>
 
 1. **REBUILD the Solution** to ensure all changes are applied correctly.
@@ -125,7 +125,7 @@ You can now exit the command prompt and return to Visual Studio to continue your
 
 5. Click to expand it and select **Movie** to open our first generated page.
 
-![Movies First Generation](img/movie_first_gen_nav.png)
+![Movies First Generation](img/02-generating-code-for-movie-table/movie_first_gen_nav.webp)
 
 Now, try adding a new movie, and then attempt to update and delete it.
 

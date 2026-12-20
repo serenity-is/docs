@@ -10,6 +10,7 @@ Base payload for all grid events; carries the originating grid reference.
 
 - [`ArgsColumn`](ArgsColumn.md)
 - [`ArgsDrag`](ArgsDrag.md)
+- [`ArgsHeaderGroupNode`](ArgsHeaderGroupNode.md)
 - [`ArgsSort`](ArgsSort.md)
 - [`ArgsSelectedRowsChange`](ArgsSelectedRowsChange.md)
 - [`ArgsScroll`](ArgsScroll.md)

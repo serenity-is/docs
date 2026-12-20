@@ -2,7 +2,7 @@
 
 # Interface: Column\<TItem\>
 
-Defined in: [src/core/column.ts:10](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L10)
+Defined in: [src/core/column.ts:24](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L24)
 
 Definition of a single grid column.
 
@@ -20,7 +20,7 @@ Row item type the column belongs to.
 
 > `optional` **asyncPostRender**: [`AsyncPostRender`](../type-aliases/AsyncPostRender.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:12](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L12)
+Defined in: [src/core/column.ts:26](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L26)
 
 Async post-render hook invoked after the cell node is attached to the DOM.
 
@@ -30,7 +30,7 @@ Async post-render hook invoked after the cell node is attached to the DOM.
 
 > `optional` **asyncPostRenderCleanup**: [`AsyncPostCleanup`](../type-aliases/AsyncPostCleanup.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:14](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L14)
+Defined in: [src/core/column.ts:28](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L28)
 
 Cleanup counterpart to `asyncPostRender`; called before the node is removed or re-rendered.
 
@@ -40,7 +40,7 @@ Cleanup counterpart to `asyncPostRender`; called before the node is removed or r
 
 > `optional` **baseWidth**: `number`
 
-Defined in: [src/core/column.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L75)
+Defined in: [src/core/column.ts:94](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L94)
 
 Width of the column before fitting with `forceFitLimits`; managed internally. Use `getColumnBaseWidth`
 to read it, as it is out of date when the width changed after fitting.
@@ -51,7 +51,7 @@ to read it, as it is out of date when the width changed after fitting.
 
 > `optional` **behavior**: `any`
 
-Defined in: [src/core/column.ts:16](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L16)
+Defined in: [src/core/column.ts:30](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L30)
 
 Arbitrary behavior token consumed by plugins (e.g. `"selectAndMove"`).
 
@@ -61,7 +61,7 @@ Arbitrary behavior token consumed by plugins (e.g. `"selectAndMove"`).
 
 > `optional` **cannotTriggerInsert**: `boolean`
 
-Defined in: [src/core/column.ts:18](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L18)
+Defined in: [src/core/column.ts:32](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L32)
 
 When `true`, editing this column cannot trigger insertion of a new row.
 
@@ -71,7 +71,7 @@ When `true`, editing this column cannot trigger insertion of a new row.
 
 > `optional` **cssClass**: `string`
 
-Defined in: [src/core/column.ts:20](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L20)
+Defined in: [src/core/column.ts:34](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L34)
 
 CSS class(es) applied to every body cell in this column.
 
@@ -81,7 +81,7 @@ CSS class(es) applied to every body cell in this column.
 
 > `optional` **defaultSortAsc**: `boolean`
 
-Defined in: [src/core/column.ts:22](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L22)
+Defined in: [src/core/column.ts:36](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L36)
 
 Default sort direction for this column; `true` means ascending.
 
@@ -91,7 +91,7 @@ Default sort direction for this column; `true` means ascending.
 
 > `optional` **editor**: [`EditorClass`](EditorClass.md)
 
-Defined in: [src/core/column.ts:24](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L24)
+Defined in: [src/core/column.ts:38](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L38)
 
 Editor class used when the cell enters edit mode.
 
@@ -101,7 +101,7 @@ Editor class used when the cell enters edit mode.
 
 > `optional` **editorFixedDecimalPlaces**: `number`
 
-Defined in: [src/core/column.ts:26](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L26)
+Defined in: [src/core/column.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L40)
 
 Fixed number of decimal places the editor should preserve (if applicable).
 
@@ -111,7 +111,7 @@ Fixed number of decimal places the editor should preserve (if applicable).
 
 > `optional` **field**: `string`
 
-Defined in: [src/core/column.ts:28](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L28)
+Defined in: [src/core/column.ts:42](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L42)
 
 Property name on `TItem` that this column is bound to.
 
@@ -121,7 +121,7 @@ Property name on `TItem` that this column is bound to.
 
 > `optional` **fitFixed**: `boolean`
 
-Defined in: [src/core/column.ts:79](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L79)
+Defined in: [src/core/column.ts:98](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L98)
 
 Whether the user resized the column, so fitting with `forceFitLimits` keeps its width; managed internally.
 
@@ -131,7 +131,7 @@ Whether the user resized the column, so fitting with `forceFitLimits` keeps its 
 
 > `optional` **fittedWidth**: `number`
 
-Defined in: [src/core/column.ts:77](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L77)
+Defined in: [src/core/column.ts:96](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L96)
 
 Width that fitting with `forceFitLimits` last gave the column; managed internally.
 
@@ -141,7 +141,7 @@ Width that fitting with `forceFitLimits` last gave the column; managed internall
 
 > `optional` **focusable**: `boolean`
 
-Defined in: [src/core/column.ts:32](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L32)
+Defined in: [src/core/column.ts:46](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L46)
 
 Whether cells in this column can receive focus. Defaults to `true`.
 
@@ -151,7 +151,7 @@ Whether cells in this column can receive focus. Defaults to `true`.
 
 > `optional` **footerCssClass**: `string`
 
-Defined in: [src/core/column.ts:34](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L34)
+Defined in: [src/core/column.ts:48](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L48)
 
 CSS class(es) applied to footer row cells in this column.
 
@@ -161,7 +161,7 @@ CSS class(es) applied to footer row cells in this column.
 
 > `optional` **format**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:44](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L44)
+Defined in: [src/core/column.ts:58](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L58)
 
 Modern formatter for body cells. Prefer this over the deprecated `formatter`.
 
@@ -171,7 +171,7 @@ Modern formatter for body cells. Prefer this over the deprecated `formatter`.
 
 > `optional` **formatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:49](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L49)
+Defined in: [src/core/column.ts:63](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L63)
 
 Legacy formatter for body cells.
 
@@ -185,7 +185,7 @@ Use [Column.format](#format) instead.
 
 > `optional` **frozen**: `boolean` \| `"end"` \| `"start"`
 
-Defined in: [src/core/column.ts:30](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L30)
+Defined in: [src/core/column.ts:44](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L44)
 
 Freezing / pinning of the column. `true`/`"start"` pins to the start side, `"end"` to the end side.
 
@@ -195,7 +195,7 @@ Freezing / pinning of the column. `true`/`"start"` pins to the start side, `"end
 
 > `optional` **groupTotalsFormat**: (`ctx`) => [`FormatterResult`](../type-aliases/FormatterResult.md)
 
-Defined in: [src/core/column.ts:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L51)
+Defined in: [src/core/column.ts:65](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L65)
 
 Formatter used to render group-totals rows for this column.
 
@@ -215,7 +215,7 @@ Formatter used to render group-totals rows for this column.
 
 > `optional` **groupTotalsFormatter**: (`totals?`, `column?`, `grid?`) => `string`
 
-Defined in: [src/core/column.ts:56](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L56)
+Defined in: [src/core/column.ts:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L70)
 
 Legacy group-totals formatter.
 
@@ -247,9 +247,20 @@ Use [Column.groupTotalsFormat](#grouptotalsformat) instead.
 
 > `optional` **headerCssClass**: `string`
 
-Defined in: [src/core/column.ts:58](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L58)
+Defined in: [src/core/column.ts:72](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L72)
 
 CSS class(es) applied to the header cell.
+
+***
+
+### headerGroups?
+
+> `optional` **headerGroups**: [`ColumnGroup`](ColumnGroup.md)[]
+
+Defined in: [src/core/column.ts:77](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L77)
+
+The groups that the column is in, from the outermost one, each with a header over the adjacent columns that share it.
+A column that is moved away from the others has the header of the group for itself. `TreeColumns` sets them from nested columns.
 
 ***
 
@@ -257,7 +268,7 @@ CSS class(es) applied to the header cell.
 
 > `optional` **id**: `string`
 
-Defined in: [src/core/column.ts:60](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L60)
+Defined in: [src/core/column.ts:79](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L79)
 
 Unique column identifier. Auto-generated from `field` or a fallback if omitted.
 
@@ -267,7 +278,7 @@ Unique column identifier. Auto-generated from `field` or a fallback if omitted.
 
 > `optional` **maxWidth**: `any`
 
-Defined in: [src/core/column.ts:62](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L62)
+Defined in: [src/core/column.ts:81](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L81)
 
 Maximum pixel width the column may be resized to.
 
@@ -277,7 +288,7 @@ Maximum pixel width the column may be resized to.
 
 > `optional` **minFitWidth**: `number`
 
-Defined in: [src/core/column.ts:84](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L84)
+Defined in: [src/core/column.ts:103](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L103)
 
 Width in pixels that fitting with `forceFitLimits` does not shrink this column below, on top of the limits of the
 grid, e.g. the width its values need. Unlike `minWidth`, the user can still make the column narrower.
@@ -288,7 +299,7 @@ grid, e.g. the width its values need. Unlike `minWidth`, the user can still make
 
 > `optional` **minWidth**: `number`
 
-Defined in: [src/core/column.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L64)
+Defined in: [src/core/column.ts:83](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L83)
 
 Minimum pixel width the column may be resized to.
 
@@ -298,7 +309,7 @@ Minimum pixel width the column may be resized to.
 
 > `optional` **name**: `string`
 
-Defined in: [src/core/column.ts:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L66)
+Defined in: [src/core/column.ts:85](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L85)
 
 Display name shown in the header. Defaults to a titleized form of `field`/`id`.
 
@@ -308,7 +319,7 @@ Display name shown in the header. Defaults to a titleized form of `field`/`id`.
 
 > `optional` **nameFormat**: (`ctx`) => [`FormatterResult`](../type-aliases/FormatterResult.md)
 
-Defined in: [src/core/column.ts:68](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L68)
+Defined in: [src/core/column.ts:87](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L87)
 
 Formatter used to render the header `name` content.
 
@@ -328,7 +339,7 @@ Formatter used to render the header `name` content.
 
 > `optional` **previousWidth**: `number`
 
-Defined in: [src/core/column.ts:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L70)
+Defined in: [src/core/column.ts:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L89)
 
 Previous width before the last resize; managed internally for `forceFitColumns`.
 
@@ -338,7 +349,7 @@ Previous width before the last resize; managed internally for `forceFitColumns`.
 
 > `optional` **referencedFields**: `string`[]
 
-Defined in: [src/core/column.ts:86](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L86)
+Defined in: [src/core/column.ts:105](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L105)
 
 Extra field names the column depends on (besides `field`), used for dirty tracking.
 
@@ -348,7 +359,7 @@ Extra field names the column depends on (besides `field`), used for dirty tracki
 
 > `optional` **rerenderOnResize**: `boolean`
 
-Defined in: [src/core/column.ts:88](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L88)
+Defined in: [src/core/column.ts:107](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L107)
 
 When `true`, cells are re-rendered on column resize.
 
@@ -358,7 +369,7 @@ When `true`, cells are re-rendered on column resize.
 
 > `optional` **resizable**: `boolean`
 
-Defined in: [src/core/column.ts:90](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L90)
+Defined in: [src/core/column.ts:109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L109)
 
 Whether the column can be resized by dragging its header border.
 
@@ -368,7 +379,7 @@ Whether the column can be resized by dragging its header border.
 
 > `optional` **selectable**: `boolean`
 
-Defined in: [src/core/column.ts:92](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L92)
+Defined in: [src/core/column.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L111)
 
 Whether cells in this column can be selected.
 
@@ -378,7 +389,7 @@ Whether cells in this column can be selected.
 
 > `optional` **skipGroupCell**: `boolean`
 
-Defined in: [src/core/column.ts:42](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L42)
+Defined in: [src/core/column.ts:56](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L56)
 
 Whether the column is skipped when finding the column a group cell starts at, which is also
 the column the data rows of a group are indented in. Set it for the columns that are not part
@@ -392,7 +403,7 @@ cell. Summary columns are skipped as well, see `GroupItemMetadataProvider.hasSum
 
 > `optional` **sortable**: `boolean`
 
-Defined in: [src/core/column.ts:96](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L96)
+Defined in: [src/core/column.ts:115](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L115)
 
 Whether clicking the header sorts by this column.
 
@@ -402,7 +413,7 @@ Whether clicking the header sorts by this column.
 
 > `optional` **sortOrder**: `number`
 
-Defined in: [src/core/column.ts:98](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L98)
+Defined in: [src/core/column.ts:117](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L117)
 
 Sort priority when multiple columns are sorted; lower numbers sort first.
 
@@ -412,7 +423,7 @@ Sort priority when multiple columns are sorted; lower numbers sort first.
 
 > `optional` **tabbable**: `boolean`
 
-Defined in: [src/core/column.ts:94](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L94)
+Defined in: [src/core/column.ts:113](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L113)
 
 Whether cells in this column participate in tab navigation.
 
@@ -422,7 +433,7 @@ Whether cells in this column participate in tab navigation.
 
 > `optional` **toolTip**: `string`
 
-Defined in: [src/core/column.ts:100](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L100)
+Defined in: [src/core/column.ts:119](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L119)
 
 Tooltip text for the header cell.
 
@@ -432,7 +443,7 @@ Tooltip text for the header cell.
 
 > `optional` **validator**: (`value`, `editorArgs?`) => [`ValidationResult`](ValidationResult.md)
 
-Defined in: [src/core/column.ts:107](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L107)
+Defined in: [src/core/column.ts:126](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L126)
 
 Optional validator invoked by the editor.
 
@@ -462,7 +473,7 @@ Validation result indicating validity and an optional message.
 
 > `optional` **visible**: `boolean`
 
-Defined in: [src/core/column.ts:109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L109)
+Defined in: [src/core/column.ts:128](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L128)
 
 Whether the column is currently visible. Columns with `visible: false` are hidden but retained.
 
@@ -472,6 +483,6 @@ Whether the column is currently visible. Columns with `visible: false` are hidde
 
 > `optional` **width**: `number`
 
-Defined in: [src/core/column.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L111)
+Defined in: [src/core/column.ts:130](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L130)
 
 Current pixel width of the column.

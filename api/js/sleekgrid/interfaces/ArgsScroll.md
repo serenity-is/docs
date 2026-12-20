@@ -2,7 +2,7 @@
 
 # Interface: ArgsScroll
 
-Defined in: [src/core/eventargs.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L75)
+Defined in: [src/core/eventargs.ts:87](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L87)
 
 Payload for `onScroll`.
 
@@ -30,7 +30,7 @@ Grid instance that emitted the event.
 
 > **scrollLeft**: `number`
 
-Defined in: [src/core/eventargs.ts:77](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L77)
+Defined in: [src/core/eventargs.ts:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L89)
 
 Horizontal scroll offset in pixels.
 
@@ -40,6 +40,6 @@ Horizontal scroll offset in pixels.
 
 > **scrollTop**: `number`
 
-Defined in: [src/core/eventargs.ts:79](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L79)
+Defined in: [src/core/eventargs.ts:91](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L91)
 
 Vertical scroll offset in pixels.

@@ -17,4 +17,4 @@ public static class PropertyItemsLocalTextRegistration
 
 ## See Also
 
-* **Source:** *[PropertyItemsLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/a4842a60049901fa3af24426a1275a3c6a3ee6c3/src/core/Localization/PropertyItemsLocalTextRegistration.cs)*
+* **Source:** *[PropertyItemsLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/core/Localization/PropertyItemsLocalTextRegistration.cs)*

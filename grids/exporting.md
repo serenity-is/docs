@@ -129,3 +129,5 @@ visible columns and current request of the grid.
 The helper resets paging to ask for all matching records. It refuses a partial result when the list reports that paging
 limits cut it short. It shows load or write errors and returns `Promise<boolean>`: `true` when the PDF was written,
 `false` when it was cancelled or failed.
+
+In a PDF file, a boolean that is true is written as `X`.

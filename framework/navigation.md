@@ -86,6 +86,13 @@ The declared attributes are turned into a navigation tree at runtime:
 
 A `NavigationItem` has `Title`, `FullPath`, `IconClass`, `ItemClass`, `Url`, `Target`, `Parent`, `Children`, `IsSection`, and `Order`.
 
+The active item is the link to the address of the page. If there is none, it is the link that the address is under, e.g.
+`/Northwind/Order` for a record at `/Northwind/Order/11077`. The longest one wins, and the link of the home page and the ones
+with a query string don't count.
+
+The active item is found by `NavigationModelFactory.cs`, which is a file of your project. If a record page has no active
+item in an existing project, copy this file from the current template.
+
 ## Icons
 
 The `icon:` argument of the navigation attributes is a plain CSS class (or a space-separated list of classes) rendered on an `<i>` element; it ends up in `NavigationItem.IconClass`.

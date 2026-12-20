@@ -4,7 +4,7 @@
 
 > **FooterRow**(`props`): `JSXElement`
 
-Defined in: [src/layouts/layout-components.tsx:103](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L103)
+Defined in: [src/layouts/layout-components.tsx:104](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L104)
 
 Footer row shell for a single band.
 

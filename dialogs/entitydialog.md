@@ -315,6 +315,15 @@ small form by overriding `isSmallForm`.
 A panel that is opened from a modal dialog, e.g. by inplace add, hides the modal and its backdrop, and lets the page
 scroll, until it closes.
 
+A **static panel** is a panel that the user cannot close. Add `Attributes.staticPanel` to the dialog class to get one. It
+has no close button, Escape does not close it, and an entity dialog has no Cancel button in its footer.
+
+When the page opens a static panel by itself, the panel is a part of the page. The router adds no hash for it, so the Back
+button does not close it. A static panel that a grid opens with a route still gets its step in the history.
+
+A dialog that opens inside such a panel uses the full id of its owner in its route, so the route still resolves after
+a refresh.
+
 ## See Also
 
 - [EntityDialog (API reference)](../api/js/corelib/classes/EntityDialog.md) — the full `EntityDialog` API.

@@ -38,6 +38,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [RowSelectionModel](classes/RowSelectionModel.md)
 - [SleekGrid](classes/SleekGrid.md)
 - [TextCellEdit](classes/TextCellEdit.md)
+- [TreeColumns](classes/TreeColumns.md)
 - [YesNoSelectCellEdit](classes/YesNoSelectCellEdit.md)
 
 ## Interfaces
@@ -52,6 +53,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [ArgsDrag](interfaces/ArgsDrag.md)
 - [ArgsEditorDestroy](interfaces/ArgsEditorDestroy.md)
 - [ArgsGrid](interfaces/ArgsGrid.md)
+- [ArgsHeaderGroupNode](interfaces/ArgsHeaderGroupNode.md)
 - [ArgsMoveRows](interfaces/ArgsMoveRows.md)
 - [ArgsScroll](interfaces/ArgsScroll.md)
 - [ArgsSelectedRowsChange](interfaces/ArgsSelectedRowsChange.md)
@@ -60,6 +62,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [AutoTooltipsOptions](interfaces/AutoTooltipsOptions.md)
 - [CellNavigation](interfaces/CellNavigation.md)
 - [Column](interfaces/Column.md)
+- [ColumnGroup](interfaces/ColumnGroup.md)
 - [ColumnMetadata](interfaces/ColumnMetadata.md)
 - [ColumnSort](interfaces/ColumnSort.md)
 - [CompatFormatterResult](interfaces/CompatFormatterResult.md)
@@ -99,6 +102,8 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [RowMoveManagerOptions](interfaces/RowMoveManagerOptions.md)
 - [RowSelectionModelOptions](interfaces/RowSelectionModelOptions.md)
 - [SelectionModel](interfaces/SelectionModel.md)
+- [TreeColumnGroup](interfaces/TreeColumnGroup.md)
+- [TreeColumnsGrid](interfaces/TreeColumnsGrid.md)
 - [ValidationResult](interfaces/ValidationResult.md)
 - [ViewportInfo](interfaces/ViewportInfo.md)
 - [ViewRange](interfaces/ViewRange.md)
@@ -135,6 +140,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [HeaderRenderEvent](type-aliases/HeaderRenderEvent.md)
 - [MergeArgKeys](type-aliases/MergeArgKeys.md)
 - [PaneKey](type-aliases/PaneKey.md)
+- [TreeColumn](type-aliases/TreeColumn.md)
 
 ## Variables
 

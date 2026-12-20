@@ -2,7 +2,7 @@
 
 # Interface: ArgsAddNewRow
 
-Defined in: [src/core/eventargs.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L111)
+Defined in: [src/core/eventargs.ts:123](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L123)
 
 Payload for `onAddNewRow`.
 
@@ -44,6 +44,6 @@ Grid instance that emitted the event.
 
 > **item**: `any`
 
-Defined in: [src/core/eventargs.ts:113](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L113)
+Defined in: [src/core/eventargs.ts:125](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L125)
 
 Provisional new data item being added.

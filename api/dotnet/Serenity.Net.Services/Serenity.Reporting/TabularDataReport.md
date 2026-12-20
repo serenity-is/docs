@@ -33,4 +33,4 @@ public class TabularDataReport : IDataOnlyReport
 ## See Also
 
 * interface [IDataOnlyReport](./IDataOnlyReport.md)
-* **Source:** *[TabularDataReport.cs](https://github.com/serenity-is/Serenity/blob/db6097f4508182f32ca00f9935b23aee0786c264/src/services/Reporting/DataReport/TabularDataReport.cs)*
+* **Source:** *[TabularDataReport.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/services/Reporting/DataReport/TabularDataReport.cs)*

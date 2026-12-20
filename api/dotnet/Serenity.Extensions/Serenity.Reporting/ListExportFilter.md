@@ -22,6 +22,7 @@ public class ListExportFilter : IAsyncActionFilter
 | [OnActionExecutionAsync](ListExportFilter/OnActionExecutionAsync.md)(…) |  |
 | const [FilterOrder](ListExportFilter/FilterOrder.md) | The order that [`AddListExport`](../Serenity.Extensions.DependencyInjection/ReportingServiceCollectionExtensions/AddListExport.md) adds the filter with, so that it runs after the action filters of zero order, e.g. [JsonRequest], which reads the request of a service endpoint, and sees the result before them. |
 | const [HeaderName](ListExportFilter/HeaderName.md) | The name of the header that asks for an export. |
+| const [RowCountItemKey](ListExportFilter/RowCountItemKey.md) | The key of the number of the records of an export in the items of the HTTP context, e.g. for an audit log. |
 | static [GetFileName](ListExportFilter/GetFileName.md)(…) | Gets a file name that is safe to use, from the name that the caller asked for, or from the columns key and the current time when it did not ask for one. |
 
 ## Protected Members
@@ -45,4 +46,4 @@ The columns, in their order, are the ExportColumns of the request, or all the co
 
 ## See Also
 
-* **Source:** *[ListExportFilter.cs](https://github.com/serenity-is/Serenity/blob/db6097f4508182f32ca00f9935b23aee0786c264/common-features/src/extensions/Modules/Reporting/ListExport/ListExportFilter.cs)*
+* **Source:** *[ListExportFilter.cs](https://github.com/serenity-is/Serenity/blob/910bade7bce61811cae25e7a5d5244e71e88249b/common-features/src/extensions/Modules/Reporting/ListExport/ListExportFilter.cs)*

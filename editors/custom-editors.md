@@ -8,7 +8,7 @@ A custom editor is a `Widget` (or `EditorWidget`) that implements the value inte
 
 ### A Simple Custom Editor
 
-Here is a real example from the Advanced Samples — an `EnumFlagsEditor` that edits an enum-flags value as checkboxes:
+Here is a real example from the Samples — an `EnumFlagsEditor` that edits an enum-flags value as checkboxes:
 
 ```ts
 export interface EnumFlagsEditorOptions {

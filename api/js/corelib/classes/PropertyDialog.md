@@ -83,7 +83,7 @@ The DOM node this widget is bound to.
 
 > `protected` **footerTools**: `HTMLElement`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L295)
+Defined in: [src/ui/dialogs/basedialog.tsx:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L296)
 
 The buttons of the toolbar whose `placement` is `footer`, which go into the footer of the dialog.
 
@@ -155,7 +155,7 @@ Defined in: [src/ui/dialogs/propertydialog.tsx:20](https://github.com/serenity-i
 
 > `protected` **sidePane**: `HTMLElement`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:369](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L369)
+Defined in: [src/ui/dialogs/basedialog.tsx:370](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L370)
 
 The pane beside the form, `aside.s-dialog-side-pane`, if [getSidePane](#getsidepane) returned one.
 
@@ -277,7 +277,7 @@ dialog are there, for a feature that adds a tab or a button to some dialogs, e.g
 
 > **get** **dialogTitle**(): `string`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:468](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L468)
+Defined in: [src/ui/dialogs/basedialog.tsx:469](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L469)
 
 Returns the current dialog title.
 
@@ -291,7 +291,7 @@ The dialog title.
 
 > **set** **dialogTitle**(`value`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:476](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L476)
+Defined in: [src/ui/dialogs/basedialog.tsx:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L477)
 
 Sets the dialog title: a text, or an element or fragment, e.g. a text with a badge after it, whose text is
 what the getter returns.
@@ -596,7 +596,7 @@ The callback to run after rendering.
 
 > **arrange**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:425](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L425)
+Defined in: [src/ui/dialogs/basedialog.tsx:426](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L426)
 
 Triggers layout on all elements that require it.
 
@@ -752,7 +752,7 @@ Cleans up the property grid and delegates to the base destroy.
 
 > **dialogClose**(`result?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:460](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L460)
+Defined in: [src/ui/dialogs/basedialog.tsx:461](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L461)
 
 Closes the dialog with the given result.
 
@@ -778,7 +778,7 @@ The close result.
 
 > **dialogOpen**(`asPanel?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L219)
+Defined in: [src/ui/dialogs/basedialog.tsx:220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L220)
 
 Opens the dialog, optionally as a panel.
 
@@ -1097,7 +1097,7 @@ The saved entity.
 
 > `protected` **getSidePane**(): `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L364)
+Defined in: [src/ui/dialogs/basedialog.tsx:365](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L365)
 
 Returns the content of a pane that is shown beside the form of the dialog, e.g. a summary of the record that
 stays in view while its tabs are switched; null, the default, for a dialog without one. It is called once, when
@@ -1117,7 +1117,7 @@ the dialog is created, so a pane whose content changes returns an element and up
 
 > `protected` **getToolbarButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
 
-Defined in: [src/ui/dialogs/basedialog.tsx:281](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L281)
+Defined in: [src/ui/dialogs/basedialog.tsx:282](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L282)
 
 Returns the toolbar buttons for this dialog.
 
@@ -1137,7 +1137,7 @@ Tool button definitions.
 
 > `protected` **getValidatorOptions**(): `any`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L392)
+Defined in: [src/ui/dialogs/basedialog.tsx:393](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L393)
 
 Returns the validator options for the form.
 
@@ -1157,7 +1157,7 @@ Validator options.
 
 > `protected` **handleResponsive**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:508](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L508)
+Defined in: [src/ui/dialogs/basedialog.tsx:509](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L509)
 
 Handles responsive layout for the dialog.
 
@@ -1218,7 +1218,7 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initDialog**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:189](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L189)
+Defined in: [src/ui/dialogs/basedialog.tsx:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L190)
 
 Initializes the underlying dialog element.
 
@@ -1270,7 +1270,7 @@ Initializes the property grid from the PropertyGrid element.
 
 > `protected` **initTabs**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:498](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L498)
+Defined in: [src/ui/dialogs/basedialog.tsx:499](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L499)
 
 Initializes the tabs from the Tabs element.
 
@@ -1288,7 +1288,7 @@ Initializes the tabs from the Tabs element.
 
 > `protected` **initToolbar**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L300)
+Defined in: [src/ui/dialogs/basedialog.tsx:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L301)
 
 Initializes the toolbar from the Toolbar element.
 
@@ -1306,7 +1306,7 @@ Initializes the toolbar from the Toolbar element.
 
 > `protected` **initUIDialog**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L201)
+Defined in: [src/ui/dialogs/basedialog.tsx:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L202)
 
 Initializes jQuery UI dialog-specific behavior.
 
@@ -1324,7 +1324,7 @@ Initializes jQuery UI dialog-specific behavior.
 
 > `protected` **initValidator**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:399](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L399)
+Defined in: [src/ui/dialogs/basedialog.tsx:400](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L400)
 
 Initializes the form validator.
 
@@ -1474,7 +1474,7 @@ Closes the dialog with an OK result after validation passes.
 
 > **onClose**(`handler`, `opt?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L268)
+Defined in: [src/ui/dialogs/basedialog.tsx:269](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L269)
 
 Attaches a dialog/modal/panel close event handler. See Dialog.close for more info.
 
@@ -1508,7 +1508,7 @@ Attaches a dialog/modal/panel close event handler. See Dialog.close for more inf
 
 > `protected` **onDialogClose**(`result?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:435](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L435)
+Defined in: [src/ui/dialogs/basedialog.tsx:436](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L436)
 
 Hook invoked when the dialog closes; destroys the dialog and removes its element.
 
@@ -1534,7 +1534,7 @@ The close result.
 
 > `protected` **onDialogOpen**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:260](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L260)
+Defined in: [src/ui/dialogs/basedialog.tsx:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L261)
 
 Hook invoked when the dialog opens; focuses the first input and arranges layout.
 
@@ -1552,7 +1552,7 @@ Hook invoked when the dialog opens; focuses the first input and arranges layout.
 
 > **onOpen**(`handler`, `opt?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L273)
+Defined in: [src/ui/dialogs/basedialog.tsx:274](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L274)
 
 Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
 
@@ -1586,7 +1586,7 @@ Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
 
 > `protected` **placeButtons**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:336](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L336)
+Defined in: [src/ui/dialogs/basedialog.tsx:337](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L337)
 
 Puts the buttons whose `placement` is `footer` into the footer of the dialog, and the toolbar into its title
 bar if [useButtonPlacement](#usebuttonplacement) tells so. It is called once, when the dialog is created, as a modal or a panel.
@@ -1605,7 +1605,7 @@ bar if [useButtonPlacement](#usebuttonplacement) tells so. It is called once, wh
 
 > `protected` **placeSidePane**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L375)
+Defined in: [src/ui/dialogs/basedialog.tsx:376](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L376)
 
 Puts the pane [getSidePane](#getsidepane) returns into the body of the dialog, after its form, and marks the body with
 `s-has-side-pane`. Its content is in `div.s-dialog-side-pane-content`. The themes lay them out side by side.
@@ -1646,7 +1646,7 @@ Property items data.
 
 > `protected` **raiseAfterInit**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L249)
+Defined in: [src/ui/dialogs/basedialog.tsx:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L250)
 
 Raises [onAfterInit](BaseDialog.md#onafterinit-1) of the class and of the dialog, once. A dialog that raises it itself, e.g. PropertyDialog, calls
 it when its initialization ends; others may call it at the end of their constructor, else it is called when the
@@ -1706,7 +1706,7 @@ The rendered content.
 
 > `protected` **resetValidation**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L410)
+Defined in: [src/ui/dialogs/basedialog.tsx:411](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L411)
 
 Resets all validation state.
 
@@ -1724,7 +1724,7 @@ Resets all validation state.
 
 > **setSubtitle**(`value`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:490](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L490)
+Defined in: [src/ui/dialogs/basedialog.tsx:491](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L491)
 
 Sets a short subtitle under the title of the dialog, e.g. whose record it is, see `Dialog.subtitle`.
 
@@ -1830,7 +1830,7 @@ them.
 
 > `protected` **useButtonPlacement**(): `boolean`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:290](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L290)
+Defined in: [src/ui/dialogs/basedialog.tsx:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L291)
 
 Whether the dialog has its toolbar in its title bar, next to its title, instead of above its form, so that with
 the buttons whose `placement` is `footer` it looks like a modal with a header and a footer, also as a panel.
@@ -1886,7 +1886,7 @@ True when the form is valid.
 
 > `protected` **validateForm**(): `boolean`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:418](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L418)
+Defined in: [src/ui/dialogs/basedialog.tsx:419](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L419)
 
 Validates the form.
 

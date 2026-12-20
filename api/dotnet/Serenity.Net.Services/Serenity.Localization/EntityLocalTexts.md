@@ -15,4 +15,4 @@ public static class EntityLocalTexts
 
 ## See Also
 
-* **Source:** *[EntityLocalTexts.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/services/Entity/Extensions/EntityLocalTexts.cs)*
+* **Source:** *[EntityLocalTexts.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/services/Entity/Extensions/EntityLocalTexts.cs)*

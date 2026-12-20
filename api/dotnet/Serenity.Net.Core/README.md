@@ -118,11 +118,13 @@
 | class [BooleanFormatterAttribute](./Serenity.ComponentModel/BooleanFormatterAttribute.md) | Sets formatting type to "Boolean" |
 | enum [CardViewSwitchPlacement](./Serenity.ComponentModel/CardViewSwitchPlacement.md) | Where the buttons that switch between the views of a grid go, when the view is on a columns class, e.g. a card view, see [`SwitchPlacement`](./Serenity.ComponentModel/RecordViewTypeAttribute/SwitchPlacement.md). A grid that lacks the part a placement names puts the buttons in the closest one it has, the title bar being the last resort. |
 | class [CategoryNameAttribute](./Serenity.ComponentModel/CategoryNameAttribute.md) | Specifies the category name for a property or class. Unlike CategoryAttribute, it can specify a local text key. |
-| class [CheckboxFormatterAttribute](./Serenity.ComponentModel/CheckboxFormatterAttribute.md) | Sets formatting type to "Checkbox" |
+| class [CheckboxFormatterAttribute](./Serenity.ComponentModel/CheckboxFormatterAttribute.md) | Sets formatting type to "Checkbox", which is a checkbox in the cells that can be edited, and a check mark for true and nothing for false in the others. |
 | enum [CheckLabelPosition](./Serenity.ComponentModel/CheckLabelPosition.md) | Where the caption of a checkbox is, e.g. of a [`BooleanEditorAttribute`](./Serenity.ComponentModel/BooleanEditorAttribute.md) in a form field. |
 | class [CheckLookupEditorAttribute](./Serenity.ComponentModel/CheckLookupEditorAttribute.md) | Indicates that the target property should use a "CheckLookup" editor. |
 | class [ClientValidationRule](./Serenity.ComponentModel/ClientValidationRule.md) | A validation rule as the forms get it, from a validation attribute of a property, see [`GetClientRule`](./Serenity.ComponentModel/ValidationRules/GetClientRule.md). |
 | class [CollapsibleAttribute](./Serenity.ComponentModel/CollapsibleAttribute.md) | Used to specify a target is collapsible. Commonly used with form categories to make them collapsible. |
+| class [ColumnGroupAttribute](./Serenity.ComponentModel/ColumnGroupAttribute.md) | Puts the column of a property in a group of columns, which has a header of its own over the headers of its columns. Adjacent columns in the same group share the header, so set it on each of them, with the same name. |
+| class [ColumnGroupInfo](./Serenity.ComponentModel/ColumnGroupInfo.md) | A group of columns that the column of a [`PropertyItem`](./Serenity.ComponentModel/PropertyItem.md) is in, see [`ColumnGroupAttribute`](./Serenity.ComponentModel/ColumnGroupAttribute.md). |
 | class [ColumnsScriptAttribute](./Serenity.ComponentModel/ColumnsScriptAttribute.md) | Indicates that this type should generate a columns script, which contains information about properties in this type and is an array of PropertyItem objects. Column scripts can be accessed from the client side using Serenity.getColumns("Key"). |
 | class [CssClassAttribute](./Serenity.ComponentModel/CssClassAttribute.md) | Sets the CSS class for columns and form fields. In forms, the class is added to the container div with the .field class that contains both label and editor. For columns, it sets the cssClass property of SlickColumn, which adds this class to the slick cells for all rows. Slick column headers are not affected by this attribute, use HeaderCssClass for that. |
 | abstract class [CustomEditorAttribute](./Serenity.ComponentModel/CustomEditorAttribute.md) | Base attribute class that all other custom editor types derive from. |
@@ -369,6 +371,7 @@
 
 | public type | description |
 | --- | --- |
+| static class [ColumnGroupLocalTextRegistration](./Serenity.Localization/ColumnGroupLocalTextRegistration.md) | Registers the local texts of the groups of columns that are defined by [`ColumnGroupAttribute`](./Serenity.ComponentModel/ColumnGroupAttribute.md). |
 | class [DefaultTextLocalizer](./Serenity.Localization/DefaultTextLocalizer.md) | An [`ITextLocalizer`](./Serenity/ITextLocalizer.md) implementation that resolves translations from an [`ILocalTextRegistry`](./Serenity.Abstractions/ILocalTextRegistry.md) using the current UI culture. |
 | static class [EnumLocalTextRegistration](./Serenity.Localization/EnumLocalTextRegistration.md) | Contains initialization methods for adding local text translations defined by DescriptionAttribute attributes in enumeration classes. |
 | class [FallbackLocalTextSource](./Serenity.Localization/FallbackLocalTextSource.md) | Adds key fallback behavior to any [`ILocalTextRegistry`](./Serenity.Abstractions/ILocalTextRegistry.md) implementation. |

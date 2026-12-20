@@ -2,7 +2,7 @@
 
 # Interface: RecordViewInfo
 
-Defined in: [src/base/propertyitem.ts:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L70)
+Defined in: [src/base/propertyitem.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L84)
 
 A record view of a [PropertyItem](PropertyItem.md), see [PropertyItem.recordViews](PropertyItem.md#recordviews).
 
@@ -12,7 +12,7 @@ A record view of a [PropertyItem](PropertyItem.md), see [PropertyItem.recordView
 
 > `optional` **params**: `object`
 
-Defined in: [src/base/propertyitem.ts:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L76)
+Defined in: [src/base/propertyitem.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L90)
 
 The options of the view, including the `idField` that has the id of its record.
 
@@ -26,7 +26,7 @@ The options of the view, including the `idField` that has the id of its record.
 
 > `optional` **placement**: `string`
 
-Defined in: [src/base/propertyitem.ts:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L74)
+Defined in: [src/base/propertyitem.ts:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L88)
 
 Where the view is shown, e.g. `"trigger"` for a popup that the value opens; `"trigger"` when not set.
 
@@ -36,6 +36,6 @@ Where the view is shown, e.g. `"trigger"` for a popup that the value opens; `"tr
 
 > **type**: `string`
 
-Defined in: [src/base/propertyitem.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L72)
+Defined in: [src/base/propertyitem.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L86)
 
 The key of the view type, e.g. `"MyProject.Northwind.CustomerHoverCard"`.

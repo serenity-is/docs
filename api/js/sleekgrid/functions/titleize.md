@@ -4,7 +4,7 @@
 
 > **titleize**(`str`): `string`
 
-Defined in: [src/core/column.ts:248](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L248)
+Defined in: [src/core/column.ts:267](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L267)
 
 Converts a field/column identifier to a human-readable Title Case string.
 Handles camelCase, PascalCase, snake_case, kebab-case and whitespace separated names.

@@ -178,6 +178,23 @@ Only list the proxies you trust: anyone can send these headers, and a header fro
 what keeps a visitor from choosing the address the rate limiter sees. For the same reason, there is no setting in the rate
 limiter itself to read a client address header.
 
+## Access Denied on Pages and Files
+
+An action may find out only while it runs that the user lacks a permission, e.g. for the record or report it was asked
+for. Without help that becomes a `500` error, like any unexpected error. Put
+[`[HandleAccessDenied]`](../api/dotnet/Serenity.Net.Web/Serenity.Web/HandleAccessDeniedAttribute.md) on the controller or
+action, and an access denied error is answered with `403` and the localized access denied message as plain text. Other
+errors are left as they are:
+
+```cs
+[HttpGet, HandleAccessDenied]
+public IActionResult File(int id) { /* ... */ }
+```
+
+The report controller uses it, so downloading a report without its permission is `403`, not `500`. Use
+`[PageAuthorize]` for a permission that is known before the action runs. A service endpoint does not need the attribute,
+as it returns its errors in its response.
+
 ## ESM Access Control
 
 The JavaScript modules under the `esm` folders of the application and of the feature packages are served by static file

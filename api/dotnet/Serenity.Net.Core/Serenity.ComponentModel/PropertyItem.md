@@ -18,6 +18,7 @@ public class PropertyItem
 | [ClearWhenHidden](PropertyItem/ClearWhenHidden.md) { get; set; } | Gets or sets whether the value of the property is saved as empty while a condition hides it in forms, instead of being kept, see [`ClearWhenHidden`](./VisibleWhenAttribute/ClearWhenHidden.md). |
 | [Collapsed](PropertyItem/Collapsed.md) { get; set; } | Gets or sets the initial collapsed status of the category this property is in. |
 | [Collapsible](PropertyItem/Collapsible.md) { get; set; } | Gets or sets the collapsible flag for the category this property is in. Should only be set for the first field in the category. |
+| [ColumnGroups](PropertyItem/ColumnGroups.md) { get; set; } | Gets or sets the groups of columns that the column is in, from the outermost one, see [`ColumnGroupAttribute`](./ColumnGroupAttribute.md). Only used for columns. |
 | [CssClass](PropertyItem/CssClass.md) { get; set; } | Gets or sets the CSS class that should be applied to the grid column, e.g. data cells for this property. Only used in grids. |
 | [DefaultValue](PropertyItem/DefaultValue.md) { get; set; } | Gets or sets the default value of the property in new record forms. |
 | [DisplayFormat](PropertyItem/DisplayFormat.md) { get; set; } | Gets or sets the display format to be passed to the formatter of a column. Note that display format has no effect on editors. |
@@ -93,4 +94,4 @@ public class PropertyItem
 
 ## See Also
 
-* **Source:** *[PropertyItem.cs](https://github.com/serenity-is/Serenity/blob/fe7652eca1aa5e441a755f989050d264af4967e9/src/core/ComponentModel/PropertyGrid/PropertyItem.cs)*
+* **Source:** *[PropertyItem.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/core/ComponentModel/PropertyGrid/PropertyItem.cs)*

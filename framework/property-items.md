@@ -84,6 +84,10 @@ When a type has several of them, the one of a form comes first, then the one of 
 resolves the prefix, and `AddPropertyItemsTexts` registers the texts of the attributes under the keys it gives, like the texts
 of a form.
 
+The titles and hints of the column groups of a columns class are registered the same way, under `<prefix>ColumnGroups.<path>`,
+e.g. `Columns.Northwind.Order.ColumnGroups.Shipping`, with the same key and `_Hint` for the tooltip. A group in another one
+has its path in the key, e.g. `ColumnGroups.2026/Q1`, like the keys of navigation items.
+
 A type that is not a form, e.g. the options class of something, gets the same keys from an attribute of its own, so the
 properties of its property grid are translated like the fields of a form. The attribute only has to tell the prefix, which
 ends with a dot:

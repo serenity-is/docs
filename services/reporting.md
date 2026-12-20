@@ -78,6 +78,18 @@ var report = reportFactory.Create<CustomerGrossSalesReport>(r => {
 
 [`IReportRegistry`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IReportRegistry.md) (implemented by [`ReportRegistry`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportRegistry.md)) discovers all `[Report]`-marked types from the type source and groups them by `[Category]`. It also enforces the report's `[RequiredPermission]` — `GetAvailableReportsInCategory` only returns reports the current user can access.
 
+A report can have its own permission for scheduling, besides the permission to run it and the general permission to
+schedule reports. Set it with `SchedulePermission` of `[Report]`:
+
+```cs
+[Report("Northwind.SalesByCategory", SchedulePermission = "Northwind:ScheduleSales")]
+```
+
+It is `null` by default, so existing reports need no change, and `SpecialPermissionKeys.Deny` lets nobody schedule the
+report. The registry has it as the `SchedulePermission` of the report, and the
+[scheduling of StartSharp](../startsharp/features/background-pdf-reports.md#choosing-the-reports-that-can-be-scheduled)
+checks it on the server. In StartSharp you can also decide in code with an `IReportSchedulePolicy`.
+
 ## Data-Only Reports (Excel / CSV)
 
 [`IDataOnlyReport`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IDataOnlyReport.md) marks a report that has no design — just data and columns, used for Excel/CSV export. [`TabularDataReport`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/TabularDataReport.md) is a ready-made implementation that takes an `IEnumerable` of data plus either a list of [`ReportColumn`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumn.md)s or a columns type.

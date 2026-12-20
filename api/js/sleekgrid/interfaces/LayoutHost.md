@@ -41,7 +41,7 @@ Mutable refs tracking per-band DOM nodes and pinning/frozen state.
 
 > **getAllColumns**(): [`Column`](Column.md)\<`any`\>[]
 
-Defined in: [src/core/isleekgrid.ts:170](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L170)
+Defined in: [src/core/isleekgrid.ts:172](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L172)
 
 Returns all columns in the grid, including hidden ones; order may differ from visible columns due to pinning/reordering.
 
@@ -59,7 +59,7 @@ Returns all columns in the grid, including hidden ones; order may differ from vi
 
 > **getColumns**(): [`Column`](Column.md)\<`any`\>[]
 
-Defined in: [src/core/isleekgrid.ts:246](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L246)
+Defined in: [src/core/isleekgrid.ts:256](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L256)
 
 Returns only the visible columns in display order.
 
@@ -77,7 +77,7 @@ Returns only the visible columns in display order.
 
 > **getContainerNode**(): `HTMLElement`
 
-Defined in: [src/core/isleekgrid.ts:248](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L248)
+Defined in: [src/core/isleekgrid.ts:258](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L258)
 
 Returns the root container element of the grid.
 
@@ -95,7 +95,7 @@ Returns the root container element of the grid.
 
 > **getDataLength**(): `number`
 
-Defined in: [src/core/isleekgrid.ts:265](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L265)
+Defined in: [src/core/isleekgrid.ts:275](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L275)
 
 Returns the number of rows in the grid's data source/view.
 
@@ -113,7 +113,7 @@ Returns the number of rows in the grid's data source/view.
 
 > **getOptions**(): [`GridOptions`](GridOptions.md)\<`any`\>
 
-Defined in: [src/core/isleekgrid.ts:314](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L314)
+Defined in: [src/core/isleekgrid.ts:324](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L324)
 
 Returns the current grid options.
 

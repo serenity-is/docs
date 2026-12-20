@@ -4,4 +4,4 @@
 
 > **GridEvent** = [`EventData`](EventData.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/core/eventargs.ts:143](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L143)
+Defined in: [src/core/eventargs.ts:155](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L155)

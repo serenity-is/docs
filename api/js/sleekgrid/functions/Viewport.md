@@ -4,7 +4,7 @@
 
 > **Viewport**(`props`): `JSXElement`
 
-Defined in: [src/layouts/layout-components.tsx:83](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L83)
+Defined in: [src/layouts/layout-components.tsx:84](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L84)
 
 Scrollable viewport + canvas pair for a single `band`/`pane` cell.
 Hidden when the corresponding frozen/pinned count is `0`.

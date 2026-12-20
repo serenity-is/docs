@@ -4,4 +4,4 @@
 
 > **HeaderMouseEvent** = [`EventData`](EventData.md)\<[`ArgsColumn`](../interfaces/ArgsColumn.md), `MouseEvent`\>
 
-Defined in: [src/core/eventargs.ts:138](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L138)
+Defined in: [src/core/eventargs.ts:150](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L150)

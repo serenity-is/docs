@@ -345,6 +345,27 @@ public class SomeColumn
 }
 ```
 
+## ColumnGroup Attribute
+
+> **namespace**: *Serenity.ComponentModel*, **assembly**: *Serenity.Core*
+
+Puts a column under a header of its own, which it shares with the columns next to it in the same group. Set it on each column of the group, so the columns can have short titles:
+
+```cs
+public class SomeColumns
+{
+    [ColumnGroup("Shipping"), DisplayText("Country")]
+    public string? ShipCountry { get; set; }
+    [ColumnGroup("Shipping"), DisplayText("City")]
+    public string? ShipCity { get; set; }
+}
+```
+
+- The name is also the title of the group, and it can be translated like a category. `Title`, `Hint`, `HeaderCssClass` and `TextKey` are optional, and are enough on one column of the group.
+- Use a path for a group in another one, e.g. `[ColumnGroup("2026/Q1")]`, or `UntilNext = true` for the columns after this one, until the next `[ColumnGroup]`; `[ColumnGroup(null)]` ends such a group.
+
+The attribute becomes the `columnGroups` of the property item, and the grid draws the group headers from it. See [Column Groups](../grids/appearance.md#column-groups).
+
 ## AlignCenter Attribute
 
 > **namespace**: *Serenity.ComponentModel*, **assembly**: *Serenity.Core*

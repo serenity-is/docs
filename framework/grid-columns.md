@@ -103,6 +103,7 @@ These attributes apply to columns-class properties and set the corresponding `Pr
 | [WidthAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/WidthAttribute.md) | `width` | Column width in pixels |
 | [FixedWidthAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/FixedWidthAttribute.md) | `width` (fixed) | Fixed width that can't be resized |
 | [AlignCenterAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/AlignCenterAttribute.md) / `AlignRight` | `alignment` | Text alignment in the column |
+| [ColumnGroupAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/ColumnGroupAttribute.md) | `columnGroups` | Puts the column under a group header, e.g. `[ColumnGroup("Shipping")]`, so neighboring columns can have short titles; see [Column Groups](../grids/appearance.md#column-groups) |
 
 ### Behavior
 

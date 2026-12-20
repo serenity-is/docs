@@ -2,7 +2,7 @@
 
 # Interface: ArgsValidationError
 
-Defined in: [src/core/eventargs.ts:123](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L123)
+Defined in: [src/core/eventargs.ts:135](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L135)
 
 Payload for `onValidationError`.
 
@@ -16,7 +16,7 @@ Payload for `onValidationError`.
 
 > **cell**: `number`
 
-Defined in: [src/core/eventargs.ts:95](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L95)
+Defined in: [src/core/eventargs.ts:107](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L107)
 
 Cell/column index of the event cell.
 
@@ -30,7 +30,7 @@ Cell/column index of the event cell.
 
 > **cellNode**: `HTMLElement`
 
-Defined in: [src/core/eventargs.ts:129](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L129)
+Defined in: [src/core/eventargs.ts:141](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L141)
 
 DOM node of the failing cell.
 
@@ -40,7 +40,7 @@ DOM node of the failing cell.
 
 > **column**: [`Column`](Column.md)
 
-Defined in: [src/core/eventargs.ts:127](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L127)
+Defined in: [src/core/eventargs.ts:139](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L139)
 
 Column being validated.
 
@@ -50,7 +50,7 @@ Column being validated.
 
 > **editor**: [`Editor`](Editor.md)
 
-Defined in: [src/core/eventargs.ts:125](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L125)
+Defined in: [src/core/eventargs.ts:137](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L137)
 
 Editor that failed validation.
 
@@ -74,7 +74,7 @@ Grid instance that emitted the event.
 
 > **row**: `number`
 
-Defined in: [src/core/eventargs.ts:93](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L93)
+Defined in: [src/core/eventargs.ts:105](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L105)
 
 Row index of the event cell.
 
@@ -88,6 +88,6 @@ Row index of the event cell.
 
 > **validationResults**: [`ValidationResult`](ValidationResult.md)
 
-Defined in: [src/core/eventargs.ts:131](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L131)
+Defined in: [src/core/eventargs.ts:143](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L143)
 
 Validation result containing `valid` flag and message.

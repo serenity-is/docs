@@ -4,7 +4,7 @@
 
 > **GridLayoutRefs** = `object`
 
-Defined in: [src/layouts/layout-refs.tsx:39](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L39)
+Defined in: [src/layouts/layout-refs.tsx:41](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L41)
 
 Aggregated refs for all bands and derived pinning/frozen indices.
 
@@ -14,7 +14,7 @@ Aggregated refs for all bands and derived pinning/frozen indices.
 
 > **config**: `object`
 
-Defined in: [src/layouts/layout-refs.tsx:65](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L65)
+Defined in: [src/layouts/layout-refs.tsx:67](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L67)
 
 Writable config inputs; setters trigger [createGridSignalsAndRefs](createGridSignalsAndRefs.md) recalculation.
 
@@ -72,7 +72,7 @@ Desired start-pinned column count.
 
 > `readonly` **end**: [`GridBandRefs`](../interfaces/GridBandRefs.md)
 
-Defined in: [src/layouts/layout-refs.tsx:45](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L45)
+Defined in: [src/layouts/layout-refs.tsx:47](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L47)
 
 Band refs for the pinned-end side.
 
@@ -82,7 +82,7 @@ Band refs for the pinned-end side.
 
 > `readonly` **frozenBottomFirst**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:63](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L63)
+Defined in: [src/layouts/layout-refs.tsx:65](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L65)
 
 First bottom-frozen row index or `Infinity` when none.
 
@@ -92,7 +92,7 @@ First bottom-frozen row index or `Infinity` when none.
 
 > `readonly` **frozenBottomRows**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:61](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L61)
+Defined in: [src/layouts/layout-refs.tsx:63](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L63)
 
 Number of bottom-frozen rows.
 
@@ -102,7 +102,7 @@ Number of bottom-frozen rows.
 
 > `readonly` **frozenTopLast**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:59](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L59)
+Defined in: [src/layouts/layout-refs.tsx:61](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L61)
 
 Last top-frozen row index or `-Infinity` when none.
 
@@ -112,7 +112,7 @@ Last top-frozen row index or `-Infinity` when none.
 
 > `readonly` **frozenTopRows**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:57](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L57)
+Defined in: [src/layouts/layout-refs.tsx:59](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L59)
 
 Number of top-frozen rows.
 
@@ -122,7 +122,7 @@ Number of top-frozen rows.
 
 > `readonly` **main**: [`GridBandRefs`](../interfaces/GridBandRefs.md)
 
-Defined in: [src/layouts/layout-refs.tsx:43](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L43)
+Defined in: [src/layouts/layout-refs.tsx:45](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L45)
 
 Band refs for the main (center, scrollable) band.
 
@@ -132,7 +132,7 @@ Band refs for the main (center, scrollable) band.
 
 > `readonly` **pinnedEndCols**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:53](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L53)
+Defined in: [src/layouts/layout-refs.tsx:55](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L55)
 
 Number of columns pinned to the end.
 
@@ -142,7 +142,7 @@ Number of columns pinned to the end.
 
 > `readonly` **pinnedEndFirst**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:55](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L55)
+Defined in: [src/layouts/layout-refs.tsx:57](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L57)
 
 First pinned-end column index or `Infinity` when none.
 
@@ -152,7 +152,7 @@ First pinned-end column index or `Infinity` when none.
 
 > `readonly` **pinnedStartCols**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:49](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L49)
+Defined in: [src/layouts/layout-refs.tsx:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L51)
 
 Number of columns pinned to the start (derived, bounded by `config`).
 
@@ -162,7 +162,7 @@ Number of columns pinned to the start (derived, bounded by `config`).
 
 > `readonly` **pinnedStartLast**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L51)
+Defined in: [src/layouts/layout-refs.tsx:53](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L53)
 
 Last pinned-start column index or `-Infinity` when none.
 
@@ -172,7 +172,7 @@ Last pinned-start column index or `-Infinity` when none.
 
 > `readonly` **start**: [`GridBandRefs`](../interfaces/GridBandRefs.md)
 
-Defined in: [src/layouts/layout-refs.tsx:41](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L41)
+Defined in: [src/layouts/layout-refs.tsx:43](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L43)
 
 Band refs for the pinned-start side.
 
@@ -182,6 +182,6 @@ Band refs for the pinned-start side.
 
 > `optional` **topPanel**: `HTMLElement`
 
-Defined in: [src/layouts/layout-refs.tsx:47](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L47)
+Defined in: [src/layouts/layout-refs.tsx:49](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L49)
 
 Top panel container element, if rendered.

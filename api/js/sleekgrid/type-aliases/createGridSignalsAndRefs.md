@@ -4,7 +4,7 @@
 
 > **createGridSignalsAndRefs** = () => `object`
 
-Defined in: [src/layouts/layout-refs.tsx:210](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L210)
+Defined in: [src/layouts/layout-refs.tsx:212](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L212)
 
 Factory for the reactive signals and derived layout refs that drive pinning and frozen rows.
 Generates computed visibility signals, bounded pinning/frozen counters and live getters/setters on `refs.config`.

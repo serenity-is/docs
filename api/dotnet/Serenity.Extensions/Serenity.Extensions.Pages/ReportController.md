@@ -25,4 +25,4 @@ public class ReportController : Controller
 
 ## See Also
 
-* **Source:** *[ReportController.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/common-features/src/extensions/Modules/Reporting/ReportController.cs)*
+* **Source:** *[ReportController.cs](https://github.com/serenity-is/Serenity/blob/910bade7bce61811cae25e7a5d5244e71e88249b/common-features/src/extensions/Modules/Reporting/ReportController.cs)*

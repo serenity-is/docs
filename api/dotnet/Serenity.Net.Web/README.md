@@ -121,6 +121,7 @@
 | static class [FilterPanelTexts](./Serenity.Web/FilterPanelTexts.md) |  |
 | class [FormScriptRegistration](./Serenity.Web/FormScriptRegistration.md) | Contains registration methods for FormScript types. |
 | static class [FormValidationTexts](./Serenity.Web/FormValidationTexts.md) |  |
+| class [HandleAccessDeniedAttribute](./Serenity.Web/HandleAccessDeniedAttribute.md) | Answers a request of a page or a file with the status 403 and the message of the error, instead of the status 500 of an unexpected error, when its action finds out that the user lacks a permission, e.g. as it depends on the record or the report that is asked for. The other errors are left as they are. |
 | static class [HtmlContentEditorTexts](./Serenity.Web/HtmlContentEditorTexts.md) |  |
 | static class [HtmlCspExtensions](./Serenity.Web/HtmlCspExtensions.md) | Contains CSP related extension methods for HTML helpers and HTTP contexts. |
 | static class [HtmlImportMapExtensions](./Serenity.Web/HtmlImportMapExtensions.md) | Contains import map related extension methods for HTML helpers and HTTP contexts. |

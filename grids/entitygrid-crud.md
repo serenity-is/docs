@@ -76,6 +76,9 @@ A dialog that the user opens adds an entry to the history of the browser, which 
 behind for the Back button. The router tells the hash changes it makes itself apart from the user's by their value, instead of
 ignoring the ones that follow it for a while.
 
+A static panel that the page opens by itself is different. It is a part of the page, so it adds no entry, and Back does not
+close it. See [Dialog Size and Scrolling](../dialogs/entitydialog.md#dialog-size-and-scrolling).
+
 `panelPageInit` resolves the route of the address on load when the panel has a route handler, e.g. an entity grid, so
 refreshing `#edit/ALFKI` on a page that hosts an entity grid in a panel opens the dialog of that record. It waits for
 initialization when the panel creates its grid asynchronously.

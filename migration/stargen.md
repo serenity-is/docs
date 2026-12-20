@@ -8,7 +8,7 @@ It is a .NET tool for StartSharp customers. It can also [turn a Serene project i
 
 ## Quick Start
 
-1. Commit your changes, and create a branch, e.g. `git checkout -b upgrade-10.17.0`.
+1. Commit your changes, and create a branch, e.g. `git checkout -b upgrade-10.18.0`.
 2. Install or update the tool:
 
    ```powershell
@@ -18,7 +18,7 @@ It is a .NET tool for StartSharp customers. It can also [turn a Serene project i
 3. Run it in the folder of your web project, the one with `sergen.json`, with the version you want:
 
    ```powershell
-   stargen --to 10.17.0
+   stargen --to 10.18.0
    ```
 
 4. Look through the options in the browser, and click **Upgrade**.
@@ -56,7 +56,7 @@ Stargen changes only files. It doesn't touch your database and doesn't commit an
 Many projects update the packages without the template changes, so the version of the packages alone doesn't tell where a project is. Stargen looks at the last upgrade it applied, the version the project was created with, and the version of the packages. It takes the one whose template is closest to your files, and shows it at the top of the screen. If it is wrong, pass it yourself:
 
 ```powershell
-stargen --from 10.6.3 --to 10.17.0
+stargen --from 10.6.3 --to 10.18.0
 ```
 
 Single files may be older than the rest, e.g. when you skipped some of the changes in an earlier upgrade. Stargen compares each such file with the older template version that matches it best, so you don't have to upgrade version by version.
@@ -237,13 +237,13 @@ The project stays at its version, unless you also pass `--to`. Upgrading first a
 For a script, or to keep the choices in a file:
 
 ```powershell
-stargen plan --to 10.17.0
+stargen plan --to 10.18.0
 ```
 
 This prints what would happen, and writes `obj/upgrade/plan.json` without changing the project. Edit `enabled` of the steps, `value` of the features and options, and `choice` of the conflicts (`comments`, `markers`, `template` or `yours`), then apply it:
 
 ```powershell
-stargen apply --to 10.17.0 --plan obj/upgrade/plan.json
+stargen apply --to 10.18.0 --plan obj/upgrade/plan.json
 ```
 
 Without `--plan`, it applies the defaults. The exit code is 2 when there are conflict markers to resolve, and 1 for an error.

@@ -2,7 +2,7 @@
 
 # Interface: ColumnMetadata\<TItem\>
 
-Defined in: [src/core/column.ts:134](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L134)
+Defined in: [src/core/column.ts:153](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L153)
 
 Per-cell metadata that can override column-level settings for a specific row.
 
@@ -20,7 +20,7 @@ Row item type.
 
 > `optional` **colspan**: `number` \| `"*"`
 
-Defined in: [src/core/column.ts:136](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L136)
+Defined in: [src/core/column.ts:155](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L155)
 
 Column span for this cell. Use `"*"` to span to the end of the row.
 
@@ -30,7 +30,7 @@ Column span for this cell. Use `"*"` to span to the end of the row.
 
 > `optional` **cssClass**: `string`
 
-Defined in: [src/core/column.ts:142](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L142)
+Defined in: [src/core/column.ts:161](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L161)
 
 Extra CSS classes applied to the cell node, like `Column.cssClass` which applies to every
 cell of the column. Note that the row level [ItemMetadata.cssClasses](ItemMetadata.md#cssclasses) is plural, as in
@@ -42,7 +42,7 @@ SlickGrid, but this one is singular.
 
 > `optional` **cssClasses**: `string`
 
-Defined in: [src/core/column.ts:148](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L148)
+Defined in: [src/core/column.ts:167](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L167)
 
 Extra CSS classes applied to the cell node.
 
@@ -57,7 +57,7 @@ what SlickGrid uses. It still works as a fallback.
 
 > `optional` **editor**: [`EditorClass`](EditorClass.md)
 
-Defined in: [src/core/column.ts:152](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L152)
+Defined in: [src/core/column.ts:171](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L171)
 
 Editor class override for this cell.
 
@@ -67,7 +67,7 @@ Editor class override for this cell.
 
 > `optional` **focusable**: `boolean`
 
-Defined in: [src/core/column.ts:150](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L150)
+Defined in: [src/core/column.ts:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L169)
 
 Whether the cell can receive focus.
 
@@ -77,7 +77,7 @@ Whether the cell can receive focus.
 
 > `optional` **format**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:154](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L154)
+Defined in: [src/core/column.ts:173](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L173)
 
 Formatter override for this cell.
 
@@ -87,7 +87,7 @@ Formatter override for this cell.
 
 > `optional` **formatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<`TItem`\>
 
-Defined in: [src/core/column.ts:159](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L159)
+Defined in: [src/core/column.ts:178](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L178)
 
 Legacy formatter override.
 
@@ -101,7 +101,7 @@ Use [ColumnMetadata.format](#format) instead.
 
 > `optional` **selectable**: `boolean`
 
-Defined in: [src/core/column.ts:161](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L161)
+Defined in: [src/core/column.ts:180](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L180)
 
 Whether the cell can be selected.
 
@@ -111,6 +111,6 @@ Whether the cell can be selected.
 
 > `optional` **tabbable**: `boolean`
 
-Defined in: [src/core/column.ts:163](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L163)
+Defined in: [src/core/column.ts:182](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L182)
 
 Whether the cell participates in tab navigation.

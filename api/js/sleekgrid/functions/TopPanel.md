@@ -4,7 +4,7 @@
 
 > **TopPanel**(`props`): `JSXElement`
 
-Defined in: [src/layouts/layout-components.tsx:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L66)
+Defined in: [src/layouts/layout-components.tsx:67](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L67)
 
 Top panel container attached to the main band; hidden when `hideTopPanel` is true.
 

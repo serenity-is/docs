@@ -12,7 +12,7 @@ DOM and layout state for a single horizontal band (`start`/`main`/`end`).
 
 > **canvas**: `object`
 
-Defined in: [src/layouts/layout-refs.tsx:20](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L20)
+Defined in: [src/layouts/layout-refs.tsx:22](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L22)
 
 Canvas elements per vertical pane.
 
@@ -40,7 +40,7 @@ Top-frozen pane canvas, if enabled.
 
 > **canvasWidth**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:33](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L33)
+Defined in: [src/layouts/layout-refs.tsx:35](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L35)
 
 Measured canvas width for this band in pixels.
 
@@ -50,7 +50,7 @@ Measured canvas width for this band in pixels.
 
 > `readonly` **cellOffset**: `number`
 
-Defined in: [src/layouts/layout-refs.tsx:31](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L31)
+Defined in: [src/layouts/layout-refs.tsx:33](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L33)
 
 Column index offset for cells inside this band (e.g. pinned count).
 
@@ -60,7 +60,7 @@ Column index offset for cells inside this band (e.g. pinned count).
 
 > `optional` **footerRowCols**: `HTMLElement`
 
-Defined in: [src/layouts/layout-refs.tsx:29](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L29)
+Defined in: [src/layouts/layout-refs.tsx:31](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L31)
 
 Footer row column container, if rendered.
 
@@ -70,9 +70,19 @@ Footer row column container, if rendered.
 
 > `optional` **headerCols**: `HTMLElement`
 
-Defined in: [src/layouts/layout-refs.tsx:16](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L16)
+Defined in: [src/layouts/layout-refs.tsx:18](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L18)
 
 Header column container for this band, if rendered.
+
+***
+
+### headerGroups?
+
+> `optional` **headerGroups**: `HTMLElement`
+
+Defined in: [src/layouts/layout-refs.tsx:16](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L16)
+
+Container of the header rows of the column groups for this band, over the column headers, if rendered.
 
 ***
 
@@ -80,7 +90,7 @@ Header column container for this band, if rendered.
 
 > `optional` **headerRowCols**: `HTMLElement`
 
-Defined in: [src/layouts/layout-refs.tsx:18](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L18)
+Defined in: [src/layouts/layout-refs.tsx:20](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L20)
 
 Header-row (filter row) column container, if rendered.
 

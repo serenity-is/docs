@@ -4,4 +4,4 @@
 
 > **FooterMouseEvent** = [`HeaderMouseEvent`](HeaderMouseEvent.md)
 
-Defined in: [src/core/eventargs.ts:141](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L141)
+Defined in: [src/core/eventargs.ts:153](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L153)

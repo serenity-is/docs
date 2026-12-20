@@ -229,6 +229,7 @@ If you have a version number for this package in package.json, it should be equa
 - [CheckTreeItem](interfaces/CheckTreeItem.md)
 - [CKEditorConfig](interfaces/CKEditorConfig.md)
 - [ClientValidationRule](interfaces/ClientValidationRule.md)
+- [ColumnGroupInfo](interfaces/ColumnGroupInfo.md)
 - [ColumnPickerDialogOptions](interfaces/ColumnPickerDialogOptions.md)
 - [ComboboxCommonOptions](interfaces/ComboboxCommonOptions.md)
 - [ComboboxEditorDefaults](interfaces/ComboboxEditorDefaults.md)

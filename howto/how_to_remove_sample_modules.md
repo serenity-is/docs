@@ -99,7 +99,7 @@ Edit `NavigationItems.cs` file to remove the following:
 
 ```cs
 [assembly: NavigationSection("MyProject/Demo Modules",
-    Include = new[] { "Northwind", "Basic Samples", "Advanced Samples", "Theme Samples" })]
+    Include = new[] { "Northwind", "Samples", "Theme Samples" })]
 ```
 
 ### Removing Northwind Migration-Related Code

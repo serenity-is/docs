@@ -209,6 +209,7 @@
     * [Excel Style Filtering](startsharp/features/excel-style-filtering.md)
     * [Drag & Drop Grouping](startsharp/features/drag-drop-grouping.md)
     * [Customizable Summaries](startsharp/features/customizable-summaries.md)
+    * [Pivot Grid](startsharp/features/pivot-grid.md)
     * [Expandable Row Details](startsharp/features/row-details.md)
     * [Row Actions](startsharp/features/row-actions.md)
     * [Infinite and Virtual Scrolling](startsharp/features/infinite-virtual-scrolling.md)

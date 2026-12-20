@@ -8,7 +8,7 @@ order. A button at the start of each row opens and closes its details.
 </video>
 
 It is the `RowDetailsMixin` of Pro.Extensions. The Orders page of the Northwind sample in StartSharp uses it, see
-`ProOrderGrid.tsx` and `OrderRowDetails.tsx`. The **Infinite & Virtual Scroll** page under Advanced Samples / Grids shows the same
+`ProOrderGrid.tsx` and `OrderRowDetails.tsx`. The **Infinite & Virtual Scroll** page under Samples / Grid Display shows the same
 grid with a switch between the paged, infinite scroll and virtual scroll views.
 
 ## Adding Details to a Grid

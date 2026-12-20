@@ -66,9 +66,34 @@ These formatters are registered in `@serenity-is/corelib` and are typically appl
 | [NumberFormatter](../api/js/corelib/classes/NumberFormatter.md) | Formats a number with a display format. |
 | [BigIntFormatter](../api/js/corelib/classes/BigIntFormatter.md) | Formats big integer values, including values outside the JavaScript safe integer range, without losing precision. |
 | [BooleanFormatter](../api/js/corelib/classes/BooleanFormatter.md) | Renders a boolean as localized true/false text. |
-| [CheckboxFormatter](../api/js/corelib/classes/CheckboxFormatter.md) | Renders a boolean as a checkbox. |
+| [CheckboxFormatter](../api/js/corelib/classes/CheckboxFormatter.md) | Renders a boolean as a check mark, or a checkbox where it can be edited. See [below](#checkbox-formatter). |
 | [FileDownloadFormatter](../api/js/corelib/classes/FileDownloadFormatter.md) | Renders a file download link. |
 | [MinuteFormatter](../api/js/corelib/classes/MinuteFormatter.md) | Formats a minute value as hours:minutes. |
+
+### Checkbox Formatter
+
+Boolean columns have this formatter by default. A cell that can't be edited shows a check mark for `true` and nothing for `false`, so it doesn't
+look like it can be clicked. Its tooltip, which screen readers read too, is *Yes* or *No*.
+
+In a grid with inline editing, the cells that can be edited show a checkbox. The grid decides it for each cell, so a read-only column, or a row
+the user can't edit, has check marks.
+
+A check mark reads as something good. When `true` is not good news, give the column an icon or a text of its own:
+
+```cs
+[CheckboxFormatter(TrueIcon = "fa-ban text-muted", TrueText = "Discontinued", FalseIcon = "")]
+public bool Discontinued { get; set; }
+```
+
+If your own click handler changes the value, without inline editing, the grid can't know it. Set `ShowCheckbox` to always have a checkbox:
+
+```cs
+[CheckboxFormatter(ShowCheckbox = true)]
+public bool IsActive { get; set; }
+```
+
+`ShowCheckbox = false` shows check marks in all the cells. In your own formatters, use `ctx.grid.isCellEditable(ctx.row, ctx.cell)` to look
+different in a cell that can't be edited.
 
 ### Enum Select Formatter
 

@@ -9,8 +9,8 @@ A grid loads its rows page by page by default. StartSharp has two other views fo
 
 ![A grid whose scrollbar covers all matching rows while only the visible ones are loaded](../../release-notes/img/10.7.0/virtual-scroll.png)
 
-Sorting, filtering, check boxes, row actions and expandable rows work with both. The *Infinite & Virtual Scroll* page of the
-*Advanced Samples* shows the same grid with each view.
+Sorting, filtering, check boxes, row actions and expandable rows work with both. The *Infinite & Virtual Scroll* page under
+*Samples / Grid Display* shows the same grid with each view.
 
 ## Using a View
 

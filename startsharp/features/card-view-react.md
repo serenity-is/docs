@@ -100,4 +100,4 @@ export class CustomerGrid extends EntityGrid<CustomerRow> {
 `renderItem` returns an HTML element, which is what the JSX of Serenity gives. It can return a *React* element too, if
 `ReactDOM` is available as a global.
 
-See the *Card View* page of the Advanced Samples for a running example.
+See the *Card View* page under *Samples / Grid Display* for a running example.

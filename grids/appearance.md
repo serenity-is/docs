@@ -132,6 +132,7 @@ Grid row and cell states each have one visual channel, so they add up instead of
 | State | Visual | Token |
 | --- | --- | --- |
 | Stripe | the fill of every other row | `--s-alt-row-bg` |
+| Tone | the [color](#coloring-rows-and-cells) of a row or a cell by its value | `--s-tone-bg` (StartSharp) |
 | Hover | a layer over any fill | `--s-row-hover-bg` (optional; StartSharp) |
 | Current row | a neutral tint | `--s-row-active-bg` |
 | Checked row | a fill and a band at its start edge | `--s-row-checked-bg`, `--s-row-checked-accent` |
@@ -141,7 +142,7 @@ Grid row and cell states each have one visual channel, so they add up instead of
 | Active cell | a ring (a box shadow), not a fill | `--s-cell-active-ring` |
 | Flashed cell | a short highlight | `--s-cell-flash-bg` |
 
-The fill of a cell belongs to one state by priority (stripe < current row < checked < row cursor < selected < being
+The fill of a cell belongs to one state by priority (stripe < tone < current row < checked < row cursor < selected < being
 edited) and replaces the stripe, so a checked row does not also get the stripe, while the hover is a layer over any fill.
 A checked row is the one checked with its checkbox, not the one in a selection range of a selection model, so a multi
 selection reads apart from a hover, the cursor and a selection. A grid row is not tinted just because one of its cells is
@@ -189,6 +190,92 @@ It can also be set in a grid's options before creation. The vertical scrollbar i
 children of the grid container must also account for `div.sg-body-scroller`. This mode has not yet been checked with
 `autoHeight` or right-to-left pages.
 
+## Column Groups
+
+Columns can have headers over them, e.g. the months under their quarters and years:
+
+![Months under their quarters and years](img/column-groups.webp)
+
+### In a Columns Class
+
+Set the `[ColumnGroup]` attribute on each column of the group, with the same name:
+
+```cs
+public class OrderColumns
+{
+    public string CustomerCompanyName { get; set; }
+
+    [ColumnGroup("Shipping", Hint = "How and where the order is sent")]
+    [DisplayText("Country")]
+    public string ShipCountry { get; set; }
+
+    [ColumnGroup("Shipping")]
+    [DisplayText("City")]
+    public string ShipCity { get; set; }
+}
+```
+
+![Dates and shipping columns under their groups](img/column-groups-attribute.webp)
+
+The groups take one more row of the header, so they are worth it when they let the columns have short titles, like *City* here.
+
+- The name is also the title. `Title`, `Hint`, `HeaderCssClass` and `TextKey` are optional, and are enough on one of the columns.
+- The title can be translated like a category, with a key such as `Columns.Northwind.Order.ColumnGroups.Shipping`, and its tooltip with the
+  same key and `_Hint`.
+- `[ColumnGroup("Shipping", UntilNext = true)]` is also for the columns after it, until the next `[ColumnGroup]`. Use `[ColumnGroup(null)]` to
+  end it.
+- Use a path for a group in another one, e.g. `[ColumnGroup("2026/Q1")]`.
+- To not repeat the name, define an attribute of your own:
+
+```cs
+public class ShippingColumnGroupAttribute() : ColumnGroupAttribute("Shipping") { }
+```
+
+The column picker, the sort menu, the grouping panel and the exported files show the group before the name of the column, e.g.
+*Shipping / City*, as two groups can have columns with the same name.
+
+### In Code
+
+Define the columns as a tree, where a group has `columns` of its own, and pass the columns of the tree to the grid:
+
+```ts
+import { SleekGrid, TreeColumns } from "@serenity-is/sleekgrid";
+
+const columns = new TreeColumns([
+    { field: "Product", name: "Product" },
+    {
+        id: "y2026", name: "2026", toolTip: "The sales of 2026", columns: [
+            { id: "q1", name: "Q1", columns: [{ field: "Jan" }, { field: "Feb" }, { field: "Mar" }] },
+            { id: "q2", name: "Q2", columns: [{ field: "Apr" }, { field: "May" }, { field: "Jun" }] }
+        ]
+    },
+    { field: "Total", name: "Total" }
+]).extractColumns();
+
+new SleekGrid(container, data, columns, options);
+```
+
+The grid still has a flat list of columns. `TreeColumns` only sets their `headerGroups`, the groups over a column from the outermost one,
+which you can also set yourself, e.g. in the `createColumns` method of a grid:
+
+```ts
+const address = { id: "address", name: "Address" };
+columns.filter(x => ["City", "Country"].includes(x.field)).forEach(x => x.headerGroups = [address]);
+```
+
+### How Groups Behave
+
+- Adjacent columns share a header when their groups have the same `id`, or the same `name` without one, at that level and the ones above.
+- Adjacent columns without a group have an empty header over them. The height of a header row is `--sg-header-group-height`, 28px by
+  default. The lines between the groups continue through the column headers, and `--s-column-group-border` sets
+  their color.
+- The headers follow the columns when they are resized, hidden, pinned or reordered. A column that is moved away from its group gets a
+  header of its own, as does the part of a group that is pinned.
+- A group can have a `headerCssClass`, and `onHeaderGroupRendered` gives its header cell to add something to it.
+- The exports have a single header row, with the groups in the titles of the columns.
+
+See the *Column Groups* pages of StartSharp, under *Samples / Grid Display* for the attribute and under *Samples / SleekGrid / Frozen & Grouped Columns* for the code.
+
 ## Pager
 
 The buttons that go to the first and last pages are left out by default, as the page box takes a number anyway. Set
@@ -200,3 +287,42 @@ corner radius coming from `--s-pager-btn-border`, `--s-pager-btn-bg` and `--s-pa
 tooltip and a screen reader, take the focus, and tell whether they are disabled through `aria-disabled`. The page box has no
 "Page" label before it anymore (the number and the page count tell what it is), and the gap above a pager is a fixed 7px
 instead of the row gap, so it does not leave a large space below the footer row of a grid.
+
+## Coloring Rows and Cells
+
+> This part is for StartSharp, as the colors are in `@serenity-is/pro.extensions`.
+
+`getToneClass` gives the CSS classes for a color with a meaning: `ok` (green), `warn` (amber), `danger` (red), `info` (blue) or `muted` (gray). They
+follow the theme and its dark scheme, and a selected or checked row is still seen. Override `getItemCssClass` to color a row:
+
+```ts
+protected override getItemCssClass(item: ProductRow) {
+    return item.UnitsInStock <= 0 ? getToneClass("danger") : item.UnitsInStock < 20 ? getToneClass("warn") : null;
+}
+```
+
+For a cell, set the `addClass` of its context in the format of its column, or in a custom formatter:
+
+```ts
+columns.UnitPrice.format = ctx => {
+    ctx.addClass = getToneClass(ctx.value >= 50 ? "info" : null);
+    return ctx.escape();
+};
+```
+
+Pass `true` as the second argument to color only the text. The classes also work in the rows and cells of a Bootstrap table, or on any other
+element. An unknown name gives no class, so you can pass a value that comes from your data.
+
+To choose the colors with rules, e.g. ones that your users define, use `evaluateToneRules(rules, value)` with a list of `ToneRule`, and
+`ToneRulesEditor` to edit them in a form. `ToneRuleValidator` checks them on the server before you save them.
+
+A theme or your own CSS can change a color, or add another one, with two variables:
+
+```css
+.s-tone-vip {
+    --s-tone-bg: var(--bs-primary-bg-subtle);
+    --s-tone-color: var(--bs-primary-text-emphasis);
+}
+```
+
+Use your own one as `s-tone s-tone-vip`. See the *Conditional Formatting* page under *Samples / Grid Display*.

@@ -54,4 +54,4 @@ protected override gridPersistenceFlags() {
 
 This also applies to the settings that the grid restores when its page is opened.
 
-See the *Card View* page of the Advanced Samples for a running example.
+See the *Card View* page under *Samples / Grid Display* for a running example.

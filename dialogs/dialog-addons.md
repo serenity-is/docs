@@ -33,6 +33,9 @@ e.g. `Northwind.Order`, else its own entity type.
 
 ## Giving Addons on the Server
 
+To show a dashboard in a dialog, you don't need a provider of your own: StartSharp Enterprise has one that is
+[set on the dashboard](../startsharp/features/dashboards.md#dashboards-in-dialogs), or with a `[DashboardLink]` attribute on the row.
+
 An `IDialogAddonProvider` gives the addons of an entity type that the user may see:
 
 ```cs
@@ -170,5 +173,6 @@ The addons are built on hooks that other features can use too:
 ## See Also
 
 - [Audit Log](../startsharp/features/data-audit-log.md), whose History tab is an addon
+- [Dashboards in Dialogs](../startsharp/features/dashboards.md#dashboards-in-dialogs)
 - [Entity Links](../framework/entity-links.md)
 - [EntityDialog and CRUD Workflows](entitydialog.md)

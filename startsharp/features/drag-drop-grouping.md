@@ -90,4 +90,4 @@ export class DragDropGroupingGrid extends OrderGrid {
 }
 ```
 
-See the *Drag & Drop Grouping* page of the Advanced Samples for a running example.
+See the *Drag & Drop Grouping* page under *Samples / Grid Display* for a running example.

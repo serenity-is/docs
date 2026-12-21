@@ -4,7 +4,8 @@ StartSharp runs background jobs inside the web application: jobs that run at an 
 expression, or only when someone starts them, without a Windows service or a scheduled task to install on every server.
 The background job manager of Pro.Extensions schedules them, keeps the history of their runs with the lines they log,
 and makes sure that only one server of an application runs a schedule at a time. Administrators see and control them on
-the Background Jobs page (Administration / Background Jobs).
+the Background Jobs page (Administration / Background Jobs), where the *Last run* column of each schedule also shows its
+last 20 run entries as a row of colored blocks, the oldest first, and a click on a block opens that run.
 
 ## Turning Them On
 

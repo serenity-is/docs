@@ -117,6 +117,33 @@ same and keep their size next to text and buttons:
   follow, so a switch stays in line in a form field and in a `form-check-reverse`.
 - Switches have a pointer cursor, unless disabled, and no transition when the user prefers reduced motion.
 
+### Focus, Motion, High Contrast and Print
+
+The built Serene and StartSharp themes have one set of rules for these, in the shared `accessibility.css` and `print.css`
+sources, so your own styles don't need rules of their own:
+
+- **Focus ring:** what the keyboard reaches and has no ring of its own gets `--s-focus-outline` (default `2px solid` in the
+  primary color) at `--s-focus-outline-offset` (default `2px`). Bootstrap's inputs and buttons keep their shadow ring. Use
+  `outline: var(--s-focus-outline, 2px solid var(--bs-primary))` where your rule needs a ring of its own.
+- **Motion:** use the tokens `--s-duration-fast`, `--s-duration-base` and `--s-duration-slow` (120, 200 and 320 ms) and the
+  curves `--s-ease-out` and `--s-ease-in-out` for transitions. When the user asks the system for less motion, the durations
+  are zero, and one rule makes all animations end at once and all transitions take no time, so `transitionend` and
+  `animationend` still come. Spinners (`fa-spin`, `spinner-border`) keep turning.
+- **High contrast:** in the high contrast mode of Windows, focus rings, and states that are shown only by a background, e.g.
+  the selected rows of a grid, the current item of the sidebar and the selected tab, get a line in the system color.
+- **Touch screens:** fields have at least a 16px text, so iOS doesn't zoom into them when they get the focus.
+- **Print:** the sidebar, the header, toolbars, quick search and filters, pagers, buttons and toasts are left out, the
+  backgrounds and shadows too, the heads of tables are repeated on each page, and rows are not cut in two. The layouts of
+  the templates print a dark theme in light colors.
+- **Printed grids:** a grid draws all its rows while the page prints, e.g. all the rows of the current page of its pager,
+  and grows to them, with its pinned columns. It does so up to the `printRowLimit` option of SleekGrid, 1000 rows by
+  default (`0` turns it off). A grid with more rows, or with rows that are not loaded yet, e.g. of a `VirtualScrollView`,
+  prints the rows it shows; an `InfiniteScrollView` prints the rows it has loaded. Columns wider than the grid are cut as
+  on the screen. To print a whole list, export it.
+
+The layouts of the templates also have a *Skip to content* link, the first thing the Tab key reaches, which moves the focus
+to the content past the navigation, and they let people zoom.
+
 ## Icons
 
 Serenity 10.6.1 replaced the Font Awesome glyphs used by the framework's own components with **SVG mask icons**, and added helper classes so application code can use the same approach. Icons are plain CSS: a class sets a `--sv` custom property to an SVG (usually a `data:` URL), and the helper class renders it.

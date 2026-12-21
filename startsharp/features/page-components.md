@@ -8,6 +8,12 @@ small components for such pages, so you don't write the HTML and CSS of a card, 
 They are functions that return an element, and work in the TSX of any widget, dialog or page. They follow the theme of
 the user, including the dark ones.
 
+The **Samples / Page Elements / Components** page shows each of them with an example, and its code, which you can copy, under the code button by its title. It comes with the
+*Advanced Samples* of your project. Press `Ctrl+K` anywhere and type the name of a component, e.g. `meter`, to open it. Its first tab, *Foundations*, shows the colors, tones,
+corners, shadows, focus ring, motion and type of the current theme as the CSS variables to use, and the rules behind the components.
+
+![The figures and charts of the components page](img/component-gallery.webp)
+
 ```tsx
 import { Badge, Card, KeyValues, Kpi, MiniChart, Split, formatMoney, percentChange } from "@serenity-is/pro.extensions";
 
@@ -35,17 +41,18 @@ function CustomerOverview({ customer }: { customer: CustomerSummary }) {
 
 | Component | What it shows |
 | --- | --- |
-| `Card` | A card with a title, a subtitle and an action in its header. |
+| `Card` | A card with a title, a subtitle and an action in its header, and a footer. |
 | `Split` | A main column, and a narrower `side` column where there is room. |
-| `EmptyState` | An icon, a title and a hint for a list that has nothing to show. |
-| `LoadingState` | A placeholder while something loads. |
+| `Callout` | A message that stays in the page, with an icon, a title and buttons, e.g. that something is turned off. |
+| `EmptyState` | An icon, a title and a hint for a list that has nothing to show, or failed to load it. |
+| `LoadingState` | A placeholder while something loads, as a block, the rows of a list (`kind="list"`) or a record (`kind="record"`). |
 | `Segmented` | A row of buttons, one of which is on, e.g. the view of a page. |
 
 **Figures and charts**
 
 | Component | What it shows |
 | --- | --- |
-| `Kpi` | A key figure in a tile, with how it changed. |
+| `Kpi` | A key figure in a tile, with how it changed, an icon and something small at its end, e.g. a sparkline. |
 | `StatList` | Figures with their labels, two in a row. |
 | `MiniChart` | A column or line chart with an axis and labels. |
 | `MiniBars`, `Sparkline` | A small chart without axes, e.g. in a cell of a grid. |
@@ -59,15 +66,48 @@ function CustomerOverview({ customer }: { customer: CustomerSummary }) {
 | Component | What it shows |
 | --- | --- |
 | `Badge` | A status in a color. |
-| `KeyValues` | Labels and values in two columns, e.g. an address. |
+| `StatusDot` | A dot in a color with a text, quieter than a badge, e.g. in a long list. |
+| `StatusHistory` | A row of blocks in a color, one per run, hour or day, e.g. the last runs of a job or the uptime of a month. |
+| `KeyValues` | Labels and values in two columns, e.g. an address, or each label over its value in a grid. |
+| `ActivityFeed`, `ActivityItem` | What happened to a record, as a line of entries with a mark, who did it and when, e.g. a history. |
+| `ItemList`, `ItemRow` | A short list of rows with a picture, a title, lines under it, a value and actions, e.g. the members of a role. |
 | `Person` | An avatar with a name and a line under it. |
 | `InitialsAvatar`, `IconAvatar` | Only the avatar, with initials or an icon. |
 | `StatusTracker` | The steps a record goes through, e.g. created, shipped, delivered. |
 | `ValueChange` | An old and a new value, e.g. in a preview of a change. |
+| `RelativeTime` | How long ago or ahead a time is, e.g. 5 minutes ago. |
+| `CopyButton` | A button that copies a text, e.g. a number or a link, and shows a check mark for a moment. |
 | `Icon` | An icon that screen readers skip. |
 
 - Components with a `tone` take `"ok"`, `"warn"`, `"danger"`, `"info"` or `"muted"`.
+- A `Card` takes a `footer`, a `tone` for a stripe on its start edge (or its top one with `toneEdge="top"`), a `progress` from 0 to 100 for a
+  line on its bottom edge, and `flush` for a body without padding, e.g. for a list. With `href` or `onClick`, its title is a link or a button
+  that covers the card, so the whole card opens it, while the buttons and links in it still work on their own.
+- A `Kpi` takes a number as its `change`, e.g. `change={3.2} changeUnit="%"`, and gives it an arrow and the tone of its sign: an increase is
+  ok, unless `lowerIsBetter`. It also takes an `icon` in a tile at its start (`iconTone`), an `end`, e.g. a `Sparkline` or a `Meter`, and
+  `href` or `onClick` to open something as a whole. `formatChange` gives the same text and tone for other places.
+- `EmptyState` takes a `size`, `sm` for a card or `lg` for a page that has nothing yet, and a `tone` for its icon, e.g. `danger` for something
+  that failed to load, which makes it an alert, or `warn` for something the user may not see. `onRetry` adds a *Retry* button, and `chart`
+  puts it over faint axes in the place of a chart. `MiniChart` and `BarList` show one without values, with their `emptyText`.
+- `KeyValues` takes `[label, value]` pairs, or items with an `icon` before the label and a `hint` under the value. `layout="grid"` puts each
+  label over its value, in as many columns as fit (`columnWidth`), and an item with `wide` takes a whole row.
+- `StatusDot` takes `pulse` for something that runs now, and a `label` for a dot without a text, e.g. one that marks an unread item.
+- `StatusHistory` takes its `items` the oldest first; each has a `tone`, a `label` for its tooltip, and an `onClick` or `href` to open what it
+  stands for. `slots` keeps the number of blocks, with empty ones before the items, `size="sm"` fits a line of a list or a grid cell, and
+  `legend` tells what the colors mean.
+- An `ActivityItem` has an `icon` in a circle, a `media` picture, or a dot, in the color of its `tone`. Its `time` shows how long ago it was, or
+  a `timeFormat` of `formatDate`, e.g. `"t"` in a feed with `groupByDay`, which puts the entries under "Today", "Yesterday" or their date.
+- An `ItemRow` with an `href` is a link and one with only an `onClick` is a button; its actions stay outside of it. `selected` marks the current
+  row. On the `ItemList`, `divided={false}` leaves out the lines between the rows, `hoverActions` shows the actions only under the mouse and
+  `truncate` keeps each line on one line. For many rows, or rows to sort and filter, use a grid.
 - Avatars take a `colorKey`, e.g. the ID of the record, so the same record has the same color everywhere.
+- `Callout` has the alert colors of the theme. Set `closable` for one that the user can close, `onClose` to remember it, and `quiet` for a tip
+  with only a border. For a message that comes and goes, use a toast like `notifySuccess`.
+- `CopyButton` takes a `text`, or a function that returns it at the click. For a command in a menu, call `copyAndNotify(text)`, which shows a
+  toast. Both also work in a site without https.
+- `RelativeTime` shows the exact time as its tooltip, changes while the page is open, and shows the date when it is more than a week away. Set
+  `utc` for a column that is kept in UTC, e.g. `<RelativeTime value={row.InsertDate} utc />`. Use `formatRelativeTime` for a text inside a
+  sentence.
 - Charts take a `label`, which screen readers read in place of the drawing. Say what the chart is about.
 - For larger charts that users can change, see [Dashboards](dashboards.md).
 
@@ -209,9 +249,41 @@ grid.setItems(otherProducts);
 
 `setFilter` shows only the rows a function accepts, `setGrouping` changes the groups, and `updateFooter` renders the footer again.
 
+A cell can have more than a text, e.g. an avatar, a name and the city under it. Give the column the `richCellClass`, and return the parts from
+its `format`:
+
+```tsx
+import { CellLines, CellLink, InitialsAvatar, richCellClass } from "@serenity-is/pro.extensions";
+
+columns: [{
+    field: "name", name: "Customer", width: 260, cssClass: richCellClass, format: ({ item }) => <>
+        <InitialsAvatar name={item.name} colorKey={item.id} />
+        <CellLines caption={item.city}>
+            <CellLink onOpen={() => this.openCustomer(item.id)}>{item.name}</CellLink>
+        </CellLines>
+    </>
+}]
+```
+
+| Helper | Use |
+| --- | --- |
+| `richCellClass` | The class of a column whose cells have more than a text. Use a `rowHeight` of about 48 for two lines. |
+| `CellLines` | A text with a `caption` under it. |
+| `CellLink` | A link in the color of the text, which calls `onOpen`, or goes to its `href`. |
+| `alignEndColumn` | Aligns a column of amounts, e.g. `{ ...alignEndColumn, field: "revenue" }`. |
+
+Plugins need the grid to be ready. Wait for `initAsync` to add one to a grid with a preset, e.g. to [expand its rows](row-details.md):
+
+```tsx
+const grid = new ClientGrid<Order>({ ...ClientGridPresets.card, element: host, idProperty: "id", columns, items });
+void grid.initAsync().then(() => new RowDetailsMixin({ grid, render: order => <div>{order.address}</div> }));
+```
+
 For rows that come from a service page by page, use an [EntityGrid](../../grids/creating-grids.md).
 
 ## Samples
 
-The *Northwind* pages of the *Advanced Samples* are built with these components: customers, categories, suppliers,
-regions and shippers. Their sources are in the `NorthwindPro` folder.
+- **Samples / Page Elements / Components** has an example of each component. Their sources are in the `UIElements/Components` folder of the
+  *Advanced Samples*, one small file for each.
+- The *Northwind* pages of the *Advanced Samples* are built with them: customers, categories, suppliers, regions and shippers. Their sources
+  are in the `NorthwindPro` folder.

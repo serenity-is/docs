@@ -291,6 +291,9 @@ services.AddGlobalSearchProvider<TicketSearchProvider>();
 - `ResolveAsync` gives the recent records by their IDs. Leave out the ones that are deleted or that the user can't read.
 - `Link` is what opens the record. Set it when the key is not the one of a row, as nothing opens without it.
 
+The `ComponentSearchProvider` of the *Advanced Samples* is another example. It finds the components of the **Samples / Page Elements / Components**
+page, which are in a list in the code.
+
 If two providers give the same key, the one that is registered last is used. So your own provider can replace the search
 of a row.
 

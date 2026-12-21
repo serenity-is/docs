@@ -252,6 +252,32 @@ If you defined a custom dialect, you may need to use the full name of the class 
 }
 ```
 
+### Server Version
+
+Some queries need a feature that only newer servers have, e.g. `ROW_NUMBER() OVER (PARTITION BY ...)`, which MySQL has from 8.0. A dialect
+doesn't know the version of the server by itself, so such code asks the dialect, e.g. `dialect.CanUseRowNumber`, and does it another way
+when it is false. Tell the version with `ServerVersion`, or set it to `auto` to read it from the server when a connection is opened for the
+first time:
+
+```json
+{
+  "Data": {
+    "Default": {
+      "ConnectionString": "...",
+      "ProviderName": "MySqlConnector",
+      "ServerVersion": "8.0"
+    }
+  }
+}
+```
+
+With `auto`, the version is read once for the connection key, from what the provider already knows after opening, without a query. Queries
+made on the first connection before it opens don't know it yet. The version is in `dialect.ServerVersion`, and
+`dialect.WithServerVersion(version)` gives a copy of a dialect for a version, e.g. in code that sets `DialectInstance`.
+
+`CanUseRowNumber` is true for SQL Server 2005 and later and Oracle, and with a version for MySQL 8.0 (and MariaDB 10.2), PostgreSQL 8.4,
+SQLite 3.25 and Firebird 3.0. It doesn't change the paging of queries, which use `OFFSET` or `SKIP` on these servers.
+
 ## UnitOfWork and IUnitOfWork
 
 `UnitOfWork` is a simple object that just contains a transaction reference. It has two extra events that we can attach to which are `OnCommit` and `OnRollback`.

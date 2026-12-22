@@ -35,6 +35,7 @@ public class DefaultSqlConnections : IConnectionKeyFallbacks, ISqlConnections
 | readonly [loggerFactory](DefaultSqlConnections/loggerFactory.md) | The logger factory. |
 | readonly [profiler](DefaultSqlConnections/profiler.md) | The profiler. |
 | virtual [CreateConnection](DefaultSqlConnections/CreateConnection.md)(…) | Creates an actual connection based on the provider name. This should not return a wrapped connection. |
+| virtual [DetectServerVersionOnOpen](DefaultSqlConnections/DetectServerVersionOnOpen.md)(…) | Reads the version of the server when the connection is opened, for a connection key whose ServerVersion setting is "auto". It is read once for the key, as the provider gives it after opening without a query, and the connection and the later ones of the key get the dialect for that version. Queries that the connection made before it was opened use the dialect without a version. |
 | virtual [WrapConnection](DefaultSqlConnections/WrapConnection.md)(…) | Wraps and profiles the actual connection. |
 
 ## Remarks
@@ -45,4 +46,4 @@ Creates a new instance.
 
 * interface [IConnectionKeyFallbacks](./IConnectionKeyFallbacks.md)
 * interface [ISqlConnections](./ISqlConnections.md)
-* **Source:** *[DefaultSqlConnections.cs](https://github.com/serenity-is/Serenity/blob/0145f113923a850aa89700a80e2fe835dafd9316/src/services/Data/Connections/DefaultSqlConnections.cs)*
+* **Source:** *[DefaultSqlConnections.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Connections/DefaultSqlConnections.cs)*

@@ -1,6 +1,6 @@
 # AccountSessionEventHandler constructor
 
-Ends the sessions of a user when the account changes for security: the other sessions when the user changes the password, and all of them when an administrator sets it or a reset link does, or an administrator resets the two-factor authentication. A deactivated user is signed out by [`AccountSessionCookieValidator`](../AccountSessionCookieValidator.md).
+Ends the sessions of a user when the account changes for security: the other sessions when the user changes the password, and all of them when an administrator sets it or a reset link does, or an administrator resets the two-factor authentication, or the username changes, as the cookies have the old one. A deactivated user is signed out by [`AccountSessionCookieValidator`](../AccountSessionCookieValidator.md).
 
 ```csharp
 public AccountSessionEventHandler(IServiceProvider services, 

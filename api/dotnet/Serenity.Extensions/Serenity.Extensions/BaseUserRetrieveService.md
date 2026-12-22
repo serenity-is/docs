@@ -32,15 +32,17 @@ public abstract class BaseUserRetrieveService : IRemoveAll, IRemoveCachedUser, I
 | virtual [GetCacheDuration](BaseUserRetrieveService/GetCacheDuration.md)() | Gets the cache duration for user retrieval. Default is zero, meaning it will be cached indefinitely unless expired by using the cache group key. |
 | abstract [GetCacheGroupKey](BaseUserRetrieveService/GetCacheGroupKey.md)() | Gets the cache group key for user retrieval. |
 | virtual [GetIdCacheKey](BaseUserRetrieveService/GetIdCacheKey.md)(…) | Gets the cache key for the specified user ID. |
+| virtual [GetMissingUserCacheDuration](BaseUserRetrieveService/GetMissingUserCacheDuration.md)() | Gets how long it is remembered that there is no user with an ID or a username. It is short by default, as anyone can try to log in with any number of usernames, and each of them would otherwise stay in the memory. |
 | virtual [GetUsernameCacheKey](BaseUserRetrieveService/GetUsernameCacheKey.md)(…) | Gets the cache key for the specified username. |
-| virtual [IsValidUserId](BaseUserRetrieveService/IsValidUserId.md)(…) | Checks if the specified user ID is valid. By default, it checks if it is not null or empty. |
-| virtual [IsValidUsername](BaseUserRetrieveService/IsValidUsername.md)(…) | Checks if the specified username is valid. By default, it checks if it is not null or empty. |
+| virtual [IsValidUserId](BaseUserRetrieveService/IsValidUserId.md)(…) | Checks if the specified user ID is valid. By default, it checks if it is not null or empty, and not longer than [`DefaultMaxKeyLength`](./BaseUserRetrieveService/DefaultMaxKeyLength.md). |
+| virtual [IsValidUsername](BaseUserRetrieveService/IsValidUsername.md)(…) | Checks if the specified username is valid. By default, it checks if it is not null or empty, and not longer than [`DefaultMaxKeyLength`](./BaseUserRetrieveService/DefaultMaxKeyLength.md). |
 | abstract [LoadById](BaseUserRetrieveService/LoadById.md)(…) | Loads the user by the specified ID from database. |
 | abstract [LoadByUsername](BaseUserRetrieveService/LoadByUsername.md)(…) | Loads the user by the specified username from database |
+| const [DefaultMaxKeyLength](BaseUserRetrieveService/DefaultMaxKeyLength.md) | The longest user ID or username that is looked up when the size of the column is not known. |
 
 ## See Also
 
 * interface [IRemoveAll](../../Serenity.Net.Core/Serenity.Abstractions/IRemoveAll.md)
 * interface [IRemoveCachedUser](../../Serenity.Net.Core/Serenity.Abstractions/IRemoveCachedUser.md)
 * interface [IUserRetrieveService](../../Serenity.Net.Core/Serenity.Abstractions/IUserRetrieveService.md)
-* **Source:** *[BaseUserRetrieveService.cs](https://github.com/serenity-is/Serenity/blob/c23ad0526a306b9ddfab6f55b122c219de50f57f/common-features/src/extensions/Modules/Authorization/BaseUserRetrieveService.cs)*
+* **Source:** *[BaseUserRetrieveService.cs](https://github.com/serenity-is/Serenity/blob/5fa63609d43de9e3a32b79700904bb63402a1bad/common-features/src/extensions/Modules/Authorization/BaseUserRetrieveService.cs)*

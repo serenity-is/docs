@@ -1,6 +1,6 @@
 # AccountSessionCookieValidator constructor
 
-Ties the sign-in cookies to the sessions of the users ([`IAccountSessionStore`](../IAccountSessionStore.md)): a sign-in starts a session, whose ID the cookie has as a claim; the session is checked at most every [`ValidationMinutes`](../AccountSessionOptions/ValidationMinutes.md), and a cookie of a session that ended, or of a user who is no longer active, is signed out; a sign-out ends the session. A cookie of before the sessions gets one when it is checked. [`AccountSessionCookieSetup`](../AccountSessionCookieSetup.md) calls it from the events of the cookie scheme.
+Ties the sign-in cookies to the sessions of the users ([`IAccountSessionStore`](../IAccountSessionStore.md)): a sign-in starts a session, whose ID the cookie has as a claim; the session is checked at most every [`ValidationMinutes`](../AccountSessionOptions/ValidationMinutes.md), and a cookie of a session that ended, or of a user (or an impersonator) who is no longer active, is signed out; a sign-out ends the session. A cookie of before the sessions gets one when it is checked. Without a store, or when the sessions are turned off, it is only checked that the user of the cookie, and the impersonator, are still active and have the same username. [`AccountSessionCookieSetup`](../AccountSessionCookieSetup.md) calls it from the events of the cookie scheme.
 
 ```csharp
 public AccountSessionCookieValidator(IOptionsMonitor<AccountSessionOptions> options, 

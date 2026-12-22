@@ -17,4 +17,4 @@ public static class AccountSetupTexts
 
 ## See Also
 
-* **Source:** *[AccountSetupTexts.cs](https://github.com/serenity-is/Serenity/blob/8ad49c747ce6a6ca1e102a2174d789b1205126ed/common-features/src/extensions/Modules/AccountSetup/AccountSetupTexts.cs)*
+* **Source:** *[AccountSetupTexts.cs](https://github.com/serenity-is/Serenity/blob/971c563a6f3711b4b8c982ea153101c5e57b025e/common-features/src/extensions/Modules/AccountSetup/AccountSetupTexts.cs)*

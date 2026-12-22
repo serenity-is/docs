@@ -175,6 +175,10 @@ protected override getSlickOptions() {
 }
 ```
 
+In any grid, when the focus is on a button, a link or a field inside a cell, e.g. a button that a formatter shows, Enter is
+for that element and not for the grid, so it presses the button. The editor of a cell is the exception: the grid handles
+Enter there, e.g. to save the cell.
+
 A grid row is no longer tinted just because one of its cells is the active one, so the cell that has the cursor is what is
 marked. A grid that wants the row of the cursor highlighted, e.g. one that is edited a row at a time, sets the
 `highlightActiveRow` option.

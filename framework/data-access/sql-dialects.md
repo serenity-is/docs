@@ -20,11 +20,15 @@ control how Serenity generates SQL:
 | Identity / insert | `UseScopeIdentity`, `UseReturningIdentity`, `UseReturningIntoVar`, `ScopeIdentityExpression` |
 | String concat | `CanUseConcat`, `ConcatOperator` |
 | Date / time formats | `DateFormat`, `DateTimeFormat`, `TimeFormat` |
-| Other behavior | `IsLikeCaseSensitive`, `NeedsBoolWorkaround`, `NeedsExecuteBlockStatement`, `MultipleResultsets`, `UseDateTime2`, `UnionKeyword`, `ServerType`, `AutoQuotedIdentifiers`, `IsReservedKeyword` |
+| Other behavior | `IsLikeCaseSensitive`, `NeedsBoolWorkaround`, `NeedsExecuteBlockStatement`, `MultipleResultsets`, `UseDateTime2`, `UnionKeyword`, `ServerType`, `ServerVersion`, `WithServerVersion`, `AutoQuotedIdentifiers`, `IsReservedKeyword` |
 
 Several members have sensible default values (via default interface members). For
 example `CanUseConcat` defaults to `true` and `AutoQuotedIdentifiers` defaults to
 `null`, which means [`SqlSettings.AutoQuotedIdentifiers`](#sqlsettings) is used.
+
+`QuoteUnicodeString` quotes a string literal for the dialect, doubling its single quotes. The MySQL dialect also doubles
+backslashes first. MySQL treats a backslash in a string literal as an escape character, so a value that ends in a
+backslash can't escape the quote that ends the literal.
 
 ## `ServerType`
 
@@ -34,6 +38,17 @@ is an enum of the server families Serenity knows about:
 `Firebird`, `MySql`, `Oracle`, `Postgres`, `Sqlite`, `SqlServer`
 
 Dialects return one of these from their `ServerType` property.
+
+## Server Version
+
+`ServerVersion` is the version of the database server, as a `Version`, or `null` when it is not known.
+`WithServerVersion(version)` returns a copy of the dialect for a version. All built-in dialects take one. In a dialect of
+your own that implements `ISqlDialect` directly, implement both members, as by default `ServerVersion` is `null` and
+`WithServerVersion` throws `NotSupportedException`.
+
+`CanUseRowNumber` is always true for Oracle and for SQL Server 2005 and later. For MySQL 8.0, PostgreSQL 8.4, SQLite 3.25
+and Firebird 3.0 and later, it is true only when the version is known. See
+[Server Version](sql-connections.md#server-version) for setting it on a connection, e.g. to `"auto"`.
 
 ## Built-in Dialects
 

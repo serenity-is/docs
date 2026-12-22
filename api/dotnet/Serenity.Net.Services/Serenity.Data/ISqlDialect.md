@@ -31,6 +31,7 @@ public interface ISqlDialect
 | [ParameterPrefix](ISqlDialect/ParameterPrefix.md) { get; } | Gets the parameter prefix character. |
 | [ScopeIdentityExpression](ISqlDialect/ScopeIdentityExpression.md) { get; } | Gets the SCOPE IDENTITY expression. |
 | [ServerType](ISqlDialect/ServerType.md) { get; } | Gets the type of the server. |
+| [ServerVersion](ISqlDialect/ServerVersion.md) { get; } | Gets the version of the database server, or null when it is not known, e.g. when the connection settings don't set one. Some capabilities depend on it, e.g. [`CanUseRowNumber`](./ISqlDialect/CanUseRowNumber.md) of MySQL, which is true only from 8.0. Dialects that take a version override this and [`WithServerVersion`](./ISqlDialect/WithServerVersion.md). |
 | [SkipKeyword](ISqlDialect/SkipKeyword.md) { get; } | Gets the skip keyword. |
 | [TakeKeyword](ISqlDialect/TakeKeyword.md) { get; } | Gets the take keyword. |
 | [TimeFormat](ISqlDialect/TimeFormat.md) { get; } | Gets the time format. |
@@ -46,7 +47,8 @@ public interface ISqlDialect
 | [QuoteUnicodeString](ISqlDialect/QuoteUnicodeString.md)(…) | Quotes the unicode string. |
 | [UnionKeyword](ISqlDialect/UnionKeyword.md)(…) | Gets the union keyword for the specified union type. |
 | [WithComparer](ISqlDialect/WithComparer.md)(…) | Returns a copy of this dialect with the specified comparer set. Dialects that support a per-connection comparer override this method; the default throws. |
+| [WithServerVersion](ISqlDialect/WithServerVersion.md)(…) | Returns a copy of this dialect for a server of the specified version. Dialects that take a version override this method; the default throws. |
 
 ## See Also
 
-* **Source:** *[ISqlDialect.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Data/Dialects/ISqlDialect.cs)*
+* **Source:** *[ISqlDialect.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Dialects/ISqlDialect.cs)*

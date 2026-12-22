@@ -26,7 +26,7 @@ Data item type.
 
 > **new SleekGrid**\<`TItem`\>(`container`, `data`, `columns`, `options`): `SleekGrid`\<`TItem`\>
 
-Defined in: [src/grid/sleekgrid.tsx:237](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L237)
+Defined in: [src/grid/sleekgrid.tsx:239](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L239)
 
 Constructs and initializes a new SleekGrid inside `container`.
 Auto-initializes unless `explicitInitialization` is set.
@@ -67,7 +67,7 @@ Grid options merged with [gridDefaults](../variables/gridDefaults.md).
 
 > `readonly` **onActiveCellChanged**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCell`](../interfaces/ArgsCell.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:151](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L151)
+Defined in: [src/grid/sleekgrid.tsx:153](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L153)
 
 Fired when the active cell changes ([ArgsCell](../interfaces/ArgsCell.md)).
 
@@ -81,7 +81,7 @@ Fired when the active cell changes ([ArgsCell](../interfaces/ArgsCell.md)).
 
 > `readonly` **onActiveCellPositionChanged**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:153](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L153)
+Defined in: [src/grid/sleekgrid.tsx:155](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L155)
 
 Fired when the active cell's box/position changes (scroll/ancestor scroll).
 
@@ -95,7 +95,7 @@ Fired when the active cell's box/position changes (scroll/ancestor scroll).
 
 > `readonly` **onAddNewRow**: [`EventEmitter`](EventEmitter.md)\<[`ArgsAddNewRow`](../interfaces/ArgsAddNewRow.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:155](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L155)
+Defined in: [src/grid/sleekgrid.tsx:157](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L157)
 
 Fired when the Add-New row attempts to create a new item.
 
@@ -109,7 +109,7 @@ Fired when the Add-New row attempts to create a new item.
 
 > `readonly` **onAfterInit**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:159](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L159)
+Defined in: [src/grid/sleekgrid.tsx:161](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L161)
 
 Fired after [SleekGrid.init](#init) completes for this instance.
 
@@ -123,7 +123,7 @@ Fired after [SleekGrid.init](#init) completes for this instance.
 
 > `readonly` **onBeforeCellEditorDestroy**: [`EventEmitter`](EventEmitter.md)\<[`ArgsEditorDestroy`](../interfaces/ArgsEditorDestroy.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:161](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L161)
+Defined in: [src/grid/sleekgrid.tsx:163](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L163)
 
 Before a cell editor is destroyed (allows intercept).
 
@@ -137,7 +137,7 @@ Before a cell editor is destroyed (allows intercept).
 
 > `readonly` **onBeforeDestroy**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:163](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L163)
+Defined in: [src/grid/sleekgrid.tsx:165](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L165)
 
 Before the grid is destroyed.
 
@@ -151,7 +151,7 @@ Before the grid is destroyed.
 
 > `readonly` **onBeforeEditCell**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCellEdit`](../interfaces/ArgsCellEdit.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:165](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L165)
+Defined in: [src/grid/sleekgrid.tsx:167](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L167)
 
 Cancelable; before a cell becomes editable.
 
@@ -165,7 +165,7 @@ Cancelable; before a cell becomes editable.
 
 > `readonly` **onBeforeFooterRowCellDestroy**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:167](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L167)
+Defined in: [src/grid/sleekgrid.tsx:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L169)
 
 Before a footer-row column node is removed.
 
@@ -179,7 +179,7 @@ Before a footer-row column node is removed.
 
 > `readonly` **onBeforeHeaderCellDestroy**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L169)
+Defined in: [src/grid/sleekgrid.tsx:171](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L171)
 
 Before a header column node is removed.
 
@@ -193,7 +193,7 @@ Before a header column node is removed.
 
 > `readonly` **onBeforeHeaderRowCellDestroy**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:171](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L171)
+Defined in: [src/grid/sleekgrid.tsx:173](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L173)
 
 Before a header-row column node is removed.
 
@@ -207,7 +207,7 @@ Before a header-row column node is removed.
 
 > `readonly` **onCellChange**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCellChange`](../interfaces/ArgsCellChange.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:173](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L173)
+Defined in: [src/grid/sleekgrid.tsx:175](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L175)
 
 After an editor commits a cell change.
 
@@ -221,7 +221,7 @@ After an editor commits a cell change.
 
 > `readonly` **onCellCssStylesChanged**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCssStyle`](../interfaces/ArgsCssStyle.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:175](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L175)
+Defined in: [src/grid/sleekgrid.tsx:177](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L177)
 
 After `setCellCssStyles`/`addCellCssStyles`/`removeCellCssStyles`.
 
@@ -235,7 +235,7 @@ After `setCellCssStyles`/`addCellCssStyles`/`removeCellCssStyles`.
 
 > `readonly` **onClick**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCell`](../interfaces/ArgsCell.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:177](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L177)
+Defined in: [src/grid/sleekgrid.tsx:179](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L179)
 
 Click on a cell's canvas.
 
@@ -249,7 +249,7 @@ Click on a cell's canvas.
 
 > `readonly` **onColumnsReordered**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:179](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L179)
+Defined in: [src/grid/sleekgrid.tsx:181](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L181)
 
 After columns are reordered (drag or API).
 
@@ -263,7 +263,7 @@ After columns are reordered (drag or API).
 
 > `readonly` **onColumnsResized**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:181](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L181)
+Defined in: [src/grid/sleekgrid.tsx:183](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L183)
 
 After columns are resized.
 
@@ -277,7 +277,7 @@ After columns are resized.
 
 > `readonly` **onCompositeEditorChange**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:183](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L183)
+Defined in: [src/grid/sleekgrid.tsx:185](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L185)
 
 Forwarded by editors in composite-edit mode when a field value changes.
 
@@ -291,7 +291,7 @@ Forwarded by editors in composite-edit mode when a field value changes.
 
 > `readonly` **onContextMenu**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md), `UIEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:185](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L185)
+Defined in: [src/grid/sleekgrid.tsx:187](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L187)
 
 Context menu on the grid canvas (opportunity to suppress/override).
 
@@ -305,7 +305,7 @@ Context menu on the grid canvas (opportunity to suppress/override).
 
 > `readonly` **onDblClick**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCell`](../interfaces/ArgsCell.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:187](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L187)
+Defined in: [src/grid/sleekgrid.tsx:189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L189)
 
 Double-click on a cell.
 
@@ -319,7 +319,7 @@ Double-click on a cell.
 
 > `readonly` **onDrag**: [`EventEmitter`](EventEmitter.md)\<[`ArgsDrag`](../interfaces/ArgsDrag.md), `UIEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L189)
+Defined in: [src/grid/sleekgrid.tsx:191](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L191)
 
 Ongoing drag (after threshold).
 
@@ -333,7 +333,7 @@ Ongoing drag (after threshold).
 
 > `readonly` **onDragEnd**: [`EventEmitter`](EventEmitter.md)\<[`ArgsDrag`](../interfaces/ArgsDrag.md), `UIEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:191](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L191)
+Defined in: [src/grid/sleekgrid.tsx:193](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L193)
 
 End of drag lifecycle.
 
@@ -347,7 +347,7 @@ End of drag lifecycle.
 
 > `readonly` **onDragInit**: [`EventEmitter`](EventEmitter.md)\<[`ArgsDrag`](../interfaces/ArgsDrag.md), `UIEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:193](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L193)
+Defined in: [src/grid/sleekgrid.tsx:195](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L195)
 
 Initial drag attempt (cancelable via `stopImmediatePropagation`).
 
@@ -361,7 +361,7 @@ Initial drag attempt (cancelable via `stopImmediatePropagation`).
 
 > `readonly` **onDragStart**: [`EventEmitter`](EventEmitter.md)\<[`ArgsDrag`](../interfaces/ArgsDrag.md), `UIEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:195](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L195)
+Defined in: [src/grid/sleekgrid.tsx:197](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L197)
 
 When drag start threshold is passed.
 
@@ -375,7 +375,7 @@ When drag start threshold is passed.
 
 > `readonly` **onFooterRowCellRendered**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:197](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L197)
+Defined in: [src/grid/sleekgrid.tsx:199](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L199)
 
 After a footer-row cell is created.
 
@@ -389,7 +389,7 @@ After a footer-row cell is created.
 
 > `readonly` **onHeaderCellRendered**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:199](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L199)
+Defined in: [src/grid/sleekgrid.tsx:201](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L201)
 
 After a header cell is created.
 
@@ -403,7 +403,7 @@ After a header cell is created.
 
 > `readonly` **onHeaderClick**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumn`](../interfaces/ArgsColumn.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:201](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L201)
+Defined in: [src/grid/sleekgrid.tsx:203](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L203)
 
 Click on a header column.
 
@@ -417,7 +417,7 @@ Click on a header column.
 
 > `readonly` **onHeaderContextMenu**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumn`](../interfaces/ArgsColumn.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:203](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L203)
+Defined in: [src/grid/sleekgrid.tsx:205](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L205)
 
 Context menu on a header column.
 
@@ -431,7 +431,7 @@ Context menu on a header column.
 
 > `readonly` **onHeaderGroupRendered**: [`EventEmitter`](EventEmitter.md)\<[`ArgsHeaderGroupNode`](../interfaces/ArgsHeaderGroupNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:205](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L205)
+Defined in: [src/grid/sleekgrid.tsx:207](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L207)
 
 After the header cell of a group of columns is created.
 
@@ -445,7 +445,7 @@ After the header cell of a group of columns is created.
 
 > `readonly` **onHeaderMouseEnter**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumn`](../interfaces/ArgsColumn.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:207](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L207)
+Defined in: [src/grid/sleekgrid.tsx:209](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L209)
 
 Mouse entered a header column.
 
@@ -459,7 +459,7 @@ Mouse entered a header column.
 
 > `readonly` **onHeaderMouseLeave**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumn`](../interfaces/ArgsColumn.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:209](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L209)
+Defined in: [src/grid/sleekgrid.tsx:211](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L211)
 
 Mouse left a header column.
 
@@ -473,7 +473,7 @@ Mouse left a header column.
 
 > `readonly` **onHeaderRowCellRendered**: [`EventEmitter`](EventEmitter.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:211](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L211)
+Defined in: [src/grid/sleekgrid.tsx:213](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L213)
 
 After a header-row (filter) cell is created.
 
@@ -487,7 +487,7 @@ After a header-row (filter) cell is created.
 
 > `readonly` **onKeyDown**: [`EventEmitter`](EventEmitter.md)\<[`ArgsCell`](../interfaces/ArgsCell.md), `KeyboardEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:213](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L213)
+Defined in: [src/grid/sleekgrid.tsx:215](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L215)
 
 Keydown forwarded from focus sinks/canvases.
 
@@ -501,7 +501,7 @@ Keydown forwarded from focus sinks/canvases.
 
 > `readonly` **onMouseEnter**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:215](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L215)
+Defined in: [src/grid/sleekgrid.tsx:217](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L217)
 
 Mouse entered a cell's canvas target.
 
@@ -515,7 +515,7 @@ Mouse entered a cell's canvas target.
 
 > `readonly` **onMouseLeave**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md), `MouseEvent`\>
 
-Defined in: [src/grid/sleekgrid.tsx:217](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L217)
+Defined in: [src/grid/sleekgrid.tsx:219](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L219)
 
 Mouse left a cell (entering the canvas background).
 
@@ -529,7 +529,7 @@ Mouse left a cell (entering the canvas background).
 
 > `readonly` **onScroll**: [`EventEmitter`](EventEmitter.md)\<[`ArgsScroll`](../interfaces/ArgsScroll.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:219](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L219)
+Defined in: [src/grid/sleekgrid.tsx:221](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L221)
 
 Raw scroll offsets after `handleScroll` (viewport and H-sync applied).
 
@@ -543,7 +543,7 @@ Raw scroll offsets after `handleScroll` (viewport and H-sync applied).
 
 > `readonly` **onSelectedRowsChanged**: [`EventEmitter`](EventEmitter.md)\<[`ArgsSelectedRowsChange`](../interfaces/ArgsSelectedRowsChange.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:221](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L221)
+Defined in: [src/grid/sleekgrid.tsx:223](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L223)
 
 After the selected-rows set changes (via selection model).
 
@@ -557,7 +557,7 @@ After the selected-rows set changes (via selection model).
 
 > `readonly` **onSort**: [`EventEmitter`](EventEmitter.md)\<[`ArgsSort`](../interfaces/ArgsSort.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:223](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L223)
+Defined in: [src/grid/sleekgrid.tsx:225](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L225)
 
 After header-driven sort toggling (single or multi).
 
@@ -571,7 +571,7 @@ After header-driven sort toggling (single or multi).
 
 > `readonly` **onValidationError**: [`EventEmitter`](EventEmitter.md)\<[`ArgsValidationError`](../interfaces/ArgsValidationError.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:225](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L225)
+Defined in: [src/grid/sleekgrid.tsx:227](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L227)
 
 When `commitCurrentEdit()` fails validation.
 
@@ -585,7 +585,7 @@ When `commitCurrentEdit()` fails validation.
 
 > `readonly` **onViewportChanged**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:227](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L227)
+Defined in: [src/grid/sleekgrid.tsx:229](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L229)
 
 After the viewport is re-rendered following a scroll.
 
@@ -599,7 +599,7 @@ After the viewport is re-rendered following a scroll.
 
 > `readonly` `static` **onAfterInit**: [`EventEmitter`](EventEmitter.md)\<[`ArgsGrid`](../interfaces/ArgsGrid.md)\>
 
-Defined in: [src/grid/sleekgrid.tsx:157](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L157)
+Defined in: [src/grid/sleekgrid.tsx:159](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L159)
 
 Static emitter also fired after any grid is initialized.
 
@@ -609,7 +609,7 @@ Static emitter also fired after any grid is initialized.
 
 > **addCellCssStyles**(`key`, `hash`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:3598](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3598)
+Defined in: [src/grid/sleekgrid.tsx:3642](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3642)
 
 Adds a per-cell CSS hash under `key` and applies it to rendered rows.
 
@@ -637,11 +637,25 @@ Hash of `row -> columnId -> cssClass`.
 
 ***
 
+### afterPrint()
+
+> `protected` **afterPrint**(): `void`
+
+Defined in: [src/grid/sleekgrid.tsx:2466](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2466)
+
+Goes back to drawing the rows in the viewport after the page is printed.
+
+#### Returns
+
+`void`
+
+***
+
 ### autosizeColumns()
 
 > **autosizeColumns**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1587](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1587)
+Defined in: [src/grid/sleekgrid.tsx:1591](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1591)
 
 Auto-fits resizable column widths to the available viewport width.
 With `forceFitLimits`, fits within the limits, and only while the grid is at least `minGridWidth` wide.
@@ -656,11 +670,26 @@ With `forceFitLimits`, fits within the limits, and only while the grid is at lea
 
 ***
 
+### beforePrint()
+
+> `protected` **beforePrint**(): `void`
+
+Defined in: [src/grid/sleekgrid.tsx:2444](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2444)
+
+Draws all the rows and cells before the page is printed, when there are no more of them than the printRowLimit
+option and all of them are loaded, and no cell is being edited. Otherwise the printout has the rows that are shown.
+
+#### Returns
+
+`void`
+
+***
+
 ### cancelCurrentEdit()
 
 > **cancelCurrentEdit**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:5030](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L5030)
+Defined in: [src/grid/sleekgrid.tsx:5079](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L5079)
 
 Cancels the active editor (if any) by delegating to `makeActiveCellNormal()`.
 
@@ -680,7 +709,7 @@ Always `true`.
 
 > **canCellBeActive**(`row`, `cell`, `tab?`): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4838](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4838)
+Defined in: [src/grid/sleekgrid.tsx:4887](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4887)
 
 Checks whether `row`/`cell` may become the active (focusable) cell.
 Consults row/column metadata and `focusable` flags.
@@ -719,7 +748,7 @@ When `true`, additionally checks `tabbable`.
 
 > **canCellBeSelected**(`row`, `cell`): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4890](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4890)
+Defined in: [src/grid/sleekgrid.tsx:4939](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4939)
 
 Checks whether `row`/`cell` is selectable (from row/column metadata `selectable`).
 
@@ -751,7 +780,7 @@ Cell index.
 
 > **clearTextSelection**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4225](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4225)
+Defined in: [src/grid/sleekgrid.tsx:4274](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4274)
 
 Clears any active text selection, handling IE `selection` when present.
 
@@ -769,7 +798,7 @@ Clears any active text selection, handling IE `selection` when present.
 
 > **columnsResized**(`invalidate`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1391](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1391)
+Defined in: [src/grid/sleekgrid.tsx:1395](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1395)
 
 Notifies the grid that column widths changed externally; updates limits,
 re-applies column widths and re-renders as needed. With `forceFitColumns` and `forceFitLimits`,
@@ -797,7 +826,7 @@ When `true`, invalidates and re-renders visible rows.
 
 > **commitCurrentEdit**(`opt?`): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4947](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4947)
+Defined in: [src/grid/sleekgrid.tsx:4996](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4996)
 
 Commits the active editor value (if any), running validation and either
 executing an [EditCommand](../interfaces/EditCommand.md) via `editCommandHandler` or directly.
@@ -828,7 +857,7 @@ When `true`, treats unchanged values as changed.
 
 > **destroy**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1477](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1477)
+Defined in: [src/grid/sleekgrid.tsx:1481](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1481)
 
 Tears down the grid, unbinding events, destroying plugins and removing DOM.
 Clears all `on*` emitters and instance-owned properties.
@@ -847,7 +876,7 @@ Clears all `on*` emitters and instance-owned properties.
 
 > **editActiveCell**(`editor?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4296](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4296)
+Defined in: [src/grid/sleekgrid.tsx:4345](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4345)
 
 Forces the active cell into edit mode (or keeps it active) using `editor` when provided.
 
@@ -873,7 +902,7 @@ Optional editor class override.
 
 > **flashCell**(`row`, `cell`, `speed?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:3652](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3652)
+Defined in: [src/grid/sleekgrid.tsx:3696](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3696)
 
 Briefly toggles the `cellFlashingCssClass` on `row`/`cell` for animation.
 
@@ -911,7 +940,7 @@ Millisecond interval between toggles.
 
 > **focus**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4115](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4115)
+Defined in: [src/grid/sleekgrid.tsx:4164](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4164)
 
 Focuses the active focus sink so subsequent keystrokes reach the grid.
 
@@ -929,7 +958,7 @@ Focuses the active focus sink so subsequent keystrokes reach the grid.
 
 > **getAbsoluteColumnMinWidth**(): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:653](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L653)
+Defined in: [src/grid/sleekgrid.tsx:657](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L657)
 
 Returns the absolute minimum column width derived from header/cell box sizing.
 
@@ -947,7 +976,7 @@ Returns the absolute minimum column width derived from header/cell box sizing.
 
 > **getActiveCanvasNode**(`e?`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:726](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L726)
+Defined in: [src/grid/sleekgrid.tsx:730](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L730)
 
 Returns the canvas that last received focus/interaction, optionally
 resolving from an event for plugin compatibility.
@@ -976,7 +1005,7 @@ Optional event whose target is used to resolve the canvas.
 
 > **getActiveCell**(): [`RowCell`](../interfaces/RowCell.md)
 
-Defined in: [src/grid/sleekgrid.tsx:4429](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4429)
+Defined in: [src/grid/sleekgrid.tsx:4478](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4478)
 
 Returns the active `row`/`cell`, or `null` when none is active.
 
@@ -994,7 +1023,7 @@ Returns the active `row`/`cell`, or `null` when none is active.
 
 > **getActiveCellNode**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:4440](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4440)
+Defined in: [src/grid/sleekgrid.tsx:4489](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4489)
 
 Returns the DOM node for the active cell, or `null`.
 
@@ -1012,7 +1041,7 @@ Returns the DOM node for the active cell, or `null`.
 
 > **getActiveViewportNode**(`e?`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:754](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L754)
+Defined in: [src/grid/sleekgrid.tsx:758](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L758)
 
 Returns the active viewport, optionally resolving from an event for plugin compat.
 
@@ -1040,7 +1069,7 @@ Optional event whose target is used to resolve the viewport.
 
 > **getAllColumns**(): [`Column`](../interfaces/Column.md)\<`TItem`\>[]
 
-Defined in: [src/grid/sleekgrid.tsx:1745](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1745)
+Defined in: [src/grid/sleekgrid.tsx:1749](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1749)
 
 Returns all columns including hidden ones (in `setColumns` order).
 
@@ -1058,7 +1087,7 @@ Returns all columns including hidden ones (in `setColumns` order).
 
 > **getCanvases**(): `any`
 
-Defined in: [src/grid/sleekgrid.tsx:716](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L716)
+Defined in: [src/grid/sleekgrid.tsx:720](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L720)
 
 Returns all rendered canvases across bands/panes (jQuery-wrapped when available).
 
@@ -1076,7 +1105,7 @@ Returns all rendered canvases across bands/panes (jQuery-wrapped when available)
 
 > **getCanvasNode**(`row?`, `cell?`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:700](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L700)
+Defined in: [src/grid/sleekgrid.tsx:704](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L704)
 
 Returns the canvas element for the band/pane that owns `row`/`cell`.
 
@@ -1108,7 +1137,7 @@ Optional cell hint for pinned-band disambiguation.
 
 > **getCellCssStyles**(`key`): [`CellStylesHash`](../type-aliases/CellStylesHash.md)
 
-Defined in: [src/grid/sleekgrid.tsx:3642](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3642)
+Defined in: [src/grid/sleekgrid.tsx:3686](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3686)
 
 Returns the hash for `key` as stored by `setCellCssStyles`/`addCellCssStyles`.
 
@@ -1134,7 +1163,7 @@ Namespace key.
 
 > **getCellEditor**(): [`Editor`](../interfaces/Editor.md)
 
-Defined in: [src/grid/sleekgrid.tsx:4422](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4422)
+Defined in: [src/grid/sleekgrid.tsx:4471](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4471)
 
 Returns the currently active editor, if any.
 
@@ -1152,7 +1181,7 @@ Returns the currently active editor, if any.
 
 > **getCellFromEvent**(`e`): `object`
 
-Defined in: [src/grid/sleekgrid.tsx:4047](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4047)
+Defined in: [src/grid/sleekgrid.tsx:4096](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4096)
 
 Resolves `row`/`cell` for an event targeting a cell.
 
@@ -1186,7 +1215,7 @@ DOM event whose `target` lies inside the desired cell.
 
 > **getCellFromNode**(`cellNode`): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:3994](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3994)
+Defined in: [src/grid/sleekgrid.tsx:4043](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4043)
 
 Reads the column index from a cell's `data-c` or legacy `.l#` class.
 
@@ -1212,7 +1241,7 @@ Cell element.
 
 > **getCellFromPoint**(`x`, `y`): `object`
 
-Defined in: [src/grid/sleekgrid.tsx:3973](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3973)
+Defined in: [src/grid/sleekgrid.tsx:4022](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4022)
 
 Resolves a `row`/`cell` for the given content-space point.
 
@@ -1252,7 +1281,7 @@ Vertical pixel offset.
 
 > **getCellNode**(`row`, `cell`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:4785](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4785)
+Defined in: [src/grid/sleekgrid.tsx:4834](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4834)
 
 Returns the cell DOM node for `row`/`cell` if rendered (`rowsCache` hit).
 
@@ -1284,7 +1313,7 @@ Cell index.
 
 > **getCellNodeBox**(`row`, `cell`): `object`
 
-Defined in: [src/grid/sleekgrid.tsx:4072](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4072)
+Defined in: [src/grid/sleekgrid.tsx:4121](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4121)
 
 Returns the pixel bounds of a cell's box in canvas coordinates.
 
@@ -1332,7 +1361,7 @@ Cell index.
 
 > **getColspan**(`row`, `cell`): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:4599](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4599)
+Defined in: [src/grid/sleekgrid.tsx:4648](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4648)
 
 Returns column span for `row`/`cell` via row metadata (`colspan`), or `1`.
 
@@ -1364,7 +1393,7 @@ Cell index.
 
 > **getColumnById**(`id`): [`Column`](../interfaces/Column.md)\<`TItem`\>
 
-Defined in: [src/grid/sleekgrid.tsx:1569](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1569)
+Defined in: [src/grid/sleekgrid.tsx:1573](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1573)
 
 Finds a column by its `id` including hidden columns.
 
@@ -1392,7 +1421,7 @@ Matching column or `null`.
 
 > **getColumnFromNode**(`cellNode`): [`Column`](../interfaces/Column.md)\<`TItem`\>
 
-Defined in: [src/grid/sleekgrid.tsx:4014](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4014)
+Defined in: [src/grid/sleekgrid.tsx:4063](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4063)
 
 Resolves the column definition from a cell's node.
 
@@ -1418,7 +1447,7 @@ Cell element.
 
 > **getColumnIndex**(`id`, `opt?`): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:1579](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1579)
+Defined in: [src/grid/sleekgrid.tsx:1583](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1583)
 
 Returns the column index for `id`.
 
@@ -1454,7 +1483,7 @@ Column index or `null` when not found.
 
 > **getColumns**(): [`Column`](../interfaces/Column.md)\<`TItem`\>[]
 
-Defined in: [src/grid/sleekgrid.tsx:1752](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1752)
+Defined in: [src/grid/sleekgrid.tsx:1756](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1756)
 
 Returns only the currently visible columns in display order.
 
@@ -1472,7 +1501,7 @@ Returns only the currently visible columns in display order.
 
 > **getContainerNode**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:2231](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2231)
+Defined in: [src/grid/sleekgrid.tsx:2235](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2235)
 
 Returns the grid's container element.
 
@@ -1490,7 +1519,7 @@ Returns the grid's container element.
 
 > **getData**(): `any`
 
-Defined in: [src/grid/sleekgrid.tsx:2124](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2124)
+Defined in: [src/grid/sleekgrid.tsx:2128](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2128)
 
 Returns the current data source (DataView or array).
 
@@ -1508,7 +1537,7 @@ Returns the current data source (DataView or array).
 
 > **getDataItem**(`row`): `TItem`
 
-Defined in: [src/grid/sleekgrid.tsx:2148](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2148)
+Defined in: [src/grid/sleekgrid.tsx:2152](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2152)
 
 Returns the data item for a view row (group/totals rows may be `Group`/`IGroupTotals`).
 
@@ -1534,7 +1563,7 @@ View row index.
 
 > **getDataItemValueForColumn**(`item`, `columnDef`): `any`
 
-Defined in: [src/grid/sleekgrid.tsx:2415](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2415)
+Defined in: [src/grid/sleekgrid.tsx:2419](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2419)
 
 Extracts the raw cell value for `columnDef` from `item` (or via
 `dataItemColumnValueExtractor` when configured).
@@ -1567,7 +1596,7 @@ Column definition.
 
 > **getDataLength**(): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:2131](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2131)
+Defined in: [src/grid/sleekgrid.tsx:2135](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2135)
 
 Returns view length (via `getLength()` when a DataView is attached).
 
@@ -1585,7 +1614,7 @@ Returns view length (via `getLength()` when a DataView is attached).
 
 > **getDisplayedScrollbarDimensions**(): `object`
 
-Defined in: [src/grid/sleekgrid.tsx:643](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L643)
+Defined in: [src/grid/sleekgrid.tsx:647](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L647)
 
 Returns the currently displayed (reserved) scrollbar space, accounting
 for auto/hidden scrollbars.
@@ -1614,7 +1643,7 @@ Object with `width` and `height` of displayed scrollbar area.
 
 > **getEditController**(): [`EditController`](../interfaces/EditController.md)
 
-Defined in: [src/grid/sleekgrid.tsx:1560](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1560)
+Defined in: [src/grid/sleekgrid.tsx:1564](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1564)
 
 Returns the grid's internal `EditController` (commit/cancel) bound to this instance.
 
@@ -1632,7 +1661,7 @@ Returns the grid's internal `EditController` (commit/cancel) bound to this insta
 
 > **getEditorFactory**(): [`EditorFactory`](../interfaces/EditorFactory.md)
 
-Defined in: [src/grid/sleekgrid.tsx:1546](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1546)
+Defined in: [src/grid/sleekgrid.tsx:1550](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1550)
 
 Returns the `editorFactory` from current grid options.
 
@@ -1650,7 +1679,7 @@ Returns the `editorFactory` from current grid options.
 
 > **getEditorLock**(): [`EditorLock`](EditorLock.md)
 
-Defined in: [src/grid/sleekgrid.tsx:1553](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1553)
+Defined in: [src/grid/sleekgrid.tsx:1557](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1557)
 
 Returns the current `EditorLock` controlling concurrent edits.
 
@@ -1668,7 +1697,7 @@ Returns the current `EditorLock` controlling concurrent edits.
 
 > **getFooterRow**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1065](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1065)
+Defined in: [src/grid/sleekgrid.tsx:1069](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1069)
 
 Returns the footer-row container for the main band.
 
@@ -1686,7 +1715,7 @@ Returns the footer-row container for the main band.
 
 > **getFooterRowColumn**(`cell`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1073](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1073)
+Defined in: [src/grid/sleekgrid.tsx:1077](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1077)
 
 Returns the footer-row cell node for `cell`.
 
@@ -1712,7 +1741,7 @@ Visible column index or column id.
 
 > **getFormatter**(`row`, `column`): [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
 
-Defined in: [src/grid/sleekgrid.tsx:2302](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2302)
+Defined in: [src/grid/sleekgrid.tsx:2306](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2306)
 
 Resolves the formatter for a cell, accounting for row/column metadata,
 `formatterFactory` and fallbacks (`defaultFormat`/`defaultFormatter`).
@@ -1745,7 +1774,7 @@ Column definition.
 
 > **getFormatterContext**(`row`, `cell`): [`FormatterContext`](../interfaces/FormatterContext.md)
 
-Defined in: [src/grid/sleekgrid.tsx:2360](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2360)
+Defined in: [src/grid/sleekgrid.tsx:2364](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2364)
 
 Creates a [FormatterContext](../interfaces/FormatterContext.md) for the given `row`/`cell`.
 
@@ -1777,7 +1806,7 @@ Cell/column index.
 
 > **getGridPosition**(): [`Position`](../interfaces/Position.md)
 
-Defined in: [src/grid/sleekgrid.tsx:4392](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4392)
+Defined in: [src/grid/sleekgrid.tsx:4441](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4441)
 
 Returns the absolute box of the grid container (for editor positioning).
 
@@ -1795,7 +1824,7 @@ Returns the absolute box of the grid container (for editor positioning).
 
 > **getGroupingPanel**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1029](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1029)
+Defined in: [src/grid/sleekgrid.tsx:1033](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1033)
 
 Returns the grouping panel container, if created.
 
@@ -1813,7 +1842,7 @@ Returns the grouping panel container, if created.
 
 > **getHeader**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1007](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1007)
+Defined in: [src/grid/sleekgrid.tsx:1011](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1011)
 
 Returns the header column container for the main band.
 
@@ -1831,7 +1860,7 @@ Returns the header column container for the main band.
 
 > **getHeaderColumn**(`cell`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1015](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1015)
+Defined in: [src/grid/sleekgrid.tsx:1019](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1019)
 
 Returns the header cell node for `cell` (id or visible index).
 
@@ -1857,7 +1886,7 @@ Visible column index or column id.
 
 > **getHeaderRow**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1043](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1043)
+Defined in: [src/grid/sleekgrid.tsx:1047](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1047)
 
 Returns the header-row (filter row) container for the main band.
 
@@ -1875,7 +1904,7 @@ Returns the header-row (filter row) container for the main band.
 
 > **getHeaderRowColumn**(`cell`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1051](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1051)
+Defined in: [src/grid/sleekgrid.tsx:1055](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1055)
 
 Returns the header-row cell node for `cell`.
 
@@ -1901,7 +1930,7 @@ Visible column index or column id.
 
 > **getLayoutInfo**(): [`GridLayoutInfo`](../type-aliases/GridLayoutInfo.md)
 
-Defined in: [src/grid/sleekgrid.tsx:680](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L680)
+Defined in: [src/grid/sleekgrid.tsx:684](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L684)
 
 Returns summarized layout support/indices for the current layout engine.
 
@@ -1921,7 +1950,7 @@ Returns summarized layout support/indices for the current layout engine.
 
 > **getOptions**(): [`GridOptions`](../interfaces/GridOptions.md)\<`TItem`\>
 
-Defined in: [src/grid/sleekgrid.tsx:1935](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1935)
+Defined in: [src/grid/sleekgrid.tsx:1939](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1939)
 
 Returns current merged grid options.
 
@@ -1939,7 +1968,7 @@ Returns current merged grid options.
 
 > **getPluginByName**(`name`): [`GridPlugin`](../interfaces/GridPlugin.md)
 
-Defined in: [src/grid/sleekgrid.tsx:595](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L595)
+Defined in: [src/grid/sleekgrid.tsx:599](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L599)
 
 Looks up a registered plugin by its `pluginName`.
 
@@ -1967,7 +1996,7 @@ Matching plugin or `undefined`.
 
 > **getPreHeaderPanel**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:1036](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1036)
+Defined in: [src/grid/sleekgrid.tsx:1040](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1040)
 
 Returns the (legacy) pre-header panel node inside the grouping panel.
 
@@ -1985,7 +2014,7 @@ Returns the (legacy) pre-header panel node inside the grouping panel.
 
 > **getRenderedRange**(`viewportTop?`, `viewportLeft?`): [`ViewRange`](../interfaces/ViewRange.md)
 
-Defined in: [src/grid/sleekgrid.tsx:2861](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2861)
+Defined in: [src/grid/sleekgrid.tsx:2905](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2905)
 
 Returns the rendered range including buffers (expanded beyond the viewport).
 
@@ -2017,7 +2046,7 @@ Optional scroll left override.
 
 > **getRowFromNode**(`rowNode`): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:4029](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4029)
+Defined in: [src/grid/sleekgrid.tsx:4078](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4078)
 
 Resolves the view row index from a row node (`data-row` or cache).
 
@@ -2043,7 +2072,7 @@ Row element.
 
 > **getRowTop**(`row`): `number`
 
-Defined in: [src/grid/sleekgrid.tsx:2250](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2250)
+Defined in: [src/grid/sleekgrid.tsx:2254](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2254)
 
 Returns the top of a row in pixels, where the grid places it in its canvas, which is not the row times the row height
 when the grid has frozen rows, or is taller than a browser lets an element be and shows a part of its rows at a time.
@@ -2070,7 +2099,7 @@ The index of the row.
 
 > **getScrollBarDimensions**(): `object`
 
-Defined in: [src/grid/sleekgrid.tsx:634](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L634)
+Defined in: [src/grid/sleekgrid.tsx:638](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L638)
 
 Returns native scrollbar thickness for the current environment.
 
@@ -2098,7 +2127,7 @@ Object with `width` and `height` in pixels.
 
 > **getScrollContainerX**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:2680](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2680)
+Defined in: [src/grid/sleekgrid.tsx:2722](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2722)
 
 Returns the horizontal scroll container (main body viewport).
 
@@ -2112,7 +2141,7 @@ Returns the horizontal scroll container (main body viewport).
 
 > **getScrollContainerY**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:2687](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2687)
+Defined in: [src/grid/sleekgrid.tsx:2729](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2729)
 
 Returns the vertical scroll container (main body viewport, or the body scroller, see the `bodyScroller` option).
 
@@ -2126,7 +2155,7 @@ Returns the vertical scroll container (main body viewport, or the body scroller,
 
 > **getSelectedRows**(): `number`[]
 
-Defined in: [src/grid/sleekgrid.tsx:5048](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L5048)
+Defined in: [src/grid/sleekgrid.tsx:5097](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L5097)
 
 Returns selected view rows (delegates to the attached selection model).
 
@@ -2148,7 +2177,7 @@ When no selection model is attached.
 
 > **getSelectionModel**(): [`SelectionModel`](../interfaces/SelectionModel.md)
 
-Defined in: [src/grid/sleekgrid.tsx:661](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L661)
+Defined in: [src/grid/sleekgrid.tsx:665](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L665)
 
 Returns the currently attached selection model, if any.
 
@@ -2168,7 +2197,7 @@ The active [SelectionModel](../interfaces/SelectionModel.md).
 
 > **getSortColumns**(): [`ColumnSort`](../interfaces/ColumnSort.md)[]
 
-Defined in: [src/grid/sleekgrid.tsx:1681](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1681)
+Defined in: [src/grid/sleekgrid.tsx:1685](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1685)
 
 Returns the active sort descriptors.
 
@@ -2186,7 +2215,7 @@ Returns the active sort descriptors.
 
 > **getTopPanel**(): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:2159](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2159)
+Defined in: [src/grid/sleekgrid.tsx:2163](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2163)
 
 Returns the top panel container element.
 
@@ -2204,7 +2233,7 @@ Returns the top panel container element.
 
 > **getTotalsFormatter**(`column`): [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
 
-Defined in: [src/grid/sleekgrid.tsx:2377](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2377)
+Defined in: [src/grid/sleekgrid.tsx:2381](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2381)
 
 Resolves the group-totals formatter for a column (or its totals variant).
 
@@ -2230,7 +2259,7 @@ Column whose totals representation is needed.
 
 > **getUID**(): `string`
 
-Defined in: [src/grid/sleekgrid.tsx:2238](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2238)
+Defined in: [src/grid/sleekgrid.tsx:2242](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2242)
 
 Returns the unique CSS-namespace UID for this grid instance.
 
@@ -2248,7 +2277,7 @@ Returns the unique CSS-namespace UID for this grid instance.
 
 > **getViewport**(`viewportTop?`, `viewportLeft?`): [`ViewRange`](../interfaces/ViewRange.md)
 
-Defined in: [src/grid/sleekgrid.tsx:2829](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2829)
+Defined in: [src/grid/sleekgrid.tsx:2873](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2873)
 
 Returns the current visible viewport range.
 
@@ -2280,7 +2309,7 @@ Optional scroll left override.
 
 > **getViewportNode**(`row?`, `cell?`): `HTMLElement`
 
-Defined in: [src/grid/sleekgrid.tsx:738](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L738)
+Defined in: [src/grid/sleekgrid.tsx:742](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L742)
 
 Returns the viewport that owns `row`/`cell` (the canvas's parent).
 
@@ -2312,7 +2341,7 @@ Optional cell hint.
 
 > **getVisibleRange**(`viewportTop?`, `viewportLeft?`): [`ViewRange`](../interfaces/ViewRange.md)
 
-Defined in: [src/grid/sleekgrid.tsx:2838](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2838)
+Defined in: [src/grid/sleekgrid.tsx:2882](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2882)
 
 Returns the visible (clipped to viewport) range.
 
@@ -2344,7 +2373,7 @@ Optional scroll left override.
 
 > **gotoCell**(`row`, `cell`, `forceEdit?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4915](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4915)
+Defined in: [src/grid/sleekgrid.tsx:4964](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4964)
 
 Navigates to `row`/`cell`, optionally forcing edit mode.
 
@@ -2382,7 +2411,7 @@ When `true`, forces editor activation.
 
 > **init**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:423](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L423)
+Defined in: [src/grid/sleekgrid.tsx:425](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L425)
 
 Performs one-time DOM and event binding after construction. No-ops if
 already initialized. Computes sizes, creates headers/footers and binds
@@ -2402,9 +2431,9 @@ scroll/keyboard/mouse handlers.
 
 > **invalidate**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2436](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2436)
+Defined in: [src/grid/sleekgrid.tsx:2478](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2478)
 
-Invalidates and re-renders the entire grid (rows and totals).
+Invalidates the entire grid, requiring a full re-render on the next frame.
 
 #### Returns
 
@@ -2420,7 +2449,7 @@ Invalidates and re-renders the entire grid (rows and totals).
 
 > **invalidateAllRows**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2446](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2446)
+Defined in: [src/grid/sleekgrid.tsx:2488](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2488)
 
 Invalidates all cached rows, forcing a full re-render of visible rows.
 
@@ -2438,7 +2467,7 @@ Invalidates all cached rows, forcing a full re-render of visible rows.
 
 > **invalidateColumns**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1911](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1911)
+Defined in: [src/grid/sleekgrid.tsx:1915](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1915)
 
 Invalidates column chrome and virtualization state after column changes.
 Recomputes pinning, re-creates headers/footers, rebuilds CSS rules and re-renders.
@@ -2457,7 +2486,7 @@ Recomputes pinning, re-creates headers/footers, rebuilds CSS rules and re-render
 
 > **invalidateRow**(`row`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2543](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2543)
+Defined in: [src/grid/sleekgrid.tsx:2585](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2585)
 
 Invalidates a single view row.
 
@@ -2483,7 +2512,7 @@ View row index.
 
 > **invalidateRows**(`rows`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2521](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2521)
+Defined in: [src/grid/sleekgrid.tsx:2563](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2563)
 
 Invalidates specific view rows so they are re-rendered.
 
@@ -2509,7 +2538,7 @@ View row indices to invalidate.
 
 > **isCellEditable**(`row`, `cell`): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4245](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4245)
+Defined in: [src/grid/sleekgrid.tsx:4294](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4294)
 
 Whether a cell can be edited now: the grid is `editable`, and there is an editor for the cell, which the editor factory may
 only give for some rows. A handler of `onBeforeEditCell` can still cancel it.
@@ -2542,7 +2571,7 @@ Visible column index.
 
 > **navigate**(`dir`): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4689](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4689)
+Defined in: [src/grid/sleekgrid.tsx:4738](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4738)
 
 Generic navigation dispatcher used by the key handler.
 
@@ -2568,7 +2597,7 @@ Direction (`"up"`, `"down"`, `"left"`, `"right"`, `"next"`, `"prev"`, `"home"`, 
 
 > **navigateBottom**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4552](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4552)
+Defined in: [src/grid/sleekgrid.tsx:4601](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4601)
 
 Navigates to the last data row.
 
@@ -2586,7 +2615,7 @@ Navigates to the last data row.
 
 > **navigateDown**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4634](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4634)
+Defined in: [src/grid/sleekgrid.tsx:4683](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4683)
 
 Navigates one row downward.
 
@@ -2604,7 +2633,7 @@ Navigates one row downward.
 
 > **navigateLeft**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4627](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4627)
+Defined in: [src/grid/sleekgrid.tsx:4676](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4676)
 
 Navigates one cell to the left.
 
@@ -2622,7 +2651,7 @@ Navigates one cell to the left.
 
 > **navigateNext**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4648](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4648)
+Defined in: [src/grid/sleekgrid.tsx:4697](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4697)
 
 Navigates to the next tabbable cell (including next row wrap).
 
@@ -2640,7 +2669,7 @@ Navigates to the next tabbable cell (including next row wrap).
 
 > **navigatePageDown**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4531](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4531)
+Defined in: [src/grid/sleekgrid.tsx:4580](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4580)
 
 Scrolls by one page downward (or paging gap) and updates active cell if navigable.
 
@@ -2658,7 +2687,7 @@ Scrolls by one page downward (or paging gap) and updates active cell if navigabl
 
 > **navigatePageUp**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4538](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4538)
+Defined in: [src/grid/sleekgrid.tsx:4587](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4587)
 
 Scrolls by one page upward and updates active cell if navigable.
 
@@ -2676,7 +2705,7 @@ Scrolls by one page upward and updates active cell if navigable.
 
 > **navigatePrev**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4655](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4655)
+Defined in: [src/grid/sleekgrid.tsx:4704](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4704)
 
 Navigates to the previous tabbable cell (including wrap to prior row).
 
@@ -2694,7 +2723,7 @@ Navigates to the previous tabbable cell (including wrap to prior row).
 
 > **navigateRight**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4620](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4620)
+Defined in: [src/grid/sleekgrid.tsx:4669](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4669)
 
 Navigates one cell to the right.
 
@@ -2712,7 +2741,7 @@ Navigates one cell to the right.
 
 > **navigateRowEnd**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4669](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4669)
+Defined in: [src/grid/sleekgrid.tsx:4718](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4718)
 
 Navigates to the last focusable cell in the active row.
 
@@ -2730,7 +2759,7 @@ Navigates to the last focusable cell in the active row.
 
 > **navigateRowStart**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4662](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4662)
+Defined in: [src/grid/sleekgrid.tsx:4711](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4711)
 
 Navigates to the first focusable cell in the active row.
 
@@ -2748,7 +2777,7 @@ Navigates to the first focusable cell in the active row.
 
 > **navigateTop**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4545](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4545)
+Defined in: [src/grid/sleekgrid.tsx:4594](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4594)
 
 Navigates to the first data row.
 
@@ -2766,7 +2795,7 @@ Navigates to the first data row.
 
 > **navigateToRow**(`row`): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4561](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4561)
+Defined in: [src/grid/sleekgrid.tsx:4610](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4610)
 
 Navigates to a specific row, preserving current column when possible.
 
@@ -2794,7 +2823,7 @@ Target row index.
 
 > **navigateUp**(): `boolean`
 
-Defined in: [src/grid/sleekgrid.tsx:4641](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4641)
+Defined in: [src/grid/sleekgrid.tsx:4690](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4690)
 
 Navigates one row upward.
 
@@ -2812,7 +2841,7 @@ Navigates one row upward.
 
 > `protected` **prepareForOptionsChange**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1939](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1939)
+Defined in: [src/grid/sleekgrid.tsx:1943](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1943)
 
 #### Returns
 
@@ -2824,7 +2853,7 @@ Defined in: [src/grid/sleekgrid.tsx:1939](https://github.com/serenity-is/Serenit
 
 > **registerPlugin**(`plugin`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:568](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L568)
+Defined in: [src/grid/sleekgrid.tsx:572](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L572)
 
 Prepend-registers a plugin and calls its `init(this)` immediately.
 
@@ -2850,7 +2879,7 @@ Grid plugin to add.
 
 > **removeCellCssStyles**(`key`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:3613](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3613)
+Defined in: [src/grid/sleekgrid.tsx:3657](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3657)
 
 Removes styles previously added via [SleekGrid.addCellCssStyles](#addcellcssstyles).
 
@@ -2876,7 +2905,7 @@ Namespace key.
 
 > **render**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:3261](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3261)
+Defined in: [src/grid/sleekgrid.tsx:3305](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3305)
 
 Synchronously renders rows/cells for the current viewport, with throttling.
 Coalesces calls via a pending `_hRender` timeout when scrolling fast.
@@ -2895,7 +2924,7 @@ Coalesces calls via a pending `_hRender` timeout when scrolling fast.
 
 > **reorderColumns**(`columnIds`, `opt?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1878](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1878)
+Defined in: [src/grid/sleekgrid.tsx:1882](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1882)
 
 Reorders columns by `columnIds` to become the new visible order.
 
@@ -2935,7 +2964,7 @@ When provided, visibility is set to these ids before reorder.
 
 > **resetActiveCell**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4108](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4108)
+Defined in: [src/grid/sleekgrid.tsx:4157](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4157)
 
 Clears the currently active cell (without scrolling).
 
@@ -2953,7 +2982,7 @@ Clears the currently active cell (without scrolling).
 
 > **resizeCanvas**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2646](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2646)
+Defined in: [src/grid/sleekgrid.tsx:2688](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2688)
 
 Recalculates viewport size and updates virtual height/scroll bounds.
 Call when the container size changes externally.
@@ -2972,7 +3001,7 @@ Call when the container size changes externally.
 
 > **scrollActiveCellIntoView**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4447](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4447)
+Defined in: [src/grid/sleekgrid.tsx:4496](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4496)
 
 Scrolls the active cell into view if one exists.
 
@@ -2990,7 +3019,7 @@ Scrolls the active cell into view if one exists.
 
 > **scrollCellIntoView**(`row`, `cell`, `doPaging?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4133](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4133)
+Defined in: [src/grid/sleekgrid.tsx:4182](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4182)
 
 Ensures `row`/`cell` is visible, paging when needed.
 
@@ -3028,7 +3057,7 @@ When `true`, pages before scrolling.
 
 > **scrollColumnIntoView**(`cell`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4148](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4148)
+Defined in: [src/grid/sleekgrid.tsx:4197](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4197)
 
 Horizontally scrolls `cell` into view.
 
@@ -3054,7 +3083,7 @@ Target visible cell index.
 
 > **scrollRowIntoView**(`row`, `doPaging?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4458](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4458)
+Defined in: [src/grid/sleekgrid.tsx:4507](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4507)
 
 Vertically scrolls `row` into view (pads for frozen rows).
 
@@ -3086,7 +3115,7 @@ When `true`, page-bumps instead of minimal scroll.
 
 > **scrollRowToTop**(`row`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4490](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4490)
+Defined in: [src/grid/sleekgrid.tsx:4539](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4539)
 
 Scrolls so that `row` is at the top of the viewport.
 
@@ -3112,7 +3141,7 @@ Target row.
 
 > **setActiveCell**(`row`, `cell`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4798](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4798)
+Defined in: [src/grid/sleekgrid.tsx:4847](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4847)
 
 Activates the cell at `row`/`cell` (no-op if un-navigable or out of bounds).
 
@@ -3144,7 +3173,7 @@ Target cell.
 
 > **setActiveRow**(`row`, `cell`, `suppressScrollIntoView?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:4819](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4819)
+Defined in: [src/grid/sleekgrid.tsx:4868](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L4868)
 
 Marks a row as active (for row-selection integration) without necessarily changing the active cell DOM.
 
@@ -3182,7 +3211,7 @@ When `true`, does not scroll the row/cell into view.
 
 > **setCellCssStyles**(`key`, `hash`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:3629](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3629)
+Defined in: [src/grid/sleekgrid.tsx:3673](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L3673)
 
 Replaces styles for `key` and notifies `onCellCssStylesChanged`.
 
@@ -3214,7 +3243,7 @@ New hash.
 
 > **setColumnHeaderVisibility**(`visible`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2178](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2178)
+Defined in: [src/grid/sleekgrid.tsx:2182](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2182)
 
 Shows or hides column headers.
 
@@ -3240,7 +3269,7 @@ Whether to show.
 
 > **setColumns**(`columns`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1839](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1839)
+Defined in: [src/grid/sleekgrid.tsx:1843](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1843)
 
 Replaces the column set and invalidates layout. Tries to preserve
 identity when called with a permutation of `getColumns()`.
@@ -3267,7 +3296,7 @@ New columns in desired order.
 
 > **setData**(`newData`, `scrollToTop?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2110)
+Defined in: [src/grid/sleekgrid.tsx:2114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2114)
 
 Replaces the data source and rebinds view events.
 
@@ -3299,7 +3328,7 @@ When `true`, scrolls to `y = 0`.
 
 > **setFooterRowVisibility**(`visible`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2189)
+Defined in: [src/grid/sleekgrid.tsx:2193](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2193)
 
 Shows or hides the footer row and updates grand totals when becoming visible.
 
@@ -3325,7 +3354,7 @@ Whether to show.
 
 > **setGroupingPanelVisibility**(`visible`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2201](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2201)
+Defined in: [src/grid/sleekgrid.tsx:2205](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2205)
 
 Shows or hides the grouping panel.
 
@@ -3351,7 +3380,7 @@ Whether to show.
 
 > **setHeaderRowVisibility**(`visible`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2221](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2221)
+Defined in: [src/grid/sleekgrid.tsx:2225](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2225)
 
 Shows or hides the header row (filter row).
 
@@ -3377,7 +3406,7 @@ Whether to show.
 
 > **setOptions**(`args`, `suppressRender?`, `suppressColumnSet?`, `suppressSetOverflow?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1957](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1957)
+Defined in: [src/grid/sleekgrid.tsx:1961](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1961)
 
 Merges `args` into options, validates/updates layout signals and optionally
 re-renders. Commits or cancels the active edit before changing options.
@@ -3422,7 +3451,7 @@ When `true`, suppresses `setOverflow()` adjustment.
 
 > **setPreHeaderPanelVisibility**(`visible`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2213](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2213)
+Defined in: [src/grid/sleekgrid.tsx:2217](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2217)
 
 Legacy alias for [SleekGrid.setGroupingPanelVisibility](#setgroupingpanelvisibility).
 
@@ -3448,7 +3477,7 @@ Whether to show.
 
 > **setSelectedRows**(`rows`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:5060](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L5060)
+Defined in: [src/grid/sleekgrid.tsx:5109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L5109)
 
 Sets selection from view row indices via the attached selection model.
 
@@ -3478,7 +3507,7 @@ When no selection model is attached.
 
 > **setSelectionModel**(`model`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:606](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L606)
+Defined in: [src/grid/sleekgrid.tsx:610](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L610)
 
 Attaches a selection model, unregistering any previous one.
 
@@ -3504,7 +3533,7 @@ The new selection model, or `null` to detach.
 
 > **setSortColumn**(`columnId`, `ascending`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1639](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1639)
+Defined in: [src/grid/sleekgrid.tsx:1643](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1643)
 
 Sets single-column sorting state.
 
@@ -3536,7 +3565,7 @@ Whether ascending.
 
 > **setSortColumns**(`cols`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1647](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1647)
+Defined in: [src/grid/sleekgrid.tsx:1651](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1651)
 
 Sets multi-column sorting state and updates header sort indicators.
 
@@ -3562,7 +3591,7 @@ Sort descriptors (`columnId` + `sortAsc`).
 
 > **setTopPanelVisibility**(`visible`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2167](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2167)
+Defined in: [src/grid/sleekgrid.tsx:2171](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2171)
 
 Shows or hides the top panel.
 
@@ -3588,7 +3617,7 @@ Whether to show.
 
 > **setVisibleColumns**(`columnIds`, `opt?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:1894](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1894)
+Defined in: [src/grid/sleekgrid.tsx:1898](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L1898)
 
 Shows only the columns whose ids are in `columnIds`, optionally reordering them.
 
@@ -3628,7 +3657,7 @@ When `true` (default), reorders to `columnIds` order.
 
 > **unregisterPlugin**(`plugin`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:578](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L578)
+Defined in: [src/grid/sleekgrid.tsx:582](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L582)
 
 Unregisters a plugin by identity, calling `destroy()` when available.
 
@@ -3654,7 +3683,7 @@ Plugin instance previously passed to [SleekGrid.registerPlugin](#registerplugin)
 
 > **updateCell**(`row`, `cell`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2552](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2552)
+Defined in: [src/grid/sleekgrid.tsx:2594](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2594)
 
 Re-renders a single cell via the cell's formatter and invalidates async post results.
 
@@ -3686,7 +3715,7 @@ Cell/column index.
 
 > **updateColumnHeader**(`columnId`, `title?`, `toolTip?`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:951](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L951)
+Defined in: [src/grid/sleekgrid.tsx:955](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L955)
 
 Updates a header's title/tooltip in place, re-triggering header lifecycle events.
 
@@ -3724,7 +3753,7 @@ New title attribute.
 
 > **updatePagingStatusFromView**(`pagingInfo`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2672](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2672)
+Defined in: [src/grid/sleekgrid.tsx:2714](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2714)
 
 Updates add-new-row paging state from a paging descriptor.
 
@@ -3760,7 +3789,7 @@ Page size/num/totalPages.
 
 > **updateRow**(`row`): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2582](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2582)
+Defined in: [src/grid/sleekgrid.tsx:2624](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2624)
 
 Re-renders all cells of the given row.
 
@@ -3786,7 +3815,7 @@ View row index.
 
 > **updateRowCount**(): `void`
 
-Defined in: [src/grid/sleekgrid.tsx:2717](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2717)
+Defined in: [src/grid/sleekgrid.tsx:2759](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/sleekgrid.tsx#L2759)
 
 Recomputes virtual/real scroll heights, page offsets and active cell state
 after row count or scrollbar visibility changes.

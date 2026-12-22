@@ -20,4 +20,4 @@ public class AccountRateLimitOptions
 
 ## See Also
 
-* **Source:** *[AccountRateLimitOptions.cs](https://github.com/serenity-is/Serenity/blob/5617fc9b23de45d251e2a49ef9c55f8751f28d66/common-features/src/extensions/Modules/RateLimiting/AccountRateLimitOptions.cs)*
+* **Source:** *[AccountRateLimitOptions.cs](https://github.com/serenity-is/Serenity/blob/987c04edf75508395a4521759422e52c8c889318/common-features/src/extensions/Modules/RateLimiting/AccountRateLimitOptions.cs)*

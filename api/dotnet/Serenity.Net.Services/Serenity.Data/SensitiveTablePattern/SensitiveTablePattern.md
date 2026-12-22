@@ -8,7 +8,7 @@ public SensitiveTablePattern(string? Schema, string Name)
 
 | parameter | description |
 | --- | --- |
-| Schema | The schema, or null for the default schema (dbo, public) or a database without schemas. |
+| Schema | The schema, or null for any schema or a database without schemas. |
 | Name | The table name, which may have the wildcards * and ?. |
 
 ## See Also

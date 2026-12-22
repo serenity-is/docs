@@ -30,6 +30,7 @@ public class OracleDialect : ISqlDialect
 | virtual [ParameterPrefix](OracleDialect/ParameterPrefix.md) { get; } |  |
 | virtual [ScopeIdentityExpression](OracleDialect/ScopeIdentityExpression.md) { get; } |  |
 | virtual [ServerType](OracleDialect/ServerType.md) { get; } |  |
+| [ServerVersion](OracleDialect/ServerVersion.md) { get; } |  |
 | virtual [SkipKeyword](OracleDialect/SkipKeyword.md) { get; } |  |
 | virtual [TakeKeyword](OracleDialect/TakeKeyword.md) { get; } |  |
 | virtual [TimeFormat](OracleDialect/TimeFormat.md) { get; } |  |
@@ -45,9 +46,10 @@ public class OracleDialect : ISqlDialect
 | virtual [QuoteUnicodeString](OracleDialect/QuoteUnicodeString.md)(…) |  |
 | [UnionKeyword](OracleDialect/UnionKeyword.md)(…) |  |
 | [WithComparer](OracleDialect/WithComparer.md)(…) |  |
+| [WithServerVersion](OracleDialect/WithServerVersion.md)(…) |  |
 | static readonly [Instance](OracleDialect/Instance.md) | The shared instance of OracleDialect. |
 
 ## See Also
 
 * interface [ISqlDialect](./ISqlDialect.md)
-* **Source:** *[OracleDialect.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Data/Dialects/OracleDialect.cs)*
+* **Source:** *[OracleDialect.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Dialects/OracleDialect.cs)*

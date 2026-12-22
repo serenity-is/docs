@@ -6,7 +6,7 @@ You will not encounter any errors; however, the newly created user will not appe
 
 Since the default value for `TenantId` is set to *1* in the migrations, User2 has a `TenantId` of 1 and is a member of the *Primary Tenant*
 
-To ensure that new users have the same *TenantId* as the currently logged-in user, modify the `SetInternalFieldsAsync` method of the `UserSaveHandler` as shown below:
+To ensure that new users have the same *TenantId* as the currently logged-in user, modify the `SetInternalFieldsAsync` method of the `UserSaveHandler` as shown below. The handler hashes a new password with the `IPasswordHashService` it gets in its constructor (`passwordHash`):
 
 ```cs
 protected override async Task SetInternalFieldsAsync(CancellationToken cancellationToken = default)
@@ -22,11 +22,7 @@ protected override async Task SetInternalFieldsAsync(CancellationToken cancellat
     }
 
     if (IsCreate || !Row.Password.IsEmptyOrNull())
-    {
-        string salt = null;
-        Row.PasswordHash = UserHelper.GenerateHash(password, ref salt);
-        Row.PasswordSalt = salt;
-    }
+        (Row.PasswordHash, Row.PasswordSalt) = passwordHash.Hash(password!);
 }
 ```
 

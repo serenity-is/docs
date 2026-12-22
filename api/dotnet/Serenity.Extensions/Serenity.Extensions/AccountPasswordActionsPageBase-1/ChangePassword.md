@@ -23,7 +23,7 @@ The change password or set password page result.
 
 # AccountPasswordActionsPageBase&lt;TUserRow&gt;.ChangePassword method (2 of 2)
 
-Changes the password of the current user after validating the old password and strength.
+Changes the password of the current user after validating the old password and strength. A user without a password needs an elevation (see [`IElevationHandler`](../../Serenity.Abstractions/IElevationHandler.md)) in place of the old one.
 
 ```csharp
 public virtual Result<ServiceResponse> ChangePassword(ChangePasswordRequest request, 

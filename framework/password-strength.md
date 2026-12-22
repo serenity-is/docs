@@ -70,7 +70,7 @@ This approach allows you to easily swap out the default implementation with a cu
 
 ## Password Strength Validation on script side
 
-The `PasswordStrengthValidation.ts` file in `Serenity.Extensions` contains the client side password strength validation logic. It has 2 exported functions: `getPasswordStrengthRules` that returns the password strength rules and `addPasswordStrengthValidation` that adds the password strength validation to the specified password editor.
+The `PasswordStrengthValidation.ts` file in `Serenity.Extensions` contains the client side password strength validation logic. It exports `getPasswordStrengthRules`, which gets the rules from the server, `getPasswordRequirements`, which turns them into a list of rules, and `addPasswordStrengthValidation`, which adds the validation to a password editor. The indicator below uses the same list, so what it shows and what the form enforces can't drift apart.
 
 The `addPasswordStrengthValidation` function takes 2 parameters:
 

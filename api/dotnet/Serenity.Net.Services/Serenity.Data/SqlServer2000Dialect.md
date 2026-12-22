@@ -32,6 +32,7 @@ public class SqlServer2000Dialect : ISqlDialect
 | virtual [RequiresBoolConversion](SqlServer2000Dialect/RequiresBoolConversion.md) { get; } | Gets a value indicating whether Boolean values require conversion. |
 | virtual [ScopeIdentityExpression](SqlServer2000Dialect/ScopeIdentityExpression.md) { get; } |  |
 | virtual [ServerType](SqlServer2000Dialect/ServerType.md) { get; } |  |
+| [ServerVersion](SqlServer2000Dialect/ServerVersion.md) { get; } |  |
 | virtual [SkipKeyword](SqlServer2000Dialect/SkipKeyword.md) { get; } |  |
 | virtual [TakeKeyword](SqlServer2000Dialect/TakeKeyword.md) { get; } |  |
 | virtual [TimeFormat](SqlServer2000Dialect/TimeFormat.md) { get; } |  |
@@ -47,9 +48,10 @@ public class SqlServer2000Dialect : ISqlDialect
 | virtual [QuoteUnicodeString](SqlServer2000Dialect/QuoteUnicodeString.md)(…) |  |
 | [UnionKeyword](SqlServer2000Dialect/UnionKeyword.md)(…) |  |
 | [WithComparer](SqlServer2000Dialect/WithComparer.md)(…) |  |
+| [WithServerVersion](SqlServer2000Dialect/WithServerVersion.md)(…) |  |
 | static readonly [Instance](SqlServer2000Dialect/Instance.md) | The shared instance of SqlServer2000 dialect. |
 
 ## See Also
 
 * interface [ISqlDialect](./ISqlDialect.md)
-* **Source:** *[SqlServer2000Dialect.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Data/Dialects/SqlServer2000Dialect.cs)*
+* **Source:** *[SqlServer2000Dialect.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Dialects/SqlServer2000Dialect.cs)*

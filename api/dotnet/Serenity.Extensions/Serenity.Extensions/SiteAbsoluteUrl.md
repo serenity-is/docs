@@ -7,6 +7,13 @@ Default implementation for ISiteAbsoluteUrl
 public class SiteAbsoluteUrl : ISiteAbsoluteUrl
 ```
 
+| parameter | description |
+| --- | --- |
+| environmentSettings | The environment settings, which can have the URLs |
+| httpContextAccessor | The HTTP context accessor, for the URL of the current request |
+| hostFilteringOptions | The host filtering options, to know whether the host of a request can be trusted |
+| logger | The logger, which gets a warning when the host of a request that can't be trusted is used |
+
 ## Public Members
 
 | name | description |
@@ -21,10 +28,10 @@ public class SiteAbsoluteUrl : ISiteAbsoluteUrl
 | --- | --- |
 | readonly [environmentSettings](SiteAbsoluteUrl/environmentSettings.md) | The environment settings used to resolve the internal and external URLs. |
 | readonly [httpContextAccessor](SiteAbsoluteUrl/httpContextAccessor.md) | The HTTP context accessor used to resolve the current request's base URI. |
-| virtual [TryGetExternalUrl](SiteAbsoluteUrl/TryGetExternalUrl.md)() | Tries to get the external URL from the current request or the configured site external URL. |
+| virtual [TryGetExternalUrl](SiteAbsoluteUrl/TryGetExternalUrl.md)() | Tries to get the external URL from the configured site external URL, or the current request if it is not set. |
 | virtual [TryGetInternalUrl](SiteAbsoluteUrl/TryGetInternalUrl.md)() | Tries to get the internal URL, falling back to the external URL when no internal URL is configured. |
 
 ## See Also
 
 * interface [ISiteAbsoluteUrl](../../Serenity.Net.Core/Serenity.Abstractions/ISiteAbsoluteUrl.md)
-* **Source:** *[SiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/f83e2f7b8fb3e25c6753d2977affaec63900ac96/common-features/src/extensions/Modules/Options/SiteAbsoluteUrl.cs)*
+* **Source:** *[SiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/9f0c34f726e5623019d491437ab8f99df1956496/common-features/src/extensions/Modules/Options/SiteAbsoluteUrl.cs)*

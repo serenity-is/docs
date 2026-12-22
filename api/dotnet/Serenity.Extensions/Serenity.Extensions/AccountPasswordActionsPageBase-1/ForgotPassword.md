@@ -18,7 +18,7 @@ The forgot password page result.
 
 # AccountPasswordActionsPageBase&lt;TUserRow&gt;.ForgotPassword method (2 of 2)
 
-Sends a reset password email to the user with the specified email address.
+Sends a reset password email to the user with the specified email address, up to [`ForgotPasswordLimit`](./ForgotPasswordLimit.md) times in [`ForgotPasswordLimitDuration`](./ForgotPasswordLimitDuration.md). The response doesn't tell whether an email is sent.
 
 ```csharp
 public virtual Result<ServiceResponse> ForgotPassword(ForgotPasswordRequest request, 

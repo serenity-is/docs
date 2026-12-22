@@ -1,6 +1,6 @@
 # TextKeys.Forms.Membership.AccountSetup.PasswordChangeRequiredHint field
 
-Your password was set by an administrator. Choose a new one to continue to the application.
+You signed in with a password that was given to you. Choose your own to continue to the application.
 
 ```csharp
 public const string PasswordChangeRequiredHint;

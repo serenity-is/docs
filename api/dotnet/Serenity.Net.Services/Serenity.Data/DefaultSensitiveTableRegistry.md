@@ -1,7 +1,7 @@
 # DefaultSensitiveTableRegistry class
 **namespace:** *[Serenity.Data](../README.md#serenity.data-namespace)*   **assembly**: *[Serenity.Net.Services](../README.md)*
 
-The default [`ISensitiveTableRegistry`](./ISensitiveTableRegistry.md), with the tables of the rows with [`SensitiveTableAttribute`](./SensitiveTableAttribute.md) and the patterns of the [`SensitiveTablesAttribute`](./SensitiveTablesAttribute.md)s of the assemblies of the type source. A pattern without a schema matches a table in the default schema (dbo, public) or in a database without schemas, case insensitively.
+The default [`ISensitiveTableRegistry`](./ISensitiveTableRegistry.md), with the tables of the rows with [`SensitiveTableAttribute`](./SensitiveTableAttribute.md) and the patterns of the [`SensitiveTablesAttribute`](./SensitiveTablesAttribute.md)s of the assemblies of the type source. A pattern without a schema matches the table in any schema, or in a database without schemas, case insensitively, as the schema may be the name of the user or the database, e.g. in Oracle.
 
 ```csharp
 public class DefaultSensitiveTableRegistry : ISensitiveTableRegistry
@@ -15,7 +15,6 @@ public class DefaultSensitiveTableRegistry : ISensitiveTableRegistry
 | static [FromPatterns](DefaultSensitiveTableRegistry/FromPatterns.md)(…) | Creates a registry of some patterns, e.g. for a test. |
 | [Patterns](DefaultSensitiveTableRegistry/Patterns.md) { get; } |  |
 | [IsSensitive](DefaultSensitiveTableRegistry/IsSensitive.md)(…) |  |
-| static readonly [DefaultSchemas](DefaultSensitiveTableRegistry/DefaultSchemas.md) | The schemas that a pattern without a schema matches, besides none. |
 
 ## Protected Members
 
@@ -26,4 +25,4 @@ public class DefaultSensitiveTableRegistry : ISensitiveTableRegistry
 ## See Also
 
 * interface [ISensitiveTableRegistry](./ISensitiveTableRegistry.md)
-* **Source:** *[DefaultSensitiveTableRegistry.cs](https://github.com/serenity-is/Serenity/blob/ced4bb66b04b291f55f1b3c0f9bcae353e46de23/src/services/Data/Sensitive/DefaultSensitiveTableRegistry.cs)*
+* **Source:** *[DefaultSensitiveTableRegistry.cs](https://github.com/serenity-is/Serenity/blob/987c04edf75508395a4521759422e52c8c889318/src/services/Data/Sensitive/DefaultSensitiveTableRegistry.cs)*

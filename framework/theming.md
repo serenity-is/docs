@@ -134,7 +134,8 @@ sources, so your own styles don't need rules of their own:
 - **Touch screens:** fields have at least a 16px text, so iOS doesn't zoom into them when they get the focus.
 - **Print:** the sidebar, the header, toolbars, quick search and filters, pagers, buttons and toasts are left out, the
   backgrounds and shadows too, the heads of tables are repeated on each page, and rows are not cut in two. The layouts of
-  the templates print a dark theme in light colors.
+  the templates print a dark theme in light colors. A segmented field, e.g. a `RadioButtonEditor`, prints only its chosen
+  option, as its value.
 - **Printed grids:** a grid draws all its rows while the page prints, e.g. all the rows of the current page of its pager,
   and grows to them, with its pinned columns. It does so up to the `printRowLimit` option of SleekGrid, 1000 rows by
   default (`0` turns it off). A grid with more rows, or with rows that are not loaded yet, e.g. of a `VirtualScrollView`,

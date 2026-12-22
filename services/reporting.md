@@ -461,7 +461,7 @@ If neither setting is available and there's no HTTP request, both methods throw 
 }
 ```
 
-- `SiteExternalUrl` — the publicly accessible URL, used for link generation in emails etc. Set it in production: without it, `GetExternalUrl()` uses the host of the current request, which its sender can choose unless `AllowedHosts` lists the hosts of your site.
+- `SiteExternalUrl` — the publicly accessible URL, used for link generation in emails etc. Set it in production: without it, `GetExternalUrl()` uses the host of the current request, which its sender can choose unless `AllowedHosts` lists the hosts of your site. When links fall back to a request host that is not loopback while `AllowedHosts` allows any host, a warning is logged once.
 - `SiteInternalUrl` — the internally accessible, local-network URL, used for report tools to call back into the site. `GetInternalUrl()` prefers it over the current request's base URI and the external URL.
 
 > **Why `SiteInternalUrl` matters:** when the site is behind a reverse proxy or load balancer, the public URL may not be reachable from the server itself. The headless browser used for PDF rendering runs on the server, so it must call back through a URL the server can reach — that's what `SiteInternalUrl` provides. If it's not set, the callback falls back to the current request's base URL (which is usually fine in development).

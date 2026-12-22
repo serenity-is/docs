@@ -253,6 +253,11 @@ Permissions are stored against a role's **key**, so a renamed role keeps its per
 returns it, and `role.GetKeyOrName()` returns the key, or the name when there is none — which is what the roles of a user and
 the permissions of a role are stored with (the permission key is `Role:` followed by it).
 
+Two roles can't have the same key or name, ignoring case and the spaces around it. Permissions are loaded by it, so two
+roles with the same one would share them. The templates check this when a role is saved.
+
+In StartSharp, only a user who could grant the permissions of a role can change its key, or its name when it has no key.
+
 #### Normalized username and email
 
 Username and email lookups used to depend on the database collation, so "Admin" and "admin" matched on SQL Server's
@@ -703,6 +708,8 @@ the own account and the page the impersonation began on.
   without a delete log) records the impersonator too since 10.10.0; in 10.9.0 it wrote the impersonated user.
 - **The impersonation has a session of its own** (`AccountSession.ImpersonatorUserId`), which ends with the session of the
   impersonator; `Impersonation:Enabled = false` returns the impersonators to their own accounts at their next request.
+  A deactivated impersonator ends it too, the next time the session is checked, which is at most every
+  `AccountSessions:ValidationMinutes` (1).
 - The activity shows when it began and ended (`ImpersonationStarted` / `ImpersonationEnded`).
 
 ```json

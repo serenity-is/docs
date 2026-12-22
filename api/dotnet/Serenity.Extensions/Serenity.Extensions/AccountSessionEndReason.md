@@ -18,7 +18,8 @@ public enum AccountSessionEndReason
 | TwoFactorReset | `5` | An administrator reset the two-factor authentication of the user. |
 | Deactivated | `6` | The user was deactivated, or no longer exists. |
 | Replaced | `7` | The user signed in again, and only one session is allowed, see [`AccountSessionConcurrency`](./AccountSessionConcurrency.md). |
+| UsernameChanged | `8` | The username of the user changed, which the cookies have. |
 
 ## See Also
 
-* **Source:** *[AccountSessionEndReason.cs](https://github.com/serenity-is/Serenity/blob/a6cededc9d9df5200b21be39a4da522de04139f1/common-features/src/extensions/Modules/AccountSessions/AccountSessionEndReason.cs)*
+* **Source:** *[AccountSessionEndReason.cs](https://github.com/serenity-is/Serenity/blob/7c0f582cf36afe8ab94e273aec530b82444aa3c6/common-features/src/extensions/Modules/AccountSessions/AccountSessionEndReason.cs)*

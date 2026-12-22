@@ -61,6 +61,8 @@ This is the implementation the StartSharp and Serene templates use (`Modules/Com
 
 `SkiaSharp` brings the native library for Windows and macOS. Linux needs the extra `SkiaSharp.NativeAssets.Linux.NoDependencies` package, which the templates add only when building on Linux. If you build on Windows and host on Linux, remove that condition. If you host only on Windows, you don't need that package at all.
 
+The template processor refuses an image with more than `MaxPixels` pixels, 100 million by default. A small file can decode to a large bitmap, at 4 bytes per pixel. So `Load` reads the size from the codec header first, before it allocates memory for the pixels. Set `MaxPixels` if your users need larger images.
+
 ```cs
 using SkiaSharp;
 using System.IO;
@@ -77,6 +79,12 @@ namespace Serenity.Web;
 public class SkiaSharpImageProcessor : IImageProcessor
 {
     private static readonly SKSamplingOptions Sampling = new(SKFilterMode.Linear, SKMipmapMode.Linear);
+
+    /// <summary>
+    /// The largest image that is loaded, in pixels, 100 million by default. An image takes 4 bytes of memory per pixel
+    /// when it is loaded, while its file can be very small.
+    /// </summary>
+    public long MaxPixels { get; set; } = 100_000_000;
 
     /// <inheritdoc/>
     public (int width, int height) GetImageSize(object image)
@@ -101,6 +109,11 @@ public class SkiaSharpImageProcessor : IImageProcessor
         using var data = SKData.Create(source);
         using var codec = SKCodec.Create(data)
             ?? throw new ArgumentException("Invalid or unsupported image format.", nameof(source));
+
+        // the codec only reads the header, so the size is known before the memory for the pixels is taken
+        if ((long)codec.Info.Width * codec.Info.Height > MaxPixels)
+            throw new ArgumentException($"The image has {codec.Info.Width} x {codec.Info.Height} pixels, which is more than " +
+                $"the limit of {MaxPixels} pixels.", nameof(source));
 
         var bitmap = SKBitmap.Decode(data)
             ?? throw new ArgumentException("Error loading image.", nameof(source));

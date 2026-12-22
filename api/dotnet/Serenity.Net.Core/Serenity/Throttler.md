@@ -21,4 +21,4 @@ public class Throttler
 
 ## See Also
 
-* **Source:** *[Throttler.cs](https://github.com/serenity-is/Serenity/blob/35abf840262b98e2da886ffc4a8d963839587adb/src/core/Authorization/Throttler.cs)*
+* **Source:** *[Throttler.cs](https://github.com/serenity-is/Serenity/blob/90b4e7a13cbf1f3df2539d0c761c44d5b9457814/src/core/Authorization/Throttler.cs)*

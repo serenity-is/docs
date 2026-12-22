@@ -14,7 +14,7 @@ public class SqliteDialect : ISqlDialect
 | [SqliteDialect](SqliteDialect/SqliteDialect.md)() | The default constructor. |
 | virtual [CanUseConcat](SqliteDialect/CanUseConcat.md) { get; } |  |
 | virtual [CanUseOffsetFetch](SqliteDialect/CanUseOffsetFetch.md) { get; } |  |
-| virtual [CanUseRowNumber](SqliteDialect/CanUseRowNumber.md) { get; } |  |
+| virtual [CanUseRowNumber](SqliteDialect/CanUseRowNumber.md) { get; } | True when the [`ServerVersion`](./SqliteDialect/ServerVersion.md) is known and has ROW_NUMBER() and the other window functions, from SQLite 3.25. The paging of queries doesn't use it, as OFFSET or SKIP come first. |
 | virtual [CanUseSkipKeyword](SqliteDialect/CanUseSkipKeyword.md) { get; } |  |
 | virtual [CloseQuote](SqliteDialect/CloseQuote.md) { get; } |  |
 | [Comparer](SqliteDialect/Comparer.md) { get; } |  |
@@ -31,6 +31,7 @@ public class SqliteDialect : ISqlDialect
 | virtual [ParameterPrefix](SqliteDialect/ParameterPrefix.md) { get; } |  |
 | virtual [ScopeIdentityExpression](SqliteDialect/ScopeIdentityExpression.md) { get; } |  |
 | virtual [ServerType](SqliteDialect/ServerType.md) { get; } |  |
+| [ServerVersion](SqliteDialect/ServerVersion.md) { get; } |  |
 | virtual [SkipKeyword](SqliteDialect/SkipKeyword.md) { get; } |  |
 | virtual [TakeKeyword](SqliteDialect/TakeKeyword.md) { get; } |  |
 | virtual [TimeFormat](SqliteDialect/TimeFormat.md) { get; } |  |
@@ -46,9 +47,10 @@ public class SqliteDialect : ISqlDialect
 | virtual [QuoteUnicodeString](SqliteDialect/QuoteUnicodeString.md)(…) |  |
 | [UnionKeyword](SqliteDialect/UnionKeyword.md)(…) |  |
 | [WithComparer](SqliteDialect/WithComparer.md)(…) |  |
+| [WithServerVersion](SqliteDialect/WithServerVersion.md)(…) |  |
 | static readonly [Instance](SqliteDialect/Instance.md) | The shared instance of SqliteDialect. |
 
 ## See Also
 
 * interface [ISqlDialect](./ISqlDialect.md)
-* **Source:** *[SqliteDialect.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Data/Dialects/SqliteDialect.cs)*
+* **Source:** *[SqliteDialect.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Dialects/SqliteDialect.cs)*

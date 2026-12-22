@@ -21,7 +21,8 @@ public class ConnectionStringEntry
 | [FallbackForKeys](ConnectionStringEntry/FallbackForKeys.md) { get; } | Gets the parsed, trimmed connection keys from [`FallbackFor`](./ConnectionStringEntry/FallbackFor.md), split on ';'. Returns an empty set when [`FallbackFor`](./ConnectionStringEntry/FallbackFor.md) is null or empty. Parsed lazily and cached. |
 | [PartialContainment](ConnectionStringEntry/PartialContainment.md) { get; set; } | Gets or sets a value indicating whether a SQL Server database for this connection is created as a partially contained database, if it is created by the application. Table and column names of such a database are compared by a fixed case insensitive collation, whatever [`Collation`](./ConnectionStringEntry/Collation.md) is. |
 | [ProviderName](ConnectionStringEntry/ProviderName.md) { get; set; } | Gets or sets the provider name. |
+| [ServerVersion](ConnectionStringEntry/ServerVersion.md) { get; set; } | Gets or sets the version of the database server, e.g. "8.0" for MySQL 8, which some capabilities of the dialect depend on, e.g. [`CanUseRowNumber`](./ISqlDialect/CanUseRowNumber.md), or "auto" to read it from the server when a connection is opened for the first time, once for the connection key. Default is null, an unknown version. |
 
 ## See Also
 
-* **Source:** *[ConnectionStringEntry.cs](https://github.com/serenity-is/Serenity/blob/64f4d46040be54ec435d5a0cabde26e1c69fe085/src/services/Data/Connections/ConnectionStringEntry.cs)*
+* **Source:** *[ConnectionStringEntry.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Connections/ConnectionStringEntry.cs)*

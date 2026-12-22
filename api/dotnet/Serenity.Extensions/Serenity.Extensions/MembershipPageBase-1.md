@@ -24,6 +24,7 @@ public abstract class MembershipPageBase<TUserRow> : Controller
 | virtual [GenerateSalt](MembershipPageBase-1/GenerateSalt.md)(…) | Generates a random salt of the configured size. |
 | virtual [GetConnectionKey](MembershipPageBase-1/GetConnectionKey.md)() | Gets the connection key for the user row type. |
 | virtual [GetNonceFor](MembershipPageBase-1/GetNonceFor.md)(…) | Gets a nonce value for the specified user based on its update/insert date and password fields. |
+| virtual [HashPassword](MembershipPageBase-1/HashPassword.md)(…) | Hashes a new password with the [`IPasswordHashService`](./IPasswordHashService.md) if it is registered, see `AddPasswordHashing`, else with [`GenerateSalt`](./MembershipPageBase-1/GenerateSalt.md) and [`CalculateHash`](./MembershipPageBase-1/CalculateHash.md), as an application that doesn't register it may not know how to check the hashes of the service. |
 
 ## See Also
 
@@ -31,4 +32,4 @@ public abstract class MembershipPageBase<TUserRow> : Controller
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [IEmailRow](../../Serenity.Net.Services/Serenity.Data/IEmailRow.md)
 * interface [IPasswordRow](../../Serenity.Net.Services/Serenity.Data/IPasswordRow.md)
-* **Source:** *[MembershipPageBase.cs](https://github.com/serenity-is/Serenity/blob/ed6136b1a50635501eead65a0429620cba7613e2/common-features/src/extensions/Modules/Membership/MembershipPageBase.cs)*
+* **Source:** *[MembershipPageBase.cs](https://github.com/serenity-is/Serenity/blob/7c0f582cf36afe8ab94e273aec530b82444aa3c6/common-features/src/extensions/Modules/Membership/MembershipPageBase.cs)*

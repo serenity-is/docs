@@ -23,9 +23,12 @@ public class ConnectionStringInfo : IConnectionString
 | [Comparer](ConnectionStringInfo/Comparer.md) { get; set; } | Gets the comparer specification of this connection, if any. |
 | [ConnectionKey](ConnectionStringInfo/ConnectionKey.md) { get; } | Gets the connection key. |
 | [ConnectionString](ConnectionStringInfo/ConnectionString.md) { get; } | Gets the connection string. |
+| [DetectServerVersion](ConnectionStringInfo/DetectServerVersion.md) { get; set; } | Gets a value indicating whether the version of the server is read from the server when a connection is opened for the first time, as the ServerVersion setting of the connection is "auto". |
 | [Dialect](ConnectionStringInfo/Dialect.md) { get; } | Gets the dialect. |
 | [PartialContainment](ConnectionStringInfo/PartialContainment.md) { get; set; } | Gets a value indicating whether a SQL Server database for this connection is created as a partially contained database, if it is created by the application. |
 | [ProviderName](ConnectionStringInfo/ProviderName.md) { get; } | Gets the name of the provider. |
+| [ServerVersionDetected](ConnectionStringInfo/ServerVersionDetected.md) { get; } | Gets a value indicating whether the version of the server was read already, or tried, so it is not read again. |
+| [SetDetectedServerVersion](ConnectionStringInfo/SetDetectedServerVersion.md)(…) | Sets the version that was read from the server, once: the [`Dialect`](./ConnectionStringInfo/Dialect.md) becomes a copy for that version. The later calls do nothing. |
 
 ## Remarks
 
@@ -34,4 +37,4 @@ Initializes a new instance of the [`ConnectionStringInfo`](./ConnectionStringInf
 ## See Also
 
 * interface [IConnectionString](./IConnectionString.md)
-* **Source:** *[ConnectionStringInfo.cs](https://github.com/serenity-is/Serenity/blob/64f4d46040be54ec435d5a0cabde26e1c69fe085/src/services/Data/Connections/ConnectionStringInfo.cs)*
+* **Source:** *[ConnectionStringInfo.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Connections/ConnectionStringInfo.cs)*

@@ -11,9 +11,9 @@ public interface ISiteAbsoluteUrl
 
 | name | description |
 | --- | --- |
-| [GetExternalUrl](ISiteAbsoluteUrl/GetExternalUrl.md)() | Returns the absolute external/public url of the current site, used to generate links for activation emails etc. The default implementation builds it from one of these in this order: 1) The current http request base url if available, 2) EnvironmentSettings:SiteExternalUrl setting |
-| [GetInternalUrl](ISiteAbsoluteUrl/GetInternalUrl.md)() | Returns the absolute internal/local url of the current site, used to generate URLs for report tools like WKHTML, Puppeteer etc. The default implementation builds it from one of these in this order: 1) EnvironmentSettings:SiteInternalUrl setting, 2) The current http request base url if available, 3) EnvironmentSettings:SiteExternalUrl setting |
+| [GetExternalUrl](ISiteAbsoluteUrl/GetExternalUrl.md)() | Returns the absolute external/public url of the current site, used to generate links for activation emails etc. The default implementation builds it from one of these in this order: 1) EnvironmentSettings:SiteExternalUrl setting, 2) The current http request base url if available |
+| [GetInternalUrl](ISiteAbsoluteUrl/GetInternalUrl.md)() | Returns the absolute internal/local url of the current site, used to generate URLs for report tools like WKHTML, Puppeteer etc. The default implementation builds it from one of these in this order: 1) EnvironmentSettings:SiteInternalUrl setting, 2) EnvironmentSettings:SiteExternalUrl setting, 3) The current http request base url if available |
 
 ## See Also
 
-* **Source:** *[ISiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/9b68f558f65ad5d3b8a8af7351efe4622dff626f/src/core/Interface/ISiteAbsoluteUrl.cs)*
+* **Source:** *[ISiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/9f0c34f726e5623019d491437ab8f99df1956496/src/core/Interface/ISiteAbsoluteUrl.cs)*

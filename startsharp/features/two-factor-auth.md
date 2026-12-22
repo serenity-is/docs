@@ -66,14 +66,19 @@ The settings of a method are in a section of its own:
 
 `MaxAttempts` is how many times a code can be tried. `ThrottleLimit` is how many codes can be sent in `ThrottleDuration` seconds.
 
+The wrong codes of a user are also counted together, for all the methods. After 10 of them in 15 minutes, codes are refused for the
+rest of that time. Set `MaxFailedCodes` and `FailedCodeMinutes` in the `2FA` section to change it, or `MaxFailedCodes` to 0 to turn it off.
+
 ### Email
 
-It uses the email settings of the application, see [Sending Emails](../../framework/emails.md).
+It uses the email settings of the application, see [Sending Emails](../../framework/emails.md). The codes go to the address that the
+user verified for this method, also when the email address of the account changes later.
 
 ### SMS
 
 The messages are sent by the `ISMSService` of the application. The one in the template, `FakeSMSService`, only writes them to text
-files in `App_Data/SMS`. Before you go live, replace it with one that calls your SMS provider, or turn the method off:
+files in `App_Data/SMS`, so it is registered only in development. Without an `ISMSService`, the method is not available. To have it in
+production, register one that calls your SMS provider:
 
 ```cs
 public class MySMSService : ISMSService
@@ -128,6 +133,12 @@ The settings page of the user links to `~/2FA/Configure{TypeKey}`, so the applic
 source of the email method in Pro.Extensions is a good example to start from.
 
 ## Where It Is Checked
+
+The login page shows a box for each digit of the code, and checks the code once its last digit is typed. It takes the number of digits from
+the `Code` of the result of `Notify`, or its `CodeLength` for a method that doesn't send one, like an authenticator app. When a method gives
+neither, the login page has a plain number input, so set `CodeLength` in a method of your own.
+
+![Typing a two-factor code at sign-in](img/two-factor-code.webp)
 
 The login page calls `ITwoFactorManager.HandleLogin`, which sends the code and then checks it. The
 [token endpoints](../../framework/accounts.md#token-endpoints) don't give a token for the password of a user who has two-factor

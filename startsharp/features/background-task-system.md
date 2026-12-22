@@ -7,6 +7,8 @@ and makes sure that only one server of an application runs a schedule at a time.
 the Background Jobs page (Administration / Background Jobs), where the *Last run* column of each schedule also shows its
 last 20 run entries as a row of colored blocks, the oldest first, and a click on a block opens that run.
 
+![The last runs of each job on the Background Jobs page](img/background-job-history.webp)
+
 ## Turning Them On
 
 ```cs
@@ -111,6 +113,12 @@ and `context.Owner` has the user. Without an owner, a job runs without a user. A
 active fails instead of running without the user. The scheduled reports of the reports page use this: each runs as the
 user who scheduled it.
 
+Such a job has the permissions of its owner, so only a super admin can choose another user in *Runs as*, or change the owner or the
+parameters of a schedule that runs as another user. Nobody can save a schedule while impersonating a user. Everyone who can open the page can choose themselves, or leave the
+field blank. Set `AssignOwnerPermission` to a permission to let its holders do it too, for the users whose permissions they
+could grant, see
+[Validating Permission Grants](../../framework/authorization.md#validating-permission-grants).
+
 ## Several Servers
 
 With the database store, the servers of an application that share the database share the schedules. A schedule that is
@@ -134,6 +142,7 @@ The `BackgroundJobs` section of `appsettings.json`:
 | `MaxRunLogLines` | `500` | The most log lines kept for a run. |
 | `RunLogFlushSeconds` | `10` | How often the log lines of a run that goes on are written; 0 for only at its end. |
 | `RunLogLevel` | `Information` | The lowest level of the log lines that are kept. |
+| `AssignOwnerPermission` | not set | The permission to choose another user as the one a schedule runs as, see above. Only super admins can when it is not set. |
 | `ConnectionKey` | `ProBackgroundJobs` | The connection of the tables of the store. |
 
 ## Jobs That Come With StartSharp

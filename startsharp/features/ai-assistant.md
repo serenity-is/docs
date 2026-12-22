@@ -30,6 +30,8 @@ This also leaves out its permission, its table and its service:
   form.
 - A question about "these orders" is answered from the records in the list, with the same filter. If the list has a filter that
   only its own service knows, the assistant looks at all the records, and tells the user that.
+- If the list is filtered by a field that the assistant can't read, e.g. one without `[AIAssistantInclude]`, the filter is not sent
+  to the provider. The model is only told that there is one, and the server still applies it for "these orders".
 - It can use up to 1000 checked records. The server finds them, so a large selection doesn't cost more tokens.
 - The conversation goes on in the next page, with what is typed and not sent yet. It is kept in the tab
   of the browser only, and is not stored in the server.
@@ -63,7 +65,7 @@ Keep the key out of this file, in the user secrets or an environment variable wi
 Then give the **AI Assistant** permission (`AIAssistant:Use`) to the users or roles. The button is only there for the users
 who have it. No role has it by default, as each question costs something and sends data to the provider.
 
-> What a user asks, the filter of the list, and the records that are read to answer it, are sent to the provider of the model. Check its terms for how
+> What a user asks, the filter of the list (when it is only by the fields that the assistant can read), and the records that are read to answer it, are sent to the provider of the model. Check its terms for how
 > it stores and uses them before you turn the assistant on. The panel tells the users about it too.
 
 ## AI Connections

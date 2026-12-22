@@ -203,7 +203,7 @@ Everybody with the `Meeting:General` permission sees a meeting, unless it is pri
 - the user who created it,
 - users with the `Meeting:Management` permission.
 
-This also applies to its agenda, decisions, notes, files and history, and to the search box, the dashboards and the AI assistant. For the others, the meeting
+This also applies to its agenda, decisions, notes, files (unless a `PathPermissions` rule of `FileReadAccess` allows their folder) and history, and to the search box, the dashboards and the AI assistant. For the others, the meeting
 doesn't exist.
 
 ## Who Can Edit a Meeting

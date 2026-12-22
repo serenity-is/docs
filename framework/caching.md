@@ -382,6 +382,6 @@ new Throttler(distributedCache, "Login:" + username, TimeSpan.FromMinutes(5), 10
 
 When backed by a distributed cache, the throttle count is shared across all servers in a web farm. `Reset()` clears the throttle for a key.
 
-Serene uses a `Throttler` in `AppServices.UserPasswordValidator` to prevent more than 50 invalid login attempts in 30 minutes, and the template's exception log page throttles similar operations.
+The `AppServices.UserPasswordValidator` of the templates limits the wrong passwords with it, see [Throttler](authorization.md#throttler), and the template's exception log page throttles similar operations.
 
 

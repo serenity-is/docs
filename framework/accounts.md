@@ -104,6 +104,19 @@ user row implements [IPasswordChangeRequiredRow](../api/dotnet/Serenity.Extensio
 so the flag is cleared when the password is changed or reset, by `AccountPasswordActionsPageBase`. StartSharp adds a nullable
 `PasswordChangeRequired` column to `Users` for this.
 
+### The Default Password
+
+The `admin` user of a new project has the password `serenity`, which anyone can read in this documentation. So in the `Development` environment
+you can go on using it, but in any other one, e.g. `Production` or `Staging`, a user who signs in with it goes to the change password
+page, and can't do anything else until it is changed. Services and tokens are refused too. While the first user still has it, the application logs a
+warning each time it starts.
+
+This is in the project, not in the packages: `DefaultPassword` checks the password when `UserRetrieveService` loads the user, so there is no
+flag in the database that could be copied from one environment to another. The public demo is left out.
+
+> Sign in and change the password right after you publish a new site. The first one who signs in chooses the new password, and that
+> should be you.
+
 ## Account Events
 
 An [IAccountEventPublisher](../api/dotnet/Serenity.Extensions/Serenity.Extensions/IAccountEventPublisher.md) tells the
@@ -181,6 +194,33 @@ The texts are localizable (`ResetPasswordEmailTexts`, `EmailLayoutTexts`, `Accou
 of `SignUpFormTexts`), and `AccountPasswordActionsPageBase.ResetPasswordTokenLifetime` (3 hours), which a subclass of the
 page overrides, decides how long a password reset link works, which the email tells.
 
+## Password Hashing
+
+The passwords are not stored, only a hash of them. It is slow on purpose, so somebody who gets a copy of the users table can try only a few
+passwords in a second. `AddPasswordHashing()`, which `Startup.cs` of the templates calls, registers `IPasswordHashService` for it:
+
+```cs
+services.AddPasswordHashing();
+```
+
+```cs
+var result = passwordHash.Hash(password); // result.Hash and result.Salt are for the two columns
+
+if (passwordHash.Verify(password, user.PasswordHash, user.PasswordSalt) == PasswordVerification.Failed)
+    throw new ValidationError("InvalidPassword", "The password is wrong.");
+```
+
+- It uses the `PasswordHasher` of ASP.NET Core Identity (PBKDF2 with HMAC-SHA512). The hash has its own random salt in it, so
+  `PasswordSalt` only has the text `pbkdf2`. The hash is 84 characters long, so the columns of the older versions are enough.
+- `Membership:PasswordHashIterations` is the number of rounds, 210,000 by default. A sign-in then takes about a tenth of a second of one processor core.
+- `Verify` also knows the hashes of the versions before, and returns `SuccessRehashNeeded` for them, and for the ones with fewer rounds than the
+  setting. The `UserPasswordValidator` of the templates then saves a new hash, so the old ones are renewed as the users sign in.
+- Check the password also when there is no such user, with `null` for the hash, and it takes the same time. Otherwise the time would tell which
+  usernames exist.
+
+Without `AddPasswordHashing()`, the change and reset password pages write the hashes of the older versions, for the projects whose
+`UserPasswordValidator` doesn't know the new ones. So take all the changes of the templates together, see the release notes.
+
 ## Sessions
 
 A sign-in cookie used to be valid until it expired, so a password change, a sign-out elsewhere, or a deactivated user could
@@ -192,11 +232,11 @@ services.AddAccountSessions();
 
 - A sign-in starts a session whose ID the cookie carries as a claim ([AccountSessionClaimTypes.SessionId](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountSessionClaimTypes/SessionId.md)).
 - The session is checked at most every `AccountSessions:ValidationMinutes` (1), and a cookie of a session that ended, or of a
-  user who is no longer active, is signed out. A cookie issued before the sessions adopts one on its next check, so nobody is
+  user who is no longer active or has another username now, is signed out. A cookie issued before the sessions adopts one on its next check, so nobody is
   signed out by the upgrade.
 - A sign-out ends the session, and a password change ends the other sessions of the user, or all of them when an
-  administrator or a reset link sets the password. A reset of the two-factor authentication by an administrator ends all of
-  them too ([AccountSessionEventHandler](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountSessionEventHandler.md)).
+  administrator or a reset link sets the password. A reset of the two-factor authentication by an administrator, and a
+  change of the username, end all of them too ([AccountSessionEventHandler](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountSessionEventHandler.md)).
 - The sign-in cookie events do the work, so no sign-in code changes. An application that gives the cookie events as a type
   (`EventsType`) calls `AccountSessionCookieValidator` from them instead.
 
@@ -222,7 +262,9 @@ public OrderCountResponse WaitingOrders(ServiceRequest request, IDbConnection co
 A call of such an action is authorized like any other, but it doesn't extend the sign-in cookie, or change when the session
 was last used. `AddNotifications()` of [Notifications](../startsharp/features/notifications.md) calls `AddPassiveRequests()` too.
 
-The sessions are stored by an `IAccountSessionStore` that the application registers; without one, nothing changes.
+The sessions are stored by an `IAccountSessionStore` that the application registers. Without one, or with `Enabled: false`, only the user of
+the cookie is checked, on each request, and signed out when deactivated, deleted or renamed. `AddSignInCookieValidation()` registers
+only this check, which is what Serene does.
 StartSharp registers the `acc_Sessions` table with `AddAccountSessionStore()`. The pages use
 [IAccountSessionManager](../api/dotnet/Serenity.Extensions/Serenity.Extensions/IAccountSessionManager.md) to list the active
 sessions of a user (`ListActive`) and end one (`End`) or all but one (`EndAll`), which records why on the session with an
@@ -290,6 +332,28 @@ has a pending invitation, can't be invited again (a validation error); the pendi
 `Open` (anyone, the default), `InvitationOnly` (only the invited ones), or `Closed` (nobody). The sign-up page of
 StartSharp, also for the external logins, and the sign-up link of its sign-in page follow it; the sign-up page of Serene
 does not read it.
+
+### Activating an Account
+
+A user who signs up with a password gets an email with an activation link. The link opens the sign-in page, and signing in with the password
+of the sign-up activates the account. The click alone doesn't, as anybody can sign up with the address of someone else, and would then have
+an active account in that name, with a password they know.
+
+The owner of the address who doesn't know the password uses *Forgot password* to choose a new one, and then opens the activation link again. A
+link works once, for three hours, and does not activate a user that an administrator deactivated later.
+
+### Signing Up with an External Account (StartSharp)
+
+A user who signs up with an external account, e.g. Google, is linked to it at once when the email address of the sign-up is the
+one that the provider verified. Otherwise the address may belong to someone else, so the user gets an activation email first,
+and the external account is linked when both of these are proved in the same browser:
+
+1. The activation link is opened, which activates the account.
+2. The user signs in with the same external account, within 7 days (`PendingExternalLogin.CookieLifetime` of the template).
+
+For the user this is only clicking the link and signing in. Some providers, like GitHub, don't tell whether the address is verified,
+so their users always get the email. Someone who opens the link in one browser and signs in with another, or signs in too late,
+can set a password with *Forgot password*, and then link the external account on the *My account* page.
 
 ## My Account (StartSharp)
 

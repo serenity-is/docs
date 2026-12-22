@@ -148,7 +148,7 @@ The history of a record needs the permission of its row: its `[HistoryPermission
 The record itself must be one that the user can retrieve, so that the rules of the row, e.g. of the tenants, apply.
 In the history, the events of an account need the `AccountEventLog:ViewPermission`, unless they are of the user's own
 account, and the permission changes need `AuditLog:SecurityPermission`. Where an event came from is only shown with
-`AuditLog:ViewPermission`.
+`AuditLog:ViewPermission`, and without it, the filters of a request by those fields are ignored too.
 
 The tab is a [dialog addon](../../dialogs/dialog-addons.md) of the Pro extensions (`AuditHistoryAddonProvider`), and
 the records of the events are opened with [entity links](../../framework/entity-links.md).

@@ -84,6 +84,9 @@ public class PermissionService(ITwoLevelCache cache, ISqlConnections sqlConnecti
 Usernames are separated by commas, semicolons or spaces. The list is a text rather than an array, because a settings file or
 an environment variable replaces a text as a whole, where the items of an array are merged by their index.
 
+Only a super admin can create a user with one of these usernames, or rename a user to one, and nobody can sign up with one. So
+create the user first, then add the username to the list.
+
 Related caches you can tune on the generic base class: `GetUserPermissionsCacheKey`, `GetUserPermissionsCacheGroupKey`, `GetUserPermissionsCacheDuration`, and `LoadUserPermissions`.
 
 #### [BaseRolePermissionService&lt;TRolePermissionRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseRolePermissionService-1.md)
@@ -810,24 +813,38 @@ To use elevation in a StartSharp application, see [Account Elevation](../startsh
 
 [Throttler](../api/dotnet/Serenity.Net.Core/Serenity/Throttler.md) limits the rate of an operation — for example, allowing only a certain number of login attempts within a time window. It counts attempts in a sliding window backed by either `IMemoryCache` or `IDistributedCache`.
 
-Construct it with a cache, a key identifying the throttled resource (e.g. a username), a duration, and a limit:
+Construct it with a cache, a key identifying the throttled resource (e.g. a user ID), a duration, and a limit:
 
 ```cs
 var throttler = new Throttler(cache.Memory,
-    "ValidateUser:" + username.ToLowerInvariant(),
-    TimeSpan.FromMinutes(30), 50);
+    "SendCode:" + userId,
+    TimeSpan.FromMinutes(30), 5);
 
 if (!throttler.Check())
-    throw new ValidationError("Too many login attempts. Please try again later.");
+    throw new ValidationError("Too many attempts. Please try again later.");
 ```
 
 - `Check()` records an attempt and returns `true` if it is within the limit, or `false` if the limit has been exceeded.
-- `Reset()` clears the throttling state for the key (used after a successful login).
+- `Reset()` clears the throttling state for the key (e.g. after a successful attempt).
 - `Duration` and `Limit` are available as properties, and `CacheKey` exposes the combined cache key.
 
-StartSharp and Serene use this in their `UserPasswordValidator` to block brute-force login attempts (30-minute window, 50 attempts per username).
+For the wrong passwords, the `UserPasswordValidator` of StartSharp and Serene uses `PasswordAttemptThrottler`, which has two of them:
 
-`Throttler` counts per its key, which is usually a username. To limit the account endpoints themselves per client IP
+- **50 attempts in 30 minutes for a username from the same address**, so someone who tries many passwords for a user is blocked, and the user can
+  still sign in at another address. The addresses of an IPv6 /64 network are counted together.
+- **500 attempts in 30 minutes for a username from all the addresses**, against someone who has many of them. An attempt that is over the first limit is not
+  counted here, so it takes at least ten addresses to reach it. The user can't sign in either then, until the time is over.
+
+A right password clears the count of its address and the total one. To use other limits, pass them in `CreateThrottler` of your `UserPasswordValidator`:
+
+```cs
+new PasswordAttemptThrottler(cache.Memory, username, address, clientLimit: 20, userLimit: 200);
+```
+
+Behind a proxy or a CDN, configure the [forwarded headers](security.md#forwarded-headers). Otherwise every user has the address of the proxy, and the first limit
+is for all of them.
+
+To limit the account endpoints themselves per client IP
 address, before any account logic runs, use the account rate limiter described in [Account Rate Limiting](security.md#account-rate-limiting).
 
 The account features built on these abstractions — the sign-in policies, the account setup requirements, the account

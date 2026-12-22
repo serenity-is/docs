@@ -14,7 +14,7 @@ It includes server-side code written in C# (.cs) and client-side code written in
 
 Serene automatically creates its database in `SQL Local DB` on the first run, so just press F5 (or click Run) and you're ready to go.
 
-When the application launches, log in with the `admin` user and the `serenity` password. You can change the password or create more users later from the `Administration/User Management` page.
+When the application launches, log in with the `admin` user and the `serenity` password. You can change the password or create more users later from the `Administration/User Management` page. When you publish the application, you have to [change this password](../framework/accounts.md#the-default-password) at the first sign-in.
 
 ![Login Screen](img/starting_serene/serene-login.png)
 

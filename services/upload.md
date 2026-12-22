@@ -167,7 +167,13 @@ The [`OverwriteOption`](../api/dotnet/Serenity.Net.Services/Serenity.Web/Overwri
 
 ## File Read Access
 
-Uploaded files are served through `/upload/{path}`. By default, access to a file is controlled by the **read permission of the entity** that owns it. You can refine this with file read access attributes on the upload field.
+Uploaded files are served through `/upload/{path}`. In StartSharp, a user can read a file if either is true:
+
+- The user **can open the record** of the file, i.e. the retrieve service of its row returns it with the field. The permissions, the tenant and the
+  other rules of the row apply.
+- The user has the **permission of the file**. It is the one of the `[FileReadPermission]` or `[FileReadAccess]` attribute of the field,
+  otherwise the `DefaultPermission` setting. It is `DENY` in new projects, so the files of a field without an attribute are only for
+  the users who can open the record.
 
 > **Note:** The file read access checks described in this section are enforced by `SecureUploadFileResponder`, which is provided by **Serenity.Pro.Extensions** (a premium package). It is available in **StartSharp** but **not in Serene**. The default `DefaultUploadFileResponder` (in the open-source framework) serves files without checking these attributes. Both serve the files with the same content type and security headers, as they create their response with [UploadResponseHelper.CreateResult](#uploadresponsehelper). In StartSharp, `SecureUploadFileResponder` is registered as the `IUploadFileResponder` via `AddSecureUploadFileResponder()` in `Startup.cs`:
 >
@@ -175,9 +181,50 @@ Uploaded files are served through `/upload/{path}`. By default, access to a file
 > services.AddSecureUploadFileResponder();
 > ```
 
+> **Serene** has no such check. Anyone who has the address of an uploaded file can open it, even without signing in. Don't keep private files
+> there, unless you write your own `IUploadFileResponder`.
+
+### Files for Other Users
+
+Some files are for users who can't open the record. For example, the visitors of a shop see the image of a product, but they have no permission for
+the Products page. Open the files of only that field:
+
+```cs
+// anyone, even without signing in
+[ImageUploadEditor(FilenameFormat = "ProductImage/~")]
+[FileReadPermission("*")]
+public string? ProductImage { get; set; }
+
+// not opened, so only for the users who can open the product
+[FileUploadEditor(FilenameFormat = "ProductContract/~")]
+public string? SupplierContract { get; set; }
+```
+
+| Permission | Who can read the files, besides the users who can open the record |
+| --- | --- |
+| `"*"` | Anyone, even without signing in |
+| `"?"` | Any signed-in user, e.g. for the pictures of the users in an app that shows them next to their names |
+| A permission key | The users with that permission |
+| `"DENY"` | Nobody, whatever `DefaultPermission` is. Add `AllowBypass = false` to leave out `BypassPermission` too |
+
+The permission of a field **adds to** the access of the record. To check only the permission, even for the users who can open the record, set
+`PermissionOnly = true`.
+
+### The User's Own Files
+
+In StartSharp, the picture of a user is for the ones who can open the user record, and for that user:
+
+```cs
+[ImageUploadEditor(FilenameFormat = "UserImage/~"), FileReadAccess(AllowOwnUser = true)]
+public partial string? UserImage { get; set; }
+```
+
+`AllowOwnUser` works in the row that is the `RowType` of `UserEntityOptions` in `Startup.cs`. It is off by default, as the user row may also have files that
+the user shouldn't see. If your app shows the pictures of the other users too, use `[FileReadPermission("?")]` in place of it.
+
 ### `[FileReadPermission]`
 
-[FileReadPermissionAttribute](../api/dotnet/Serenity.Net.Core/Serenity.Data/FileReadPermissionAttribute.md) specifies a permission required to read the file for a field:
+[FileReadPermissionAttribute](../api/dotnet/Serenity.Net.Core/Serenity.Data/FileReadPermissionAttribute.md) specifies a permission that lets the users who can't open the record read the file of a field:
 
 ```cs
 [ImageUploadEditor(FilenameFormat = "UserImage/~")]
@@ -191,6 +238,7 @@ public string? UserImage { get; set; }
 
 - `Permission` — the permission to check. Use `"*"` for public access, `"?"` for any logged-in user, or a specific key. If `LogicOperatorPermissionService` is registered, this can also be a logical expression like `A|B&!C`.
 - `AllowBypass` — whether users with the bypass permission (see settings below) are allowed to read the file. Default `true`.
+- `AllowOwnUser` — let the users read the file of [their own user record](#the-users-own-files). Default `false`.
 - `PermissionOnly` — skip entity-level access control and use only permission-based access.
 
 ### `FileReadAccessSettings`
@@ -201,16 +249,17 @@ public string? UserImage { get; set; }
 {
   "FileReadAccess": {
     "BypassPermission": "Administration:General",
-    "DefaultPermission": "*",
+    "DefaultPermission": "DENY",
+    "MissingMetadataPermission": "?",
     "PathPermissions": "^public/:*;^temporary/:*"
   }
 }
 ```
 
 - `BypassPermission` — a permission that bypasses all file read access checks (e.g. give administrators access to all files).
-- `DefaultPermission` — the permission to check when no `[FileReadAccess]` attribute is present (default `"*"`).
-- `MissingMetadataPermission` — permission to check when file metadata is missing.
-- `PathPermissions` — regex patterns for paths and their permissions, evaluated in order (default allows public access to `public/` and `temporary/`).
+- `DefaultPermission` — the permission for the fields without an attribute, or with one that has no permission. It is `DENY` in new StartSharp projects. Without the setting, it is `"*"`, so anyone who has the address of a file can read it.
+- `MissingMetadataPermission` — the permission for the files that have no metadata, or whose metadata doesn't tell a record, e.g. the ones that your own code copied. It is `DefaultPermission` when it is not set, and `?` in new StartSharp projects.
+- `PathPermissions` — regex patterns for paths and their permissions, evaluated in order (default allows public access to `public/` and `temporary/`). The first match decides alone, before the record and the attributes are checked.
 - `EnableAccessLogging` — log access control decisions for debugging.
 - `ReturnForbidResult` — return a 403 instead of the default 404 when access is denied.
 

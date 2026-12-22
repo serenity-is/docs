@@ -20,8 +20,8 @@ An assembly declares tables by pattern, e.g. the tables of a feature that have n
 ```
 
 A pattern is a table name, with or without a schema, e.g. `Users` or `dbo.Users`, where `*` matches any text and `?`
-one character. A pattern without a schema matches the table in the default schema (`dbo`, `public`) or in a database
-without schemas, like SQLite; the case is ignored.
+one character. A pattern without a schema matches the table in any schema, or in a database without schemas,
+like SQLite; the case is ignored.
 
 The Pro extensions declare the `acc_*`, `aud_*`, `cfg_*`, `exc_*`, `job_*` and `mail_*` tables and `DataAuditLog`,
 Serenity.Extensions the `loc_*` tables, and the dashboards the `dash_*` and `dsrc_*` tables.

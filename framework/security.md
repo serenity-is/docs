@@ -84,7 +84,7 @@ These are used for one-time tokens in links — for example, email confirmation 
 public static string ComputeSHA512(string s)
 ```
 
-It computes the SHA512 hash of a string and returns it as base64 with padding stripped. It is used for hashing values that need a stable, non-reversible digest (e.g. comparing tokens or keys) without storing them in plain text.
+It computes the SHA512 hash of a string and returns it as base64 with padding stripped. It is used for hashing values that need a stable, non-reversible digest (e.g. comparing tokens or keys) without storing them in plain text. Don't use it for passwords, as it is too fast for them; see [Password Hashing](accounts.md#password-hashing).
 
 ## Content Security Policy (CSP)
 
@@ -102,7 +102,7 @@ viewers don't work in a sandboxed document, are served inline without the header
 
 ## Account Rate Limiting
 
-The account actions (login, forgot and reset password, sign up, elevate) are the ones an attacker can hammer, so the
+The account actions (login, forgot and reset password, sign up, elevate), and the token endpoint of an OpenID server, are the ones an attacker can hammer, so the
 Serenity.Extensions package can limit them per client IP address and path with ASP.NET Core's rate limiting:
 
 ```cs
@@ -129,17 +129,21 @@ They are configured in the `AccountRateLimit` section ([AccountRateLimitOptions]
 
 - `Paths` lists the request paths (without the path base) that are limited for POST requests. Each path has its own
   limit, so failed logins do not use up the forgot password limit. Configuration is **merged** into the defaults (the five
-  account paths above), so you can override or add one without repeating the others.
+  account paths above, and `/connect/token` with a limit of 60), so you can override or add one without repeating the others.
 - `PermitLimit` / `WindowSeconds` are the defaults (20 requests per 60 seconds), overridable per path. `PermitLimit: 0`
   turns a path off, and `Enabled: false` turns the limiter off altogether.
 - A rejected request gets a `429 Too Many Requests` response with a `Retry-After` header and a `ServiceResponse` whose error
   has the `TooManyRequests` code and the localized `Validation.TooManyRequests` message, so the page shows it like any
   other service error.
 
-Users behind the same proxy or NAT share an IP address, so keep the limits loose enough for a shared office network. If the
-application is behind a reverse proxy, a load balancer or a CDN, configure the [forwarded headers](#forwarded-headers),
-otherwise every client shares the address of the proxy and one limit. This limiter complements the per-username
-[Throttler](authorization.md#throttler) of the password validator; it stops the flood before any account logic runs.
+The addresses of an IPv6 /64 network, which one user usually has, are counted together. Users behind the same proxy or NAT
+share an IP address, so keep the limits loose enough for a shared office network. If the application is behind a reverse proxy, a load balancer or a CDN, configure the [forwarded headers](#forwarded-headers),
+otherwise every client shares the address of the proxy and one limit. This limiter complements the
+[limit of the wrong passwords](authorization.md#throttler) of the password validator; it stops the flood before any account logic runs.
+
+A user also gets at most 3 password reset emails in 15 minutes, whichever addresses the requests come from. The page doesn't tell
+that the limit is reached. Override `ForgotPasswordLimit` and `ForgotPasswordLimitDuration` in your `AccountPasswordActionsPage` to
+change it.
 
 ## Forwarded Headers
 

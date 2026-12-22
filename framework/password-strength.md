@@ -25,7 +25,8 @@ Each of the attributes within `Membership` section controls a different aspect o
 - `RequireDigit` requires at least one numeral within the password. Default value is `true`.
 - `RequireLowercase` and `RequireUppercase` requires the inclusion of case-sensitive letters. Default values are `true`.
 - `RequireNonAlphanumeric` requires the inclusion of special characters, such as punctuation marks. Spaces are not considered special characters. Default value is `true`.
-- `SaltSize` determines the size of the cryptographic salt used in password hashing, providing additional security against hash-specific attacks. Default value is 5.
+- `PasswordHashIterations` is the number of rounds of the password hash. Default value is 210,000. See [Password Hashing](accounts.md#password-hashing).
+- `SaltSize` is the size of the salt of the older password hashes, which are only written without `AddPasswordHashing()`. Default value is 5.
 
 Adjusting these settings in the `appsettings.json` is straightforward. Developers can change the default values depending on the level of password security that the application requires.
 
@@ -122,3 +123,32 @@ When required, similar data script approach can be used to transfer custom passw
 To override the password screens, you need to customize the password forms and panels. Serenity have `AccountPasswordActionsPageBase` which is the base class for the password actions pages. You need to override the `ModuleFolder` to point to your custom folder which contains `ChangePasswordPage.ts` and `SetPasswordPage.ts`. Don't forget when you override the `ModuleFolder` you need to copy or create own version of the `ForgotPasswordPage.ts` and `ResetPasswordPage.ts` files too.
 
 After that, you can use similar approach like `PasswordStrengthRules` data script to transfer the password strength rules from server side to script side. You can use `PasswordStrengthRulesDataScript.cs` class as a sample for your custom data script class. You also need the user form of your template to use your custom password validations: `UserDialog.ts` of Serene. In StartSharp, the profile tab of the user management page adds the password rules with `addPasswordRules` of Pro.Extensions, from `UserManagementPage.initProfileForm`, so subclass the page and override `initProfileForm` to use your own.
+
+## Rules and Strength While Typing
+
+![The password rules on the change password page](img/password-strength.webp)
+
+The change password, reset password and sign up pages, and the user dialogs, show the rules of the application under the new password before
+it is submitted. Each rule gets a check mark once the password meets it, and a bar tells how hard the password is to guess. Use the same
+functions for a password field of your own:
+
+```ts
+import { addPasswordStrengthIndicator, addPasswordStrengthValidation } from "@serenity-is/extensions";
+
+addPasswordStrengthValidation(form.Password, this.uniqueName);
+addPasswordStrengthIndicator(form.Password, {
+    confirm: form.PasswordConfirm,
+    userInputs: () => [form.Username.value, form.Email.value]
+});
+```
+
+- `addPasswordStrengthValidation` enforces the rules in the form, and `addPasswordStrengthIndicator` only shows them. The server checks them
+  again with `IPasswordStrengthValidator`.
+- `confirm` adds a line that tells whether both passwords match.
+- `userInputs` is what is easy to find out about the user, which doesn't make a password stronger.
+- A password that can be left empty, e.g. of an existing user, has no indicator until something is typed. Call `update()` of the returned
+  element after your code changes the password, or whether it is required.
+
+The strength is an estimate made in the browser, from common words, names, years, keyboard rows and the like (`estimatePasswordStrength`). It
+is never sent anywhere, and a weak password that meets the rules is still accepted. To refuse one, change the rules, or register an
+`IPasswordStrengthValidator` of your own.

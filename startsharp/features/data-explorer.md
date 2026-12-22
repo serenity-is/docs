@@ -74,11 +74,10 @@ Some tables are excluded from every connection by default, as they hold internal
   (dashboards), `dsrc_*` (data sources), `exc_*` (exception log), `job_*` (background jobs), `loc_*` (data
   translations) and `mail_*` (email queue) tables.
 
-They are matched with or without a `dbo.` or `public.` schema, or in a database without schemas like SQLite, see
+They are matched in any schema, as it may be the name of the user or the database, e.g. in Oracle or MySQL, see
 `DataExplorerConfig.DefaultExcludeTablesRegex`. The tables that the modules declare as sensitive, e.g. the `acc_*`, `aud_*`
 and `mail_*` ones, come from the [sensitive table registry](../../framework/data-access/sensitive-tables.md), so a module of
-the application can add its own with `[SensitiveTable]` or `[assembly: SensitiveTables(...)]`. A database whose schema is the name of the user or the database, like
-Oracle or MySQL, needs an `ExcludeTablesRegex` with that schema in it. `ExcludeTablesRegex` adds to the default, and
+the application can add its own with `[SensitiveTable]` or `[assembly: SensitiveTables(...)]`. `ExcludeTablesRegex` adds to the default, and
 `"UseDefaultExcludeTables": false` turns the default off for a connection, e.g. to look at the email queue tables.
 
 Only the tables that a connection allows are named anywhere on the page: a foreign key that refers to an excluded table,

@@ -47,6 +47,10 @@ function CustomerOverview({ customer }: { customer: CustomerSummary }) {
 | `EmptyState` | An icon, a title and a hint for a list that has nothing to show, or failed to load it. |
 | `LoadingState` | A placeholder while something loads, as a block, the rows of a list (`kind="list"`) or a record (`kind="record"`). |
 | `Segmented` | A row of buttons, one of which is on, e.g. the view of a page. |
+| `SettingRow` | A setting, with its name and what it does at the start and its control at the end. |
+| `SelectableCards` | A choice whose options need more than a word, as cards with a title, a text and an icon. |
+| `CodeInput` | An input for a code of a few digits, e.g. of the two-factor authentication, with a box for each. |
+| `SaveBar` | A bar that stays in view at the bottom while there are unsaved changes, with *Save* and *Discard changes*. |
 
 **Figures and charts**
 
@@ -89,6 +93,16 @@ function CustomerOverview({ customer }: { customer: CustomerSummary }) {
 - `EmptyState` takes a `size`, `sm` for a card or `lg` for a page that has nothing yet, and a `tone` for its icon, e.g. `danger` for something
   that failed to load, which makes it an alert, or `warn` for something the user may not see. `onRetry` adds a *Retry* button, and `chart`
   puts it over faint axes in the place of a chart. `MiniChart` and `BarList` show one without values, with their `emptyText`.
+- `SettingRow` makes its `title` the label of the control in it, and takes a `text`, a small `note`, an `icon`, and `stacked` for a wide control
+  that goes under the texts. Rows that follow one another have a line between them. In a `Card` with `flush`, the lines reach its edges. Put
+  dangerous ones last, in a card of their own with `tone="danger"`.
+- `SelectableCards` takes `items` with a `value`, `title`, `text`, `icon` and `disabled`, the chosen `value` and an `onChange`. With `multiple`
+  the cards are check boxes, and the value is an array. `stacked` puts them one under the other, and `cardWidth` is the least width of one.
+- `CodeInput` takes the number of `digits`, 6 by default, and calls `onComplete` when the code is typed, pasted, or filled in by a phone or a
+  password manager. In a form or a `PromptDialog`, use its editor, `OneTimeCodeEditor`.
+- `SaveBar` has no state of its own: keep it with `ref`, and call `bar.update({ unsaved, message, saving })` when something changes. It takes
+  `onSave`, or submits the form it is in without one, `onDiscard`, and `attached` for the bottom edge of a card. When it goes away, the focus
+  goes back to the field it came from.
 - `KeyValues` takes `[label, value]` pairs, or items with an `icon` before the label and a `hint` under the value. `layout="grid"` puts each
   label over its value, in as many columns as fit (`columnWidth`), and an item with `wide` takes a whole row.
 - `StatusDot` takes `pulse` for something that runs now, and a `label` for a dot without a text, e.g. one that marks an unread item.

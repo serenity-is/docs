@@ -16,4 +16,4 @@ public class DisplayOrderFilterHelper
 
 ## See Also
 
-* **Source:** *[DisplayOrderFilterHelper.cs](https://github.com/serenity-is/Serenity/blob/d5b59824a2010644a9de6a168f2c8953ab93515d/src/services/RequestHandlers/IntegratedFeatures/DisplayOrder/DisplayOrderFilterHelper.cs)*
+* **Source:** *[DisplayOrderFilterHelper.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/DisplayOrder/DisplayOrderFilterHelper.cs)*

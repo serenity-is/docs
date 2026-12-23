@@ -79,6 +79,10 @@ The delete behavior depends on the row type:
 
 `IsActive` is a common pattern in Serene/StartSharp templates: rows implementing `IIsActiveRow` use `1` for active and `0` for inactive, and `-1` for deleted (the `IIsActiveDeletedRow` interface marks that `-1` is the deleted value).
 
+Only the delete handler can set the deleted state: an update that tries it gets a validation error. By default, a soft delete keeps
+the details, links, translations and extension record of the row, so they are there again after an undelete. Relations with
+`ForceCascadeDelete` are deleted for good.
+
 ### The Audit of a Delete
 
 A soft delete records who did it, like the save handlers do. The `DeleteUserId` of an

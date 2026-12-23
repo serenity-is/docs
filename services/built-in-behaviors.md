@@ -52,6 +52,9 @@ those of the impersonated user. The capture log and the data audit log use the s
 writes the audit fields should use it too. The soft delete of the delete handler (`DeleteUserId`, or `UpdateUserId` of a
 row without a delete log) still writes the impersonated user in 10.9.0, which the next version fixes.
 
+A request can't set these fields, and the values it sends for them are ignored. If you need this, e.g. to import old records, add
+`[Insertable(true)]` or `[Updatable(true)]` to the property.
+
 See the [Save Request Handler](save_request_handler.md) for how these fields are set in the `SetInternalFieldsAsync` phase.
 
 ## Capture Log (Audit Trail)
@@ -140,6 +143,11 @@ public List<int>? Representatives { get => fields.Representatives[this]; set => 
 - `itemKey` — the field in the link row that holds the selected item IDs.
 - `FilterField`/`FilterValue`, `PreserveOrder`, `HandleEqualityFilter`, and `ForceCascadeDelete` configure the relation.
 
+An equality filter on the field finds the records that have one of the given items, and ignores deleted links. It needs the read
+permission of the field, the read or service lookup permission of the link row, and the permission of its two ID fields. It doesn't
+apply other rules of the link row, e.g. a tenant filter in its own list handler. If the links of a record are private, set
+`HandleEqualityFilter = false`, and filter in your list handler.
+
 ## Unique Constraints
 
 Serenity has two ways to declare a unique constraint, both checked before save:
@@ -167,7 +175,7 @@ public sealed class MyRow : Row<MyRow.RowFields>, IIdRow
 }
 ```
 
-These are enforced by `UniqueFieldSaveBehavior` (field-level) and `UniqueConstraintSaveBehavior` (row-level) before the record is saved. Both derive from [BaseUniqueConstraintSaveBehavior](../api/dotnet/Serenity.Net.Services/Serenity.Services/BaseUniqueConstraintSaveBehavior.md), which contains the shared query building and validation logic with virtual hooks — override [BuildUniqueConstraintQuery](../api/dotnet/Serenity.Net.Services/Serenity.Services/BaseUniqueConstraintSaveBehavior/BuildUniqueConstraintQuery.md) in a derived behavior to customize how the pre-check query is built, for example to apply row-level (tenant/owner) scoping so the pre-check matches the actual database unique constraint. To replace the default behavior entirely, set `DisableDefaultBehavior = true` on `[Unique]` / `[UniqueConstraint]` and register your own behavior.
+These are enforced by `UniqueFieldSaveBehavior` (field-level) and `UniqueConstraintSaveBehavior` (row-level) before the record is saved. Both derive from [BaseUniqueConstraintSaveBehavior](../api/dotnet/Serenity.Net.Services/Serenity.Services/BaseUniqueConstraintSaveBehavior.md), which contains the shared query building and validation logic with virtual hooks — override [BuildUniqueConstraintQuery](../api/dotnet/Serenity.Net.Services/Serenity.Services/BaseUniqueConstraintSaveBehavior/BuildUniqueConstraintQuery.md) in a derived behavior to customize how the pre-check query is built, for example to apply row-level (tenant/owner) scoping so the pre-check matches the actual database unique constraint. With `IgnoreDeleted`, an undelete is checked too, as another record may have the value by then: override `BuildUndeleteUniqueConstraintQuery` in the same way. To replace the default behavior entirely, set `DisableDefaultBehavior = true` on `[Unique]` / `[UniqueConstraint]` and register your own behavior.
 
 > Unique constraint violations that reach the database are also converted to localized validation errors by the implicit `HumanizeSqlExceptionBehavior` — see [Localized SQL Constraint Violations](validation.md#localized-sql-constraint-violations).
 
@@ -192,7 +200,8 @@ public sealed class CustomerRow : Row<CustomerRow.RowFields>, IIdRow, INameRow
 - `ThisKey`/`OtherKey` — override the key fields (defaults to the row's ID field).
 - `FilterField`/`FilterValue` — used when the extension row has a discriminating field (e.g. an address type).
 - `PresenceField`/`PresenceValue` — only insert the extension when a field equals a value.
-- `CascadeDelete` — delete the extension record when the parent is deleted.
+- `CascadeDelete` — delete the extension record when the parent is deleted. A soft delete keeps it, so an undelete brings back the values.
+- `ForceCascadeDelete` — delete the extension record also when the parent is soft deleted.
 
 ## Display Order
 
@@ -206,6 +215,9 @@ public interface IDisplayOrderRow : IRow
 ```
 
 `DisplayOrderHelper.GetNextValue` returns the next order value for a table or group, and `ReorderValues` renumbers a group (optionally scoped by a filter). [DisplayOrderFilterHelper](../api/dotnet/Serenity.Net.Services/Serenity.Services/DisplayOrderFilterHelper.md) builds a filter that groups records by a parent ID and active state, so order values are maintained per group.
+
+A record without a display order, or one that is saved without a new number while it moves to another group, goes to the end of its
+group. Deleted records are not in the order.
 
 `ReorderValues` (and its async overloads) normalizes values instead of leaving gaps:
 
@@ -227,9 +239,12 @@ public sealed class MyRow : Row<MyRow.RowFields>, IIdRow, IParentIdRow
 }
 ```
 
+The parent is deleted when its row has a negative `IsActive` (`IIsActiveDeletedRow`), `IsDeleted` (`IIsDeletedRow`) or a delete date
+(`IDeleteLogRow`).
+
 ## SQL Exception Humanization
 
-[HumanizeSqlExceptionBehavior](../api/dotnet/Serenity.Net.Services/Serenity.Services.SqlErrors/HumanizeSqlExceptionBehavior.md) is an implicit save/delete/undelete behavior (registered automatically with the other built-in behaviors) that converts recognized database constraint violations — unique, foreign key, not null, primary key — into localized validation errors instead of leaking provider exceptions as server errors. It works for SQL Server, PostgreSQL, MySQL, Oracle, Firebird and SQLite through [ISqlErrorExtractor](../api/dotnet/Serenity.Net.Services/Serenity.Services.SqlErrors/ISqlErrorExtractor.md) / `DefaultSqlErrorExtractor`, without taking a direct dependency on any provider package. See [Localized SQL Constraint Violations](validation.md#localized-sql-constraint-violations) for details.
+[HumanizeSqlExceptionBehavior](../api/dotnet/Serenity.Net.Services/Serenity.Services.SqlErrors/HumanizeSqlExceptionBehavior.md) is an implicit save/delete/undelete behavior (registered automatically with the other built-in behaviors) that converts recognized database constraint violations — unique, foreign key, not null, primary key — into localized validation errors instead of leaking provider exceptions as server errors. It works for SQL Server, PostgreSQL, MySQL, Oracle, Firebird and SQLite through [ISqlErrorExtractor](../api/dotnet/Serenity.Net.Services/Serenity.Services.SqlErrors/ISqlErrorExtractor.md) / `DefaultSqlErrorExtractor`, without taking a direct dependency on any provider package. See [Localized SQL Constraint Violations](validation.md#localized-sql-constraint-violations) for details. Exception behaviors of your own run before this one, so they can throw another error for the same violation.
 
 ## See Also
 

@@ -37,6 +37,9 @@ impersonate unless a policy says so. The default policy:
 - only the users whose permissions they could grant, so nobody gets rights that they don't have,
 - and never a super admin.
 
+Someone whom no policy allows gets the same answer for every user, also for a deactivated or missing one. Holders of the
+permission see the reason, e.g. that the user is deactivated.
+
 An application adds rules of its own as policies, e.g. a teacher who impersonates the own students, without the
 permission:
 

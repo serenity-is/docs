@@ -44,4 +44,4 @@ Initializes a new instance of the class.
 * interface [IRetrieveBehaviorAsync](./IRetrieveBehaviorAsync.md)
 * interface [IRetrieveBehaviorSync](./IRetrieveBehaviorSync.md)
 * interface [ISaveBehaviorSync](./ISaveBehaviorSync.md)
-* **Source:** *[LocalizationBehavior.cs](https://github.com/serenity-is/Serenity/blob/842eeed9c1017bb2110e654fdf17bd169a31f7a0/src/services/RequestHandlers/IntegratedFeatures/Localization/LocalizationBehavior.cs)*
+* **Source:** *[LocalizationBehavior.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/Localization/LocalizationBehavior.cs)*

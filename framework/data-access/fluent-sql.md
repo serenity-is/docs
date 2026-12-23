@@ -808,6 +808,13 @@ UNION ALL
 SELECT Firstname FROM Person WHERE Age < 5
 ```
 
+`Take`, `Skip` and `OrderBy` before `Union` apply to that part only. After the last
+part, `OrderBy` sorts the combined result. `Take` and `Skip` then also apply to the
+combined result in databases that write them at the end of the statement, e.g. with
+`LIMIT` or `OFFSET`, but a `TOP` only applies to the last part. To get a page of the
+combined result in every database, use the union as a subquery of another query, and
+set the page there.
+
 ## Executing a Query
 
 A `SqlQuery` is not executed until you run it. The

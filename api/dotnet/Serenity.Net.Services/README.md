@@ -321,6 +321,7 @@
 | class [PostgresSchemaProvider](./Serenity.Data.Schema/PostgresSchemaProvider.md) | PostgreSQL metadata provider. |
 | class [SqliteSchemaProvider](./Serenity.Data.Schema/SqliteSchemaProvider.md) | SQLite metadata provider. |
 | class [SqlServerSchemaProvider](./Serenity.Data.Schema/SqlServerSchemaProvider.md) | SQL server metadata provider. |
+| static class [SqlTypeNames](./Serenity.Data.Schema/SqlTypeNames.md) | Finds the field types for the type names that the schema providers give. |
 | class [TableName](./Serenity.Data.Schema/TableName.md) | Table schema/name and view information. |
 
 ## Serenity.Extensions.DependencyInjection namespace

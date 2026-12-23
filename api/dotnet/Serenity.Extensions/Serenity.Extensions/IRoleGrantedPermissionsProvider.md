@@ -15,4 +15,4 @@ public interface IRoleGrantedPermissionsProvider
 
 ## See Also
 
-* **Source:** *[IRoleGrantedPermissionsProvider.cs](https://github.com/serenity-is/Serenity/blob/20aac52833ee92b7577d4bf2242ec652cccc0243/common-features/src/extensions/Modules/Authorization/IRoleGrantedPermissionsProvider.cs)*
+* **Source:** *[IRoleGrantedPermissionsProvider.cs](https://github.com/serenity-is/Serenity/blob/5deb3fc7e16635ee5c3145ce3a3ad88d1ec54c17/common-features/src/extensions/Modules/Authorization/IRoleGrantedPermissionsProvider.cs)*

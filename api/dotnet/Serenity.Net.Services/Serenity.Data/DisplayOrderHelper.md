@@ -29,4 +29,4 @@ Automatic retry of conflicting inserts is not implemented. It is feasible (a uni
 
 ## See Also
 
-* **Source:** *[DisplayOrderHelper.cs](https://github.com/serenity-is/Serenity/blob/372f07a8065a8f6b0418e39d746d4dc59a46308b/src/services/RequestHandlers/IntegratedFeatures/DisplayOrder/DisplayOrderHelper.cs)*
+* **Source:** *[DisplayOrderHelper.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/DisplayOrder/DisplayOrderHelper.cs)*

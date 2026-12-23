@@ -58,4 +58,4 @@ public class RowFieldsBase : Collection<Field>, IAlias, IHasDialect, IHaveJoins
 * interface [IHaveJoins](./IHaveJoins.md)
 * class [Field](./Field.md)
 * interface [IHasDialect](./IHasDialect.md)
-* **Source:** *[RowFieldsBase.cs](https://github.com/serenity-is/Serenity/blob/5c175f02197df67df43976601a0e7738eb45c9f3/src/services/Entity/Row/RowFieldsBase.cs)*
+* **Source:** *[RowFieldsBase.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Entity/Row/RowFieldsBase.cs)*

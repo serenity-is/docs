@@ -184,6 +184,9 @@ Uploaded files are served through `/upload/{path}`. In StartSharp, a user can re
 > **Serene** has no such check. Anyone who has the address of an uploaded file can open it, even without signing in. Don't keep private files
 > there, unless you write your own `IUploadFileResponder`.
 
+Files whose name or folder ends with a dot or a space are refused in both, as Windows ignores these characters and the file
+would have more than one address.
+
 ### Files for Other Users
 
 Some files are for users who can't open the record. For example, the visitors of a shop see the image of a product, but they have no permission for
@@ -323,19 +326,17 @@ public IActionResult Read(string pathInfo, IHeaderDictionary responseHeaders)
 
 ### The /upload route
 
-The route is defined by the template's `FilePage` controller, which delegates to the responder:
+The route comes from `FilePageBase` of Serenity.Extensions, which also takes the temporary uploads. The `FilePage` of the templates derives from it:
 
 ```cs
-public class FilePage(IUploadStorage uploadStorage, IUploadProcessor uploadProcessor) : Controller
+public class FilePage(IUploadStorage uploadStorage, IUploadProcessor uploadProcessor,
+    IPermissionService permissions, IOptions<UploadSettings> uploadSettings, ITextLocalizer localizer)
+    : FilePageBase(uploadStorage, uploadProcessor, permissions, uploadSettings, localizer)
 {
-    [Route("upload/{*pathInfo}")]
-    public IActionResult Read(string pathInfo,
-        [FromServices] IUploadFileResponder responder)
-    {
-        return responder.Read(pathInfo, Response.Headers);
-    }
 }
 ```
+
+Its `Read` action delegates to the responder. Override an action to change it, and don't repeat its route attributes.
 
 So a stored file with path `product/00001/00000001_abc.jpg` is served at `/upload/product/00001/00000001_abc.jpg`.
 

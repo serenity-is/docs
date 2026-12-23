@@ -4,7 +4,7 @@
 
 > **paren**(`c`): `any`[]
 
-Defined in: [src/base/criteria.ts:1168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1168)
+Defined in: [src/base/criteria.ts:1169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1169)
 
 Wraps a criteria in parentheses (compatibility helper).
 

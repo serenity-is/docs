@@ -6,8 +6,8 @@
 
 Defined in: [src/core/util.tsx:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L66)
 
-Lightweight HTML sanitizer using `DOMParser`. Strips scripts, iframes, event handlers
-and dangerous URL protocols; falls back to [escapeHtml](escapeHtml.md) when `DOMParser` is unavailable.
+Lightweight HTML sanitizer using `DOMParser`. Strips scripts, iframes, SVG animations,
+event handlers and dangerous URL protocols; falls back to [escapeHtml](escapeHtml.md) when `DOMParser` is unavailable.
 Prefer the grid's injected `sanitizer` (DOMPurify when present) for production; this is a safe default.
 
 ## Parameters

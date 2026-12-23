@@ -2,7 +2,7 @@
 
 # Enumeration: CriteriaOperator
 
-Defined in: [src/base/criteria.ts:1009](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1009)
+Defined in: [src/base/criteria.ts:1010](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1010)
 
 String constants for every operator that can appear in a Serenity criteria expression.
 
@@ -17,7 +17,7 @@ Values match the wire-format tokens accepted by the server (e.g. `"="`, `"like"`
 
 > **and**: `"and"`
 
-Defined in: [src/base/criteria.ts:1021](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1021)
+Defined in: [src/base/criteria.ts:1022](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1022)
 
 Logical AND (`and`).
 
@@ -27,7 +27,7 @@ Logical AND (`and`).
 
 > **eq**: `"="`
 
-Defined in: [src/base/criteria.ts:1027](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1027)
+Defined in: [src/base/criteria.ts:1028](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1028)
 
 Equality (`=`).
 
@@ -37,7 +37,7 @@ Equality (`=`).
 
 > **exists**: `"exists"`
 
-Defined in: [src/base/criteria.ts:1019](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1019)
+Defined in: [src/base/criteria.ts:1020](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1020)
 
 EXISTS (`exists`).
 
@@ -47,7 +47,7 @@ EXISTS (`exists`).
 
 > **ge**: `">="`
 
-Defined in: [src/base/criteria.ts:1033](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1033)
+Defined in: [src/base/criteria.ts:1034](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1034)
 
 Greater than or equal (`>=`).
 
@@ -57,7 +57,7 @@ Greater than or equal (`>=`).
 
 > **gt**: `">"`
 
-Defined in: [src/base/criteria.ts:1031](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1031)
+Defined in: [src/base/criteria.ts:1032](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1032)
 
 Greater than (`>`).
 
@@ -67,7 +67,7 @@ Greater than (`>`).
 
 > **in**: `"in"`
 
-Defined in: [src/base/criteria.ts:1039](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1039)
+Defined in: [src/base/criteria.ts:1040](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1040)
 
 IN (`in`).
 
@@ -77,7 +77,7 @@ IN (`in`).
 
 > **isNotNull**: `"is not null"`
 
-Defined in: [src/base/criteria.ts:1017](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1017)
+Defined in: [src/base/criteria.ts:1018](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1018)
 
 IS NOT NULL (`is not null`).
 
@@ -87,7 +87,7 @@ IS NOT NULL (`is not null`).
 
 > **isNull**: `"is null"`
 
-Defined in: [src/base/criteria.ts:1015](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1015)
+Defined in: [src/base/criteria.ts:1016](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1016)
 
 IS NULL (`is null`).
 
@@ -97,7 +97,7 @@ IS NULL (`is null`).
 
 > **le**: `"<="`
 
-Defined in: [src/base/criteria.ts:1037](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1037)
+Defined in: [src/base/criteria.ts:1038](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1038)
 
 Less than or equal (`<=`).
 
@@ -107,7 +107,7 @@ Less than or equal (`<=`).
 
 > **like**: `"like"`
 
-Defined in: [src/base/criteria.ts:1043](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1043)
+Defined in: [src/base/criteria.ts:1044](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1044)
 
 LIKE (`like`).
 
@@ -117,7 +117,7 @@ LIKE (`like`).
 
 > **lt**: `"<"`
 
-Defined in: [src/base/criteria.ts:1035](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1035)
+Defined in: [src/base/criteria.ts:1036](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1036)
 
 Less than (`<`).
 
@@ -127,7 +127,7 @@ Less than (`<`).
 
 > **ne**: `"!="`
 
-Defined in: [src/base/criteria.ts:1029](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1029)
+Defined in: [src/base/criteria.ts:1030](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1030)
 
 Not equal (`!=`).
 
@@ -137,7 +137,7 @@ Not equal (`!=`).
 
 > **not**: `"not"`
 
-Defined in: [src/base/criteria.ts:1013](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1013)
+Defined in: [src/base/criteria.ts:1014](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1014)
 
 Logical NOT (`not`).
 
@@ -147,7 +147,7 @@ Logical NOT (`not`).
 
 > **notIn**: `"not in"`
 
-Defined in: [src/base/criteria.ts:1041](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1041)
+Defined in: [src/base/criteria.ts:1042](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1042)
 
 NOT IN (`not in`).
 
@@ -157,7 +157,7 @@ NOT IN (`not in`).
 
 > **notLike**: `"not like"`
 
-Defined in: [src/base/criteria.ts:1045](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1045)
+Defined in: [src/base/criteria.ts:1046](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1046)
 
 NOT LIKE (`not like`).
 
@@ -167,7 +167,7 @@ NOT LIKE (`not like`).
 
 > **or**: `"or"`
 
-Defined in: [src/base/criteria.ts:1023](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1023)
+Defined in: [src/base/criteria.ts:1024](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1024)
 
 Logical OR (`or`).
 
@@ -177,7 +177,7 @@ Logical OR (`or`).
 
 > **paren**: `"()"`
 
-Defined in: [src/base/criteria.ts:1011](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1011)
+Defined in: [src/base/criteria.ts:1012](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1012)
 
 Parentheses grouping `()` .
 
@@ -187,6 +187,6 @@ Parentheses grouping `()` .
 
 > **xor**: `"xor"`
 
-Defined in: [src/base/criteria.ts:1025](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1025)
+Defined in: [src/base/criteria.ts:1026](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1026)
 
 Logical XOR (`xor`).

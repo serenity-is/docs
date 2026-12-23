@@ -45,7 +45,7 @@ public class SqlQuery : QueryWithParams, IFilterableQuery, IGetExpressionByName,
 | override [ToString](SqlQuery/ToString.md)() | Formats SQL Query as string. If paging is used and skip requested, multiple queries might be created one after each other. |
 | [Union](SqlQuery/Union.md)(…) | Adds a union to query with the specified union type. |
 | [Where](SqlQuery/Where.md)(…) | Adds a criteria to the WHERE clause. |
-| static [ToString](SqlQuery/ToString.md)(…) | Formats SQL Query as string. If paging is used and skip requested, multiple queries might be created one after each other. |
+| static [ToString](SqlQuery/ToString.md)(…) | Formats SQL Query as string. If the query counts the records, the count query is in the same string, after a semicolon, or after a line with `---` if the dialect doesn't have [`MultipleResultsets`](./ISqlDialect/MultipleResultsets.md). Don't split the string to run them separately, as the query may contain such a line; use the overload with the count query for that. (2 methods) |
 | class [Column](SqlQuery.Column.md) | Holds information about a column in SELECT clause. |
 
 ## See Also
@@ -55,4 +55,4 @@ public class SqlQuery : QueryWithParams, IFilterableQuery, IGetExpressionByName,
 * interface [IGetExpressionByName](./IGetExpressionByName.md)
 * interface [ISqlQuery](./ISqlQuery.md)
 * interface [ISqlQueryExtensible](./ISqlQueryExtensible.md)
-* **Source:** *[SqlQuery.cs](https://github.com/serenity-is/Serenity/blob/7da2b3ca61e98817e2b3d128255e9b98fe0fead5/src/services/Data/FluentSql/SqlQuery.cs)*
+* **Source:** *[SqlQuery.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/FluentSql/SqlQuery.cs)*

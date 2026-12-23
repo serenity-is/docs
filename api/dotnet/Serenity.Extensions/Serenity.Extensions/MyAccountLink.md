@@ -19,8 +19,8 @@ public class MyAccountLink
 | [State](MyAccountLink/State.md) { get; set; } | The state, which the badge shows, see [`StateText`](./MyAccountLink/StateText.md). |
 | [StateText](MyAccountLink/StateText.md) { get; set; } | The text of the badge, localized, e.g. "On". |
 | [Title](MyAccountLink/Title.md) { get; set; } | The title, localized. |
-| [Url](MyAccountLink/Url.md) { get; set; } | The address of the page, e.g. "~/Account/ChangePassword". |
+| [Url](MyAccountLink/Url.md) { get; set; } | The address of the page, e.g. "~/Account/ChangePassword", or null when there is nothing to manage here. |
 
 ## See Also
 
-* **Source:** *[MyAccountLink.cs](https://github.com/serenity-is/Serenity/blob/a6cededc9d9df5200b21be39a4da522de04139f1/common-features/src/extensions/Modules/Membership/MyAccount/MyAccountLink.cs)*
+* **Source:** *[MyAccountLink.cs](https://github.com/serenity-is/Serenity/blob/5bd9577eaf1e456565b5fad3b1cba2999e4445e0/common-features/src/extensions/Modules/Membership/MyAccount/MyAccountLink.cs)*

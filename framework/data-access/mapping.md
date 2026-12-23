@@ -459,7 +459,7 @@ The above expressions will only apply to dialects that does not match `SqlServer
 
 ## ConnectionKey Attribute
 
-The [ConnectionKey](../../api/dotnet/Serenity.Net.Services/Serenity.Data/ConnectionKeyAttribute.md) attribute determines which connection a row uses:
+The [ConnectionKey](../../api/dotnet/Serenity.Net.Core/Serenity.Data/ConnectionKeyAttribute.md) attribute determines which connection a row uses:
 
 ```cs
 [ConnectionKey("Northwind"), Module("Northwind"), TableName("Customers")]
@@ -502,6 +502,12 @@ public string? SupplierCompanyName { get => fields.SupplierCompanyName[this]; se
 ```
 
 Here `"sup"` is the join alias. The field's expression is derived from the join and the property name. You can also specify the source property explicitly: `[Origin("sup", "CompanyName")]`.
+
+The field also takes some attributes of its source, unless it has its own: the caption, the size, the scale, and the
+protection. If the source has a `[ReadPermission]`, `[MinSelectLevel(SelectLevel.Never)]` or a name that Serenity protects, like
+`PasswordHash`, the joined field is protected in the same way. To open it, set a `[ReadPermission]` or `[MinSelectLevel]` on the
+joined field. A `[FieldReadPermission]` of its own row also comes before the permission of the source. The permissions on the
+class of the source row are not taken, so set one on the joined field if it needs it.
 
 ## Identity, PrimaryKey, and Key Attributes
 
@@ -586,7 +592,7 @@ The [SearchType](../../api/dotnet/Serenity.Net.Services/Serenity.Data.Mapping/Se
 | `Equals` | Exact match |
 | `Contains` | Contains the search text |
 | `StartsWith` | Starts with the search text |
-| `FullTextContains` | Full-text CONTAINS |
+| `FullTextContains` | Full-text `CONTAINS`: all words of the search text, each as the start of a word |
 
 ## TextualField
 

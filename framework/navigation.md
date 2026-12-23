@@ -90,8 +90,10 @@ The active item is the link to the address of the page. If there is none, it is 
 `/Northwind/Order` for a record at `/Northwind/Order/11077`. The longest one wins, and the link of the home page and the ones
 with a query string don't count.
 
-The active item is found by `NavigationModelFactory.cs`, which is a file of your project. If a record page has no active
-item in an existing project, copy this file from the current template.
+The `NavigationModelFactory` of your project derives from
+[BaseNavigationModelFactory](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseNavigationModelFactory.md), which finds the active item and keeps the items of each
+user in the cache. Override `GetNavigationItems` to change the items, or `Create` to change the model. If a record page has no active
+item in an older project, its factory doesn't have a base class yet: copy the file from the current template, and delete `NavigationModel.cs`.
 
 ## Icons
 

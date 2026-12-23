@@ -21,4 +21,4 @@ public class BinaryCriteria : BaseCriteria
 ## See Also
 
 * class [BaseCriteria](./BaseCriteria.md)
-* **Source:** *[BinaryCriteria.cs](https://github.com/serenity-is/Serenity/blob/489f72f785a9733fa81e465e1a3854209296a6c0/src/services/Data/Criteria/BinaryCriteria.cs)*
+* **Source:** *[BinaryCriteria.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Criteria/BinaryCriteria.cs)*

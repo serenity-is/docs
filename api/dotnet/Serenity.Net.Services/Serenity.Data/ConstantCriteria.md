@@ -17,4 +17,4 @@ public class ConstantCriteria : Criteria
 ## See Also
 
 * class [Criteria](./Criteria.md)
-* **Source:** *[ConstantCriteria.cs](https://github.com/serenity-is/Serenity/blob/4e74ef07ee730ccce4277f699f3dcbe3d85bb083/src/services/Data/Criteria/ConstantCriteria.cs)*
+* **Source:** *[ConstantCriteria.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Criteria/ConstantCriteria.cs)*

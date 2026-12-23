@@ -41,6 +41,7 @@ The `Serenity.Extensions` package provides base implementations for most of thes
 * [BasePermissionService&lt;TUserPermissionRow, TUserRoleRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BasePermissionService-2.md) — permission checking against user/role permission tables, including `ITransientGrantor` support
 * [BaseRolePermissionService&lt;TRolePermissionRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseRolePermissionService-1.md) — role permission storage
 * [BasePermissionKeyLister](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BasePermissionKeyLister.md) — permission key listing from `[NestedPermissionKeys]` classes
+* [BaseUserPasswordValidator&lt;TUserRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseUserPasswordValidator-1.md) — password checking, with throttling and an optional directory such as LDAP
 
 ### Base Implementations in `Serenity.Extensions`
 
@@ -108,6 +109,20 @@ Implements `IPermissionKeyLister.ListPermissionKeys(includeRoles)`, enumerating 
 #### [BaseUserRetrieveService&lt;TRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseUserRetrieveService-1.md)
 
 Implements `IUserRetrieveService.ById` / `ByUsername` (cached) and converts a user row into an `IUserDefinition`. The main override is `ToUserDefinition(TRow user)` — see [User Definition](#userdefinition) above.
+
+#### [BaseUserPasswordValidator&lt;TUserRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseUserPasswordValidator-1.md)
+
+Implements `IUserPasswordValidator.Validate`. It limits the wrong passwords (see [Throttler](#throttler)), saves a new hash for the passwords of earlier
+versions, and can ask a directory such as LDAP. The user row needs `IPasswordRow`, and the user definition needs `IPasswordUserDefinition`, which has the
+source, the hash and the salt of the user. Common overrides:
+
+- `CreateThrottler(string username)` — the limits for the wrong passwords.
+- `HasDirectory` and `ValidateInDirectory(string username, string password)` — ask a directory. The user row also needs `IDirectoryUserRow` then. The class
+  of the templates asks the `IDirectoryService` of your project, if you register one.
+- `GetDefaultEmail(string username)` — the email address of a directory user who has none there. The templates have a sample domain here, so change it if you
+  use a directory.
+- `GetDirectoryPasswordDuration()` — how long the copy of a password is used before the directory is asked again, an hour by default.
+- `UpdateDirectoryUser` / `ImportDirectoryUser` / `InsertUser` — save a user of the directory, e.g. to fill in more columns.
 
 Serene / StartSharp applications put their (thin) implementations of these in the `Modules/Common/AppServices` folder, under the `{ProjectName}.AppServices` namespace, and register them in `Startup.cs`:
 
@@ -258,6 +273,9 @@ roles with the same one would share them. The templates check this when a role i
 
 In StartSharp, only a user who could grant the permissions of a role can change its key, or its name when it has no key.
 
+In the browser, `Authorization.hasPermission("Role:Board")` also works. A name with one of the characters `& | ! ( )` can't
+be checked this way, as it would be read as an expression, so give such a role a key.
+
 #### Normalized username and email
 
 Username and email lookups used to depend on the database collation, so "Admin" and "admin" matched on SQL Server's
@@ -382,6 +400,10 @@ public sealed class UserRow : Row<UserRow.RowFields>, IIdRow
 
 `FieldReadPermissionAttribute` has an `ApplyToLookups` option (default `true`) that also applies the permission to fields marked with `[LookupInclude]`, the ID field, and the name field.
 
+A `[ModifyPermission]` on a property comes before the `FieldInsertPermission` and `FieldUpdatePermission` of its row, and an
+`[InsertPermission]` or `[UpdatePermission]` on the property comes before all of them. A joined field with
+[`[Origin]`](data-access/mapping.md#origin-attribute) takes the read permission of its source property.
+
 ### Registering Permission Keys
 
 [RegisterPermissionKeyAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/RegisterPermissionKeyAttribute.md) registers a permission key without defining it in a `[NestedPermissionKeys]` class. It can be placed on an assembly or a class:
@@ -401,6 +423,9 @@ public class MyReport : IReport
     // ...
 }
 ```
+
+A report class takes the attribute from its base class if it has none. A report without the attribute is for all signed-in
+users. Use `[RequiredPermission("*")]` for a report that is open to everybody.
 
 ### Implicit Permissions
 
@@ -467,6 +492,13 @@ public class PermissionKeys
   grant it, while the other declared keys stay super admin only. An excluded key gets the tier of the other lists. An
   exclusion only takes away what its own tier gives, so a `Grantable` list that excludes something has to include the
   rest, e.g. `"*, !MyModule:Secret"`.
+- The members of a role have its key as a permission, e.g. `Role:Board`, see [Stable role keys](#stable-role-keys). List it
+  when your code checks the role itself: with `"SuperAdminOnly": "Role:Board"`, only a super admin can add members to that
+  role or remove them, change its key, or delete it. Only patterns that start with `Role:` match a role, e.g. `Role:*` for
+  all of them, also after a `!`. With other patterns like `*`, a role can be given by anyone who can grant all its
+  permissions. A role without a key is listed by its name, which can have spaces, e.g. `Role:Site Managers`; put a comma
+  after it when another pattern without a `:` follows. A role that `Grantable` excludes, e.g. `"*, !Role:Board"`, can only
+  be given by its members.
 - `UseDefaultTiers` (`true` by default) decides whether the declared tiers apply; with `"UseDefaultTiers": false` the lists
   alone decide, e.g. to let administrators grant a permission that a feature declares as super admin only. It is the same
   convention as the `UseDefault...` options of the dashboards, whose settings add to a default in code.
@@ -481,12 +513,13 @@ services.AddPermissionGrants(); // registers IPermissionGrantValidator
 - `ValidateListed(keys)` throws when one of the added keys is not one that the `IPermissionKeyLister` lists, e.g. a private
   key like `ImpersonateAs`, a marker like `*`, a typo, or a role key like `Role:Administrators`, which would give the
   permissions of a role without being a member. It applies to super admins too; a key that is no longer listed can still be
-  removed, so a permission of a removed module can be cleaned up.
+  removed, so a permission of a removed module can be cleaned up. A role key is refused even without a lister.
 - `ValidateUser(user)` throws when the account of a user can't be changed: only someone who could grant all the permissions
   of the user can change the password, two-factor authentication, username, email or status of the account, or delete it, so
   a security admin can't take over the account of someone with more rights. Changing the own account is always allowed. The
   permissions of a user come from an `IUserGrantedPermissionsProvider` (and of a role from an
-  `IRoleGrantedPermissionsProvider`), which the application implements, as the tables that hold them belong to it.
+  `IRoleGrantedPermissionsProvider`), which the application implements, as the tables that hold them belong to it. They
+  also return the keys of the roles, e.g. `Role:Board`.
 - `GetDenial(key)` / `GetUserDenial(user)` return the reason instead of throwing, for pages that show the permissions that
   the current user can't grant as read-only.
 
@@ -842,10 +875,11 @@ For the wrong passwords, the `UserPasswordValidator` of StartSharp and Serene us
 - **500 attempts in 30 minutes for a username from all the addresses**, against someone who has many of them. An attempt that is over the first limit is not
   counted here, so it takes at least ten addresses to reach it. The user can't sign in either then, until the time is over.
 
-A right password clears the count of its address and the total one. To use other limits, pass them in `CreateThrottler` of your `UserPasswordValidator`:
+A right password clears the count of its address and the total one. To use other limits, override `CreateThrottler` in your `UserPasswordValidator`:
 
 ```cs
-new PasswordAttemptThrottler(cache.Memory, username, address, clientLimit: 20, userLimit: 200);
+protected override PasswordAttemptThrottler CreateThrottler(string username) =>
+    new(Cache.Memory, username, httpContextAccessor?.HttpContext?.Connection.RemoteIpAddress, clientLimit: 20, userLimit: 200);
 ```
 
 Behind a proxy or a CDN, configure the [forwarded headers](security.md#forwarded-headers). Otherwise every user has the address of the proxy, and the first limit

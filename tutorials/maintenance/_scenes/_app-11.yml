@@ -13,12 +13,12 @@ app:
   menu:
     Dashboards:
       items:
-        - { title: All Dashboards, icon: svbg-gcp-performance-dashboard, page: dashboards }
+        - { title: All Dashboards, icon: sv-iconoven-dashboard, page: dashboards }
         - title: Management
-          icon: svbg-gcp-gce-systems-management
+          icon: fa fa-tools
           items:
-            - { title: Connections, icon: svbg-gcp-connectors, page: connections }
-            - { title: Datasets, icon: svbg-gcp-database-migration-service, page: datasets }
+            - { title: Connections, icon: sv-huge-connect, page: connections }
+            - { title: Datasets, icon: sv-tabler-database-search, page: datasets }
 
   pages:
     connections:
@@ -119,7 +119,7 @@ app:
         - { name: Permission, title: Permission, editor: lookup, placeholder: "DataSources:Management if left empty" }
         - { name: TransientGrants, title: Transient Grants }
         - { name: SourceType, title: Source Type, editor: lookup, required: true, icons: { Entity: sv-mdi-cube-outline, Entity Query: sv-mdi-sql-query, JSON: sv-tdesign-file-json, List Service: sv-carbon-web-services-container, SQL Query: sv-energy-database-search, Table: sv-iconoven-data-table, View: sv-carbon-data-view } }
-        - { name: ConnectionId, title: Connection, editor: lookup, required: true, icon: svbg-gcp-connectors, inplace: true, group: true, when: { SourceType: [] } }
+        - { name: ConnectionId, title: Connection, editor: lookup, required: true, icon: sv-huge-connect, inplace: true, group: true, when: { SourceType: [] } }
         - { name: Query, title: Query, editor: sql, rows: 12, required: true, group: true, when: { SourceType: [] } }
         - { name: Parameters, title: Parameters, editor: list, noLabel: true, entity: Pro.DataSources.DatasetParametersEditor, when: { SourceType: [] }, actions: { Update Parameters: fa fa-refresh }, columns: [{ field: Name, title: Name, width: 200 }, { field: Title, title: Title, width: 200 }] }
         - { name: IdColumn, title: ID Column, editor: lookup, part: third, section: Lookup, placeholder: "Use the data source’s default, if available" }

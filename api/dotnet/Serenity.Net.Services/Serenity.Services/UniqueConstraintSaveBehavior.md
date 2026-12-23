@@ -19,6 +19,8 @@ public class UniqueConstraintSaveBehavior : BaseUniqueConstraintSaveBehavior, II
 | [ActivateFor](UniqueConstraintSaveBehavior/ActivateFor.md)(…) |  |
 | virtual [OnBeforeSave](UniqueConstraintSaveBehavior/OnBeforeSave.md)(…) |  |
 | override [OnBeforeSaveAsync](UniqueConstraintSaveBehavior/OnBeforeSaveAsync.md)(…) |  |
+| virtual [OnBeforeUndelete](UniqueConstraintSaveBehavior/OnBeforeUndelete.md)(…) |  |
+| virtual [OnBeforeUndeleteAsync](UniqueConstraintSaveBehavior/OnBeforeUndeleteAsync.md)(…) |  |
 
 ## Remarks
 
@@ -28,4 +30,4 @@ Initializes a new instance of the class.
 
 * class [BaseUniqueConstraintSaveBehavior](./BaseUniqueConstraintSaveBehavior.md)
 * interface [IImplicitBehavior](./IImplicitBehavior.md)
-* **Source:** *[UniqueConstraintSaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/e229a31867e6332a8e9332cdb032ca8f6c24f2a2/src/services/RequestHandlers/IntegratedFeatures/UniqueConstraints/UniqueConstraintSaveBehavior.cs)*
+* **Source:** *[UniqueConstraintSaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/UniqueConstraints/UniqueConstraintSaveBehavior.cs)*

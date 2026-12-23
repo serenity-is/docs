@@ -29,4 +29,4 @@ public static class DataReaderExtensions
 
 ## See Also
 
-* **Source:** *[DataReaderExtensions.cs](https://github.com/serenity-is/Serenity/blob/6e3d9856e875cdcea9be4e3e44edef50facbe8f3/src/services/Data/Connections/DataReaderExtensions.cs)*
+* **Source:** *[DataReaderExtensions.cs](https://github.com/serenity-is/Serenity/blob/046dd4f8d15b5661f5d20ce3c33872e20b554fb8/src/services/Data/Connections/DataReaderExtensions.cs)*

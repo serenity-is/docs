@@ -31,12 +31,12 @@
           },
           {
             "title": "Dashboards",
-            "icon": "svbg-gcp-performance-dashboard",
+            "icon": "sv-mdi-view-dashboard-edit-outline",
             "section": "Pro Features",
             "items": [
               {
                 "title": "All Dashboards",
-                "icon": "svbg-gcp-performance-dashboard"
+                "icon": "sv-iconoven-dashboard"
               }
             ]
           }

@@ -21,4 +21,4 @@ public interface IPermissionGrantValidator
 
 ## See Also
 
-* **Source:** *[IPermissionGrantValidator.cs](https://github.com/serenity-is/Serenity/blob/34d7a1a8eafaa0d30ccd358779bf3326000bacb2/common-features/src/extensions/Modules/Authorization/IPermissionGrantValidator.cs)*
+* **Source:** *[IPermissionGrantValidator.cs](https://github.com/serenity-is/Serenity/blob/5deb3fc7e16635ee5c3145ce3a3ad88d1ec54c17/common-features/src/extensions/Modules/Authorization/IPermissionGrantValidator.cs)*

@@ -278,9 +278,13 @@ made on the first connection before it opens don't know it yet. The version is i
 `CanUseRowNumber` is true for SQL Server 2005 and later and Oracle, and with a version for MySQL 8.0 (and MariaDB 10.2), PostgreSQL 8.4,
 SQLite 3.25 and Firebird 3.0. It doesn't change the paging of queries, which use `OFFSET` or `SKIP` on these servers.
 
+On Oracle, a version of 12 or later makes the paging of queries use `OFFSET` and `FETCH`, instead of a subquery with `ROWNUM`.
+
 ## UnitOfWork and IUnitOfWork
 
 `UnitOfWork` is a simple object that just contains a transaction reference. It has two extra events that we can attach to which are `OnCommit` and `OnRollback`.
+
+You can't commit after you dispose a unit of work. `Commit` throws an `ObjectDisposedException` then.
 
 Let's say we are creating tasks, and some e-mails should be sent in case these tasks are saved to the database successfully.
 

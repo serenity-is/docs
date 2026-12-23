@@ -8,7 +8,7 @@ public void ValidateGrants(IEnumerable<string> permissionKeys)
 
 | parameter | description |
 | --- | --- |
-| permissionKeys | The permissions that change, e.g. the ones granted to a role and the ones removed. |
+| permissionKeys | The permissions that change, e.g. the ones granted to a role and the ones removed. When a role is given or taken, they are its permissions and its key, e.g. "Role:Board", which its members have. |
 
 ## See Also
 

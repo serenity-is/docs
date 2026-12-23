@@ -148,7 +148,7 @@ Client files are compressed **only on publish**, never during builds, so build t
 and `brotli` (`.br`) versions are created next to the originals and cached in the `obj` folder, so a republish only
 compresses the files that changed.
 
-At runtime `PreCompressedFileProvider` picks the best variant the browser accepts — `.br` when it supports brotli, otherwise
+At runtime `PreCompressedFileProvider`, which `Startup.cs` of both templates passes to `UseStaticFiles`, picks the best variant the browser accepts — `.br` when it supports brotli, otherwise
 `.gz` — and falls back to the original file when no variant exists (e.g. a Visual Studio publish, see below). It also sends
 `Vary: Accept-Encoding` so proxies and CDNs don't mix the variants up.
 

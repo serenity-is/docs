@@ -325,7 +325,8 @@ e LIKE @p5 AND -- @p5 = N'%This%'
 f NOT LIKE @p6 -- @p6 = N'%That%'
 ```
 
-If the text contains LIKE specials, they are escaped with `!` and an `ESCAPE '!'` clause is appended (only when escaping was actually necessary, so ordinary criteria stay a simple `LIKE`):
+If the text contains LIKE specials, they are escaped with `!` and an `ESCAPE '!'` clause is appended (only when escaping was actually necessary, so ordinary criteria stay a simple `LIKE`). It is also appended when the text has a
+backslash, which MySQL and PostgreSQL would take as an escape character without it:
 
 ```cs
 new Criteria("Name").Contains("50%"); // "50%" does not match "500" anymore
@@ -532,6 +533,24 @@ It checks that:
 - No `ParamCriteria` is used (parameter criteria are not supported in client-provided criteria).
 
 The `JsonSafeCriteriaConverter` applies this validation automatically when deserializing criteria from JSON.
+
+The converters above are for Newtonsoft.Json. The ones for System.Text.Json, which services use, are `CriteriaJsonConverter` and
+`SafeCriteriaJsonConverter`, and the second one validates in the same way.
+
+`ListRequest.Criteria` already has the safe converter. If a request class of your own has a `BaseCriteria` property, add the
+converter to it. Without it, the property also takes SQL expressions from the client:
+
+```cs
+public class MyListRequest : ServiceRequest
+{
+    [JsonConverter(typeof(Serenity.JsonConverters.SafeCriteriaJsonConverter))]
+    public BaseCriteria? Filter { get; set; }
+}
+```
+
+The converter only checks that the names are valid, so also check
+that the user can filter by them, or derive the request from `ListRequest` and use its `Criteria`, which the list handler checks
+for you.
 
 ## BaseCriteriaVisitor
 

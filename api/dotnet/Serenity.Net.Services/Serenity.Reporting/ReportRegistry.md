@@ -40,4 +40,4 @@ Initializes a new instance of the class.
 ## See Also
 
 * interface [IReportRegistry](./IReportRegistry.md)
-* **Source:** *[ReportRegistry.cs](https://github.com/serenity-is/Serenity/blob/ba13548a7c431b698d59706b48b60feeb1caea72/src/services/Reporting/Registry/ReportRegistry.cs)*
+* **Source:** *[ReportRegistry.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Reporting/Registry/ReportRegistry.cs)*

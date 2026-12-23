@@ -21,7 +21,7 @@ public class AccountSessionCookieValidator
 | name | description |
 | --- | --- |
 | [AccountSessionCookieValidator](AccountSessionCookieValidator/AccountSessionCookieValidator.md)(…) | Ties the sign-in cookies to the sessions of the users ([`IAccountSessionStore`](./IAccountSessionStore.md)): a sign-in starts a session, whose ID the cookie has as a claim; the session is checked at most every [`ValidationMinutes`](./AccountSessionOptions/ValidationMinutes.md), and a cookie of a session that ended, or of a user (or an impersonator) who is no longer active, is signed out; a sign-out ends the session. A cookie of before the sessions gets one when it is checked. Without a store, or when the sessions are turned off, it is only checked that the user of the cookie, and the impersonator, are still active and have the same username. [`AccountSessionCookieSetup`](./AccountSessionCookieSetup.md) calls it from the events of the cookie scheme. |
-| virtual [SigningIn](AccountSessionCookieValidator/SigningIn.md)(…) | Starts a session for a sign-in, ending the one of the cookie it replaces, if any, and the other sessions of the user when only one is allowed. |
+| virtual [SigningIn](AccountSessionCookieValidator/SigningIn.md)(…) | Notes the time of a sign-in, and starts a session for it, ending the one of the cookie it replaces, if any, and the other sessions of the user when only one is allowed. An impersonator who returns goes on with the own session, and is signed out if it ended meanwhile. |
 | virtual [SigningOut](AccountSessionCookieValidator/SigningOut.md)(…) | Ends the session of a cookie that is signed out, and the one of its impersonator, if any. |
 | virtual [ValidatePrincipalAsync](AccountSessionCookieValidator/ValidatePrincipalAsync.md)(…) | Checks the session of a cookie, when it was not checked lately, and signs it out when the session ended or its user is not active, else notes that it is used and renews the cookie with the time it was checked. |
 | const [ValidatedItem](AccountSessionCookieValidator/ValidatedItem.md) | The item of the properties of the cookie with the time its session was last checked. |
@@ -36,4 +36,4 @@ public class AccountSessionCookieValidator
 
 ## See Also
 
-* **Source:** *[AccountSessionCookieValidator.cs](https://github.com/serenity-is/Serenity/blob/7c0f582cf36afe8ab94e273aec530b82444aa3c6/common-features/src/extensions/Modules/AccountSessions/AccountSessionCookieValidator.cs)*
+* **Source:** *[AccountSessionCookieValidator.cs](https://github.com/serenity-is/Serenity/blob/3987f0dc838122f776da5102c3da363f79935802/common-features/src/extensions/Modules/AccountSessions/AccountSessionCookieValidator.cs)*

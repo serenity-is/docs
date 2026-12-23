@@ -29,4 +29,4 @@ public class SqlInsert : QueryWithParams, ISetFieldByStatement
 
 * class [QueryWithParams](./QueryWithParams.md)
 * interface [ISetFieldByStatement](./ISetFieldByStatement.md)
-* **Source:** *[SqlInsert.cs](https://github.com/serenity-is/Serenity/blob/145de478522c2442b640f66c642ff4a3f928a3e6/src/services/Data/FluentSql/SqlInsert.cs)*
+* **Source:** *[SqlInsert.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/FluentSql/SqlInsert.cs)*

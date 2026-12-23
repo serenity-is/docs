@@ -4,7 +4,7 @@
 
 > **escapeLikeWildcards**(`value`): `string`
 
-Defined in: [src/base/criteria.ts:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L258)
+Defined in: [src/base/criteria.ts:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L259)
 
 Escapes a literal value for use in a LIKE pattern with the `!` escape character.
 

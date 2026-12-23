@@ -20,4 +20,4 @@ public static class TextKeys
 
 ## See Also
 
-* **Source:** *[TextKeys.g.cs](https://github.com/serenity-is/Serenity/blob/971c563a6f3711b4b8c982ea153101c5e57b025e/common-features/src/extensions/Imports/MVC/TextKeys.g.cs)*
+* **Source:** *[TextKeys.g.cs](https://github.com/serenity-is/Serenity/blob/3987f0dc838122f776da5102c3da363f79935802/common-features/src/extensions/Imports/MVC/TextKeys.g.cs)*

@@ -158,7 +158,13 @@ The generated statement depends on the dialect:
 | Firebird | `UPDATE OR INSERT INTO ... MATCHING (...)` |
 
 If the dialect doesn't support an atomic upsert, `ExecuteUpsert` falls back to a
-non-atomic update-then-insert. You can also get the raw statement without running
+non-atomic update-then-insert. It also does this for a null key value on PostgreSQL,
+SQLite and MySQL, as their unique indexes ignore nulls.
+
+On MySQL, `ON DUPLICATE KEY UPDATE` reacts to any unique index. `ExecuteUpsert` throws
+an error when another record has the same value in a different unique column.
+
+You can also get the raw statement without running
 it via `ToUpsertString(keyFields)`.
 
 ## SqlUpdate

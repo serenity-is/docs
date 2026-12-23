@@ -29,4 +29,4 @@ Creates a new SqlDelete query.
 
 * class [QueryWithParams](./QueryWithParams.md)
 * interface [IFilterableQuery](./IFilterableQuery.md)
-* **Source:** *[SqlDelete.cs](https://github.com/serenity-is/Serenity/blob/abc2c8d4a2aa2be4c3652541931f850f86324a47/src/services/Data/FluentSql/SqlDelete.cs)*
+* **Source:** *[SqlDelete.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/FluentSql/SqlDelete.cs)*

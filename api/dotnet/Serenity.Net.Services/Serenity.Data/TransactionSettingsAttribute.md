@@ -16,8 +16,9 @@ public class TransactionSettingsAttribute : Attribute
 | [TransactionSettingsAttribute](TransactionSettingsAttribute/TransactionSettingsAttribute.md)(…) | Initializes a new instance of the attribute. |
 | [DeferStart](TransactionSettingsAttribute/DeferStart.md) { get; set; } | Gets or sets whether the transaction start should be deferred if possible (generally until the connection property of the unit of work object is read). This might have undesired side effects, so use with care. |
 | [HasDeferStart](TransactionSettingsAttribute/HasDeferStart.md) { get; } | Gets whether the [`DeferStart`](./TransactionSettingsAttribute/DeferStart.md) property is set. |
+| [HasIsolationLevel](TransactionSettingsAttribute/HasIsolationLevel.md) { get; } | Gets whether the [`IsolationLevel`](./TransactionSettingsAttribute/IsolationLevel.md) is specified. When it is not, the one in the [`TransactionSettings`](./TransactionSettings.md) is used. |
 | [IsolationLevel](TransactionSettingsAttribute/IsolationLevel.md) { get; } | Gets the isolation level. |
 
 ## See Also
 
-* **Source:** *[TransactionSettingsAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/services/Data/Connections/TransactionSettingsAttribute.cs)*
+* **Source:** *[TransactionSettingsAttribute.cs](https://github.com/serenity-is/Serenity/blob/046dd4f8d15b5661f5d20ce3c33872e20b554fb8/src/services/Data/Connections/TransactionSettingsAttribute.cs)*

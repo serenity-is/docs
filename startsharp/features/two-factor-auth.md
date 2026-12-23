@@ -18,6 +18,9 @@ available. A user can set up more than one and choose which one is preferred at 
 The page asks users to confirm their password first, see [Account Elevation](account-elevation.md), and it can't be used while
 [logged in as another user](login-as-user.md).
 
+Browsers where the user signed in before go on without a code. When there are any, the page offers to sign them out once the method is set up. The
+[My account](../../framework/accounts.md#my-account-startsharp) page can do it at any time.
+
 ## Requiring It
 
 A user who must have two-factor authentication and has not set it up is kept on the page that does it after signing in, see
@@ -34,7 +37,8 @@ A user who must have two-factor authentication and has not set it up is kept on 
 }
 ```
 
-`RequiredForRoles` has the keys of the roles, or the names of the ones without a key. A super admin has every role and permission,
+`RequiredForRoles` has the keys of the roles, or the names of the ones without a key. Separate them with commas, as a name can have
+spaces, e.g. `"Administrators, Site Managers"`. A super admin has every role and permission,
 so must have it when any of them is listed.
 
 It applies to the users who signed in with their passwords. The ones who sign in with an external provider are left to that
@@ -89,6 +93,9 @@ public class MySMSService : ISMSService
     }
 }
 ```
+
+The phone number has only digits, with a `+` before them when the user typed one, e.g. `+905551234567` or `5551234567`. If your
+provider needs the country code, add it to a number without a `+`.
 
 ### Authenticator App
 

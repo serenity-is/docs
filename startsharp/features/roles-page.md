@@ -19,7 +19,12 @@ The permission keys of the application are shown as a tree, grouped by their pre
 - **Compare with role** marks the permissions that only one of the two roles has. **Only differences** hides the others.
 
 Changes are not saved one by one. They are counted at the top until you click **Save changes** or discard them, and the
-page asks before they are lost, e.g. when you select another role.
+page asks before they are lost, e.g. when you select another role. Only what you changed is saved, so what another
+administrator saved in the meantime stays.
+
+A role can have a permission that your application doesn't list anymore, e.g. after you removed a module. It is in the
+**Not listed anymore** group at the end, where you can remove it but not grant it again. **Clone** and **Copy permissions
+from…** leave such permissions out and tell you which ones.
 
 ## Creating a Role from Another One
 
@@ -43,8 +48,8 @@ roles in code, and [Stable role keys](../../framework/authorization.md#stable-ro
 Not everybody who can open this page should be able to grant every permission. A permission that you can't grant is locked,
 and its hint tells why: only a super admin can grant it, or you don't have it yourself.
 
-A role that has such a permission is locked as well. You can't change its members, clone it or delete it, as each of
-these would give the permission to somebody or take it away. See
+A role that has such a permission, or whose own key is limited in the settings, e.g. `Role:Board`, is locked as well. You
+can't change its members, clone it or delete it, as each of these would give the permission to somebody or take it away. See
 [Validating Permission Grants](../../framework/authorization.md#validating-permission-grants) for the rules and their settings.
 
 ## Notes and History
@@ -61,8 +66,11 @@ The page is the `RolesPage` class of `@serenity-is/pro.extensions`, which your a
 import { panelPageInit } from "@serenity-is/corelib";
 import { RolesPage } from "@serenity-is/pro.extensions";
 
-export default (options?: any) => panelPageInit(RolesPage, options);
+export default (options?: any) => panelPageInit(RolesPage, { sendOriginals: true, ...options });
 ```
+
+With `sendOriginals`, the page tells the service what it had loaded, so the service saves only your changes. It needs the
+`OriginalPermissions` property of `RolePermissionUpdateRequest`, which projects created before it don't have.
 
 You can add tabs, buttons and menu items with its options, or change the built-in ones with a subclass. See
 [The Roles Page](user-management-page.md#the-roles-page) section of the User Management Page.

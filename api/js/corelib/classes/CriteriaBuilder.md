@@ -360,13 +360,14 @@ Criteria("Name").like("A%");
 
 > **likeEscaped**(`mask`): `any`[]
 
-Defined in: [src/base/criteria.ts:182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L182)
+Defined in: [src/base/criteria.ts:183](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L183)
 
 Creates a `LIKE ... ESCAPE '!'` criteria with a pre-escaped mask.
 
 The mask must already be escaped (see [escapeLikeWildcards](../functions/escapeLikeWildcards.md));
 it is used as is. A 4-element array is produced only when the mask
-contains the escape character, otherwise a plain 3-element array,
+contains the escape character, or a backslash, which MySQL and PostgreSQL
+take as an escape character by default, otherwise a plain 3-element array,
 so older servers keep working. For literal values prefer
 [CriteriaBuilder.contains](#contains), [CriteriaBuilder.startsWith](#startswith)
 or [CriteriaBuilder.endsWith](#endswith).
@@ -445,7 +446,7 @@ Criteria `[field, "!=", value]`.
 
 > **notIn**(`values`): `any`[]
 
-Defined in: [src/base/criteria.ts:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L211)
+Defined in: [src/base/criteria.ts:212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L212)
 
 Creates a `NOT IN` criteria.
 
@@ -469,7 +470,7 @@ Criteria `[field, "not in", [values]]`.
 
 > **notLike**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L221)
+Defined in: [src/base/criteria.ts:222](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L222)
 
 Creates a `NOT LIKE` criteria.
 
@@ -493,7 +494,7 @@ Criteria `[field, "not like", value]`.
 
 > **notLikeEscaped**(`mask`): `any`[]
 
-Defined in: [src/base/criteria.ts:237](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L237)
+Defined in: [src/base/criteria.ts:238](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L238)
 
 Creates a `NOT LIKE ... ESCAPE '!'` criteria with a pre-escaped mask.
 
@@ -527,7 +528,7 @@ Criteria("Name").notLikeEscaped("%a!%b%"); // [["Name"], "not like", "%a!%b%", "
 
 > **startsWith**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L201)
+Defined in: [src/base/criteria.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L202)
 
 Creates a `LIKE 'value%'` (starts-with) criteria.
 

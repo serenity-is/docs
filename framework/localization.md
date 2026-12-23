@@ -121,6 +121,15 @@ Some sample language IDs are:
 - `es`: Spanish
 - `es-AR`: Spanish as used in Argentina
 
+A language can also have three letters, a script, which starts with an uppercase letter, or a region of three digits:
+
+- `fil`: Filipino
+- `zh-Hans`: Chinese in the simplified script
+- `sr-Latn-RS`: Serbian in the Latin script, as used in Serbia
+- `es-419`: Spanish as used in Latin America
+
+The casing matters in the names of text files, e.g. `site.texts.zh-Hans.json`. In Serene, also add the culture of such a language to `SupportedCultures` in `UserCultureProvider.cs`.
+
 Similar to `CultureInfo.InvariantCulture`, the invariant language (`LocalText.InvariantLanguageID`) is the default language with an empty identifier.
 
 Unless specified otherwise, the local texts in your assemblies, e.g. the ones defined in C# code are considered to be written in the invariant language. In other words, it is the language for the source texts to be translated into other languages.

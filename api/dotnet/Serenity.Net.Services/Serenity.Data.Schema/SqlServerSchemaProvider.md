@@ -22,4 +22,4 @@ public class SqlServerSchemaProvider : ISchemaProvider
 ## See Also
 
 * interface [ISchemaProvider](./ISchemaProvider.md)
-* **Source:** *[SqlServerSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/db308f168677f6ab9b3fae34b1d5d1d4fc5b3275/src/services/Data/Schema/Providers/SqlServerSchemaProvider.cs)*
+* **Source:** *[SqlServerSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/046dd4f8d15b5661f5d20ce3c33872e20b554fb8/src/services/Data/Schema/Providers/SqlServerSchemaProvider.cs)*

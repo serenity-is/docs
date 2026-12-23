@@ -19,6 +19,7 @@ public interface IListRequestHandler : IRequestHandler
 | [Response](IListRequestHandler/Response.md) { get; } | Gets the list response. |
 | [Row](IListRequestHandler/Row.md) { get; } | Gets the row used for querying / metadata lookup. |
 | [StateBag](IListRequestHandler/StateBag.md) { get; } | Gets a state bag that can be used as storage within a request handler context. |
+| [AllowFilterField](IListRequestHandler/AllowFilterField.md)(…) | Returns true if the field is allowed to be used in a filter, based on its flags, permissions and SelectLevel.Never. |
 | [AllowSelectField](IListRequestHandler/AllowSelectField.md)(…) | Returns true if field is allowed to be selected, based on permissions and SelectLevel.Never. |
 | [IgnoreEqualityFilter](IListRequestHandler/IgnoreEqualityFilter.md)(…) | Use to ignore an equality filter. |
 | [ShouldSelectField](IListRequestHandler/ShouldSelectField.md)(…) | Returns true if field should be selected based on ColumnSelection flags. |
@@ -26,4 +27,4 @@ public interface IListRequestHandler : IRequestHandler
 ## See Also
 
 * interface [IRequestHandler](../../Serenity.Net.Core/Serenity.Services/IRequestHandler.md)
-* **Source:** *[IListRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/4e590d6757037c1f1c7364d5531af4759c4e7606/src/services/RequestHandlers/List/IListRequestHandler.cs)*
+* **Source:** *[IListRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/List/IListRequestHandler.cs)*

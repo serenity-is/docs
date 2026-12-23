@@ -154,6 +154,7 @@ The `BackgroundJobs` section of `appsettings.json`:
 | Exception log cleanup | every 6 hours | Removes the old events, counters and issues of the exception log. |
 | Exception log notifications | every 5 minutes | Emails the new and the regressed issues, when turned on in the settings. |
 | Account activity cleanup, Session cleanup | every hour | Remove the old sign-ins, account changes and sessions. |
+| OpenID token cleanup | every day at 03:30 | Removes the tokens and authorizations of the OpenID server that are no longer valid, and were created more than 14 days ago. |
 | Report schedules | only when started | Runs the reports that users scheduled on the reports page, one schedule each. |
 
 ## Older Jobs

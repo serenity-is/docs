@@ -15,4 +15,4 @@ public static class T0ReferenceRemover
 
 ## See Also
 
-* **Source:** *[T0ReferenceRemover.cs](https://github.com/serenity-is/Serenity/blob/d58bc160acaae560997e68de0b773a6f804a68f4/src/services/Data/Join/T0ReferenceRemover.cs)*
+* **Source:** *[T0ReferenceRemover.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Join/T0ReferenceRemover.cs)*

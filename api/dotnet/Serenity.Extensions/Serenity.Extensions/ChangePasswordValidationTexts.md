@@ -13,7 +13,9 @@ public static class ChangePasswordValidationTexts
 | --- | --- |
 | static readonly [InvalidResetToken](ChangePasswordValidationTexts/InvalidResetToken.md) |  |
 | static readonly [PasswordConfirmMismatch](ChangePasswordValidationTexts/PasswordConfirmMismatch.md) |  |
+| static readonly [PasswordManagedByDirectory](ChangePasswordValidationTexts/PasswordManagedByDirectory.md) |  |
+| static readonly [UserPasswordNotChangeable](ChangePasswordValidationTexts/UserPasswordNotChangeable.md) |  |
 
 ## See Also
 
-* **Source:** *[ChangePasswordValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/a474d2372aabbc22949106a424aafdcf03c2b797/common-features/src/extensions/Modules/Membership/PasswordActions/ChangePasswordValidationTexts.cs)*
+* **Source:** *[ChangePasswordValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/3987f0dc838122f776da5102c3da363f79935802/common-features/src/extensions/Modules/Membership/PasswordActions/ChangePasswordValidationTexts.cs)*

@@ -16,7 +16,7 @@ public static class UploadPathHelper
 | const [TemporaryFilePrefix](UploadPathHelper/TemporaryFilePrefix.md) | Represents the prefix used to identify temporary upload files. |
 | const [ThumbBaseSuffix](UploadPathHelper/ThumbBaseSuffix.md) | The thumbnail suffix used for thumbnail images. Does not include file extension. |
 | const [ThumbExtension](UploadPathHelper/ThumbExtension.md) | Represents the file extension used for thumbnail images in JPEG format. |
-| static [CheckFileNameSecurity](UploadPathHelper/CheckFileNameSecurity.md)(…) | Checks file name security, e.g. it is a relative file (not rooted) that does not contain ".." etc. |
+| static [CheckFileNameSecurity](UploadPathHelper/CheckFileNameSecurity.md)(…) | Checks file name security, e.g. it is a relative file (not rooted) that does not contain ".." etc., and that no part of it ends with a dot or space, as Windows ignores them, so the same file would have more than one name. |
 | static [FindAvailableName](UploadPathHelper/FindAvailableName.md)(…) | Finds an available name for a file. |
 | static [GetThumbnailName](UploadPathHelper/GetThumbnailName.md)(…) | Gets thumb file name. |
 | static [IsTemporaryFile](UploadPathHelper/IsTemporaryFile.md)(…) | Determines whether the specified file name represents a temporary upload file. |
@@ -24,4 +24,4 @@ public static class UploadPathHelper
 
 ## See Also
 
-* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/42811c904bc10d02498100f24545a67ee8d110e4/src/services/Upload/UploadPathHelper.cs)*
+* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Upload/UploadPathHelper.cs)*

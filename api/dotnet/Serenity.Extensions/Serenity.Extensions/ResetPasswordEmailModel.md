@@ -14,8 +14,9 @@ public class ResetPasswordEmailModel
 | [ResetPasswordEmailModel](ResetPasswordEmailModel/ResetPasswordEmailModel.md)() | The default constructor. |
 | [DisplayName](ResetPasswordEmailModel/DisplayName.md) { get; set; } | The display name of the user. |
 | [LinkHours](ResetPasswordEmailModel/LinkHours.md) { get; set; } | The hours that the link works, see `ResetPasswordTokenLifetime` of the page. |
-| [ResetLink](ResetPasswordEmailModel/ResetLink.md) { get; set; } | The reset password link to include in the email. |
+| [Links](ResetPasswordEmailModel/Links.md) { get; set; } | The links of the users with the email address, more than one when they share it. |
+| [ResetLink](ResetPasswordEmailModel/ResetLink.md) { get; set; } | The reset password link to include in the email, which is the first one of [`Links`](./ResetPasswordEmailModel/Links.md). |
 
 ## See Also
 
-* **Source:** *[ResetPasswordEmailModel.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Modules/Membership/PasswordActions/ResetPasswordEmailModel.cs)*
+* **Source:** *[ResetPasswordEmailModel.cs](https://github.com/serenity-is/Serenity/blob/5bd9577eaf1e456565b5fad3b1cba2999e4445e0/common-features/src/extensions/Modules/Membership/PasswordActions/ResetPasswordEmailModel.cs)*

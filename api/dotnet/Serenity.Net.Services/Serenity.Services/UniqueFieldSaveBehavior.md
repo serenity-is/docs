@@ -21,6 +21,8 @@ public class UniqueFieldSaveBehavior : BaseUniqueConstraintSaveBehavior, IFieldB
 | [ActivateFor](UniqueFieldSaveBehavior/ActivateFor.md)(…) |  |
 | virtual [OnBeforeSave](UniqueFieldSaveBehavior/OnBeforeSave.md)(…) |  |
 | override [OnBeforeSaveAsync](UniqueFieldSaveBehavior/OnBeforeSaveAsync.md)(…) |  |
+| virtual [OnBeforeUndelete](UniqueFieldSaveBehavior/OnBeforeUndelete.md)(…) |  |
+| virtual [OnBeforeUndeleteAsync](UniqueFieldSaveBehavior/OnBeforeUndeleteAsync.md)(…) |  |
 
 ## Remarks
 
@@ -31,4 +33,4 @@ Initializes a new instance of the class.
 * class [BaseUniqueConstraintSaveBehavior](./BaseUniqueConstraintSaveBehavior.md)
 * interface [IFieldBehavior](./IFieldBehavior.md)
 * interface [IImplicitBehavior](./IImplicitBehavior.md)
-* **Source:** *[UniqueFieldSaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/129785379640a01aa65d383053b7eb95a1f6890d/src/services/RequestHandlers/IntegratedFeatures/UniqueConstraints/UniqueFieldSaveBehavior.cs)*
+* **Source:** *[UniqueFieldSaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/UniqueConstraints/UniqueFieldSaveBehavior.cs)*

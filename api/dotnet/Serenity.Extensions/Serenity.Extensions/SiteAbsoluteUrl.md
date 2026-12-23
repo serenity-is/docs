@@ -13,6 +13,7 @@ public class SiteAbsoluteUrl : ISiteAbsoluteUrl
 | httpContextAccessor | The HTTP context accessor, for the URL of the current request |
 | hostFilteringOptions | The host filtering options, to know whether the host of a request can be trusted |
 | logger | The logger, which gets a warning when the host of a request that can't be trusted is used |
+| server | The server, for the internal URL when the host of a request can't be trusted |
 
 ## Public Members
 
@@ -34,4 +35,4 @@ public class SiteAbsoluteUrl : ISiteAbsoluteUrl
 ## See Also
 
 * interface [ISiteAbsoluteUrl](../../Serenity.Net.Core/Serenity.Abstractions/ISiteAbsoluteUrl.md)
-* **Source:** *[SiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/9f0c34f726e5623019d491437ab8f99df1956496/common-features/src/extensions/Modules/Options/SiteAbsoluteUrl.cs)*
+* **Source:** *[SiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/common-features/src/extensions/Modules/Options/SiteAbsoluteUrl.cs)*

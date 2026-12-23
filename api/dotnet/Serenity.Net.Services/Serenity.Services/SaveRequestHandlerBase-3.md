@@ -87,4 +87,4 @@ Initializes a new instance of the class.
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [SaveRequest&lt;TEntity&gt;](./SaveRequest-1.md)
 * class [SaveResponse](./SaveResponse.md)
-* **Source:** *[SaveRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/3667efc070731b24eb4c550d5deb814ec080a088/src/services/RequestHandlers/Save/SaveRequestHandlerBase.cs)*
+* **Source:** *[SaveRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/RequestHandlers/Save/SaveRequestHandlerBase.cs)*

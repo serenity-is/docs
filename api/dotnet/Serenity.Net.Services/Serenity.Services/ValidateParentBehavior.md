@@ -34,4 +34,4 @@ Initializes a new instance of the class.
 
 * class [BaseSaveBehaviorAsync](./BaseSaveBehaviorAsync.md)
 * interface [ISaveBehaviorSync](./ISaveBehaviorSync.md)
-* **Source:** *[ValidateParentBehavior.cs](https://github.com/serenity-is/Serenity/blob/ff6184910771617302f78aac48321402ee254e78/src/services/RequestHandlers/IntegratedFeatures/Validation/ValidateParentBehavior.cs)*
+* **Source:** *[ValidateParentBehavior.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/Validation/ValidateParentBehavior.cs)*

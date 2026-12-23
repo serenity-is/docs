@@ -148,7 +148,17 @@ public interface ISqlExpressionTranslator
 }
 ```
 
-When a dialect implements this interface, Serenity asks it to translate each
+A dialect that writes the whole `SELECT` statement itself implements `ISqlQueryToString`.
+Return the statement, and give the query that counts the records in `countQuery`:
+
+```csharp
+string ToString(ISqlQuery sqlQuery, out string? countQuery);
+```
+
+Set `countQuery` only when `sqlQuery.CountRecords` is true, and don't add it to the returned text.
+To get both strings in your own code, call `SqlQuery.ToString(query, dialect, out countQuery)`.
+
+When a dialect implements `ISqlExpressionTranslator`, Serenity asks it to translate each
 expression; returning `null` means the default behavior is used.
 
 ## See Also

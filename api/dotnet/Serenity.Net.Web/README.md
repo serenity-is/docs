@@ -170,6 +170,8 @@
 | class [NuglifyMinifier](./Serenity.Web/NuglifyMinifier.md) | Default implementation of [`IScriptMinifier`](./Serenity.Web/IScriptMinifier.md) and [`ICssMinifier`](./Serenity.Web/ICssMinifier.md) using the Nuglify library. |
 | class [PageAuthorizeAttribute](./Serenity.Web/PageAuthorizeAttribute.md) | Authorizes access to a controller action. Optionally checks the permission provided as the first argument. Use special permission key `?` to check for logged-in users, and `*` to allow anyone including anonymous access. |
 | static class [PagerTexts](./Serenity.Web/PagerTexts.md) |  |
+| class [PreCompressedFileProvider](./Serenity.Web/PreCompressedFileProvider.md) | A file provider that serves the pre-compressed (.br or .gz) variant of a file, which a publish creates, to the browsers that accept it |
+| class [PreCompressedFileProviderOptions](./Serenity.Web/PreCompressedFileProviderOptions.md) | Options for the [`PreCompressedFileProvider`](./Serenity.Web/PreCompressedFileProvider.md). |
 | class [PrefixedFileProvider](./Serenity.Web/PrefixedFileProvider.md) | A file provider that exposes the contents of another file provider under a path prefix, e.g. files of a package's wwwroot under "/Serenity.Corelib". |
 | static class [PropertyGridTexts](./Serenity.Web/PropertyGridTexts.md) |  |
 | class [PropertyItemsScriptOptions](./Serenity.Web/PropertyItemsScriptOptions.md) | Options for form and columns scripts permissions. |

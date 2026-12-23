@@ -6,4 +6,4 @@ extends: "_app-11"
 app:
   assistant: true
   menu:
-    Maintenance: { items: { Overview: { title: Overview, icon: svbg-gcp-performance-dashboard, page: overview } } }
+    Maintenance: { items: { Overview: { title: Overview, icon: sv-ph-speedometer, page: overview } } }

@@ -15,4 +15,4 @@ public interface IUserGrantedPermissionsProvider
 
 ## See Also
 
-* **Source:** *[IUserGrantedPermissionsProvider.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/IUserGrantedPermissionsProvider.cs)*
+* **Source:** *[IUserGrantedPermissionsProvider.cs](https://github.com/serenity-is/Serenity/blob/5deb3fc7e16635ee5c3145ce3a3ad88d1ec54c17/common-features/src/extensions/Modules/Authorization/IUserGrantedPermissionsProvider.cs)*

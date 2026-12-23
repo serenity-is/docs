@@ -40,10 +40,10 @@ public abstract class BasePermissionKeyLister : IPermissionKeyLister
 | virtual [GetRoleKeys](BasePermissionKeyLister/GetRoleKeys.md)() | Gets a list of role keys. |
 | virtual [IsPrivatePermission](BasePermissionKeyLister/IsPrivatePermission.md)(…) | Checks whether a permission is private: one that the permission service decides by itself, so it is not listed, and can't be granted (see [`ValidateListed`](./IPermissionGrantValidator/ValidateListed.md)). By default, the ones that start with "ImpersonateAs", as [`BasePermissionService`](./BasePermissionService.md) decides those for the super admins. |
 | virtual [IsRolePermission](BasePermissionKeyLister/IsRolePermission.md)(…) | Checks if a permission key is a role permission key, e.g. starts with Role: |
-| virtual [SplitPermissions](BasePermissionKeyLister/SplitPermissions.md)(…) | Splits permission string into multiple permissions. |
-| static readonly [SplitChars](BasePermissionKeyLister/SplitChars.md) | Set of characters used to split permissions. |
+| virtual [SplitPermissions](BasePermissionKeyLister/SplitPermissions.md)(…) | Splits a permission into its permission keys, if it is a logical expression, as PermissionExpressionParser reads it when it is checked, e.g. "A:X", "B:Y" and "C:Z" for "(A:X &#x7C; B:Y) &amp; !C:Z". |
+| static readonly [SplitChars](BasePermissionKeyLister/SplitChars.md) | The characters of an expression that are not a part of a permission key: the operators and the parentheses. |
 
 ## See Also
 
 * interface [IPermissionKeyLister](../../Serenity.Net.Core/Serenity.Abstractions/IPermissionKeyLister.md)
-* **Source:** *[BasePermissionKeyLister.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/BasePermissionKeyLister.cs)*
+* **Source:** *[BasePermissionKeyLister.cs](https://github.com/serenity-is/Serenity/blob/5deb3fc7e16635ee5c3145ce3a3ad88d1ec54c17/common-features/src/extensions/Modules/Authorization/BasePermissionKeyLister.cs)*

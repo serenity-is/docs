@@ -18,4 +18,4 @@ public class EsmAccessPolicy
 
 ## See Also
 
-* **Source:** *[EsmAccessPolicy.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/src/web/Mvc/EsmAccess/EsmAccessPolicy.cs)*
+* **Source:** *[EsmAccessPolicy.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/web/Mvc/EsmAccess/EsmAccessPolicy.cs)*

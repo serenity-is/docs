@@ -53,4 +53,4 @@ public class SqliteDialect : ISqlDialect
 ## See Also
 
 * interface [ISqlDialect](./ISqlDialect.md)
-* **Source:** *[SqliteDialect.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Dialects/SqliteDialect.cs)*
+* **Source:** *[SqliteDialect.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Dialects/SqliteDialect.cs)*

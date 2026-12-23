@@ -7,7 +7,7 @@
 Defined in: [src/base/html.ts:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L340)
 
 Sanitizes an HTML string by stripping dangerous elements and attributes.
-Preference order: SleekGrid sanitizer (`sleekgrid.formatterContext()?.sanitizer` or `sleekgrid.gridDefaults.sanitizer`), `DOMPurify.sanitize` if present, otherwise a built-in `DOMParser` implementation that removes `script`/`iframe`/`object`/`embed`/`form`/`style`/`link` and event-handler / unsafe-URL attributes.
+Preference order: SleekGrid sanitizer (`sleekgrid.formatterContext()?.sanitizer` or `sleekgrid.gridDefaults.sanitizer`), `DOMPurify.sanitize` if present, otherwise a built-in `DOMParser` implementation that removes elements like `script`/`iframe`/`object`/`form`/`style`/`link`/`base`/`meta` and SVG animations, and event-handler / unsafe-URL attributes.
 Falls back to [htmlEncode](htmlEncode.md) if `DOMParser` is unavailable or parsing throws.
 
 ## Parameters

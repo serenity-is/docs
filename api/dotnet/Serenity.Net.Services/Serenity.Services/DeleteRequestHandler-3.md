@@ -50,4 +50,4 @@ public class DeleteRequestHandler<TRow, TDeleteRequest, TDeleteResponse> :
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [DeleteRequest](./DeleteRequest.md)
 * class [DeleteResponse](./DeleteResponse.md)
-* **Source:** *[DeleteRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/52561a14e5b2611d5b2fd32af608f78b0c29e590/src/services/RequestHandlers/Delete/DeleteRequestHandler.cs)*
+* **Source:** *[DeleteRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/Delete/DeleteRequestHandler.cs)*

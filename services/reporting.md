@@ -55,7 +55,11 @@ public class CustomerGrossSalesReport(ISqlConnections sqlConnections, ITextLocal
 }
 ```
 
-This is the Northwind `CustomerGrossSalesReport` — a data-only report (Excel/CSV). Public properties like `StartDate`/`EndDate` are the report parameters, shown in the report dialog and populated by the factory.
+This is the Northwind `CustomerGrossSalesReport` — a data-only report (Excel/CSV). Public properties like `StartDate`/`EndDate` are the report parameters, shown in the report dialog and populated by the factory. A property without a public setter or with
+`[JsonIgnore]` isn't populated, unless it has `[JsonInclude]`, so use one of them for what the user shouldn't set.
+
+A report without a `[RequiredPermission]`, on its class or a base class, is for all signed-in users. Use
+`[RequiredPermission("*")]` if it is for everybody.
 
 [`BaseReport`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/BaseReport.md) is a convenient base class that also implements [`IReportWithAdditionalData`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IReportWithAdditionalData.md) (for reports that return extra datasets).
 
@@ -413,6 +417,23 @@ the network.
   }
 }
 ```
+
+### Address of the Site
+
+The converters open the report page of your site on the server, with the session of the user. Set the address that the server
+should use for this:
+
+```json
+{
+  "EnvironmentSettings": {
+    "SiteInternalUrl": "http://localhost:5000"
+  }
+}
+```
+
+`SiteExternalUrl` is used if you don't set it. If you set neither, the address of the current request is used only when it is one
+of the server itself, or when `AllowedHosts` limits the hosts of your site. Otherwise the server opens the address that it
+listens on.
 
 ### Setting Up wkhtmltopdf
 

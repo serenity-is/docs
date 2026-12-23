@@ -15,6 +15,7 @@ public Task CommitAsync(CancellationToken cancellationToken = default)
 | exception | condition |
 | --- | --- |
 | InvalidOperationException | Transaction is already committed! |
+| ObjectDisposedException | The unit of work is disposed. |
 
 ## See Also
 

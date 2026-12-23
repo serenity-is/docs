@@ -85,6 +85,16 @@ They register the **type source** and the **feature toggles** that almost every 
 
 In development, `app.UseNodeScriptRunner()` in `Configure` can also start the TypeScript build in **watch** mode so you don't have to rebuild manually when you modify a `.ts` file. See [Node Script Runner](node-script-runner.md).
 
+## The Error Page
+
+Outside the development environment, `Startup.cs` of the templates shows an error page when a request fails:
+
+```cs
+app.UseExceptionHandler("/Home/Error");
+```
+
+`ErrorPage.cs` in `Modules/Common/Error` handles this address, and shows `Views/Shared/Error.cshtml`. The view has no layout, so it also works when the database can't be reached. Keep it that way if you change it.
+
 ## What Is a Type Source?
 
 Many Serenity features are convention-based: request handlers, service behaviors, lookups, dynamic scripts, navigation items, and more are discovered by scanning the application's types rather than by listing them explicitly. The [ITypeSource](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/ITypeSource.md) interface is the abstraction for that discovery. It lives in the `Serenity.Abstractions` namespace and looks like this:

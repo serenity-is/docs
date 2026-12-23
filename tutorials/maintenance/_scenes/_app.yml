@@ -20,10 +20,10 @@ app:
         - { title: Work Orders, icon: fa fa-clipboard, page: work-orders }
         - { title: Equipment, icon: fa fa-cogs }
     - title: Dashboards
-      icon: svbg-gcp-performance-dashboard
+      icon: sv-mdi-view-dashboard-edit-outline
       section: Pro Features
       items:
-        - { title: All Dashboards, icon: svbg-gcp-performance-dashboard }
+        - { title: All Dashboards, icon: sv-iconoven-dashboard }
 
   pages:
     sign-in: { type: sign-in, path: /Account/Login/ }

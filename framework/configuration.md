@@ -31,7 +31,13 @@ Because it is loaded after the other `appsettings` files, any value it contains 
 `appsettings.machine.json` is local only:
 
 - It is **ignored by source control** — the template's `.gitignore` contains `appsettings*.machine.json`, so it is never committed.
-- It should **not be deployed** — it only exists on the machine it was created on.
+- It should **not be deployed** — it only exists on the machine it was created on. As it overrides the other settings, a copy on the server would replace the settings of the server.
+
+New projects leave the file, and the `App_Data` folder, out of a publish. If you created your project with version 10.19 or older, add this line to an `ItemGroup` of its project file, and check that the file is not on your servers:
+
+```xml
+<Content Update="appsettings*.machine.json;App_Data\**" CopyToPublishDirectory="Never" />
+```
 
 If a value should take effect for everyone, put it in `appsettings.json` (or `appsettings.{Environment}.json`) instead.
 

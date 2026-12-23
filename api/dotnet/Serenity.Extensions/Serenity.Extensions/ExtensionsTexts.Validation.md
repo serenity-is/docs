@@ -11,6 +11,7 @@ public static class Validation
 | --- | --- |
 | static [InvalidResetToken](ExtensionsTexts.Validation/InvalidResetToken.md) { get; } |  |
 | static [PasswordConfirmMismatch](ExtensionsTexts.Validation/PasswordConfirmMismatch.md) { get; } |  |
+| static [PasswordManagedByDirectory](ExtensionsTexts.Validation/PasswordManagedByDirectory.md) { get; } |  |
 
 ## See Also
 

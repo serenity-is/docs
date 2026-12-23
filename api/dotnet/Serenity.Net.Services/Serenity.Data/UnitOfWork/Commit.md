@@ -10,7 +10,8 @@ public void Commit()
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | transaction |
+| InvalidOperationException | Transaction is already committed! |
+| ObjectDisposedException | The unit of work is disposed. |
 
 ## Remarks
 

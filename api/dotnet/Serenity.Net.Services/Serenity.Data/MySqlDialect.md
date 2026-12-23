@@ -52,4 +52,4 @@ public class MySqlDialect : ISqlDialect
 ## See Also
 
 * interface [ISqlDialect](./ISqlDialect.md)
-* **Source:** *[MySqlDialect.cs](https://github.com/serenity-is/Serenity/blob/447b489251ab8233feca59d18513702e198171de/src/services/Data/Dialects/MySqlDialect.cs)*
+* **Source:** *[MySqlDialect.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Dialects/MySqlDialect.cs)*

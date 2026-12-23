@@ -16,4 +16,4 @@ public class LookupScriptRegistration
 
 ## See Also
 
-* **Source:** *[LookupScriptRegistration.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/web/DynamicScript/PropertyEditor/LookupScriptRegistration.cs)*
+* **Source:** *[LookupScriptRegistration.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/web/DynamicScript/PropertyEditor/LookupScriptRegistration.cs)*

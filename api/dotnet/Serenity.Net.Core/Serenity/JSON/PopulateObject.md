@@ -1,6 +1,6 @@
 # JSON.PopulateObject&lt;T&gt; method
 
-Tries to populate an existing object similar to JsonConvert's PopulateObject
+Tries to populate an existing object similar to JsonConvert's PopulateObject. The properties with a JsonIgnoreAttribute and the ones without a public setter are ignored, unless they have a JsonIncludeAttribute.
 
 ```csharp
 public static void PopulateObject<T>(T target, string jsonSource, JsonSerializerOptions options)

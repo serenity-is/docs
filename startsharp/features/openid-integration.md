@@ -13,3 +13,137 @@ To give you an idea of how our package works, here's an example authorization co
 [Start Example Authorization Code Flow](https://demo.serenity.is/connect/authorize?client_id=serenity_documentation&response_type=code&scope=openid&redirect_uri=https%3A%2F%2Fdemo.serenity.is%2FAdministration%2FOpenId%2FExampleRedirect&code_challenge=uFmJvmNeYE3ZvHTmXNSBmvGPMzQIozTwt0K6OS5KHWE&code_challenge_method=S256&prompt=login%20consent)
 
 ![OpenId Integration](./img/openid-integration.png)
+
+## Enabling the Server
+
+The settings are in the `OpenIdSettings` section of `appsettings.json`. Set `EnableServer` to true, and list the applications that can use
+your site:
+
+```json
+"OpenIdSettings": {
+  "EnableServer": true,
+  "RequirePkce": true,
+  "Applications": [
+    {
+      "ClientId": "my_mobile_app",
+      "DisplayName": "My Mobile App",
+      "Type": "public",
+      "RedirectUris": [ "mymobileapp:/oauth2redirect" ],
+      "Permissions": [
+        "ept:authorization", "ept:token", "gt:authorization_code", "gt:refresh_token",
+        "rst:code", "scp:profile", "scp:email", "scp:offline_access"
+      ]
+    }
+  ]
+}
+```
+
+The addresses of the server are `connect/authorize`, `connect/token`, `connect/revoke` and `connect/logout`.
+
+### Requiring PKCE
+
+PKCE (Proof Key for Code Exchange) makes sure that only the application that asked for an authorization code can use it. With
+`RequirePkce`, the server refuses an application that asks for a code without it.
+
+It is off when the setting is missing, and on in new StartSharp projects. If you have applications that don't use PKCE yet, leave it off
+and require it for the others with their `Requirements`:
+
+```json
+{
+  "ClientId": "my_mobile_app",
+  "Requirements": [ "ft:pkce" ]
+}
+```
+
+### Asking for a New Sign-In
+
+An application can ask the user to sign in again, e.g. before a payment, with these parameters of `connect/authorize`:
+
+- `prompt=login` always asks for a new sign-in.
+- `max_age` asks for it when the user signed in more than this number of seconds ago.
+
+The `auth_time` claim of the identity token tells the application when the user signed in. In the code of your site,
+`User.GetSignInTime()` returns the same time from the sign-in cookie, see [Accounts](../../framework/accounts.md#sessions).
+
+### Token Cleanup
+
+The *OpenID token cleanup* job runs every day at 03:30. It removes the tokens and authorizations that are no longer valid, and were created
+more than `TokenRetentionDays` ago. The default is 14 days, and 0 keeps them forever:
+
+```json
+"OpenIdSettings": {
+  "TokenRetentionDays": 30
+}
+```
+
+You can see its runs on the [Background Jobs](./background-task-system.md) page. Tokens that are still valid are never removed.
+
+### Certificates
+
+The server encrypts and signs its tokens with certificates. Without any settings it creates development certificates on the machine it runs
+on. Don't use them on a published site: another server can't read the tokens, and all tokens are lost with the machine. The site logs a
+warning when it uses them outside the development environment.
+
+Install your own certificates, and set their thumbprints:
+
+```json
+"OpenIdSettings": {
+  "EncryptionCertificateThumbprint": "...",
+  "SigningCertificateThumbprint": "..."
+}
+```
+
+## Signing In with External Providers
+
+The other direction is also possible: your users can sign in to your site with a Google, GitHub, Microsoft or Apple account. This doesn't
+need the server. Set `EnableClient` to true, and add the providers you want:
+
+```json
+"OpenIdSettings": {
+  "EnableClient": true,
+  "ExternalProviders": {
+    "Google": {
+      "ClientId": "...",
+      "ClientSecret": "..."
+    }
+  }
+}
+```
+
+In the account of the provider, register `https://<your site>/callback/login/google` as the redirect address. For the others, the last part
+is `github`, `microsoft` or `apple`.
+
+### Sign in with Apple
+
+Apple has no client secret. Give the provider these settings instead, and leave `ClientSecret` out:
+
+| Setting | Value |
+| --- | --- |
+| `ClientId` | The identifier of your Services ID |
+| `TeamId` | The ID of your team in the Apple developer account |
+| `KeyId` | The ID of the key that you created for *Sign in with Apple* |
+| `SigningKey` | The contents of the `.p8` file of that key, with or without its first and last lines |
+
+```json
+"OpenIdSettings": {
+  "EnableClient": true,
+  "ExternalProviders": {
+    "Apple": {
+      "ClientId": "com.example.web",
+      "TeamId": "ABCDE12345",
+      "KeyId": "FGHIJ67890",
+      "SigningKey": "..."
+    }
+  }
+}
+```
+
+> Keep client secrets and the signing key in a secret store or in environment variables, not in `appsettings.json`.
+
+`Startup.cs` of StartSharp already registers the four providers with `AddExternalAuthentication`. One without settings is left out.
+
+## See Also
+
+- [Accounts](../../framework/accounts.md) — sessions, sign-up with an external account and password policies
+- [Confirming With an External Provider](../../framework/authorization.md#confirming-with-an-external-provider)
+- [Mobile Application](./mobile-application.md)

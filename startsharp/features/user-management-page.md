@@ -61,9 +61,12 @@ const pageOptions: UserManagementPageOptions = {
     summary: user => [["Department", user.entity.DepartmentName]]
 };
 
-export default (options?: any) => panelPageInit(UserManagementPage, { ...pageOptions, ...options });
+export default (options?: any) => panelPageInit(UserManagementPage, { sendOriginals: true, ...pageOptions, ...options });
 ```
 
+- **`sendOriginals`** saves only what you changed in the roles and permissions of a user, so what another administrator saved in
+  the meantime stays. It needs the `OriginalRoles` and `OriginalPermissions` properties in the update requests of your project,
+  which projects created before them don't have.
 - **`tabs`** come after the built-in ones. `create` runs when the tab is first shown for a user, and its contents are kept
   while the other tabs are on show, so nothing written in them is lost. Return `hasUnsavedChanges` to have the page ask
   before another user is opened.

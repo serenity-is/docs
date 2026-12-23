@@ -12,7 +12,7 @@ public IEnumerable<string> GetGrantedPermissions(string userId)
 
 ## Return Value
 
-The permission keys.
+The permission keys, with the ones of the user's roles themselves, e.g. "Role:Board".
 
 ## See Also
 

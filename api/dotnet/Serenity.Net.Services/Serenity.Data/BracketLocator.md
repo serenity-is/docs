@@ -16,4 +16,4 @@ public static class BracketLocator
 
 ## See Also
 
-* **Source:** *[BracketLocator.cs](https://github.com/serenity-is/Serenity/blob/0df4275dcecb79a5241dd825b4699c08af99c4ce/src/services/Data/Join/BracketLocator.cs)*
+* **Source:** *[BracketLocator.cs](https://github.com/serenity-is/Serenity/blob/046dd4f8d15b5661f5d20ce3c33872e20b554fb8/src/services/Data/Join/BracketLocator.cs)*

@@ -19,4 +19,4 @@ Implementations are responsible for validating that the query is renderable, inc
 
 ## See Also
 
-* **Source:** *[ISqlQueryToString.cs](https://github.com/serenity-is/Serenity/blob/f40ba07f1d350319f6406dd649f20896e314937d/src/services/Data/QueryModel/ISqlQueryToString.cs)*
+* **Source:** *[ISqlQueryToString.cs](https://github.com/serenity-is/Serenity/blob/b1040816bbb2c83ed25bf68f13550e61a98bf3b5/src/services/Data/QueryModel/ISqlQueryToString.cs)*

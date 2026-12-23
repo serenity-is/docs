@@ -85,13 +85,15 @@ unless you give a certificate to encrypt them with:
 
 | Setting | Description |
 | --- | --- |
-| `CertificatePath` | The path of a `.pfx` or `.p12` file that has the certificate and its private key. |
+| `CertificatePath` | The path of a `.pfx` or `.p12` file, or of a `.pem` file, that has the certificate and its private key. |
 | `Password` | The password of the file. |
 | `CertificateThumbprint` | The thumbprint of a certificate in the certificate store of Windows, in place of a file. |
 | `CertificateStoreLocation`, `CertificateStoreName` | Where to look for it. The defaults are `LocalMachine` and `My`. |
 
 Keep the password out of `appsettings.json`, e.g. in the `DataProtection__EncryptionKey__Password` environment variable. All
 servers need the same certificate. Don't lose it, as the keys can't be read without it, and the users have to sign in again.
+
+The application doesn't start with a certificate that has no private key, e.g. a `.crt` file, as it could write the keys but never read them again.
 
 > `PrivateKey` of the same options class is not enough here, as data protection needs a certificate.
 

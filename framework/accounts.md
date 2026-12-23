@@ -42,6 +42,32 @@ HttpContext.RequestServices.ValidatePasswordSignIn(username!);
 The sign-in page of StartSharp and the password grant of its OpenID server call them. The sign-in page of Serene does not,
 so a policy registered there has no effect until its `Login` action calls `ValidatePasswordSignIn`.
 
+### Who Can Change the Password
+
+Some users have a password that your application only knows a copy of, e.g. the ones of a directory. A change in the application would soon be
+lost. `IPasswordChangePolicy` tells why such a user can't change it, or returns null:
+
+```cs
+public class DirectoryPasswordChangePolicy(ITextLocalizer localizer, IDirectoryService? directoryService = null) : IPasswordChangePolicy
+{
+    public string? GetDenial(IUserDefinition user)
+    {
+        return directoryService != null && user is UserDefinition { Source: "ldap" } ?
+            ChangePasswordValidationTexts.PasswordManagedByDirectory.ToString(localizer) : null;
+    }
+}
+
+// Startup.cs
+services.AddSingleton<IPasswordChangePolicy, AppServices.DirectoryPasswordChangePolicy>();
+```
+
+Both templates have this one. The change, set and reset password pages (`AccountPasswordActionsPageBase`) show the message instead of the form, and
+their services fail with the `PasswordChangeDenied` code. *My account* shows it without a *Manage* button, and `PasswordChangeRequirement` doesn't
+ask these users for a new password. The *Forgot password* page answers as always and sends the email, as it must not tell who has an account; the
+link in it shows the message.
+
+An administrator can't set the password of such a user either: the user service of both templates asks the policy too, with a message of its own.
+
 ### Token Endpoints
 
 The password grant of a token endpoint can't ask for a two-factor code, nor send the user to a page that sets something up,
@@ -111,8 +137,8 @@ you can go on using it, but in any other one, e.g. `Production` or `Staging`, a 
 page, and can't do anything else until it is changed. Services and tokens are refused too. While the first user still has it, the application logs a
 warning each time it starts.
 
-This is in the project, not in the packages: `DefaultPassword` checks the password when `UserRetrieveService` loads the user, so there is no
-flag in the database that could be copied from one environment to another. The public demo is left out.
+The rule is in your project: `DefaultPassword.cs` decides who must change it, and `DefaultPasswordHelper` of Serenity.Extensions checks the password when the
+user signs in. There is no flag in the database that could be copied from one environment to another. The public demo is left out.
 
 > Sign in and change the password right after you publish a new site. The first one who signs in chooses the new password, and that
 > should be you.
@@ -194,6 +220,10 @@ The texts are localizable (`ResetPasswordEmailTexts`, `EmailLayoutTexts`, `Accou
 of `SignUpFormTexts`), and `AccountPasswordActionsPageBase.ResetPasswordTokenLifetime` (3 hours), which a subclass of the
 page overrides, decides how long a password reset link works, which the email tells.
 
+When several active users have the email address typed on the *Forgot password* page, they get one email with a link for each, next to the
+username. `FindUsersToReset` of the same class finds these users, and `ForgotPasswordMaxUsers` (20) limits them. Your own version of
+`ResetPasswordEmail.cshtml` should show the `Links` of its model, as `ResetLink` is only the first of them.
+
 ## Password Hashing
 
 The passwords are not stored, only a hash of them. It is slow on purpose, so somebody who gets a copy of the users table can try only a few
@@ -237,6 +267,9 @@ services.AddAccountSessions();
 - A sign-out ends the session, and a password change ends the other sessions of the user, or all of them when an
   administrator or a reset link sets the password. A reset of the two-factor authentication by an administrator, and a
   change of the username, end all of them too ([AccountSessionEventHandler](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountSessionEventHandler.md)).
+- The cookie also keeps when the user signed in, in the
+  [AccountSessionClaimTypes.SignInTime](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountSessionClaimTypes/SignInTime.md)
+  claim. Read it with `User.GetSignInTime()`, which returns null for a cookie from an earlier version.
 - The sign-in cookie events do the work, so no sign-in code changes. An application that gives the cookie events as a type
   (`EventsType`) calls `AccountSessionCookieValidator` from them instead.
 
@@ -342,6 +375,9 @@ an active account in that name, with a password they know.
 The owner of the address who doesn't know the password uses *Forgot password* to choose a new one, and then opens the activation link again. A
 link works once, for three hours, and does not activate a user that an administrator deactivated later.
 
+Someone who missed the link signs up again with the same address. This replaces the name and password of the account and sends a new link. It
+is only possible while the account was never activated and nobody else changed it or gave it a role; otherwise the address is in use.
+
 ### Signing Up with an External Account (StartSharp)
 
 A user who signs up with an external account, e.g. Google, is linked to it at once when the email address of the sign-up is the
@@ -367,7 +403,8 @@ services.AddMyAccount(); // the password link; the page is a controller of the t
 ```
 
 A [MyAccountLink](../api/dotnet/Serenity.Extensions/Serenity.Extensions/MyAccountLink.md) has a title, a description, an
-icon, a URL and an optional state (e.g. whether two-factor authentication is on, or required and not set up). StartSharp adds
+icon, a URL and an optional state (e.g. whether two-factor authentication is on, or required and not set up). Without a URL it
+only shows its texts, e.g. for a password that can't be changed here. StartSharp adds
 the links of the two-factor authentication (`AddTwoFactorAuth()`) and of the external logins
 (`AddExternalAuthentication()`), and lists the user's own recent activity on the page.
 

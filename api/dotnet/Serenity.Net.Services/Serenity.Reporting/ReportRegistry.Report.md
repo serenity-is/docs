@@ -17,7 +17,7 @@ public class Report
 | [IconClass](ReportRegistry.Report/IconClass.md) { get; } | Gets the icon class of the report, from its IconClassAttribute. |
 | [Key](ReportRegistry.Report/Key.md) { get; } | Gets the report key. |
 | [Order](ReportRegistry.Report/Order.md) { get; } | Gets the order of the report in its category, from its [`ReportAttribute`](./ReportAttribute.md). |
-| [Permission](ReportRegistry.Report/Permission.md) { get; } | Gets the report permission. |
+| [Permission](ReportRegistry.Report/Permission.md) { get; } | Gets the report permission, from the RequiredPermissionAttribute of the report or its base class. When it is null, all signed-in users can use the report. |
 | [SchedulePermission](ReportRegistry.Report/SchedulePermission.md) { get; } | Gets the permission a user needs to schedule the report, from its [`ReportAttribute`](./ReportAttribute.md), or null if it has none of its own. |
 | [Title](ReportRegistry.Report/Title.md) { get; } | Gets the report title. |
 | [Type](ReportRegistry.Report/Type.md) { get; } | Gets the type of the report. |

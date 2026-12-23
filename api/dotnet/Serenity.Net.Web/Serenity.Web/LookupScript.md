@@ -14,6 +14,7 @@ public abstract class LookupScript : DynamicScript, IGetScriptData, INamedDynami
 | [CssClassField](LookupScript/CssClassField.md) { get; set; } | Gets or sets the name of the field that holds the CSS class of an item, e.g. "text-danger", which the editors that show the class of an item add to it. |
 | [IconField](LookupScript/IconField.md) { get; set; } | Gets or sets the lookup icon field. |
 | [IdField](LookupScript/IdField.md) { get; set; } | Gets or sets the lookup ID field. |
+| [IncludeDeleted](LookupScript/IncludeDeleted.md) { get; set; } | Gets or sets whether the lookup of a row that supports soft delete has the deleted records too, e.g. to show the names of the ones that older records refer to. False by default. |
 | [LookupKey](LookupScript/LookupKey.md) { get; set; } | Gets or sets the lookup key. |
 | [LookupParams](LookupScript/LookupParams.md) { get; } | Gets the lookup parameters dictionary. |
 | [ParentIdField](LookupScript/ParentIdField.md) { get; set; } | Gets or sets the lookup parent ID field. |
@@ -37,4 +38,4 @@ public abstract class LookupScript : DynamicScript, IGetScriptData, INamedDynami
 * class [DynamicScript](../../Serenity.Net.Services/Serenity.Web/DynamicScript.md)
 * interface [IGetScriptData](../../Serenity.Net.Core/Serenity.Web/IGetScriptData.md)
 * interface [INamedDynamicScript](../../Serenity.Net.Core/Serenity.Web/INamedDynamicScript.md)
-* **Source:** *[LookupScript.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/web/DynamicScript/DynamicScriptTypes/LookupScript.cs)*
+* **Source:** *[LookupScript.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/web/DynamicScript/DynamicScriptTypes/LookupScript.cs)*

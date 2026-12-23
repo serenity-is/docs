@@ -50,4 +50,4 @@ public class UndeleteRequestHandlerAsync<TRow, TUndeleteRequest, TUndeleteRespon
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [UndeleteRequest](./UndeleteRequest.md)
 * class [UndeleteResponse](./UndeleteResponse.md)
-* **Source:** *[UndeleteRequestHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/f2b2ee26e07305a5f223e2791689f7125706b70b/src/services/RequestHandlers/Undelete/UndeleteRequestHandlerAsync.cs)*
+* **Source:** *[UndeleteRequestHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/Undelete/UndeleteRequestHandlerAsync.cs)*

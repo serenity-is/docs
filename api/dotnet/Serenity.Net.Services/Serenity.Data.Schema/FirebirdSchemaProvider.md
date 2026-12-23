@@ -23,4 +23,4 @@ public class FirebirdSchemaProvider : ISchemaProvider
 ## See Also
 
 * interface [ISchemaProvider](./ISchemaProvider.md)
-* **Source:** *[FirebirdSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/1e66d4fe41e3c62f4c0db4bf992c68699219f1a6/src/services/Data/Schema/Providers/FirebirdSchemaProvider.cs)*
+* **Source:** *[FirebirdSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/046dd4f8d15b5661f5d20ce3c33872e20b554fb8/src/services/Data/Schema/Providers/FirebirdSchemaProvider.cs)*

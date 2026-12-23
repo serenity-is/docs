@@ -41,7 +41,7 @@ public BinaryCriteria(BaseCriteria left, CriteriaOperator op, BaseCriteria right
 | left | The left operand. |
 | op | The operator. Must be Like or NotLike when likeEscapeChar is set. |
 | right | The right operand (the LIKE pattern). |
-| likeEscapeChar | The LIKE escape character, appended as ESCAPE 'x'. Retained only when the pattern contains it; otherwise omitted as inert. |
+| likeEscapeChar | The LIKE escape character, appended as ESCAPE 'x'. Retained only when the pattern contains it, or a backslash, which is the escape character of MySQL and PostgreSQL without the clause; otherwise omitted as inert. |
 
 ## Exceptions
 
@@ -49,7 +49,7 @@ public BinaryCriteria(BaseCriteria left, CriteriaOperator op, BaseCriteria right
 | --- | --- |
 | ArgumentNullException | Left or right operand is null. |
 | ArgumentOutOfRangeException | Operator is not a binary one. |
-| ArgumentException | LikeEscapeChar is set with an operator other than Like / NotLike, or the escape character itself is a LIKE wildcard (%, _) or a quote. |
+| ArgumentException | LikeEscapeChar is set with an operator other than Like / NotLike, or the escape character itself is a LIKE wildcard (%, _), a quote, or not a printable ASCII character. |
 
 ## See Also
 

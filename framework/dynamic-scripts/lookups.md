@@ -195,6 +195,20 @@ public string? RoleKey
 }
 ```
 
+All users of a lookup get the same content. So it leaves out the fields that need another read permission than the lookup itself,
+and the ones with `[MinSelectLevel(SelectLevel.Never)]`. The same goes for the name field. If the users of the lookup may see such a
+field, override `CanInclude` in your own lookup class, or use a
+[ServiceLookupEditor](../forms-editors.md) instead, which checks the permissions of each user.
+
+## Deleted Records
+
+A lookup of a row with `IIsActiveDeletedRow`, `IIsDeletedRow` or `IDeleteLogRow` doesn't have the deleted records. Lists that show
+the text of a deleted record through the lookup, e.g. with a `LookupFormatter`, may need them:
+
+```cs
+[LookupScript(IncludeDeleted = true)]
+```
+
 ## Lookup Permission
 
 A lookup script is **denied by default** unless it gets a permission from somewhere:

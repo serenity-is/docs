@@ -15,4 +15,4 @@ public static class ExtensionsTexts
 
 ## See Also
 
-* **Source:** *[ExtensionsTexts.cs](https://github.com/serenity-is/Serenity/blob/134bc7616de849ad9d09bb9fa96b0357f754486f/common-features/src/extensions/texts/ExtensionsTexts.cs)*
+* **Source:** *[ExtensionsTexts.cs](https://github.com/serenity-is/Serenity/blob/5bd9577eaf1e456565b5fad3b1cba2999e4445e0/common-features/src/extensions/texts/ExtensionsTexts.cs)*

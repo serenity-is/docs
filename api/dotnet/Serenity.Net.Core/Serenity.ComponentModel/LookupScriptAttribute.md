@@ -15,6 +15,7 @@ public sealed class LookupScriptAttribute : Attribute
 | [LookupScriptAttribute](LookupScriptAttribute/LookupScriptAttribute.md)() | Creates a LookupScriptAttribute with auto determined lookup key |
 | [LookupScriptAttribute](LookupScriptAttribute/LookupScriptAttribute.md)(…) | Creates a LookupScriptAttribute. (2 constructors) |
 | [Expiration](LookupScriptAttribute/Expiration.md) { get; set; } | Cache duration in seconds. |
+| [IncludeDeleted](LookupScriptAttribute/IncludeDeleted.md) { get; set; } | Whether the lookup of a row that supports soft delete has the deleted records too, e.g. to show the names of the ones that older records refer to. False by default. |
 | [Key](LookupScriptAttribute/Key.md) { get; } | Lookup key, usually in "Module.EntityName" format. |
 | [LookupType](LookupScriptAttribute/LookupType.md) { get; set; } | External lookup script type or base type that should be used for generating dynamic lookup script. Only meaningful for Row types with external lookup scripts. Can be a generic type of TRow or a simple lookup class. |
 | [Permission](LookupScriptAttribute/Permission.md) { get; set; } | Permission key required to access this lookup script. Use special value "?" for all logged-in users. Use special value "*" for anyone including not logged-in users. |
@@ -22,4 +23,4 @@ public sealed class LookupScriptAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LookupScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Extensibility/LookupScriptAttribute.cs)*
+* **Source:** *[LookupScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/core/ComponentModel/Extensibility/LookupScriptAttribute.cs)*

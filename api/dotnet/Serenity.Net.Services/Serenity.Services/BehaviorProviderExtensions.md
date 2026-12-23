@@ -16,4 +16,4 @@ public static class BehaviorProviderExtensions
 
 ## See Also
 
-* **Source:** *[BehaviorProviderExtensions.cs](https://github.com/serenity-is/Serenity/blob/04ac3ea58a41048bed911555c87969edcf6ea031/src/services/RequestHandlers/Behavior/BehaviorProviderExtensions.cs)*
+* **Source:** *[BehaviorProviderExtensions.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/Behavior/BehaviorProviderExtensions.cs)*

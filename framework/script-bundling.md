@@ -132,6 +132,8 @@ Two implementations ship with the framework:
 - [`NuglifyMinifier`](../api/dotnet/Serenity.Net.Web/Serenity.Web/NuglifyMinifier.md) — uses the NUglify library (a .NET port of UglifyJS/CleanCSS).
 - `EsBuildMinifier` — uses the esbuild CLI (downloaded on demand). This is the default registered by `AddCssBundling()` / `AddScriptBundling()` in current templates.
 
+The download is checked and kept in the `Serenity/esbuild` folder of the local application data of the user that runs your site. A temporary folder is used if that one can't be written.
+
 Because the minifiers are registered through `TryAddSingleton`, you can replace them by registering your own `IScriptMinifier` / `ICssMinifier` before calling the bundling extensions.
 
 ## Content Hashing & Versioning (Cache-Busting)

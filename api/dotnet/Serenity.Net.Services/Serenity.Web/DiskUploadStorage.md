@@ -37,4 +37,4 @@ public class DiskUploadStorage : IUploadStorage
 ## See Also
 
 * interface [IUploadStorage](./IUploadStorage.md)
-* **Source:** *[DiskUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/services/Upload/DiskUploadStorage.cs)*
+* **Source:** *[DiskUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Upload/DiskUploadStorage.cs)*

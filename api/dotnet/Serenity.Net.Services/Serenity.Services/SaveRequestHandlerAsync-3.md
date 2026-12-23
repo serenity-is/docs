@@ -56,4 +56,4 @@ public class SaveRequestHandlerAsync<TRow, TSaveRequest, TSaveResponse> :
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [SaveRequest&lt;TEntity&gt;](./SaveRequest-1.md)
 * class [SaveResponse](./SaveResponse.md)
-* **Source:** *[SaveRequestHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/129b45bc07ef0895b1a13771a13e5f2c56ca6853/src/services/RequestHandlers/Save/SaveRequestHandlerAsync.cs)*
+* **Source:** *[SaveRequestHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/Save/SaveRequestHandlerAsync.cs)*

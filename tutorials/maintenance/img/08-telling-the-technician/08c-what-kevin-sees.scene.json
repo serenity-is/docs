@@ -31,12 +31,12 @@
           },
           {
             "title": "Dashboards",
-            "icon": "svbg-gcp-performance-dashboard",
+            "icon": "sv-mdi-view-dashboard-edit-outline",
             "section": "Pro Features",
             "items": [
               {
                 "title": "All Dashboards",
-                "icon": "svbg-gcp-performance-dashboard"
+                "icon": "sv-iconoven-dashboard"
               }
             ]
           }
@@ -543,17 +543,17 @@
                     "Maintenance"
                   ],
                   [
-                    "svbg-gcp-performance-dashboard",
+                    "sv-iconoven-dashboard",
                     "All Dashboards",
                     "Pro Features › Dashboards"
                   ],
                   [
-                    "svbg-gcp-connectors",
+                    "sv-huge-connect",
                     "Connections",
                     "Pro Features › Dashboards › Management"
                   ],
                   [
-                    "svbg-gcp-database-migration-service",
+                    "sv-tabler-database-search",
                     "Datasets",
                     "Pro Features › Dashboards › Management"
                   ],
@@ -610,17 +610,17 @@
                 "Pages",
                 [
                   [
-                    "svbg-gcp-performance-dashboard",
+                    "sv-iconoven-dashboard",
                     "All Dashboards",
                     "Pro <mark>F</mark>eatures › Dashboards"
                   ],
                   [
-                    "svbg-gcp-connectors",
+                    "sv-huge-connect",
                     "Connections",
                     "Pro <mark>F</mark>eatures › Dashboards › Management"
                   ],
                   [
-                    "svbg-gcp-database-migration-service",
+                    "sv-tabler-database-search",
                     "Datasets",
                     "Pro <mark>F</mark>eatures › Dashboards › Management"
                   ]
@@ -995,17 +995,17 @@
                     "Das<mark>h</mark>board"
                   ],
                   [
-                    "svbg-gcp-performance-dashboard",
+                    "sv-iconoven-dashboard",
                     "All Das<mark>h</mark>boards",
                     "Pro Features › Das<mark>h</mark>boards"
                   ],
                   [
-                    "svbg-gcp-connectors",
+                    "sv-huge-connect",
                     "Connections",
                     "Pro Features › Das<mark>h</mark>boards › Management"
                   ],
                   [
-                    "svbg-gcp-database-migration-service",
+                    "sv-tabler-database-search",
                     "Datasets",
                     "Pro Features › Das<mark>h</mark>boards › Management"
                   ]
@@ -1388,7 +1388,7 @@
                     "Mai<mark>n</mark>te<mark>n</mark>a<mark>n</mark>ce"
                   ],
                   [
-                    "svbg-gcp-connectors",
+                    "sv-huge-connect",
                     "Co<mark>nn</mark>ectio<mark>n</mark>s",
                     "Pro Features › Dashboards › Ma<mark>n</mark>ageme<mark>n</mark>t"
                   ],
@@ -1528,7 +1528,7 @@
                 "Pages",
                 [
                   [
-                    "svbg-gcp-connectors",
+                    "sv-huge-connect",
                     "Con<mark>ne</mark>ctions",
                     "Pro Features › Dashboards › Management"
                   ],

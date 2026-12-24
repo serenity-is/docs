@@ -4,7 +4,7 @@
 
 > **addLocalText**(`obj`, `pre?`): `void`
 
-Defined in: [src/base/localtext.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L23)
+Defined in: [src/base/localtext.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L24)
 
 Adds one or more entries to the global localization table.
 
@@ -29,6 +29,7 @@ Prefix prepended to each key, or the value when `obj` is a string. Defaults to `
 ## Remarks
 
 The table is stored on the global object under localTextTableSymbol and is shared across the application. Nested objects are flattened with `.` separators (e.g. `{ a: { b: "x" } }` with `pre="Ns."` registers `"Ns.a.b"`).
+An empty key has the text of the parent itself (e.g. `{ a: { "": "y", b: "x" } }` registers `"a"` and `"a.b"`).
 
 ## Example
 

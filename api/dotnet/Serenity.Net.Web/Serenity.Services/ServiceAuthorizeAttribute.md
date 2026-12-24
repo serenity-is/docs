@@ -14,7 +14,7 @@ public class ServiceAuthorizeAttribute : Attribute, IResourceFilter
 | --- | --- |
 | [ServiceAuthorizeAttribute](ServiceAuthorizeAttribute/ServiceAuthorizeAttribute.md)() | Initializes a new instance of the [`ServiceAuthorizeAttribute`](./ServiceAuthorizeAttribute.md) class. |
 | [ServiceAuthorizeAttribute](ServiceAuthorizeAttribute/ServiceAuthorizeAttribute.md)(…) | Initializes an instance of the [`ServiceAuthorizeAttribute`](./ServiceAuthorizeAttribute.md) class, while deriving the permission key from the passed type's ReadPermissionAttribute. (4 constructors) |
-| [Override](ServiceAuthorizeAttribute/Override.md) { get; set; } | Gets or sets whether this attribute should override the controller level attribute if any. The default is `true`. |
+| [Override](ServiceAuthorizeAttribute/Override.md) { get; set; } | Gets or sets whether this attribute should override the controller level attribute if any. The default is `true`. Attributes of the same level, e.g. the one of an action and an inherited one of another type, never override each other, so the user needs the permissions of both. |
 | [Permission](ServiceAuthorizeAttribute/Permission.md) { get; } | Gets the permission key. |
 | [OnResourceExecuted](ServiceAuthorizeAttribute/OnResourceExecuted.md)(…) |  |
 | [OnResourceExecuting](ServiceAuthorizeAttribute/OnResourceExecuting.md)(…) |  |
@@ -28,4 +28,4 @@ public class ServiceAuthorizeAttribute : Attribute, IResourceFilter
 
 ## See Also
 
-* **Source:** *[ServiceAuthorizeAttribute.cs](https://github.com/serenity-is/Serenity/blob/b25593854f2e2d2560030f357d1bb7a1cbd85e65/src/web/Mvc/Authorization/ServiceAuthorizeAttribute.cs)*
+* **Source:** *[ServiceAuthorizeAttribute.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Authorization/ServiceAuthorizeAttribute.cs)*

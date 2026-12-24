@@ -4,7 +4,8 @@ Initializes a new instance of the [`DefaultUploadStorage`](../DefaultUploadStora
 
 ```csharp
 public DefaultUploadStorage(IOptions<UploadSettings> options, 
-    IWebHostEnvironment? hostEnvironment = null, IDiskUploadFileSystem? fileSystem = null)
+    IWebHostEnvironment? hostEnvironment = null, IDiskUploadFileSystem? fileSystem = null, 
+    ILogger<DefaultUploadStorage>? logger = null)
 ```
 
 | parameter | description |
@@ -12,6 +13,7 @@ public DefaultUploadStorage(IOptions<UploadSettings> options,
 | options | The upload storage options. |
 | hostEnvironment | The web host environment. |
 | fileSystem | The file system. |
+| logger | The logger. |
 
 ## Exceptions
 

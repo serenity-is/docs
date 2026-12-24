@@ -4,7 +4,7 @@
 
 > **tryGetText**(`key`): `string`
 
-Defined in: [src/base/localtext.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L67)
+Defined in: [src/base/localtext.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L69)
 
 Tries to retrieve a localized string without falling back to the key.
 

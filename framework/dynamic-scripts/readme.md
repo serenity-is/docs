@@ -133,7 +133,7 @@ The manager automatically registers a `RegisteredScripts` script on construction
 
 - `Time` — the generation time (used for `Last-Modified` / `If-Modified-Since`).
 - `Hash` — an MD5 hash of the content, base64-url-encoded (used for the `?v=` version parameter).
-- `CanCompress` / `CompressedContent` / `BrotliContent` — lazily produced GZip and Brotli compressed versions, served when the client advertises the corresponding `Accept-Encoding`.
+- `CanCompress` / `CompressedContent` / `BrotliContent` — lazily produced GZip and Brotli compressed versions, served when the client accepts them, in the order that its `Accept-Encoding` header prefers.
 
 [`ICacheSuffix`](../../api/dotnet/Serenity.Net.Core/Serenity.Web/ICacheSuffix.md) lets a script add a suffix to its cache key. This is how a script can produce different cached content per parameter without being re-executed on every request — for example, `LocalTextDataScript` uses `languageId:packageId` as its suffix so each language/package combination is cached separately. It moved to `Serenity.Net.Core` in 10.8.0 (same `Serenity.Web` namespace), so the script and CSS bundle builders can use it for the per-user parts of a bundle.
 

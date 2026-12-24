@@ -659,6 +659,9 @@ to the check as is.
 extra applies to each key of an expression. `HasPermissionKey` is also where the special keys (`*`, `?`, `DENY`), transient
 grants, impersonation permissions and super admin checks are handled.
 
+You can repeat `!`, so `"!!A"` means the same as `"A"`. Put an operator between two keys, as `"A B | C"` is an error. For the same
+reason, a key with a space in it only works on its own, not in an expression.
+
 A malformed expression, e.g. `"A|"` or `"(A"`, throws an `InvalidOperationException` whose message names the offending
 expression, instead of an opaque parser failure. `PermissionExpressionParser.IsExpression(permission)` tells whether a
 string is an expression, e.g. to log or validate it.
@@ -799,6 +802,16 @@ public class SomeHandler : IRequestHandler
 ```
 
 Please note that granting temporary permission is performed in memory and is not stored anywhere.
+
+### Where a Grant or Impersonation Applies
+
+In a web request, a transient grant or impersonation applies to that request.
+
+Without a request, e.g. in a background task, it applies to your current async flow and the tasks you start from it. Tasks that
+run at the same time don't see it.
+
+Undo it in the same method that made it. A grant or an undo inside an `async` method that you await doesn't change anything for
+its caller.
 
 ## Account Elevation
 

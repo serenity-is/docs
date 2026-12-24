@@ -111,6 +111,9 @@ The standard toolbar buttons show a confirmation before calling these methods; D
 | **Duplicate** | Creates a copy of the entity; hidden by default. |
 | **Localization** | Toggles the localization fields. |
 
+The copy starts without the files of file and image upload editors. If your service copies the files itself, override
+`getCloningEntity` and add these fields back.
+
 Duplicate retains the `clone` action, `clone-button` class, `cloneToolButton` helper and
 `Controls.EntityDialog.CloneButton` text key. Save and Close has Ctrl+Shift+Enter (Command+Shift+Enter on a Mac) and
 Alt+S; Save & Keep Open has Ctrl+S (Command+S) and Alt+A. In a dialog without Save & Keep Open, Ctrl+S is for Save and

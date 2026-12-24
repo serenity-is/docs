@@ -14,13 +14,13 @@ public static TAttribute? GetPropertyAttribute<TAttribute>(this PropertyInfo pro
 
 ## Return Value
 
-The attribute, or null when the property has none.
+The attribute, or null when the property has none. When it has more than one, it is the closest one: one of the property itself, then of its combination attributes, of the properties it overrides, and of the interfaces it implements.
 
 ## Exceptions
 
 | exception | condition |
 | --- | --- |
-| AmbiguousMatchException | The property has more than one attribute of the type. |
+| AmbiguousMatchException | The property has more than one that is equally close. |
 
 ## Remarks
 

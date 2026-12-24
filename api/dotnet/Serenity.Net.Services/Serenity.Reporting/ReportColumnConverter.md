@@ -19,4 +19,4 @@ public static class ReportColumnConverter
 
 ## See Also
 
-* **Source:** *[ReportColumnConverter.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/src/services/Reporting/DataReport/ReportColumnConverter.cs)*
+* **Source:** *[ReportColumnConverter.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Reporting/DataReport/ReportColumnConverter.cs)*

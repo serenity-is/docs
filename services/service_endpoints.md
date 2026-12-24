@@ -356,6 +356,7 @@ Both parameters are bound by a special *null model binder* — they are never de
 After your action returns:
 
 - If a `UnitOfWork` was created and the action did **not** throw, it is committed. If the action threw an exception, the unit of work is disposed (rolled back) instead.
+- If the commit fails, the caller gets the error. You may also call `Commit` or `Dispose` of the unit of work in your action, then it isn't committed again.
 - The connection is disposed.
 - The action's return value is wrapped in a `Result<TResponse>` so it can be serialized as JSON.
 
@@ -458,6 +459,8 @@ Two additional members are worth knowing:
 - `OrPermission` — an optional secondary permission checked with OR. If the user lacks the primary permission but has `OrPermission`, access is allowed.
 - `Override` — when `true` (the default), an action-level `ServiceAuthorize` overrides the controller-level one. This lets you tighten or loosen a single action relative to the class.
 
+Only an attribute of a nearer level overrides another one, so the action comes before the class. When there are two on the same level, e.g. your class has a `ServiceAuthorize` and its base class has an attribute of another type, the user needs both.
+
 ### Per-operation attributes
 
 The specialized attributes read the appropriate permission attribute from the row type (first one found, in order):
@@ -492,7 +495,18 @@ public Task<SaveResponse> Create(IUnitOfWork uow, SaveRequest<MyRow> request,
 `ServiceEndpoint` is decorated with `[HandleServiceException]`, an exception filter that converts any unhandled exception into a `ServiceResponse` with an `Error` property and the appropriate HTTP status code:
 
 - `ValidationError` → HTTP 400, with the error code and arguments.
+- A request that ASP.NET Core refuses while it is read, e.g. a body that is too large → its own status, e.g. HTTP 413.
 - Any other exception → HTTP 500, with code `Exception`.
+
+When the browser cancels a request, e.g. as the user leaves the page, the error isn't written to the exception log.
+
+`[JsonRequest]`, which is added to your service methods automatically, checks the body of the request before your action runs:
+
+- Invalid JSON, or a property that your request class doesn't have → HTTP 400, with code `BadRequest`.
+- A body that isn't JSON or a form, a compressed body, or an unknown character set → HTTP 415, with code `UnsupportedMediaType`. Set the `Content-Type` to `application/json` if you call your services from another application. Types that end with `+json` work too.
+
+A request over 1 MB, or over 128 KB when its length is unknown, is kept in a temporary file while it is read. Your site needs a
+temporary folder that it can write to.
 
 The conversion is done by `EndpointExtensions.ConvertToResponse<TResponse>()`. In a **development** environment (or for non-sensitive exceptions), the exception message is included; otherwise a generic localized message is used. `ValidationError` details are included only in development.
 

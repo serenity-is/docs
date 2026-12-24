@@ -84,6 +84,12 @@ the `request` parameter is deserialized from the JSON body automatically — no 
 
 `EnumJsonConverter` maps a numeric enum stored as a number, accepting any valid combination of a `[Flags]` enum (including ones backed by `ulong`).
 
+An invalid enum value, e.g. an unknown name or a number that the enum doesn't have, throws a `JsonException`. You can also use
+enums as the keys of a dictionary.
+
+A row field with an invalid value, e.g. a text for a number, throws a `JsonException` that names the field. Services answer these
+with HTTP 400.
+
 A `StringEnumField<T>` is a `StringField` that rejects a JSON value which is not a member of the string enum, so a value like a retired member (or a typo) never reaches the row. The check lives in the `ConvertJsonValue` hook, which `StringField` now calls for every value it reads from JSON:
 
 ```cs

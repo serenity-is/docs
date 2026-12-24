@@ -2,7 +2,7 @@
 
 # Class: FileDownloadFormatter
 
-Defined in: [src/ui/formatters/filedownloadformatter.tsx:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L7)
+Defined in: [src/ui/formatters/filedownloadformatter.tsx:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L8)
 
 Renders a DB file path as a download link with an icon and optional original name.
 
@@ -17,7 +17,7 @@ Renders a DB file path as a download link with an icon and optional original nam
 
 > **new FileDownloadFormatter**(`props`): `FileDownloadFormatter`
 
-Defined in: [src/ui/formatters/filedownloadformatter.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L17)
+Defined in: [src/ui/formatters/filedownloadformatter.tsx:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L18)
 
 Creates a new FileDownloadFormatter.
 
@@ -55,7 +55,7 @@ Field holding the original file name.
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/filedownloadformatter.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L17)
+Defined in: [src/ui/formatters/filedownloadformatter.tsx:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L18)
 
 Formatter options.
 
@@ -77,7 +77,7 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/filedownloadformatter.tsx:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L8)
+Defined in: [src/ui/formatters/filedownloadformatter.tsx:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L9)
 
 #### Implementation of
 
@@ -203,7 +203,7 @@ The original name property.
 
 > **format**(`ctx`): `FormatterResult`
 
-Defined in: [src/ui/formatters/filedownloadformatter.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L26)
+Defined in: [src/ui/formatters/filedownloadformatter.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L27)
 
 Formats the stored file path as a download link.
 
@@ -257,9 +257,9 @@ Column being initialized.
 
 > `static` **dbFileUrl**(`filename`): `string`
 
-Defined in: [src/ui/formatters/filedownloadformatter.tsx:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L49)
+Defined in: [src/ui/formatters/filedownloadformatter.tsx:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/filedownloadformatter.tsx#L50)
 
-Builds the download URL for a temp/upload file.
+Builds the download URL for a temp/upload file, see [UploadHelper.dbFileUrl](../@serenity-is/namespaces/UploadHelper/functions/dbFileUrl.md).
 
 #### Parameters
 
@@ -267,7 +267,7 @@ Builds the download URL for a temp/upload file.
 
 `string`
 
-Stored file path.
+Stored file path, which is not encoded.
 
 #### Returns
 

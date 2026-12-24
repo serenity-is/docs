@@ -55,4 +55,4 @@ public class SqlQuery : QueryWithParams, IFilterableQuery, IGetExpressionByName,
 * interface [IGetExpressionByName](./IGetExpressionByName.md)
 * interface [ISqlQuery](./ISqlQuery.md)
 * interface [ISqlQueryExtensible](./ISqlQueryExtensible.md)
-* **Source:** *[SqlQuery.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/FluentSql/SqlQuery.cs)*
+* **Source:** *[SqlQuery.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Data/FluentSql/SqlQuery.cs)*

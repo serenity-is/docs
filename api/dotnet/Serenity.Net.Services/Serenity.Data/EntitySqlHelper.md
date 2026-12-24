@@ -23,4 +23,4 @@ public static class EntitySqlHelper
 
 ## See Also
 
-* **Source:** *[EntitySqlHelper.cs](https://github.com/serenity-is/Serenity/blob/b1040816bbb2c83ed25bf68f13550e61a98bf3b5/src/services/Entity/Extensions/EntitySqlHelper.cs)*
+* **Source:** *[EntitySqlHelper.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/Extensions/EntitySqlHelper.cs)*

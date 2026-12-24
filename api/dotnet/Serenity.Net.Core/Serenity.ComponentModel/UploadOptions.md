@@ -42,7 +42,7 @@ public class UploadOptions : IUploadFileConstraints, IUploadFileOptions, IUpload
 | [ThumbQuality](UploadOptions/ThumbQuality.md) { get; set; } |  |
 | [ThumbSizes](UploadOptions/ThumbSizes.md) { get; set; } |  |
 | [ThumbWidth](UploadOptions/ThumbWidth.md) { get; set; } |  |
-| static [DefaultImageExtensions](UploadOptions/DefaultImageExtensions.md) | Default list of image extensions: ".gif;.jpg;.jpeg;.png;" |
+| static [DefaultImageExtensions](UploadOptions/DefaultImageExtensions.md) | Default list of image extensions: ".gif;.jpg;.jpeg;.png;.webp;" |
 | const [DefaultScaleMode](UploadOptions/DefaultScaleMode.md) | Default scale mode. |
 | const [DefaultThumbMode](UploadOptions/DefaultThumbMode.md) | Default thumb mode. |
 | const [DefaultThumbQuality](UploadOptions/DefaultThumbQuality.md) | Default thumb quality. |
@@ -53,4 +53,4 @@ public class UploadOptions : IUploadFileConstraints, IUploadFileOptions, IUpload
 * interface [IUploadFileOptions](./IUploadFileOptions.md)
 * interface [IUploadImageConstraints](./IUploadImageConstraints.md)
 * interface [IUploadImageOptions](./IUploadImageOptions.md)
-* **Source:** *[UploadOptions.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/Upload/UploadOptions.cs)*
+* **Source:** *[UploadOptions.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/core/ComponentModel/Upload/UploadOptions.cs)*

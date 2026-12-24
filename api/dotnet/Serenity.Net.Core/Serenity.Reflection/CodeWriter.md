@@ -64,4 +64,4 @@ Initializes a new instance of the [`CodeWriter`](./CodeWriter.md) class.
 
 ## See Also
 
-* **Source:** *[CodeWriter.cs](https://github.com/serenity-is/Serenity/blob/4f9cdd10d9f5850749bf4e7aaaf7889bb3a65df8/src/core/Reflection/CodeWriter.cs)*
+* **Source:** *[CodeWriter.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Reflection/CodeWriter.cs)*

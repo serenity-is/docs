@@ -1,6 +1,6 @@
 # ReportRegistry.Report.Title property
 
-Gets the report title.
+Gets the report title in the current language.
 
 ```csharp
 public string? Title { get; }

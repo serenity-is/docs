@@ -44,4 +44,4 @@ public static class EntityConnectionExtensions
 
 ## See Also
 
-* **Source:** *[EntityConnectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/46e16ff054cc82845386dba0fec2b912c64230bf/src/services/Entity/Extensions/EntityConnectionExtensions.cs)*
+* **Source:** *[EntityConnectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/Extensions/EntityConnectionExtensions.cs)*

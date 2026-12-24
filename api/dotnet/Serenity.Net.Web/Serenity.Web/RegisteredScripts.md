@@ -21,4 +21,4 @@ public class RegisteredScripts : DynamicScript, IGetScriptData, INamedDynamicScr
 * class [DynamicScript](../../Serenity.Net.Services/Serenity.Web/DynamicScript.md)
 * interface [IGetScriptData](../../Serenity.Net.Core/Serenity.Web/IGetScriptData.md)
 * interface [INamedDynamicScript](../../Serenity.Net.Core/Serenity.Web/INamedDynamicScript.md)
-* **Source:** *[RegisteredScripts.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/web/DynamicScript/DynamicScriptTypes/RegisteredScripts.cs)*
+* **Source:** *[RegisteredScripts.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/DynamicScript/DynamicScriptTypes/RegisteredScripts.cs)*

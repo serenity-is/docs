@@ -23,4 +23,4 @@ public class RowJsonConverter : JsonConverter<IRow>
 ## See Also
 
 * interface [IRow](../Serenity.Data/IRow.md)
-* **Source:** *[RowJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/842eeed9c1017bb2110e654fdf17bd169a31f7a0/src/services/Entity/Row/RowJsonConverter.cs)*
+* **Source:** *[RowJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/Row/RowJsonConverter.cs)*

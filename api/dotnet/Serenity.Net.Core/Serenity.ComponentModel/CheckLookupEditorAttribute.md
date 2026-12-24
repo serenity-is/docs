@@ -28,4 +28,4 @@ public class CheckLookupEditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[CheckLookupEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/ComponentModel/PropertyGrid/EditorTypes/CheckLookupEditorAttribute.cs)*
+* **Source:** *[CheckLookupEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/PropertyGrid/EditorTypes/CheckLookupEditorAttribute.cs)*

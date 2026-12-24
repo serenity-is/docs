@@ -59,6 +59,14 @@ The concrete field types derive from a few generic bases:
 | [RowField&lt;TRow&gt;](../../api/dotnet/Serenity.Net.Services/Serenity.Data/RowField-1.md) | `TRow` | A single row value |
 | `VariantField` | `object` | Dynamic/object value |
 
+### Guid and Date Values in Text Columns
+
+A `Guid?` property can map to a text column on Oracle or Firebird. On Oracle, add `[Size(36)]` to it, so that saves and filters send
+the value as text. Without it, the value is sent as `RAW(16)`, which is how migrations create a `Guid` column.
+
+Keep dates in text columns in ISO format, e.g. `2024-03-04`. Other formats are read the same way for all languages, so
+`03/04/2024` is March 4.
+
 ## Choosing the Right Field Type
 
 The field type must match the property type exactly. For example:

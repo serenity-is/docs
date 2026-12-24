@@ -65,4 +65,4 @@ Initializes a new instance of the class.
 * interface [IRow](../Serenity.Data/IRow.md)
 * class [RetrieveRequest](./RetrieveRequest.md)
 * class [RetrieveResponse&lt;T&gt;](./RetrieveResponse-1.md)
-* **Source:** *[RetrieveRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/052d8cfc4fd6ea05ecf04e91db7ab67733be7cc4/src/services/RequestHandlers/Retrieve/RetrieveRequestHandlerBase.cs)*
+* **Source:** *[RetrieveRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/RequestHandlers/Retrieve/RetrieveRequestHandlerBase.cs)*

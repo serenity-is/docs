@@ -72,6 +72,12 @@ StartSharp has a `SqlUploadStorage` that keeps the permanent files in a SQL data
 
 [UploadPathHelper](../api/dotnet/Serenity.Net.Services/Serenity.Web/UploadPathHelper.md) contains path utilities (thumbnail names, security checks), and `UploadStorageExtensions` provides helpers such as `CopyTemporaryFile` and `GetThumbnailUrl`.
 
+`GetFileUrl` returns an encoded address, so files with characters like `#` or `%` in their name open. Don't encode it again. The
+same is true for `UploadHelper.dbFileUrl` on the client. Use `Uri.UnescapeDataString` if you read a file name from the address.
+
+New temporary files are kept for at least 6 hours, even when there are more than 1000 of them, unless they take more than 10 GB
+in total. See [File System](../framework/file-system.md) for how old files are cleaned.
+
 Storage is registered by `AddUploadStorage()`:
 
 ```cs

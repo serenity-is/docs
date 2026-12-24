@@ -52,13 +52,16 @@ Key members:
 
 - `DefaultTemporaryCheckFile` (`.temporary`) — a signature file that marks a folder as a temporary folder, so it can be safely cleaned.
 - `DefaultAutoExpireTime` (1 day) — files older than this are cleared.
-- `DefaultMaxFilesInDirectory` (1000) — if more than this many files exist, the oldest are deleted.
+- `DefaultMaxFilesInDirectory` (1000) — if more than this many files exist, the oldest are deleted, but only the ones older than `DefaultMinAgeForMaxFiles` (6 hours), as somebody may still have a form open with them.
+- `DefaultMaxTotalSize` (10 GB) — if the files take more than this, the oldest are deleted whatever their age is, so your disk doesn't become full.
 - `PurgeDirectoryDefault(directory)` — clears a folder using the default conditions.
-- `PurgeDirectory(directory, autoExpireTime, maxFilesInDirectory, checkFileName)` — clears a folder with custom conditions.
+- `PurgeDirectory(directory, autoExpireTime, maxFilesInDirectory, checkFileName)` — clears a folder with custom conditions. Files of any age count for `maxFilesInDirectory` here. An overload also takes the minimum age and the total size.
 - `Delete` / `TryDelete` / `TryDeleteOrMark` — delete a file, optionally ignoring errors or marking it for later deletion.
 - `RandomFileCode()` — generates a random file code (used for temporary file names).
 
 The cleanup is safe: it only operates on folders that contain the `.temporary` signature file, and it ignores individual deletion errors.
+
+The upload system creates this file in its temporary folder when the folder is new or empty. If the folder already has files but no `.temporary` file, it isn't cleaned, and a warning is logged once. Create an empty `.temporary` file in it if its old files can be deleted.
 
 ### `DeleteType`
 
@@ -84,6 +87,9 @@ if (filter.IsMatch("some/file.txt"))
 ```
 
 It's used internally for things like filtering files in a directory tree.
+
+`*` and `?` match within one folder. Use `**` to match any number of folders. Matching ignores case, so `*.txt` also finds
+`A.TXT`.
 
 ## See Also
 

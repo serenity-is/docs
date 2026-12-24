@@ -19,4 +19,4 @@ public class NavigationHelper
 
 ## See Also
 
-* **Source:** *[NavigationHelper.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/web/Navigation/NavigationHelper.cs)*
+* **Source:** *[NavigationHelper.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Navigation/NavigationHelper.cs)*

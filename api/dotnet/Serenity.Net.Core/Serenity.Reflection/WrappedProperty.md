@@ -29,4 +29,4 @@ Initializes a new instance of the [`WrappedProperty`](./WrappedProperty.md) clas
 ## See Also
 
 * interface [IPropertyInfo](./IPropertyInfo.md)
-* **Source:** *[WrappedProperty.cs](https://github.com/serenity-is/Serenity/blob/139827c0d64d7cacac31f2ec4d72112fcfe40f45/src/core/Reflection/WrappedProperty.cs)*
+* **Source:** *[WrappedProperty.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Reflection/WrappedProperty.cs)*

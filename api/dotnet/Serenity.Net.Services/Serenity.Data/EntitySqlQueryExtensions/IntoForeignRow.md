@@ -29,7 +29,7 @@ The query itself.
 
 ## Remarks
 
-Nested calls to `IntoForeignRow` are not currently supported.
+In a nested call, use the row field of the fields that the outer action receives, as they have the alias of the joined table.
 
 ## See Also
 

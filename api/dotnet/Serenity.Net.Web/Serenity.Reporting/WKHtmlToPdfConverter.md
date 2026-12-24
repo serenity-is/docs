@@ -28,4 +28,4 @@ Initializes a new instance of the [`WKHtmlToPdfConverter`](./WKHtmlToPdfConverte
 ## See Also
 
 * interface [IWKHtmlToPdfConverter](../../Serenity.Net.Services/Serenity.Reporting/IWKHtmlToPdfConverter.md)
-* **Source:** *[WKHtmlToPdfConverter.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/web/Reporting/WKHtmlToPdfConverter.cs)*
+* **Source:** *[WKHtmlToPdfConverter.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Reporting/WKHtmlToPdfConverter.cs)*

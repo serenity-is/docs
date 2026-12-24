@@ -5,7 +5,7 @@ The default [`ILocalTextRegistry`](../Serenity.Abstractions/ILocalTextRegistry.m
 
 ```csharp
 public class LocalTextRegistry : IBaseLanguage, IGetAllTexts, ILanguageFallbacks, 
-    ILocalTextRegistry, IRemoveAll
+    ILocalTextRegistry, IReloadTexts, IRemoveAll
 ```
 
 ## Public Members
@@ -22,7 +22,8 @@ public class LocalTextRegistry : IBaseLanguage, IGetAllTexts, ILanguageFallbacks
 | [GetAllTextKeys](LocalTextRegistry/GetAllTextKeys.md)(…) | Gets all text keys that are currently registered in any language. |
 | [GetAllTexts](LocalTextRegistry/GetAllTexts.md)(…) |  |
 | [GetLanguageFallbacks](LocalTextRegistry/GetLanguageFallbacks.md)(…) |  |
-| [RemoveAll](LocalTextRegistry/RemoveAll.md)() | Removes all cached texts. |
+| [ReloadTexts](LocalTextRegistry/ReloadTexts.md)(…) |  |
+| [RemoveAll](LocalTextRegistry/RemoveAll.md)() | Removes all cached texts. To load them again while the application is used, prefer [`ReloadTexts`](./LocalTextRegistry/ReloadTexts.md), as there are no texts until they are loaded otherwise. |
 | [SetLanguageFallback](LocalTextRegistry/SetLanguageFallback.md)(…) |  |
 | [TryGet](LocalTextRegistry/TryGet.md)(…) | Converts the local text key to its representation in the requested language. Looks up the text in the requested language, its fallbacks, and the invariant language in order. If not found in any, `null` is returned. See [`SetLanguageFallback`](./LocalTextRegistry/SetLanguageFallback.md) for information about language fallbacks. |
 
@@ -37,4 +38,5 @@ This implementation also supports a "pending approval" mode. If your site needs 
 * interface [IBaseLanguage](./IBaseLanguage.md)
 * interface [IGetAllTexts](../Serenity.Abstractions/IGetAllTexts.md)
 * interface [ILanguageFallbacks](../Serenity.Abstractions/ILanguageFallbacks.md)
-* **Source:** *[LocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/LocalTextRegistry.cs)*
+* interface [IReloadTexts](./IReloadTexts.md)
+* **Source:** *[LocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/LocalTextRegistry.cs)*

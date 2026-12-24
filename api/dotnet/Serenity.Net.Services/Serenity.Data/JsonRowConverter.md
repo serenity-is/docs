@@ -24,4 +24,4 @@ public class JsonRowConverter : JsonConverter
 
 ## See Also
 
-* **Source:** *[Newtonsoft.JsonRowConverter.cs](https://github.com/serenity-is/Serenity/blob/842eeed9c1017bb2110e654fdf17bd169a31f7a0/src/services/Entity/Row/Newtonsoft.JsonRowConverter.cs)*
+* **Source:** *[Newtonsoft.JsonRowConverter.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/Row/Newtonsoft.JsonRowConverter.cs)*

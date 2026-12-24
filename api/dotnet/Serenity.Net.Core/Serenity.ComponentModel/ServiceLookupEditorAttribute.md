@@ -29,4 +29,4 @@ public class ServiceLookupEditorAttribute : ServiceLookupEditorBaseAttribute
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
 * class [ServiceLookupEditorBaseAttribute](./ServiceLookupEditorBaseAttribute.md)
-* **Source:** *[ServiceLookupEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/0f59ab4029e52542fa33f98635c200bc56b3773f/src/core/ComponentModel/PropertyGrid/EditorTypes/ServiceLookupEditorAttribute.cs)*
+* **Source:** *[ServiceLookupEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/PropertyGrid/EditorTypes/ServiceLookupEditorAttribute.cs)*

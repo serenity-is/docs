@@ -40,4 +40,4 @@ Initializes a new instance of the [`VariantField`](./VariantField.md) class.
 ## See Also
 
 * class [GenericClassField&lt;TValue&gt;](./GenericClassField-1.md)
-* **Source:** *[VariantField.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Entity/FieldTypes/VariantField.cs)*
+* **Source:** *[VariantField.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/FieldTypes/VariantField.cs)*

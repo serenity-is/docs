@@ -26,4 +26,4 @@ Initializes a new instance of the [`DynamicScriptMiddleware`](./DynamicScriptMid
 
 ## See Also
 
-* **Source:** *[DynamicScriptMiddleware.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/src/web/DynamicScript/DynamicScript/DynamicScriptMiddleware.cs)*
+* **Source:** *[DynamicScriptMiddleware.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/web/DynamicScript/DynamicScript/DynamicScriptMiddleware.cs)*

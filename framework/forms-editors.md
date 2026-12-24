@@ -151,6 +151,8 @@ public int? Score { get; set; }
 
 > Avoid this where possible — option keys and values are not checked. Prefer a typed editor attribute (e.g. `[IntegerEditor(MinValue = 0, MaxValue = 100)]`) which is validated.
 
+When the row and the form set the same option, the one of the form is used.
+
 ### `[EditorCssClass]`
 
 [EditorCssClassAttribute](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/EditorCssClassAttribute.md) adds a CSS class to the editor element itself (as opposed to `[CssClass]`, which targets the field container).

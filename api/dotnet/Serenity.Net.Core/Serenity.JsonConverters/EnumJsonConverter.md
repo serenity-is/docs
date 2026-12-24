@@ -1,7 +1,7 @@
 # EnumJsonConverter class
 **namespace:** *[Serenity.JsonConverters](../README.md#serenity.jsonconverters-namespace)*   **assembly**: *[Serenity.Net.Core](../README.md)*
 
-Serializes enum values as numbers while trying to handle string values when deserializing.
+Serializes enum values as numbers, and as names when they are the keys of a dictionary. Both numbers and names are accepted when deserializing.
 
 ```csharp
 public class EnumJsonConverter : JsonConverterFactory
@@ -18,4 +18,4 @@ public class EnumJsonConverter : JsonConverterFactory
 
 ## See Also
 
-* **Source:** *[EnumJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/da48e7134414eaac42a52818bf0659a95ce23f71/src/core/Json/EnumJsonConverter.cs)*
+* **Source:** *[EnumJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Json/EnumJsonConverter.cs)*

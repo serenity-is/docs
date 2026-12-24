@@ -18,7 +18,7 @@ public interface IUploadStorage
 | [GetFileMetadata](IUploadStorage/GetFileMetadata.md)(…) | Gets metadata dictionary for a file |
 | [GetFiles](IUploadStorage/GetFiles.md)(…) | Gets list of files matching a search pattern |
 | [GetFileSize](IUploadStorage/GetFileSize.md)(…) | Gets the file size. |
-| [GetFileUrl](IUploadStorage/GetFileUrl.md)(…) | Gets the URL for a file. |
+| [GetFileUrl](IUploadStorage/GetFileUrl.md)(…) | Gets the URL for a file, whose parts are encoded, e.g. `%23` for a `#` in its name. |
 | [OpenFile](IUploadStorage/OpenFile.md)(…) | Opens a file stream. The caller should dispose the stream. |
 | [PurgeTemporaryFiles](IUploadStorage/PurgeTemporaryFiles.md)() | Purges temporary files. Only useful for temporary storage. |
 | [SetFileMetadata](IUploadStorage/SetFileMetadata.md)(…) | Sets file metadata for a file |
@@ -26,4 +26,4 @@ public interface IUploadStorage
 
 ## See Also
 
-* **Source:** *[IUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/services/Upload/IUploadStorage.cs)*
+* **Source:** *[IUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Upload/IUploadStorage.cs)*

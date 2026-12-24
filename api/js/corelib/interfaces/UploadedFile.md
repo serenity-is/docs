@@ -2,7 +2,7 @@
 
 # Interface: UploadedFile
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:306](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L306)
+Defined in: [src/ui/helpers/uploadhelper.tsx:308](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L308)
 
 Represents an uploaded file.
 
@@ -12,7 +12,7 @@ Represents an uploaded file.
 
 > `optional` **Filename**: `string`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L310)
+Defined in: [src/ui/helpers/uploadhelper.tsx:312](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L312)
 
 The stored file name.
 
@@ -22,6 +22,6 @@ The stored file name.
 
 > `optional` **OriginalName**: `string`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:314](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L314)
+Defined in: [src/ui/helpers/uploadhelper.tsx:316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L316)
 
 The original file name.

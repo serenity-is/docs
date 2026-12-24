@@ -4,7 +4,7 @@
 
 > **LanguageList** = `object`[]
 
-Defined in: [src/base/localtext.ts:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L152)
+Defined in: [src/base/localtext.ts:154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L154)
 
 List of available languages for the translation UI.
 Each entry pairs a language identifier with its display name.

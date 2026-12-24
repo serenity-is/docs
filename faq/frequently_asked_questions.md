@@ -90,7 +90,7 @@ ___
 
 **How to set current date in a date editor in new record mode:**
 
-Add [DefaultValue("today")] for date, or [DefaultValue("now")] for date time editor in form declaration.
+Add [DefaultValue("today")] for date, or [DefaultValue("now")] for date time editor in form declaration. These only work in forms, not in rows.
 
 > Don't do this in row. It may cause errors.
 

@@ -218,7 +218,9 @@ Both the `ILocalTextRegistry.TryGet` and `ITextLocalizer.TryGet` methods are sup
 
 When a translation is not found in `en-US`, it is acceptable to look for a translation in `en` language, as they are closely related.
 
-Two-letter language IDs (neutral languages) are implicitly language fallbacks of 4 letter country-specific codes. So the `es` language is the language fallback of `es-AR` and, `en` is the language fallback of `en-US` and `en-GB`.
+A language falls back to its ID without the last part. So `es` is the fallback of `es-AR` and `es-419`, and `en` is the fallback of `en-US` and `en-GB`.
+
+An ID with a script has two steps: `zh-Hans-CN` falls back to `zh-Hans`, and then to `zh`.
 
 Invariant language is the final fallback of all languages implicitly.
 
@@ -228,7 +230,7 @@ This is how looking up a translation for a local text key works:
 
 - If the current language has a translation for the key, return it.
 - Check every explicitly defined language fallback for a translation.
-- If language ID is a 4-letter country-specific code, check neutral language for a translation.
+- If the language ID has a region or script, check it again without the last part, e.g. `es` for `es-AR`.
 - Check invariant language for a translation.
 - Return null otherwise
 
@@ -393,6 +395,23 @@ Files in a folder are parsed and added to the registry in their file name order.
 3. `user.texts.invariant.json`
 
 > This order is important as adding a translation in some language with same key overrides prior translation.
+
+### Reloading Texts
+
+When your texts change while the site runs, load them again with the `ReloadTexts` extension method:
+
+```cs
+using Serenity.Localization;
+
+registry.ReloadTexts(() => LoadMyTexts());
+```
+
+`registry` is the `ILocalTextRegistry`, and `LoadMyTexts` is your own method that adds all texts to it.
+
+The default registry keeps returning the old texts until the new ones are ready. So don't call `RemoveAll` first, as your users
+would see text keys while you load.
+
+Reset the dynamic scripts after the texts are loaded, not before.
 
 ## Where JSON Local Texts Live
 

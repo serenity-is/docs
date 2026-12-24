@@ -26,4 +26,4 @@ public class CheckboxFormatterAttribute : CustomFormatterAttribute
 ## See Also
 
 * class [CustomFormatterAttribute](./CustomFormatterAttribute.md)
-* **Source:** *[CheckboxFormatterAttribute.cs](https://github.com/serenity-is/Serenity/blob/febd2e6f618ed78d19dfd2df7ef9a54514fdfc1c/src/core/ComponentModel/Columns/Formatting/BasicFormatterTypes/CheckboxFormatterAttribute.cs)*
+* **Source:** *[CheckboxFormatterAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/Columns/Formatting/BasicFormatterTypes/CheckboxFormatterAttribute.cs)*

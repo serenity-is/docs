@@ -14,7 +14,13 @@ public TAttr? GetAttribute<TAttr>(AttributeOrigin origin = AttributeOrigin.All)
 
 ## Return Value
 
-The attribute of the specified type, or `null` if none is found.
+The attribute of the specified type, or `null` if none is found. When there is more than one, e.g. another editor type than the one of its interface, it is the closest one: one of the property itself, then of its combination attributes, of the properties it overrides, and of the interfaces it implements.
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| AmbiguousMatchException | There is more than one that is equally close. |
 
 ## See Also
 

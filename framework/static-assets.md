@@ -146,7 +146,7 @@ so the lists are combined instead of the parent value being replaced.
 
 Client files are compressed **only on publish**, never during builds, so build times are not affected. Both `gzip` (`.gz`)
 and `brotli` (`.br`) versions are created next to the originals and cached in the `obj` folder, so a republish only
-compresses the files that changed.
+compresses the files that changed. A file counts as changed when its size or date is different, also when it is older than before, e.g. after you update a package.
 
 At runtime `PreCompressedFileProvider`, which `Startup.cs` of both templates passes to `UseStaticFiles`, picks the best variant the browser accepts — `.br` when it supports brotli, otherwise
 `.gz` — and falls back to the original file when no variant exists (e.g. a Visual Studio publish, see below). It also sends

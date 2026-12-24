@@ -24,4 +24,4 @@ public class PreCompressedFileProvider : IFileProvider
 
 ## See Also
 
-* **Source:** *[PreCompressedFileProvider.cs](https://github.com/serenity-is/Serenity/blob/78c3ce92f2c16f828eefb68c92243916a0874d2b/src/web/Mvc/StaticAssets/PreCompressedFileProvider.cs)*
+* **Source:** *[PreCompressedFileProvider.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/StaticAssets/PreCompressedFileProvider.cs)*

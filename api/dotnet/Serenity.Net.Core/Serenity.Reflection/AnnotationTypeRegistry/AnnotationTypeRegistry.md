@@ -1,6 +1,6 @@
 # AnnotationTypeRegistry constructor
 
-The default annotation type registry.
+Creates a new instance.
 
 ```csharp
 public AnnotationTypeRegistry(ITypeSource typeSource)
@@ -10,12 +10,13 @@ public AnnotationTypeRegistry(ITypeSource typeSource)
 | --- | --- |
 | typeSource | The type source. |
 
-## Remarks
+## Exceptions
 
-Creates a new instance.
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | *typeSource* is `null`. |
 
 ## See Also
 
-* interface [IAnnotationTypeRegistry](../IAnnotationTypeRegistry.md)
 * interface [ITypeSource](../../Serenity.Abstractions/ITypeSource.md)
 * class [AnnotationTypeRegistry](../AnnotationTypeRegistry.md)

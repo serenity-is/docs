@@ -32,4 +32,4 @@ Creates a new [`LocalText`](./LocalText.md) instance that contains the specified
 ## See Also
 
 * interface [ILocalText](../Serenity.Localization/ILocalText.md)
-* **Source:** *[LocalText.cs](https://github.com/serenity-is/Serenity/blob/8b1deef9d2e9bd4dbbb9edcc592c19b9e565953f/src/core/Localization/LocalText.cs)*
+* **Source:** *[LocalText.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/LocalText.cs)*

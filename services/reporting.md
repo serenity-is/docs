@@ -100,6 +100,9 @@ checks it on the server. In StartSharp you can also decide in code with an `IRep
 
 [`IExcelExporter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IExcelExporter.md) exports data to an Excel file, deriving columns from a columns type via [`ReportColumnConverter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumnConverter.md). The [`GenerateCsvRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateCsvRequest.md) and [`GenerateExcelFileRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateExcelFileRequest.md) models are the request shapes for the CSV/Excel export endpoints.
 
+Date columns use the date format of the current language, and show the time unless the field is `DateOnly`. Add
+`[DisplayFormat]` to a column to choose another format.
+
 To export a List service without defining a report, use the List export filter. It supports Excel and CSV, applies the
 List's filters and permissions, and has its own row limit. See [Exporting Lists](../grids/exporting.md).
 
@@ -400,7 +403,7 @@ the network.
 
 ### WKHtmlToPdf
 
-[`WKHtmlToPdf`](../api/dotnet/Serenity.Net.Web/Serenity.Reporting/WKHtmlToPdf.md) is the converter class. It implements `IHtmlToPdfOptions` and its `Execute()` method resolves the `ExecutablePath`, builds the wkhtmltopdf command-line arguments from the options (page size/width/height, margins, orientation, DPI, zoom, print media type, background, header/footer HTML, cookies, footer/header replacements, local file access, custom args), runs the process (up to `TimeoutSeconds`, default 300), and reads the generated PDF from a temporary file.
+[`WKHtmlToPdf`](../api/dotnet/Serenity.Net.Web/Serenity.Reporting/WKHtmlToPdf.md) is the converter class. It implements `IHtmlToPdfOptions` and its `Execute()` method resolves the `ExecutablePath`, builds the wkhtmltopdf command-line arguments from the options (page size/width/height, margins, orientation, DPI, zoom, print media type, background, header/footer HTML, cookies, footer/header replacements, local file access, custom args), runs the process (up to `TimeoutSeconds`, default 300, then it is stopped), and reads the generated PDF from a temporary file.
 
 ### WKHtmlToPdfConverter
 

@@ -21,4 +21,4 @@ public class ScriptBundleManager : IScriptBundleManager
 ## See Also
 
 * interface [IScriptBundleManager](./IScriptBundleManager.md)
-* **Source:** *[ScriptBundleManager.cs](https://github.com/serenity-is/Serenity/blob/9a2446d846f519fbbaf51efc2ecb18e288be61be/src/web/Mvc/Bundling/ScriptBundling/ScriptBundleManager.cs)*
+* **Source:** *[ScriptBundleManager.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Bundling/ScriptBundling/ScriptBundleManager.cs)*

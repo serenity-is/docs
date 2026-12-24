@@ -61,7 +61,7 @@ Both option classes share the same shape:
 | `NoMinimize` | `string[]` | Relative paths to exclude from minification. |
 | `UseMinJS` / `UseMinCSS` | `bool?` | Whether an existing `.min.js` / `.min.css` file on disk is used instead of minifying in memory. Defaults to `true`. |
 | `Replacements` | `Dictionary<string, object>` | Placeholder replacements in bundle entries, e.g. `{Development}`. |
-| `ProcessImports` | `bool?` | CSS only. Inline plain relative `@import` statements at the start of a bundle file, with cycle detection and `url(...)` rewriting. Defaults to `true`; external, absolute and conditional imports are left as is. |
+| `ProcessImports` | `bool?` | CSS only. Inline relative `@import` statements at the start of a bundle file, with cycle detection and `url(...)` rewriting. One with a condition, e.g. `print` or `layer(base)`, is put in a block with that condition. External and absolute imports are moved to the top of the bundle, as browsers ignore them elsewhere. Defaults to `true`. |
 | `DedupImports` | `bool?` | CSS only. When `true`, a file imported multiple times is embedded only at its first import position. Defaults to `false` (browser behavior: embed at each position). |
 
 ### Bundle entries
@@ -69,12 +69,12 @@ Both option classes share the same shape:
 Each entry in a `Bundles` list can be:
 
 - An **app-relative file path**, e.g. `~/esm/bundles/script.bundle.js`. The file is read from the web root, optionally minified, and included.
-- A **dynamic script reference**, e.g. `dynamic://ColumnAndFormBundle`. The named dynamic script's output is included in the bundle, and the parts of it the current user cannot access are left out (see [ConcatenatedScript](dynamic-scripts/readme.md#concatenatedscript)), so a bundle gives each user the parts they can use, and its cache suffix follows the set of parts it contains.
+- A **dynamic script reference**, e.g. `dynamic://ColumnAndFormBundle`. The named dynamic script's output is included in the bundle, and the parts of it the current user cannot access are left out (see [ConcatenatedScript](dynamic-scripts/readme.md#concatenatedscript)), so a bundle gives each user the parts they can use, and its cache suffix follows the set of parts it contains. Don't put lookups or other scripts with data of your users in a bundle: they change often, and each change makes everybody download the whole bundle again.
 - A **bundle include**, e.g. `dynamic://Bundle.OtherBundle` (for scripts) or `dynamic://CssBundle.OtherBundle` (for CSS) — includes another bundle's contents inline.
 
 Two special placeholders are supported in entries:
 
-- `{version}` — expanded to the latest versioned file matching the pattern in the same folder (e.g. `~/Scripts/serenity.core.{version}.js` picks the highest version number).
+- `{version}` — expanded to the latest versioned file matching the pattern in the same folder (e.g. `~/Scripts/serenity.core.{version}.js` picks the highest version number). The text after it must match, too, e.g. `jquery-{version}.min.js` only finds the `.min.js` files if there are any.
 - `{.rtl}` — used by CSS bundles for right-to-left variants. The CSS bundle manager automatically creates a `<key>.rtl` bundle from any bundle whose entries contain `{.rtl}`, replacing the placeholder with `.rtl` for the RTL variant and removing it for the LTR variant.
 
 ## Registration
@@ -132,7 +132,7 @@ Two implementations ship with the framework:
 - [`NuglifyMinifier`](../api/dotnet/Serenity.Net.Web/Serenity.Web/NuglifyMinifier.md) — uses the NUglify library (a .NET port of UglifyJS/CleanCSS).
 - `EsBuildMinifier` — uses the esbuild CLI (downloaded on demand). This is the default registered by `AddCssBundling()` / `AddScriptBundling()` in current templates.
 
-The download is checked and kept in the `Serenity/esbuild` folder of the local application data of the user that runs your site. A temporary folder is used if that one can't be written.
+The download is checked and kept in the `Serenity/esbuild` folder of the local application data of the user that runs your site. A temporary folder is used if that one can't be written. If your server can't reach the internet, your scripts and styles are served without being minified, and the download is tried again after 5 minutes.
 
 Because the minifiers are registered through `TryAddSingleton`, you can replace them by registering your own `IScriptMinifier` / `ICssMinifier` before calling the bundling extensions.
 
@@ -148,7 +148,7 @@ This is what makes the browser fetch the new file after you deploy a change: the
 
 ### CDN support
 
-`ContentHashCache` also reads a `CDNSettings` options class (section key `CDN`). When enabled, it rewrites matching content URLs to a CDN root (`Url` for HTTP, `HttpsUrl` for HTTPS), with `Include` / `Exclude` glob patterns controlling which files go to the CDN.
+`ContentHashCache` also reads the `ContentHashCache.CDNSettings` options class. Bind it to a section of your settings in `Startup.cs`, e.g. `services.Configure<ContentHashCache.CDNSettings>(Configuration.GetSection("CDNSettings"))`. When enabled, it rewrites matching content URLs to a CDN root (`Url` for HTTP, `HttpsUrl` for HTTPS), with `Include` / `Exclude` glob patterns controlling which files go to the CDN. `*` doesn't match a folder separator, so use `**` for files in subfolders.
 
 ## Layout CSS and Script Files
 

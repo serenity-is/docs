@@ -26,6 +26,8 @@ var customers = query.ListProjected(connection,
 
 The selector can create an anonymous type, call a result constructor, or use an object initializer. Its result must be flat: nested result objects are not materialized. Map nested shapes from the returned values after the query completes.
 
+A member can have another type than its field, e.g. `long` or `decimal?` for an `int` column. A value that doesn't fit, such as 1.5 for an `int`, is an error.
+
 `QueryProjected` returns an `IEnumerable<TResult>` and buffers by default. Pass `buffered: false` to stream rows; in that case, the database reader remains open until enumeration finishes or its enumerator is disposed. `ListProjected` always returns a materialized `List<TResult>`.
 
 Selectors can read a mapped foreign-row path when its row-valued property uses [`ForeignRow`](../../api/dotnet/Serenity.Net.Services/Serenity.Data.Mapping/ForeignRowAttribute.md), for example `customer.Manager!.Name`. The corresponding foreign-key join is included as needed.
@@ -84,6 +86,9 @@ var second = reusable.List(connection,
 ```
 
 The source query must be a root query with no existing `SELECT` columns. Supply parameter values for each execution; per-call values override matching query parameters for that execution without changing the query's stored parameter values.
+
+`ListProjected` and `QueryProjected` prepare the selector again on each call, which takes less than a millisecond. That doesn't matter for a page or a service,
+but use `AsReusableProjected` and keep its result when you run the same projection many times, e.g. in a loop.
 
 The reusable projection supports `Query` and `List`, plus `QueryAsync` and `ListAsync`. `Query` buffers by default; set `buffered: false` to stream. The async query method returns an `IAsyncEnumerable<TResult>`, while the async list method buffers into a list. The direct projection extensions also provide `ListProjectedAsync` and `QueryProjectedAsync`.
 

@@ -39,6 +39,19 @@ var size = property.GetPropertyAttribute<SizeAttribute>()?.Value;
 foreach (var column in property.GetPropertyAttributes<ColumnAttribute>()) { /* ... */ }
 ```
 
+When a property has more than one attribute of the kind you ask for, e.g. two editor types, `GetPropertyAttribute` returns the closest one:
+
+1. The property's own attribute.
+2. One from its combination attributes.
+3. One from the property that it overrides.
+4. One from an interface that it implements.
+
+So you can replace the editor or formatter of a base class by putting another one on your property. Two attributes that are
+equally close give an `AmbiguousMatchException`.
+
+This is for attributes of different types. When the base class and a combination attribute have the same type, e.g. `[Size]`, the
+one of the base class is used, as in the first rule above. Put it on the property itself to change it.
+
 The RowFields source generator (StartSharp) applies the same resolution for `[IdProperty]`, `[NameProperty]`, `[Column]` and `[Size]`, so generated code matches what the runtime resolves.
 
 ## `AttributeOrigin`

@@ -23,4 +23,4 @@ public sealed class LookupScriptAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LookupScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/core/ComponentModel/Extensibility/LookupScriptAttribute.cs)*
+* **Source:** *[LookupScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/Extensibility/LookupScriptAttribute.cs)*

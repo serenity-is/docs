@@ -40,4 +40,4 @@ Initializes a new instance of the [`StringField`](./StringField.md) class.
 ## See Also
 
 * class [GenericClassField&lt;TValue&gt;](./GenericClassField-1.md)
-* **Source:** *[StringField.cs](https://github.com/serenity-is/Serenity/blob/a75b99310ca194a360f1da1b131f539fd279c957/src/services/Entity/FieldTypes/StringField.cs)*
+* **Source:** *[StringField.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/FieldTypes/StringField.cs)*

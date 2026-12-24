@@ -18,4 +18,4 @@ public interface ILayoutScriptFileProvider
 
 ## See Also
 
-* **Source:** *[LayoutScriptFileProvider.cs](https://github.com/serenity-is/Serenity/blob/7ad755dabcded95ce7a7bf92731e81be0b506a07/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileProvider.cs)*
+* **Source:** *[LayoutScriptFileProvider.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileProvider.cs)*

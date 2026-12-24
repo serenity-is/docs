@@ -435,7 +435,8 @@ The [ISqlDialect](../../api/dotnet/Serenity.Net.Services/Serenity.Data/ISqlDiale
 
 For an expression dialect to match a connection dialect, it should start with the `ServerType` and/or the class name of the connection dialect (e.g. SqlServer2012Dialect).
 
-If multiple dialect types match a targeted expression, the one with the longest name wins.
+If multiple dialect types match a targeted expression, the one with the longest name wins. A named dialect, e.g. `Postgres`, always
+wins over a negated one, e.g. `!SqlServer`.
 
 Let's say we wrote these two expressions:
 
@@ -741,4 +742,5 @@ var query = new SqlQuery()
         (managerFields, q) => q.Select(managerFields.ID));
 ```
 
-The query's `INTO` row must be set before `IntoForeignRow` is called, and the foreign row field must identify a valid foreign key and join. `IntoForeignRow` supports selecting one joined row at a time; nested calls are not currently supported. See [Entity SQL Projections](entity-projections.md) for projecting a flat result from a mapped foreign-row path.
+The query's `INTO` row must be set before `IntoForeignRow` is called, and the foreign row field must identify a valid foreign key and join. You can call `IntoForeignRow` again
+inside the callback to load a row of that row, e.g. the manager of the manager. See [Entity SQL Projections](entity-projections.md) for projecting a flat result from a mapped foreign-row path.

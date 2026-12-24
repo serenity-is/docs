@@ -23,6 +23,7 @@ public sealed class GuidField : GenericValueField<Guid>
 | --- | --- |
 | [GuidField](GuidField/GuidField.md)(…) | Field with a Guid value. |
 | static [Factory](GuidField/Factory.md)(…) | Static factory for field, for backward compatibility, avoid using. |
+| override [AsSqlValue](GuidField/AsSqlValue.md)(…) |  |
 | override [ConvertValue](GuidField/ConvertValue.md)(…) | Converts the value. |
 | override [GetFromReader](GuidField/GetFromReader.md)(…) | Gets field value from a data reader. |
 | override [ValueFromJson](GuidField/ValueFromJson.md)(…) | Deserializes this field's value from JSON. (2 methods) |
@@ -35,4 +36,4 @@ Initializes a new instance of the [`GuidField`](./GuidField.md) class.
 ## See Also
 
 * class [GenericValueField&lt;TValue&gt;](./GenericValueField-1.md)
-* **Source:** *[GuidField.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/services/Entity/FieldTypes/GuidField.cs)*
+* **Source:** *[GuidField.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/FieldTypes/GuidField.cs)*

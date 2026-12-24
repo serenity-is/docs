@@ -17,6 +17,7 @@ public class ValidateRangeAttribute : RangeAttribute, IClientValidationRule, IHa
 | [RuleParams](ValidateRangeAttribute/RuleParams.md) { get; } |  |
 | [Side](ValidateRangeAttribute/Side.md) { get; set; } |  |
 | [TextKey](ValidateRangeAttribute/TextKey.md) { get; set; } |  |
+| override [IsValid](ValidateRangeAttribute/IsValid.md)(…) |  |
 | const [Key](ValidateRangeAttribute/Key.md) | The type key of the class of the rule on the client side, i.e. `Serenity.RangeValidationRule`. |
 
 ## Protected Members
@@ -29,4 +30,4 @@ public class ValidateRangeAttribute : RangeAttribute, IClientValidationRule, IHa
 
 * interface [IClientValidationRule](./IClientValidationRule.md)
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ValidateRangeAttribute.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ValidateRangeAttribute.cs)*
+* **Source:** *[ValidateRangeAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/Validation/ValidateRangeAttribute.cs)*

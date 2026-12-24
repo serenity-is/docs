@@ -31,4 +31,4 @@ Initializes a new instance of the [`DialectExpressionSelector`](./DialectExpress
 
 ## See Also
 
-* **Source:** *[DialectExpressionSelector.cs](https://github.com/serenity-is/Serenity/blob/db964a13b4fda069b8f062c45bd5e9303487dc45/src/services/Entity/Row/DialectExpressionSelector.cs)*
+* **Source:** *[DialectExpressionSelector.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/Row/DialectExpressionSelector.cs)*

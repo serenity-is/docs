@@ -15,7 +15,8 @@ public class TemporaryFileInfo
 | [CreationTime](TemporaryFileInfo/CreationTime.md) { get; set; } | Gets or sets the creation time of the file. |
 | [FullName](TemporaryFileInfo/FullName.md) { get; set; } | Gets or sets the full name of the file, including its directory. |
 | [Name](TemporaryFileInfo/Name.md) { get; set; } | Gets or sets the name of the file. |
+| [Size](TemporaryFileInfo/Size.md) { get; set; } | Gets or sets the size of the file in bytes, or null if it isn't known without asking for each file. |
 
 ## See Also
 
-* **Source:** *[TemporaryFileInfo.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/IO/TemporaryFileInfo.cs)*
+* **Source:** *[TemporaryFileInfo.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/core/IO/TemporaryFileInfo.cs)*

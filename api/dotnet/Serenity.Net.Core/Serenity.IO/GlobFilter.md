@@ -16,4 +16,4 @@ public class GlobFilter
 
 ## See Also
 
-* **Source:** *[GlobFilter.cs](https://github.com/serenity-is/Serenity/blob/9629a5e20ce16af3ed8fa28fe13e1aa9affefefd/src/core/IO/GlobFilter.cs)*
+* **Source:** *[GlobFilter.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/IO/GlobFilter.cs)*

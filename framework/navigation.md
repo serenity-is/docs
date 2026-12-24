@@ -64,6 +64,9 @@ The title is the part after the last slash, and the category is everything befor
 
 The `order` argument controls the position among siblings. Items with the same order are resolved to unique values by the navigation helper, so you don't have to worry about exact gaps.
 
+A menu that has no `NavigationMenu` attribute of its own takes the smallest order of its links. Add the attribute to set its
+place yourself.
+
 ## Permissions
 
 Each navigation item can have a `permission`. When the current user doesn't have that permission, the item (and its children) are hidden from the menu:

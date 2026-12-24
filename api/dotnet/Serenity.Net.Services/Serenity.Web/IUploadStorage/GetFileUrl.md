@@ -1,6 +1,6 @@
 # IUploadStorage.GetFileUrl method
 
-Gets the URL for a file.
+Gets the URL for a file, whose parts are encoded, e.g. `%23` for a `#` in its name.
 
 ```csharp
 public string GetFileUrl(string path)

@@ -20,4 +20,4 @@ public static class JsonLocalTextRegistration
 
 ## See Also
 
-* **Source:** *[JsonLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/78c3ce92f2c16f828eefb68c92243916a0874d2b/src/core/Localization/JsonLocalTextRegistration.cs)*
+* **Source:** *[JsonLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/JsonLocalTextRegistration.cs)*

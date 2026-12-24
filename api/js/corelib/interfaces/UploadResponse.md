@@ -2,7 +2,7 @@
 
 # Interface: UploadResponse
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:358](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L358)
+Defined in: [src/ui/helpers/uploadhelper.tsx:360](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L360)
 
 The response returned by a file upload service.
 
@@ -30,7 +30,7 @@ Error information when the request failed; `undefined` on success.
 
 > **Height**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:378](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L378)
+Defined in: [src/ui/helpers/uploadhelper.tsx:380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L380)
 
 The image height.
 
@@ -40,7 +40,7 @@ The image height.
 
 > **IsImage**: `boolean`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:370](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L370)
+Defined in: [src/ui/helpers/uploadhelper.tsx:372](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L372)
 
 Whether the file is an image.
 
@@ -50,7 +50,7 @@ Whether the file is an image.
 
 > **Size**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:366](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L366)
+Defined in: [src/ui/helpers/uploadhelper.tsx:368](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L368)
 
 The file size in bytes.
 
@@ -60,7 +60,7 @@ The file size in bytes.
 
 > **TemporaryFile**: `string`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:362](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L362)
+Defined in: [src/ui/helpers/uploadhelper.tsx:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L364)
 
 The temporary file name.
 
@@ -70,6 +70,6 @@ The temporary file name.
 
 > **Width**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:374](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L374)
+Defined in: [src/ui/helpers/uploadhelper.tsx:376](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L376)
 
 The image width.

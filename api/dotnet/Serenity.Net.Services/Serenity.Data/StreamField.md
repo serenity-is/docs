@@ -42,4 +42,4 @@ Initializes a new instance of the [`StreamField`](./StreamField.md) class.
 ## See Also
 
 * class [GenericClassField&lt;TValue&gt;](./GenericClassField-1.md)
-* **Source:** *[StreamField.cs](https://github.com/serenity-is/Serenity/blob/6e3d9856e875cdcea9be4e3e44edef50facbe8f3/src/services/Entity/FieldTypes/StreamField.cs)*
+* **Source:** *[StreamField.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/FieldTypes/StreamField.cs)*

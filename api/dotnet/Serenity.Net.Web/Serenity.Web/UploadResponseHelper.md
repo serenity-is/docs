@@ -18,4 +18,4 @@ public static class UploadResponseHelper
 
 ## See Also
 
-* **Source:** *[UploadResponseHelper.cs](https://github.com/serenity-is/Serenity/blob/1de08b61ee0d23da60ecab24284e168754583b61/src/web/Upload/UploadResponseHelper.cs)*
+* **Source:** *[UploadResponseHelper.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Upload/UploadResponseHelper.cs)*

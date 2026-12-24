@@ -20,7 +20,7 @@ public static class StringHelper
 | static [Join](StringHelper/Join.md)(…) | Joins two strings conditionally, by putting separator between if both are non empty |
 | static [JoinNonEmpty](StringHelper/JoinNonEmpty.md)(…) | Joins strings conditionally, by putting separator between if both are non empty or null (2 methods) |
 | static [QuoteString](StringHelper/QuoteString.md)(…) | Quotes a string. |
-| static [RemoveDiacritics](StringHelper/RemoveDiacritics.md)(…) | Removes the diacritic characters from string by replacing them with ASCII versions. |
+| static [RemoveDiacritics](StringHelper/RemoveDiacritics.md)(…) | Removes the diacritic characters from string by replacing them with ASCII versions. The marks that are a part of the word itself are kept, e.g. the vowel signs of Hindi and Thai. |
 | static [SafeSubstring](StringHelper/SafeSubstring.md)(…) | A substring function that doesn't raise out of bound errors or null reference exception. |
 | static [SanitizeFilename](StringHelper/SanitizeFilename.md)(…) | Sanitizes the filename by removing diacritics, ı with i and replacing any invalid filename characters with underscore. |
 | static [SanitizeFilePath](StringHelper/SanitizeFilePath.md)(…) | Sanitizes the path by removing diacritics (ü with u, ı with i etc.) and replacing any invalid file path characters with underscore. |
@@ -34,4 +34,4 @@ public static class StringHelper
 
 ## See Also
 
-* **Source:** *[StringHelper.cs](https://github.com/serenity-is/Serenity/blob/e73171eee74614aa99e4aa58e4dc02b46e012d0d/src/core/Helpers/StringHelper.cs)*
+* **Source:** *[StringHelper.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Helpers/StringHelper.cs)*

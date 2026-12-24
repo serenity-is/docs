@@ -20,4 +20,4 @@ public static class SqlMapper
 
 ## See Also
 
-* **Source:** *[DapperCore.cs](https://github.com/serenity-is/Serenity/blob/a44cc9bada51404d7ae45640390b774709c93742/src/services/Data/SqlHelpers/DapperCore.cs)*
+* **Source:** *[DapperCore.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Data/SqlHelpers/DapperCore.cs)*

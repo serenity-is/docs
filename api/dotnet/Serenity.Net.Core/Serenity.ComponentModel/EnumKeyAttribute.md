@@ -22,4 +22,4 @@ public class EnumKeyAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[EnumKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/bcd0febea28dce21b414d86ef3034eeda072130a/src/core/ComponentModel/Extensibility/EnumKeyAttribute.cs)*
+* **Source:** *[EnumKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/Extensibility/EnumKeyAttribute.cs)*

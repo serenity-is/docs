@@ -15,4 +15,4 @@ public static class NestedPermissionKeyRegistration
 
 ## See Also
 
-* **Source:** *[NestedPermissionKeyRegistration.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/NestedPermissionKeyRegistration.cs)*
+* **Source:** *[NestedPermissionKeyRegistration.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/NestedPermissionKeyRegistration.cs)*

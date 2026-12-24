@@ -1,6 +1,6 @@
 # UploadOptions.DefaultImageExtensions field
 
-Default list of image extensions: ".gif;.jpg;.jpeg;.png;"
+Default list of image extensions: ".gif;.jpg;.jpeg;.png;.webp;"
 
 ```csharp
 public static string DefaultImageExtensions;

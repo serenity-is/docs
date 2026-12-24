@@ -17,4 +17,4 @@ public static class UploadFormatting
 
 ## See Also
 
-* **Source:** *[UploadFormatting.cs](https://github.com/serenity-is/Serenity/blob/1a8f0b8d86a82010fb35e1c2b9f853493e7f539f/src/services/Upload/UploadFormatting.cs)*
+* **Source:** *[UploadFormatting.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Upload/UploadFormatting.cs)*

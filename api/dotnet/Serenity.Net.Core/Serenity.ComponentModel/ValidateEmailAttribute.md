@@ -31,4 +31,4 @@ public class ValidateEmailAttribute : DataTypeAttribute, IClientValidationRule, 
 
 * interface [IClientValidationRule](./IClientValidationRule.md)
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ValidateEmailAttribute.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ValidateEmailAttribute.cs)*
+* **Source:** *[ValidateEmailAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/Validation/ValidateEmailAttribute.cs)*

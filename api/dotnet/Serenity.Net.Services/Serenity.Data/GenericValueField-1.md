@@ -39,4 +39,4 @@ public abstract class GenericValueField<TValue> : Field, IEnumTypeField
 
 * class [Field](./Field.md)
 * interface [IEnumTypeField](./IEnumTypeField.md)
-* **Source:** *[GenericValueField.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Entity/FieldTypes/GenericValueField.cs)*
+* **Source:** *[GenericValueField.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/FieldTypes/GenericValueField.cs)*

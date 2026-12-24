@@ -42,4 +42,4 @@ Initializes a new instance of the [`LocalTextDataScript`](./LocalTextDataScript.
 
 * class [DataScript&lt;TData&gt;](../../Serenity.Net.Services/Serenity.Web/DataScript-1.md)
 * interface [ICacheSuffix](../../Serenity.Net.Core/Serenity.Web/ICacheSuffix.md)
-* **Source:** *[LocalTextDataScript.cs](https://github.com/serenity-is/Serenity/blob/ced4bb66b04b291f55f1b3c0f9bcae353e46de23/src/web/DynamicScript/DynamicScriptTypes/LocalTextDataScript.cs)*
+* **Source:** *[LocalTextDataScript.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/web/DynamicScript/DynamicScriptTypes/LocalTextDataScript.cs)*

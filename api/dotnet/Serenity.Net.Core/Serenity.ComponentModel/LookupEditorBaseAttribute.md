@@ -56,4 +56,4 @@ Initializes a new instance of the [`LookupEditorBaseAttribute`](./LookupEditorBa
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[LookupEditorBaseAttribute.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/ComponentModel/PropertyGrid/EditorTypes/LookupEditorBaseAttribute.cs)*
+* **Source:** *[LookupEditorBaseAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/PropertyGrid/EditorTypes/LookupEditorBaseAttribute.cs)*

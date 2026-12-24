@@ -34,4 +34,4 @@ Initializes a new instance of the [`DoubleField`](./DoubleField.md) class.
 ## See Also
 
 * class [GenericValueField&lt;TValue&gt;](./GenericValueField-1.md)
-* **Source:** *[DoubleField.cs](https://github.com/serenity-is/Serenity/blob/3a0ddd0c4d93152f7c17ac1d2b1dd87cd4cb9d2e/src/services/Entity/FieldTypes/DoubleField.cs)*
+* **Source:** *[DoubleField.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/FieldTypes/DoubleField.cs)*

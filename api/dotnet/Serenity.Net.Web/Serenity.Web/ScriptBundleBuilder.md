@@ -36,4 +36,4 @@ Initializes a new instance of the [`ScriptBundleBuilder`](./ScriptBundleBuilder.
 ## See Also
 
 * interface [IScriptBundleBuilder](./IScriptBundleBuilder.md)
-* **Source:** *[ScriptBundleBuilder.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/web/Mvc/Bundling/ScriptBundling/ScriptBundleBuilder.cs)*
+* **Source:** *[ScriptBundleBuilder.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/web/Mvc/Bundling/ScriptBundling/ScriptBundleBuilder.cs)*

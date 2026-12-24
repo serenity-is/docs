@@ -4,7 +4,7 @@
 
 > **disableSelection**(`target`): `void`
 
-Defined in: [src/core/util.tsx:163](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L163)
+Defined in: [src/core/util.tsx:168](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L168)
 
 Disables text selection on the target element.
 

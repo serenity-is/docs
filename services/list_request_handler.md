@@ -536,6 +536,15 @@ calculating totals from the loaded page. Clients detect support with the `Aggreg
 `ListResponse<T>.Entities` converts any assigned `IList` into a `List<T>`, so a behavior that already counted the rows can
 supply the totals and avoid a second count.
 
+Grouping has limits, so that one request can't use too much time and memory:
+
+- You can group by up to 13 fields. A request with more gets an error.
+- A level with more than 5,000 groups is left out, and `More` of the groups above it is true.
+- All groups together can have up to 500,000 values, which are their counts and aggregates. A level that would pass this is left out too.
+
+A list that `Serenity.Pro.Extensions` serves from memory also has a time limit. It ends with an error when filtering and sorting take
+more than 10 seconds. Change it with `InMemoryServiceAdapterOptions.MaxDuration`, where zero means no limit.
+
 On the client, `RemoteView.serverAggregates` asks for these values and uses them for the footer and group totals — see
 [RemoteView and Data Management](../grids/remoteview.md#server-side-aggregates).
 
@@ -665,6 +674,9 @@ another one (for example an entity query of a data source):
 | `Behaviors` | Through a generic list handler with the entity's list behaviors. |
 | `Unfiltered` | From its table and joins, with its permissions but without the list handler/behavior filters. Don't use it for rows that must be filtered, e.g. multi-tenant ones. |
 | `Disabled` | The entity can't be used by such a consumer. |
+
+Such a consumer checks the read permission of the row, but it doesn't call your endpoint. If only the endpoint checks who can read the
+row, set `Disabled` on it.
 
 ## See Also
 

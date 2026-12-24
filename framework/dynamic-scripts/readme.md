@@ -269,6 +269,9 @@ This is the base class used by auto-generated row lookups and by custom lookups 
 
 [`DistinctValuesScript<TRow>`](../../api/dotnet/Serenity.Net.Web/Serenity.Web/DistinctValuesScript-1/DistinctValuesScript.md) is a `LookupScript` subclass that returns the distinct values of a single row field. It is created automatically for properties marked with `[DistinctValuesEditor]` (see `DistinctValuesRegistration` below) and registers under a key like `Distinct.<LocalTextPrefix>.<PropertyName>`. Its items are `{ v: <value> }` objects, so both `IdField` and `TextField` are `v`.
 
+A user needs the read permission of the field to get the values, and the read permission of the row too. If you set another permission
+on the editor, or in your own registration code, only that one is checked.
+
 ### `LocalTextScript` and `LocalTextDataScript`
 
 [`LocalTextScript`](../../api/dotnet/Serenity.Net.Web/Serenity.Web/LocalTextScript.md) is the dynamic script behind the `@Html.LocalTextScript(package)` helper. It implements `INamedDynamicScript` and registers under `LocalText.<package>.<languageId>.<Public|Pending>`. It serializes the local texts matching a package's include pattern as a nested JSON object. `GetScriptName` and `GetLocalTextPackageScript` are static helpers for building the name/content.

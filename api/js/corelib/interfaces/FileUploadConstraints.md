@@ -2,7 +2,7 @@
 
 # Interface: FileUploadConstraints
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:386](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L386)
+Defined in: [src/ui/helpers/uploadhelper.tsx:390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L390)
 
 Constraints for validating uploaded files.
 
@@ -16,7 +16,7 @@ Constraints for validating uploaded files.
 
 > `optional` **allowNonImage**: `boolean`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:414](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L414)
+Defined in: [src/ui/helpers/uploadhelper.tsx:418](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L418)
 
 Whether non-image files are allowed.
 
@@ -26,7 +26,7 @@ Whether non-image files are allowed.
 
 > `optional` **maxHeight**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:402](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L402)
+Defined in: [src/ui/helpers/uploadhelper.tsx:406](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L406)
 
 The maximum image height.
 
@@ -36,7 +36,7 @@ The maximum image height.
 
 > `optional` **maxSize**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L410)
+Defined in: [src/ui/helpers/uploadhelper.tsx:414](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L414)
 
 The maximum file size in bytes.
 
@@ -46,7 +46,7 @@ The maximum file size in bytes.
 
 > `optional` **maxWidth**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:394](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L394)
+Defined in: [src/ui/helpers/uploadhelper.tsx:398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L398)
 
 The maximum image width.
 
@@ -56,7 +56,7 @@ The maximum image width.
 
 > `optional` **minHeight**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L398)
+Defined in: [src/ui/helpers/uploadhelper.tsx:402](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L402)
 
 The minimum image height.
 
@@ -66,7 +66,7 @@ The minimum image height.
 
 > `optional` **minSize**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:406](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L406)
+Defined in: [src/ui/helpers/uploadhelper.tsx:410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L410)
 
 The minimum file size in bytes.
 
@@ -76,7 +76,7 @@ The minimum file size in bytes.
 
 > `optional` **minWidth**: `number`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L390)
+Defined in: [src/ui/helpers/uploadhelper.tsx:394](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L394)
 
 The minimum image width.
 
@@ -86,6 +86,6 @@ The minimum image width.
 
 > `optional` **originalNameProperty**: `string`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:418](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L418)
+Defined in: [src/ui/helpers/uploadhelper.tsx:422](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L422)
 
 The name of the property holding the original file name.

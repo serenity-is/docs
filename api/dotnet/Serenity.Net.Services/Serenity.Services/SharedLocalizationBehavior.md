@@ -41,4 +41,4 @@ public class SharedLocalizationBehavior : BaseSaveDeleteBehaviorAsync, IDeleteBe
 * interface [IRetrieveBehaviorAsync](./IRetrieveBehaviorAsync.md)
 * interface [IRetrieveBehaviorSync](./IRetrieveBehaviorSync.md)
 * interface [ISaveBehaviorSync](./ISaveBehaviorSync.md)
-* **Source:** *[SharedLocalizationBehavior.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/Localization/SharedLocalizationBehavior.cs)*
+* **Source:** *[SharedLocalizationBehavior.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/RequestHandlers/IntegratedFeatures/Localization/SharedLocalizationBehavior.cs)*

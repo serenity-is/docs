@@ -9,7 +9,7 @@ public static string FormatValue(object? value, bool escapeFormulas = true)
 | parameter | description |
 | --- | --- |
 | value | The value. |
-| escapeFormulas | Whether to put a ' before a text that a spreadsheet would run as a formula. |
+| escapeFormulas | Whether to put a ' before a text that a spreadsheet would run as a formula, see [`EscapeFormula`](./EscapeFormula.md). |
 
 ## Return Value
 

@@ -13,6 +13,7 @@ public static class Validation
 | --- | --- |
 | const [InvalidResetToken](TextKeys.Validation/InvalidResetToken.md) | Your token to reset your password is invalid or has expired! |
 | const [MinRequiredPasswordLength](TextKeys.Validation/MinRequiredPasswordLength.md) | The password must contain at least {0} characters. |
+| const [NewPasswordSameAsOld](TextKeys.Validation/NewPasswordSameAsOld.md) | The new password must be different from the current one. |
 | const [PasswordConfirmMismatch](TextKeys.Validation/PasswordConfirmMismatch.md) | The passwords you entered don't match! |
 | const [PasswordManagedByDirectory](TextKeys.Validation/PasswordManagedByDirectory.md) | You sign in with the password of your organization, so it can't be changed here. |
 | const [PasswordStrengthRequireDigit](TextKeys.Validation/PasswordStrengthRequireDigit.md) | Password must contain a digit (0-9). |

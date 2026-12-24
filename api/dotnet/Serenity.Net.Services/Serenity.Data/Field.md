@@ -27,6 +27,7 @@ public abstract class Field : IFieldWithJoinInfo
 | [Index](Field/Index.md) { get; } | Gets the index. |
 | [InsertPermission](Field/InsertPermission.md) { get; set; } | Gets or sets the insert permission. |
 | [IsLookup](Field/IsLookup.md) { get; } | Gets if this field is one with a LookupInclude attribute or an ID or Name field. |
+| [IsReadPermissionInherited](Field/IsReadPermissionInherited.md) { get; } | Gets whether [`ReadPermission`](./Field/ReadPermission.md) is only the one of the source of a joined field, see [`OriginAttribute`](../Serenity.Data.Mapping/OriginAttribute.md), as neither the field nor its row has one for it. Unlike a permission of its own, it doesn't open the field to a user who only has the lookup permission of the row. |
 | [Join](Field/Join.md) { get; } | Gets the join. |
 | [JoinAlias](Field/JoinAlias.md) { get; } | Gets the join alias. |
 | [MinSelectLevel](Field/MinSelectLevel.md) { get; set; } | Gets or sets the minimum select level. |

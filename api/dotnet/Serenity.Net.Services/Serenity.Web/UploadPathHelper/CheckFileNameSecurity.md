@@ -1,6 +1,6 @@
 # UploadPathHelper.CheckFileNameSecurity method
 
-Checks file name security, e.g. it is a relative file (not rooted) that does not contain ".." etc., and that no part of it ends with a dot or space, as Windows ignores them, so the same file would have more than one name.
+Checks file name security, e.g. it is a relative file (not rooted) that does not contain ".." etc., and that no part of it ends with a dot or white space, as Windows ignores dots and spaces there, and some storages other white space too, so the same file would have more than one name.
 
 ```csharp
 public static void CheckFileNameSecurity(string path)

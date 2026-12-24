@@ -19,4 +19,4 @@ public static class ReportingServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[ReportingServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/1c565a8faeb060a2feb360f782a26353101f66c3/common-features/src/extensions/Modules/Reporting/ReportingServiceCollectionExtensions.cs)*
+* **Source:** *[ReportingServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Reporting/ReportingServiceCollectionExtensions.cs)*

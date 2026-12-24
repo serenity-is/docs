@@ -23,7 +23,7 @@ The number of affected rows.
 
 ## Remarks
 
-A native dialect-specific upsert is used when supported. Otherwise, and for a null key in PostgreSQL, SQLite and MySQL whose unique indexes ignore nulls, this method falls back to separate UPDATE and INSERT statements. That compatibility fallback is not atomic, so concurrent calls can race; there is no generic way to make this fallback atomic across dialects. Prefer a dialect with native upsert support when atomicity is required. The fallback reports one affected row for a successful logical upsert, and uses that value when checking *expectedRows*. Key matching is null-safe, so a null key value matches another null key value. In MySQL the statement fails when another record has the same value in a different unique index.
+A native dialect-specific upsert is used when supported. Otherwise, and for a null key in PostgreSQL, SQLite and MySQL whose unique indexes ignore nulls, this method falls back to separate UPDATE and INSERT statements. That compatibility fallback is not atomic, so concurrent calls can race; there is no generic way to make this fallback atomic across dialects. Prefer a dialect with native upsert support when atomicity is required. The fallback reports one affected row for a successful logical upsert, and uses that value when checking *expectedRows*. Key matching is null-safe, so a null key value matches another null key value. When several records of these databases have the null key, an exception is thrown and none of them is changed. In MySQL the statement fails when another record has the same value in a different unique index.
 
 ## See Also
 

@@ -223,6 +223,7 @@
 | enum [SignUpMode](./Serenity.Extensions/SignUpMode.md) | Who can sign up, see [`SignUp`](./Serenity.Extensions/MembershipSettings/SignUp.md). |
 | class [SingleLineTextFormatterAttribute](./Serenity.Extensions/SingleLineTextFormatterAttribute.md) | An attribute that sets the formatter type to `Serenity.Extensions.SingleLineTextFormatter` and its options. |
 | class [SiteAbsoluteUrl](./Serenity.Extensions/SiteAbsoluteUrl.md) | Default implementation for ISiteAbsoluteUrl |
+| class [SiteUrlStartupCheck](./Serenity.Extensions/SiteUrlStartupCheck.md) | Logs a warning when a production site starts without its public URL, for which [`SiteAbsoluteUrl`](./Serenity.Extensions/SiteAbsoluteUrl.md) then has to use the host of the current request: neither [`SiteExternalUrl`](./Serenity.Extensions/EnvironmentSettings/SiteExternalUrl.md) is set, nor does AllowedHosts have the host names of the site. |
 | class [SmtpSettings](./Serenity.Extensions/SmtpSettings.md) | Settings for SMTP email sending. |
 | class [StaticTextBlockAttribute](./Serenity.Extensions/StaticTextBlockAttribute.md) | An attribute that sets the editor type to `Serenity.Extensions.StaticTextBlock` and its options. |
 | class [TargetDBAttribute](./Serenity.Extensions/TargetDBAttribute.md) | Marks a migration to run only on the specified database type. |

@@ -14,7 +14,7 @@ public abstract class AccountPasswordActionsPageBase<TUserRow> : MembershipPageB
 | --- | --- |
 | virtual [ChangePassword](AccountPasswordActionsPageBase-1/ChangePassword.md)(…) | Renders the change password page, or the set password page if the user has no password set. (2 methods) |
 | virtual [ForgotPassword](AccountPasswordActionsPageBase-1/ForgotPassword.md)() | Renders the forgot password page. |
-| virtual [ForgotPassword](AccountPasswordActionsPageBase-1/ForgotPassword.md)(…) | Sends a reset password email to the user with the specified email address, up to [`ForgotPasswordLimit`](./AccountPasswordActionsPageBase-1/ForgotPasswordLimit.md) times in [`ForgotPasswordLimitDuration`](./AccountPasswordActionsPageBase-1/ForgotPasswordLimitDuration.md). When there are more than one, see [`FindUsersToReset`](./AccountPasswordActionsPageBase-1/FindUsersToReset.md), the email has a link for each. The response doesn't tell whether an email is sent. |
+| virtual [ForgotPassword](AccountPasswordActionsPageBase-1/ForgotPassword.md)(…) | Sends a reset password email to the user with the specified email address, up to [`ForgotPasswordLimit`](./AccountPasswordActionsPageBase-1/ForgotPasswordLimit.md) times in [`ForgotPasswordLimitDuration`](./AccountPasswordActionsPageBase-1/ForgotPasswordLimitDuration.md). When there are more than one, see [`FindUsersToReset`](./AccountPasswordActionsPageBase-1/FindUsersToReset.md), the email has a link for each, and each different address gets an email of its own. The response doesn't tell whether an email is sent. |
 | virtual [ResetPassword](AccountPasswordActionsPageBase-1/ResetPassword.md)(…) | Validates the reset token and renders the reset password page if it is valid. (2 methods) |
 | virtual [SendResetPassword](AccountPasswordActionsPageBase-1/SendResetPassword.md)(…) | Sends a reset password email to the current user, or returns a demo link in public demo mode. |
 | [SetPassword](AccountPasswordActionsPageBase-1/SetPassword.md)() | Renders the set password page. |
@@ -44,4 +44,4 @@ public abstract class AccountPasswordActionsPageBase<TUserRow> : MembershipPageB
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [IEmailRow](../../Serenity.Net.Services/Serenity.Data/IEmailRow.md)
 * interface [IPasswordRow](../../Serenity.Net.Services/Serenity.Data/IPasswordRow.md)
-* **Source:** *[AccountPasswordActionsPageBase.cs](https://github.com/serenity-is/Serenity/blob/d7bb6aced80bce246216b5e56ba3cf97a801c351/common-features/src/extensions/Modules/Membership/PasswordActions/AccountPasswordActionsPageBase.cs)*
+* **Source:** *[AccountPasswordActionsPageBase.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Membership/PasswordActions/AccountPasswordActionsPageBase.cs)*

@@ -11,8 +11,8 @@ public interface IImpersonationPolicy
 
 | name | description |
 | --- | --- |
-| [Check](IImpersonationPolicy/Check.md)(…) | Decides whether the impersonator, the current user, can impersonate the target. |
+| [Check](IImpersonationPolicy/Check.md)(…) | Decides whether the impersonator, the current user, can impersonate the target. It is asked at the start, and again at each request of the impersonation, which ends when it isn't allowed anymore. So it should be fast, and use *impersonator* instead of the user of the HTTP context. |
 
 ## See Also
 
-* **Source:** *[IImpersonationPolicy.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/Impersonation/IImpersonationPolicy.cs)*
+* **Source:** *[IImpersonationPolicy.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Impersonation/IImpersonationPolicy.cs)*

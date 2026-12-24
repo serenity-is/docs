@@ -16,7 +16,7 @@ public static class UploadPathHelper
 | const [TemporaryFilePrefix](UploadPathHelper/TemporaryFilePrefix.md) | Represents the prefix used to identify temporary upload files. |
 | const [ThumbBaseSuffix](UploadPathHelper/ThumbBaseSuffix.md) | The thumbnail suffix used for thumbnail images. Does not include file extension. |
 | const [ThumbExtension](UploadPathHelper/ThumbExtension.md) | Represents the file extension used for thumbnail images in JPEG format. |
-| static [CheckFileNameSecurity](UploadPathHelper/CheckFileNameSecurity.md)(…) | Checks file name security, e.g. it is a relative file (not rooted) that does not contain ".." etc., and that no part of it ends with a dot or space, as Windows ignores them, so the same file would have more than one name. |
+| static [CheckFileNameSecurity](UploadPathHelper/CheckFileNameSecurity.md)(…) | Checks file name security, e.g. it is a relative file (not rooted) that does not contain ".." etc., and that no part of it ends with a dot or white space, as Windows ignores dots and spaces there, and some storages other white space too, so the same file would have more than one name. |
 | static [EncodePath](UploadPathHelper/EncodePath.md)(…) | Encodes the parts of a path so that it can be used in a URL, as a file name can have characters like # or %. |
 | static [FindAvailableName](UploadPathHelper/FindAvailableName.md)(…) | Finds an available name for a file. |
 | static [GetThumbnailName](UploadPathHelper/GetThumbnailName.md)(…) | Gets thumb file name. |
@@ -25,4 +25,4 @@ public static class UploadPathHelper
 
 ## See Also
 
-* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Upload/UploadPathHelper.cs)*
+* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Upload/UploadPathHelper.cs)*

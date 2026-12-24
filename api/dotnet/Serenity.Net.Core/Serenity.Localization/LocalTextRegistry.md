@@ -39,4 +39,4 @@ This implementation also supports a "pending approval" mode. If your site needs 
 * interface [IGetAllTexts](../Serenity.Abstractions/IGetAllTexts.md)
 * interface [ILanguageFallbacks](../Serenity.Abstractions/ILanguageFallbacks.md)
 * interface [IReloadTexts](./IReloadTexts.md)
-* **Source:** *[LocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/LocalTextRegistry.cs)*
+* **Source:** *[LocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/core/Localization/LocalTextRegistry.cs)*

@@ -32,9 +32,10 @@ public static class FileUploadTexts
 | static readonly [NotAnImageFile](FileUploadTexts/NotAnImageFile.md) |  |
 | static readonly [NotAnImageWithExtensions](FileUploadTexts/NotAnImageWithExtensions.md) |  |
 | static readonly [ReplaceButton](FileUploadTexts/ReplaceButton.md) |  |
+| static readonly [TooManyImages](FileUploadTexts/TooManyImages.md) |  |
 | static readonly [UploadFileTooBig](FileUploadTexts/UploadFileTooBig.md) |  |
 | static readonly [UploadFileTooSmall](FileUploadTexts/UploadFileTooSmall.md) |  |
 
 ## See Also
 
-* **Source:** *[FileUploadTexts.cs](https://github.com/serenity-is/Serenity/blob/9bca15f5e1ce3c2d1de8eabd73b022dcec290294/src/services/Upload/FileUploadTexts.cs)*
+* **Source:** *[FileUploadTexts.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Upload/FileUploadTexts.cs)*

@@ -17,6 +17,12 @@ public static GetNextNumberResponse GetNextNumber(IDbConnection connection,
 
 The next number and its serial representation.
 
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ValidationError | The requested length is shorter than the prefix, or longer than 100. |
+
 ## See Also
 
 * class [GetNextNumberResponse](../GetNextNumberResponse.md)

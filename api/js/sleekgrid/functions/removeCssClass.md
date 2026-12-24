@@ -4,7 +4,7 @@
 
 > **removeCssClass**(`el`, `cls`): `void`
 
-Defined in: [src/core/util.tsx:175](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L175)
+Defined in: [src/core/util.tsx:180](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L180)
 
 Removes one or more CSS classes from an element, supporting space-separated lists.
 

@@ -34,4 +34,4 @@ Initializes a new instance of the [`MasterDetailRelationAttribute`](./MasterDeta
 
 ## See Also
 
-* **Source:** *[MasterDetailRelationAttribute.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Data/Mapping/MasterDetailRelationAttribute.cs)*
+* **Source:** *[MasterDetailRelationAttribute.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Data/Mapping/MasterDetailRelationAttribute.cs)*

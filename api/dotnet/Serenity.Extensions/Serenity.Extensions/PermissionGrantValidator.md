@@ -27,6 +27,7 @@ public class PermissionGrantValidator : IPermissionGrantValidator
 | [PermissionGrantValidator](PermissionGrantValidator/PermissionGrantValidator.md)(…) | The default [`IPermissionGrantValidator`](./IPermissionGrantValidator.md): a permission can be granted by the tier of the [`PermissionGrantOptions`](./PermissionGrantOptions.md) that it and each permission it implies have; a super admin can grant anything. The account of a user can be changed by the user, by a super admin, or by someone who could grant all the permissions that [`IUserGrantedPermissionsProvider`](./IUserGrantedPermissionsProvider.md) gives for the user, but not by anyone else for a super admin. Only the permissions that the IPermissionKeyLister lists can be added, when there is one, and never the key of a role. |
 | [IsSuperAdmin](PermissionGrantValidator/IsSuperAdmin.md) { get; } |  |
 | [GetDenial](PermissionGrantValidator/GetDenial.md)(…) |  |
+| [GetDenials](PermissionGrantValidator/GetDenials.md)(…) |  |
 | [GetUserDenial](PermissionGrantValidator/GetUserDenial.md)(…) |  |
 | [IsSensitive](PermissionGrantValidator/IsSensitive.md)(…) |  |
 | [ValidateGrants](PermissionGrantValidator/ValidateGrants.md)(…) |  |
@@ -36,4 +37,4 @@ public class PermissionGrantValidator : IPermissionGrantValidator
 ## See Also
 
 * interface [IPermissionGrantValidator](./IPermissionGrantValidator.md)
-* **Source:** *[PermissionGrantValidator.cs](https://github.com/serenity-is/Serenity/blob/3987f0dc838122f776da5102c3da363f79935802/common-features/src/extensions/Modules/Authorization/PermissionGrantValidator.cs)*
+* **Source:** *[PermissionGrantValidator.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Authorization/PermissionGrantValidator.cs)*

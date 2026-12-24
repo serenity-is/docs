@@ -56,7 +56,7 @@ public abstract class SaveRequestHandlerBase<TRow, TSaveRequest, TSaveResponse> 
 | virtual [GetRequestEntityId](SaveRequestHandlerBase-3/GetRequestEntityId.md)() | Gets the id of the entity targeted by the current request, converted to the value type of the row's id field. Falls back to the row's own id when the request does not carry one. Used both for loading the previous entity and for building the error returned when it cannot be loaded, so that a caller cannot distinguish a missing record from one they are not allowed to touch. |
 | virtual [GetRequiredFields](SaveRequestHandlerBase-3/GetRequiredFields.md)(…) | Gets the list of required fields based on editable list, and NotNull |
 | virtual [GetValidationForm](SaveRequestHandlerBase-3/GetValidationForm.md)() | Gets the form the row is also validated by, see FormValidationAttribute: the one of the handler, else the one of the row, or null for none. It can be overridden to choose one, e.g. by what is saved, when the entity has more than one form. |
-| virtual [HandleNonEditable](SaveRequestHandlerBase-3/HandleNonEditable.md)(…) | Handles assignment to a non-editable field. If the field did not change in an update operation, it will be ignored by clearing the assignment. For non-table fields it will also be ignored. |
+| virtual [HandleNonEditable](SaveRequestHandlerBase-3/HandleNonEditable.md)(…) | Handles assignment to a non-editable field. If the field did not change in an update operation, it will be ignored by clearing the assignment. For non-table fields, and fields that are never selected, it will also be ignored. |
 | virtual [InvalidateCacheOnCommit](SaveRequestHandlerBase-3/InvalidateCacheOnCommit.md)() | Attaches an handler to unit of work's OnCommit event to invalidate the cache items related to this row's cache group |
 | virtual [SetDefaultValue](SaveRequestHandlerBase-3/SetDefaultValue.md)(…) | Sets the default value (DefaultValueAttribute) for the field |
 | virtual [SetDefaultValues](SaveRequestHandlerBase-3/SetDefaultValues.md)() | Sets the default values for all fields (DefaultValueAttribute) |
@@ -87,4 +87,4 @@ Initializes a new instance of the class.
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [SaveRequest&lt;TEntity&gt;](./SaveRequest-1.md)
 * class [SaveResponse](./SaveResponse.md)
-* **Source:** *[SaveRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/RequestHandlers/Save/SaveRequestHandlerBase.cs)*
+* **Source:** *[SaveRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/RequestHandlers/Save/SaveRequestHandlerBase.cs)*

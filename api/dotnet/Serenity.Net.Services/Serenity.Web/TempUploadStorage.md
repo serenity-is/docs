@@ -12,9 +12,9 @@ public class TempUploadStorage : DiskUploadStorage
 | name | description |
 | --- | --- |
 | [TempUploadStorage](TempUploadStorage/TempUploadStorage.md)(…) | Initializes a new instance of the class. |
-| override [PurgeTemporaryFiles](TempUploadStorage/PurgeTemporaryFiles.md)() |  |
+| override [PurgeTemporaryFiles](TempUploadStorage/PurgeTemporaryFiles.md)() | Purges the temporary files. Each new upload calls this, and the whole folder is listed for it, so it does nothing while another purge of this storage is running, and in the minute after that. |
 
 ## See Also
 
 * class [DiskUploadStorage](./DiskUploadStorage.md)
-* **Source:** *[TempUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Upload/TempUploadStorage.cs)*
+* **Source:** *[TempUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Upload/TempUploadStorage.cs)*

@@ -1,6 +1,6 @@
 # IImpersonationPolicy.Check method
 
-Decides whether the impersonator, the current user, can impersonate the target.
+Decides whether the impersonator, the current user, can impersonate the target. It is asked at the start, and again at each request of the impersonation, which ends when it isn't allowed anymore. So it should be fast, and use *impersonator* instead of the user of the HTTP context.
 
 ```csharp
 public ImpersonationDecision Check(ClaimsPrincipal impersonator, IUserDefinition target, 

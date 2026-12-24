@@ -32,4 +32,4 @@ public static class SqlHelper
 
 ## See Also
 
-* **Source:** *[SqlHelper.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Data/SqlHelpers/SqlHelper.cs)*
+* **Source:** *[SqlHelper.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Data/SqlHelpers/SqlHelper.cs)*

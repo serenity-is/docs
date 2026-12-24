@@ -1,6 +1,6 @@
 # TemporaryFileHelper.PurgeDirectoryDefault method
 
-Clears a folder based on the default conditions. See [`DefaultAutoExpireTime`](./DefaultAutoExpireTime.md), [`DefaultMaxFilesInDirectory`](./DefaultMaxFilesInDirectory.md), [`DefaultMinAgeForMaxFiles`](./DefaultMinAgeForMaxFiles.md) and [`DefaultMaxTotalSize`](./DefaultMaxTotalSize.md).
+Clears a folder based on the default conditions. See [`DefaultAutoExpireTime`](./DefaultAutoExpireTime.md), [`DefaultMaxFilesInDirectory`](./DefaultMaxFilesInDirectory.md), [`DefaultMinAgeForMaxFiles`](./DefaultMinAgeForMaxFiles.md), [`DefaultMaxFilesOfAnyAge`](./DefaultMaxFilesOfAnyAge.md) and [`DefaultMaxTotalSize`](./DefaultMaxTotalSize.md).
 
 ```csharp
 public static void PurgeDirectoryDefault(string directoryToClean, 

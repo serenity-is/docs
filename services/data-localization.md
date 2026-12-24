@@ -120,6 +120,8 @@ localization tab for them, with the languages of `TranslationConfig.getLanguageL
 Load the record with `Retrieve` and `IncludeColumns: ["Localizations"]`, not from a list whose values may be translated,
 and send the values back with `Localizations`.
 
+A save request can have the translations of up to 500 languages for a record.
+
 ## Lists, Joined Fields and Lookups
 
 `LocalizeListByDefault` decides whether the values are shown translated without being asked for:

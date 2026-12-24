@@ -1,6 +1,6 @@
 # RowLookupScript&lt;TRow&gt;.CanInclude method
 
-Returns whether the lookup can have the values of the field. All users of a lookup get the same content, so it can't have the fields that need another permission than the lookup itself, or the ones that are never selected.
+Returns whether the lookup can have the values of the field. All users of a lookup get the same content, so it can't have the fields that need another permission than the lookup itself, unless they are marked with IgnoreReadPermission, or the ones that are never selected.
 
 ```csharp
 protected virtual bool CanInclude(Field field, IRow row)

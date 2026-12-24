@@ -13,6 +13,10 @@ public interface IRemoveCachedUser
 | --- | --- |
 | [RemoveCachedUser](IRemoveCachedUser/RemoveCachedUser.md)(…) | Removes the cached user with the specified identifier and/or username. |
 
+## Remarks
+
+Users are cached in the memory of each server, and this is only for the current one. After a change that the others should see too, e.g. of the ways a user signs in, expire the cache group of the user table.
+
 ## See Also
 
-* **Source:** *[IRemoveCachedUser.cs](https://github.com/serenity-is/Serenity/blob/a5013fdf777dbbd87589205ddffcb67f18bea673/src/core/Authorization/IRemoveCachedUser.cs)*
+* **Source:** *[IRemoveCachedUser.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/core/Authorization/IRemoveCachedUser.cs)*

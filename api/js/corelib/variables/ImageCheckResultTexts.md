@@ -4,4 +4,4 @@
 
 > `const` **ImageCheckResultTexts**: *typeof* `ImageCheckResult` = `textsProxy.Enums.ImageCheckResult`
 
-Defined in: [src/base/texts/servicestexts.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/servicestexts.ts#L90)
+Defined in: [src/base/texts/servicestexts.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/servicestexts.ts#L91)

@@ -35,4 +35,4 @@ public class SiteAbsoluteUrl : ISiteAbsoluteUrl
 ## See Also
 
 * interface [ISiteAbsoluteUrl](../../Serenity.Net.Core/Serenity.Abstractions/ISiteAbsoluteUrl.md)
-* **Source:** *[SiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/common-features/src/extensions/Modules/Options/SiteAbsoluteUrl.cs)*
+* **Source:** *[SiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Options/SiteAbsoluteUrl.cs)*

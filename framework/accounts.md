@@ -224,6 +224,14 @@ When several active users have the email address typed on the *Forgot password* 
 username. `FindUsersToReset` of the same class finds these users, and `ForgotPasswordMaxUsers` (20) limits them. Your own version of
 `ResetPasswordEmail.cshtml` should show the `Links` of its model, as `ResetLink` is only the first of them.
 
+The links of a user only go to the email address of that user, and each different address gets an email of its own.
+
+The activation email greets the user by the email address, not by the display name, as the address isn't verified yet. The password reset
+email does the same for a user who isn't active yet.
+
+A new password must differ from the current one. The *Change password* page checks this. The reset link checks it too, for a user who
+has to change the password.
+
 ## Password Hashing
 
 The passwords are not stored, only a hash of them. It is slow on purpose, so somebody who gets a copy of the users table can try only a few

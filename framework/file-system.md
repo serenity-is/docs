@@ -53,6 +53,7 @@ Key members:
 - `DefaultTemporaryCheckFile` (`.temporary`) — a signature file that marks a folder as a temporary folder, so it can be safely cleaned.
 - `DefaultAutoExpireTime` (1 day) — files older than this are cleared.
 - `DefaultMaxFilesInDirectory` (1000) — if more than this many files exist, the oldest are deleted, but only the ones older than `DefaultMinAgeForMaxFiles` (6 hours), as somebody may still have a form open with them.
+- `DefaultMaxFilesOfAnyAge` (50,000) — if more than this many files exist, the oldest ones over it are deleted whatever their age is.
 - `DefaultMaxTotalSize` (10 GB) — if the files take more than this, the oldest are deleted whatever their age is, so your disk doesn't become full.
 - `PurgeDirectoryDefault(directory)` — clears a folder using the default conditions.
 - `PurgeDirectory(directory, autoExpireTime, maxFilesInDirectory, checkFileName)` — clears a folder with custom conditions. Files of any age count for `maxFilesInDirectory` here. An overload also takes the minimum age and the total size.

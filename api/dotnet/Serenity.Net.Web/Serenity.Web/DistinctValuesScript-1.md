@@ -18,6 +18,7 @@ public class DistinctValuesScript<TRow> : LookupScript
 | --- | --- |
 | [DistinctValuesScript](DistinctValuesScript-1/DistinctValuesScript.md)(…) | Initializes a new instance of the [`DistinctValuesScript`](./DistinctValuesScript-1.md) class. |
 | override [GetScript](DistinctValuesScript-1/GetScript.md)() |  |
+| override [HasPermission](DistinctValuesScript-1/HasPermission.md)(…) |  |
 
 ## Protected Members
 
@@ -31,4 +32,4 @@ public class DistinctValuesScript<TRow> : LookupScript
 
 * class [LookupScript](./LookupScript.md)
 * interface [IRow](../../Serenity.Net.Services/Serenity.Data/IRow.md)
-* **Source:** *[DistinctValuesScript.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/web/DynamicScript/DynamicScriptTypes/DistinctValuesScript.cs)*
+* **Source:** *[DistinctValuesScript.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/web/DynamicScript/DynamicScriptTypes/DistinctValuesScript.cs)*

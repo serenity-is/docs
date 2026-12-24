@@ -179,7 +179,7 @@ The files are discovered through [ILayoutCssFileProvider](../api/dotnet/Serenity
 @Html.LayoutScriptFiles()
 ```
 
-When bundling is disabled, the helpers emit content-hashed individual tags; when it is enabled, they emit a single dynamic bundle per permission and feature set. The layout bundles implement `ICacheSuffix`, so each set of files (e.g. per user
+When bundling is disabled, the helpers emit content-hashed individual tags, and the files are not minified, so the esbuild tool isn't downloaded either. When it is enabled, they emit a single dynamic bundle per permission and feature set. The layout bundles implement `ICacheSuffix`, so each set of files (e.g. per user
 permissions) is cached and hashed separately instead of the first user's set being served to everyone, while the bundle
 responds public because its contents are already filtered. The providers expose `GetAllFiles` for the watchers, which have
 to know every file regardless of the current user, and `GetPermission` for the ESM access control.

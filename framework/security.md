@@ -145,6 +145,25 @@ A user also gets at most 3 password reset emails in 15 minutes, whichever addres
 that the limit is reached. Override `ForgotPasswordLimit` and `ForgotPasswordLimitDuration` in your `AccountPasswordActionsPage` to
 change it.
 
+## Sign-Out
+
+`~/Account/Signout` of the templates takes a GET only when the browser opens it as a page, e.g. from a link. If a script of yours calls
+it, use a POST, as its GET requests can get `400 Bad Request`.
+
+## Response Headers and Cookies
+
+`Startup.cs` of the templates adds `X-Content-Type-Options: nosniff` to the responses, so browsers don't guess another content type.
+
+It also sends the antiforgery cookie only over HTTPS on an HTTPS site:
+
+```cs
+services.AddAntiforgery(options =>
+{
+    options.HeaderName = "X-CSRF-TOKEN";
+    options.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest;
+});
+```
+
 ## Forwarded Headers
 
 Behind a reverse proxy, a load balancer or a CDN (e.g. Cloudflare), the connection comes from the proxy, so

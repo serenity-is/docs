@@ -545,7 +545,7 @@ services.AddControllersWithViews(options =>
 - `AutoValidateAntiforgeryIgnoreBearerAttribute` — validates the antiforgery token for all unsafe HTTP methods (anything other than GET, HEAD, OPTIONS, TRACE). It **skips** validation when:
   - The request uses a `Bearer` authorization header and has no cookie (e.g. JWT/API clients), or
   - The request carries the skip header configured in `AntiforgeryFilterOptions` (default header `X-CSRF-SKIP: true`).
-- `AntiforgeryCookieResultFilterAttribute` — on view results, stores the antiforgery request token in a `CSRF-TOKEN` cookie (HttpOnly = false) so client-side AJAX code can read it and send it back as the `X-CSRF-TOKEN` header (matching `services.AddAntiforgery(options => options.HeaderName = "X-CSRF-TOKEN")`).
+- `AntiforgeryCookieResultFilterAttribute` — on view results, stores the antiforgery request token in a `CSRF-TOKEN` cookie (HttpOnly = false) so client-side AJAX code can read it and send it back as the `X-CSRF-TOKEN` header (matching the `HeaderName` that `services.AddAntiforgery` sets). On an HTTPS request the cookie is marked `Secure`.
 
 `AntiforgeryFilterOptions` (section key `AntiforgeryFilter`) lets you customize the skip header name/value.
 

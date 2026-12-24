@@ -17,4 +17,4 @@ public class PermissionGrantEndpoint : ServiceEndpoint
 ## See Also
 
 * class [ServiceEndpoint](../../Serenity.Net.Web/Serenity.Services/ServiceEndpoint.md)
-* **Source:** *[PermissionGrantEndpoint.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/PermissionGrantEndpoint.cs)*
+* **Source:** *[PermissionGrantEndpoint.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Authorization/PermissionGrantEndpoint.cs)*

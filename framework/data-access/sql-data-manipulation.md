@@ -161,6 +161,8 @@ If the dialect doesn't support an atomic upsert, `ExecuteUpsert` falls back to a
 non-atomic update-then-insert. It also does this for a null key value on PostgreSQL,
 SQLite and MySQL, as their unique indexes ignore nulls.
 
+A null key can match several records on these three databases. `ExecuteUpsert` then throws an error and changes none of them.
+
 On MySQL, `ON DUPLICATE KEY UPDATE` reacts to any unique index. `ExecuteUpsert` throws
 an error when another record has the same value in a different unique column.
 

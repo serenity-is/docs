@@ -58,6 +58,9 @@ public class TeacherImpersonationPolicy(IPermissionService permissions, ISqlConn
 services.TryAddEnumerable(ServiceDescriptor.Singleton<IImpersonationPolicy, TeacherImpersonationPolicy>());
 ```
 
+The policies are asked again at each request of the impersonation, which ends when they no longer allow it. So keep them fast, and use
+the `impersonator` that the method gets, as `HttpContext.User` can be the impersonated user.
+
 A page of its own asks `~/Account/CanImpersonate` whether to show its button, and posts to `~/Account/Impersonate`.
 
 ## While Impersonating

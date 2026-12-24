@@ -247,14 +247,15 @@ and [IRoleListService](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/IRo
 
 | Interface | Base implementation | Options |
 | --- | --- | --- |
-| `IUserListService.ListUsers(UserListOptions)` | [BaseUserListService&lt;TRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseUserListService-1.md) | `ContainsText`, `UserIds`, `Usernames`, `Take` |
+| `IUserListService.ListUsers(UserListOptions)` | [BaseUserListService&lt;TRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseUserListService-1.md) | `ContainsText`, `SearchEmail`, `UserIds`, `Usernames`, `Take` |
 | `IRoleListService.ListRoles(RoleListOptions)` | [BaseRoleListService&lt;TRow&gt;](../api/dotnet/Serenity.Extensions/Serenity.Extensions/BaseRoleListService-1.md) | `ContainsText`, `Take` |
 
 They **select only what a list item needs**, so nothing like a password hash is loaded, and they only give the data — the
 endpoint exposing them needs its own permission. Ids and usernames are chunked (500 at a time) to stay below the
 parameter limits, normalized usernames are used when the row has them, and users asked for by id or username are listed
-whatever their state. `ContainsText` searches the username, the display name and the email address; the email is compared in
-its normalized form when the row has `INormalizedEmailRow`, like the username. Register them with `AddUserListService` / `AddRoleListService`:
+whatever their state. `ContainsText` searches the username and the display name, and with `SearchEmail = true` the email
+address, compared in its normalized form when the row has `INormalizedEmailRow`, like the username. Only set `SearchEmail` when
+the user who gets the list may see the addresses. Register them with `AddUserListService` / `AddRoleListService`:
 
 ```cs
 services.AddUserListService<AppServices.UserListService>();
@@ -399,6 +400,9 @@ public sealed class UserRow : Row<UserRow.RowFields>, IIdRow
 ```
 
 `FieldReadPermissionAttribute` has an `ApplyToLookups` option (default `true`) that also applies the permission to fields marked with `[LookupInclude]`, the ID field, and the name field.
+
+A joined field whose source has a `[ReadPermission]` needs both permissions, the one of the source and the `[FieldReadPermission]`. Set a
+`[ReadPermission]` on the joined field if it should have only one.
 
 A `[ModifyPermission]` on a property comes before the `FieldInsertPermission` and `FieldUpdatePermission` of its row, and an
 `[InsertPermission]` or `[UpdatePermission]` on the property comes before all of them. A joined field with
@@ -729,7 +733,8 @@ the own account and the page the impersonation began on.
   as targets, and lets the holders of `Impersonation:Permission` (`Administration:Impersonate` by default, a super admin only
   permission in StartSharp) impersonate the users whose permissions they could grant, so nobody gets rights they don't have.
   An application adds its own policies, e.g. a teacher who impersonates the own students, with
-  `services.TryAddEnumerable(ServiceDescriptor.Singleton<IImpersonationPolicy, MyPolicy>())`.
+  `services.TryAddEnumerable(ServiceDescriptor.Singleton<IImpersonationPolicy, MyPolicy>())`. The policies are asked again at each
+  request of an impersonation, which ends when they no longer allow it.
 - `IImpersonationManager` asks the policies and tells whether impersonation is on (`Impersonation:Enabled`), and
   `GetDenial(impersonator, target)` returns why an impersonation is not allowed, localized. The Pro implementation also ends
   an impersonation after `Impersonation:TimeLimitMinutes` (60).

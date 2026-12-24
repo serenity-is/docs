@@ -72,7 +72,8 @@ The table fields of a logged row are logged, with their old and new values:
 
 - `[Audited(false)]` leaves a field out.
 - `[Audited(KeepValues = false)]` logs that a field changed, but not its values, e.g. for a field whose values are private.
-  The fields named like a password or a secret, e.g. `PasswordHash` or `ClientSecret`, are treated so anyway.
+  The fields named like a password or a secret, e.g. `PasswordHash` or `ClientSecret`, are treated so anyway, and
+  so are the ones with `[MinSelectLevel(SelectLevel.Never)]`.
 - The fields that log who inserted or updated the record and when (`IInsertLogRow`, `IUpdateLogRow`) are not logged, as
   the event itself has them.
 - A value of a class, e.g. of a `JsonField`, is kept as its JSON, and compared by it.
@@ -104,6 +105,10 @@ own code changes the `RolePermissions`, `UserPermissions` or `UserRoles` table, 
 ```cs
 auditLog?.WriteUserRoles(uow, added: [(userId, roleId)], removed: []);
 ```
+
+### Settings
+
+A change on the *Settings* page is logged with the names of the changed settings, but not their values, as they can be private.
 
 ## Exports
 

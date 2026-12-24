@@ -116,7 +116,9 @@ culture: dates as `2026-12-11`, numbers as `1234.5`. Decimals have no trailing s
 
 Text that could run as a spreadsheet formula gets an apostrophe in front. This includes text starting with `=`, `+`,
 `-`, `@`, a tab or a carriage return, even after leading whitespace. Titles are escaped too. Numeric values, including
-negative numbers, are not escaped.
+negative numbers, are not escaped. Text inside a value that a spreadsheet could start a new cell with, e.g. after a semicolon or a line
+break, is escaped in the same way, except for lists and phone numbers that start with `-` or `+`. Use `CsvExporter.EscapeFormula` if you
+write CSV files yourself.
 
 Register your own `ICsvExporter` to change the format, e.g. the separator.
 

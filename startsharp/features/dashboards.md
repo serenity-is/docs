@@ -339,7 +339,10 @@ Table and SQL access is opt-in per connection key. The keys listed under `DataSo
 
 - `Permission` is required for a key to be listed at all. `?` means any authenticated user and `*` means everyone, including anonymous visitors.
 - `Tables` controls the table/view and SQL data sources; `Entities` controls the entity and entity-query data sources. Both are off unless their permission is set.
-- `CommandTimeout` and `MaxRows` (per key or globally under `SqlDataConnector`) bound how much a single request may do.
+- `CommandTimeout`, `MaxRows` and `MaxResultBytes` (per key or globally under `SqlDataConnector`) bound how much a single request may do.
+  `MaxResultBytes` is 100 MB by default. Raise it too if you raised `MaxRows` for large results.
+
+A dashboard can have up to 500 widgets and 100 filters, a personal one also up to 1 MB of settings, and a JSON dataset up to one million cells.
 
 The module uses these permissions:
 

@@ -151,6 +151,9 @@ If anything fails, the partially written temporary file is cleaned up and the ex
   `"ExtensionWhitelistExclude": ".svg"` refuses SVG uploads, which are otherwise accepted and served inline (see
   [UploadResponseHelper](#uploadresponsehelper)); this only affects new uploads, the SVG files that are already uploaded are
   still served.
+- `MaxParallelImages` — how many images are loaded and scaled at the same time (default `4`), as an image takes much more memory
+  than its file. The others wait up to 5 seconds, and are refused with an error after that. Raise it if many users upload images at
+  the same time, and lower it on a server with little memory.
 - `EditableMetadataKeys` — metadata keys clients are allowed to set.
 
 ## Deleting and Archiving Files

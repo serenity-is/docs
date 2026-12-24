@@ -38,7 +38,7 @@ Rows implementing these are not physically deleted — the delete handler sets t
 - [ILoggingRow](../../api/dotnet/Serenity.Net.Services/Serenity.Data/ILoggingRow.md) — combination of `IUpdateLogRow` + `IInsertLogRow`. This is the one you implement for full insert/update audit logging.
 - [IDeleteLogRow](../../api/dotnet/Serenity.Net.Services/Serenity.Data/IDeleteLogRow.md) — has `DeleteUserIdField` and `DeleteDateField` (delete audit logging).
 
-The `UpdateInsertLogBehavior` fills these fields automatically on save. See [Built-in Service Behaviors](../../services/built-in-behaviors.md).
+The `UpdateInsertLogBehavior` fills the insert and update fields automatically on save, and the delete handler fills the delete ones. A save request can't set the delete fields, unless you add `[Insertable(true)]` or `[Updatable(true)]` to them, e.g. to import deleted records. See [Built-in Service Behaviors](../../services/built-in-behaviors.md).
 
 > The user ID fields (`InsertUserIdField` / `UpdateUserIdField`) are plain `Field` objects and their properties are `object`-typed, so the user ID type follows the configured [UserEntityOptions](mapping.md#configurable-user-id-mapping) (int, long, Guid or string). Generated client typings show `InsertUserId?: any`. `InsertDate` / `UpdateDate` on the shared `LoggingRow` are stored in UTC.
 

@@ -102,7 +102,7 @@ viewers don't work in a sandboxed document, are served inline without the header
 
 ## Account Rate Limiting
 
-The account actions (login, forgot and reset password, sign up, elevate), and the token endpoint of an OpenID server, are the ones an attacker can hammer, so the
+The account actions (login, external login, forgot and reset password, sign up, elevate), and the token endpoint of an OpenID server, are the ones an attacker can hammer, so the
 Serenity.Extensions package can limit them per client IP address and path with ASP.NET Core's rate limiting:
 
 ```cs
@@ -128,13 +128,13 @@ They are configured in the `AccountRateLimit` section ([AccountRateLimitOptions]
 ```
 
 - `Paths` lists the request paths (without the path base) that are limited for POST requests. Each path has its own
-  limit, so failed logins do not use up the forgot password limit. Configuration is **merged** into the defaults (the five
-  account paths above, and `/connect/token` with a limit of 60), so you can override or add one without repeating the others.
+  limit, so failed logins do not use up the forgot password limit. Configuration is **merged** into the defaults (the
+  account paths above, where `/Account/ExternalLogin` has a limit of 100, and `/connect/token` with a limit of 60), so you can override or add one without repeating the others.
 - `PermitLimit` / `WindowSeconds` are the defaults (20 requests per 60 seconds), overridable per path. `PermitLimit: 0`
   turns a path off, and `Enabled: false` turns the limiter off altogether.
 - A rejected request gets a `429 Too Many Requests` response with a `Retry-After` header and a `ServiceResponse` whose error
   has the `TooManyRequests` code and the localized `Validation.TooManyRequests` message, so the page shows it like any
-  other service error.
+  other service error. A form that the browser opens as a page, e.g. the one of an external login, gets the message as text.
 
 The addresses of an IPv6 /64 network, which one user usually has, are counted together. Users behind the same proxy or NAT
 share an IP address, so keep the limits loose enough for a shared office network. If the application is behind a reverse proxy, a load balancer or a CDN, configure the [forwarded headers](#forwarded-headers),

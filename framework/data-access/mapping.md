@@ -507,7 +507,7 @@ Here `"sup"` is the join alias. The field's expression is derived from the join 
 The field also takes some attributes of its source, unless it has its own: the caption, the size, the scale, and the
 protection. If the source has a `[ReadPermission]`, `[MinSelectLevel(SelectLevel.Never)]` or a name that Serenity protects, like
 `PasswordHash`, the joined field is protected in the same way. To open it, set a `[ReadPermission]` or `[MinSelectLevel]` on the
-joined field. A `[FieldReadPermission]` of its own row also comes before the permission of the source. The permissions on the
+joined field. If its own row has a `[FieldReadPermission]`, the user needs that permission and the one of the source. The permissions on the
 class of the source row are not taken, so set one on the joined field if it needs it.
 
 ## Identity, PrimaryKey, and Key Attributes
@@ -689,6 +689,8 @@ The [MinSelectLevel](../../api/dotnet/Serenity.Net.Services/Serenity.Data.Mappin
 [MinSelectLevel(SelectLevel.Never)]
 public string? PasswordHash { get => fields.PasswordHash[this]; set => fields.PasswordHash[this] = value; }
 ```
+
+If such a field is not updatable, an update ignores a value for it, and the log has a warning.
 
 ## SetFieldFlags
 

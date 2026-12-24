@@ -196,9 +196,17 @@ public string? RoleKey
 ```
 
 All users of a lookup get the same content. So it leaves out the fields that need another read permission than the lookup itself,
-and the ones with `[MinSelectLevel(SelectLevel.Never)]`. The same goes for the name field. If the users of the lookup may see such a
-field, override `CanInclude` in your own lookup class, or use a
-[ServiceLookupEditor](../forms-editors.md) instead, which checks the permissions of each user.
+and the ones with `[MinSelectLevel(SelectLevel.Never)]`. The same goes for the name field.
+
+If everyone who can read the lookup may see such a field, set `IgnoreReadPermission` on its attribute. The services still check the
+permission of the field:
+
+```csharp
+[LookupInclude(IgnoreReadPermission = true), ReadPermission("Sales:Margins")]
+public string PriceGroup { get => fields.PriceGroup[this]; set => fields.PriceGroup[this] = value; }
+```
+
+If only some of them may see it, use a [ServiceLookupEditor](../forms-editors.md) instead, which checks the permissions of each user.
 
 ## Deleted Records
 

@@ -201,7 +201,10 @@ It sanitizes the HTML and returns a fragment you can append. Inline styles are s
 works under a content security policy that blocks inline styles, without an error in the console for each style.
 Only styles for formatted text are kept, e.g. colors, alignment and fonts. Layout styles like `position` are
 dropped, so content cannot cover the page. Content of `style` elements is removed, and links that open in another window (with a `target`) get
-`rel="noopener noreferrer"`.
+`rel="noopener noreferrer"`. `form` elements are replaced with their content.
+
+Classes are kept, so set `contain: paint` in the CSS of the element that shows the HTML. A class of the page, e.g. `position-fixed`,
+then can't put the content over the rest of the page.
 
 `StaticTextBlock` and `PromptDialog` show their HTML with this function. Put layout styles for them in CSS classes
 instead of a `style` attribute.

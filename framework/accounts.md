@@ -342,9 +342,11 @@ public class TeacherInvitationPolicy(IPermissionService permissions) : IInvitati
 
 StartSharp registers the manager, its store and the default policy with `AddInvitations()` of Serenity.Pro.Extensions,
 which also has the `InvitationEndpoint` (`~/Services/Serenity.Pro.Invitation/...`) that the user management page calls.
-The default policy lets the holders of `Invitations:Permission` (`Administration:Invite`) invite with the roles whose
-permissions they could grant
+The default policy lets the holders of `Invitations:Permission` (`Administration:Invite`) invite. The ones who also have
+`Invitations:UserManagementPermission` (`Administration:Security`) invite with the roles whose permissions they could grant
 ([IRoleGrantedPermissionsProvider](../api/dotnet/Serenity.Extensions/Serenity.Extensions/IRoleGrantedPermissionsProvider.md)).
+The others only give the roles whose permissions they all have themselves. Set `UserManagementPermission` to an empty text to let
+everyone who can invite give the roles whose permissions they could grant.
 Whichever policy allows an invitation, the manager asks for the password confirmation when one of its roles has a sensitive
 permission. The invitation is accepted on the sign-up page, with a password or an external login of the same verified address.
 
@@ -352,6 +354,7 @@ permission. The invitation is accepted on the sign-up page, with a password or a
 "Invitations": {
   "Enabled": true,
   "Permission": "Administration:Invite",
+  "UserManagementPermission": "Administration:Security",
   "ExpirationDays": 7
 }
 ```

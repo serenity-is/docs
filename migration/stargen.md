@@ -106,7 +106,7 @@ Choose what to do with each file, or use **Set all to…** for all of them:
 | **Take the template's version** | The whole file of the new template. Your changes in it are dropped. | You never really customized the file, e.g. it was only reformatted. |
 | **Keep yours** | Your whole file, without the template's changes. | You replaced the file with your own, and the template's changes don't matter to you. |
 
-In project and config files, e.g. `.csproj`, the first choice is called **Your lines, template's as comments**. There your lines stay active, as your packages and settings are needed to build, and the template's are in an `UPGRADE template` comment. File types that can't have such comments, e.g. `.tsx` and `package.json`, only have the other three, and leave markers by default.
+In project and config files, e.g. `.csproj` or `appsettings.json`, the first choice is called **Your lines, template's as comments**. There your lines stay active, as your packages and settings are needed to build, and the template's are in an `UPGRADE template` comment. File types that can't have such comments, e.g. `.tsx` and `package.json`, only have the other three, and leave markers by default.
 
 Only the places that overlap are in question with the first two. The rest of the file is merged in either case.
 

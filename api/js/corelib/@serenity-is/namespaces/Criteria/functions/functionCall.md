@@ -4,7 +4,7 @@
 
 > **functionCall**(`functionName`, ...`args`): `any`[]
 
-Defined in: [src/base/criteria.ts:1197](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1197)
+Defined in: [src/base/criteria.ts:1212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1212)
 
 Creates a function-call criteria. Function arguments use the same
 criteria/value shapes as other criteria nodes. The server only accepts

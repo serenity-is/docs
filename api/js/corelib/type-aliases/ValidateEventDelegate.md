@@ -4,7 +4,7 @@
 
 > **ValidateEventDelegate** = (`element`, `event`, `validator`) => `void`
 
-Defined in: [src/base/validator.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L80)
+Defined in: [src/base/validator.tsx:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L81)
 
 Event delegate for validation triggers (`onclick`, `onfocusout`, `onkeyup`, `onfocusin`).
 

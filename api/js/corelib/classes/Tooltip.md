@@ -55,7 +55,7 @@ Default options applied when none are supplied.
 
 > **get** `static` **isAvailable**(): `boolean`
 
-Defined in: [src/base/tooltip.ts:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L123)
+Defined in: [src/base/tooltip.ts:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L128)
 
 Whether a tooltip implementation (Bootstrap or jQuery) is available in the current environment.
 
@@ -93,7 +93,7 @@ Delay in milliseconds before disposing. Defaults to `5000`.
 
 > **delayedHide**(`delay`): `void`
 
-Defined in: [src/base/tooltip.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L89)
+Defined in: [src/base/tooltip.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L94)
 
 Hides the tooltip after a delay.
 
@@ -129,7 +129,7 @@ Disposes the underlying tooltip instance and clears internal Bootstrap state.
 
 > **hide**(): `Tooltip`
 
-Defined in: [src/base/tooltip.ts:172](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L172)
+Defined in: [src/base/tooltip.ts:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L177)
 
 Hides the tooltip.
 
@@ -145,7 +145,7 @@ This instance for chaining.
 
 > **setTitle**(`value`): `Tooltip`
 
-Defined in: [src/base/tooltip.ts:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L133)
+Defined in: [src/base/tooltip.ts:138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L138)
 
 Updates the tooltip title text and synchronizes it with the underlying implementation.
 
@@ -169,7 +169,7 @@ This instance for chaining.
 
 > **show**(): `Tooltip`
 
-Defined in: [src/base/tooltip.ts:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L180)
+Defined in: [src/base/tooltip.ts:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L185)
 
 Shows the tooltip.
 
@@ -185,7 +185,7 @@ This instance for chaining.
 
 > **toggle**(`show`): `Tooltip`
 
-Defined in: [src/base/tooltip.ts:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L156)
+Defined in: [src/base/tooltip.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L161)
 
 Shows or hides the tooltip.
 
@@ -209,7 +209,7 @@ This instance for chaining.
 
 > `static` **getInstance**(`el`): `Tooltip`
 
-Defined in: [src/base/tooltip.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L111)
+Defined in: [src/base/tooltip.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L116)
 
 Gets the existing tooltip wrapper for an element, if any.
 

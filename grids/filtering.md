@@ -85,6 +85,9 @@ A quick filter's `type` can also be a **promise-like** widget type (a lazy impor
 demand: the bar renders a placeholder, and the saved state, value and handlers are kept until the real widget is ready
 (`EditorFiltering` behaves the same way).
 
+The quick filter of a date with a time has an editor for the start and one for the end. If the time of the end is `00:00`, the whole day is
+included.
+
 ### Adding a Quick Filter
 
 Quick filters are usually defined by marking a column with `quickFilter: true` in the columns script:
@@ -116,6 +119,13 @@ has many values, see [Forms & Editors](../framework/forms-editors.md#checklists)
 Advanced filters let users build complex conditions with multiple fields, operators, and parentheses. They are edited in a `FilterPanel` hosted in a `FilterDialog`.
 
 The grid's filter bar (`FilterDisplayBar`) shows the active filters and provides the "Edit Filter" button that opens the `FilterDialog`. The `FilterStore` holds the filter lines and builds the criteria expression.
+
+Conditions are joined from top to bottom, and the ones in parentheses first. For example, `A or B and C` finds the rows of `(A or B) and C`.
+
+For a date with a time, a time of `00:00` is for the whole day. With any other time, the condition is for that minute.
+
+If a field of a saved filter doesn't exist anymore, or the user can't read it anymore, the whole saved filter is dropped, because the rest of
+it would mean something else.
 
 Columns based on `[NotMapped]` fields and `[Unbound]` columns are not offered as filter fields by default. If the list
 service handles filtering for one, add `[Filterable]` to its column. You still handle the filter on the server; see

@@ -4,7 +4,7 @@
 
 > **getColumns**(`key`): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/compat/scriptdata-compat.ts:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L101)
+Defined in: [src/compat/scriptdata-compat.ts:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L103)
 
 Synchronously retrieves column metadata for a row/form key.
 Compat shim for `getColumns`; delegates to `getColumnsData(key).items`.

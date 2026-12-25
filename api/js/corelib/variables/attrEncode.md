@@ -4,7 +4,7 @@
 
 > `const` **attrEncode**: (`s`) => `string` = `htmlEncode`
 
-Defined in: [src/compat/html-compat.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L31)
+Defined in: [src/compat/html-compat.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L32)
 
 Legacy alias for [htmlEncode](../functions/htmlEncode.md).
 

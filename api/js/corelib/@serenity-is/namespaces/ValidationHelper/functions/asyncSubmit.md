@@ -4,7 +4,7 @@
 
 > **asyncSubmit**(`form`, `validateBeforeSave`, `submitHandler`): `boolean`
 
-Defined in: [src/compat/validation.ts:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L104)
+Defined in: [src/compat/validation.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L107)
 
 Initiates an asynchronous submit flow: validates the form (if `validateBeforeSave` allows),
 then triggers a `submit` event so the validator's `submitHandler` invokes `submitHandler`.

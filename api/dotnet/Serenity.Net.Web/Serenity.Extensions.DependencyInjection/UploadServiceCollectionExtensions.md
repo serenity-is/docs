@@ -15,4 +15,4 @@ public static class UploadServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[UploadServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/a734e8f39a87255a5bca642231709348634bd279/src/web/Upload/UploadServiceCollectionExtensions.cs)*
+* **Source:** *[UploadServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/d60f0f08addb4bd7854c0058677cacc25089a560/src/web/Upload/UploadServiceCollectionExtensions.cs)*

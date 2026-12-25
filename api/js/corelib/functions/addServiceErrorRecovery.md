@@ -4,7 +4,7 @@
 
 > **addServiceErrorRecovery**(`recovery`): () => `void`
 
-Defined in: [src/base/services.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L27)
+Defined in: [src/base/services.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L28)
 
 Adds a function that tries to fix the errors of the service calls that are made with `fetch` (the default), e.g. one
 that asks the user to confirm the password when a service says that the action needs it, so the call is made again

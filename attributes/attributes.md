@@ -223,7 +223,9 @@ Sets the display format for a column.
 
 * The grid shows these through the column's date formatter, which uses `formatDate` of the client side with the same standard strings, so a `D` column has the same text as .NET gives on the server.
 
-* If column is an integer, double or decimal it accepts .NET custom numeric format strings.
+* If column is an integer, double or decimal it accepts .NET custom numeric format strings. The grid rounds and groups the numbers like .NET does, with two differences:
+    - `%` is only a text at the end, e.g. `0%` shows `42%` for `42`. Use `p0` or `p2` to show `0.42` as a percentage.
+    - A format with sections, e.g. `0.00;(0.00)`, isn't supported.
 
 ```cs
 public class SomeColumns

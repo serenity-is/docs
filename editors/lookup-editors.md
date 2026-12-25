@@ -153,7 +153,8 @@ public string CityID { get; set; }
 - `cascadeFrom` — the id of the parent editor (e.g. `CountryID`).
 - `cascadeField` — the field on the child's lookup items that must match the parent's value.
 
-When the parent changes, the child editor reloads and filters its options to those matching the parent value.
+When the parent changes, the child editor reloads and filters its options to those matching the parent value. In a form, the child can also
+be before its parent.
 
 The `CascadedWidgetLink` class implements this behavior — it links a child widget to a parent widget and reacts to the parent's changes. `CheckLookupEditor` and `ComboboxEditor` unbind their cascade link when they are destroyed, instead of
 leaving a handler on the parent widget.
@@ -168,6 +169,8 @@ See [How To: Setup Cascaded Editors](../howto/how_to_setup_cascaded_editors.md) 
 [CheckLookupEditor(typeof(MyRow))]
 public List<int> MyIDs { get; set; }
 ```
+
+Set `ShowSelectAll = true` to show a button that selects all items. While the user searches, it selects only the items that are found.
 
 ## See Also
 

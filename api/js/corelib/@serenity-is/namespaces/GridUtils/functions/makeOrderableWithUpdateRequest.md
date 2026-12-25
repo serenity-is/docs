@@ -4,7 +4,7 @@
 
 > **makeOrderableWithUpdateRequest**\<`TItem`, `TId`\>(`dataGrid`, `getId`, `getDisplayOrder`, `service`, `getUpdateRequest`): `void`
 
-Defined in: [src/ui/helpers/gridutils.tsx:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L273)
+Defined in: [src/ui/helpers/gridutils.tsx:275](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L275)
 
 Makes the rows of a data grid reorderable and persists the new order by
 sending update requests to the server.

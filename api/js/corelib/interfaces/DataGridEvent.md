@@ -2,7 +2,7 @@
 
 # Interface: DataGridEvent
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2436](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2436)
+Defined in: [src/ui/datagrid/datagrid.tsx:2519](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2519)
 
 Base event arguments for data grid events.
 
@@ -19,6 +19,6 @@ Base event arguments for data grid events.
 
 > **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2438](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2438)
+Defined in: [src/ui/datagrid/datagrid.tsx:2521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2521)
 
 The data grid that raised the event.

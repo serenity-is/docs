@@ -73,7 +73,7 @@ Defined in: [src/ui/formatters/bigintformatter.ts:17](https://github.com/serenit
 
 > **get** **displayFormat**(): `string`
 
-Defined in: [src/ui/formatters/bigintformatter.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L164)
+Defined in: [src/ui/formatters/bigintformatter.ts:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L180)
 
 Gets the number display format.
 
@@ -87,7 +87,7 @@ The display format string.
 
 > **set** **displayFormat**(`value`): `void`
 
-Defined in: [src/ui/formatters/bigintformatter.ts:169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L169)
+Defined in: [src/ui/formatters/bigintformatter.ts:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L185)
 
 Sets the number display format.
 

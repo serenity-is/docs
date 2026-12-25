@@ -29,7 +29,7 @@ Widget props type.
 
 > **new DateEditor**\<`P`\>(`props`): `DateEditor`\<`P`\>
 
-Defined in: [src/ui/editors/dateeditor.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L38)
+Defined in: [src/ui/editors/dateeditor.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L39)
 
 Creates a date editor.
 
@@ -127,7 +127,7 @@ Defined in: [src/ui/editors/dateeditor.tsx:26](https://github.com/serenity-is/se
 
 > `static` **dateInputChange**: (`e`) => `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L316)
+Defined in: [src/ui/editors/dateeditor.tsx:321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L321)
 
 Handles date input change events.
 
@@ -176,7 +176,7 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 
 > `static` **useFlatpickr**: `boolean`
 
-Defined in: [src/ui/editors/dateeditor.tsx:328](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L328)
+Defined in: [src/ui/editors/dateeditor.tsx:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L333)
 
 Whether to prefer flatpickr over jQuery UI datepicker.
 
@@ -309,7 +309,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/dateeditor.tsx:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L151)
+Defined in: [src/ui/editors/dateeditor.tsx:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L155)
 
 Returns the current date value.
 
@@ -323,7 +323,7 @@ The date value.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L173)
+Defined in: [src/ui/editors/dateeditor.tsx:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L178)
 
 Sets the date value.
 
@@ -347,7 +347,7 @@ The date value to set.
 
 > **get** **valueAsDate**(): `Date`
 
-Defined in: [src/ui/editors/dateeditor.tsx:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L188)
+Defined in: [src/ui/editors/dateeditor.tsx:193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L193)
 
 Returns the current date value as a Date.
 
@@ -361,7 +361,7 @@ The date value.
 
 > **set** **valueAsDate**(`v`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L203)
+Defined in: [src/ui/editors/dateeditor.tsx:208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L208)
 
 Sets the date value as a Date.
 
@@ -582,7 +582,7 @@ The change event handler.
 
 > **createFlatPickrTrigger**(): `HTMLElement`
 
-Defined in: [src/ui/editors/dateeditor.tsx:368](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L368)
+Defined in: [src/ui/editors/dateeditor.tsx:373](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L373)
 
 Creates the flatpickr trigger button next to the input.
 
@@ -620,7 +620,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L126)
+Defined in: [src/ui/editors/dateeditor.tsx:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L129)
 
 Cleans up the date picker instance.
 
@@ -672,7 +672,7 @@ The matching element, or null if not found.
 
 > **get\_maxDate**(): `Date`
 
-Defined in: [src/ui/editors/dateeditor.tsx:280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L280)
+Defined in: [src/ui/editors/dateeditor.tsx:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L285)
 
 Returns the maximum allowed date as a Date.
 
@@ -688,7 +688,7 @@ The maximum date.
 
 > **get\_maxValue**(): `string`
 
-Defined in: [src/ui/editors/dateeditor.tsx:248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L248)
+Defined in: [src/ui/editors/dateeditor.tsx:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L253)
 
 Returns the maximum allowed date value.
 
@@ -704,7 +704,7 @@ The maximum value.
 
 > **get\_minDate**(): `Date`
 
-Defined in: [src/ui/editors/dateeditor.tsx:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L264)
+Defined in: [src/ui/editors/dateeditor.tsx:269](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L269)
 
 Returns the minimum allowed date as a Date.
 
@@ -720,7 +720,7 @@ The minimum date.
 
 > **get\_minValue**(): `string`
 
-Defined in: [src/ui/editors/dateeditor.tsx:232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L232)
+Defined in: [src/ui/editors/dateeditor.tsx:237](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L237)
 
 Returns the minimum allowed date value.
 
@@ -736,7 +736,7 @@ The minimum value.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/dateeditor.tsx:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L211)
+Defined in: [src/ui/editors/dateeditor.tsx:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L216)
 
 Returns whether the editor is read-only.
 
@@ -756,7 +756,7 @@ True when read-only.
 
 > **get\_sqlMinMax**(): `boolean`
 
-Defined in: [src/ui/editors/dateeditor.tsx:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L296)
+Defined in: [src/ui/editors/dateeditor.tsx:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L301)
 
 Whether SQL min/max date bounds are applied.
 
@@ -772,7 +772,7 @@ True when SQL bounds are set.
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/dateeditor.tsx:138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L138)
+Defined in: [src/ui/editors/dateeditor.tsx:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L142)
 
 Returns the current date value in "yyyy-MM-dd" format.
 
@@ -852,7 +852,7 @@ The matching attribute, or null.
 
 > **getFlatpickrOptions**(`input`): `any`
 
-Defined in: [src/ui/editors/dateeditor.tsx:335](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L335)
+Defined in: [src/ui/editors/dateeditor.tsx:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L340)
 
 Returns the flatpickr options for the given input.
 
@@ -1037,7 +1037,7 @@ The rendered contents.
 
 > **set\_maxDate**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:288](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L288)
+Defined in: [src/ui/editors/dateeditor.tsx:293](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L293)
 
 Sets the maximum allowed date as a Date.
 
@@ -1059,7 +1059,7 @@ The maximum date.
 
 > **set\_maxValue**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L256)
+Defined in: [src/ui/editors/dateeditor.tsx:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L261)
 
 Sets the maximum allowed date value.
 
@@ -1081,7 +1081,7 @@ The maximum value.
 
 > **set\_minDate**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:272](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L272)
+Defined in: [src/ui/editors/dateeditor.tsx:277](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L277)
 
 Sets the minimum allowed date as a Date.
 
@@ -1103,7 +1103,7 @@ The minimum date.
 
 > **set\_minValue**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:240](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L240)
+Defined in: [src/ui/editors/dateeditor.tsx:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L245)
 
 Sets the minimum allowed date value.
 
@@ -1125,7 +1125,7 @@ The minimum value.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L219)
+Defined in: [src/ui/editors/dateeditor.tsx:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L224)
 
 Sets whether the editor is read-only.
 
@@ -1151,7 +1151,7 @@ True to enable read-only mode.
 
 > **set\_sqlMinMax**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:304](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L304)
+Defined in: [src/ui/editors/dateeditor.tsx:309](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L309)
 
 Sets whether SQL min/max date bounds are applied.
 
@@ -1173,7 +1173,7 @@ True to apply SQL bounds.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L159)
+Defined in: [src/ui/editors/dateeditor.tsx:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L163)
 
 Sets the date value.
 
@@ -1199,7 +1199,7 @@ The date value to set.
 
 > **setToToday**(`triggerChange?`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L118)
+Defined in: [src/ui/editors/dateeditor.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L121)
 
 Sets the value to today's date.
 
@@ -1345,7 +1345,7 @@ The input element.
 
 > `static` **dateInputKeyup**(`e`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:323](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L323)
+Defined in: [src/ui/editors/dateeditor.tsx:328](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L328)
 
 Handles keyup on date inputs to normalize typed dates.
 
@@ -1512,7 +1512,7 @@ The editor type info.
 
 > `static` **uiPickerZIndexWorkaround**(`el`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:377](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L377)
+Defined in: [src/ui/editors/dateeditor.tsx:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L382)
 
 Applies a z-index workaround for the jQuery UI datepicker popup.
 

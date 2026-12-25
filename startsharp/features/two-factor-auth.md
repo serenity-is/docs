@@ -73,6 +73,9 @@ The settings of a method are in a section of its own:
 The wrong codes of a user are also counted together, for all the methods. After 10 of them in 15 minutes, codes are refused for the
 rest of that time. Set `MaxFailedCodes` and `FailedCodeMinutes` in the `2FA` section to change it, or `MaxFailedCodes` to 0 to turn it off.
 
+To set up email or SMS, a user can request up to 10 codes in a day. Codes to sign in don't count. Set `MaxSetupCodesPerDay` in the `2FA`
+section to change it, or to 0 to turn it off.
+
 ### Email
 
 It uses the email settings of the application, see [Sending Emails](../../framework/emails.md). The codes go to the address that the

@@ -2,7 +2,7 @@
 
 # Class: TimeSpanEditor\<P\>
 
-Defined in: [src/ui/editors/timeeditor.ts:226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L226)
+Defined in: [src/ui/editors/timeeditor.ts:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L266)
 
 This editor is for TimeSpan fields. It uses a string value in the format "HH:mm".
 
@@ -22,7 +22,7 @@ This editor is for TimeSpan fields. It uses a string value in the format "HH:mm"
 
 > **new TimeSpanEditor**\<`P`\>(`props`): `TimeSpanEditor`\<`P`\>
 
-Defined in: [src/ui/editors/timeeditor.ts:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L234)
+Defined in: [src/ui/editors/timeeditor.ts:274](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L274)
 
 Creates a time span editor.
 
@@ -48,7 +48,7 @@ Widget props.
 
 > `readonly` **domNode**: `HTMLSelectElement`
 
-Defined in: [src/ui/editors/timeeditor.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L31)
+Defined in: [src/ui/editors/timeeditor.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L32)
 
 The hour select element that backs the editor.
 
@@ -76,7 +76,7 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **minutes**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/editors/timeeditor.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L33)
+Defined in: [src/ui/editors/timeeditor.ts:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L34)
 
 #### Inherited from
 
@@ -116,7 +116,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/timeeditor.ts:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L228)
+Defined in: [src/ui/editors/timeeditor.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L268)
 
 #### Overrides
 
@@ -179,7 +179,7 @@ Returns a Fluent(this.domNode) object
 
 > **get** **hour**(): `number`
 
-Defined in: [src/ui/editors/timeeditor.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L67)
+Defined in: [src/ui/editors/timeeditor.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L71)
 
 Returns the selected hour.
 
@@ -201,7 +201,7 @@ The hour value.
 
 > **get** **hourAndMin**(): `string`
 
-Defined in: [src/ui/editors/timeeditor.ts:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L99)
+Defined in: [src/ui/editors/timeeditor.ts:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L103)
 
 Returns the combined time value in HH:mm format.
 
@@ -215,7 +215,7 @@ The time string, or null when empty.
 
 > **set** **hourAndMin**(`value`): `void`
 
-Defined in: [src/ui/editors/timeeditor.ts:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L110)
+Defined in: [src/ui/editors/timeeditor.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L114)
 
 Sets the combined time value in HH:mm format.
 
@@ -264,7 +264,7 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **minute**(): `number`
 
-Defined in: [src/ui/editors/timeeditor.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L75)
+Defined in: [src/ui/editors/timeeditor.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L79)
 
 Returns the selected minute.
 
@@ -366,7 +366,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/timeeditor.ts:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L258)
+Defined in: [src/ui/editors/timeeditor.ts:299](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L299)
 
 Returns the current time span value.
 
@@ -380,7 +380,7 @@ The value in "HH:mm" format.
 
 > **set** **value**(`value`): `void`
 
-Defined in: [src/ui/editors/timeeditor.ts:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L264)
+Defined in: [src/ui/editors/timeeditor.ts:305](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L305)
 
 Sets the time span value.
 
@@ -597,6 +597,24 @@ The change event handler.
 
 ***
 
+### clearTime()
+
+> `protected` **clearTime**(): `void`
+
+Defined in: [src/ui/editors/timeeditor.ts:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L125)
+
+Selects the empty option, or the first hour if there is none.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`TimeEditorBase`](TimeEditorBase.md).[`clearTime`](TimeEditorBase.md#cleartime)
+
+***
+
 ### deferredInit()
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
@@ -676,7 +694,7 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/timeeditor.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L83)
+Defined in: [src/ui/editors/timeeditor.ts:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L87)
 
 Returns whether the editor is read-only.
 
@@ -696,7 +714,7 @@ True when read-only.
 
 > `protected` **get\_value**(): `string`
 
-Defined in: [src/ui/editors/timeeditor.ts:244](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L244)
+Defined in: [src/ui/editors/timeeditor.ts:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L285)
 
 Returns the current time span value.
 
@@ -785,6 +803,24 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 #### Inherited from
 
 [`TimeEditorBase`](TimeEditorBase.md).[`getGridField`](TimeEditorBase.md#getgridfield)
+
+***
+
+### getShownValue()
+
+> `protected` **getShownValue**(): `any`
+
+Defined in: [src/ui/editors/timeeditor.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L149)
+
+Returns the value of [setShownValue](#setshownvalue), or undefined if there is none or another time is selected.
+
+#### Returns
+
+`any`
+
+#### Inherited from
+
+[`TimeEditorBase`](TimeEditorBase.md).[`getShownValue`](TimeEditorBase.md#getshownvalue)
 
 ***
 
@@ -933,7 +969,7 @@ The rendered contents.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/timeeditor.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L91)
+Defined in: [src/ui/editors/timeeditor.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L95)
 
 Sets whether the editor is read-only.
 
@@ -959,7 +995,7 @@ True to enable read-only mode.
 
 > `protected` **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/timeeditor.ts:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L250)
+Defined in: [src/ui/editors/timeeditor.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L291)
 
 Sets the time span value.
 
@@ -974,6 +1010,59 @@ The time span value to set.
 #### Returns
 
 `void`
+
+***
+
+### setShownValue()
+
+> `protected` **setShownValue**(`value`): `void`
+
+Defined in: [src/ui/editors/timeeditor.ts:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L144)
+
+Remembers a value the hour and minute can't tell, which [getShownValue](#getshownvalue) returns until another time is selected.
+
+#### Parameters
+
+##### value
+
+`any`
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`TimeEditorBase`](TimeEditorBase.md).[`setShownValue`](TimeEditorBase.md#setshownvalue)
+
+***
+
+### showTime()
+
+> `protected` **showTime**(`hour`, `minute`): `void`
+
+Defined in: [src/ui/editors/timeeditor.ts:136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L136)
+
+Selects an hour and minute, and adds the ones that are not in the lists, e.g. 16:33 for an interval of 5 minutes, as the
+record would lose its value otherwise.
+
+#### Parameters
+
+##### hour
+
+`number`
+
+##### minute
+
+`number`
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`TimeEditorBase`](TimeEditorBase.md).[`showTime`](TimeEditorBase.md#showtime)
 
 ***
 
@@ -1085,7 +1174,7 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLElement`
 
-Defined in: [src/ui/editors/timeeditor.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L29)
+Defined in: [src/ui/editors/timeeditor.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L30)
 
 Creates the default select element for the time editor.
 

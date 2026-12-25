@@ -4,7 +4,7 @@
 
 > `const` **windowHooks**: `object`
 
-Defined in: [src/base/services.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L64)
+Defined in: [src/base/services.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L65)
 
 Overrides for the location and the history that [getWindowLocation](../functions/getWindowLocation.md) and [getWindowHistory](../functions/getWindowHistory.md) return,
 e.g. for tests, which replace them so that navigation is recorded instead of done, and the history goes back at

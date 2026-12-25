@@ -74,7 +74,7 @@ A page of its own asks `~/Account/CanImpersonate` whether to show its button, an
   In 10.9.0, a soft delete still writes the impersonated user to `DeleteUserId` or `UpdateUserId`, which the next version
   fixes.
 - **The activity** of the user shows when the impersonation began and ended, and the impersonation has a session of its
-  own, which the sessions of the user list.
+  own, which the sessions of the user list. The user sees who it was, but not the address and the browser of that person.
 
 ## Settings
 

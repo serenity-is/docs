@@ -791,6 +791,8 @@ Fluent.on(element, "anotherevent.test", someFunction2);
 Fluent.off(element, ".test");
 ```
 
+A name matches only exactly. For example, `.test` doesn't remove the handlers of `.test2`.
+
 Please note that namespace support is very basic. For instance, it supports only a single namespace, unlike jQuery, which supports multiple namespaces. Fluent's event mechanism is modeled after Bootstrap 5's jQuery event integration.
 
 ### Fluent.matches Method

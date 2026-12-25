@@ -4,7 +4,7 @@
 
 > `const` **getColumnsDataAsync**: (`key`) => `Promise`\<[`PropertyItemsData`](../interfaces/PropertyItemsData.md)\> = `getColumnsScript`
 
-Defined in: [src/compat/scriptdata-compat.ts:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L127)
+Defined in: [src/compat/scriptdata-compat.ts:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L130)
 
 Alias for [getColumnsScript](../functions/getColumnsScript.md). Compat shim for `getColumnsDataAsync`.
 

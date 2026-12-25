@@ -21,8 +21,9 @@ public static class FileMetadataKeys
 | const [IsThumbnail](FileMetadataKeys/IsThumbnail.md) | Represents the key used to indicate whether an item is a thumbnail image. |
 | const [OriginalName](FileMetadataKeys/OriginalName.md) | Original name of the file |
 | const [PrimaryFileExtension](FileMetadataKeys/PrimaryFileExtension.md) | Represents the primary file's extension when the file is a derivative version, like a thumbnail or a converted format. |
+| const [TemporaryOwner](FileMetadataKeys/TemporaryOwner.md) | The ID of the signed-in user who uploaded a temporary file, which only that user can use. It is not kept once the file is saved to a record. |
 | const [ThumbSize](FileMetadataKeys/ThumbSize.md) | Generated default thumbnail size like 96x96. |
 
 ## See Also
 
-* **Source:** *[FileMetadataKeys.cs](https://github.com/serenity-is/Serenity/blob/ce2eb88987e0293022224ec28f1cd3c962ed96ca/src/services/Upload/FileMetadataKeys.cs)*
+* **Source:** *[FileMetadataKeys.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/src/services/Upload/FileMetadataKeys.cs)*

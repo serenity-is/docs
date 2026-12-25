@@ -4,7 +4,7 @@
 
 > **addSource**(`source`): `void`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:411](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L411)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:415](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L415)
 
 Adds a source of the addons of the dialogs, e.g. one that asks the server. A key that two sources give is taken
 from the first one.

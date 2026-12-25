@@ -10,6 +10,7 @@ public class DefaultUploadFileResponder : IUploadFileResponder
 | parameter | description |
 | --- | --- |
 | uploadStorage | The upload storage. |
+| userAccessor | Gives the user, as a temporary file is only for the user who uploaded it |
 
 ## Public Members
 
@@ -31,4 +32,4 @@ Initializes a new instance of the [`DefaultUploadFileResponder`](./DefaultUpload
 ## See Also
 
 * interface [IUploadFileResponder](./IUploadFileResponder.md)
-* **Source:** *[DefaultUploadFileResponder.cs](https://github.com/serenity-is/Serenity/blob/1de08b61ee0d23da60ecab24284e168754583b61/src/web/Upload/DefaultUploadFileResponder.cs)*
+* **Source:** *[DefaultUploadFileResponder.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/src/web/Upload/DefaultUploadFileResponder.cs)*

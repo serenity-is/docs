@@ -4,7 +4,7 @@
 
 > **getReturnUrl**(`opt?`): `string`
 
-Defined in: [src/base/html.ts:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L261)
+Defined in: [src/base/html.ts:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L262)
 
 Retrieves the `returnUrl` from the current query string, falling back to application config.
 

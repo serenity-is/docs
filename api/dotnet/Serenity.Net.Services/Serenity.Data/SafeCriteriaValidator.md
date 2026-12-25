@@ -18,6 +18,7 @@ public class SafeCriteriaValidator : BaseCriteriaVisitor
 
 | name | description |
 | --- | --- |
+| virtual [IsValidFieldName](SafeCriteriaValidator/IsValidFieldName.md)(…) | Returns whether a name can be the one of a field, which is a bare identifier by default. |
 | override [VisitCriteria](SafeCriteriaValidator/VisitCriteria.md)(…) | Visits the criteria, returning a potentially reworked version. |
 | override [VisitFunctionCall](SafeCriteriaValidator/VisitFunctionCall.md)(…) | Visits an allowed function call criteria. |
 | override [VisitParam](SafeCriteriaValidator/VisitParam.md)(…) | Visits the parameter criteria. A parameter criteria is just a parameter name. |
@@ -30,4 +31,4 @@ This validator is intended for criteria supplied by clients, such as criteria de
 ## See Also
 
 * class [BaseCriteriaVisitor](./BaseCriteriaVisitor.md)
-* **Source:** *[SafeCriteriaValidator.cs](https://github.com/serenity-is/Serenity/blob/3c72e3a995e5b7f20c5dd207ea34da4e838509d6/src/services/Data/Criteria/SafeCriteriaValidator.cs)*
+* **Source:** *[SafeCriteriaValidator.cs](https://github.com/serenity-is/Serenity/blob/4afbcf70fd221c23f466a52f1ee9e16cd1c4245c/src/services/Data/Criteria/SafeCriteriaValidator.cs)*

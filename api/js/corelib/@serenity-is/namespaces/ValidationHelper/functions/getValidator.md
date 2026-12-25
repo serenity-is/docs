@@ -4,7 +4,7 @@
 
 > **getValidator**(`elem`): [`Validator`](../../../../classes/Validator.md)
 
-Defined in: [src/compat/validation.ts:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L152)
+Defined in: [src/compat/validation.ts:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L155)
 
 Gets the [Validator](../../../../classes/Validator.md) instance associated with the given element.
 

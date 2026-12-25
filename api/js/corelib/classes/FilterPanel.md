@@ -106,7 +106,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > **updateStoreOnReset**: `boolean`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L236)
+Defined in: [src/ui/filtering/filterpanel.tsx:242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L242)
 
 Whether the store is updated when the panel is reset.
 
@@ -179,7 +179,7 @@ Returns a Fluent(this.domNode) object
 
 > **get** **hasErrors**(): `boolean`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L273)
+Defined in: [src/ui/filtering/filterpanel.tsx:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L279)
 
 Whether the panel has validation errors.
 
@@ -274,7 +274,7 @@ Sets whether an initial empty line is shown.
 
 > **get** **showSearchButton**(): `boolean`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L223)
+Defined in: [src/ui/filtering/filterpanel.tsx:229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L229)
 
 Whether the search button is shown.
 
@@ -288,7 +288,7 @@ True when shown.
 
 > **set** **showSearchButton**(`value`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L228)
+Defined in: [src/ui/filtering/filterpanel.tsx:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L234)
 
 Sets whether the search button is shown.
 
@@ -328,7 +328,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > `protected` **addButtonClick**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:349](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L349)
+Defined in: [src/ui/filtering/filterpanel.tsx:361](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L361)
 
 Handles the add-button click.
 
@@ -368,7 +368,7 @@ Adds the widget's CSS class to its DOM node.
 
 > `protected` **addEmptyRow**(`popupField`): `HTMLElement`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:401](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L401)
+Defined in: [src/ui/filtering/filterpanel.tsx:413](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L413)
 
 Adds an empty filter row.
 
@@ -486,7 +486,7 @@ The callback to run after rendering.
 
 > `protected` **andOrClick**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:613](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L613)
+Defined in: [src/ui/filtering/filterpanel.tsx:629](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L629)
 
 Handles the and/or toggle click.
 
@@ -614,7 +614,7 @@ constructor does for the others.
 
 > `protected` **deleteRowClick**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:588](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L588)
+Defined in: [src/ui/filtering/filterpanel.tsx:600](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L600)
 
 Handles the delete-row click.
 
@@ -706,7 +706,7 @@ The matching element, or null if not found.
 
 > `protected` **findEmptyRow**(): `HTMLElement`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L379)
+Defined in: [src/ui/filtering/filterpanel.tsx:391](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L391)
 
 Finds an empty row, if any.
 
@@ -722,7 +722,7 @@ The empty row element, or null.
 
 > `protected` **get\_hasErrors**(): `boolean`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:282](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L282)
+Defined in: [src/ui/filtering/filterpanel.tsx:288](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L288)
 
 Whether the panel has validation errors.
 
@@ -818,7 +818,7 @@ The matching attribute, or null.
 
 > `protected` **getFieldFor**(`row`): [`PropertyItem`](../interfaces/PropertyItem.md)
 
-Defined in: [src/ui/filtering/filterpanel.tsx:495](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L495)
+Defined in: [src/ui/filtering/filterpanel.tsx:507](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L507)
 
 Returns the field for a row.
 
@@ -842,7 +842,7 @@ The field, or null.
 
 > `protected` **getFilteringFor**(`row`): [`IFiltering`](IFiltering.md)
 
-Defined in: [src/ui/filtering/filterpanel.tsx:513](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L513)
+Defined in: [src/ui/filtering/filterpanel.tsx:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L525)
 
 Returns the filtering handler for a row.
 
@@ -967,7 +967,7 @@ Renders the widget's contents and runs any queued after-render callbacks.
 
 > `protected` **leftRightParenClick**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:624](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L624)
+Defined in: [src/ui/filtering/filterpanel.tsx:640](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L640)
 
 Handles the left/right parenthesis click.
 
@@ -1009,7 +1009,7 @@ True if a legacy template was rendered.
 
 > `protected` **onRowFieldChange**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:443](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L443)
+Defined in: [src/ui/filtering/filterpanel.tsx:455](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L455)
 
 Handles the field change event.
 
@@ -1031,7 +1031,7 @@ The change event.
 
 > `protected` **onRowOperatorChange**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:540](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L540)
+Defined in: [src/ui/filtering/filterpanel.tsx:552](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L552)
 
 Handles the operator change event.
 
@@ -1053,7 +1053,7 @@ The change event.
 
 > `protected` **populateOperatorList**(`row`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:475](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L475)
+Defined in: [src/ui/filtering/filterpanel.tsx:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L487)
 
 Populates the operator list for a row.
 
@@ -1075,7 +1075,7 @@ The row element.
 
 > `protected` **removeFiltering**(`row`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:466](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L466)
+Defined in: [src/ui/filtering/filterpanel.tsx:478](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L478)
 
 Removes the filtering handler from a row.
 
@@ -1117,7 +1117,7 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L242)
+Defined in: [src/ui/filtering/filterpanel.tsx:248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L248)
 
 Renders the filter panel contents.
 
@@ -1137,7 +1137,7 @@ The rendered content.
 
 > `protected` **resetButtonClick**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:358](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L358)
+Defined in: [src/ui/filtering/filterpanel.tsx:370](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L370)
 
 Handles the reset-button click.
 
@@ -1159,7 +1159,7 @@ The click event.
 
 > `protected` **rowFieldChange**(`row`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:453](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L453)
+Defined in: [src/ui/filtering/filterpanel.tsx:465](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L465)
 
 Handles a field change for a row.
 
@@ -1181,7 +1181,7 @@ The row element.
 
 > `protected` **rowOperatorChange**(`row`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:555](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L555)
+Defined in: [src/ui/filtering/filterpanel.tsx:567](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L567)
 
 Handles an operator change for a row.
 
@@ -1203,7 +1203,7 @@ The row element.
 
 > **search**(): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:289](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L289)
+Defined in: [src/ui/filtering/filterpanel.tsx:295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L295)
 
 Builds filter lines from the current rows and updates the store.
 
@@ -1217,7 +1217,7 @@ Builds filter lines from the current rows and updates the store.
 
 > `protected` **searchButtonClick**(`e`): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:264](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L264)
+Defined in: [src/ui/filtering/filterpanel.tsx:270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L270)
 
 Handles the search button click.
 
@@ -1310,7 +1310,7 @@ The continuation invoked with the result.
 
 > `protected` **updateButtons**(): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:604](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L604)
+Defined in: [src/ui/filtering/filterpanel.tsx:620](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L620)
 
 Updates the visibility of the search and reset buttons.
 
@@ -1324,7 +1324,7 @@ Updates the visibility of the search and reset buttons.
 
 > `protected` **updateParens**(): `void`
 
-Defined in: [src/ui/filtering/filterpanel.tsx:633](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L633)
+Defined in: [src/ui/filtering/filterpanel.tsx:649](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterpanel.tsx#L649)
 
 Updates the parenthesis indicators for all rows.
 

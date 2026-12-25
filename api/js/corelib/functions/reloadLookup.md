@@ -4,7 +4,7 @@
 
 > **reloadLookup**\<`TItem`\>(`key`): [`Lookup`](../classes/Lookup.md)\<`TItem`\>
 
-Defined in: [src/compat/scriptdata-compat.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L90)
+Defined in: [src/compat/scriptdata-compat.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L92)
 
 Synchronously reloads a lookup by key.
 Compat shim for `reloadLookup`; delegates to `ScriptData.reload('Lookup.' + key)`.

@@ -401,12 +401,14 @@ public sealed class UserRow : Row<UserRow.RowFields>, IIdRow
 
 `FieldReadPermissionAttribute` has an `ApplyToLookups` option (default `true`) that also applies the permission to fields marked with `[LookupInclude]`, the ID field, and the name field.
 
-A joined field whose source has a `[ReadPermission]` needs both permissions, the one of the source and the `[FieldReadPermission]`. Set a
-`[ReadPermission]` on the joined field if it should have only one.
+A joined field whose source has a read permission needs both permissions, the one of the source and the `[FieldReadPermission]`. Set a
+`[ReadPermission]` on the joined field if it should have only one, or `IgnoreReadPermission = true` in its `[Origin]` to ignore the one of the
+source.
 
 A `[ModifyPermission]` on a property comes before the `FieldInsertPermission` and `FieldUpdatePermission` of its row, and an
 `[InsertPermission]` or `[UpdatePermission]` on the property comes before all of them. A joined field with
-[`[Origin]`](data-access/mapping.md#origin-attribute) takes the read permission of its source property.
+[`[Origin]`](data-access/mapping.md#origin-attribute) takes the read permission of its source property, or the `[FieldReadPermission]` of
+the source row.
 
 ### Registering Permission Keys
 
@@ -663,12 +665,30 @@ to the check as is.
 extra applies to each key of an expression. `HasPermissionKey` is also where the special keys (`*`, `?`, `DENY`), transient
 grants, impersonation permissions and super admin checks are handled.
 
-You can repeat `!`, so `"!!A"` means the same as `"A"`. Put an operator between two keys, as `"A B | C"` is an error. For the same
-reason, a key with a space in it only works on its own, not in an expression.
+You can repeat `!`, so `"!!A"` means the same as `"A"`. Put an operator between two keys, as `"A B | C"` is an error. In an expression, put
+a key with a space in it in double quotes, e.g. `"\"Sales Reports\" | Sales:View"` in C#.
 
 A malformed expression, e.g. `"A|"` or `"(A"`, throws an `InvalidOperationException` whose message names the offending
 expression, instead of an opaque parser failure. `PermissionExpressionParser.IsExpression(permission)` tells whether a
 string is an expression, e.g. to log or validate it.
+
+`PermissionExpressionParser.IsValid(expression)` tells whether an expression is written correctly. Check a permission that your users type
+before you save it, as checking a malformed one fails for everyone it is checked for.
+
+In StartSharp, put `[ValidatePermissionExpression]` on such a property. Both the form and the save handler then refuse a malformed value:
+
+```cs
+[ValidatePermissionExpression]
+public string? ViewPermission { get => fields.ViewPermission[this]; set => fields.ViewPermission[this] = value; }
+```
+
+When you build an expression in code, pass each part through `ToOperand`. It adds the parentheses or double quotes that the part needs:
+
+```cs
+var permission = PermissionExpressionParser.ToOperand("Sales Reports") + "&" +
+    PermissionExpressionParser.ToOperand("Sales:View|Sales:Edit");
+// "Sales Reports"&(Sales:View|Sales:Edit)
+```
 
 If your permission service does not derive from `BasePermissionService`, decorate it with
 [LogicOperatorPermissionService](../api/dotnet/Serenity.Net.Core/Serenity.Web/LogicOperatorPermissionService.md), which now
@@ -883,6 +903,7 @@ if (!throttler.Check())
 ```
 
 - `Check()` records an attempt and returns `true` if it is within the limit, or `false` if the limit has been exceeded.
+- `IsLimitReached()` tells whether the limit is reached without recording an attempt, e.g. before some work that you only count when it is done.
 - `Reset()` clears the throttling state for the key (e.g. after a successful attempt).
 - `Duration` and `Limit` are available as properties, and `CacheKey` exposes the combined cache key.
 

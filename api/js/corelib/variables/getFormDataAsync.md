@@ -4,7 +4,7 @@
 
 > `const` **getFormDataAsync**: (`key`) => `Promise`\<[`PropertyItemsData`](../interfaces/PropertyItemsData.md)\> = `getFormScript`
 
-Defined in: [src/compat/scriptdata-compat.ts:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L162)
+Defined in: [src/compat/scriptdata-compat.ts:165](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L165)
 
 Alias for [getFormScript](../functions/getFormScript.md). Compat shim for `getFormDataAsync`.
 

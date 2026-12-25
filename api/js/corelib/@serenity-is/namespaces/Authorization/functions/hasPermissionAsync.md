@@ -4,7 +4,7 @@
 
 > **hasPermissionAsync**(`permission`): `Promise`\<`boolean`\>
 
-Defined in: [src/base/authorization.ts:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L88)
+Defined in: [src/base/authorization.ts:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L142)
 
 Asynchronously checks whether the current user has the specified permission.
 

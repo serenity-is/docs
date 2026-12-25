@@ -84,7 +84,7 @@ Key methods:
 | `resetCheckedAndRefresh()` | Clears the selection and reloads the grid. |
 | `updateSelectAll()` | Updates the state of the select-all header checkbox, and hides it when there is nothing to select all of. |
 | `isItemSelected(item)`, `canSelectItem(item)`, `setItemSelected(item, selected)` | Read or change selection of an item, respecting the selectable rule. |
-| `toggleSelectAll()` | Toggles all selectable items of the current view, as the header checkbox does. |
+| `toggleSelectAll()` | Selects the rows of the current page that can be selected and pass the filters, or clears them if any is selected, as the header checkbox does. Rows selected on other pages stay selected. |
 | `createSelectColumn(getMixin?, columnOptions?)` | Creates the checkbox select column. When the getter is omitted, the mixin of the grid that is being rendered is found with `tryGetInstance`. |
 | `GridRowSelectionMixin.tryGetInstance(grid)` | Finds the mixin of a grid (or of its SleekGrid) through a `WeakMap`, so a widget can act on the checked rows without holding a reference to the grid. |
 | `GridRowSelectionMixin.selectColumnId` / `isSelectColumn(column)` | The id of the column and a check that tells it apart from the others (by its formatter, so a columns class can declare it), e.g. for the column picker or an export. |
@@ -166,6 +166,9 @@ grid. A click on a row puts the cursor there, and Down or Up starts it at the fi
 
 In such a grid, `EntityGrid` opens the dialog of the row on Enter, like a click on its edit link, unless the grid is edited
 in place (which leaves Enter to its cell editors), and `GridRowSelectionMixin` checks the row on Space or X.
+
+In a tree grid, the left arrow key also closes the active row, and the right one opens it. With a cell cursor, this works in the
+column of the tree toggle.
 
 ```ts
 protected override getSlickOptions() {

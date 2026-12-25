@@ -2,7 +2,7 @@
 
 # Class: AutoNumeric
 
-Defined in: [src/ui/editors/autonumeric.ts:966](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L966)
+Defined in: [src/ui/editors/autonumeric.ts:1015](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1015)
 
 A jQuery-independent port of the autoNumeric library for formatting numeric inputs.
 
@@ -22,7 +22,7 @@ A jQuery-independent port of the autoNumeric library for formatting numeric inpu
 
 > `readonly` `static` **allowedSettingKeys**: `Set`\<`string`\>
 
-Defined in: [src/ui/editors/autonumeric.ts:1315](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1315)
+Defined in: [src/ui/editors/autonumeric.ts:1379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1379)
 
 Setting keys that can be passed through from editor options.
 
@@ -32,17 +32,39 @@ Setting keys that can be passed through from editor options.
 
 > `static` **defaults**: [`AutoNumericOptions`](../interfaces/AutoNumericOptions.md)
 
-Defined in: [src/ui/editors/autonumeric.ts:969](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L969)
+Defined in: [src/ui/editors/autonumeric.ts:1018](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1018)
 
 Default autoNumeric options.
 
 ## Methods
 
+### clear()
+
+> `static` **clear**(`input`): `void`
+
+Defined in: [src/ui/editors/autonumeric.ts:1300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1300)
+
+Clears an input.
+
+#### Parameters
+
+##### input
+
+`HTMLInputElement`
+
+The input element.
+
+#### Returns
+
+`void`
+
+***
+
 ### destroy()
 
 > `static` **destroy**(`input`): `void`
 
-Defined in: [src/ui/editors/autonumeric.ts:1185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1185)
+Defined in: [src/ui/editors/autonumeric.ts:1224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1224)
 
 Removes autoNumeric settings and event handlers from an input.
 
@@ -64,7 +86,7 @@ The input element.
 
 > `static` **getSettings**(`input`): [`AutoNumericOptions`](../interfaces/AutoNumericOptions.md)
 
-Defined in: [src/ui/editors/autonumeric.ts:1301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1301)
+Defined in: [src/ui/editors/autonumeric.ts:1365](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1365)
 
 Returns the autoNumeric settings for an input.
 
@@ -88,7 +110,7 @@ The settings.
 
 > `static` **getValue**(`input`): `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:1261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1261)
+Defined in: [src/ui/editors/autonumeric.ts:1325](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1325)
 
 Returns the unformatted numeric value of an input.
 
@@ -112,7 +134,7 @@ The numeric value as a string.
 
 > `static` **hasInstance**(`input`): `boolean`
 
-Defined in: [src/ui/editors/autonumeric.ts:1310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1310)
+Defined in: [src/ui/editors/autonumeric.ts:1374](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1374)
 
 Whether an input has an autoNumeric instance.
 
@@ -136,7 +158,7 @@ True when initialized.
 
 > `static` **init**(`input`, `options`): `void`
 
-Defined in: [src/ui/editors/autonumeric.ts:993](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L993)
+Defined in: [src/ui/editors/autonumeric.ts:1042](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1042)
 
 Initializes autoNumeric on an input element.
 
@@ -160,11 +182,34 @@ AutoNumeric options.
 
 ***
 
+### isInRange()
+
+> `static` **isInRange**(`input`): `boolean`
+
+Defined in: [src/ui/editors/autonumeric.ts:1310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1310)
+
+Whether the number in an input is between the minimum and maximum of its settings. An empty one is, and also a number that
+is set by [setValue](#setvalue) until it is changed, so that a record can be saved whose value the user didn't touch.
+
+#### Parameters
+
+##### input
+
+`HTMLInputElement`
+
+The input element.
+
+#### Returns
+
+`boolean`
+
+***
+
 ### setValue()
 
 > `static` **setValue**(`input`, `valueIn`): `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:1219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1219)
+Defined in: [src/ui/editors/autonumeric.ts:1258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1258)
 
 Sets the formatted value of an input.
 
@@ -194,7 +239,7 @@ The formatted value.
 
 > `static` **updateOptions**(`input`, `options`): `void`
 
-Defined in: [src/ui/editors/autonumeric.ts:1195](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1195)
+Defined in: [src/ui/editors/autonumeric.ts:1234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L1234)
 
 Updates autoNumeric settings on an input.
 

@@ -155,6 +155,9 @@ Turn each kind off in the **Meetings** group of the Settings page, or in `appset
 }
 ```
 
+A user can send up to 20 emails about meetings to the same person in an hour, counting invitations, updates and minutes. After that you see a
+message, and can still save the meeting with **Don't Send**. Change the limit with `AttendeeEmailLimit`, or set it to `0` to turn it off.
+
 They need `services.AddNotifications()` and `services.AddMeetingNotifications()` in `Startup.cs`, which the template has. Remove `IMeetingInvitationMailer`
 from the services to never email the attendees without a user, e.g. in a demo.
 

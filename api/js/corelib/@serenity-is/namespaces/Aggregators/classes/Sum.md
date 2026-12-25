@@ -2,7 +2,7 @@
 
 # Class: Sum
 
-Defined in: [src/slick/aggregators.ts:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L221)
+Defined in: [src/slick/aggregators.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L267)
 
 Sum of a numeric field.
 
@@ -16,7 +16,7 @@ Sum of a numeric field.
 
 > **new Sum**(`field`): `Sum`
 
-Defined in: [src/slick/aggregators.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L231)
+Defined in: [src/slick/aggregators.ts:277](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L277)
 
 Creates a new sum aggregator.
 
@@ -38,7 +38,7 @@ The field to aggregate.
 
 > `readonly` **field**: `string`
 
-Defined in: [src/slick/aggregators.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L223)
+Defined in: [src/slick/aggregators.ts:269](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L269)
 
 The field to aggregate.
 
@@ -48,7 +48,7 @@ The field to aggregate.
 
 > **sum**: `number`
 
-Defined in: [src/slick/aggregators.ts:225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L225)
+Defined in: [src/slick/aggregators.ts:271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L271)
 
 Running sum of valid values.
 
@@ -58,7 +58,7 @@ Running sum of valid values.
 
 > `readonly` `static` **aggregateKey**: `"sum"` = `"sum"`
 
-Defined in: [src/slick/aggregators.ts:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L259)
+Defined in: [src/slick/aggregators.ts:305](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L305)
 
 Key used to store/lookup this aggregator in totals.
 
@@ -68,7 +68,7 @@ Key used to store/lookup this aggregator in totals.
 
 > `readonly` `static` **summaryType**: [`Sum`](../../../../enumerations/SummaryType.md#sum) = `SummaryType.Sum`
 
-Defined in: [src/slick/aggregators.ts:257](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L257)
+Defined in: [src/slick/aggregators.ts:303](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L303)
 
 Summary type for this aggregator.
 
@@ -80,7 +80,7 @@ Summary type for this aggregator.
 
 > **get** `static` **displayName**(): `string`
 
-Defined in: [src/slick/aggregators.ts:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L261)
+Defined in: [src/slick/aggregators.ts:307](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L307)
 
 Localized display name for this aggregator.
 
@@ -94,7 +94,7 @@ Localized display name for this aggregator.
 
 > **accumulate**(`item`): `void`
 
-Defined in: [src/slick/aggregators.ts:241](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L241)
+Defined in: [src/slick/aggregators.ts:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L287)
 
 Accumulates a single item into the aggregator state.
 
@@ -120,7 +120,7 @@ Row item to accumulate; the configured field value is parsed as a number when va
 
 > **init**(): `void`
 
-Defined in: [src/slick/aggregators.ts:236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L236)
+Defined in: [src/slick/aggregators.ts:282](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L282)
 
 Initializes state before a new group is processed.
 
@@ -138,7 +138,7 @@ Initializes state before a new group is processed.
 
 > **storeResult**(`groupTotals`): `void`
 
-Defined in: [src/slick/aggregators.ts:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L249)
+Defined in: [src/slick/aggregators.ts:295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L295)
 
 Writes computed totals into the group totals object.
 

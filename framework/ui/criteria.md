@@ -99,6 +99,16 @@ import { parseCriteria } from "@serenity-is/corelib";
 const c = parseCriteria("Age >= 18 and Status = 'Active'");
 ```
 
+You can use `=`, `!=` or `<>`, `<`, `<=`, `>`, `>=`, `like`, `in`, `is null`, `and`, `or`, `not` and parentheses, and write a long expression
+on several lines:
+
+```ts
+const c = parseCriteria(`
+    Status != 'Closed'
+    and Balance in (-1, 0, 1)
+`);
+```
+
 It supports the `ESCAPE` clause in `LIKE` expressions as well, producing a four-element criteria array that carries the escape character:
 
 ```ts

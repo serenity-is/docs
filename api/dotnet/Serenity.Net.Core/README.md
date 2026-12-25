@@ -447,7 +447,7 @@
 | class [JsonStringHashSetConverter](./Serenity.Services/JsonStringHashSetConverter.md) | Serializes and deserializes a HashSet of strings as a JSON array. |
 | [Flags] enum [ListRequestCapabilities](./Serenity.Services/ListRequestCapabilities.md) | Specifies the capabilities of a list request handler. |
 | class [ListRequestCapabilitiesAttribute](./Serenity.Services/ListRequestCapabilitiesAttribute.md) | Specifies the ListRequest capabilities supported by a list endpoint action. |
-| static class [PermissionExpressionParser](./Serenity.Services/PermissionExpressionParser.md) | Parses and evaluates logical permission expressions containing `!`, `&`, `|`, and parentheses. |
+| static class [PermissionExpressionParser](./Serenity.Services/PermissionExpressionParser.md) | Parses and evaluates logical permission expressions containing `!`, `&`, `|`, and parentheses. A permission key that contains spaces, or one of these characters, has to be in double quotes in an expression, e.g. `"Sales Reports"|Sales:View`. |
 | class [ValidationError](./Serenity.Services/ValidationError.md) | Generic validation error mostly used by services. |
 
 ## Serenity.Web namespace

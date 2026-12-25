@@ -101,6 +101,24 @@ catch (e) {
 }
 ```
 
+If your `onError` returns `true`, the default message isn't shown. The user also gets a message when the server can't be reached or its
+answer can't be read. There is no response then, so check for it:
+
+```ts
+LanguageService.List({}, null, {
+    onError: response => {
+        if (response?.Error?.Code !== "MyCode")
+            return false; // show the default message
+
+        notifyError("...");
+        return true;
+    }
+});
+```
+
+The second argument of `onError` has the `status` of the answer, which is `0` when the server can't be reached. Before 10.23.0, the user saw
+nothing in this case.
+
 ## Recovering From Errors
 
 Some errors can be fixed by the user, e.g. a service that says the action needs the password confirmed again. A recovery

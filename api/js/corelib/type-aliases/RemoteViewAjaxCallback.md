@@ -4,7 +4,7 @@
 
 > **RemoteViewAjaxCallback**\<`TItem`\> = (`view`, `options`) => `boolean` \| `void`
 
-Defined in: [src/slick/iremoteview.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L375)
+Defined in: [src/slick/iremoteview.ts:376](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L376)
 
 Callback function for AJAX calls made by the view
 

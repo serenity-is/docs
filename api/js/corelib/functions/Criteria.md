@@ -4,7 +4,7 @@
 
 > **Criteria**(`field`): [`CriteriaBuilder`](../classes/CriteriaBuilder.md)
 
-Defined in: [src/base/criteria.ts:1062](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1062)
+Defined in: [src/base/criteria.ts:1077](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1077)
 
 Creates a fluent [CriteriaBuilder](../classes/CriteriaBuilder.md) for the given field.
 

@@ -2,7 +2,7 @@
 
 # Class: HtmlReportContentEditor\<P\>
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:627](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L627)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:685](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L685)
 
 This is originally was intended to be a subset more compatible with reports,
 which was necessary as most report rendering engines had limited HTML/CSS support. 
@@ -24,7 +24,7 @@ We will revisit this if needed in future.
 
 > **new HtmlReportContentEditor**\<`P`\>(`props`): `HtmlReportContentEditor`\<`P`\>
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:630](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L630)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:688](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L688)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:628](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L628)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:686](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L686)
 
 #### Overrides
 
@@ -114,7 +114,7 @@ Defined in: [src/ui/editors/htmlcontenteditor.tsx:628](https://github.com/sereni
 
 > `static` **CKEditorBasePath**: `string`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:522](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L522)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:580](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L580)
 
 Base path for CKEditor assets.
 
@@ -128,7 +128,7 @@ Base path for CKEditor assets.
 
 > `static` **CKEditorVer**: `string` = `"4.22.1"`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:520](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L520)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L578)
 
 CKEditor version to load.
 
@@ -159,7 +159,7 @@ initialization turns it on in its script init, before any widget is created.
 
 > `static` **defaultEditorProvider**: [`HtmlContentEditorProvider`](../type-aliases/HtmlContentEditorProvider.md)
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L71)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L78)
 
 Default editor provider.
 
@@ -173,7 +173,7 @@ Default editor provider.
 
 > `readonly` `static` **defaultOptions**: `Partial`\<[`HtmlContentEditorOptions`](../interfaces/HtmlContentEditorOptions.md)\> = `{}`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L74)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L81)
 
 Default options for the editor.
 
@@ -215,7 +215,7 @@ The Tiptap module loader.
 
 > **get** **editorProvider**(): [`HtmlContentEditorProvider`](../type-aliases/HtmlContentEditorProvider.md)
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:564](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L564)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:622](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L622)
 
 Returns the active editor provider.
 
@@ -358,7 +358,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:451](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L451)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:508](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L508)
 
 Returns the current HTML value.
 
@@ -372,7 +372,7 @@ The HTML value.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:480](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L480)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L538)
 
 Sets the HTML value.
 
@@ -595,7 +595,7 @@ The change event handler.
 
 > `protected` **configureTiptapExtension**(`extension`): `any`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:656](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L656)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:714](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L714)
 
 Configures a Tiptap extension.
 
@@ -623,7 +623,7 @@ The configured extension.
 
 > `protected` **createTiptapToolbar**(`editor`, `hidden`): `HTMLElement`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:393](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L393)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:422](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L422)
 
 Creates the Tiptap toolbar.
 
@@ -679,7 +679,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L410)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:439](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L439)
 
 Cleans up the editor instance.
 
@@ -731,7 +731,7 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:488](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L488)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:546](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L546)
 
 Returns whether the editor is read-only.
 
@@ -751,7 +751,7 @@ True when read-only.
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:441](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L441)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:495](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L495)
 
 Returns the current HTML value. It is the value that was set, and not the one the rich text editor makes of it,
 until the content is edited, so that a form that is only opened has no changes.
@@ -772,7 +772,7 @@ The HTML value.
 
 > `protected` **getCKEditorConfig**(): [`CKEditorConfig`](../interfaces/CKEditorConfig.md)
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:637](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L637)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:695](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L695)
 
 Returns the CKEditor configuration.
 
@@ -792,7 +792,7 @@ The CKEditor config.
 
 > `protected` **getCKEditorInstance**(): `any`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:338](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L338)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:362](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L362)
 
 Returns the CKEditor instance for this editor.
 
@@ -812,7 +812,7 @@ The CKEditor instance.
 
 > `protected` **getCKEditorLanguage**(): `string`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:254](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L254)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:278](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L278)
 
 Returns the CKEditor language code.
 
@@ -832,7 +832,7 @@ The language code.
 
 > `protected` **getConfig**(): [`CKEditorConfig`](../interfaces/CKEditorConfig.md)
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:276](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L276)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L300)
 
 [DEPRECATED] Override and use getCKEditorConfig()
 
@@ -930,7 +930,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getTiptapExtensions**(`tiptap`): `any`[]
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:383](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L383)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:412](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L412)
 
 Returns the Tiptap extensions for this editor.
 
@@ -958,7 +958,7 @@ The extensions.
 
 > `protected` **getTiptapToolbarHidden**(`editor`): [`TiptapToolbarHiddenOption`](../interfaces/TiptapToolbarHiddenOption.md)
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:650](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L650)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:708](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L708)
 
 Returns the hidden Tiptap toolbar options.
 
@@ -986,7 +986,7 @@ The hidden options.
 
 > `protected` **handleCKEditorChange**(`e`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L228)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L252)
 
 Handles the CKEditor change event.
 
@@ -1012,7 +1012,7 @@ The CKEditor event.
 
 > `protected` **handleCKInstanceReady**(`x`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L185)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L209)
 
 Handles the CKEditor instance-ready event.
 
@@ -1038,7 +1038,7 @@ The CKEditor event.
 
 > `protected` **handleCKKey**(`e`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L246)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L270)
 
 Handles the CKEditor key event.
 
@@ -1205,7 +1205,7 @@ The rendered contents.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:496](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L496)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:554](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L554)
 
 Sets whether the editor is read-only.
 
@@ -1231,7 +1231,7 @@ True to enable read-only mode.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:459](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L459)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:516](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L516)
 
 Sets the HTML value.
 
@@ -1361,7 +1361,7 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLTextAreaElement`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L68)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L75)
 
 Creates the default DOM element for a widget.
 
@@ -1381,7 +1381,7 @@ A new `div` element.
 
 > `static` **getCKEditorBasePath**(): `string`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:528](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L528)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:586](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L586)
 
 Returns the base path for CKEditor assets.
 
@@ -1429,7 +1429,7 @@ The widget name.
 
 > `static` **includeCKEditor**(`then`): `void`
 
-Defined in: [src/ui/editors/htmlcontenteditor.tsx:545](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L545)
+Defined in: [src/ui/editors/htmlcontenteditor.tsx:603](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/htmlcontenteditor.tsx#L603)
 
 Includes the CKEditor script and invokes the callback when loaded.
 

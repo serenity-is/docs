@@ -31,6 +31,8 @@ With `immediate: true`, the function runs on the leading edge and subsequent cal
 const track = debounce(() => analytics.send(), 200, true);
 ```
 
+Nothing is pending then, so `flush()` only lets the next call run at once.
+
 ## Lazy Loading
 
 `LazyLoadHelper` executes callbacks when an element becomes visible:

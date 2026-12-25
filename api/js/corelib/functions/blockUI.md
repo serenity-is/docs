@@ -4,7 +4,7 @@
 
 > **blockUI**(`options?`): `void`
 
-Defined in: [src/base/blockui.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/blockui.ts#L23)
+Defined in: [src/base/blockui.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/blockui.ts#L25)
 
 Blocks user interaction by overlaying the page with a transparent, wait-cursor layer.
 

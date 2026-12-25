@@ -4,7 +4,7 @@
 
 > **onSizeChange**(`element`, `handler`, `opt?`): `number`
 
-Defined in: [src/compat/layouttimer.ts:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L160)
+Defined in: [src/compat/layouttimer.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L161)
 
 Registers a handler invoked when the size of the element returned by `element()` changes.
 Polls via an internal timer; supports filtering by width / height and optional debouncing.

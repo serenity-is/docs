@@ -4,7 +4,7 @@
 
 > **PropertyFieldEditor**(`props`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L69)
+Defined in: [src/ui/widgets/propertygrid.tsx:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L73)
 
 Creates and initializes the editor widget for a property field, applying
 editor params, max length, placeholder and editor addons.

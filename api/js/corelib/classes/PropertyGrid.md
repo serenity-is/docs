@@ -2,7 +2,7 @@
 
 # Class: PropertyGrid\<P\>
 
-Defined in: [src/ui/widgets/propertygrid.tsx:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L477)
+Defined in: [src/ui/widgets/propertygrid.tsx:496](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L496)
 
 A widget that renders a set of [PropertyItem](../interfaces/PropertyItem.md)s as a form, organizing
 them into categories and/or tabs, and manages loading/saving values to and
@@ -109,7 +109,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/widgets/propertygrid.tsx:481](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L481)
+Defined in: [src/ui/widgets/propertygrid.tsx:500](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L500)
 
 #### Overrides
 
@@ -138,7 +138,7 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **defaultOptions**: `object`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L487)
+Defined in: [src/ui/widgets/propertygrid.tsx:506](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L506)
 
 The defaults of the options of the property grids of an application, which a script that runs before they are
 created may change, e.g. `PropertyGrid.defaultOptions.labelPlacement = "top";`
@@ -250,7 +250,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `any`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:953](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L953)
+Defined in: [src/ui/widgets/propertygrid.tsx:999](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L999)
 
 Gets the current values of all editors as an object.
 
@@ -262,7 +262,7 @@ Gets the current values of all editors as an object.
 
 > **set** **value**(`val`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:961](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L961)
+Defined in: [src/ui/widgets/propertygrid.tsx:1007](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1007)
 
 Loads values from an object into all editors.
 
@@ -396,7 +396,7 @@ The callback to run after rendering.
 
 > `protected` **attachValidationRules**(`fieldElement`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:555](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L555)
+Defined in: [src/ui/widgets/propertygrid.tsx:576](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L576)
 
 Adds the validation rules of a field, see [PropertyItem.validationRules](../interfaces/PropertyItem.md#validationrules), to the element of its editor as a
 custom rule of the validator, once its editor is loaded. The editor has to be one the validator validates, i.e. an
@@ -454,7 +454,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > `protected` **canModifyItem**(`item`): `boolean`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1005](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1005)
+Defined in: [src/ui/widgets/propertygrid.tsx:1051](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1051)
 
 Determines whether a property item may be modified in the current mode.
 
@@ -531,7 +531,7 @@ The change event handler.
 
 > `protected` **checkValidationRules**(`fieldElement`): `string`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:577](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L577)
+Defined in: [src/ui/widgets/propertygrid.tsx:598](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L598)
 
 Checks the value of a field by its validation rules, unless it is read only, as its value can't be changed then.
 Hidden fields are not validated by the validator.
@@ -556,7 +556,7 @@ The message of the first rule its value is not valid by, or null.
 
 > **commitEdits**(): `Promise`\<`boolean`\>
 
-Defined in: [src/ui/widgets/propertygrid.tsx:929](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L929)
+Defined in: [src/ui/widgets/propertygrid.tsx:975](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L975)
 
 Commits pending edits on all editors that support it.
 
@@ -594,7 +594,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:743](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L743)
+Defined in: [src/ui/widgets/propertygrid.tsx:764](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L764)
 
 Destroys all field editors and clears the grid contents.
 
@@ -612,7 +612,7 @@ Destroys all field editors and clears the grid contents.
 
 > **enumerateItems**(`callback`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:809](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L809)
+Defined in: [src/ui/widgets/propertygrid.tsx:831](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L831)
 
 Invokes a callback for each rendered field with its property item and
 editor widget.
@@ -669,7 +669,7 @@ The matching element, or null if not found.
 
 > **get\_editors**(): [`Widget`](Widget.md)\<`any`\>[]
 
-Defined in: [src/ui/widgets/propertygrid.tsx:769](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L769)
+Defined in: [src/ui/widgets/propertygrid.tsx:791](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L791)
 
 Returns the editor widgets for all rendered fields.
 
@@ -685,7 +685,7 @@ Array of editor widgets.
 
 > **get\_idPrefix**(): `string`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:785](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L785)
+Defined in: [src/ui/widgets/propertygrid.tsx:807](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L807)
 
 Returns the id prefix used by this grid.
 
@@ -701,7 +701,7 @@ The id prefix.
 
 > **get\_items**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/ui/widgets/propertygrid.tsx:777](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L777)
+Defined in: [src/ui/widgets/propertygrid.tsx:799](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L799)
 
 Returns the property items for all rendered fields.
 
@@ -717,7 +717,7 @@ Array of property items.
 
 > **get\_mode**(): [`PropertyGridMode`](../enumerations/PropertyGridMode.md)
 
-Defined in: [src/ui/widgets/propertygrid.tsx:823](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L823)
+Defined in: [src/ui/widgets/propertygrid.tsx:845](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L845)
 
 Returns the current grid mode (insert or update).
 
@@ -733,7 +733,7 @@ The current [PropertyGridMode](../enumerations/PropertyGridMode.md).
 
 > `protected` **getConditionStates**(): `Map`\<[`PropertyFieldElement`](../type-aliases/PropertyFieldElement.md), [`PropertyFieldConditionState`](../interfaces/PropertyFieldConditionState.md)\>
 
-Defined in: [src/ui/widgets/propertygrid.tsx:628](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L628)
+Defined in: [src/ui/widgets/propertygrid.tsx:649](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L649)
 
 Gets what the conditions make of the fields that have some, for the current values of the fields. A field hidden by
 its own condition also hides the fields whose visibility conditions are on it, as they depend on a field that can't
@@ -751,7 +751,7 @@ The states by the field elements.
 
 > `protected` **getConditionValue**(`name`): `any`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:609](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L609)
+Defined in: [src/ui/widgets/propertygrid.tsx:630](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L630)
 
 Gets the current value of a field, for the conditions of the others, which is undefined when there is no such
 field, or its editor is not loaded yet.
@@ -834,7 +834,7 @@ The matching attribute, or null.
 
 > **getEditorsLoading**(): `Promise`\<`void`\>
 
-Defined in: [src/ui/widgets/propertygrid.tsx:795](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L795)
+Defined in: [src/ui/widgets/propertygrid.tsx:817](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L817)
 
 Gets a promise for the editors that are still loading, as their types are loaded on demand, e.g. a lazily loaded
 editor, or as they defer their initialization, e.g. loading their lookups, see [PropertyGridOptions.deferInit](../interfaces/PropertyGridOptions.md#deferinit). The
@@ -872,7 +872,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **hasConditions**(): `boolean`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:600](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L600)
+Defined in: [src/ui/widgets/propertygrid.tsx:621](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L621)
 
 Gets whether any field has conditions on the values of the others.
 
@@ -886,7 +886,7 @@ Gets whether any field has conditions on the values of the others.
 
 > **hasPendingEdits**(): `boolean`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:946](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L946)
+Defined in: [src/ui/widgets/propertygrid.tsx:992](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L992)
 
 Whether an editor has edits that would be lost when the form is left, as the value of the form does not have them
 yet, e.g. a grid with a cell that is still edited. It asks the editors that have a `hasPendingEdits` method, which is
@@ -1003,7 +1003,7 @@ True if a legacy template was rendered.
 
 > **load**(`source`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L870)
+Defined in: [src/ui/widgets/propertygrid.tsx:916](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L916)
 
 Loads values from a source object into all field editors.
 
@@ -1045,7 +1045,7 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:502](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L502)
+Defined in: [src/ui/widgets/propertygrid.tsx:521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L521)
 
 Renders the property grid contents, building categories/tabs and loading
 the initial value.
@@ -1066,7 +1066,7 @@ The rendered contents.
 
 > **save**(`target?`): `any`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:905](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L905)
+Defined in: [src/ui/widgets/propertygrid.tsx:951](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L951)
 
 Saves all field editor values into a target object.
 
@@ -1090,7 +1090,7 @@ The object containing the saved values.
 
 > **set\_mode**(`value`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:831](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L831)
+Defined in: [src/ui/widgets/propertygrid.tsx:853](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L853)
 
 Sets the grid mode and refreshes the interface.
 
@@ -1157,7 +1157,7 @@ The continuation invoked with the result.
 
 > `protected` **updateConditionContainers**(): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:710](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L710)
+Defined in: [src/ui/widgets/propertygrid.tsx:731](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L731)
 
 Hides the categories and the tabs whose fields are all hidden, when they have a field with a visibility condition,
 so the others are left as they were.
@@ -1172,7 +1172,7 @@ so the others are left as they were.
 
 > **updateConditions**(): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:682](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L682)
+Defined in: [src/ui/widgets/propertygrid.tsx:703](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L703)
 
 Updates the fields whose conditions changed by the current values of the fields, and the categories and tabs
 they are in. A field whose conditions didn't change is left as it is, e.g. one a dialog made read only itself.
@@ -1189,7 +1189,7 @@ doesn't tell it.
 
 > `protected` **updateFieldElement**(`fieldElement`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1057](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1057)
+Defined in: [src/ui/widgets/propertygrid.tsx:1103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1103)
 
 Updates a single field element in the current mode.
 
@@ -1211,7 +1211,7 @@ The field element to update.
 
 > **updateInterface**(): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1065](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1065)
+Defined in: [src/ui/widgets/propertygrid.tsx:1111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1111)
 
 Refreshes the read-only/required state and visibility of all fields, including what their conditions make of them.
 
@@ -1245,7 +1245,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `static` **canModifyItem**(`item`, `mode?`): `boolean`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:974](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L974)
+Defined in: [src/ui/widgets/propertygrid.tsx:1020](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1020)
 
 Determines whether a property item may be modified in the given mode,
 taking insert/update permissions into account.
@@ -1400,7 +1400,7 @@ only for a class whose own attribute says `"optional"`.
 
 > `static` **loadFieldValue**(`source`, `fieldElement`, `mode?`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:845](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L845)
+Defined in: [src/ui/widgets/propertygrid.tsx:867](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L867)
 
 Loads a field's value from a source object into its editor, applying
 defaults in insert mode.
@@ -1515,7 +1515,7 @@ The editor type info.
 
 > `static` **saveFieldValue**(`target`, `fieldElement`, `canModify?`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:889](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L889)
+Defined in: [src/ui/widgets/propertygrid.tsx:935](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L935)
 
 Saves a field's editor value into a target object when the item is
 modifiable.
@@ -1551,7 +1551,7 @@ Whether the item may be modified; defaults to the
 
 > `static` **updateFieldElement**(`fieldElement`, `mode?`, `canModify?`, `conditions?`): `void`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1018](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1018)
+Defined in: [src/ui/widgets/propertygrid.tsx:1064](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1064)
 
 Updates a field element's editor read-only/required state and visibility
 based on the item and mode.

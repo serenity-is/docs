@@ -4,7 +4,7 @@
 
 > **isLoggedInAsync**: `Promise`\<`boolean`\>
 
-Defined in: [src/base/authorization.ts:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L221)
+Defined in: [src/base/authorization.ts:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L258)
 
 Whether the current user is logged in (asynchronous).
 

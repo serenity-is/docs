@@ -85,10 +85,14 @@ The settings are in the `Notifications` section:
 |---|---|---|
 | `DelayMinutes` | `10` | How long a notification waits to be read before it is sent by email. |
 | `EmailExcerpts` | `false` | Whether the emails have the start of the note. |
+| `MaxPerSenderInHour` | `50` | How many emails one user can cause in an hour, see below. `0` turns the limit off. |
 | `PollInterval` | `60` | The seconds between two checks of a page, at least 10. With `0` a page only checks when it opens. |
 | `RetentionDays` | `180` | How long notifications are kept. `0` keeps them forever. |
 | `ArchiveRetentionDays` | `30` | How long archived ones are kept. |
 | `Types` | | The settings of the types, by their keys. |
+
+One user can cause up to 50 emails with mentions in an hour, for all the people they mention together. For other notifications, e.g. a changed
+meeting, the limit is for each person who gets them. The ones over the limit are only shown in the application.
 
 A type can be turned off, or its channels changed. A channel can be `On` or `Off`, which the users can change, `Required`,
 which they can't turn off, or `Unavailable`:

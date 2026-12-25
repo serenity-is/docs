@@ -58,7 +58,7 @@ CSS class(es) of the control that wraps the element.
 
 ### createSearchChoice()?
 
-> `optional` **createSearchChoice**: (`s`) => [`ComboboxItem`](ComboboxItem.md)\<`TSource`\>
+> `optional` **createSearchChoice**: (`s`, `results?`) => [`ComboboxItem`](ComboboxItem.md)\<`TSource`\>
 
 Defined in: [src/ui/editors/combobox.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L75)
 
@@ -69,6 +69,10 @@ Callback that creates a search choice for arbitrary values.
 ##### s
 
 `string`
+
+##### results?
+
+[`ComboboxItem`](ComboboxItem.md)\<`TSource`\>[]
 
 #### Returns
 

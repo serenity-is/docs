@@ -4,7 +4,7 @@
 
 > **formatDate**(`d`, `format?`, `locale?`): `string`
 
-Defined in: [src/base/formatting.ts:705](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L705)
+Defined in: [src/base/formatting.ts:686](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L686)
 
 Formats a `Date` (or date string) using .NET-style format tokens and locale settings.
 

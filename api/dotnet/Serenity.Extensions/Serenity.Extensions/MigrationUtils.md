@@ -20,6 +20,7 @@ public static class MigrationUtils
 | static [CreateTableWithId64](MigrationUtils/CreateTableWithId64.md)(…) | Please prefer IdentityKey(this) on the fluent column builder |
 | static [DropConcurrencyVersionTrigger](MigrationUtils/DropConcurrencyVersionTrigger.md)(…) | Drops the concurrency version trigger created by [`AddConcurrencyVersionTrigger`](./MigrationUtils/AddConcurrencyVersionTrigger.md). |
 | static [EnsureDatabase](MigrationUtils/EnsureDatabase.md)(…) | Ensures the database for the specified connection key exists, creating it if necessary. |
+| static [FixOracleKeywordColumn](MigrationUtils/FixOracleKeywordColumn.md)(…) | Renames an Oracle column to its name in capital letters, if it was created with its name as it is. That happens for a name that is a keyword there, e.g. `Date`, as it is quoted, while the queries always use capital letters. It does nothing for other databases, or when there is no such column. |
 | static [GetConcurrencyVersionTriggerSql](MigrationUtils/GetConcurrencyVersionTriggerSql.md)(…) | Generates the SQL statements that create the concurrency version trigger for the given database type. |
 | static [GetDialect](MigrationUtils/GetDialect.md)(…) | Gets the SQL dialect for the database the migration is running against. It can be used to quote identifiers and strings in the statements passed to `Execute.Sql`. |
 | static [GetSystemUserId](MigrationUtils/GetSystemUserId.md)(…) | Gets the ID of the user that rows inserted by migrations are attributed to, e.g. as their `InsertUserId`, from SystemUserId. |
@@ -39,4 +40,4 @@ public static class MigrationUtils
 
 ## See Also
 
-* **Source:** *[MigrationUtils.cs](https://github.com/serenity-is/Serenity/blob/9d9efb256184294a8ca33e1527e0c7a7bd6694f3/common-features/src/extensions/Modules/MigrationUtils/MigrationUtils.cs)*
+* **Source:** *[MigrationUtils.cs](https://github.com/serenity-is/Serenity/blob/c30130f61691d0f8b31d91c3b0e78db90e47bea9/common-features/src/extensions/Modules/MigrationUtils/MigrationUtils.cs)*

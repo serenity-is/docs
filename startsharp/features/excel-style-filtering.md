@@ -59,7 +59,7 @@ export class OrderGrid extends EntityGrid<OrderRow> {
 | `showButtonWhenNotFiltered` | Shows the filter button in the headers of the columns that are not filtered too. True by default, the template turns it off. |
 | `useConditions` | Opens the filters of the date and number columns with a condition. True by default. |
 | `getFilterType` | Returns the kind of the filter of a column, e.g. to turn it off for one. |
-| `getFilterValues` | Gives the values of a column, instead of reading them from the server. |
+| `getFilterValues` | Gives the values of a column, instead of reading them from the server. They keep the order that you give them in. |
 | `getFilterText` | Gives the text of a value in the list. |
 | `useColumnFormatter` | Shows the values with the formatter of the column. True by default. |
 | `useNotInThreshold` | When more values than this are checked, and fewer are not, the request excludes the unchecked values instead of listing the checked ones. 20 by default. |

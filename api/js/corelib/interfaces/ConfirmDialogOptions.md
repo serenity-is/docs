@@ -2,7 +2,7 @@
 
 # Interface: ConfirmDialogOptions
 
-Defined in: [src/base/dialogs.tsx:1283](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1283)
+Defined in: [src/base/dialogs.tsx:1410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1410)
 
 Additional options for [confirmDialog](../functions/confirmDialog.md).
 
@@ -88,7 +88,7 @@ Buttons rendered in the dialog footer.
 
 > `optional` **cancelButton**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1285)
+Defined in: [src/base/dialogs.tsx:1412](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1412)
 
 When `true`, an extra Cancel button (`result` `"cancel"`) is rendered alongside Yes/No.
 
@@ -155,7 +155,7 @@ e.g. an open list, calendar or menu, or a cell that is edited.
 
 > `optional` **defaultButton**: `"cancel"` \| `"yes"` \| `"no"`
 
-Defined in: [src/base/dialogs.tsx:1295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1295)
+Defined in: [src/base/dialogs.tsx:1422](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1422)
 
 The button that has the focus when the dialog opens, so that Enter or Space presses it: `"yes"` by default.
 Pass `"no"`, or `"cancel"` with `cancelButton`, for a confirmation of something that can't be undone, e.g. a
@@ -249,7 +249,7 @@ Bootstrap modals.
 
 > `optional` **htmlEncode**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1131)
+Defined in: [src/base/dialogs.tsx:1258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1258)
 
 Whether to HTML-encode string messages.
 
@@ -285,7 +285,7 @@ jQuery UI `modal` flag. Retained for backward compatibility; does not affect Boo
 
 > `optional` **onCancel**: () => `void`
 
-Defined in: [src/base/dialogs.tsx:1287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1287)
+Defined in: [src/base/dialogs.tsx:1414](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1414)
 
 Callback invoked when the Cancel button is clicked (only when `cancelButton` is `true`).
 
@@ -327,7 +327,7 @@ Callback invoked after the dialog is closed, receiving the result code.
 
 > `optional` **onNo**: () => `void`
 
-Defined in: [src/base/dialogs.tsx:1289](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1289)
+Defined in: [src/base/dialogs.tsx:1416](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1416)
 
 Callback invoked when the No button is clicked.
 
@@ -397,7 +397,7 @@ Force inline panel mode even when modal / jQuery UI providers are available.
 
 > `optional` **preWrap**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1136)
+Defined in: [src/base/dialogs.tsx:1263](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1263)
 
 Whether to preserve line breaks via `white-space: pre-wrap` on the message container.
 

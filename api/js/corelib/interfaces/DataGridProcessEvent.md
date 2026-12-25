@@ -2,7 +2,7 @@
 
 # Interface: DataGridProcessEvent\<TItem\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2470](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2470)
+Defined in: [src/ui/datagrid/datagrid.tsx:2555](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2555)
 
 Event raised when the view processes a list response.
 
@@ -24,7 +24,7 @@ Row type displayed in the grid.
 
 > **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2438](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2438)
+Defined in: [src/ui/datagrid/datagrid.tsx:2521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2521)
 
 The data grid that raised the event.
 
@@ -38,6 +38,6 @@ The data grid that raised the event.
 
 > **response**: [`ListResponse`](ListResponse.md)\<`TItem`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2472](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2472)
+Defined in: [src/ui/datagrid/datagrid.tsx:2557](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2557)
 
 The list response being processed.

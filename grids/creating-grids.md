@@ -119,6 +119,8 @@ Quick filters are derived from columns marked with `quickFilter: true` in the co
   its rows there and the page scrolls. It is done in `DataGrid.createView`, so it applies only to the default `RemoteView`
   and not to a view of your own.
 
+A column is sortable by default only if it has a `field`. If you sort a column without one yourself, set `sortable: true` for it.
+
 ## Configuring Grid Options
 
 Override `getSlickOptions()` to customize the underlying SleekGrid options:

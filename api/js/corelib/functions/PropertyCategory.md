@@ -4,7 +4,7 @@
 
 > **PropertyCategory**(`props`): `HTMLElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L248)
+Defined in: [src/ui/widgets/propertygrid.tsx:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L256)
 
 Renders a collapsible category container holding its child fields.
 

@@ -4,7 +4,7 @@
 
 > **toColumn**(`item`): `Column`
 
-Defined in: [src/ui/helpers/propertyitemcolumnconverter.tsx:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/propertyitemcolumnconverter.tsx#L36)
+Defined in: [src/ui/helpers/propertyitemcolumnconverter.tsx:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/propertyitemcolumnconverter.tsx#L37)
 
 Converts a single property item into a column definition.
 

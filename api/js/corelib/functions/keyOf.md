@@ -4,7 +4,7 @@
 
 > **keyOf**\<`T`\>(`prop`): keyof `T`
 
-Defined in: [src/compat/system-compat.ts:220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L220)
+Defined in: [src/compat/system-compat.ts:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L221)
 
 Identity helper that preserves a property key's type, useful for type-safe `keyof` references.
 

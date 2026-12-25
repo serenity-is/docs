@@ -4,10 +4,10 @@
 
 > **isSafeReturnUrl**(`url`): `boolean`
 
-Defined in: [src/base/html.ts:233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L233)
+Defined in: [src/base/html.ts:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L234)
 
 Checks whether a return URL is safe for redirects.
-A safe URL must be a relative path starting with exactly one `/`, contain no protocol (`:`), backslashes, control characters, or `//` after the leading slash, and use only `\w`, `-`, `.`, `/`, `?`, `&`, `=`, `%` characters.
+A safe URL is an address of this site that starts with exactly one `/`. It can't have backslashes, spaces, control characters, quotes, `<`, `>`, or `//` after the leading slash.
 
 ## Parameters
 

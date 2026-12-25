@@ -4,7 +4,7 @@
 
 > **getScriptDataHash**(`name`, `reload?`): `string`
 
-Defined in: [src/base/scriptdata.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L19)
+Defined in: [src/base/scriptdata.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L21)
 
 Gets the known hash value for a given dynamic script name. They are usually
 registered server-side via dynamic script manager and their latest known

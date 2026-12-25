@@ -4,7 +4,7 @@
 
 > **username**: `string`
 
-Defined in: [src/base/authorization.ts:233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L233)
+Defined in: [src/base/authorization.ts:270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L270)
 
 Username of the currently logged-in user (synchronous).
 

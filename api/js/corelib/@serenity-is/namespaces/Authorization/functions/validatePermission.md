@@ -4,7 +4,7 @@
 
 > **validatePermission**(`permission`): `void`
 
-Defined in: [src/base/authorization.ts:169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L169)
+Defined in: [src/base/authorization.ts:206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L206)
 
 Synchronously validates that the current user has the specified permission.
 

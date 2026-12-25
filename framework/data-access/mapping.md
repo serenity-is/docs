@@ -507,8 +507,24 @@ Here `"sup"` is the join alias. The field's expression is derived from the join 
 The field also takes some attributes of its source, unless it has its own: the caption, the size, the scale, and the
 protection. If the source has a `[ReadPermission]`, `[MinSelectLevel(SelectLevel.Never)]` or a name that Serenity protects, like
 `PasswordHash`, the joined field is protected in the same way. To open it, set a `[ReadPermission]` or `[MinSelectLevel]` on the
-joined field. If its own row has a `[FieldReadPermission]`, the user needs that permission and the one of the source. The permissions on the
-class of the source row are not taken, so set one on the joined field if it needs it.
+joined field. If its own row has a `[FieldReadPermission]`, the user needs that permission and the one of the source.
+
+A joined field also needs the `[FieldReadPermission]` of the source row. If that one has `ApplyToLookups = false`, the ID, the name and the
+`[LookupInclude]` fields of the source stay open, so you can still show the name of a customer. The `[ReadPermission]` of the source row itself
+is not taken.
+
+If everyone who can read your row may see the value, ignore the permissions of the source:
+
+```cs
+[Origin("sup", IgnoreReadPermission = true), DisplayText("Supplier Phone")]
+public string? SupplierPhone { get => fields.SupplierPhone[this]; set => fields.SupplierPhone[this] = value; }
+```
+
+To ask for another permission instead, set a `[ReadPermission]` on the joined field.
+
+A lookup has the same content for all of its users, administrators too. So it leaves out a `[LookupInclude]` field that needs another
+permission than the lookup itself, and writes a warning with its name to the log. To have it in the lookup, set
+`[LookupInclude(IgnoreReadPermission = true)]`.
 
 ## Identity, PrimaryKey, and Key Attributes
 

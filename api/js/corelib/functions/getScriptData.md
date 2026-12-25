@@ -4,7 +4,7 @@
 
 > **getScriptData**\<`TData`\>(`name`, `reload?`): `Promise`\<`TData`\>
 
-Defined in: [src/base/scriptdata.ts:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L153)
+Defined in: [src/base/scriptdata.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L164)
 
 Returns cached script data if available, otherwise fetches it via `~/DynamicData/` and caches the result.
 

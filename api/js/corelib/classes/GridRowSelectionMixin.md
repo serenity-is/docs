@@ -89,7 +89,7 @@ The id of the column that shows the checkboxes of the rows, which the mixin crea
 
 > **canSelectItem**(`item`): `boolean`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:396](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L396)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L397)
 
 Whether the row of an item can be checked: a data row that the `selectable` option of the mixin allows.
 
@@ -126,7 +126,7 @@ apart by [checkedRowClass](#checkedrowclass) are shown unchecked right away.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L168)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L170)
 
 Detaches the mixin from the grid and cleans up event subscriptions.
 
@@ -188,7 +188,7 @@ The selected keys.
 
 > **getSelectionState**(): [`GridRowSelectionState`](../interfaces/GridRowSelectionState.md)
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:426](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L426)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:427](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L427)
 
 Returns the state of the checked rows, including the ones the page the grid shows does not have.
 
@@ -202,7 +202,7 @@ Returns the state of the checked rows, including the ones the page the grid show
 
 > **isItemSelected**(`item`): `boolean`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L388)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L389)
 
 Whether the row of an item is checked.
 
@@ -261,7 +261,7 @@ The keys of the items to select.
 
 > **setItemSelected**(`item`, `selected`): `boolean`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:409](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L409)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L410)
 
 Checks or unchecks the row of an item, repaints the rows and tells the subscribers of the checked rows, as a
 click on its checkbox does. It is for another view of the rows that has checkboxes of its own, e.g. the cards
@@ -315,7 +315,7 @@ The keys of the items to select.
 
 > **toggleSelectAll**(): `void`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L364)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:367](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L367)
 
 Does what a click on the select all button in the header of the checkboxes does: unchecks all the rows when
 some are checked, and otherwise checks the rows of the page that can be checked. It is for another view of
@@ -331,7 +331,7 @@ the rows that has a select all of its own, e.g. the cards of a card view.
 
 > **updateSelectAll**(): `void`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:454](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L454)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:455](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L455)
 
 Updates the checked state of the select-all header button based on the
 current selection, and tells the subscribers of its change.
@@ -348,7 +348,7 @@ current selection, and tells the subscribers of its change.
 
 > `static` **createSelectColumn**(`columnOptions?`): `Column`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:584](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L584)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:627](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L627)
 
 Creates a checkbox select column for the grid, including a select-all header.
 
@@ -371,7 +371,7 @@ The select column definition.
 
 > `static` **createSelectColumn**(`getMixin?`, `columnOptions?`): `Column`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:585](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L585)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:628](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L628)
 
 Creates a checkbox select column for the grid, including a select-all header.
 
@@ -427,7 +427,7 @@ The check box of the row, or an empty string for a row that has none.
 
 > `static` **isSelectColumn**(`column`): `boolean`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:568](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L568)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:611](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L611)
 
 Whether a column is the column of the checkboxes that select the rows of this mixin, which is a
 utility column of the grid and not a data column, e.g. for the column picker or an export that leaves
@@ -454,7 +454,7 @@ The column to check.
 
 > `static` **tryGetInstance**(`grid`): `GridRowSelectionMixin`
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L160)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L162)
 
 Returns the mixin attached to a grid, if it has one, e.g. for the column that shows the checkboxes,
 or for a widget that acts on the checked rows.

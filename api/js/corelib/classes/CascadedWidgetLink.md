@@ -2,7 +2,7 @@
 
 # Class: CascadedWidgetLink\<TParent\>
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L12)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L31)
 
 Links a widget to a parent widget so that it reacts to the parent's changes,
 typically used for cascading select editors.
@@ -21,7 +21,7 @@ The parent widget type.
 
 > **new CascadedWidgetLink**\<`TParent`\>(`parentType`, `widget`, `parentChange`): `CascadedWidgetLink`\<`TParent`\>
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L22)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L41)
 
 Creates a cascaded widget link.
 
@@ -55,7 +55,7 @@ Callback invoked when the parent changes.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L14)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L33)
 
 ## Methods
 
@@ -63,7 +63,7 @@ Defined in: [src/ui/editors/cascadedwidgetlink.ts:14](https://github.com/serenit
 
 > **bind**(): `TParent`
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L39)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L58)
 
 Binds the link to the parent widget and subscribes to its change event.
 
@@ -75,11 +75,25 @@ The parent widget, or null if not found.
 
 ***
 
+### bindLate()
+
+> **bindLate**(): `void`
+
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L84)
+
+Binds to a parent that was created after the widget, whose value the widget doesn't know yet.
+
+#### Returns
+
+`void`
+
+***
+
 ### get\_parentID()
 
 > **get\_parentID**(): `string`
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L86)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L115)
 
 Returns the parent element id.
 
@@ -95,7 +109,7 @@ The parent id.
 
 > **set\_parentID**(`value`): `void`
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L94)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L123)
 
 Sets the parent element id and rebinds the link.
 
@@ -117,7 +131,7 @@ The parent id.
 
 > **unbind**(): `HTMLElement`
 
-Defined in: [src/ui/editors/cascadedwidgetlink.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L64)
+Defined in: [src/ui/editors/cascadedwidgetlink.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/cascadedwidgetlink.ts#L93)
 
 Unbinds the link from the parent widget.
 

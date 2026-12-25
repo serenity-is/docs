@@ -4,7 +4,7 @@
 
 > **getRegisteredScriptNames**(`prefix?`): `string`[]
 
-Defined in: [src/base/scriptdata.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L53)
+Defined in: [src/base/scriptdata.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L55)
 
 Gets the names of the dynamic scripts known to be registered server-side, e.g. Lookup.Northwind.Customer, which are the keys
 of the RegisteredScripts script element, along with the ones registered by [setRegisteredScripts](setRegisteredScripts.md).

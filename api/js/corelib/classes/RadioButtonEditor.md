@@ -21,6 +21,7 @@ Widget props type.
 ## Implements
 
 - [`IReadOnly`](IReadOnly.md)
+- [`IValidateRequired`](IValidateRequired.md)
 
 ## Constructors
 
@@ -28,7 +29,7 @@ Widget props type.
 
 > **new RadioButtonEditor**\<`P`\>(`props`): `RadioButtonEditor`\<`P`\>
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L38)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L39)
 
 Creates a radio button editor.
 
@@ -114,7 +115,7 @@ Defined in: [src/ui/editors/radiobuttoneditor.tsx:30](https://github.com/serenit
 
 #### Implementation of
 
-[`IReadOnly`](IReadOnly.md).[`[typeInfo]`](IReadOnly.md#typeinfo)
+[`IValidateRequired`](IValidateRequired.md).[`[typeInfo]`](IValidateRequired.md#typeinfo)
 
 #### Overrides
 
@@ -278,7 +279,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L129)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L144)
 
 Returns the currently selected radio value.
 
@@ -292,7 +293,7 @@ The selected value.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L160)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L175)
 
 Sets the selected radio value.
 
@@ -330,7 +331,7 @@ Adds the widget's CSS class to its DOM node.
 
 > `protected` **addRadio**(`value`, `text`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L105)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L106)
 
 Adds a radio button for the given value and text.
 
@@ -614,7 +615,7 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L168)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:183](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L183)
 
 Returns whether the editor is read-only.
 
@@ -630,11 +631,31 @@ True when read-only.
 
 ***
 
+### get\_required()
+
+> **get\_required**(): `boolean`
+
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L202)
+
+Gets whether one of the radios must be selected.
+
+#### Returns
+
+`boolean`
+
+True if it is required.
+
+#### Implementation of
+
+[`IValidateRequired`](IValidateRequired.md).[`get_required`](IValidateRequired.md#get_required)
+
+***
+
 ### get\_value()
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L117)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L129)
 
 Returns the currently selected radio value.
 
@@ -710,7 +731,7 @@ The matching attribute, or null.
 
 > `protected` **getEnumValues**(`enumType`): `any`[]
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L95)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L96)
 
 Returns the enum values for the given enum type.
 
@@ -895,7 +916,7 @@ The rendered contents.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L176)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L191)
 
 Sets whether the editor is read-only.
 
@@ -917,11 +938,37 @@ True to enable read-only mode.
 
 ***
 
+### set\_required()
+
+> **set\_required**(`value`): `void`
+
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L210)
+
+Sets whether one of the radios must be selected.
+
+#### Parameters
+
+##### value
+
+`boolean`
+
+True if it is required.
+
+#### Returns
+
+`void`
+
+#### Implementation of
+
+[`IValidateRequired`](IValidateRequired.md).[`set_required`](IValidateRequired.md#set_required)
+
+***
+
 ### set\_value()
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/radiobuttoneditor.tsx:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L137)
+Defined in: [src/ui/editors/radiobuttoneditor.tsx:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/radiobuttoneditor.tsx#L152)
 
 Sets the selected radio value.
 

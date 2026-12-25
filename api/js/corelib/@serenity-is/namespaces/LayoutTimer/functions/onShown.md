@@ -4,7 +4,7 @@
 
 > **onShown**(`element`, `handler`, `opt?`): `number`
 
-Defined in: [src/compat/layouttimer.ts:213](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L213)
+Defined in: [src/compat/layouttimer.ts:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L214)
 
 Registers a handler invoked when the element becomes visible (transitions from zero to non-zero size).
 Wrapper around [onSizeChange](onSizeChange.md) with both `width` and `height` set to `false` so only hidden-to-visible transitions fire.

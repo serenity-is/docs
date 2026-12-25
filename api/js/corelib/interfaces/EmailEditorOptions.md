@@ -2,7 +2,7 @@
 
 # Interface: EmailEditorOptions
 
-Defined in: [src/ui/editors/emaileditor.tsx:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L9)
+Defined in: [src/ui/editors/emaileditor.tsx:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L13)
 
 Options for the [EmailEditor](../classes/EmailEditor.md).
 
@@ -12,7 +12,7 @@ Options for the [EmailEditor](../classes/EmailEditor.md).
 
 > `optional` **domain**: `string`
 
-Defined in: [src/ui/editors/emaileditor.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L11)
+Defined in: [src/ui/editors/emaileditor.tsx:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L15)
 
 Fixed domain appended to the user part.
 
@@ -22,6 +22,6 @@ Fixed domain appended to the user part.
 
 > `optional` **readOnlyDomain**: `boolean`
 
-Defined in: [src/ui/editors/emaileditor.tsx:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L13)
+Defined in: [src/ui/editors/emaileditor.tsx:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L17)
 
 Whether the domain part is read-only.

@@ -4,7 +4,7 @@
 
 > **PropertyTabList**(`props?`): `HTMLElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L389)
+Defined in: [src/ui/widgets/propertygrid.tsx:408](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L408)
 
 Renders the tab list (nav) element for the property tabs.
 

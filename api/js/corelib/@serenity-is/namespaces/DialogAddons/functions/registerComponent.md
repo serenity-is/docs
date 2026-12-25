@@ -4,7 +4,7 @@
 
 > **registerComponent**(`key`, `factory`, `options?`): `void`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:399](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L399)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:403](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L403)
 
 Registers a component that an addon shows, by the key that the addon gives in `Component`.
 

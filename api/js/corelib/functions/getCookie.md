@@ -4,7 +4,7 @@
 
 > **getCookie**(`name`): `any`
 
-Defined in: [src/base/services.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L131)
+Defined in: [src/base/services.ts:132](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L132)
 
 Reads a cookie value by name.
 Prefers jQuery's `$.cookie` when available, otherwise parses `document.cookie`.

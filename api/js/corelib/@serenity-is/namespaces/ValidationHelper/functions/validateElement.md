@@ -4,7 +4,7 @@
 
 > **validateElement**(`elem`): `void`
 
-Defined in: [src/compat/validation.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L161)
+Defined in: [src/compat/validation.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L164)
 
 Validates a single element using its associated [Validator](../../../../classes/Validator.md).
 No-ops if no validator is attached to the element's form.

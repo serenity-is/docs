@@ -16,6 +16,8 @@ A table or a view opens in a tab on the right. Its header tells the connection, 
 keys, and it has three sections:
 
 - **Data**: the rows, a page at a time, with sorting, a quick search in the text columns, and a filter for each column.
+  The filter lists the first 1,000 values of a column, and tells you when there are more. For a binary value you see only
+  its size. If counting the rows takes too long, you see them without their total number.
   A value of a foreign key column is a link that opens the row it refers to, e.g. the customer of an order, in the tab
   of that table, with a note that tells the filter and a link that shows all the rows again.
 - **Columns**: the name, SQL type, size, nullability and keys of each column, with a link to the table a foreign key
@@ -35,7 +37,8 @@ the start of the tab bar hides the tree to give the table more room.
 
 **Export CSV** writes the rows that match the filters of the Data section to a CSV file, in its order and with its
 visible columns. The file is UTF-8 with a byte order mark, so Excel opens it with the right encoding, dates and numbers
-are in the invariant format, and a text that a spreadsheet could take as a formula gets an apostrophe before it.
+are in the invariant format, and a text that a spreadsheet could take as a formula gets an apostrophe before it. A
+binary value is written as its size.
 
 Nothing can be changed: there is no editing, no SQL to run, and the list service only reads the tables it allows.
 
@@ -84,12 +87,40 @@ Only the tables that a connection allows are named anywhere on the page: a forei
 or that an excluded table has, is left out of the relationships, and its column shows its values without a link. That
 is why the columns and the relationships need no other permission than the one of the page.
 
+## Which Columns Are Hidden
+
+Data Explorer hides the columns whose names tell that they may have secrets in every table, e.g. `Password`,
+`PasswordHash`, `ClientSecret`, `ApiKey`, `AccessToken` or `ConnectionString`. The names are the ones in
+`RowFieldsBase.PotentiallySensitiveFieldNames`, and their case doesn't matter. You can't sort, filter, search or export by
+a hidden column either, and its foreign keys are left out.
+
+If you need to see these columns, set `UseDefaultExcludeColumns` to `false` for the connection. This is a setting of its
+own: `UseDefaultExcludeTables` doesn't change it.
+
+```json
+"DataExplorer": {
+  "ByConnectionKey": {
+    "Sales": {
+      "IncludeTablesRegex": "^sales\\.",
+      "UseDefaultExcludeColumns": false
+    }
+  }
+}
+```
+
+## All Settings
+
 | Setting | Default | |
 | --- | --- | --- |
 | `ByConnectionKey:<key>:IncludeTablesRegex` | `^.*$` for `Default` and `Northwind` | The tables of a connection that are shown; a connection without one is not listed. |
 | `ByConnectionKey:<key>:ExcludeTablesRegex` | `^.*1997.*$` for `Northwind` | More tables to hide, besides the default ones. |
 | `ByConnectionKey:<key>:UseDefaultExcludeTables` | `true` | Whether the default excluded tables are hidden. |
+| `ByConnectionKey:<key>:UseDefaultExcludeColumns` | `true` | Whether the columns that may have secrets are hidden. |
 | `ExportRowLimit` | `100000` | The most rows an export writes; zero or less for no limit. |
+| `ExportSizeLimit` | `250000000` | The largest export in bytes. A larger one ends with an error; zero or less for no limit. |
+| `MaxDistinctValues` | `1000` | The most values that the filter of a column lists; zero or less for no limit. |
+| `CountTimeout` | `10` | The seconds that counting the rows of a table can take, before they are shown without their total; zero or less for no limit of its own. |
+| `CommandTimeout` | | The seconds that a query can take. Without it, the timeout of the connection applies. |
 | `RelationshipCacheSeconds` | `300` | How long the foreign keys of all the tables of a connection, for *Referenced by*, are cached; zero or less to read them each time. |
 
 ## What It Does Not Do

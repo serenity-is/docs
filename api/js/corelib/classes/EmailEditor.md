@@ -2,7 +2,7 @@
 
 # Class: EmailEditor\<P\>
 
-Defined in: [src/ui/editors/emaileditor.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L20)
+Defined in: [src/ui/editors/emaileditor.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L24)
 
 An editor that renders user and domain parts of an email address separately.
 
@@ -24,7 +24,7 @@ Widget props type.
 
 > **new EmailEditor**\<`P`\>(`props`): `EmailEditor`\<`P`\>
 
-Defined in: [src/ui/editors/emaileditor.tsx:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L31)
+Defined in: [src/ui/editors/emaileditor.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L35)
 
 Creates an email editor.
 
@@ -50,7 +50,7 @@ Widget props.
 
 > `readonly` **domNode**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/emaileditor.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L24)
+Defined in: [src/ui/editors/emaileditor.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L28)
 
 The DOM node this widget is bound to.
 
@@ -106,7 +106,7 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/emaileditor.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L21)
+Defined in: [src/ui/editors/emaileditor.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L25)
 
 #### Overrides
 
@@ -270,7 +270,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/emaileditor.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L119)
+Defined in: [src/ui/editors/emaileditor.tsx:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L127)
 
 Returns the full email address.
 
@@ -284,7 +284,7 @@ The email value.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/emaileditor.tsx:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L158)
+Defined in: [src/ui/editors/emaileditor.tsx:169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L169)
 
 Sets the email address.
 
@@ -578,7 +578,7 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/emaileditor.tsx:166](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L166)
+Defined in: [src/ui/editors/emaileditor.tsx:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L177)
 
 Returns whether the editor is read-only.
 
@@ -594,7 +594,7 @@ True when read-only.
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/editors/emaileditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L103)
+Defined in: [src/ui/editors/emaileditor.tsx:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L108)
 
 Returns the full email address.
 
@@ -831,7 +831,7 @@ The rendered contents.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/editors/emaileditor.tsx:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L175)
+Defined in: [src/ui/editors/emaileditor.tsx:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L186)
 
 Sets whether the editor is read-only.
 
@@ -853,7 +853,7 @@ True to enable read-only mode.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/emaileditor.tsx:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L127)
+Defined in: [src/ui/editors/emaileditor.tsx:135](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L135)
 
 Sets the email address, splitting it into user and domain parts.
 
@@ -979,7 +979,7 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLInputElement`
 
-Defined in: [src/ui/editors/emaileditor.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L23)
+Defined in: [src/ui/editors/emaileditor.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L27)
 
 Creates the default DOM element for a widget.
 
@@ -1144,7 +1144,7 @@ The editor type info.
 
 > `static` **registerValidationMethods**(): `void`
 
-Defined in: [src/ui/editors/emaileditor.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L80)
+Defined in: [src/ui/editors/emaileditor.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/emaileditor.tsx#L85)
 
 Registers the custom email validation method.
 

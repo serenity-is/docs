@@ -30,7 +30,9 @@ Permission checks support logical operators:
 
 - `&` — AND (all permissions required).
 - `|` — OR (at least one required).
-- `&` binds tighter than `|`, so `"A&B|C"` means `(A AND B) OR C`.
+- `!` — NOT.
+- `&` binds tighter than `|`, so `"A&B|C"` means `(A AND B) OR C`. Use parentheses to change it, e.g. `"A&(B|C)"`.
+- A key with a space in it can be in double quotes, e.g. `'"Sales Reports"|Sales:View'`.
 
 Special values:
 

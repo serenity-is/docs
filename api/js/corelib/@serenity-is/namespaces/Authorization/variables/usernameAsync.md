@@ -4,7 +4,7 @@
 
 > **usernameAsync**: `Promise`\<`string`\>
 
-Defined in: [src/base/authorization.ts:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L243)
+Defined in: [src/base/authorization.ts:280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L280)
 
 Username of the currently logged-in user (asynchronous).
 

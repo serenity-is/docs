@@ -34,4 +34,4 @@ public class RowLookupScript<TRow> : LookupScript, ICacheSuffix
 * class [LookupScript](./LookupScript.md)
 * interface [ICacheSuffix](../../Serenity.Net.Core/Serenity.Web/ICacheSuffix.md)
 * interface [IRow](../../Serenity.Net.Services/Serenity.Data/IRow.md)
-* **Source:** *[RowLookupScript.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/web/DynamicScript/DynamicScriptTypes/RowLookupScript.cs)*
+* **Source:** *[RowLookupScript.cs](https://github.com/serenity-is/Serenity/blob/d60f0f08addb4bd7854c0058677cacc25089a560/src/web/DynamicScript/DynamicScriptTypes/RowLookupScript.cs)*

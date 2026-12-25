@@ -2,7 +2,7 @@
 
 # Interface: ValidationErrorItem
 
-Defined in: [src/base/validator.tsx:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L53)
+Defined in: [src/base/validator.tsx:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L54)
 
 Single validation failure entry.
 
@@ -12,7 +12,7 @@ Single validation failure entry.
 
 > **element**: [`ValidatableElement`](ValidatableElement.md)
 
-Defined in: [src/base/validator.tsx:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L57)
+Defined in: [src/base/validator.tsx:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L58)
 
 Element that failed validation.
 
@@ -22,7 +22,7 @@ Element that failed validation.
 
 > **message**: `string`
 
-Defined in: [src/base/validator.tsx:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L55)
+Defined in: [src/base/validator.tsx:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L56)
 
 Localized error message to display.
 
@@ -32,6 +32,6 @@ Localized error message to display.
 
 > `optional` **method**: `string`
 
-Defined in: [src/base/validator.tsx:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L59)
+Defined in: [src/base/validator.tsx:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L60)
 
 Name of the rule / method that failed (e.g. `"required"`, `"email"`).

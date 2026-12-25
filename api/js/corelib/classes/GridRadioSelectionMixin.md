@@ -2,7 +2,7 @@
 
 # Class: GridRadioSelectionMixin
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L24)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L25)
 
 A mixin that adds single (radio) row selection behavior to a data grid.
 
@@ -12,7 +12,7 @@ A mixin that adds single (radio) row selection behavior to a data grid.
 
 > **new GridRadioSelectionMixin**(`grid`, `options?`): `GridRadioSelectionMixin`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L68)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L71)
 
 Creates a new GridRadioSelectionMixin for the given grid.
 
@@ -40,7 +40,7 @@ Optional mixin options.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L26)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L27)
 
 ## Accessors
 
@@ -50,7 +50,7 @@ Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:26](https://github.com/s
 
 > **get** `static` **radioColumnId**(): `string`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L29)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L30)
 
 The id of the column that shows the radio buttons of the rows, which the mixin creates.
 
@@ -64,7 +64,7 @@ The id of the column that shows the radio buttons of the rows, which the mixin c
 
 > **clear**(): `void`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L130)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L133)
 
 Clears the current selection.
 
@@ -78,7 +78,7 @@ Clears the current selection.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L107)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L111)
 
 Detaches the mixin from the grid and cleans up event subscriptions.
 
@@ -92,7 +92,7 @@ Detaches the mixin from the grid and cleans up event subscriptions.
 
 > **getSelectedAsInt32**(): `number`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L159)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L163)
 
 Returns the selected key parsed as a 32-bit integer, or null if none is selected.
 
@@ -108,7 +108,7 @@ The selected key as an int32, or null.
 
 > **getSelectedAsInt64**(): `number`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L175)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:179](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L179)
 
 Returns the selected key parsed as a 64-bit integer, or null if none is selected.
 
@@ -124,7 +124,7 @@ The selected key as an int64, or null.
 
 > **getSelectedKey**(): `string`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L146)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L150)
 
 Returns the key of the currently selected item, or null if none is selected.
 
@@ -140,7 +140,7 @@ The selected key, or null.
 
 > **resetCheckedAndRefresh**(): `void`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L137)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L141)
 
 Clears the current selection and refreshes the grid view.
 
@@ -154,7 +154,7 @@ Clears the current selection and refreshes the grid view.
 
 > **setSelectedKey**(`key`): `void`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:191](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L191)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:195](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L195)
 
 Selects the item with the given key, clearing any previous selection.
 
@@ -176,7 +176,7 @@ The key of the item to select.
 
 > `static` **createSelectColumn**(`getMixin`, `columnOptions?`): `Column`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L202)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:207](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L207)
 
 Creates a radio select column for the grid.
 
@@ -206,7 +206,7 @@ The select column definition.
 
 > `static` **formatRadioItem**(`ctx`): `FormatterResult`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L38)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L39)
 
 Formats a cell of the column of the radio buttons that select a row, and is also what tells that
 column apart from the column of the check boxes, see [GridRowSelectionMixin.formatSelectItem](GridRowSelectionMixin.md#formatselectitem),
@@ -232,7 +232,7 @@ The radio button of the row, or an empty string for a row that has none.
 
 > `static` **tryGetInstance**(`grid`): `GridRadioSelectionMixin`
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L53)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L54)
 
 Returns the mixin attached to a grid, if it has one.
 

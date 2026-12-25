@@ -6,7 +6,7 @@ Provides permission checks and user-state accessors for the current session.
 
 Aggregates synchronous and asynchronous helpers that are intended for UI gating only;
 server-side authorization must still be enforced. Permission expressions may combine
-keys with `&` (AND) and `|` (OR), e.g. `"Admin&Sales|Manager"`.
+keys with `&` (AND), `|` (OR), `!` (NOT) and parentheses, e.g. `"Admin&(Sales|Manager)"`.
 
 ## Remarks
 

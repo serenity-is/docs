@@ -1,10 +1,10 @@
 [@serenity-is/corelib](../README.md) / clearOptions
 
-# Function: clearOptions()
+# ~~Function: clearOptions()~~
 
 > **clearOptions**(`select`): `void`
 
-Defined in: [src/compat/html-compat.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L38)
+Defined in: [src/compat/html-compat.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L40)
 
 Removes all child options/content from a `<select>` element.
 
@@ -19,6 +19,10 @@ Target element or array-like/jQuery-like wrapper containing it.
 ## Returns
 
 `void`
+
+## Deprecated
+
+Use `select.replaceChildren()`.
 
 ## Remarks
 

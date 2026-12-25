@@ -4,7 +4,7 @@
 
 > **serviceRequest**\<`TResponse`\>(`service`, `request?`, `onSuccess?`, `options?`): `PromiseLike`\<`TResponse`\>
 
-Defined in: [src/base/services.ts:454](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L454)
+Defined in: [src/base/services.ts:491](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L491)
 
 Convenience wrapper around [serviceCall](serviceCall.md) that takes a service key as the first argument.
 

@@ -4,7 +4,7 @@
 
 > **getFormAsync**(`key`): `Promise`\<[`PropertyItem`](../interfaces/PropertyItem.md)[]\>
 
-Defined in: [src/compat/scriptdata-compat.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L146)
+Defined in: [src/compat/scriptdata-compat.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L149)
 
 Asynchronously retrieves form metadata for a key.
 Compat shim for `getFormAsync`; delegates to `getFormScript(key)`.

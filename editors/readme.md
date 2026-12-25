@@ -58,6 +58,12 @@ The `PropertyGrid` uses these interfaces to load entity values into editors and 
 | [DecimalEditor](../api/js/corelib/classes/DecimalEditor.md) | Decimal input. |
 | [AutoNumeric](../api/js/corelib/classes/AutoNumeric.md) | Numeric input with formatting. |
 
+A number outside `minValue` and `maxValue` stays in the input, and the user sees a message. A record can still be saved if it already had such
+a number and the user doesn't change it.
+
+`DecimalEditor` has as many decimals as its limits, e.g. one for `99.9`. If the limits are whole numbers, it uses the scale of the field, or
+two decimals if there is no field. Set `Decimals` to choose them yourself.
+
 ### Date and Time Editors
 
 | Editor | Description |
@@ -66,6 +72,9 @@ The `PropertyGrid` uses these interfaces to load entity values into editors and 
 | [DateTimeEditor](../api/js/corelib/classes/DateTimeEditor.md) | Date-time picker. |
 | [DateYearEditor](../api/js/corelib/classes/DateYearEditor.md) | Year picker. |
 | [TimeEditor](../api/js/corelib/classes/TimeEditor.md) | Time picker. |
+
+Users can type a date in short, e.g. `050624`, `5/6/24` or `5/6/24 9:30`, and `5/6` for the current year. A text that isn't a date stays in the
+input with a message. In `DateTimeEditor`, a `minValue` or `maxValue` without a time counts for the whole day.
 
 With `useUtc: true`, `DateTimeEditor` also sends a value set through `valueAsDate` with its UTC offset. The server
 reads such a value as UTC, so it gets the date that was set, not that date shifted by the offset of the browser.
@@ -186,6 +195,10 @@ The editor returns the value that was set, not the HTML the rich text editor mad
 edited. Opening a form therefore does not mark it changed when nothing was edited. Clicking into the editor also no
 longer adds an empty paragraph after a list or a table to its value. A text that only has an image or a horizontal
 rule counts as content, so a required field does not reject it as empty.
+
+> Tiptap keeps only the parts of a text that its extensions know. If you switch from CKEditor, tables, text colors, font sizes and centered
+> `div` elements of your existing texts are removed as soon as a user changes such a text. Keep CKEditor for the fields that need them, or
+> add the extensions to your own Tiptap module.
 
 ### Showing HTML Written by Users
 

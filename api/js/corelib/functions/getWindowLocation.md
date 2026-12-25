@@ -4,7 +4,7 @@
 
 > **getWindowLocation**(`opt?`): `Location`
 
-Defined in: [src/base/services.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L80)
+Defined in: [src/base/services.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L81)
 
 Returns the window location object.
 Applications should read or assign the location through this function instead of

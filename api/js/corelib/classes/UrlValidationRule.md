@@ -2,7 +2,7 @@
 
 # Class: UrlValidationRule
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L97)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L106)
 
 Requires an address, as the url class of the validator does.
 
@@ -30,7 +30,7 @@ Requires an address, as the url class of the validator does.
 
 > **defaultText**: `string` = `"Please enter a valid URL (e.g. https://www.example.com)."`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L100)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L109)
 
 The text of the message for when its key has no text, e.g. the English one.
 
@@ -44,7 +44,7 @@ The text of the message for when its key has no text, e.g. the English one.
 
 > **textKey**: `string` = `"Validation.Url"`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L99)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L108)
 
 The local text key of the message of the rule, which can have the parameters of the rule as `{0}`, `{1}`, used when
 the attribute gives no message of its own.
@@ -59,7 +59,7 @@ the attribute gives no message of its own.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L98)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L107)
 
 #### Overrides
 
@@ -71,7 +71,7 @@ Defined in: [src/ui/helpers/builtinvalidationrules.ts:98](https://github.com/ser
 
 > **check**(`value`, `_`, `context`): `boolean`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L102)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L111)
 
 Checks a value by the rule. It is not called for an empty value, i.e. null, an empty string or an empty list, as
 being required is a rule of its own.

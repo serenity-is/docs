@@ -4,7 +4,7 @@
 
 > **isLoggedIn**: `boolean`
 
-Defined in: [src/base/authorization.ts:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L209)
+Defined in: [src/base/authorization.ts:246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L246)
 
 Whether the current user is logged in (synchronous).
 

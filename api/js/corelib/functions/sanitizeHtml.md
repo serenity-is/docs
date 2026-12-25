@@ -4,7 +4,7 @@
 
 > **sanitizeHtml**(`dirtyHtml`): `string`
 
-Defined in: [src/base/html.ts:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L340)
+Defined in: [src/base/html.ts:341](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L341)
 
 Sanitizes an HTML string by stripping dangerous elements and attributes.
 Preference order: SleekGrid sanitizer (`sleekgrid.formatterContext()?.sanitizer` or `sleekgrid.gridDefaults.sanitizer`), `DOMPurify.sanitize` if present, otherwise a built-in `DOMParser` implementation that removes elements like `script`/`iframe`/`object`/`form`/`style`/`link`/`base`/`meta` and SVG animations, and event-handler / unsafe-URL attributes.

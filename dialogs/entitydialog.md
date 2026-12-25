@@ -225,7 +225,8 @@ discard confirmation when no footer cancel button is available. Leaving the page
 `leaveGuarded(() => ...)` for custom actions that leave the record. After saving a form value separately and updating
 the form, `resetUnsavedChanges()` takes a new baseline; take care not to mark unrelated edits as saved.
 
-What is still being edited in an editor of the form counts too, e.g. a line of a grid with `GridEditController`. Your own
+Changed translations of the record count too, and what is still being edited in an editor of the form, e.g. a line of a grid with
+`GridEditController`. Your own
 editors can take part by implementing `hasPendingEdits(): boolean`, next to `commitEdits()`.
 
 `addUnsavedChangesCheck(() => boolean)` covers independently saved work outside the form, including in view mode and

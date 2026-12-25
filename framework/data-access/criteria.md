@@ -552,6 +552,24 @@ The converter only checks that the names are valid, so also check
 that the user can filter by them, or derive the request from `ListRequest` and use its `Criteria`, which the list handler checks
 for you.
 
+### Column Names That Are Not Identifiers
+
+A safe validator accepts only bare identifiers as field names. If you let users filter the columns of any table or query, you can meet
+names like `Unit Price`.
+
+Use `ColumnCriteriaJsonConverter` for them, in the `[JsonConverter]` attribute of the property as above. It accepts any name that is not
+empty, so use it only if your handler looks up each name in the columns it knows, and writes its own SQL for them.
+
+You can also derive from `SafeCriteriaValidator`, and override `IsValidFieldName` to accept the names of your columns. Here too, write your
+own SQL for these names, e.g. with the quoted name of the column, and never put a name from the request into the SQL as it is:
+
+```cs
+public class ColumnCriteriaValidator(ISet<string> columns) : SafeCriteriaValidator
+{
+    protected override bool IsValidFieldName(string name) => columns.Contains(name);
+}
+```
+
 ## BaseCriteriaVisitor
 
 [BaseCriteriaVisitor](../../api/dotnet/Serenity.Net.Services/Serenity.Data/BaseCriteriaVisitor.md) is a visitor that walks a criteria tree. It's the base for `SafeCriteriaValidator` and can be used to inspect or transform criteria (e.g. to rewrite field references).

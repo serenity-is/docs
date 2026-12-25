@@ -70,7 +70,7 @@ Defined in: [src/ui/formatters/dateformatter.ts:7](https://github.com/serenity-i
 
 > **get** **displayFormat**(): `string`
 
-Defined in: [src/ui/formatters/dateformatter.ts:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L50)
+Defined in: [src/ui/formatters/dateformatter.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L54)
 
 Gets the date display format.
 
@@ -84,7 +84,7 @@ The display format string.
 
 > **set** **displayFormat**(`value`): `void`
 
-Defined in: [src/ui/formatters/dateformatter.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L55)
+Defined in: [src/ui/formatters/dateformatter.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L59)
 
 Sets the date display format.
 
@@ -106,7 +106,7 @@ The display format string.
 
 > **format**(`ctx`): `string`
 
-Defined in: [src/ui/formatters/dateformatter.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L62)
+Defined in: [src/ui/formatters/dateformatter.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L66)
 
 Formats the cell value as a date string.
 
@@ -132,7 +132,7 @@ HTML-encoded formatted date string.
 
 ### format()
 
-> `static` **format**(`value`, `format?`): `any`
+> `static` **format**(`value`, `format?`): `string`
 
 Defined in: [src/ui/formatters/dateformatter.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L25)
 
@@ -154,6 +154,6 @@ Format string (defaults to culture format).
 
 #### Returns
 
-`any`
+`string`
 
 HTML-encoded formatted string.

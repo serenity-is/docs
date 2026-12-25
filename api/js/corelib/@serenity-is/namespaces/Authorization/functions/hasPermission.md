@@ -4,7 +4,7 @@
 
 > **hasPermission**(`permission`): `boolean`
 
-Defined in: [src/base/authorization.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L48)
+Defined in: [src/base/authorization.ts:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L102)
 
 Synchronously checks whether the current user has the specified permission.
 

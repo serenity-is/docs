@@ -4,7 +4,7 @@
 
 > **reset**(): `void`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:574](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L574)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L578)
 
 Forgets the addons that were read, e.g. after the permissions of the user change.
 

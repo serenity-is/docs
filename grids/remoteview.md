@@ -81,6 +81,8 @@ logic:
 - `sortBy` — the current sort expressions.
 - `sort(comparer, ascending)` — sorts locally with a custom comparer.
 
+When rows are sorted in the browser, empty values come first, and texts are compared by the rules of the culture.
+
 ### Grouping
 
 - `setGrouping(groupingInfo)` — configures grouping levels.
@@ -204,12 +206,12 @@ creates (`RemoteView`), see [Creating and Configuring Grids](creating-grids.md#c
 - `populate()` — loads data from the server.
 - `refresh()` — refreshes the view (re-applies local filtering/grouping).
 - `beginUpdate()` / `endUpdate()` — batch multiple changes into one refresh.
-- `populateLock()` / `populateUnlock()` — temporarily prevent loading.
+- `populateLock()` / `populateUnlock()` — temporarily prevent loading. `populateUnlock(true)` drops the calls that were made meanwhile.
 
 ### Events
 
 - `onDataLoading` — fired when data loading begins.
-- `onDataLoaded` — fired when data loading completes.
+- `onDataLoaded` — fired when data loading completes. A request that a newer one takes the place of doesn't raise it.
 
 > `onProcessData` runs **after** the loading state of the finished request is cleared, so a callback that starts a new
 > request (for example a grid that learns its columns from the data and then asks the server for summaries) no longer has

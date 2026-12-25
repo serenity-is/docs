@@ -4,7 +4,7 @@
 
 > **hasComponent**(`addon`): `boolean`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:492](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L492)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:496](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L496)
 
 Whether the component that an addon shows is registered, see [registerComponent](registerComponent.md).
 

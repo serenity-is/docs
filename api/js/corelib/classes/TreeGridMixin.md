@@ -44,7 +44,7 @@ Hierarchy configuration including grid reference and parent id accessor.
 
 > **collapseAll**(): `void`
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L72)
+Defined in: [src/ui/datagrid/treegridmixin.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L116)
 
 Collapses all rows in the associated grid.
 
@@ -58,7 +58,7 @@ Collapses all rows in the associated grid.
 
 > **expandAll**(): `void`
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L78)
+Defined in: [src/ui/datagrid/treegridmixin.ts:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L122)
 
 Expands all rows in the associated grid.
 
@@ -72,7 +72,7 @@ Expands all rows in the associated grid.
 
 > **toggleAll**(): `void`
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L64)
+Defined in: [src/ui/datagrid/treegridmixin.ts:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L108)
 
 Toggles all rows between collapsed and expanded.
 If every row is collapsed, all rows are expanded and vice versa.
@@ -85,9 +85,9 @@ If every row is collapsed, all rows are expanded and vice versa.
 
 ### applyTreeOrdering()
 
-> `static` **applyTreeOrdering**\<`TItem`\>(`items`, `getId`, `getParentId`): `TItem`[]
+> `static` **applyTreeOrdering**\<`TItem`\>(`items`, `getId`, `getParentId`, `cutOff?`): `TItem`[]
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L90)
+Defined in: [src/ui/datagrid/treegridmixin.ts:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L134)
 
 Reorders a set of items so that parents comes before their children.
 This method is required for proper tree ordering, as it is not so easy to perform with SQL.
@@ -117,6 +117,10 @@ a delegate to get ID of a record (must return same ID with grid identity field)
 (`item`) => `any`
 
 a delegate to get parent ID of a record
+
+##### cutOff?
+
+`Set`\<`any`\>
 
 #### Returns
 

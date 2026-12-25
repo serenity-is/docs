@@ -428,7 +428,7 @@ The change event handler.
 
 > `protected` **checkIfValueChanged**(): `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L116)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L117)
 
 Checks whether the input value changed and schedules a search if so.
 
@@ -464,7 +464,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:195](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L195)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L190)
 
 Destroys the widget, removing its association with the DOM node, its CSS
 classes and its event handlers.
@@ -473,7 +473,7 @@ classes and its event handlers.
 
 `void`
 
-#### Inherited from
+#### Overrides
 
 [`Widget`](Widget.md).[`destroy`](Widget.md#destroy)
 
@@ -517,7 +517,7 @@ The matching element, or null if not found.
 
 > **get\_field**(): [`QuickSearchField`](../interfaces/QuickSearchField.md)
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:153](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L153)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L154)
 
 Returns the currently selected search field.
 
@@ -533,7 +533,7 @@ The active [QuickSearchField](../interfaces/QuickSearchField.md).
 
 > **get\_value**(): `string`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L145)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L146)
 
 Returns the current trimmed input value.
 
@@ -770,7 +770,7 @@ The rendered contents.
 
 > **restoreState**(`value`, `field`): `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L182)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L200)
 
 Restores a previously persisted search state (text and field).
 
@@ -798,7 +798,7 @@ The search field to restore.
 
 > `protected` **searchNow**(`value`): `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L200)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L221)
 
 Executes the search for the given value, toggling loading/filtered states
 and invoking the configured search callbacks.
@@ -821,7 +821,7 @@ The search query text.
 
 > **set\_field**(`value`): `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L161)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L162)
 
 Sets the active search field and refreshes the placeholder.
 
@@ -888,7 +888,7 @@ The continuation invoked with the result.
 
 > `protected` **updateInputPlaceHolder**(): `void`
 
-Defined in: [src/ui/datagrid/quicksearchinput.tsx:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L173)
+Defined in: [src/ui/datagrid/quicksearchinput.tsx:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quicksearchinput.tsx#L174)
 
 Updates the field selector link text with the active field title.
 

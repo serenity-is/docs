@@ -16,6 +16,8 @@ public class DefaultUploadProcessor : IUploadProcessor
 | avScanner | Optional antivirus scanner |
 | uploadSettings | Upload settings, with the number of images that are processed at the same time |
 | localizer | Text localizer |
+| userAccessor | Gives the user who uploads the files, who is the only one that can use them until they are saved |
+| limiter | Limits the temporary files of each user |
 
 ## Public Members
 
@@ -53,4 +55,4 @@ Initializes a new instance of the class.
 ## See Also
 
 * interface [IUploadProcessor](./IUploadProcessor.md)
-* **Source:** *[DefaultUploadProcessor.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Upload/DefaultUploadProcessor.cs)*
+* **Source:** *[DefaultUploadProcessor.cs](https://github.com/serenity-is/Serenity/blob/d60f0f08addb4bd7854c0058677cacc25089a560/src/services/Upload/DefaultUploadProcessor.cs)*

@@ -278,7 +278,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `number`
 
-Defined in: [src/ui/editors/integereditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L103)
+Defined in: [src/ui/editors/integereditor.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L117)
 
 Returns the current integer value.
 
@@ -292,7 +292,7 @@ The value, or null when empty.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/integereditor.tsx:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L122)
+Defined in: [src/ui/editors/integereditor.tsx:136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L136)
 
 Sets the integer value.
 
@@ -325,6 +325,20 @@ Adds the widget's CSS class to its DOM node.
 #### Inherited from
 
 [`EditorWidget`](EditorWidget.md).[`addCssClass`](EditorWidget.md#addcssclass)
+
+***
+
+### addRangeRule()
+
+> `protected` **addRangeRule**(): `void`
+
+Defined in: [src/ui/editors/integereditor.tsx:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L47)
+
+Adds a validation rule for the minimum and maximum, which shows a message and keeps the number in the input.
+
+#### Returns
+
+`void`
 
 ***
 
@@ -535,7 +549,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/integereditor.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L46)
+Defined in: [src/ui/editors/integereditor.tsx:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L60)
 
 Cleans up the AutoNumeric instance.
 
@@ -587,7 +601,7 @@ The matching element, or null if not found.
 
 > **get\_isValid**(): `boolean`
 
-Defined in: [src/ui/editors/integereditor.tsx:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L130)
+Defined in: [src/ui/editors/integereditor.tsx:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L144)
 
 Whether the current value is valid.
 
@@ -603,7 +617,7 @@ True when valid.
 
 > **get\_value**(): `number`
 
-Defined in: [src/ui/editors/integereditor.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L82)
+Defined in: [src/ui/editors/integereditor.tsx:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L96)
 
 Returns the current integer value.
 
@@ -623,7 +637,7 @@ The value, or null when empty.
 
 > `protected` **getAutoNumericOptions**(): [`AutoNumericOptions`](../interfaces/AutoNumericOptions.md)
 
-Defined in: [src/ui/editors/integereditor.tsx:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L62)
+Defined in: [src/ui/editors/integereditor.tsx:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L76)
 
 Returns the AutoNumeric options for this editor.
 
@@ -762,7 +776,7 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initAutoNumeric**(): `void`
 
-Defined in: [src/ui/editors/integereditor.tsx:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L54)
+Defined in: [src/ui/editors/integereditor.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L68)
 
 Initializes the AutoNumeric instance.
 
@@ -874,7 +888,7 @@ The rendered contents.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/integereditor.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L111)
+Defined in: [src/ui/editors/integereditor.tsx:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/integereditor.tsx#L125)
 
 Sets the integer value.
 

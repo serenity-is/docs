@@ -4,7 +4,7 @@
 
 > **reload**\<`TData`\>(`name`, `dynJS?`): `TData`
 
-Defined in: [src/compat/scriptdata-compat.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L44)
+Defined in: [src/compat/scriptdata-compat.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L45)
 
 Synchronously reloads a dynamic script by clearing its cache and re-ensuring it.
 

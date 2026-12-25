@@ -4,7 +4,7 @@
 
 > **addOption**(`select`, `key`, `text`): `void`
 
-Defined in: [src/compat/html-compat.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L19)
+Defined in: [src/compat/html-compat.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L20)
 
 Appends an `<option>` to a `<select>` element.
 

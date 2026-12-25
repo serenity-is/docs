@@ -422,7 +422,7 @@ The highlighted result.
 
 > `static` **stripDiacritics**(`str`): `string`
 
-Defined in: [src/ui/editors/select2.tsx:929](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L929)
+Defined in: [src/ui/editors/select2.tsx:942](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L942)
 
 Strips diacritics from a string for accent-insensitive matching.
 

@@ -4,7 +4,7 @@
 
 > `const` **ensure**: \<`TData`\>(`name`, `dynJS?`) => `TData` = `ensureScriptDataSync`
 
-Defined in: [src/compat/scriptdata-compat.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L16)
+Defined in: [src/compat/scriptdata-compat.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L17)
 
 Alias for [ensureScriptDataSync](../../../../functions/ensureScriptDataSync.md). [DEPRECATED] Use `ensureScriptDataSync` directly.
 

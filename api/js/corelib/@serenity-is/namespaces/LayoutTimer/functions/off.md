@@ -4,7 +4,7 @@
 
 > **off**(`key`): `number`
 
-Defined in: [src/compat/layouttimer.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L223)
+Defined in: [src/compat/layouttimer.ts:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L224)
 
 Unregisters a handler previously registered with [onSizeChange](onSizeChange.md) / [onWidthChange](onWidthChange.md) / [onHeightChange](onHeightChange.md) / [onShown](onShown.md).
 Stops the internal polling timer when no registrations remain.

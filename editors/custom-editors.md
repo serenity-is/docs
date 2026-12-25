@@ -96,7 +96,9 @@ A rule returns:
 
 - `null` / empty string — the value is valid.
 - A non-empty string — the value is invalid, and the string is the error message.
-- A `Promise` — for async validation.
+
+A rule can't return a promise, as the form is saved without waiting for it. If you need the server to check a value, do it in the save
+handler, or in an async step before you save.
 
 ### Validation in EntityDialog
 
@@ -114,6 +116,13 @@ protected override validateBeforeSave() {
 ### The Validator Class
 
 The `Validator` class manages validation rules and error display. It is created by dialogs and panels for the form. You can access it via the dialog's `validator` property.
+
+A few things to keep in mind:
+
+- All inputs of a form are validated, also the ones without a `name`.
+- `min` and `max` work on number, date and time inputs.
+- Rules that you add with `Validator.rules(element, "add", rules)` apply only to the form of the element.
+- CSS classes like `number`, `date`, `dateISO`, `digits` and `creditcard` don't add rules. Add the rule itself instead.
 
 ## See Also
 

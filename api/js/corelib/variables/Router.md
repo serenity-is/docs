@@ -4,7 +4,7 @@
 
 > `const` **Router**: [`IClassicRouter`](../interfaces/IClassicRouter.md)
 
-Defined in: [src/compat/router.ts:634](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L634)
+Defined in: [src/compat/router.ts:653](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L653)
 
 Singleton instance of the legacy hash router.
 Compat shim for the global `Router` / `Serenity.Router`. Initialized at module load and wired to `hashchange` and dialog events.

@@ -4,7 +4,7 @@
 
 > **findElementWithRelativeId**(`element`, `relativeId`, `context?`): `HTMLElement`
 
-Defined in: [src/compat/html-compat.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L54)
+Defined in: [src/compat/html-compat.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L56)
 
 Resolves a sibling/related element by a suffix relative to a source element's id.
 

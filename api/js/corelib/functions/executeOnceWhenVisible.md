@@ -4,7 +4,7 @@
 
 > **executeOnceWhenVisible**(`el`, `callback`): `number`
 
-Defined in: [src/compat/layouttimer.ts:246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L246)
+Defined in: [src/compat/layouttimer.ts:247](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L247)
 
 Executes a callback once when the element becomes visible.
 If the element is already visible (positive `offsetWidth` / `offsetHeight`), the callback is invoked immediately and `null` is returned.

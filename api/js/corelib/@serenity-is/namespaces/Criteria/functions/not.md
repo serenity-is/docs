@@ -4,7 +4,7 @@
 
 > **not**(`c`): (`string` \| `any`[])[]
 
-Defined in: [src/base/criteria.ts:1118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1118)
+Defined in: [src/base/criteria.ts:1133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1133)
 
 Negates a criteria with the `not` operator.
 

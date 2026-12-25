@@ -13,7 +13,7 @@ translations of localizable fields for each language.
 
 > **new EntityLocalizer**(`opt`): `EntityLocalizer`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L56)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L58)
 
 Creates a localizer and builds the localization grid.
 
@@ -67,7 +67,7 @@ Defined in: [src/ui/dialogs/entitylocalizer.tsx:48](https://github.com/serenity-
 
 > **buttonClick**(): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L224)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:254](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L254)
 
 Toggles localization mode and loads/saves localization values.
 
@@ -81,7 +81,7 @@ Toggles localization mode and loads/saves localization values.
 
 > **clearValue**(): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:165](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L165)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L168)
 
 Clears pending and last localization values.
 
@@ -95,7 +95,7 @@ Clears pending and last localization values.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L155)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L158)
 
 Destroys the localization grid.
 
@@ -109,7 +109,7 @@ Destroys the localization grid.
 
 > **editSaveRequest**(`req`): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:317](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L317)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:360](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L360)
 
 Adds pending localizations to a save request.
 
@@ -131,7 +131,7 @@ The save request to modify.
 
 > `protected` **getLocalizationGridValue**(): `any`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:300](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L300)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:343](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L343)
 
 Returns the localization values from the grid, keyed by language and field.
 
@@ -147,7 +147,7 @@ The localization values.
 
 > `protected` **getPendingLocalizations**(): `any`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:327](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L327)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:371](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L371)
 
 Returns pending localizations grouped by language.
 
@@ -159,11 +159,27 @@ The pending localizations.
 
 ***
 
+### hasPendingChanges()
+
+> **hasPendingChanges**(): `boolean`
+
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:247](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L247)
+
+Whether there are translations that the user changed, and that are not saved yet.
+
+#### Returns
+
+`boolean`
+
+True if there are any.
+
+***
+
 ### isEnabled()
 
 > **isEnabled**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L174)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:189](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L189)
 
 Whether the localization grid is enabled (there are localizable fields).
 
@@ -179,7 +195,7 @@ True when enabled.
 
 > `protected` **isLocalizationMode**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:204](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L204)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L219)
 
 Whether the dialog is currently in localization mode.
 
@@ -195,7 +211,7 @@ True when in localization mode.
 
 > `protected` **isLocalizationModeAndChanged**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L212)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:227](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L227)
 
 Whether the localization values changed since the last save.
 
@@ -211,7 +227,7 @@ True when changed.
 
 > `protected` **loadLocalization**(): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L245)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L271)
 
 Loads localization values into the grid.
 
@@ -225,7 +241,7 @@ Loads localization values into the grid.
 
 > `protected` **mapSourceItem**(`item`): [`PropertyItem`](../interfaces/PropertyItem.md)
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:186](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L186)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L201)
 
 Maps a source property item to the item used in the localization grid, using the
 dialog supplied [EntityLocalizerOptions.mapSourceItem](../interfaces/EntityLocalizerOptions.md#mapsourceitem) callback. The callback
@@ -248,11 +264,25 @@ The item to use.
 
 ***
 
+### recordLoaded()
+
+> **recordLoaded**(): `void`
+
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L177)
+
+Loads the translations of the record that is just loaded, when they are what is shown.
+
+#### Returns
+
+`void`
+
+***
+
 ### setLocalizationGridCurrentValues()
 
 > `protected` **setLocalizationGridCurrentValues**(): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:275](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L275)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:318](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L318)
 
 Copies current field values into the localization grid as hints.
 
@@ -266,7 +296,7 @@ Copies current field values into the localization grid as hints.
 
 > **setMode**(`mode`): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L196)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L211)
 
 Applies the insert/update mode to the localization grid, so that insertable /
 updatable flags and field level permissions are evaluated for the current operation.
@@ -290,7 +320,7 @@ The property grid mode.
 
 > **updateInterface**(): `void`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:353](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L353)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx:397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L397)
 
 Updates the UI to reflect the current localization mode.
 

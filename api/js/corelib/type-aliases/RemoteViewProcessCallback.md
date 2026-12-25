@@ -4,7 +4,7 @@
 
 > **RemoteViewProcessCallback**\<`TItem`\> = (`data`, `view`) => [`ListResponse`](../interfaces/ListResponse.md)\<`TItem`\>
 
-Defined in: [src/slick/iremoteview.ts:391](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L391)
+Defined in: [src/slick/iremoteview.ts:392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L392)
 
 Callback function for processing data received from the server
 

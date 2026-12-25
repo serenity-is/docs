@@ -46,4 +46,4 @@ public abstract class BasePermissionKeyLister : IPermissionKeyLister
 ## See Also
 
 * interface [IPermissionKeyLister](../../Serenity.Net.Core/Serenity.Abstractions/IPermissionKeyLister.md)
-* **Source:** *[BasePermissionKeyLister.cs](https://github.com/serenity-is/Serenity/blob/5deb3fc7e16635ee5c3145ce3a3ad88d1ec54c17/common-features/src/extensions/Modules/Authorization/BasePermissionKeyLister.cs)*
+* **Source:** *[BasePermissionKeyLister.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/common-features/src/extensions/Modules/Authorization/BasePermissionKeyLister.cs)*

@@ -45,6 +45,7 @@ const values = propertyGrid.value; // save
 
 Some editors have work that is not yet in their value, such as a grid cell still being edited. `commitEdits()` asks
 editors that support it to commit their work. It returns a promise that resolves to false if an editor refuses.
+Entity dialogs call it before they save, and a `PropertyDialog` when you press **OK**.
 
 `hasPendingEdits()` returns true if an editor reports work that would be lost. Custom editors can implement
 `hasPendingEdits(): boolean` alongside `commitEdits()` to participate in the
@@ -81,8 +82,8 @@ protected getPropertyGridOptions(): PropertyGridOptions {
 Labels are beside editors by default. To put them above editors throughout an application, set
 `PropertyGrid.defaultOptions.labelPlacement = "top"` during script initialization. A dialog can set
 `opt.labelPlacement` in `getPropertyGridOptions()`, or its server form can declare
-`[LabelPlacement(LabelPlacements.Top)]` or `LabelPlacements.Side`; both `EntityDialog` and `PropertyDialog` pass
-that form metadata to the grid. An explicit grid option wins over the default. Top placement adds `s-labels-top` to
+`[LabelPlacement(LabelPlacements.Top)]` or `LabelPlacements.Side`; `EntityDialog`, `PropertyDialog` and
+`PropertyPanel` pass that form metadata to the grid. An explicit grid option wins over the default. Top placement adds `s-labels-top` to
 the grid. See [Forms & Editors](../framework/forms-editors.md#width--layout) for a form example.
 
 ## Conditional Fields

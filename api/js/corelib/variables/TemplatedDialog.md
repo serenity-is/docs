@@ -4,7 +4,7 @@
 
 > `const` **TemplatedDialog**: *typeof* [`BaseDialog`](../classes/BaseDialog.md) = `BaseDialog`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:515](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L515)
+Defined in: [src/ui/dialogs/basedialog.tsx:526](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L526)
 
 ## Deprecated
 

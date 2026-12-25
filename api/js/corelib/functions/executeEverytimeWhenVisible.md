@@ -4,7 +4,7 @@
 
 > **executeEverytimeWhenVisible**(`el`, `callback`, `callNowIfVisible`): `number`
 
-Defined in: [src/compat/layouttimer.ts:271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L271)
+Defined in: [src/compat/layouttimer.ts:278](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L278)
 
 Executes a callback every time the element becomes visible.
 Unlike [executeOnceWhenVisible](executeOnceWhenVisible.md), the registration persists and fires on each hidden-to-visible transition.

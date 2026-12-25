@@ -2,7 +2,7 @@
 
 # Class: PropertyPanel\<TItem, P\>
 
-Defined in: [src/ui/widgets/propertypanel.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L15)
+Defined in: [src/ui/widgets/propertypanel.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L44)
 
 A panel that hosts a [PropertyGrid](PropertyGrid.md) for editing an entity, providing
 load/save of the entity and its id, and deriving form options from the
@@ -32,7 +32,7 @@ Widget props type.
 
 > **new PropertyPanel**\<`TItem`, `P`\>(`props`): `PropertyPanel`\<`TItem`, `P`\>
 
-Defined in: [src/ui/widgets/propertypanel.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L26)
+Defined in: [src/ui/widgets/propertypanel.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L58)
 
 Creates a property panel, initializing the property grid and loading the
 initial (empty) entity.
@@ -115,7 +115,7 @@ The widget's options/props.
 
 > `protected` **propertyGrid**: [`PropertyGrid`](PropertyGrid.md)
 
-Defined in: [src/ui/widgets/propertypanel.ts:193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L193)
+Defined in: [src/ui/widgets/propertypanel.ts:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L253)
 
 The property grid hosted by this panel.
 
@@ -195,7 +195,7 @@ The form validator, if the panel has a `Form` element.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/widgets/propertypanel.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L16)
+Defined in: [src/ui/widgets/propertypanel.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L45)
 
 #### Overrides
 
@@ -258,7 +258,7 @@ Returns a Fluent(this.domNode) object
 
 > **get** **entity**(): `TItem`
 
-Defined in: [src/ui/widgets/propertypanel.ts:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L157)
+Defined in: [src/ui/widgets/propertypanel.ts:217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L217)
 
 Gets the entity currently loaded in the panel.
 
@@ -270,7 +270,7 @@ Gets the entity currently loaded in the panel.
 
 > **set** **entity**(`value`): `void`
 
-Defined in: [src/ui/widgets/propertypanel.ts:172](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L172)
+Defined in: [src/ui/widgets/propertypanel.ts:232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L232)
 
 Sets the entity loaded in the panel.
 
@@ -294,7 +294,7 @@ The entity to set; null is replaced with an empty object.
 
 > **get** **entityId**(): `any`
 
-Defined in: [src/ui/widgets/propertypanel.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L164)
+Defined in: [src/ui/widgets/propertypanel.ts:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L224)
 
 Gets the id of the entity currently loaded in the panel.
 
@@ -306,7 +306,7 @@ Gets the id of the entity currently loaded in the panel.
 
 > **set** **entityId**(`value`): `void`
 
-Defined in: [src/ui/widgets/propertypanel.ts:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L180)
+Defined in: [src/ui/widgets/propertypanel.ts:240](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L240)
 
 Sets the id of the entity loaded in the panel.
 
@@ -606,7 +606,7 @@ The change event handler.
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/widgets/propertypanel.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L37)
+Defined in: [src/ui/widgets/propertypanel.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L69)
 
 Initializes a panel that defers its initialization (see Widget.isDeferredInit): what the base panel does, its form
 loaded asynchronously unless it is loaded already, and then what the constructor does for the others.
@@ -625,7 +625,7 @@ loaded asynchronously unless it is loaded already, and then what the constructor
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/propertypanel.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L69)
+Defined in: [src/ui/widgets/propertypanel.ts:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L123)
 
 Destroys the property grid and validator, then delegates to the base destroy.
 
@@ -737,7 +737,7 @@ The matching attribute, or null.
 
 > `protected` **getFormKey**(): `string`
 
-Defined in: [src/ui/widgets/propertypanel.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L107)
+Defined in: [src/ui/widgets/propertypanel.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L161)
 
 Returns the form key derived from the panel's type name, used to look up
 the form definition and local text prefix.
@@ -774,7 +774,7 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getPropertyGridOptions**(): [`PropertyGridOptions`](../interfaces/PropertyGridOptions.md)
 
-Defined in: [src/ui/widgets/propertypanel.ts:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L124)
+Defined in: [src/ui/widgets/propertypanel.ts:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L178)
 
 Returns the options used to configure the property grid.
 
@@ -790,7 +790,7 @@ The property grid options.
 
 > `protected` **getPropertyItems**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/ui/widgets/propertypanel.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L137)
+Defined in: [src/ui/widgets/propertypanel.ts:197](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L197)
 
 Returns the property items for the panel's form.
 
@@ -806,7 +806,7 @@ The property items to render.
 
 > `protected` **getSaveEntity**(): `TItem`
 
-Defined in: [src/ui/widgets/propertypanel.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L146)
+Defined in: [src/ui/widgets/propertypanel.ts:206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L206)
 
 Saves the current editor values into a new entity object.
 
@@ -925,7 +925,7 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > `protected` **initPropertyGrid**(): `void`
 
-Defined in: [src/ui/widgets/propertypanel.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L85)
+Defined in: [src/ui/widgets/propertypanel.ts:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L139)
 
 Initializes the property grid from the `PropertyGrid` div, if present.
 
@@ -1031,7 +1031,7 @@ True if a legacy template was rendered.
 
 > `protected` **loadInitialEntity**(): `void`
 
-Defined in: [src/ui/widgets/propertypanel.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L96)
+Defined in: [src/ui/widgets/propertypanel.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L150)
 
 Loads an empty entity into the property grid.
 
@@ -1168,7 +1168,7 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **validateBeforeSave**(): `boolean`
 
-Defined in: [src/ui/widgets/propertypanel.ts:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L188)
+Defined in: [src/ui/widgets/propertypanel.ts:248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertypanel.ts#L248)
 
 Validates the form before saving.
 

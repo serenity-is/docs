@@ -4,7 +4,7 @@
 
 > **getCount**(`context`): `Promise`\<`number`\>
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L514)
+Defined in: [src/ui/dialogs/dialogaddons.tsx:518](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L518)
 
 Gets the count of an addon whose component is not created yet, see [DialogAddonComponentOptions.count](../../../../interfaces/DialogAddonComponentOptions.md#count).
 

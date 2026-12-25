@@ -2,7 +2,7 @@
 
 # Interface: PagingInfo
 
-Defined in: [src/slick/iremoteview.ts:314](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L314)
+Defined in: [src/slick/iremoteview.ts:315](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L315)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/slick/iremoteview.ts:314](https://github.com/serenity-is/sereni
 
 > **actualRowsPerPage**: `number`
 
-Defined in: [src/slick/iremoteview.ts:327](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L327)
+Defined in: [src/slick/iremoteview.ts:328](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L328)
 
 Number of rows actually used by the server for the current page. May differ from
 [rowsPerPage](#rowsperpage) when the server applies a maximum or default page size.
@@ -21,7 +21,7 @@ Number of rows actually used by the server for the current page. May differ from
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)\<`any`\>
 
-Defined in: [src/slick/iremoteview.ts:316](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L316)
+Defined in: [src/slick/iremoteview.ts:317](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L317)
 
 Reference to the RemoteView instance
 
@@ -31,7 +31,7 @@ Reference to the RemoteView instance
 
 > **error**: `string`
 
-Defined in: [src/slick/iremoteview.ts:318](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L318)
+Defined in: [src/slick/iremoteview.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L319)
 
 Current error message, if any
 
@@ -41,7 +41,7 @@ Current error message, if any
 
 > `optional` **hasMore**: `boolean`
 
-Defined in: [src/slick/iremoteview.ts:336](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L336)
+Defined in: [src/slick/iremoteview.ts:337](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L337)
 
 Whether there are more rows after the current page, for a view that is [indeterminate](#indeterminate).
 
@@ -51,7 +51,7 @@ Whether there are more rows after the current page, for a view that is [indeterm
 
 > `optional` **indeterminate**: `boolean`
 
-Defined in: [src/slick/iremoteview.ts:334](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L334)
+Defined in: [src/slick/iremoteview.ts:335](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L335)
 
 Whether the view pages without knowing the total number of the rows, so only whether there are more after the page.
 
@@ -61,7 +61,7 @@ Whether the view pages without knowing the total number of the rows, so only whe
 
 > **loading**: `boolean`
 
-Defined in: [src/slick/iremoteview.ts:320](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L320)
+Defined in: [src/slick/iremoteview.ts:321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L321)
 
 Whether data is currently being loaded
 
@@ -71,7 +71,7 @@ Whether data is currently being loaded
 
 > **page**: `number`
 
-Defined in: [src/slick/iremoteview.ts:322](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L322)
+Defined in: [src/slick/iremoteview.ts:323](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L323)
 
 Current page number (1-based)
 
@@ -81,7 +81,7 @@ Current page number (1-based)
 
 > `optional` **pagingMode**: `"rows"` \| `"pages"`
 
-Defined in: [src/slick/iremoteview.ts:343](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L343)
+Defined in: [src/slick/iremoteview.ts:344](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L344)
 
 Whether the view shows a page of the rows, or a range of them, e.g. the rows it has loaded, or the
 ones in the viewport of the grid. A range view has no pages, so a pager shows no page navigation
@@ -94,7 +94,7 @@ Default is `"pages"`.
 
 > `optional` **rowRange**: [`PagingRowRange`](PagingRowRange.md)
 
-Defined in: [src/slick/iremoteview.ts:347](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L347)
+Defined in: [src/slick/iremoteview.ts:348](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L348)
 
 The rows a pager tells of when [pagingMode](#pagingmode) is `"rows"`. It is not set when there are none yet.
 
@@ -104,7 +104,7 @@ The rows a pager tells of when [pagingMode](#pagingmode) is `"rows"`. It is not 
 
 > **rowsPerPage**: `number`
 
-Defined in: [src/slick/iremoteview.ts:324](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L324)
+Defined in: [src/slick/iremoteview.ts:325](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L325)
 
 Number of rows requested per page
 
@@ -114,7 +114,7 @@ Number of rows requested per page
 
 > **totalCount**: `number`
 
-Defined in: [src/slick/iremoteview.ts:332](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L332)
+Defined in: [src/slick/iremoteview.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L333)
 
 Total number of items available, or the number of the rows known so far when the view is [indeterminate](#indeterminate), which
 is more than the rows up to the current page only when there are more.

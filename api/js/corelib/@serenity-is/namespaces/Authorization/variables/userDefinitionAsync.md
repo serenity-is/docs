@@ -4,7 +4,7 @@
 
 > **userDefinitionAsync**: `Promise`\<[`UserDefinition`](../../../../interfaces/UserDefinition.md)\>
 
-Defined in: [src/base/authorization.ts:269](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L269)
+Defined in: [src/base/authorization.ts:306](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L306)
 
 User definition for the currently logged-in user (asynchronous).
 

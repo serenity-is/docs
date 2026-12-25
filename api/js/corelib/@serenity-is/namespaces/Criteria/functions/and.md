@@ -4,7 +4,7 @@
 
 > **and**(`c1`, `c2`, ...`rest`): `any`[]
 
-Defined in: [src/base/criteria.ts:1131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1131)
+Defined in: [src/base/criteria.ts:1146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1146)
 
 Combines two or more criteria with `and`, skipping empty entries.
 

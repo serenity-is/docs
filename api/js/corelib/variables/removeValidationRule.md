@@ -4,7 +4,7 @@
 
 > `const` **removeValidationRule**: (`element`, `uniqueName`) => `void` = `Validator.removeCustomRule`
 
-Defined in: [src/base/validator.tsx:2132](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2132)
+Defined in: [src/base/validator.tsx:2177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2177)
 
 Alias for [Validator.removeCustomRule](../classes/Validator.md#removecustomrule).
 

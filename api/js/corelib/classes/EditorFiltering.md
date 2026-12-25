@@ -270,7 +270,7 @@ The operator list.
 
 > `protected` **argumentNull**(): `Error`
 
-Defined in: [src/ui/filtering/basefiltering.ts:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L287)
+Defined in: [src/ui/filtering/basefiltering.ts:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L301)
 
 Returns the error thrown when a required value is missing.
 
@@ -789,7 +789,7 @@ True when an editor is used.
 
 > **validateEditorValue**(`value`): `string`
 
-Defined in: [src/ui/filtering/basefiltering.ts:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L296)
+Defined in: [src/ui/filtering/basefiltering.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L310)
 
 Validates the editor value.
 
@@ -817,7 +817,7 @@ The validated value.
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/ui/filtering/basefiltering.ts:361](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L361)
+Defined in: [src/ui/filtering/basefiltering.ts:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L382)
 
 #### Type Parameters
 

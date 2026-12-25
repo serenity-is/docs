@@ -160,6 +160,16 @@ Use the query-level extensions (`query.ExecuteReader`, `SqlHelper.ExecuteScalar`
 
 [`ExpectedRows`](../../api/dotnet/Serenity.Net.Services/Serenity.Data/ExpectedRows.md) is an enum used by `SqlUpdate`/`SqlDelete` to guard against affecting more rows than intended. `SqlDelete`/`SqlUpdate` default to `ExpectedRows.One`. See [SQL Data Manipulation](sql-data-manipulation.md) for the values and examples.
 
+## Reading Special Column Types as Text
+
+Some column types can't be read or compared as they are, e.g. `geography` or `jsonb`. `SqlTypeNames.ToText` gives you the SQL that reads
+such a column as text, on SQL Server, PostgreSQL and MySQL:
+
+```cs
+var expression = SqlTypeNames.ToText("T0.Location", "geography", connection.GetDialect())
+    ?? "T0.Location"; // null when the column can be used as it is
+```
+
 ## Running queries with Dapper
 
 Serenity ships extension methods in the [`SqlMapper`](../../api/dotnet/Serenity.Net.Services/Serenity.Data/SqlMapper.md) class that mirror Dapper's `SqlMapper.Execute`/`SqlMapper.Query` methods but do two extra things: they translate the SQL for the connection's dialect (brackets and parameter prefix) and call `EnsureOpen()` before executing.

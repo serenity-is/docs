@@ -265,6 +265,7 @@
   * [Asp.Net MVC to Core](migration/mvc-to-core.md)
 
 * Release Notes
+  * [10.23.0 - 2026/12/25](release-notes/10.23.0.md)
   * [10.22.0 - 2026/12/24](release-notes/10.22.0.md)
   * [10.21.0 - 2026/12/24](release-notes/10.21.0.md)
   * [10.20.0 - 2026/12/23](release-notes/10.20.0.md)

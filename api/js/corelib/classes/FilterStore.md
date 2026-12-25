@@ -42,7 +42,7 @@ Defined in: [src/ui/filtering/filterstore.ts:8](https://github.com/serenity-is/s
 
 > **add\_changed**(`listener`): `void`
 
-Defined in: [src/ui/filtering/filterstore.ts:187](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L187)
+Defined in: [src/ui/filtering/filterstore.ts:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L173)
 
 Subscribes a listener to store changes.
 
@@ -64,7 +64,7 @@ The listener.
 
 > **get\_activeCriteria**(): `any`[]
 
-Defined in: [src/ui/filtering/filterstore.ts:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L203)
+Defined in: [src/ui/filtering/filterstore.ts:189](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L189)
 
 Returns the active criteria for the current filter lines.
 
@@ -80,7 +80,7 @@ The criteria expression.
 
 > **get\_displayText**(): `string`
 
-Defined in: [src/ui/filtering/filterstore.ts:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L211)
+Defined in: [src/ui/filtering/filterstore.ts:197](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L197)
 
 Returns the display text for the current filter lines.
 
@@ -96,7 +96,7 @@ The display text.
 
 > **get\_fieldByName**(): `object`
 
-Defined in: [src/ui/filtering/filterstore.ts:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L163)
+Defined in: [src/ui/filtering/filterstore.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L149)
 
 Returns the fields by name.
 
@@ -112,7 +112,7 @@ The field map.
 
 > **get\_fields**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/ui/filtering/filterstore.ts:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L155)
+Defined in: [src/ui/filtering/filterstore.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L141)
 
 Returns the filterable fields.
 
@@ -128,7 +128,7 @@ The fields.
 
 > **get\_items**(): [`FilterLine`](../interfaces/FilterLine.md)[]
 
-Defined in: [src/ui/filtering/filterstore.ts:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L171)
+Defined in: [src/ui/filtering/filterstore.ts:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L157)
 
 Returns the filter lines.
 
@@ -144,7 +144,7 @@ The filter lines.
 
 > **raiseChanged**(): `void`
 
-Defined in: [src/ui/filtering/filterstore.ts:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L178)
+Defined in: [src/ui/filtering/filterstore.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L164)
 
 Notifies listeners that the store changed.
 
@@ -158,7 +158,7 @@ Notifies listeners that the store changed.
 
 > **remove\_changed**(`listener`): `void`
 
-Defined in: [src/ui/filtering/filterstore.ts:195](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L195)
+Defined in: [src/ui/filtering/filterstore.ts:181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L181)
 
 Unsubscribes a listener from store changes.
 
@@ -204,7 +204,7 @@ The criteria expression.
 
 > `static` **getDisplayTextFor**(`items`): `string`
 
-Defined in: [src/ui/filtering/filterstore.ts:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L110)
+Defined in: [src/ui/filtering/filterstore.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L96)
 
 Builds the display text for a list of filter lines.
 

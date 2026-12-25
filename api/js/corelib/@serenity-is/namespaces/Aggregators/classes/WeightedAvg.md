@@ -2,7 +2,7 @@
 
 # Class: WeightedAvg
 
-Defined in: [src/slick/aggregators.ts:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L68)
+Defined in: [src/slick/aggregators.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L109)
 
 Weighted average given a value field and a weight field.
 
@@ -16,7 +16,7 @@ Weighted average given a value field and a weight field.
 
 > **new WeightedAvg**(`field`, `weightedField`): `WeightedAvg`
 
-Defined in: [src/slick/aggregators.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L79)
+Defined in: [src/slick/aggregators.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L120)
 
 Creates a new weighted average aggregator.
 
@@ -44,7 +44,7 @@ The weight field name.
 
 > `readonly` **field**: `string`
 
-Defined in: [src/slick/aggregators.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L79)
+Defined in: [src/slick/aggregators.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L120)
 
 The value field name.
 
@@ -54,7 +54,7 @@ The value field name.
 
 > **sum**: `number`
 
-Defined in: [src/slick/aggregators.ts:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L70)
+Defined in: [src/slick/aggregators.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L111)
 
 Weighted sum of values.
 
@@ -64,7 +64,7 @@ Weighted sum of values.
 
 > `readonly` **weightedField**: `string`
 
-Defined in: [src/slick/aggregators.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L80)
+Defined in: [src/slick/aggregators.ts:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L121)
 
 The weight field name.
 
@@ -74,7 +74,7 @@ The weight field name.
 
 > **weightedSum**: `number`
 
-Defined in: [src/slick/aggregators.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L72)
+Defined in: [src/slick/aggregators.ts:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L113)
 
 Sum of weights.
 
@@ -84,7 +84,7 @@ Sum of weights.
 
 > `readonly` `static` **aggregateKey**: `"weightedAvg"` = `"weightedAvg"`
 
-Defined in: [src/slick/aggregators.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L120)
+Defined in: [src/slick/aggregators.ts:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L160)
 
 Key used to store/lookup this aggregator in totals.
 
@@ -96,7 +96,7 @@ Key used to store/lookup this aggregator in totals.
 
 > **get** `static` **displayName**(): `string`
 
-Defined in: [src/slick/aggregators.ts:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L122)
+Defined in: [src/slick/aggregators.ts:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L162)
 
 Localized display name for this aggregator.
 
@@ -110,7 +110,7 @@ Localized display name for this aggregator.
 
 > **accumulate**(`item`): `void`
 
-Defined in: [src/slick/aggregators.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L90)
+Defined in: [src/slick/aggregators.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L131)
 
 Accumulates a single item into the aggregator state.
 
@@ -136,7 +136,7 @@ Row item to accumulate; both value and weight fields must contain valid numeric 
 
 > **init**(): `void`
 
-Defined in: [src/slick/aggregators.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L84)
+Defined in: [src/slick/aggregators.ts:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L125)
 
 Initializes state before a new group is processed.
 
@@ -154,7 +154,7 @@ Initializes state before a new group is processed.
 
 > **storeResult**(`groupTotals`): `void`
 
-Defined in: [src/slick/aggregators.ts:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L101)
+Defined in: [src/slick/aggregators.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L141)
 
 Writes computed totals into the group totals object.
 
@@ -180,7 +180,7 @@ Totals container to write the computed weighted average into, keyed by field nam
 
 > `static` **isValid**(`val`): `boolean`
 
-Defined in: [src/slick/aggregators.ts:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L115)
+Defined in: [src/slick/aggregators.ts:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregators.ts#L155)
 
 Checks if a value is valid for aggregation.
 

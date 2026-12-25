@@ -28,7 +28,7 @@ A simple publisher-subscriber implementation.
 
 > **clear**(): `void`
 
-Defined in: [src/base/pubsub.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L28)
+Defined in: [src/base/pubsub.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L31)
 
 #### Returns
 

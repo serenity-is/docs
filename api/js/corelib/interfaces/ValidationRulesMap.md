@@ -2,7 +2,7 @@
 
 # Interface: ValidationRulesMap
 
-Defined in: [src/base/validator.tsx:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L69)
+Defined in: [src/base/validator.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L70)
 
 Map of field name to its [ValidationRules](../type-aliases/ValidationRules.md) set.
 

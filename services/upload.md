@@ -79,7 +79,26 @@ StartSharp has a `SqlUploadStorage` that keeps the permanent files in a SQL data
 same is true for `UploadHelper.dbFileUrl` on the client. Use `Uri.UnescapeDataString` if you read a file name from the address.
 
 New temporary files are kept for at least 6 hours, even when there are more than 1000 of them, unless there are more than 50,000,
-or they take more than 10 GB in total. See [File System](../framework/file-system.md) for how old files are cleaned.
+or they take more than 10 GB in total. If one user has more than 1000 of them, or more than 2 GB, only the oldest ones of that user are
+deleted. See [File System](../framework/file-system.md) for how old files are cleaned.
+
+A temporary file can only be used by the signed-in user who uploaded it. Others get a 404 answer for its address, and an error when they
+save it to a record. This also works for your own code that calls `IUploadProcessor`. If your service reads a temporary file whose name
+comes from the request, e.g. to import it, check it first:
+
+```cs
+uploadStorage.ValidateTemporaryFile(request.FileName, User, localizer);
+```
+
+`CanUseTemporaryFile` does the same check and returns a `bool`.
+
+If your code creates a temporary file for a user in another way than `IUploadProcessor`, keep its owner, and count it against the limits
+of the user:
+
+```cs
+uploadStorage.SetTemporaryOwner(path, User);
+limiter.Add(User, path, size); // ITemporaryUploadLimiter
+```
 
 Storage is registered by `AddUploadStorage()`:
 
@@ -157,6 +176,10 @@ If anything fails, the partially written temporary file is cleaned up and the ex
 - `MaxParallelImages` — how many images are loaded and scaled at the same time (default `4`), as an image takes much more memory
   than its file. The others wait up to 5 seconds, and are refused with an error after that. Raise it if many users upload images at
   the same time, and lower it on a server with little memory.
+- `MaxTemporaryFilesPerUser` — how many files of a signed-in user are kept while they are not saved to a record yet (default `1000`).
+  Set it to `0` to turn the limit off.
+- `MaxTemporaryMegabytesPerUser` — how large these files can be in total, in megabytes (default `2048`). The last one is kept
+  whatever its size is. Set it to `0` to turn the limit off.
 - `EditableMetadataKeys` — metadata keys clients are allowed to set.
 
 ## Deleting and Archiving Files
@@ -299,7 +322,8 @@ It takes the path from the URL and the response headers, and returns an `IAction
 
 [DefaultUploadFileResponder](../api/dotnet/Serenity.Net.Web/Serenity.Web/DefaultUploadFileResponder.md) is the default implementation. Its `Read` method:
 
-1. Checks the path for security (`UploadPathHelper.CheckFileNameSecurity`).
+1. Returns `404` if the path is not a safe file name (`UploadPathHelper.IsSecureFileName`). Use the same method for such an address in
+   a page of your own.
 2. Returns `404` if the file doesn't exist in the upload storage.
 3. Creates the response with [UploadResponseHelper.CreateResult](#uploadresponsehelper), which determines the MIME type via `KnownMimeTypes.Get(path)` and decides whether the file is served inline or as an attachment, and which headers it gets.
 

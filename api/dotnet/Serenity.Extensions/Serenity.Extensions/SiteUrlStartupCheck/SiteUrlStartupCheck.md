@@ -1,6 +1,6 @@
 # SiteUrlStartupCheck constructor
 
-Logs a warning when a production site starts without its public URL, for which [`SiteAbsoluteUrl`](../SiteAbsoluteUrl.md) then has to use the host of the current request: neither [`SiteExternalUrl`](../EnvironmentSettings/SiteExternalUrl.md) is set, nor does AllowedHosts have the host names of the site.
+Logs a warning, or stops the start with [`RequireSiteUrl`](../EnvironmentSettings/RequireSiteUrl.md), when a production site starts without its public URL, for which [`SiteAbsoluteUrl`](../SiteAbsoluteUrl.md) then has to use the host of the current request: neither [`SiteExternalUrl`](../EnvironmentSettings/SiteExternalUrl.md) is set, nor does AllowedHosts have the host names of the site.
 
 ```csharp
 public SiteUrlStartupCheck(ISiteAbsoluteUrl siteAbsoluteUrl, 

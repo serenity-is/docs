@@ -128,7 +128,7 @@ The operator list.
 
 > `protected` **argumentNull**(): `Error`
 
-Defined in: [src/ui/filtering/basefiltering.ts:287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L287)
+Defined in: [src/ui/filtering/basefiltering.ts:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L301)
 
 Returns the error thrown when a required value is missing.
 
@@ -320,7 +320,7 @@ The editor options.
 
 > **getEditorText**(): `string`
 
-Defined in: [src/ui/filtering/basefiltering.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L333)
+Defined in: [src/ui/filtering/basefiltering.ts:347](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L347)
 
 Returns the display text of the current editor value.
 
@@ -340,7 +340,7 @@ The editor text.
 
 > **getEditorValue**(): `any`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L124)
+Defined in: [src/ui/filtering/baseeditorfiltering.ts:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L126)
 
 Returns the current editor value.
 
@@ -408,7 +408,7 @@ The title.
 
 > **initQuickFilter**(`filter`): `void`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L141)
+Defined in: [src/ui/filtering/baseeditorfiltering.ts:147](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L147)
 
 Initializes a quick filter using the editor type.
 
@@ -454,7 +454,7 @@ True when the field is not required.
 
 > **loadState**(`state`): `void`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L95)
+Defined in: [src/ui/filtering/baseeditorfiltering.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L97)
 
 Loads persisted state into the editor.
 
@@ -508,7 +508,7 @@ The format string.
 
 > **saveState**(): `any`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L112)
+Defined in: [src/ui/filtering/baseeditorfiltering.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L114)
 
 Saves the editor state for persistence.
 
@@ -646,7 +646,7 @@ True when the id field is used.
 
 > **validateEditorValue**(`value`): `string`
 
-Defined in: [src/ui/filtering/basefiltering.ts:296](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L296)
+Defined in: [src/ui/filtering/basefiltering.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L310)
 
 Validates the editor value.
 
@@ -674,7 +674,7 @@ The validated value.
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/ui/filtering/basefiltering.ts:361](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L361)
+Defined in: [src/ui/filtering/basefiltering.ts:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L382)
 
 #### Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **cast**(`instance`, `type`): `any`
 
-Defined in: [src/compat/system-compat.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L231)
+Defined in: [src/compat/system-compat.ts:232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L232)
 
 Casts `instance` to `type`, throwing if the instance is not assignable to the target type.
 

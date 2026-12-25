@@ -4,7 +4,7 @@
 
 > **groupTotalsFormat**(`ctx`): `FormatterResult`
 
-Defined in: [src/slick/aggregateformatting.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregateformatting.tsx#L89)
+Defined in: [src/slick/aggregateformatting.tsx:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregateformatting.tsx#L90)
 
 Formats a group totals cell (aggregate badge/value) based on the column's summaryType.
 

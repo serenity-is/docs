@@ -12,7 +12,7 @@ public static IEnumerable<string> Tokenize(string expression)
 
 ## Return Value
 
-An enumerable of tokens.
+An enumerable of tokens. The ones for the permission keys in double quotes are without the quotes.
 
 ## Exceptions
 

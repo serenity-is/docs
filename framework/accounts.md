@@ -310,7 +310,8 @@ StartSharp registers the `acc_Sessions` table with `AddAccountSessionStore()`. T
 [IAccountSessionManager](../api/dotnet/Serenity.Extensions/Serenity.Extensions/IAccountSessionManager.md) to list the active
 sessions of a user (`ListActive`) and end one (`End`) or all but one (`EndAll`), which records why on the session with an
 `AccountSessionEndReason` and publishes `AccountEventKind.SessionsRevoked`. With an `IAccountTokenRevoker`, ending the
-sessions for security also revokes the tokens of the user, e.g. the ones that the OpenID server gave to the apps.
+sessions for security also revokes the tokens of the user, e.g. the ones that the OpenID server gave to the apps. Ending one session only
+stops the apps that were [connected in it](../startsharp/features/openid-integration.md#ending-a-session).
 `AddAccountSessionStore()` also registers the *Account session cleanup* background job, which removes the sessions that ended
 (or were not seen) more than `RetentionDays` ago every hour. Until that job runs, the store still removes them while it adds
 a session.

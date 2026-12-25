@@ -4,7 +4,7 @@
 
 > **isSameOrigin**(`url`): `boolean`
 
-Defined in: [src/base/services.ts:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L148)
+Defined in: [src/base/services.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L149)
 
 Checks whether a URL is same-origin with the current page.
 Used to decide whether to attach the `X-CSRF-TOKEN` header.

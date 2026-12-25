@@ -259,7 +259,7 @@ for suffix pSign: 's',
 
 > `optional` **vMax**: `any`
 
-Defined in: [src/ui/editors/autonumeric.ts:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L144)
+Defined in: [src/ui/editors/autonumeric.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L146)
 
 maximum possible value
 value must be enclosed in quotes and use the period for the decimal point
@@ -277,7 +277,7 @@ value must be larger than vMin
 
 > `optional` **vMin**: `any`
 
-Defined in: [src/ui/editors/autonumeric.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L150)
+Defined in: [src/ui/editors/autonumeric.ts:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L152)
 
 minimum possible value
 value must be enclosed in quotes and use the period for the decimal point
@@ -295,7 +295,7 @@ value must be smaller than vMax
 
 > `optional` **wEmpty**: `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L157)
+Defined in: [src/ui/editors/autonumeric.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L159)
 
 Displayed on empty string
 wEmpty: 'empty', - input can be blank

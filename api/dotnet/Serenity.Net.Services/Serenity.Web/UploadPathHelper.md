@@ -20,9 +20,10 @@ public static class UploadPathHelper
 | static [EncodePath](UploadPathHelper/EncodePath.md)(…) | Encodes the parts of a path so that it can be used in a URL, as a file name can have characters like # or %. |
 | static [FindAvailableName](UploadPathHelper/FindAvailableName.md)(…) | Finds an available name for a file. |
 | static [GetThumbnailName](UploadPathHelper/GetThumbnailName.md)(…) | Gets thumb file name. |
+| static [IsSecureFileName](UploadPathHelper/IsSecureFileName.md)(…) | Returns true if the path passes [`CheckFileNameSecurity`](./UploadPathHelper/CheckFileNameSecurity.md). Use it for an address that anyone can type, to answer that there is no such file, instead of with an error. |
 | static [IsTemporaryFile](UploadPathHelper/IsTemporaryFile.md)(…) | Determines whether the specified file name represents a temporary upload file. |
 | static [TryParseThumbSuffix](UploadPathHelper/TryParseThumbSuffix.md)(…) | Tries to parse a thumbnail filename suffix, e.g. it ends with "_t.jpg", or "_tNxN.jpg" where N is a number |
 
 ## See Also
 
-* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/Upload/UploadPathHelper.cs)*
+* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/c30130f61691d0f8b31d91c3b0e78db90e47bea9/src/services/Upload/UploadPathHelper.cs)*

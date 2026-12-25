@@ -342,6 +342,7 @@
 
 | public type | description |
 | --- | --- |
+| class [ColumnCriteriaJsonConverter](./Serenity.JsonConverters/ColumnCriteriaJsonConverter.md) | Deserializes and validates the criteria of a request whose fields are the columns of a table or a query, which can have names that are not identifiers, e.g. `Unit Price`. The other checks are the ones of [`SafeCriteriaValidator`](./Serenity.Data/SafeCriteriaValidator.md). |
 | class [CriteriaJsonConverter](./Serenity.JsonConverters/CriteriaJsonConverter.md) | Serializes and deserializes a [`BaseCriteria`](./Serenity.Data/BaseCriteria.md) object. |
 | class [RowJsonConverter](./Serenity.JsonConverters/RowJsonConverter.md) | Serialize/deserialize a row |
 | class [SafeCriteriaJsonConverter](./Serenity.JsonConverters/SafeCriteriaJsonConverter.md) | Serializes and deserializes a [`BaseCriteria`](./Serenity.Data/BaseCriteria.md) object and checks for the safety of criteria expressions. |
@@ -678,6 +679,7 @@
 | static class [ImageCheckResultTexts](./Serenity.Web/ImageCheckResultTexts.md) |  |
 | class [ImageEncoderParams](./Serenity.Web/ImageEncoderParams.md) | Parameters for image encoding. Currently only contains a JPEG quality parameter. |
 | class [ImageFormatInfo](./Serenity.Web/ImageFormatInfo.md) | Information about an image format |
+| interface [ITemporaryUploadLimiter](./Serenity.Web/ITemporaryUploadLimiter.md) | Limits the temporary uploads that are kept for each user, see [`MaxTemporaryFilesPerUser`](./Serenity.Web/UploadSettings/MaxTemporaryFilesPerUser.md) and [`MaxTemporaryMegabytesPerUser`](./Serenity.Web/UploadSettings/MaxTemporaryMegabytesPerUser.md). The upload processor counts the files that it takes. Code that writes a temporary file for a user in another way counts it with this. |
 | interface [IUploadAVScanner](./Serenity.Web/IUploadAVScanner.md) | Abstraction for an upload antivirus scanner, which scans temporary uploads before getting processed |
 | interface [IUploadProcessor](./Serenity.Web/IUploadProcessor.md) | Abstraction for an upload processor, which handles temporary uploads |
 | interface [IUploadStorage](./Serenity.Web/IUploadStorage.md) | Abstraction for an upload storage |
@@ -687,6 +689,7 @@
 | class [ProcessedUploadInfo](./Serenity.Web/ProcessedUploadInfo.md) | Information about a processed temporary upload |
 | class [PropertyItemsBundleScript](./Serenity.Web/PropertyItemsBundleScript.md) | A bundle of form and/or columns scripts in compact format, which only contains the scripts that the current user has permission for. A separate content is cached for each combination of accessible scripts via the cache suffix. |
 | abstract class [PropertyItemsScript](./Serenity.Web/PropertyItemsScript.md) | Abstract base class for [`ColumnsScript`](./Serenity.Web/ColumnsScript.md) and [`FormScript`](./Serenity.Web/FormScript.md). |
+| class [TemporaryUploadLimiter](./Serenity.Web/TemporaryUploadLimiter.md) | Limits the temporary uploads that are kept for each user, see [`MaxTemporaryFilesPerUser`](./Serenity.Web/UploadSettings/MaxTemporaryFilesPerUser.md). |
 | class [TempUploadStorage](./Serenity.Web/TempUploadStorage.md) | A subclass of [`DiskUploadStorage`](./Serenity.Web/DiskUploadStorage.md) specialized for the temporary upload folder, allowing to purge temporary files |
 | class [ThrowingImageProcessor](./Serenity.Web/ThrowingImageProcessor.md) | A placeholder implementation of [`IImageProcessor`](./Serenity.Web/IImageProcessor.md) that throws NotImplementedException for all methods. |
 | static class [UploadFormatting](./Serenity.Web/UploadFormatting.md) | Contains helper methods for upload file name formatting |

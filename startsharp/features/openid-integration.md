@@ -65,6 +65,18 @@ An application can ask the user to sign in again, e.g. before a payment, with th
 The `auth_time` claim of the identity token tells the application when the user signed in. In the code of your site,
 `User.GetSignInTime()` returns the same time from the sign-in cookie, see [Accounts](../../framework/accounts.md#sessions).
 
+### Ending a Session
+
+An application is tied to the session that the user connected it in. If the user ends that session in the session list of the **My account** page,
+the application can't renew its tokens anymore, and stops when its current access token expires. The applications that were connected in other
+sessions go on.
+
+- A normal sign-out, or a session that expires, doesn't stop the application.
+- **Sign out of all other sessions**, a password change, and **Sign out everywhere** of an administrator, revoke the tokens of all applications.
+- An application that was connected before you upgraded stops only with these, until the user connects it again.
+- Keep `RetentionDays` of the [sessions](../../framework/accounts.md#sessions) at 14 or more, which is how long an unused refresh token is
+  valid.
+
 ### Token Cleanup
 
 The *OpenID token cleanup* job runs every day at 03:30. It removes the tokens and authorizations that are no longer valid, and were created

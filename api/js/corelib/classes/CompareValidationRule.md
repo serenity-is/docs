@@ -2,7 +2,7 @@
 
 # Class: CompareValidationRule
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L108)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L117)
 
 Requires the same value as another field, the name of which is the parameter, an empty one being the same as another.
 
@@ -30,7 +30,7 @@ Requires the same value as another field, the name of which is the parameter, an
 
 > **defaultText**: `string` = `"Please enter the same value again."`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L111)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L120)
 
 The text of the message for when its key has no text, e.g. the English one.
 
@@ -44,7 +44,7 @@ The text of the message for when its key has no text, e.g. the English one.
 
 > **textKey**: `string` = `"Validation.Compare"`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L110)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L119)
 
 The local text key of the message of the rule, which can have the parameters of the rule as `{0}`, `{1}`, used when
 the attribute gives no message of its own.
@@ -59,7 +59,7 @@ the attribute gives no message of its own.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L109)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L118)
 
 #### Overrides
 
@@ -71,7 +71,7 @@ Defined in: [src/ui/helpers/builtinvalidationrules.ts:109](https://github.com/se
 
 > **check**(`value`, `params`, `context`): `boolean`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L113)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L122)
 
 Checks a value by the rule. It is not called for an empty value, i.e. null, an empty string or an empty list, as
 being required is a rule of its own.
@@ -138,7 +138,7 @@ The parameters of the rule.
 
 > **getMessageArgs**(): `any`[]
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L124)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L133)
 
 Gets what the message has as `{0}`, `{1}` and so on, by default the parameters of the rule.
 

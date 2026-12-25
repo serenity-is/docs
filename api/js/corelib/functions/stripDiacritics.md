@@ -4,7 +4,7 @@
 
 > **stripDiacritics**(`str`): `string`
 
-Defined in: [src/ui/editors/combobox.ts:691](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L691)
+Defined in: [src/ui/editors/combobox.ts:737](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L737)
 
 Strips diacritics from a string for accent-insensitive searching.
 

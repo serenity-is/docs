@@ -1,10 +1,10 @@
 [@serenity-is/corelib](../README.md) / newBodyDiv
 
-# Function: newBodyDiv()
+# ~~Function: newBodyDiv()~~
 
 > **newBodyDiv**(): `HTMLDivElement`
 
-Defined in: [src/compat/html-compat.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L97)
+Defined in: [src/compat/html-compat.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L100)
 
 Creates a new `<div>` and appends it to `document.body`.
 
@@ -13,6 +13,10 @@ Creates a new `<div>` and appends it to `document.body`.
 `HTMLDivElement`
 
 The newly created and appended `HTMLDivElement`.
+
+## Deprecated
+
+Use `document.body.appendChild(document.createElement("div"))`.
 
 ## Remarks
 

@@ -278,7 +278,7 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `number`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L122)
+Defined in: [src/ui/editors/decimaleditor.tsx:140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L140)
 
 Returns the current decimal value.
 
@@ -292,7 +292,7 @@ The value, or null when empty.
 
 > **set** **value**(`v`): `void`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L143)
+Defined in: [src/ui/editors/decimaleditor.tsx:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L161)
 
 Sets the decimal value.
 
@@ -325,6 +325,20 @@ Adds the widget's CSS class to its DOM node.
 #### Inherited from
 
 [`EditorWidget`](EditorWidget.md).[`addCssClass`](EditorWidget.md#addcssclass)
+
+***
+
+### addRangeRule()
+
+> `protected` **addRangeRule**(): `void`
+
+Defined in: [src/ui/editors/decimaleditor.tsx:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L61)
+
+Adds a validation rule for the minimum and maximum, which shows a message and keeps the number in the input.
+
+#### Returns
+
+`void`
 
 ***
 
@@ -535,7 +549,7 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L60)
+Defined in: [src/ui/editors/decimaleditor.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L74)
 
 Cleans up the AutoNumeric instance.
 
@@ -587,7 +601,7 @@ The matching element, or null if not found.
 
 > **get\_isValid**(): `boolean`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L151)
+Defined in: [src/ui/editors/decimaleditor.tsx:169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L169)
 
 Whether the current value is valid.
 
@@ -603,7 +617,7 @@ True when valid.
 
 > **get\_value**(): `number`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L103)
+Defined in: [src/ui/editors/decimaleditor.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L121)
 
 Returns the current decimal value.
 
@@ -623,7 +637,7 @@ The value, or null when empty.
 
 > `protected` **getAutoNumericOptions**(): [`AutoNumericOptions`](../interfaces/AutoNumericOptions.md)
 
-Defined in: [src/ui/editors/decimaleditor.tsx:76](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L76)
+Defined in: [src/ui/editors/decimaleditor.tsx:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L90)
 
 Returns the AutoNumeric options for this editor.
 
@@ -762,7 +776,7 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initAutoNumeric**(): `void`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L68)
+Defined in: [src/ui/editors/decimaleditor.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L82)
 
 Initializes the AutoNumeric instance.
 
@@ -874,7 +888,7 @@ The rendered contents.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/decimaleditor.tsx:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L130)
+Defined in: [src/ui/editors/decimaleditor.tsx:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L148)
 
 Sets the decimal value.
 
@@ -1024,7 +1038,7 @@ The text input element.
 
 > `static` **defaultAutoNumericOptions**(): [`AutoNumericOptions`](../interfaces/AutoNumericOptions.md)
 
-Defined in: [src/ui/editors/decimaleditor.tsx:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L159)
+Defined in: [src/ui/editors/decimaleditor.tsx:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/decimaleditor.tsx#L177)
 
 Returns the default AutoNumeric options for decimal editors.
 

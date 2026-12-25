@@ -309,7 +309,7 @@ A dashboard system that runs queries against your production database has to be 
 - **No raw SQL ever reaches your database.** Every query is parsed into a syntax tree, validated and written out again by the server. Only `SELECT` statements are possible, and every value is sent as a bound parameter, never concatenated into the SQL text.
 - **Access rules per connection.** Administrators decide with `Allow`, `Deny` and `Protect` rules which tables and columns can be used, and which permission each one requires. `Deny` always wins.
 - **Sensitive data is protected out of the box.** User tables, password hashes, tokens and similar columns are excluded by default. Wildcards never reach them, so only an explicit, intentional rule can expose them.
-- **Row-level filters.** A rule can limit the rows of a table for everyone — for example to the current user's records with `CURRENT_USER_ID` — and the filter applies wherever that table is used, including inside joins.
+- **Row-level filters.** A rule can limit the rows of a table for everyone — for example to the current user's records with `CURRENT_USER_ID` — and the filter applies wherever that table is used, including inside joins. A view needs its own rules, as the ones of its tables don't apply to it.
 - **Viewers see only what they may see.** Datasets run with the **viewer's** permissions, not the designer's. Each dataset has its own permission, entity sources keep their row and field permissions, and list services run with full authorization checks. A column the viewer cannot read simply isn't there.
 - **Controlled privilege grants.** When a dataset must show summary data its viewers cannot read directly, an authorized designer can attach a *transient grant*. It is limited to that dataset and to permissions the designer already holds.
 - **Guard rails.** Per-connection command timeouts and row limits keep a careless query from hurting the database. Filter expressions sent from the browser cannot contain subqueries or functions, so they cannot be used to probe other tables.
@@ -342,7 +342,9 @@ Table and SQL access is opt-in per connection key. The keys listed under `DataSo
 - `CommandTimeout`, `MaxRows` and `MaxResultBytes` (per key or globally under `SqlDataConnector`) bound how much a single request may do.
   `MaxResultBytes` is 100 MB by default. Raise it too if you raised `MaxRows` for large results.
 
-A dashboard can have up to 500 widgets and 100 filters, a personal one also up to 1 MB of settings, and a JSON dataset up to one million cells.
+A rule applies only to the object it names. A view is an object of its own, so if you deny a table or some of its columns, or limit its rows with a filter, add rules for the views that read it too, or deny them.
+
+A dashboard can have up to 500 widgets and 100 filters, a personal one also up to 1 MB of settings, and a JSON dataset up to 10,000 rows and one million cells.
 
 The module uses these permissions:
 
@@ -353,6 +355,8 @@ The module uses these permissions:
 | `Dashboards:ManagePersonal` | List, open and delete the personal dashboards of other users, and create shared copies of them, together with `Dashboards:Management` |
 | `DataSources:Management` | Create, edit and delete connections and datasets |
 | `DataSources:TransientGranting` | Save a dataset that grants permissions while it runs |
+
+Each dashboard and dataset also has a **Permission** of its own. It can be a permission key, a role such as `Role:Sales`, `?` for every signed-in user, or an expression such as `Sales:View|Reports:View`. If you leave it empty, only the managers can view it. Dashboards are only for users who signed in.
 
 The `Dashboards` section controls designer defaults, such as which columns a widget offers when it is populated from a dataset (`SkipColumnsRegex`), and whether the site has a built-in dashboard of its own (`HasBuiltInDashboard`). Two of its settings are for the personal dashboards:
 

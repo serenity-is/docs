@@ -2,7 +2,7 @@
 
 # Interface: RemoteViewOptions\<TItem\>
 
-Defined in: [src/slick/remoteview.ts:2051](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2051)
+Defined in: [src/slick/remoteview.ts:2087](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2087)
 
 Options for configuring a RemoteView instance
 
@@ -18,7 +18,7 @@ Options for configuring a RemoteView instance
 
 > `optional` **autoLoad**: `boolean`
 
-Defined in: [src/slick/remoteview.ts:2053](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2053)
+Defined in: [src/slick/remoteview.ts:2089](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2089)
 
 Automatically load data (call populate) on initialization
 
@@ -28,7 +28,7 @@ Automatically load data (call populate) on initialization
 
 > `optional` **contentType**: `string`
 
-Defined in: [src/slick/remoteview.ts:2055](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2055)
+Defined in: [src/slick/remoteview.ts:2091](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2091)
 
 HTTP content type for service requests
 
@@ -38,7 +38,7 @@ HTTP content type for service requests
 
 > `optional` **dataType**: `string`
 
-Defined in: [src/slick/remoteview.ts:2057](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2057)
+Defined in: [src/slick/remoteview.ts:2093](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2093)
 
 Expected data type of the service response
 
@@ -48,7 +48,7 @@ Expected data type of the service response
 
 > `optional` **displayTotalsRow**: `boolean` \| `"groupheader"`
 
-Defined in: [src/slick/remoteview.ts:2102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2102)
+Defined in: [src/slick/remoteview.ts:2138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2138)
 
 Where the totals of a group, e.g. the aggregates of the summary columns, are shown by default:
 on a row of their own (`true`), on the row of the group itself (`"groupheader"`), or not at all
@@ -62,7 +62,7 @@ in its `getViewOptions`, like the other options of the view. When it is not set,
 
 > `optional` **errormsg**: `string`
 
-Defined in: [src/slick/remoteview.ts:2059](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2059)
+Defined in: [src/slick/remoteview.ts:2095](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2095)
 
 Error message to display when requests fail
 
@@ -72,7 +72,7 @@ Error message to display when requests fail
 
 > `optional` **filter**: [`RemoteViewFilter`](../type-aliases/RemoteViewFilter.md)\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:2061](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2061)
+Defined in: [src/slick/remoteview.ts:2097](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2097)
 
 Filter criteria or function to apply to the data
 
@@ -82,7 +82,7 @@ Filter criteria or function to apply to the data
 
 > `optional` **getItemMetadata**: (`item`, `row`) => `ItemMetadata`\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:2063](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2063)
+Defined in: [src/slick/remoteview.ts:2099](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2099)
 
 Callback function to get metadata for individual items
 
@@ -106,7 +106,7 @@ Callback function to get metadata for individual items
 
 > `optional` **groupItemMetadataProvider**: `GroupItemMetadataProvider`
 
-Defined in: [src/slick/remoteview.ts:2065](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2065)
+Defined in: [src/slick/remoteview.ts:2101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2101)
 
 Provider for group item metadata in grouped views
 
@@ -116,7 +116,7 @@ Provider for group item metadata in grouped views
 
 > `optional` **idField**: `string`
 
-Defined in: [src/slick/remoteview.ts:2075](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2075)
+Defined in: [src/slick/remoteview.ts:2111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2111)
 
 Name of the field containing unique item identifiers
 
@@ -126,7 +126,7 @@ Name of the field containing unique item identifiers
 
 > `optional` **indentDataRows**: `boolean`
 
-Defined in: [src/slick/remoteview.ts:2073](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2073)
+Defined in: [src/slick/remoteview.ts:2109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2109)
 
 Whether the first cell of the data rows inside a group is indented according to the grouping
 level, so that the data rows of nested groups line up under their group rows, which is also
@@ -140,7 +140,7 @@ rows are at the leaf level, so two levels of grouping indent them by two steps.
 
 > `optional` **indeterminatePaging**: `boolean`
 
-Defined in: [src/slick/remoteview.ts:2107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2107)
+Defined in: [src/slick/remoteview.ts:2143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2143)
 
 Whether to page without the total number of the rows, by asking the server whether there are more rows after the page,
 which is faster for large tables. Default is false.
@@ -151,7 +151,7 @@ which is faster for large tables. Default is false.
 
 > `optional` **localSort**: `boolean`
 
-Defined in: [src/slick/remoteview.ts:2077](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2077)
+Defined in: [src/slick/remoteview.ts:2113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2113)
 
 Whether to perform sorting locally instead of server-side
 
@@ -161,7 +161,7 @@ Whether to perform sorting locally instead of server-side
 
 > `optional` **method**: `string`
 
-Defined in: [src/slick/remoteview.ts:2079](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2079)
+Defined in: [src/slick/remoteview.ts:2115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2115)
 
 HTTP method to use for service requests
 
@@ -171,7 +171,7 @@ HTTP method to use for service requests
 
 > `optional` **onAjaxCall**: [`RemoteViewAjaxCallback`](../type-aliases/RemoteViewAjaxCallback.md)\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:2081](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2081)
+Defined in: [src/slick/remoteview.ts:2117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2117)
 
 Callback function invoked before AJAX calls are made
 
@@ -181,7 +181,7 @@ Callback function invoked before AJAX calls are made
 
 > `optional` **onProcessData**: [`RemoteViewProcessCallback`](../type-aliases/RemoteViewProcessCallback.md)\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:2083](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2083)
+Defined in: [src/slick/remoteview.ts:2119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2119)
 
 Callback function to process data received from the server
 
@@ -191,7 +191,7 @@ Callback function to process data received from the server
 
 > `optional` **onSubmit**: [`CancellableViewCallback`](../type-aliases/CancellableViewCallback.md)\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:2085](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2085)
+Defined in: [src/slick/remoteview.ts:2121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2121)
 
 Callback function invoked before submitting service requests
 
@@ -201,7 +201,7 @@ Callback function invoked before submitting service requests
 
 > `optional` **params**: `Record`\<`string`, `object`\>
 
-Defined in: [src/slick/remoteview.ts:2087](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2087)
+Defined in: [src/slick/remoteview.ts:2123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2123)
 
 Additional parameters to include in service requests
 
@@ -211,7 +211,7 @@ Additional parameters to include in service requests
 
 > `optional` **rowsPerPage**: `number`
 
-Defined in: [src/slick/remoteview.ts:2089](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2089)
+Defined in: [src/slick/remoteview.ts:2125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2125)
 
 Number of rows to display per page (0 for no paging)
 
@@ -221,7 +221,7 @@ Number of rows to display per page (0 for no paging)
 
 > `optional` **seekToPage**: `number`
 
-Defined in: [src/slick/remoteview.ts:2109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2109)
+Defined in: [src/slick/remoteview.ts:2145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2145)
 
 Initial page number to seek to on first load
 
@@ -231,7 +231,7 @@ Initial page number to seek to on first load
 
 > `optional` **serverAggregates**: `boolean`
 
-Defined in: [src/slick/remoteview.ts:2094](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2094)
+Defined in: [src/slick/remoteview.ts:2130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2130)
 
 Whether to ask the server for the aggregates of the summary options, calculated from all the rows the request
 matches and not only from the current page, which only a server that supports them returns. Default is false.
@@ -242,7 +242,7 @@ matches and not only from the current page, which only a server that supports th
 
 > `optional` **sortBy**: `string` \| `string`[]
 
-Defined in: [src/slick/remoteview.ts:2111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2111)
+Defined in: [src/slick/remoteview.ts:2147](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2147)
 
 Initial sort criteria for the data
 
@@ -252,6 +252,6 @@ Initial sort criteria for the data
 
 > `optional` **url**: `string`
 
-Defined in: [src/slick/remoteview.ts:2113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2113)
+Defined in: [src/slick/remoteview.ts:2149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2149)
 
 URL of the service endpoint for data requests

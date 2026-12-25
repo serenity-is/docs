@@ -132,7 +132,7 @@ The parameters of the rule.
 
 > **getMessageArgs**(): `any`[]
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L80)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L89)
 
 Gets what the message has as `{0}`, `{1}` and so on, by default the parameters of the rule.
 

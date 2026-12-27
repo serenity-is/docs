@@ -39,6 +39,8 @@ There are also optional **exception** interfaces for handling errors raised duri
 
 These let a behavior inspect an exception raised by the database operation and, for example, translate a foreign-key or primary-key error into a friendlier validation message. Exception hooks are synchronous (`OnException(...)`) in both variants — they only inspect the exception and optionally throw a translated one, so they don't need to be async.
 
+Save, delete and undelete behaviors can also implement `IRequestEndBehavior`. Its `OnRequestEnd(handler, succeeded)` is called once at the end of each request, whatever the reason: also when a validation or another behavior fails, for which `OnException` is not called, or when a record was already deleted. Use it to clean up what your behavior keeps while a handler runs, e.g. for the unit of work. It shouldn't throw, as that would hide the original error.
+
 ## Base Classes
 
 Instead of implementing every method of an interface, derive from the corresponding base class which provides empty virtual methods. There is a base for each mode:

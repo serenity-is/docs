@@ -2,9 +2,32 @@
 
 StartSharp comes with a full-featured IMAP based e-mail client written with React. 
 
-It can connect to any e-mail account supporting IMAP protocol, like Gmail, Hotmail, Yandex, Yahoo in addition to your local mail server.
+It can connect to any e-mail account supporting IMAP protocol, like Gmail, Yandex, Yahoo in addition to your local mail server.
+
+Most providers need an app password instead of your own one. Outlook.com and Hotmail no longer accept passwords from other programs, so you
+can't use them here.
 
 We use MailKit for connecting to servers.
+
+## Settings
+
+Add an `EmailClient` section to your `appsettings.json` to change the defaults:
+
+```json
+{
+  "EmailClient": {
+    "AllowedHosts": [ "imap.gmail.com", "smtp.gmail.com", "*.example.com" ],
+    "DemoLogin": false
+  }
+}
+```
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `AllowedHosts` | empty | The mail servers that your users can connect to. `*.example.com` is all the servers of a domain. When it is empty, they can connect to any server, also to one in your internal network. |
+| `DemoLogin` | `false` | Shows the *Demo Login* button, which opens a mailbox with sample emails. |
+
+When a user can't log in, the reason is in the application log, e.g. that the certificate of the server isn't valid.
 
 Here are some screenshots from the new sample:
 

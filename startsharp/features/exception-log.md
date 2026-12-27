@@ -60,11 +60,13 @@ catch (Exception ex)
   data*.
 - A log message without an exception is not stored. To store one, pass `InformationalException.EventId` as the event ID, e.g.
   `logger.LogInformation(InformationalException.EventId, "The import was skipped")`.
-- An exception is logged once, even if several places log it. One that implements `INotLoggedException` and returns `true`
+- An exception is logged once for a request, even if several places log it. The same exception object in another request, e.g. of
+  a `Lazy<T>` that failed, is logged again. One that implements `INotLoggedException` and returns `true`
   from `NotLoggedException` is not logged at all.
 
 Logging never waits for the database. The events go to a queue in memory, and a background task writes them. When the
-database is not available they wait in the queue, and are written when it is back.
+database is not available they wait in the queue, and are written when it is back. An event that the database refuses while it
+takes others is dropped after three tries, with an error in the normal log of your application.
 
 ## Issues and Events
 
@@ -180,7 +182,8 @@ exception: an error that a rule of the settings discards is dropped before the o
 
 The values of the form fields, query string parameters, headers and cookies with names like `Password`, `Token`, `Secret` or
 `ApiKey` are replaced before an event is stored, and the page shows them as *Filtered*. The sign-in, session and antiforgery
-cookies of your application are never stored, whatever their names are.
+cookies of your application are never stored, whatever their names are. The one-time `code` that an external sign-in sends back
+with a `state` is replaced too.
 
 Add the names of your own secrets with `MaskPattern`, a regular expression that ignores case:
 
@@ -246,7 +249,12 @@ or in `appsettings.json`:
 
 A background job checks every 5 minutes and sends one email for all the issues it finds, so the
 [background jobs](background-task-system.md#turning-them-on) have to be on. The links in the email need
-`EnvironmentSettings:SiteExternalUrl`. There are no emails about ignored issues.
+`EnvironmentSettings:SiteExternalUrl`. There are no emails about ignored issues, or about
+the issues of other applications, so turn them on in each application that needs them.
+
+If an email can't be sent, or an error reaches the database late, a later email has it, for up to 3 days. If you have your own
+`IExceptionStore`, implement `KeepsNotified`, `SetNotified` and `ListIssuesToNotify` for this. Otherwise an email only has the errors since the last run
+of the job.
 
 ## Several Applications
 

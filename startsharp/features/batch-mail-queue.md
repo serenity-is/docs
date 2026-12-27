@@ -93,7 +93,7 @@ can sign in as that user. So:
 - The page needs the `Administration:EmailQueue` permission, which only a super admin can grant (see
   [Validating Permission Grants](../../framework/authorization.md#validating-permission-grants)).
 - An email sent as *sensitive*, e.g. a password reset, an activation link or a two-factor code, has its links and its
-  codes of 6 to 8 digits hidden on the page, which says so.
+  codes hidden on the page, which says so, and its attachments can't be downloaded there.
 - The preview comes from its own address, with a content security policy that allows no scripts, in a sandboxed frame,
   so the HTML of an email can't run anything on the page.
 
@@ -186,6 +186,9 @@ deliveries that are due every `Interval` seconds, the most urgent first, up to `
   A server that stops while sending gives it up after `LockDuration` seconds.
 - A failed attempt waits `RetryDelay` seconds, and each next one twice as long, up to `MaxRetryDelay`, until
   `RetryLimit` attempts. A permanent reply of the server (`5xx`), e.g. an unknown mailbox, fails the delivery at once.
+- When the mail server can't be reached, or refuses the username and password, the run ends, and it doesn't count as an
+  attempt, so the emails wait until the server is back. They are given up `ServerDownLimitHours` after the first failed attempt, and
+  sensitive ones, e.g. sign-in codes, after 15 minutes.
 - `MaxPerMinute` stops a run when the deliveries of the last minute reach it, e.g. for the limit of a mail provider.
 - A sensitive email, or one whose message has the urgent priority (`MessagePriority.Urgent`), is sent right after it is
   queued, on a background task, instead of waiting for the next run (`SendUrgentImmediately`), unless the queue is paused. A user who asked for a sign-in code doesn't wait 30 seconds.
@@ -253,10 +256,11 @@ The `EmailQueueJob` section:
 | `Enabled` | `true` | Whether the job sends emails. |
 | `Interval` | `30` | The seconds between the runs of the job, its default schedule, which can be changed on the Background Jobs page. |
 | `BatchSize` | `50` | The most deliveries sent in a run. |
-| `LockDuration` | `300` | The seconds a delivery is claimed for while it is sent. |
+| `LockDuration` | `300` | The seconds a delivery is claimed for while it is sent, at least 300. |
 | `RetryLimit` | `5` | The most attempts of a delivery. |
 | `RetryDelay` | `60` | The seconds before the second attempt; each next one waits twice as long. |
 | `MaxRetryDelay` | `3600` | The most seconds between two attempts. |
+| `ServerDownLimitHours` | `72` | The hours an email waits for a mail server that can't be reached, or 0 to never give up. |
 | `MaxPerMinute` | `0` | The most deliveries sent in a minute, or 0 for no limit. |
 | `SentRetentionDays` | `30` | The days a sent email is kept, or 0 to keep it. |
 | `FailedRetentionDays` | `90` | The days a failed or cancelled email is kept, or 0 to keep it. |

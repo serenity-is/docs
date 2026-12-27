@@ -12,7 +12,8 @@ The assistant is in the `Serenity.Pro.BusinessExtensions` package, which needs t
 choose a model for it.
 
 The package also has the authenticator app for [two-factor authentication](two-factor-auth.md). If you use it only for that, turn the
-assistant off under `FeatureToggles` in `appsettings.json`, as the template does when it is created without the *AI Assistant* option.
+assistant off under `FeatureToggles` in `appsettings.json`. A project created without the *AI Assistant* option already has it off,
+in `Initialization/Startup.FeatureToggles.cs`.
 This also leaves out its permission, its table and its service:
 
 ```json
@@ -194,6 +195,7 @@ The limits are for each user, and for the whole site:
 | `SiteTokensPerDay` | `5000000` | Tokens that all the users can use in a day (UTC). |
 | `UserConcurrency` | `2` | Questions of a user that are answered at the same time. |
 | `SiteConcurrency` | `20` | Questions that are answered at the same time. |
+| `UsageRetentionDays` | `400` | Days that the usage of the users is kept, or 0 for always. |
 | `LimitByAddress` | `false` | Uses the IP address instead of the user, for a site whose visitors share a user. |
 | `MaxQuestionLength` | `2000` | Characters in a question. |
 | `MaxHistoryLength` | `8000` | Characters of the earlier messages that are sent with a question. |

@@ -513,6 +513,9 @@ public class PermissionKeys
 services.AddPermissionGrants(); // registers IPermissionGrantValidator
 ```
 
+`AddAccountServices()` calls it too. New Serene projects have their own `PermissionGrantValidator` that never asks for the password
+confirmation, as Serene has no page for it.
+
 - `ValidateGrants(keys)` throws when one of the permissions that change can't be granted or revoked, and asks for the
   password confirmation of [IElevationHandler](#account-elevation) when one of them is sensitive (`IsSensitive`, i.e. not
   `Grantable` by itself or by an implied permission), also for a super admin.

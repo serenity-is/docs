@@ -111,6 +111,9 @@ services.AddAccountRateLimiter(); // in ConfigureServices
 app.UseRateLimiter();             // in the pipeline, after UseRouting
 ```
 
+`AddAccountServices()` calls `AddAccountRateLimiter()` too. ASP.NET Core has only one `GlobalLimiter`. If you set yours before this call, both
+limits apply, and your `OnRejected` is kept. If you set them after it, they replace the ones of the account limiter.
+
 They are configured in the `AccountRateLimit` section ([AccountRateLimitOptions](../api/dotnet/Serenity.Extensions/Serenity.Extensions/AccountRateLimitOptions.md)):
 
 ```json

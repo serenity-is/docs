@@ -85,7 +85,7 @@ This example (from the Advanced Samples `InlineEditing` page) enables inline edi
 | `afterCommitEdit` | Called after a cell edit is committed. |
 | `afterSaveChanges` | Called after all changes are saved. |
 | `refreshAfterSave` | Whether to refresh the grid after saving (default `true`). |
-| `resetOnLoad` | Reset all changes when grid data is loaded. |
+| `resetOnLoad` | Reset all changes when the grid loads its data, e.g. after a sort or a refresh. The default is `true`. With `false`, the changes stay, also the ones of rows that are not on the page anymore. |
 | `createServiceMethod` / `updateServiceMethod` / `deleteServiceMethod` | Service methods for create/update/delete. |
 | `saveHandler` / `deleteHandler` / `bulkSaveHandler` | Custom save/delete handlers. |
 | `hasInsertPermission` / `hasUpdatePermission` / `hasDeletePermission` | Permission checks. |
@@ -123,6 +123,10 @@ buttons.push(GridEditController.saveChangesButton(() => this.editController));
 - `isDirty()` — whether there are unsaved changes.
 - `hasPendingEdits()` — whether there are unsaved changes, or a cell that is still edited has another value. An entity
   dialog with the unsaved changes guard asks it for the grids in its form.
+
+Your users can go on editing while a save runs. Saves run one after another, and what is typed meanwhile stays unsaved until the next one.
+Saving or deleting a row keeps the changes of the other rows, and so does loading more rows with
+[infinite or virtual scrolling](infinite-virtual-scrolling.md).
 
 ## Using GridEditController in a Grid Editor
 

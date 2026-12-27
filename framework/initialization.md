@@ -32,17 +32,26 @@ public void ConfigureServices(IServiceCollection services)
 The StartSharp template also registers the account features described in [Accounts, Sessions and Sign-in](accounts.md):
 
 ```cs
-services.AddPermissionGrants();          // limits who can grant which permissions
 services.AddSingleton<IUserGrantedPermissionsProvider, AppServices.UserGrantedPermissionsProvider>();
 services.AddSingleton<IRoleGrantedPermissionsProvider, AppServices.RoleGrantedPermissionsProvider>();
-services.AddAccountEvents();             // emails the users about the changes of their accounts
-services.AddAccountEventLog();           // stores them, for the activity tabs
-services.AddAccountSessionStore();       // ties the sign-in cookies to sessions
-services.AddImpersonation();             // signing in as another user in the same browser
+services.AddProAccountServices()         // the basic services, the activity log, the sessions and the my account page
+    .AddImpersonation();                 // signing in as another user in the same browser
 services.AddInvitations();               // invitations to sign up by email
-services.AddMyAccount();                 // the my account page and its password link
-services.AddAccountSetup();              // the pages a user must finish before using the application
 ```
+
+`AddProAccountServices()` calls `AddAccountEventLog()`, `AddAccountSessionStore()`, `AddMyAccount()`, and `AddAccountServices()`, which is for
+Serene too. `AddAccountServices()` calls these, which can also be called one by one instead:
+
+- `AddElevationHandler()` asks for the password again before sensitive actions.
+- `AddPasswordHashing()` saves the passwords with slow hashes, which your `IUserPasswordValidator` must check too.
+- `AddPasswordStrengthValidator()` checks the password rules.
+- `AddPermissionGrants()` limits who can grant which permissions.
+- `AddAccountEvents()` emails the users about the changes of their accounts.
+- `AddAccountSetup()` keeps a user who must change the password to the page that does it.
+- `AddAccountRateLimiter()` limits the account requests from an address. It needs `app.UseRateLimiter()`.
+
+To replace one of these services, register yours before `AddAccountServices()`. If you have your own global rate limiter,
+set it before this too, so that both limits apply.
 
 And `Configure` sets up the request pipeline:
 

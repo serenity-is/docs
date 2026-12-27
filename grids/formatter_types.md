@@ -42,6 +42,33 @@ format(ctx) {
 }
 ```
 
+### Elements in Cells
+
+The grid only has the rows in view on the page, so it calls your formatter again when a row is scrolled back. It cleans up the
+elements of a row that goes away: signals and listeners that JSX set on them stop working.
+
+So create a new element each time. If you need to keep one, e.g. as it was expensive to create, set `keepNodeAttribute` on it. The grid
+then leaves it alone, and you clean it up when you don't need it anymore:
+
+```tsx
+import { invokeDisposingListeners } from "@serenity-is/domwise";
+import { keepNodeAttribute } from "@serenity-is/sleekgrid";
+
+const charts = new Map<number, HTMLElement>();
+
+format(ctx) {
+    let chart = charts.get(ctx.item.Id);
+    if (!chart) {
+        charts.set(ctx.item.Id, chart = createChart(ctx.item));
+        chart.setAttribute(keepNodeAttribute, "");
+    }
+    return chart;
+}
+
+// when the grid is destroyed
+charts.forEach(chart => invokeDisposingListeners(chart, { descendants: true }));
+```
+
 ### Header Filter Values
 
 StartSharp header filters use the formatter to show distinct values. When `ctx.purpose` is `"header-filter"`,

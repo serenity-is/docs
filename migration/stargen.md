@@ -28,11 +28,30 @@ It is a .NET tool for StartSharp customers. It can also [turn a Serene project i
 ## Before You Start
 
 - **Use git.** Stargen needs it, and doesn't start the upgrade while the project has uncommitted changes. That way `git diff` shows exactly what it did, and you can undo it.
-- **The package source.** Stargen and the templates come from the serenity.is package source. If you don't have it yet, the [members dashboard](https://serenity.is/Dashboard) has the command for it.
+- **The package source.** Stargen and the templates come from the serenity.is package source. If you don't have it yet, the [members dashboard](https://serenity.is/Dashboard) has the command for it. We recommend [mapping our packages to it](#mapping-our-packages-to-our-source), so that they never come from another source.
 - **The .NET SDK.** Stargen needs the .NET 10 SDK, also when your project is on an older .NET version.
 - **Close the application** and stop any `dotnet watch`, so that files are not locked.
 
 Use the version of stargen that is the same as the version you upgrade to, or newer. An older one doesn't know the steps of the new release.
+
+### Mapping Our Packages to Our Source
+
+When a package is on more than one source, .NET takes the highest version, whatever the source. With a [package source mapping](https://learn.microsoft.com/en-us/nuget/consume-packages/package-source-mapping), you tell NuGet where each package may come from. Add this to the `NuGet.Config` of your user, which is `%AppData%\NuGet\NuGet.Config` on Windows and `~/.nuget/NuGet/NuGet.Config` on Linux and macOS, inside `<configuration>`:
+
+```xml
+<packageSourceMapping>
+  <packageSource key="nuget.org">
+    <package pattern="*" />
+  </packageSource>
+  <packageSource key="serenity.is">
+    <package pattern="Serenity.Pro.*" />
+    <package pattern="Serenity.Demo.AdvancedSamples" />
+    <package pattern="stargen" />
+  </packageSource>
+</packageSourceMapping>
+```
+
+The keys are the names of your sources, which `dotnet nuget list source` shows. If you have other sources, e.g. one of your company, add them with their packages too, as NuGet doesn't look at a source that isn't in the mapping.
 
 ## How It Works
 

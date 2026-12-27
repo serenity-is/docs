@@ -19,7 +19,7 @@ services.AddElevationHandler();
 
 > If you created your project from an **older template**, the elevation feature may not be fully wired up. Check two things:
 
-- `services.AddElevationHandler();` is called in `Startup.ConfigureServices`, otherwise `[RequiresElevation]` will fail because the `IElevationHandler` service isn't registered.
+- `services.AddElevationHandler();` or `services.AddAccountServices();`, which calls it, is called in `Startup.ConfigureServices`, otherwise `[RequiresElevation]` will fail because the `IElevationHandler` service isn't registered.
 - An `AccountElevationPage` class (deriving from `AccountElevationPageBase`) exists, so the elevation page at `~/Account/Elevate` is available. If it doesn't, add a controller in the `Modules/Membership/Account` folder that derives from `AccountElevationPageBase` — otherwise the redirect sent by `[RequiresElevation]` won't have a page to land on.
 
 ### Protecting a Page

@@ -10,15 +10,21 @@ send it, to whom, the files to attach (PDF, Excel and CSV) and the subject:
 
 ![The schedule dialog of a report](../../release-notes/img/10.10.0/scheduled-report-dialog.png)
 
-- A date range like *last month* follows the date of each run.
-- The email has the files, the key figures of the report, the number of its rows, and a link that opens it on the page. For the
-  link, set the address of the site in the `EnvironmentSettings:SiteExternalUrl` setting.
+- A date range like *last month* follows the date of each run, in the time zone of the schedule.
+- The email has the files, the key figures of the report, the number of its rows, and a link that opens it on the page with the same
+  parameters, for the days of that run. For the link, set the address of the site in the `EnvironmentSettings:SiteExternalUrl` setting.
 - Users find their scheduled reports under **My schedules** on the Reports page, where they can change, turn off or delete them,
   or send them now.
 - Administrators see the runs on the [Background Jobs](background-task-system.md) page.
 
 A scheduled report runs with the permissions of the user who scheduled it, which are checked at every run, so it can't send more
 than that user can see.
+
+If you rename or remove a parameter of a report, the schedules that have a value for it fail, as the report would run without that
+filter. Their owners see which parameter it is, and can open the report from the schedule and save it again.
+
+If your report finds the current day itself, use `CurrentDay.Today` instead of `DateTime.Today`. It is the day in the time zone of the
+schedule. `DateRangeValue.Parse` already uses it.
 
 ### Turning It On
 

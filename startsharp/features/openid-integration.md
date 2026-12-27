@@ -40,6 +40,42 @@ your site:
 
 The addresses of the server are `connect/authorize`, `connect/token`, `connect/revoke` and `connect/logout`.
 
+### Permissions of an Application
+
+An application can only use what is in its `Permissions`:
+
+| Permission | Description |
+| --- | --- |
+| `ept:authorization`, `ept:token` | The endpoints to sign in and to get a token. |
+| `ept:revocation`, `ept:end_session` | The endpoints to revoke a token and to sign the user out. |
+| `gt:authorization_code`, `rst:code` | The authorization code flow, where the user signs in on your site. |
+| `gt:refresh_token`, `scp:offline_access` | Renews the access token without a new sign-in. |
+| `gt:password` | The application asks for the password itself. Avoid it, except for an application of your own. |
+| `scp:<name>` | A scope that the application can ask for, e.g. `scp:email`. |
+
+`IconUrl` is the icon of the application on the consent page, e.g. `~/images/my-app.png`. To show its name in the language of the user,
+add the translations to `DisplayNames`, e.g. `"DisplayNames": { "de": "Meine App" }`.
+
+### Limiting What an Application Can Do
+
+A scope can limit the permission keys that a token has, with its `PermissionFilters`:
+
+```json
+"OpenIdSettings": {
+  "Scopes": [
+    { "Name": "profile" },
+    { "Name": "email" },
+    { "Name": "worklog", "PermissionFilters": [ "Regex:^WorkLog:.*" ] }
+  ]
+}
+```
+
+A token with the `worklog` scope can only use the permissions of its user that start with `WorkLog:`. A filter is a permission key, a
+`Regex:` pattern, or `Role:` with the name of a role. Add `scp:worklog` to the `Permissions` of the applications that can ask for it.
+
+If a scope has filters, the others without any, like `profile` here, don't give permissions. If none has them, a token can use all the
+permissions of its user. New StartSharp projects have these three scopes.
+
 ### Requiring PKCE
 
 PKCE (Proof Key for Code Exchange) makes sure that only the application that asked for an authorization code can use it. With
@@ -75,7 +111,35 @@ sessions go on.
 - **Sign out of all other sessions**, a password change, and **Sign out everywhere** of an administrator, revoke the tokens of all applications.
 - An application that was connected before you upgraded stops only with these, until the user connects it again.
 - Keep `RetentionDays` of the [sessions](../../framework/accounts.md#sessions) at 14 or more, which is how long an unused refresh token is
-  valid.
+  valid. If you set a longer `RefreshToken` [lifetime](#token-lifetimes), raise it to that.
+
+### Token Lifetimes
+
+`TokenLifetime` sets how long the tokens are valid. An application can have its own, which is used instead:
+
+```json
+"OpenIdSettings": {
+  "TokenLifetime": {
+    "AccessToken": "00:30:00",
+    "RefreshToken": "30.00:00:00"
+  },
+  "Applications": [
+    {
+      "ClientId": "my_mobile_app",
+      "TokenLifetime": { "AccessToken": "00:10:00" }
+    }
+  ]
+}
+```
+
+| Setting | Default | Description |
+| --- | --- | --- |
+| `AccessToken` | `01:00:00` | How long an application can use your services before it needs a new token. |
+| `RefreshToken` | `14.00:00:00` | How long an application can stay unused before the user must connect it again. |
+| `IdentityToken` | `00:20:00` | How long the token that tells who the user is can be used. |
+| `AuthorizationCode` | `00:05:00` | The time to exchange the code of a sign-in for the tokens. |
+
+The values are `hours:minutes:seconds`, with the days and a dot before them if needed. A number alone means days, so `30` is 30 days.
 
 ### Token Cleanup
 

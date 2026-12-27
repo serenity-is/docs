@@ -60,7 +60,7 @@ The default implementation for `ISqlConnections` which is [DefaultSqlConnections
   }
 ```
 
-The type of connection that should be created is specified in the `ProviderName` property.  The provider names and their connection factories are mapped via the `RegisterDataProviders` method in the `Startup.cs` file:
+The type of connection that should be created is specified in the `ProviderName` property.  The provider names and their connection factories are mapped via the `RegisterDataProviders` method, in `Startup.DataProviders.cs`, or `Startup.cs` in older projects:
 
 ```cs
 public static void RegisterDataProviders()

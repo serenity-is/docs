@@ -247,7 +247,10 @@ instead of a `style` attribute.
 
 A year, a quarter or a month is read once into its dates, which the editor then shows and saves, so it stays the same days. A filter
 that a grid saved with two date editors before, as dates and times, loads as the days they are in the time zone of the browser.
-Only the whole text is read as a period, so `foo 2025` is not a date range.
+Only the whole text is read as a period, so `foo 2025` is not a date range. A form with such a text shows a message and isn't saved.
+
+A range that is picked from the list keeps its name. For days that are picked in the calendar, the editor uses the name of a range
+that has the same days, if there is one.
 
 In your code, `parseDatePeriod(text)` reads a typed year, quarter or month. It returns its first and last day, or
 `null` when the text is none of those.
@@ -286,6 +289,9 @@ Use `PermissionKeyItem.ListWithSpecialKeys` to also offer *logged-in users*, *pu
 `[TimeZoneEditor]` saves a time zone by its IANA ID, e.g. `Europe/Istanbul`. It is a text input whose known time
 zones the browser suggests while typing, so a Windows ID like `Turkey Standard Time` can be entered too. The
 `placeholder` option shows what an empty value means.
+
+The browser doesn't know all of the IDs, so add `[ValidateTimeZone]` to the property too. It checks on the server, when the
+value is saved, whether there is such a time zone.
 
 ## How Editors Are Selected
 

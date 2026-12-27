@@ -26,6 +26,7 @@ A list request asks for a file with the `X-Serenity-Export` header. Its value is
 | `columns` | The key of the columns script of the list, e.g. `Northwind.Order`. Its columns type gives the titles, formats and types. Optional for `info`. |
 | `fileName` | The name of the file, without its extension. By default it is the last part of the columns key and the time. |
 | `header` | `false` for a CSV file without the line of the titles. |
+| `timeZone` | The time zone of the user, e.g. `Europe/Istanbul`, for the UTC dates of an Excel file. Optional. The `TimeZone` of the request is used without it. See [Reporting](../services/reporting.md#data-only-reports-excel--csv). |
 
 ```ts
 const response = await fetch(resolveServiceUrl("Northwind/Order/List"), {

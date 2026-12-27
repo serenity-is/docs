@@ -126,6 +126,9 @@ Then set the tokens that are different in your site CSS, for each scheme:
 The first block applies to both schemes, so the second one only has the tokens that are different in the dark scheme. The
 tokens that neither block sets come from Carbon.
 
+Texts and icons on the primary color are white in the light scheme of Carbon and almost black in its dark one, as its blue is a
+light one there. Set `--s-on-primary` if your primary color needs the other one, and `--s-on-status` for the ones on green and red.
+
 | Property | What it is |
 | --- | --- |
 | `Id` | The `html` element gets the `theme-{Id}` class, and `data-bs-theme="light"` or `"dark"` for the scheme. |

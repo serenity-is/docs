@@ -87,7 +87,7 @@ then. An enum value is shown with its text in the language of the reader.
 The changes of the detail records that are saved with their master, e.g. the lines of an order, are changes of the event
 of the master, with the name of the line, or its type and ID when its name field isn't loaded, e.g.
 *Order Detail 35 · Quantity*. A detail record that is saved on its own is
-logged as an update of its master.
+logged as an update of its master. When it is moved to another master, both masters have it in their history.
 
 ### Permission Changes
 
@@ -181,6 +181,7 @@ The user, the address and the request are filled from the current request when t
 
 The events of the account event log (`acc_Events`) and of the data audit log of the earlier versions (`DataAuditLog`)
 are imported into the audit log by the *Audit log import* background job, a part at a time, and the old tables are kept.
+Entries older than the retention of the audit log are not imported.
 The old `DataAuditLogBehavior` doesn't write while the audit log is registered. The *Audit log cleanup* job removes the
 events older than their retention.
 

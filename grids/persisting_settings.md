@@ -186,6 +186,15 @@ preferences work when the user id is a `Guid`, a 64-bit integer or a string. An 
 anonymous request) throws a `NotLoggedIn` validation error, and a retrieve returns an empty response, instead of saving or
 querying a preference that no user owns. A subclass can resolve the id in another way by overriding `GetUserId()`.
 
+A user can save up to 1,000 preferences with up to 1,000,000 characters each. You can change these limits in `appsettings.json`:
+
+```json
+"UserPreferences": {
+    "MaxValueLength": 1000000,
+    "MaxCountPerUser": 1000
+}
+```
+
 In ScriptInit.ts
 
 ```ts

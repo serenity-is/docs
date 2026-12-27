@@ -93,7 +93,7 @@ In code: `JobSchedule.Every(TimeSpan.FromMinutes(5))`, `JobSchedule.DailyAt(2, 3
 
 | Property | What it is |
 | --- | --- |
-| `Log` | The logger of the run. What is logged during the run, through it or any other `ILogger`, is kept with the run and shown on the page, up to `MaxRunLogLines` lines of `RunLogLevel` or above. |
+| `Log` | The logger of the run. What is logged during the run, through it or any other `ILogger`, is kept with the run and shown on the page, up to `MaxRunLogLines` lines of `RunLogLevel` or above. Errors after them are kept too. |
 | `Message` | A short result for the history, e.g. "12 emails sent". Runs that succeed with no message and no log lines are counted on one entry instead of filling the history, so leave it empty when there was nothing to do. |
 | `Skipped` | Set it when the run did nothing on purpose, e.g. a report with no rows that is not sent; the run is recorded as *Skipped*. |
 | `Parameters`, `GetParameters<T>()` | The parameters of the schedule, as JSON, for a job with `AllowMultipleSchedules`. |
@@ -127,6 +127,14 @@ When a server stops in the middle of a run, another one takes the schedule over 
 *Abandoned* with the log lines it had written. The lines of a run that goes on are written every `RunLogFlushSeconds`
 (10), so they can be read on the page before it ends.
 
+A run that didn't end counts as a failed one, so a job that brings its server down is not started again for ever: after
+`MaxRetries` tries, but at least one, it waits for its next time. A run that a normal shutdown stops is due again when the
+application starts.
+
+A job with many schedules that are due at the same time, e.g. the scheduled reports on Monday morning, runs up to
+`MaxRunsAtOncePerJob` (10) of them at once on a server. The others follow as those end. Other jobs, and runs that someone
+starts on the page, don't wait for them.
+
 ## Settings
 
 The `BackgroundJobs` section of `appsettings.json`:
@@ -136,10 +144,11 @@ The `BackgroundJobs` section of `appsettings.json`:
 | `Enabled` | `false` | Whether jobs run at all. |
 | `PollSeconds` | `10` | How often the manager looks for schedules that are due. |
 | `TimeZone` | the server's | The time zone of the schedules that have none of their own. |
-| `LockSeconds` | `120` | How long a server holds a schedule it runs without renewing it. |
+| `LockSeconds` | `120` | How long a server holds a schedule it runs without renewing it, at least three times `PollSeconds`. |
+| `MaxRunsAtOncePerJob` | `10` | The most runs of one job at the same time on a server, or 0 for no limit. |
 | `RunRetentionDays` | `30` | How long the runs are kept. |
 | `MaxRunsPerSchedule` | `200` | The most runs kept for a schedule. |
-| `MaxRunLogLines` | `500` | The most log lines kept for a run. |
+| `MaxRunLogLines` | `500` | The most log lines kept for a run. Up to 100 errors after them are kept too. |
 | `RunLogFlushSeconds` | `10` | How often the log lines of a run that goes on are written; 0 for only at its end. |
 | `RunLogLevel` | `Information` | The lowest level of the log lines that are kept. |
 | `AssignOwnerPermission` | not set | The permission to choose another user as the one a schedule runs as, see above. Only super admins can when it is not set. |

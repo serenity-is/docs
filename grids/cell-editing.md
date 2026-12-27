@@ -64,6 +64,19 @@ SleekGrid ships these editors:
 | [PercentCompleteCellEdit](../api/js/sleekgrid/classes/PercentCompleteCellEdit.md) | Percent slider with quick buttons. |
 | [LongTextCellEdit](../api/js/sleekgrid/classes/LongTextCellEdit.md) | Detached textarea overlay for long text. |
 
+`IntegerCellEdit` and `FloatCellEdit` read numbers as JavaScript writes them, e.g. `1234.5`, and show a message for any other text. Set
+`AllowEmptyValue` if users may clear the number. If your users write numbers with a decimal comma, set how `FloatCellEdit` reads and shows
+them, always both:
+
+```ts
+import { formatNumber, parseDecimal } from "@serenity-is/corelib";
+import { FloatCellEdit } from "@serenity-is/sleekgrid";
+
+FloatCellEdit.AllowEmptyValue = true;
+FloatCellEdit.parse = text => parseDecimal(text) ?? NaN;
+FloatCellEdit.format = (value, places) => formatNumber(value, places != null ? "0." + "0".repeat(places) : "0.##########");
+```
+
 ## The Edit Flow
 
 1. The user activates a cell (click or keyboard navigation).

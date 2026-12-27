@@ -99,10 +99,12 @@ of the series it is, and links to the one before and after it.
 
 When you change the name, the type, the time, the location, the people or the privacy of a meeting of a series, you are asked whether the change is for
 **This Meeting** or for **This and Following**. The following ones get the same change, and the ones that have no agenda get the agenda of the changed
-one. A new time moves them by as much as this one moved, or, when you change the day of the first meeting, starts the series again from that day. Moving a
+one. A new time moves them by as much as this one moved, or, when you change the day of the first meeting, starts the series again from that day. A
+meeting that was made longer or shorter alone keeps its length, and a cancelled one changes too, without telling anyone. Moving a
 meeting in the calendar asks the same question, and so does **Cancel Meeting**. Restoring and deleting are only for one meeting.
 
 **Add Meetings to the Series...** in the actions menu adds meetings after the last one, as copies of the meeting you are on, with its people and its agenda.
+They are at the time that the last meetings were moved to.
 
 The action items of earlier meetings that are not resolved yet are listed under **Open Actions of Earlier Meetings** on the later ones, so you can follow
 them up and complete them there. They are not copied.
@@ -119,6 +121,9 @@ time zone. Set `SeriesScope` of `MeetingSaveRequest` or `MeetingCancelRequest` t
 
 The attendees that are linked to a user see **Are you coming?** on the page of the meeting, and reply with Accept, Maybe or Decline. Nobody else can reply
 for them. Whoever can edit the meeting sets the reply of the attendees without a user, e.g. after a phone call.
+
+When a meeting is moved to another time, the replies are reset, so everyone is asked again. The one who moves it keeps their reply. A new place or name,
+or a change of a meeting that is over, keeps the replies.
 
 ## Notifications and Calendar Invitations
 
@@ -142,7 +147,10 @@ Nothing is sent about a meeting that is over, or about the changes of a cancelle
 
 **Add to Calendar** in the actions menu of a meeting downloads its calendar file.
 
-Turn each kind off in the **Meetings** group of the Settings page, or in `appsettings.json`:
+Someone who is assigned an action but can't see the meeting, e.g. a private one that they are not in, is not notified. Whoever assigns it sees a warning,
+and can add them to the attendees.
+
+Turn each kind off for the users in the **Meetings** group of the Settings page, or in `appsettings.json`:
 
 ```json
 "DbSettings": {

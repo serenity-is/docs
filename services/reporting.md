@@ -101,7 +101,26 @@ checks it on the server. In StartSharp you can also decide in code with an `IRep
 [`IExcelExporter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IExcelExporter.md) exports data to an Excel file, deriving columns from a columns type via [`ReportColumnConverter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/ReportColumnConverter.md). The [`GenerateCsvRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateCsvRequest.md) and [`GenerateExcelFileRequest`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/GenerateExcelFileRequest.md) models are the request shapes for the CSV/Excel export endpoints.
 
 Date columns use the date format of the current language, and show the time unless the field is `DateOnly`. Add
-`[DisplayFormat]` to a column to choose another format.
+`[DisplayFormat]` to a column to choose another format. Standard .NET formats like `n2`, `p0` or `D` also work in Excel files.
+
+UTC dates, e.g. of a field with `[DateTimeKind(DateTimeKind.Utc)]`, are written to Excel files in local time. The List export
+filter uses the time zone of the user's browser, other exports the one in the settings, or else of the server. Excel has no dates
+before 1900, so these are written as text. You can change the defaults in `appsettings.json`:
+
+```json
+"ExcelExport": {
+    "ConvertUtcDates": true,
+    "TimeZone": "Europe/Istanbul",
+    "MaxParallelLargeExports": 4,
+    "LargeExportCells": 200000,
+    "LargeExportWaitSeconds": 60
+}
+```
+
+- `ConvertUtcDates`: set it to `false` to keep the dates in UTC.
+- `TimeZone`: the time zone to use when the one of the user is not known.
+- `MaxParallelLargeExports`: large files need much memory, so only this many are prepared at once. Others wait up to
+  `LargeExportWaitSeconds`. A file is large if its rows multiplied by its columns reach `LargeExportCells`. `0` is no limit.
 
 To export a List service without defining a report, use the List export filter. It supports Excel and CSV, applies the
 List's filters and permissions, and has its own row limit. See [Exporting Lists](../grids/exporting.md).
@@ -405,6 +424,12 @@ the network.
 
 [`WKHtmlToPdf`](../api/dotnet/Serenity.Net.Web/Serenity.Reporting/WKHtmlToPdf.md) is the converter class. It implements `IHtmlToPdfOptions` and its `Execute()` method resolves the `ExecutablePath`, builds the wkhtmltopdf command-line arguments from the options (page size/width/height, margins, orientation, DPI, zoom, print media type, background, header/footer HTML, cookies, footer/header replacements, local file access, custom args), runs the process (up to `TimeoutSeconds`, default 300, then it is stopped), and reads the generated PDF from a temporary file.
 
+The `Cookies` of the options are sent only to the host of `Url`. If a header, footer or additional page on another host needs a cookie, pass it yourself. wkhtmltopdf sends such a cookie to all hosts that the pages load files from, so don't do it with the ones of your users:
+
+```cs
+options.CustomArgs.AddRange(["--cookie", "theme", "dark"]);
+```
+
 ### WKHtmlToPdfConverter
 
 [`WKHtmlToPdfConverter`](../api/dotnet/Serenity.Net.Web/Serenity.Reporting/WKHtmlToPdfConverter.md) is the [`IWKHtmlToPdfConverter`](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IWKHtmlToPdfConverter.md) implementation registered by `AddHtmlToPdf()`. Its `Convert(options)` method creates a `WKHtmlToPdf` with the resolved executable path and executes it. `GetExecutablePath()` locates the `wkhtmltopdf` executable by checking, in order: the `WKHtmlToPdf:ExecutablePath` setting, the Serenity assembly directory, the web content root / `App_Data/Reporting` / `bin` folders, and the system `PATH`.
@@ -549,6 +574,11 @@ Because it's registered before `AddReporting()` (which would otherwise register 
 - `DownloadPath` — where the browser is downloaded via PuppeteerSharp's `BrowserFetcher` (defaults to `App_Data/chrome` or `App_Data/firefox` under the content root).
 - `ExecutablePath` — use an already-installed browser executable instead of downloading one.
 - `CustomArgs` — extra command-line arguments passed to the browser.
+- `KeepBrowserOpen` — keeps the browser open for the next PDF (default `true`), until nobody needs it for `BrowserIdleTimeout` seconds (default 300).
+- `MaxConcurrentPages` — how many PDFs are made at the same time (default 4), also when the browser isn't kept open. Others wait.
+
+`HeaderHtmlUrl` and `FooterHtmlUrl` can't be the address of a page here, as they can with wkhtmltopdf. Set them to the HTML of the
+template, or a data URI that has it. An element with the class `pageNumber` or `totalPages` gets the number.
 
 ### Chrome Does Not Start on Ubuntu 23.10 or Later
 

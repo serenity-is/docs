@@ -66,6 +66,12 @@ enables nullable reference types caused CS8669 warnings in the generated code.
 
 Public members of the class become interface members. Mark a member with [NonInterfaceMember](../api/dotnet/Serenity.Net.Core/Serenity.ComponentModel/NonInterfaceMemberAttribute.md) to exclude it from the generated interface.
 
+Methods keep the default values of their parameters, and `ref`, `out` and `params`, so callers can leave out a `CancellationToken` that has a
+default. Properties have the accessors that are public, and events are included. Static members and generic methods are not.
+
+If two classes would get the same interface, e.g. two handlers with the same name in `MyModule` and `MyModule.RequestHandlers`, the build
+shows a warning and only the first one gets it.
+
 For a class that is not a request handler (e.g. an action handler deriving from `BaseRequestHandler`), the generated interface derives from `IRequestHandler` and includes the public methods:
 
 ```cs

@@ -35,6 +35,9 @@ services.AddSqlDistributedCache(options =>
 | `DefaultSlidingExpiration` | 20 minutes | When a value that has no expiration of its own is dropped, if nobody reads it. |
 | `ExpiredItemsDeletionInterval` | 30 minutes | How often the expired rows are deleted, at most. |
 
+The keys are case-sensitive, like in the other caches. If you create the table yourself, e.g. with another `TableName`, give the `Id` column
+a case-sensitive collation in SQL Server and MySQL, and add an index for `ExpiresAtTime`.
+
 A dedicated cache server like Redis is faster. Prefer it if you already have one, or when your own code keeps a lot in the
 distributed cache.
 

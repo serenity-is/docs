@@ -14,9 +14,7 @@ Click *Download* to transfer the VSIX file to your computer.
 
 ## Installing the Template in Visual Studio
 
-After the download finishes, double-click the downloaded VSIX file to open the Visual Studio extension installer:
-
-![VSIX Installation](img/vsixopenwith.png)
+After the download finishes, double-click the downloaded VSIX file to open the Visual Studio extension installer.
 
 Click Install when prompted.
 

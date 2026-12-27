@@ -13,7 +13,7 @@ We provide some extension methods to easily configure the default Serenity servi
 | Serenity.Net.Services | [EntityServiceCollectionExtensions](../api/dotnet/Serenity.Net.Services/Serenity.Extensions.DependencyInjection/EntityServiceCollectionExtensions.md) |
 | Serenity.Net.Services | [ServiceCollectionExtensions](../api/dotnet/Serenity.Net.Services/Serenity.Extensions.DependencyInjection/ServiceCollectionExtensions.md) |
 | Serenity.Net.Web      | [DynamicScriptServiceCollectionExtensions](../api/dotnet/Serenity.Net.Web/Serenity.Extensions.DependencyInjection/DynamicScriptServiceCollectionExtensions.md) |
-| Serenity.Net.Web      | [UploadServiceCollectionExtensions](../api/dotnet/Serenity.Net.Web/Serenity.Web/UploadServiceCollectionExtensions.md)| 
+| Serenity.Net.Web      | [UploadServiceCollectionExtensions](../api/dotnet/Serenity.Net.Web/Serenity.Extensions.DependencyInjection/UploadServiceCollectionExtensions.md)| 
 
 These extension methods are generally called inside the `Startup.cs` file to register default implementations of the Serenity service abstractions:
 

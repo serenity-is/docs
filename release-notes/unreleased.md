@@ -221,7 +221,8 @@
 - The date range, color and time zone editors tell you when they can't read a text, instead of saving nothing or a value that is ignored.
   You can type a color without `#` (StartSharp).
 - A wizard in a modal asks before it closes, and one without a cancel message can be closed (StartSharp).
-- You can use the language, theme and user menus with the keyboard (StartSharp).
+- You can use the language, theme and user menus, and the icons of the grouping bar, with the keyboard (StartSharp).
+- You can reach the *now* button of the date and time editor with Tab, and press it with Enter.
 - The global search waits until it is ready when you type quickly after opening a page, also for Enter (StartSharp).
 - The date picker, column headers, tabs and badges are easier to read in several themes, especially in the dark ones (StartSharp).
 - The open form of an `EntityGridDialog` is beside the grid, and no longer covers half of it (StartSharp).

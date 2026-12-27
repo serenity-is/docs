@@ -51,7 +51,7 @@ The `appsettings.bundles.json` file at your project root contains the list of bu
       ],
       //...
       "Site": [
-        "dynamic://ColumnAndFormBundle"
+        "~/Scripts/site.js"
       ]
     }
   }
@@ -74,6 +74,7 @@ These bundles are used in `_LayoutHead.cshtml` and some other places like the fo
 @Html.StyleBundle("Site")
 @Html.ScriptBundle("Base")
 @Html.ScriptBundle("Site")
+@Html.Script("dynamic://ColumnAndFormBundle")
 //...
 ```
 

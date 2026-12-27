@@ -591,6 +591,36 @@ and refuses oversized exports instead of returning a partial file.
 - Callers that send `ExcludeTotalCount = false` (like the standard grids, which need `TotalCount` for the pager) are unaffected.
 - A take that the limits turned from zero into an actual page size still returns the total unless `IncludeMore` was requested, since the caller did not ask to page.
 
+## Far Pages of Large Tables
+
+When you open the last page of a large table, or sort it by a column without an index, some databases read the joined tables for all the
+records they skip or sort. So the query finds the IDs of the page first, and reads the columns of only these records:
+
+```sql
+SELECT T0.OrderID, T0.OrderDate, c.CompanyName, ...
+FROM Orders T0 LEFT JOIN Customers c ON (c.CustomerID = T0.CustomerID)
+WHERE T0.OrderID IN (
+    SELECT T0.OrderID FROM Orders T0 LEFT JOIN Customers c ON (c.CustomerID = T0.CustomerID)
+    WHERE ... ORDER BY c.CompanyName, T0.OrderID OFFSET 100000 ROWS FETCH NEXT 100 ROWS ONLY)
+ORDER BY c.CompanyName, T0.OrderID
+```
+
+The result is the same. It is used in SQL Server, PostgreSQL, MySQL and SQLite, for pages of up to 1,000 records of a row with one primary
+key and with joins. The query is written as usual when the two steps could give another result, e.g. when it is distinct or grouped, has a
+window function like `COUNT(*) OVER ()`, or has a join that you added yourself in the handler.
+
+If the row declares a join that can return the same record more than once, turn it off in the handler:
+
+```csharp
+protected override void ApplyPageByKey(SqlQuery query)
+{
+}
+```
+
+Set `RequestHandlerSettings:PageByKey` to `false` to turn it off for all lists. For your own queries, call `query.PageByKey("T0.OrderID")`.
+
+> The total count still reads all the records that match the filter. If a list doesn't need it, see [More Without Counting](#more-without-counting-includemore).
+
 ## Handler Type Hierarchy
 
 The generated list handler derives from `ListRequestHandlerAsync<TRow>`, which derives from the fully generic [ListRequestHandlerAsync&lt;TRow, TListRequest, TListResponse&gt;](../api/dotnet/Serenity.Net.Services/Serenity.Services/ListRequestHandlerAsync-3.md):

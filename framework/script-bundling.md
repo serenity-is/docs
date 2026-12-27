@@ -41,8 +41,7 @@ A typical file looks like this:
   "ScriptBundling": {
     "Bundles": {
       "Base": [
-        "~/esm/bundles/script.bundle.js",
-        "dynamic://ColumnAndFormBundle"
+        "~/esm/bundles/script.bundle.js"
       ]
     }
   }
@@ -70,6 +69,8 @@ Each entry in a `Bundles` list can be:
 
 - An **app-relative file path**, e.g. `~/esm/bundles/script.bundle.js`. The file is read from the web root, optionally minified, and included.
 - A **dynamic script reference**, e.g. `dynamic://ColumnAndFormBundle`. The named dynamic script's output is included in the bundle, and the parts of it the current user cannot access are left out (see [ConcatenatedScript](dynamic-scripts/readme.md#concatenatedscript)), so a bundle gives each user the parts they can use, and its cache suffix follows the set of parts it contains. Don't put lookups or other scripts with data of your users in a bundle: they change often, and each change makes everybody download the whole bundle again.
+
+  Prefer a tag of its own for a script that depends on the permissions of the user, as the layout of the templates does for the columns and forms: `@Html.Script("dynamic://ColumnAndFormBundle")`. In a bundle, users would download all of it again after they sign in, or when their permissions change.
 - A **bundle include**, e.g. `dynamic://Bundle.OtherBundle` (for scripts) or `dynamic://CssBundle.OtherBundle` (for CSS) — includes another bundle's contents inline.
 
 Two special placeholders are supported in entries:

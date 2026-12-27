@@ -243,6 +243,9 @@ grid.setItems(otherProducts);
 `ClientGridPresets.card` is for a few rows in a card: as high as its rows, as wide as the card, and without a frame.
 `ClientGridPresets.plain` has no lines either. Without a preset, it is a grid like the others, which scrolls.
 
+With more than 200 rows, a grid with one of these presets also gets a fixed height and scrolls, as the page would not respond while it draws
+thousands of rows. Set `maxFullRows` to change the number, or to `0` for no limit. The CSS variable `--s-client-grid-max-height` sets the height.
+
 | Option | Description |
 | --- | --- |
 | `items` | The rows. |

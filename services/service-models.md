@@ -84,12 +84,13 @@ For example, `IListRequestHandler.Response` is typed as `IListResponse`, so a li
   "RequestHandlerSettings": {
     "DefaultPageSize": 100,
     "MaxPageSize": 1000,
-    "ExcludeTotalCountByDefault": false
+    "ExcludeTotalCountByDefault": false,
+    "PageByKey": true
   }
 }
 ```
 
-See [Server-Side Page Size Limits](list_request_handler.md#server-side-page-size-limits) for the details and warnings.
+See [Server-Side Page Size Limits](list_request_handler.md#server-side-page-size-limits) for the details and warnings, and [Far Pages of Large Tables](list_request_handler.md#far-pages-of-large-tables) for `PageByKey`.
 
 ## Client-Side Typings
 

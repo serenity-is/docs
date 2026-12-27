@@ -49,8 +49,21 @@
 - In new Serene projects, users get an email when their password changes, as in StartSharp. Set `AccountEventEmails:Enabled` to `false` if
   you don't want it.
 
+- The columns and forms are now a script of their own, so your users don't download the large `Base` bundle again after each sign-in. If you
+  upgrade the project by hand, remove `dynamic://ColumnAndFormBundle` from `appsettings.bundles.json`, and add
+  `@Html.Script("dynamic://ColumnAndFormBundle")` after `@Html.ScriptBundle("Base")` in `_LayoutHead.cshtml`.
+- If a list handler of yours adds a join that can return the same record more than once in a way that isn't declared in the row, nothing
+  changes for it. If the row itself declares such a join, override `ApplyPageByKey` in the handler and leave it empty, see
+  [Far Pages of Large Tables](../services/list_request_handler.md#far-pages-of-large-tables).
+- Cards with a `ClientGrid` of more than 200 rows now scroll instead of showing all of them. Set `maxFullRows` to change it (StartSharp).
+
 ## Features
 
+- Large lists are much faster on far pages and when you sort them. In our test with 1 million orders, the last page takes 0.2 seconds
+  instead of 10, and sorting by the customer name 0.8 instead of 4.9. You don't need to change anything, see
+  [Far Pages of Large Tables](../services/list_request_handler.md#far-pages-of-large-tables).
+- Your users download much less: the first page after sign-in needs less than half as much as before, and after you restart or deploy your
+  application, they keep the scripts and styles that didn't change.
 - New limits keep your server responsive: up to 4 large Excel files are prepared at once, and a user can save up to 1,000 preferences of 1 MB.
   You can change them in `ExcelExport` and [`UserPreferences`](../grids/persisting_settings.md).
 - The ClamAV scan takes files up to 100 MB instead of 25 MB, and no longer waits forever for a server that doesn't answer. See

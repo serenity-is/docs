@@ -2,7 +2,7 @@
 
 # Interface: DragRange
 
-Defined in: [src/core/draggable.ts:35](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L35)
+Defined in: [src/core/draggable.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L40)
 
 Logical start/end row/cell range accumulated during a drag (e.g. for column reordering).
 
@@ -12,7 +12,7 @@ Logical start/end row/cell range accumulated during a drag (e.g. for column reor
 
 > **end**: `object`
 
-Defined in: [src/core/draggable.ts:42](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L42)
+Defined in: [src/core/draggable.ts:47](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L47)
 
 Ending row/cell for the drag range.
 
@@ -30,7 +30,7 @@ Ending row/cell for the drag range.
 
 > **start**: `object`
 
-Defined in: [src/core/draggable.ts:37](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L37)
+Defined in: [src/core/draggable.ts:42](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L42)
 
 Starting row/cell for the drag range.
 

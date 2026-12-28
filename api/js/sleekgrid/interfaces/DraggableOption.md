@@ -2,7 +2,7 @@
 
 # Interface: DraggableOption
 
-Defined in: [src/core/draggable.ts:59](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L59)
+Defined in: [src/core/draggable.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L64)
 
 Options for the [Draggable](../functions/Draggable.md) helper.
 
@@ -12,7 +12,7 @@ Options for the [Draggable](../functions/Draggable.md) helper.
 
 > `optional` **allowDragFrom**: `string`
 
-Defined in: [src/core/draggable.ts:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L70)
+Defined in: [src/core/draggable.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L75)
 
 When defined, dragging is only allowed when the mousedown target
 matches this CSS selector (checked via `Element.matches()`).
@@ -23,7 +23,7 @@ matches this CSS selector (checked via `Element.matches()`).
 
 > `optional` **allowDragFromClosest**: `string`
 
-Defined in: [src/core/draggable.ts:76](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L76)
+Defined in: [src/core/draggable.ts:81](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L81)
 
 When defined, dragging is allowed when the mousedown target or one of its
 closest ancestors matches this selector (checked via `Element.closest()`).
@@ -34,7 +34,7 @@ closest ancestors matches this selector (checked via `Element.closest()`).
 
 > `optional` **containerElement**: `Document` \| `HTMLElement`
 
-Defined in: [src/core/draggable.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L64)
+Defined in: [src/core/draggable.ts:69](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L69)
 
 Container DOM element to listen for mousedown/touchstart on.
 Defaults to `document.body` when omitted.
@@ -45,7 +45,7 @@ Defaults to `document.body` when omitted.
 
 > `optional` **onDrag**: (`e`, `dd`) => `boolean` \| `void`
 
-Defined in: [src/core/draggable.ts:103](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L103)
+Defined in: [src/core/draggable.ts:108](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L108)
 
 Invoked on every pointer move while dragging.
 
@@ -73,7 +73,7 @@ Current drag position and range including live deltas.
 
 > `optional` **onDragEnd**: (`e`, `dd`) => `boolean` \| `void`
 
-Defined in: [src/core/draggable.ts:110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L110)
+Defined in: [src/core/draggable.ts:115](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L115)
 
 Invoked when the pointer is released after a drag has started.
 
@@ -101,7 +101,7 @@ Final drag position and range.
 
 > `optional` **onDragInit**: (`e`, `dd`) => `boolean` \| `void`
 
-Defined in: [src/core/draggable.ts:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L89)
+Defined in: [src/core/draggable.ts:94](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L94)
 
 Invoked on mousedown before any dragging starts. Return `false` to cancel the drag.
 
@@ -129,7 +129,7 @@ Current drag position and range.
 
 > `optional` **onDragStart**: (`e`, `dd`) => `boolean` \| `void`
 
-Defined in: [src/core/draggable.ts:96](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L96)
+Defined in: [src/core/draggable.ts:101](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L101)
 
 Invoked the first time the pointer moves after mousedown.
 
@@ -157,7 +157,7 @@ Current drag position and range.
 
 > `optional` **preventDragFromKeys**: (`"altKey"` \| `"ctrlKey"` \| `"metaKey"` \| `"shiftKey"`)[]
 
-Defined in: [src/core/draggable.ts:82](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L82)
+Defined in: [src/core/draggable.ts:87](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L87)
 
 Keys that, when pressed during the interaction, prevent draggable events from firing.
 Defaults to `['ctrlKey', 'metaKey']` at the call site (e.g. prevents drag when Ctrl is held).

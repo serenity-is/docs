@@ -205,6 +205,7 @@
 | class [PermissionServiceOptions](./Serenity.Extensions/PermissionServiceOptions.md) | Options of the permission service of the application, see [`BasePermissionService`](./Serenity.Extensions/BasePermissionService.md), read from the "PermissionService" section of the settings. |
 | class [RazorEmailMessageRenderer](./Serenity.Extensions/RazorEmailMessageRenderer.md) | Renders an email that code builds with the `EmailMessage` view, in the layout of the emails (`~/Areas/Serenity.Extensions/Shared/_EmailLayout.cshtml`), which an application can replace with views of the same paths in its own project. |
 | static class [RegexWithDefault](./Serenity.Extensions/RegexWithDefault.md) | Combines a regular expression that adds to a default one, so that configuring a pattern can't lose what the default covers by accident, like sensitive tables. Leaving out the default takes setting an option for that. |
+| static class [ReportDialogTexts](./Serenity.Extensions/ReportDialogTexts.md) | The texts of the report dialog, the report page and the report buttons. |
 | class [ReportTree](./Serenity.Extensions/ReportTree.md) | A tree of report categories and reports. |
 | class [ResetPasswordEmailLink](./Serenity.Extensions/ResetPasswordEmailLink.md) | The link of a user in the reset password email. |
 | class [ResetPasswordEmailModel](./Serenity.Extensions/ResetPasswordEmailModel.md) | The model for the reset password email. |
@@ -237,8 +238,10 @@
 | static class [TranslationTexts](./Serenity.Extensions/TranslationTexts.md) | Local text keys for the translation module. |
 | class [TranslationUpdateRequest](./Serenity.Extensions/TranslationUpdateRequest.md) | The request model for updating user translations. |
 | class [TranslationUpdateResponse](./Serenity.Extensions/TranslationUpdateResponse.md) | The response model for a translation update request. |
+| class [UserPreferenceOptions](./Serenity.Extensions/UserPreferenceOptions.md) | The limits of the preferences that users save, read from the "UserPreferences" section of the settings. |
 | class [UserPreferenceRetrieveRequest](./Serenity.Extensions/UserPreferenceRetrieveRequest.md) | The request model for retrieving a user preference. |
 | class [UserPreferenceRetrieveResponse](./Serenity.Extensions/UserPreferenceRetrieveResponse.md) | The response model for retrieving a user preference. |
+| static class [UserPreferenceTexts](./Serenity.Extensions/UserPreferenceTexts.md) | The messages of the user preferences. |
 | class [UserPreferenceUpdateRequest](./Serenity.Extensions/UserPreferenceUpdateRequest.md) | The request model for updating a user preference. |
 | static class [UserSources](./Serenity.Extensions/UserSources.md) | The values of the source of a user, which tells where the password is checked. |
 
@@ -248,6 +251,7 @@
 | --- | --- |
 | static class [AccountEventServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/AccountEventServiceCollectionExtensions.md) | Contains extensions to register the events of the accounts. |
 | static class [AccountRateLimiterServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/AccountRateLimiterServiceCollectionExtensions.md) | Contains extensions to register the account rate limiter |
+| static class [AccountServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/AccountServiceCollectionExtensions.md) | Dependency injection extensions for the basic services of the accounts |
 | static class [AccountSessionServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/AccountSessionServiceCollectionExtensions.md) | Contains extensions to register the sessions of the users. |
 | static class [AccountSetupServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/AccountSetupServiceCollectionExtensions.md) | Contains extensions to register what users must do before using the application. |
 | static class [ClamAVUploadServiceCollectionExtensions](./Serenity.Extensions.DependencyInjection/ClamAVUploadServiceCollectionExtensions.md) | DI extension methods related to ClamAVUploadScanner |
@@ -301,6 +305,7 @@
 | public type | description |
 | --- | --- |
 | abstract class [BaseJsonTextsGenerator](./Serenity.Localization/BaseJsonTextsGenerator.md) | Regenerates the JSON texts of the projects of an application: the base template of the texts of each project, `*.texts.__.json`, from the local texts in its assembly, and the other languages from it, keeping the translations that are there. An application derives from this class and says which feature projects it has, see [`GetFeatureTargets`](./Serenity.Localization/BaseJsonTextsGenerator/GetFeatureTargets.md), and runs it from the command line, e.g. with `json-texts`, see [`RunIf`](./Serenity.Localization/BaseJsonTextsGenerator/RunIf.md), or from a module initializer, so that a new project can have the texts of its own. |
+| static class [UserTextsFile](./Serenity.Localization/UserTextsFile.md) | Reads and changes the JSON files that have the translations of the users, e.g. `App_Data/texts/user.texts.de.json`. |
 
 ## Serenity.Reporting namespace
 
@@ -312,6 +317,8 @@
 | class [DefaultReportRetrieveHandler](./Serenity.Reporting/DefaultReportRetrieveHandler.md) | Default implementation for report retrieve handler |
 | class [DefaultReportTreeFactory](./Serenity.Reporting/DefaultReportTreeFactory.md) | Default implementation of [`IReportTreeFactory`](./Serenity.Reporting/IReportTreeFactory.md). |
 | class [ExcelExporter](./Serenity.Reporting/ExcelExporter.md) | Default implementation of IExcelExporter that exports data to Excel. |
+| class [ExcelExportOptions](./Serenity.Reporting/ExcelExportOptions.md) | Options of the Excel files of [`DataReportExcelRenderer`](./Serenity.Reporting/DataReportExcelRenderer.md), read from the "ExcelExport" section of the settings. |
+| static class [ExcelFormatConverter](./Serenity.Reporting/ExcelFormatConverter.md) | Converts the .NET formats of numbers and dates, e.g. the ones of DisplayFormatAttribute, to the ones of Excel. |
 | static class [ExcelReportGenerator](./Serenity.Reporting/ExcelReportGenerator.md) | Helper for generating Excel packages from report columns and data. |
 | class [HtmlReportCallbackUrlBuilder](./Serenity.Reporting/HtmlReportCallbackUrlBuilder.md) | Default implementation for IHtmlReportRenderUrlBuilder |
 | class [HtmlReportCallbackUrlInterceptor](./Serenity.Reporting/HtmlReportCallbackUrlInterceptor.md) | Implementation for IReportCallbackInterceptor that uses callback report cookie to impersonate / transient grant permissions |

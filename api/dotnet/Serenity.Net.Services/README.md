@@ -525,6 +525,7 @@
 | interface [IListRequestProcessorAsync](./Serenity.Services/IListRequestProcessorAsync.md) | Abstraction for list request handlers with an async Process method. |
 | interface [IListResponse](./Serenity.Services/IListResponse.md) | The interface for list response. This is used to easily access list response members as the [`ListResponse`](./Serenity.Services/ListResponse-1.md) class itself is generic. |
 | interface [IRequestContext](./Serenity.Services/IRequestContext.md) | A service request context abstraction containing services that are mostly used by all service handler types. This is a type similar to the HttpContext but is specialized for service handlers. |
+| interface [IRequestEndBehavior](./Serenity.Services/IRequestEndBehavior.md) | This is an extension for save, delete and undelete behaviors that should be called when the handler ends, whatever the reason. It is useful for behaviors that keep something about a handler while it runs, e.g. in the unit of work. |
 | interface [IRequestHandler&lt;TRow&gt;](./Serenity.Services/IRequestHandler-1.md) | Marker interface for request handlers that operate on a specific entity type. |
 | interface [IRequestHandler&lt;TRow,TRequest,TResponse&gt;](./Serenity.Services/IRequestHandler-3.md) | Marker interface for request handlers that operate on a specific entity type, request type and a response type. |
 | interface [IRequestType&lt;TRequestType&gt;](./Serenity.Services/IRequestType-1.md) | Interface to access the request type of a request handler |

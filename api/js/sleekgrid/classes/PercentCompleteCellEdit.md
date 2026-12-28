@@ -2,7 +2,7 @@
 
 # Class: PercentCompleteCellEdit
 
-Defined in: [src/editors/editors.tsx:362](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L362)
+Defined in: [src/editors/editors.tsx:385](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L385)
 
 Percent-complete editor combining [IntegerCellEdit](IntegerCellEdit.md) with a vertical
 jQuery UI slider and preset buttons (0/50/100%).
@@ -63,7 +63,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L110)
+Defined in: [src/editors/editors.tsx:114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L114)
 
 #### Inherited from
 
@@ -75,7 +75,7 @@ Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenit
 
 > `protected` **\_picker**: `HTMLDivElement`
 
-Defined in: [src/editors/editors.tsx:363](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L363)
+Defined in: [src/editors/editors.tsx:386](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L386)
 
 ***
 
@@ -83,7 +83,45 @@ Defined in: [src/editors/editors.tsx:363](https://github.com/serenity-is/Serenit
 
 > `protected` **\_slider**: `HTMLDivElement`
 
-Defined in: [src/editors/editors.tsx:364](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L364)
+Defined in: [src/editors/editors.tsx:387](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L387)
+
+***
+
+### AllowEmptyValue
+
+> `static` **AllowEmptyValue**: `boolean` = `false`
+
+Defined in: [src/editors/editors.tsx:139](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L139)
+
+When `true`, empty input is valid, and serializes to empty string rather than `0`.
+
+#### Inherited from
+
+[`IntegerCellEdit`](IntegerCellEdit.md).[`AllowEmptyValue`](IntegerCellEdit.md#allowemptyvalue)
+
+***
+
+### parse()
+
+> `static` **parse**: (`text`) => `number` = `parseWholeNumber`
+
+Defined in: [src/editors/editors.tsx:141](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L141)
+
+Reads the text of the editor. Returns `NaN` for a text that isn't a number.
+
+#### Parameters
+
+##### text
+
+`string`
+
+#### Returns
+
+`number`
+
+#### Inherited from
+
+[`IntegerCellEdit`](IntegerCellEdit.md).[`parse`](IntegerCellEdit.md#parse)
 
 ## Methods
 
@@ -123,7 +161,7 @@ Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
 
 > **destroy**(): `void`
 
-Defined in: [src/editors/editors.tsx:418](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L418)
+Defined in: [src/editors/editors.tsx:441](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L441)
 
 Removes the editor input from the DOM.
 
@@ -179,7 +217,7 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:366](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L366)
+Defined in: [src/editors/editors.tsx:389](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L389)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -217,7 +255,7 @@ Tests whether the editor content differs from the loaded default.
 
 > **loadValue**(`item`): `void`
 
-Defined in: [src/editors/editors.tsx:411](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L411)
+Defined in: [src/editors/editors.tsx:434](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L434)
 
 Loads the item's field value into the editor and selects it.
 
@@ -243,7 +281,7 @@ Row data item whose field is being edited.
 
 > **serializeValue**(): `any`
 
-Defined in: [src/editors/editors.tsx:128](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L128)
+Defined in: [src/editors/editors.tsx:143](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L143)
 
 Serializes the current input value for commit.
 
@@ -289,7 +327,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:132](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L132)
+Defined in: [src/editors/editors.tsx:149](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L149)
 
 Validates the current value using the column's `validator`, if any.
 

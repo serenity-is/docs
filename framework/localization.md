@@ -396,6 +396,22 @@ Files in a folder are parsed and added to the registry in their file name order.
 
 > This order is important as adding a translation in some language with same key overrides prior translation.
 
+### Changing User Texts
+
+`UserTextsFile` reads and changes a `user.texts.*.json` file. It keeps the changes of others who save at the same time,
+as long as they use the same server:
+
+```cs
+var path = Path.Combine(environment.ContentRootPath, "App_Data", "texts", "user.texts.de.json");
+
+UserTextsFile.Update(path, new Dictionary<string, string?>
+{
+    ["Forms.Membership.Login.SignInButton"] = "Anmelden"
+});
+```
+
+A null or empty text removes the key. Use `Read` to get the texts of a file.
+
 ### Reloading Texts
 
 When your texts change while the site runs, load them again with the `ReloadTexts` extension method:

@@ -124,7 +124,7 @@ source, the hash and the salt of the user. Common overrides:
 - `GetDirectoryPasswordDuration()` — how long the copy of a password is used before the directory is asked again, an hour by default.
 - `UpdateDirectoryUser` / `ImportDirectoryUser` / `InsertUser` — save a user of the directory, e.g. to fill in more columns.
 
-Serene / StartSharp applications put their (thin) implementations of these in the `Modules/Common/AppServices` folder, under the `{ProjectName}.AppServices` namespace, and register them in `Startup.cs`:
+Serene / StartSharp applications put their (thin) implementations of these in the `Modules/Common/AppServices` folder, under the `{ProjectName}.AppServices` namespace, and register them in `Startup.cs`. In StartSharp, all of these but `IPermissionService` are in `Startup.Accounts.cs`:
 
 ```cs
 services.AddSingleton<IPermissionService, AppServices.PermissionService>();

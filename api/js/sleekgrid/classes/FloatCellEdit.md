@@ -2,7 +2,7 @@
 
 # Class: FloatCellEdit
 
-Defined in: [src/editors/editors.tsx:148](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L148)
+Defined in: [src/editors/editors.tsx:166](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L166)
 
 Float/decimal editor extending [TextCellEdit](TextCellEdit.md). Supports fixed decimal
 places via `column.editorFixedDecimalPlaces` or [FloatCellEdit.DefaultDecimalPlaces](#defaultdecimalplaces).
@@ -63,7 +63,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L110)
+Defined in: [src/editors/editors.tsx:114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L114)
 
 #### Inherited from
 
@@ -75,9 +75,9 @@ Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenit
 
 > `static` **AllowEmptyValue**: `boolean` = `false`
 
-Defined in: [src/editors/editors.tsx:151](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L151)
+Defined in: [src/editors/editors.tsx:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L169)
 
-When `true`, empty input serializes to empty string rather than `0`.
+When `true`, empty input is valid, and serializes to empty string rather than `0`.
 
 ***
 
@@ -85,9 +85,54 @@ When `true`, empty input serializes to empty string rather than `0`.
 
 > `static` **DefaultDecimalPlaces**: `number` = `null`
 
-Defined in: [src/editors/editors.tsx:153](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L153)
+Defined in: [src/editors/editors.tsx:179](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L179)
 
 Default number of fixed decimal places when the column does not specify `editorFixedDecimalPlaces`. `null` means no rounding.
+
+***
+
+### format()
+
+> `static` **format**: (`value`, `decimalPlaces`) => `string`
+
+Defined in: [src/editors/editors.tsx:176](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L176)
+
+Shows a number in the editor, e.g. `1.5`.
+
+#### Parameters
+
+##### value
+
+`number`
+
+##### decimalPlaces
+
+`number`
+
+#### Returns
+
+`string`
+
+***
+
+### parse()
+
+> `static` **parse**: (`text`) => `number` = `parseWholeNumber`
+
+Defined in: [src/editors/editors.tsx:174](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L174)
+
+Reads the text of the editor. Returns `NaN` for a text that isn't a number. If you set it to read numbers in the
+format of a language, also set [FloatCellEdit.format](#format), as the editor shows the value with it.
+
+#### Parameters
+
+##### text
+
+`string`
+
+#### Returns
+
+`number`
 
 ## Methods
 
@@ -163,7 +208,7 @@ Focuses the editor's input element.
 
 > **getDecimalPlaces**(): `number`
 
-Defined in: [src/editors/editors.tsx:159](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L159)
+Defined in: [src/editors/editors.tsx:185](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L185)
 
 Resolves the number of fixed decimal places to use.
 
@@ -199,7 +244,7 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:112](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L112)
+Defined in: [src/editors/editors.tsx:116](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L116)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -237,7 +282,7 @@ Tests whether the editor content differs from the loaded default.
 
 > **loadValue**(`item`): `void`
 
-Defined in: [src/editors/editors.tsx:168](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L168)
+Defined in: [src/editors/editors.tsx:194](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L194)
 
 Loads the item's field value into the editor and selects it.
 
@@ -263,7 +308,7 @@ Row data item whose field is being edited.
 
 > **serializeValue**(): `any`
 
-Defined in: [src/editors/editors.tsx:183](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L183)
+Defined in: [src/editors/editors.tsx:205](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L205)
 
 Serializes the current input value for commit.
 
@@ -309,7 +354,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:202](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L202)
+Defined in: [src/editors/editors.tsx:224](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L224)
 
 Validates the current value using the column's `validator`, if any.
 

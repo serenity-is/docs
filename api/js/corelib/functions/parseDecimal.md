@@ -24,4 +24,4 @@ The parsed number, `null` for empty/null input, or `NaN` when the string is not 
 
 ## Remarks
 
-Only patterns matching `^\s*[+-]?(\d*)[decimalSep]?(\d*)\s*$` are accepted.
+Only patterns matching `^\s*[+-]?\d*([decimalSep]\d*)?\s*$` are accepted.

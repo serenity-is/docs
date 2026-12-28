@@ -2,7 +2,7 @@
 
 # Class: YesNoSelectCellEdit
 
-Defined in: [src/editors/editors.tsx:279](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L279)
+Defined in: [src/editors/editors.tsx:302](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L302)
 
 Two-option select editor mapping `"yes"`/`"no"` to boolean `true`/`false`.
 
@@ -62,7 +62,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLSelectElement`
 
-Defined in: [src/editors/editors.tsx:281](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L281)
+Defined in: [src/editors/editors.tsx:304](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L304)
 
 #### Overrides
 
@@ -162,7 +162,7 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:283](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L283)
+Defined in: [src/editors/editors.tsx:306](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L306)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -180,7 +180,7 @@ Creates and attaches the editor DOM; called by the constructor.
 
 > **isValueChanged**(): `boolean`
 
-Defined in: [src/editors/editors.tsx:302](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L302)
+Defined in: [src/editors/editors.tsx:325](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L325)
 
 Tests whether the editor content differs from the loaded default.
 
@@ -200,7 +200,7 @@ Tests whether the editor content differs from the loaded default.
 
 > **loadValue**(`item`): `void`
 
-Defined in: [src/editors/editors.tsx:294](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L294)
+Defined in: [src/editors/editors.tsx:317](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L317)
 
 Loads the item's field value into the editor and selects it.
 
@@ -226,7 +226,7 @@ Row data item whose field is being edited.
 
 > **serializeValue**(): `any`
 
-Defined in: [src/editors/editors.tsx:298](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L298)
+Defined in: [src/editors/editors.tsx:321](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L321)
 
 Serializes the current input value for commit.
 
@@ -272,7 +272,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:306](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L306)
+Defined in: [src/editors/editors.tsx:329](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L329)
 
 Validates the current value using the column's `validator`, if any.
 

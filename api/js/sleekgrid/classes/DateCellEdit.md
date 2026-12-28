@@ -2,7 +2,7 @@
 
 # Class: DateCellEdit
 
-Defined in: [src/editors/editors.tsx:218](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L218)
+Defined in: [src/editors/editors.tsx:241](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L241)
 
 Date editor extending [TextCellEdit](TextCellEdit.md) with a jQuery UI datepicker.
 Manages calendar open/close and repositions via [DateCellEdit.position](#position).
@@ -63,7 +63,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L110)
+Defined in: [src/editors/editors.tsx:114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L114)
 
 #### Inherited from
 
@@ -107,7 +107,7 @@ Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
 
 > **destroy**(): `void`
 
-Defined in: [src/editors/editors.tsx:243](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L243)
+Defined in: [src/editors/editors.tsx:266](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L266)
 
 Removes the editor input from the DOM.
 
@@ -163,7 +163,7 @@ Raw string value from the input.
 
 > **hide**(): `void`
 
-Defined in: [src/editors/editors.tsx:258](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L258)
+Defined in: [src/editors/editors.tsx:281](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L281)
 
 #### Returns
 
@@ -175,7 +175,7 @@ Defined in: [src/editors/editors.tsx:258](https://github.com/serenity-is/Serenit
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:221](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L221)
+Defined in: [src/editors/editors.tsx:244](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L244)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -239,7 +239,7 @@ Row data item whose field is being edited.
 
 > **position**(`position`): `void`
 
-Defined in: [src/editors/editors.tsx:265](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L265)
+Defined in: [src/editors/editors.tsx:288](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L288)
 
 #### Parameters
 
@@ -303,7 +303,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **show**(): `void`
 
-Defined in: [src/editors/editors.tsx:251](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L251)
+Defined in: [src/editors/editors.tsx:274](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L274)
 
 #### Returns
 
@@ -315,7 +315,7 @@ Defined in: [src/editors/editors.tsx:251](https://github.com/serenity-is/Serenit
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L89)
+Defined in: [src/editors/editors.tsx:93](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L93)
 
 Validates the current value using the column's `validator`, if any.
 

@@ -15,4 +15,4 @@ public interface IEmailSender
 
 ## See Also
 
-* **Source:** *[IEmailSender.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/EmailSender/IEmailSender.cs)*
+* **Source:** *[IEmailSender.cs](https://github.com/serenity-is/Serenity/blob/63784500d99f0bc00d433fdb3379f279dd1d30cf/common-features/src/extensions/Modules/EmailSender/IEmailSender.cs)*

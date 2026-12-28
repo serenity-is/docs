@@ -681,6 +681,15 @@ public interface IListMapFieldExpressionBehavior
 }
 ```
 
+A behavior that adds a field to the query itself, e.g. to calculate totals, has to use the same expression as the rows.
+Otherwise it can show values that the list doesn't. Get it from the handler:
+
+```cs
+var expression = handler.GetMappedExpression(field, query) ?? field.Expression;
+```
+
+If you implement `IListRequestHandler` yourself, implement `GetMappedExpression` too. By default, it returns null.
+
 ### Query capture
 
 A list handler can also be run only to **build the query** it would execute, so that query can be used as the source of

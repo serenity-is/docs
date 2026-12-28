@@ -10,6 +10,10 @@ public static IServiceCollection AddAccountRateLimiter(this IServiceCollection s
 | --- | --- |
 | services | The service collection. |
 
+## Remarks
+
+If the application sets GlobalLimiter before this, both limits apply, and its OnRejected is kept. The ones that it sets after this replace the ones here.
+
 ## See Also
 
 * class [AccountRateLimiterServiceCollectionExtensions](../AccountRateLimiterServiceCollectionExtensions.md)

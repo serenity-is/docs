@@ -13,6 +13,7 @@ public static class Controls
 | --- | --- |
 | static class [PasswordStrength](TextKeys.Controls.PasswordStrength.md) | The text keys under "Controls.PasswordStrength". |
 | static class [PdfExport](TextKeys.Controls.PdfExport.md) | The text keys under "Controls.PdfExport". |
+| static class [ReportDialog](TextKeys.Controls.ReportDialog.md) | The text keys under "Controls.ReportDialog". |
 
 ## See Also
 

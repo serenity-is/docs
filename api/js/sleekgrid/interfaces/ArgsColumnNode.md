@@ -2,7 +2,7 @@
 
 # Interface: ArgsColumnNode
 
-Defined in: [src/core/eventargs.ts:35](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L35)
+Defined in: [src/core/eventargs.ts:39](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L39)
 
 Payload for events that reference both a column and its DOM node.
 
@@ -44,6 +44,6 @@ Grid instance that emitted the event.
 
 > **node**: `HTMLElement`
 
-Defined in: [src/core/eventargs.ts:37](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L37)
+Defined in: [src/core/eventargs.ts:41](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L41)
 
 Header/footer cell node for the column.

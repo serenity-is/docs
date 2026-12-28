@@ -1,6 +1,6 @@
 # IHtmlToPdfOptions.Cookies property
 
-Contains cookies that will be sent to target URL
+Contains cookies that will be sent to the host of the target URL
 
 ```csharp
 public Dictionary<string, string> Cookies { get; }

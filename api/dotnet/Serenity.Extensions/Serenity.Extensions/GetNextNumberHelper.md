@@ -15,4 +15,4 @@ public static class GetNextNumberHelper
 
 ## See Also
 
-* **Source:** *[GetNextNumberHelper.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/GetNextNumber/GetNextNumberHelper.cs)*
+* **Source:** *[GetNextNumberHelper.cs](https://github.com/serenity-is/Serenity/blob/63784500d99f0bc00d433fdb3379f279dd1d30cf/common-features/src/extensions/Modules/GetNextNumber/GetNextNumberHelper.cs)*

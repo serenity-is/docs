@@ -2,7 +2,7 @@
 
 # Class: CheckboxCellEdit
 
-Defined in: [src/editors/editors.tsx:318](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L318)
+Defined in: [src/editors/editors.tsx:341](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L341)
 
 Checkbox editor backed by `<input type="checkbox">`. Supports `preClick` to
 toggle on the click that activates the editor.
@@ -63,7 +63,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:320](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L320)
+Defined in: [src/editors/editors.tsx:343](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L343)
 
 #### Overrides
 
@@ -75,7 +75,7 @@ Defined in: [src/editors/editors.tsx:320](https://github.com/serenity-is/Serenit
 
 > **applyValue**(`item`, `state`): `void`
 
-Defined in: [src/editors/editors.tsx:342](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L342)
+Defined in: [src/editors/editors.tsx:365](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L365)
 
 Writes the serialized value back to the data item's field.
 
@@ -163,7 +163,7 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:322](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L322)
+Defined in: [src/editors/editors.tsx:345](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L345)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -181,7 +181,7 @@ Creates and attaches the editor DOM; called by the constructor.
 
 > **isValueChanged**(): `boolean`
 
-Defined in: [src/editors/editors.tsx:346](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L346)
+Defined in: [src/editors/editors.tsx:369](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L369)
 
 Tests whether the editor content differs from the loaded default.
 
@@ -201,7 +201,7 @@ Tests whether the editor content differs from the loaded default.
 
 > **loadValue**(`item`): `void`
 
-Defined in: [src/editors/editors.tsx:329](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L329)
+Defined in: [src/editors/editors.tsx:352](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L352)
 
 Loads the item's field value into the editor and selects it.
 
@@ -227,7 +227,7 @@ Row data item whose field is being edited.
 
 > **preClick**(): `void`
 
-Defined in: [src/editors/editors.tsx:334](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L334)
+Defined in: [src/editors/editors.tsx:357](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L357)
 
 #### Returns
 
@@ -239,7 +239,7 @@ Defined in: [src/editors/editors.tsx:334](https://github.com/serenity-is/Serenit
 
 > **serializeValue**(): `any`
 
-Defined in: [src/editors/editors.tsx:338](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L338)
+Defined in: [src/editors/editors.tsx:361](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L361)
 
 Serializes the current input value for commit.
 
@@ -285,7 +285,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **validate**(): `object`
 
-Defined in: [src/editors/editors.tsx:350](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L350)
+Defined in: [src/editors/editors.tsx:373](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L373)
 
 Validates the current value using the column's `validator`, if any.
 

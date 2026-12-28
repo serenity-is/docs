@@ -5,7 +5,8 @@ decide who may sign in with a password, requirements that keep a user on a setup
 record and email the changes of an account, sessions that tie the sign-in cookies to records that can be ended, and
 invitations. They are small abstractions in the `Serenity.Extensions` namespace, so an application can replace or extend
 each of them; **Serenity.Pro.Extensions** provides the stores, the pages and the settings that the StartSharp template uses,
-and the template registers them in `Startup.cs`.
+and the template registers them in `Startup.cs`, or in `Startup.Accounts.cs` in StartSharp. `AddAccountServices()`
+registers the basic ones with one call, see [Initialization and Startup](initialization.md#the-startup-class).
 
 The pages that change the security of an account are also the ones that are not available while a user is impersonated,
 see [Impersonation](authorization.md#impersonation-in-the-same-browser).
@@ -57,7 +58,7 @@ public class DirectoryPasswordChangePolicy(ITextLocalizer localizer, IDirectoryS
     }
 }
 
-// Startup.cs
+// Startup.cs, or Startup.Accounts.cs in StartSharp
 services.AddSingleton<IPasswordChangePolicy, AppServices.DirectoryPasswordChangePolicy>();
 ```
 
@@ -235,7 +236,7 @@ has to change the password.
 ## Password Hashing
 
 The passwords are not stored, only a hash of them. It is slow on purpose, so somebody who gets a copy of the users table can try only a few
-passwords in a second. `AddPasswordHashing()`, which `Startup.cs` of the templates calls, registers `IPasswordHashService` for it:
+passwords in a second. `AddPasswordHashing()`, which `AddAccountServices()` of the templates calls, registers `IPasswordHashService` for it:
 
 ```cs
 services.AddPasswordHashing();

@@ -4,7 +4,7 @@
 
 > **Draggable**(`options`): `object`
 
-Defined in: [src/core/draggable.ts:120](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L120)
+Defined in: [src/core/draggable.ts:125](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L125)
 
 Attaches lightweight mouse/touch drag handling to a container element without jQuery.
 Listens for mousedown/touchstart on `containerElement` and translates movements

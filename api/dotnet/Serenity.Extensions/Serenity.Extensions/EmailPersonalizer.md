@@ -18,9 +18,10 @@ public class EmailPersonalizer
 | [CreateForAll](EmailPersonalizer/CreateForAll.md)(…) | A copy of the message to the recipients, in their headers, e.g. for a message sent Together. It is not personalized. |
 | static [Expand](EmailPersonalizer/Expand.md)(…) | The messages that are sent for a message with the options: one to all the recipients, or one for each recipient. |
 | static [GetRecipients](EmailPersonalizer/GetRecipients.md)(…) | The recipients of a message: the ones of the options when given, or the ones in its To, Cc and Bcc headers. |
+| static [Load](EmailPersonalizer/Load.md)(…) | Reads a message that was written before, whatever the length of its headers is. MimeKit refuses one that is longer than 32 KB otherwise, which the recipients of a message to some hundred addresses are. |
 | static [SetRecipients](EmailPersonalizer/SetRecipients.md)(…) | Replaces the To, Cc and Bcc headers of a message with the recipients. |
 | static [Validate](EmailPersonalizer/Validate.md)(…) | Throws if the options can't be used together, e.g. a personalized message that is not sent Individually, which would send one recipient's values to all. |
 
 ## See Also
 
-* **Source:** *[EmailPersonalizer.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/EmailSender/EmailPersonalizer.cs)*
+* **Source:** *[EmailPersonalizer.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/common-features/src/extensions/Modules/EmailSender/EmailPersonalizer.cs)*

@@ -19,7 +19,7 @@ The save response.
 
 | exception | condition |
 | --- | --- |
-| ValidationError | The current user has no identifier, e.g. is not logged in, so the preference would be no one's. |
+| ValidationError | The current user has no identifier, e.g. is not logged in, so the preference would be no one's, or the preference is over one of the limits. |
 
 ## See Also
 

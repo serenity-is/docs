@@ -10,6 +10,10 @@ public static IServiceCollection AddAccountEvents(this IServiceCollection collec
 | --- | --- |
 | collection | The service collection. |
 
+## Remarks
+
+The "AccountEventEmails" section of the settings has the options of the emails.
+
 ## See Also
 
 * class [AccountEventServiceCollectionExtensions](../AccountEventServiceCollectionExtensions.md)

@@ -15,4 +15,4 @@ public static class AccountEventServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[AccountEventServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/66802318169817c46fc50a57aec92c0dfabd2242/common-features/src/extensions/Modules/AccountEvents/AccountEventServiceCollectionExtensions.cs)*
+* **Source:** *[AccountEventServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/9b20ef4da18b914ab19e8d0aa0b92b1381dcdf30/common-features/src/extensions/Modules/AccountEvents/AccountEventServiceCollectionExtensions.cs)*

@@ -4,4 +4,4 @@
 
 > **HeaderRenderEvent** = [`EventData`](EventData.md)\<[`ArgsColumnNode`](../interfaces/ArgsColumnNode.md), `Event`\>
 
-Defined in: [src/core/eventargs.ts:151](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L151)
+Defined in: [src/core/eventargs.ts:155](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L155)

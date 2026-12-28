@@ -4,7 +4,11 @@ A Serenity application is an ordinary ASP.NET Core application. It starts with t
 
 ## The Startup Class
 
-When you create a project from the Serene/StartSharp template, `Initialization/Startup.cs` registers the Serenity services and configures the HTTP pipeline. The important parts of `ConfigureServices` look like this:
+When you create a project from the Serene/StartSharp template, `Initialization/Startup.cs` registers the Serenity services and configures the HTTP pipeline. New projects keep some parts of the
+`Startup` class in their own files of the same folder. `Startup.DataProviders.cs` registers the [database providers](data-access/sql-connections.md). StartSharp also has `Startup.Accounts.cs` for sign-in,
+users and roles, and `Startup.OpenId.cs` for the OpenID server.
+
+Here are the important parts of `ConfigureServices`:
 
 ```cs
 public void ConfigureServices(IServiceCollection services)
@@ -25,7 +29,7 @@ public void ConfigureServices(IServiceCollection services)
     services.AddScriptBundling();
     services.AddUploadStorage();
     services.AddReporting();
-    services.AddAccountRateLimiter(); // limits the POST requests to the account actions per IP
+    services.AddAccountServices(); // the basic account services, see below
 }
 ```
 
@@ -39,8 +43,9 @@ services.AddProAccountServices()         // the basic services, the activity log
 services.AddInvitations();               // invitations to sign up by email
 ```
 
-`AddProAccountServices()` calls `AddAccountEventLog()`, `AddAccountSessionStore()`, `AddMyAccount()`, and `AddAccountServices()`, which is for
-Serene too. `AddAccountServices()` calls these, which can also be called one by one instead:
+`AddProAccountServices()` calls `AddAccountEventLog()`, `AddAccountSessionStore()`, `AddMyAccount()`, and `AddAccountServices()`.
+
+`AddAccountServices()` calls these, which can also be called one by one instead:
 
 - `AddElevationHandler()` asks for the password again before sensitive actions.
 - `AddPasswordHashing()` saves the passwords with slow hashes, which your `IUserPasswordValidator` must check too.

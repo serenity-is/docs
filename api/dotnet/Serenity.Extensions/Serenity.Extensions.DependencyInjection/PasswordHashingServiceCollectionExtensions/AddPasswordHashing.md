@@ -10,6 +10,10 @@ public static IServiceCollection AddPasswordHashing(this IServiceCollection serv
 | --- | --- |
 | services | The service collection. |
 
+## Remarks
+
+"Membership:PasswordHashIterations" in the settings changes how slow the hashes are.
+
 ## See Also
 
 * class [PasswordHashingServiceCollectionExtensions](../PasswordHashingServiceCollectionExtensions.md)

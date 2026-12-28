@@ -21,4 +21,4 @@ public static class ServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[ServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/3a58f573e72b80328379377bcf4a9880efa4c00e/src/services/RequestHandlers/Helpers/ServiceCollectionExtensions.cs)*
+* **Source:** *[ServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/f6e8fbd471acf749bf428fea3e2e6e4ed5117595/src/services/RequestHandlers/Helpers/ServiceCollectionExtensions.cs)*

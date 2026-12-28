@@ -38,6 +38,9 @@ In a typical Serene/StartSharp application you don't call it directly. The templ
 services.AddApplicationPartsFeatureToggles(Configuration);
 ```
 
+StartSharp also passes the features that are off by default, as `disableByDefault`. They are listed in
+`Startup.FeatureToggles.cs`. Turn one on in the `FeatureToggles` section of your settings.
+
 It registers the toggles as a singleton **instance** and not through a factory, because
 [AddApplicationPartsTypeSource](../api/dotnet/Serenity.Net.Web/Serenity.Extensions.DependencyInjection/ApplicationPartsServiceCollectionExtensions/AddApplicationPartsTypeSource.md)
 reads the instance from the service collection to leave out the types of the disabled features, see

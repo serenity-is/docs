@@ -33,4 +33,4 @@ Creates a new instance of the class.
 ## See Also
 
 * interface [IUploadAVScanner](../../Serenity.Net.Services/Serenity.Web/IUploadAVScanner.md)
-* **Source:** *[ClamAVUploadScanner.cs](https://github.com/serenity-is/Serenity/blob/f681c4775d515f42ae248938da92305df66f5c02/common-features/src/extensions/Modules/ClamAV/ClamAVUploadScanner.cs)*
+* **Source:** *[ClamAVUploadScanner.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/common-features/src/extensions/Modules/ClamAV/ClamAVUploadScanner.cs)*

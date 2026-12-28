@@ -4,4 +4,4 @@
 
 > **CellEvent** = [`EventData`](EventData.md)\<[`ArgsCell`](../interfaces/ArgsCell.md)\>
 
-Defined in: [src/core/eventargs.ts:146](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L146)
+Defined in: [src/core/eventargs.ts:150](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L150)

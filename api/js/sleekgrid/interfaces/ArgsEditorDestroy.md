@@ -2,7 +2,7 @@
 
 # Interface: ArgsEditorDestroy
 
-Defined in: [src/core/eventargs.ts:129](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L129)
+Defined in: [src/core/eventargs.ts:133](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L133)
 
 Payload for `onBeforeCellEditorDestroy`.
 
@@ -16,7 +16,7 @@ Payload for `onBeforeCellEditorDestroy`.
 
 > **editor**: [`Editor`](Editor.md)
 
-Defined in: [src/core/eventargs.ts:131](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L131)
+Defined in: [src/core/eventargs.ts:135](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L135)
 
 Editor instance about to be destroyed.
 

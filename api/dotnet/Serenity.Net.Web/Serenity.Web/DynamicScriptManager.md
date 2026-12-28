@@ -30,4 +30,4 @@ public class DynamicScriptManager : IDynamicScriptManager
 ## See Also
 
 * interface [IDynamicScriptManager](./IDynamicScriptManager.md)
-* **Source:** *[DynamicScriptManager.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/web/DynamicScript/DynamicScript/DynamicScriptManager.cs)*
+* **Source:** *[DynamicScriptManager.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/web/DynamicScript/DynamicScript/DynamicScriptManager.cs)*

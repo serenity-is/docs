@@ -7,11 +7,16 @@ Repository for managing user preferences.
 public class UserPreferenceRepository : BaseRepository
 ```
 
+| parameter | description |
+| --- | --- |
+| context | The request context. |
+| options | The limits, or null for the default ones. |
+
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [UserPreferenceRepository](UserPreferenceRepository/UserPreferenceRepository.md)(…) | Repository for managing user preferences. |
+| [UserPreferenceRepository](UserPreferenceRepository/UserPreferenceRepository.md)(…) | Repository for managing user preferences. (2 constructors) |
 | [Retrieve](UserPreferenceRepository/Retrieve.md)(…) | Retrieves a user preference, which is empty for a user without an identifier. |
 | [Update](UserPreferenceRepository/Update.md)(…) | Updates or deletes a user preference of the current user. |
 
@@ -24,4 +29,4 @@ public class UserPreferenceRepository : BaseRepository
 ## See Also
 
 * class [BaseRepository](../../Serenity.Net.Services/Serenity.Services/BaseRepository.md)
-* **Source:** *[UserPreferenceRepository.cs](https://github.com/serenity-is/Serenity/blob/ff90c4930dff6793b77e8f80b41b370e750ff320/common-features/src/extensions/Modules/UserPreference/UserPreferenceRepository.cs)*
+* **Source:** *[UserPreferenceRepository.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/common-features/src/extensions/Modules/UserPreference/UserPreferenceRepository.cs)*

@@ -12,6 +12,16 @@ Payload for drag lifecycle events (drag init/start/drag/end).
 
 ## Properties
 
+### cancelled?
+
+> `optional` **cancelled**: `boolean`
+
+Defined in: [src/core/eventargs.ts:31](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L31)
+
+For `onDragEnd`, whether the drag ended without a drop, so there is only something to clean up.
+
+***
+
 ### cell
 
 > **cell**: `number`
@@ -19,6 +29,16 @@ Payload for drag lifecycle events (drag init/start/drag/end).
 Defined in: [src/core/eventargs.ts:23](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L23)
 
 Cell/column index where the drag originated.
+
+***
+
+### dragHandle?
+
+> `optional` **dragHandle**: `HTMLElement`
+
+Defined in: [src/core/eventargs.ts:29](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L29)
+
+Element that was pressed, while the target of the events is the one under the pointer now.
 
 ***
 

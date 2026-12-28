@@ -15,4 +15,4 @@ public static class AccountRateLimiterServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[AccountRateLimiterServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/RateLimiting/AccountRateLimiterServiceCollectionExtensions.cs)*
+* **Source:** *[AccountRateLimiterServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/common-features/src/extensions/Modules/RateLimiting/AccountRateLimiterServiceCollectionExtensions.cs)*

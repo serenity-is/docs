@@ -50,4 +50,4 @@ public class ListRequestHandler<TRow, TListRequest, TListResponse> :
 * interface [IRow](../Serenity.Data/IRow.md)
 * class [ListRequest](./ListRequest.md)
 * class [ListResponse&lt;T&gt;](./ListResponse-1.md)
-* **Source:** *[ListRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/6144b41ef39a82d81dd7e4950b256ff86e79a141/src/services/RequestHandlers/List/ListRequestHandler.cs)*
+* **Source:** *[ListRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/services/RequestHandlers/List/ListRequestHandler.cs)*

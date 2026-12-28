@@ -58,6 +58,7 @@ public abstract class ListRequestHandlerBase<TRow, TListRequest, TListResponse> 
 | virtual [ApplyFieldEqualityFilter](ListRequestHandlerBase-3/ApplyFieldEqualityFilter.md)(…) | Applies a field equality filter, e.g. one that is passed via Request.EqualityFilter to the query. It validates field flags like DenyFiltering and NotMapped, Never, and field read permissions to check if the field is allowed to be filtered. |
 | virtual [ApplyIncludeDeletedFilter](ListRequestHandlerBase-3/ApplyIncludeDeletedFilter.md)(…) | Applies the not deleted filter to the query unless [`IncludeDeleted`](./ListRequest/IncludeDeleted.md) is true and the current user has the undelete permission for the row. Rows that do not use soft delete are always included. |
 | virtual [ApplyKeyOrder](ListRequestHandlerBase-3/ApplyKeyOrder.md)(…) | Applies the key order which is ID field ([`IIdRow`](../Serenity.Data/IIdRow.md)) |
+| virtual [ApplyPageByKey](ListRequestHandlerBase-3/ApplyPageByKey.md)(…) | Lets the query read the keys of the page before the columns of its records, see [`PageByKey`](../Serenity.Data/SqlQuery/PageByKey.md). It is called just before the query is executed. Override it and do nothing if the query of the handler can have the same ID more than once. |
 | virtual [ApplySort](ListRequestHandlerBase-3/ApplySort.md)(…) | Applies the Request.Sort order to the query. Sorts by [`GetNativeSort`](./ListRequestHandlerBase-3/GetNativeSort.md) if no sort columns are passed, or the list is empty. |
 | virtual [ApplySortBy](ListRequestHandlerBase-3/ApplySortBy.md)(…) | Applies a sort order to the query Fields with read permissions the user does not have are ignored. |
 | virtual [CreateQuery](ListRequestHandlerBase-3/CreateQuery.md)() | Creates a query instance with the dialect for current connection. |
@@ -95,4 +96,4 @@ Initializes a new instance of the class.
 * interface [IRow](../Serenity.Data/IRow.md)
 * class [ListRequest](./ListRequest.md)
 * class [ListResponse&lt;T&gt;](./ListResponse-1.md)
-* **Source:** *[ListRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/services/RequestHandlers/List/ListRequestHandlerBase.cs)*
+* **Source:** *[ListRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/services/RequestHandlers/List/ListRequestHandlerBase.cs)*

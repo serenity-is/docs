@@ -2,7 +2,7 @@
 
 # Interface: ArgsCellChange
 
-Defined in: [src/core/eventargs.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L111)
+Defined in: [src/core/eventargs.ts:115](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L115)
 
 Payload for cell-change events where the row item is known.
 
@@ -20,7 +20,7 @@ Payload for cell-change events where the row item is known.
 
 > **cell**: `number`
 
-Defined in: [src/core/eventargs.ts:107](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L107)
+Defined in: [src/core/eventargs.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L111)
 
 Cell/column index of the event cell.
 
@@ -48,7 +48,7 @@ Grid instance that emitted the event.
 
 > **item**: `any`
 
-Defined in: [src/core/eventargs.ts:113](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L113)
+Defined in: [src/core/eventargs.ts:117](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L117)
 
 Data item at `row`.
 
@@ -58,7 +58,7 @@ Data item at `row`.
 
 > **row**: `number`
 
-Defined in: [src/core/eventargs.ts:105](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L105)
+Defined in: [src/core/eventargs.ts:109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L109)
 
 Row index of the event cell.
 

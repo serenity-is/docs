@@ -361,7 +361,7 @@ Default configuration for grouping information
 
 > **get** **idField**(): `string`
 
-Defined in: [src/slick/remoteview.ts:2044](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2044)
+Defined in: [src/slick/remoteview.ts:2048](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2048)
 
 ##### Deprecated
 
@@ -379,7 +379,7 @@ The ID property name.
 
 > **addData**(`data`): `boolean`
 
-Defined in: [src/slick/remoteview.ts:1753](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1753)
+Defined in: [src/slick/remoteview.ts:1757](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1757)
 
 Adds data received from the server to the view.
 
@@ -407,7 +407,7 @@ False if the data could not be added.
 
 > **addItem**(`item`): `void`
 
-Defined in: [src/slick/remoteview.ts:1029](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1029)
+Defined in: [src/slick/remoteview.ts:1033](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1033)
 
 Adds an item to the end of the items array.
 
@@ -433,7 +433,7 @@ The item to add.
 
 > `protected` **applyResponse**(`data`): `boolean` \| `void`
 
-Defined in: [src/slick/remoteview.ts:1795](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1795)
+Defined in: [src/slick/remoteview.ts:1799](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1799)
 
 Sets the paging state and the items of the view from a response, which replace the ones it has. A view that loads its
 rows in another way, e.g. by appending them, can override it.
@@ -476,7 +476,7 @@ Begins a batch update; suspends refresh until endUpdate is called.
 
 > **collapseAllGroups**(`level?`): `void`
 
-Defined in: [src/slick/remoteview.ts:1217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1217)
+Defined in: [src/slick/remoteview.ts:1221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1221)
 
 Collapses all groups at the specified level, or all levels if not specified.
 
@@ -502,7 +502,7 @@ Optional level to collapse.
 
 > **collapseGroup**(`constArgs`): `void`
 
-Defined in: [src/slick/remoteview.ts:1262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1262)
+Defined in: [src/slick/remoteview.ts:1266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1266)
 
 Collapses a specific group.
 
@@ -528,7 +528,7 @@ Grouping key or values denoting the group path.
 
 > `protected` **createGroupItemMetadataProvider**(): `GroupItemMetadataProvider`
 
-Defined in: [src/slick/remoteview.ts:824](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L824)
+Defined in: [src/slick/remoteview.ts:828](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L828)
 
 Returns the group item metadata provider the view creates when it doesn't have one, with
 the options of the view applied. Options that are not set are not passed, so the defaults
@@ -546,7 +546,7 @@ A new group item metadata provider.
 
 > **deleteItem**(`id`): `void`
 
-Defined in: [src/slick/remoteview.ts:1039](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1039)
+Defined in: [src/slick/remoteview.ts:1043](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1043)
 
 Deletes an item by its ID.
 
@@ -572,7 +572,7 @@ The ID of the item to delete.
 
 > **destroy**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1986](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1986)
+Defined in: [src/slick/remoteview.ts:1990](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1990)
 
 Stops the view, which is what a grid does when it is destroyed: the rows it asked for that arrive after that are
 ignored, and it notifies nothing, as what it notified may not be there anymore.
@@ -609,7 +609,7 @@ Ends a batch update and refreshes the view if outermost.
 
 > **expandAllGroups**(`level?`): `void`
 
-Defined in: [src/slick/remoteview.ts:1225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1225)
+Defined in: [src/slick/remoteview.ts:1229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1229)
 
 Expands all groups at the specified level, or all levels if not specified.
 
@@ -635,7 +635,7 @@ Optional level to expand.
 
 > **expandGroup**(`constArgs`): `void`
 
-Defined in: [src/slick/remoteview.ts:1271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1271)
+Defined in: [src/slick/remoteview.ts:1275](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1275)
 
 Expands a specific group.
 
@@ -741,7 +741,7 @@ Array of grouping information.
 
 > **getGroupItemMetadataProvider**(): `GroupItemMetadataProvider`
 
-Defined in: [src/slick/remoteview.ts:2012](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2012)
+Defined in: [src/slick/remoteview.ts:2016](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2016)
 
 Gets the group item metadata provider.
 
@@ -761,7 +761,7 @@ The metadata provider.
 
 > **getGroups**(): `Group`\<`TItem`\>[]
 
-Defined in: [src/slick/remoteview.ts:1280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1280)
+Defined in: [src/slick/remoteview.ts:1284](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1284)
 
 Gets the current groups.
 
@@ -801,7 +801,7 @@ The ID property name.
 
 > **getIdxById**(`id`): `number`
 
-Defined in: [src/slick/remoteview.ts:885](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L885)
+Defined in: [src/slick/remoteview.ts:889](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L889)
 
 Gets the index of an item by its ID.
 
@@ -829,7 +829,7 @@ The index of the item, or undefined if not found.
 
 > **getItem**(`i`): `any`
 
-Defined in: [src/slick/remoteview.ts:1117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1117)
+Defined in: [src/slick/remoteview.ts:1121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1121)
 
 Gets the item at the specified row index.
 
@@ -857,7 +857,7 @@ The item at the row.
 
 > **getItemById**(`id`): `TItem`
 
-Defined in: [src/slick/remoteview.ts:924](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L924)
+Defined in: [src/slick/remoteview.ts:928](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L928)
 
 Gets an item by its ID.
 
@@ -885,7 +885,7 @@ The item with the specified ID.
 
 > **getItemByIdx**(`i`): `any`
 
-Defined in: [src/slick/remoteview.ts:876](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L876)
+Defined in: [src/slick/remoteview.ts:880](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L880)
 
 Gets an item by its index in the items array.
 
@@ -913,7 +913,7 @@ The item at the specified index.
 
 > **getItemMetadata**(`row`): `ItemMetadata`\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:1156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1156)
+Defined in: [src/slick/remoteview.ts:1160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1160)
 
 Gets metadata for the specified row.
 
@@ -941,7 +941,7 @@ The item metadata, or null.
 
 > **getItemMetadataCallback**(): (`item`, `row`) => `ItemMetadata`\<`TItem`\>
 
-Defined in: [src/slick/remoteview.ts:2028](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2028)
+Defined in: [src/slick/remoteview.ts:2032](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2032)
 
 Gets the callback for retrieving item metadata.
 
@@ -995,7 +995,7 @@ Array of all items.
 
 > **getLength**(): `number`
 
-Defined in: [src/slick/remoteview.ts:1108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1108)
+Defined in: [src/slick/remoteview.ts:1112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1112)
 
 Gets the number of rows in the view.
 
@@ -1055,7 +1055,7 @@ Object containing paging state.
 
 > **getRowById**(`id`): `number`
 
-Defined in: [src/slick/remoteview.ts:914](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L914)
+Defined in: [src/slick/remoteview.ts:918](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L918)
 
 Gets the row index for an item by its ID.
 
@@ -1083,7 +1083,7 @@ The row index of the item.
 
 > **getRowByItem**(`item`): `number`
 
-Defined in: [src/slick/remoteview.ts:904](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L904)
+Defined in: [src/slick/remoteview.ts:908](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L908)
 
 Gets the row index for an item.
 
@@ -1111,7 +1111,7 @@ The row index of the item.
 
 > **getRows**(): (`TItem` \| `Group`\<`any`\> \| `GroupTotals`\<`any`\>)[]
 
-Defined in: [src/slick/remoteview.ts:1100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1100)
+Defined in: [src/slick/remoteview.ts:1104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1104)
 
 Gets all rows in the view (including group rows and totals rows).
 
@@ -1131,7 +1131,7 @@ Array of all rows.
 
 > **getRowStripe**(`row`): `"odd"` \| `"even"`
 
-Defined in: [src/slick/remoteview.ts:1147](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1147)
+Defined in: [src/slick/remoteview.ts:1151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1151)
 
 Gets the stripe (odd / even row style) of the specified row. Without grouping, rows are
 striped by their index. While grouping, the data rows of each group are counted from the
@@ -1162,7 +1162,7 @@ The row index.
 
 > **insertItem**(`insertBefore`, `item`): `void`
 
-Defined in: [src/slick/remoteview.ts:1019](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1019)
+Defined in: [src/slick/remoteview.ts:1023](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1023)
 
 Inserts an item at the specified position.
 
@@ -1194,7 +1194,7 @@ The item to insert.
 
 > `protected` **keepServerTotals**(): `boolean`
 
-Defined in: [src/slick/remoteview.ts:1862](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1862)
+Defined in: [src/slick/remoteview.ts:1866](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1866)
 
 Whether the request that is being made keeps the server totals of the previous one instead of asking for them again,
 which is for a view whose request matches the same rows, e.g. one that loads the rows after the ones it has. It is
@@ -1210,7 +1210,7 @@ called after [setRequestPaging](#setrequestpaging), and only when the previous r
 
 > **mapIdsToRows**(`idArray`): `any`[]
 
-Defined in: [src/slick/remoteview.ts:950](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L950)
+Defined in: [src/slick/remoteview.ts:954](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L954)
 
 Maps an array of IDs to their corresponding row indices.
 
@@ -1234,7 +1234,7 @@ Array of row indices
 
 > **mapItemsToRows**(`itemArray`): `number`[]
 
-Defined in: [src/slick/remoteview.ts:933](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L933)
+Defined in: [src/slick/remoteview.ts:937](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L937)
 
 Maps an array of items to their corresponding row indices.
 
@@ -1258,7 +1258,7 @@ Array of row indices
 
 > **mapRowsToIds**(`rowArray`): `any`[]
 
-Defined in: [src/slick/remoteview.ts:967](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L967)
+Defined in: [src/slick/remoteview.ts:971](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L971)
 
 Maps an array of row indices to their corresponding item IDs.
 
@@ -1282,7 +1282,7 @@ Array of item IDs
 
 > **populate**(): `boolean`
 
-Defined in: [src/slick/remoteview.ts:1870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1870)
+Defined in: [src/slick/remoteview.ts:1874](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1874)
 
 Loads data from the server using the configured URL and parameters.
 
@@ -1302,7 +1302,7 @@ False if the operation was cancelled or no URL is configured.
 
 > **populateLock**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1993](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1993)
+Defined in: [src/slick/remoteview.ts:1997](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1997)
 
 Locks population to prevent automatic data loading.
 
@@ -1320,7 +1320,7 @@ Locks population to prevent automatic data loading.
 
 > **populateUnlock**(`skipPending?`): `void`
 
-Defined in: [src/slick/remoteview.ts:2000](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2000)
+Defined in: [src/slick/remoteview.ts:2004](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2004)
 
 Unlocks population; executes pending populate calls if any.
 
@@ -1344,7 +1344,7 @@ Unlocks population; executes pending populate calls if any.
 
 > **refresh**(): `void`
 
-Defined in: [src/slick/remoteview.ts:1589](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1589)
+Defined in: [src/slick/remoteview.ts:1593](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1593)
 
 Refreshes the view by recalculating rows and notifying changes.
 
@@ -1406,7 +1406,7 @@ The filter function to apply.
 
 > **setGrouping**(`groupingInfo`): `void`
 
-Defined in: [src/slick/remoteview.ts:834](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L834)
+Defined in: [src/slick/remoteview.ts:838](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L838)
 
 Sets the grouping configuration for the view.
 
@@ -1432,7 +1432,7 @@ Grouping information or array of grouping information.
 
 > **setGroupItemMetadataProvider**(`value`): `void`
 
-Defined in: [src/slick/remoteview.ts:2020](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2020)
+Defined in: [src/slick/remoteview.ts:2024](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2024)
 
 Sets the group item metadata provider.
 
@@ -1458,7 +1458,7 @@ The metadata provider to set.
 
 > **setItemMetadataCallback**(`value`): `void`
 
-Defined in: [src/slick/remoteview.ts:2036](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2036)
+Defined in: [src/slick/remoteview.ts:2040](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2040)
 
 Sets the callback for retrieving item metadata.
 
@@ -1590,7 +1590,7 @@ Object containing refresh hints like isFilterNarrowing, isFilterExpanding, etc.
 
 > `protected` **setRequestPaging**(`request`): `void`
 
-Defined in: [src/slick/remoteview.ts:1848](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1848)
+Defined in: [src/slick/remoteview.ts:1852](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1852)
 
 Sets the rows to skip and take of a request, which are the ones of the page to seek to. It is called after
 onSubmit, so the params are the ones of the request. A view that loads its rows in another way can override it.
@@ -1671,7 +1671,7 @@ Whether to sort in ascending order.
 
 > **sortedAddItem**(`item`): `void`
 
-Defined in: [src/slick/remoteview.ts:1054](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1054)
+Defined in: [src/slick/remoteview.ts:1058](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1058)
 
 Adds an item in sorted order.
 
@@ -1697,7 +1697,7 @@ The item to add.
 
 > **sortedUpdateItem**(`id`, `item`): `void`
 
-Defined in: [src/slick/remoteview.ts:1063](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1063)
+Defined in: [src/slick/remoteview.ts:1067](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1067)
 
 Updates an item while maintaining sorted order.
 
@@ -1729,7 +1729,7 @@ The new item data.
 
 > **syncGridCellCssStyles**(`grid`, `key`): `void`
 
-Defined in: [src/slick/remoteview.ts:1698](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1698)
+Defined in: [src/slick/remoteview.ts:1702](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1702)
 
 Syncs cell CSS styles between the grid and the data view.
 
@@ -1761,7 +1761,7 @@ The CSS style key.
 
 > **syncGridSelection**(`sleekGrid`, `preserveHidden?`, `preserveHiddenOnSelectionChange?`): `EventEmitter`\<`any`\>
 
-Defined in: [src/slick/remoteview.ts:1642](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1642)
+Defined in: [src/slick/remoteview.ts:1646](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1646)
 
 Wires the grid and the DataView together to keep row selection tied to item ids.
 This is useful since, without it, the grid only knows about rows, so if the items
@@ -1811,7 +1811,7 @@ An event that notifies when an internal list of selected row ids
 
 > **updateItem**(`id`, `item`): `void`
 
-Defined in: [src/slick/remoteview.ts:982](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L982)
+Defined in: [src/slick/remoteview.ts:986](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L986)
 
 Updates an existing item in the view.
 
@@ -1867,7 +1867,7 @@ The totals, or null when the group has no values.
 
 > `static` **findServerGroup**(`root`, `groupingKey`): [`AggregateGroup`](../interfaces/AggregateGroup.md)
 
-Defined in: [src/slick/remoteview.ts:699](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L699)
+Defined in: [src/slick/remoteview.ts:703](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L703)
 
 Finds the group of the server for the grouping key of a group of a view, by its values from the outermost group, as
 the server returns the groups by the fields of the groupings in the same order.
@@ -1898,7 +1898,7 @@ The group of the server, or null when it has none.
 
 > `static` **formatGroupValue**\<`TItem`\>(`groupingInfos`, `ctx`): `FormatterResult`
 
-Defined in: [src/slick/remoteview.ts:2061](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2061)
+Defined in: [src/slick/remoteview.ts:2065](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L2065)
 
 Formats the value of a group for its row, by the format of its grouping when it has one.
 
@@ -1932,7 +1932,7 @@ The formatter context, whose item is the group.
 
 > `static` **getAggregatesToRequest**(`aggregators`): [`AggregateBy`](../interfaces/AggregateBy.md)[]
 
-Defined in: [src/slick/remoteview.ts:796](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L796)
+Defined in: [src/slick/remoteview.ts:800](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L800)
 
 Gets what to ask the server to calculate for some aggregators, which are the ones it can calculate.
 
@@ -1954,7 +1954,7 @@ The aggregators of the totals and the groups.
 
 > `static` **getGroupByToRequest**(`groupingInfos`, `sortBy`): [`GroupBy`](../interfaces/GroupBy.md)[]
 
-Defined in: [src/slick/remoteview.ts:776](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L776)
+Defined in: [src/slick/remoteview.ts:780](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L780)
 
 Gets the groups to ask the server for the groupings of a view, which can only be by the fields, so there are none when
 one of the groupings is by a function.
@@ -1983,7 +1983,7 @@ The sort expressions of the view, which the groups of a field that is sorted des
 
 > `static` **getRequestSort**(`sortBy`, `groupingInfos`, `localSort?`): `string`[]
 
-Defined in: [src/slick/remoteview.ts:737](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L737)
+Defined in: [src/slick/remoteview.ts:741](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L741)
 
 Gets the sort of a request, which has the fields the rows are grouped by first, so the rows of a group follow each other.
 A field that is also sorted keeps its direction. It only counts for the groupings that are by a field, from the outermost.
@@ -2038,7 +2038,7 @@ Makes the value of a group the same as the key of its group of the server, which
 
 > `static` **normalizeGroupingInfos**\<`TItem`\>(`groupingInfo`, `defaults?`): [`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\>[]
 
-Defined in: [src/slick/remoteview.ts:858](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L858)
+Defined in: [src/slick/remoteview.ts:862](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L862)
 
 Gets the groupings of a view from what it is given, with the defaults of a grouping. The groupings in an array
 are replaced with their copies that have the defaults, and the array itself is returned.
@@ -2074,7 +2074,7 @@ Defaults that replace those of `groupingInfoDefaults` for this view, e.g. the
 
 > `static` **resolveLevelAndGroupingKey**(`args`): `object`
 
-Defined in: [src/slick/remoteview.ts:1238](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1238)
+Defined in: [src/slick/remoteview.ts:1242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L1242)
 
 Gets the level and the grouping key of a group from the arguments of collapseGroup and expandGroup, which are either
 its grouping key, or the values of the groups from the outermost one.

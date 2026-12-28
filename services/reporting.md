@@ -254,6 +254,9 @@ export default () => {
 A report that is not a structured one opens in its dialog with the parameters. Open the dialog yourself with
 `new ReportDialog({ reportKey, params })`.
 
+You can translate the buttons of the report dialog, the default title of report buttons and the title of the reports page
+with the `Controls.ReportDialog.*` text keys.
+
 Override `createRunner` to use a class of your own, or to set the options of the runner. Keep the ones the page gives, as they have its
 callbacks. `onReady` is called when the form is loaded, before the first run, also if a required parameter has no value yet:
 

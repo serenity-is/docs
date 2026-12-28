@@ -148,6 +148,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [GlobalEditorLock](variables/GlobalEditorLock.md)
 - [gridBreakpoints](variables/gridBreakpoints.md)
 - [gridDefaults](variables/gridDefaults.md)
+- [keepNodeAttribute](variables/keepNodeAttribute.md)
 - [~~keyCode~~](variables/keyCode.md)
 - [preClickClassName](variables/preClickClassName.md)
 

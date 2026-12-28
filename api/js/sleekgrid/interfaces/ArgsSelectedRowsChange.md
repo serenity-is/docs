@@ -2,7 +2,7 @@
 
 # Interface: ArgsSelectedRowsChange
 
-Defined in: [src/core/eventargs.ts:73](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L73)
+Defined in: [src/core/eventargs.ts:77](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L77)
 
 Payload for `onSelectedRowsChanged`.
 
@@ -16,7 +16,7 @@ Payload for `onSelectedRowsChanged`.
 
 > **caller**: `any`
 
-Defined in: [src/core/eventargs.ts:83](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L83)
+Defined in: [src/core/eventargs.ts:87](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L87)
 
 Caller token provided by the code that triggered the selection change.
 
@@ -26,7 +26,7 @@ Caller token provided by the code that triggered the selection change.
 
 > **changedSelectedRows**: `number`[]
 
-Defined in: [src/core/eventargs.ts:77](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L77)
+Defined in: [src/core/eventargs.ts:81](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L81)
 
 Rows that became selected in this change.
 
@@ -36,7 +36,7 @@ Rows that became selected in this change.
 
 > **changedUnselectedRows**: `number`[]
 
-Defined in: [src/core/eventargs.ts:79](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L79)
+Defined in: [src/core/eventargs.ts:83](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L83)
 
 Rows that became unselected in this change.
 
@@ -60,7 +60,7 @@ Grid instance that emitted the event.
 
 > **previousSelectedRows**: `number`[]
 
-Defined in: [src/core/eventargs.ts:81](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L81)
+Defined in: [src/core/eventargs.ts:85](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L85)
 
 Selected rows before the change.
 
@@ -70,6 +70,6 @@ Selected rows before the change.
 
 > **rows**: `number`[]
 
-Defined in: [src/core/eventargs.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L75)
+Defined in: [src/core/eventargs.ts:79](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L79)
 
 Currently selected row indices after the change.

@@ -13,6 +13,17 @@ with live deltas and DOM references.
 
 ## Properties
 
+### cancelled?
+
+> `optional` **cancelled**: `boolean`
+
+Defined in: [src/core/draggable.ts:34](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L34)
+
+Whether the drag ended without a drop, e.g. as the browser scrolls the page with the touch. Only clean up in
+`onDragEnd` then.
+
+***
+
 ### deltaX
 
 > **deltaX**: `number`

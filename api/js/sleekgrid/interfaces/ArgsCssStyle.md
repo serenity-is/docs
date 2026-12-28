@@ -2,7 +2,7 @@
 
 # Interface: ArgsCssStyle
 
-Defined in: [src/core/eventargs.ts:95](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L95)
+Defined in: [src/core/eventargs.ts:99](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L99)
 
 Payload for `onCellCssStylesChanged` / cell-style setter events.
 
@@ -30,7 +30,7 @@ Grid instance that emitted the event.
 
 > **hash**: [`CellStylesHash`](../type-aliases/CellStylesHash.md)
 
-Defined in: [src/core/eventargs.ts:99](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L99)
+Defined in: [src/core/eventargs.ts:103](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L103)
 
 Hash of `row -> columnId -> cssClass` describing the new styles.
 
@@ -40,6 +40,6 @@ Hash of `row -> columnId -> cssClass` describing the new styles.
 
 > **key**: `string`
 
-Defined in: [src/core/eventargs.ts:97](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L97)
+Defined in: [src/core/eventargs.ts:101](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L101)
 
 Style key/bucket name.

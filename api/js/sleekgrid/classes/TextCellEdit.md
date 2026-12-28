@@ -2,7 +2,7 @@
 
 # Class: TextCellEdit
 
-Defined in: [src/editors/editors.tsx:108](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L108)
+Defined in: [src/editors/editors.tsx:112](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L112)
 
 Text editor backed by an `<input type="text">`. Honors `editorCellNavOnLRKeys`
 for arrow-key navigation between cells.
@@ -69,7 +69,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L110)
+Defined in: [src/editors/editors.tsx:114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L114)
 
 #### Overrides
 
@@ -169,7 +169,7 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:112](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L112)
+Defined in: [src/editors/editors.tsx:116](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L116)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -279,7 +279,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L89)
+Defined in: [src/editors/editors.tsx:93](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L93)
 
 Validates the current value using the column's `validator`, if any.
 

@@ -60,6 +60,9 @@ them are generated:
 | `None` | None of them, except the ones `IncludeForeignFields` names. |
 
 `IncludeForeignFields` adds fields to the ones the selection brings, which is useful with `NameOnly` and `None`.
+
+Sergen leaves out columns that look like secrets, e.g. `PasswordHash`, `SecretKey` or `ApiKey`. Otherwise the list of
+another table would return them. Name such a column in `IncludeForeignFields` if you need it.
 `RemoveForeignFields` takes fields out, e.g. the logging fields of a foreign table, which are rarely useful in another row:
 
 ```json

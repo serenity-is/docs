@@ -19,7 +19,7 @@ public void Send(MimeMessage message, bool skipQueue = false)
 
 # IEmailSender.Send method (2 of 2)
 
-Sends the specified email message with what is known about it, e.g. to each recipient individually, see [`EmailSendOptions`](../EmailSendOptions.md). The default implementation sends the messages of [`Expand`](../EmailPersonalizer/Expand.md) one by one.
+Sends the specified email message with what is known about it, e.g. to each recipient individually, see [`EmailSendOptions`](../EmailSendOptions.md). The default implementation sends the messages of [`Expand`](../EmailPersonalizer/Expand.md) one by one, and only throws an error when none could be sent.
 
 ```csharp
 public void Send(MimeMessage message, EmailSendOptions options, bool skipQueue = false)

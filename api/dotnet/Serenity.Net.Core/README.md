@@ -461,6 +461,7 @@
 | enum [ImageScaleMode](./Serenity.Web/ImageScaleMode.md) | Thumbnail scaling modes |
 | class [ImpersonatingUserAccessor](./Serenity.Web/ImpersonatingUserAccessor.md) | Wraps an [`IUserAccessor`](./Serenity.Abstractions/IUserAccessor.md) and adds support for temporary user impersonation. |
 | interface [INamedDynamicScript](./Serenity.Web/INamedDynamicScript.md) | A dynamic script with default registration name |
+| interface [IPermissionCacheSuffix](./Serenity.Web/IPermissionCacheSuffix.md) | Optionally implemented by the scripts whose [`CacheSuffix`](./Serenity.Web/ICacheSuffix/CacheSuffix.md) depends on many permissions, so that they can be checked with a service that remembers the answers while the suffixes of several scripts are read. |
 | interface [IScriptContent](./Serenity.Web/IScriptContent.md) | Cached dynamic script content |
 | interface [IScriptName](./Serenity.Web/IScriptName.md) | Provides access to the registration name for a dynamic script |
 | class [LocalTextPackages](./Serenity.Web/LocalTextPackages.md) | Corresponds to the LocalTextPackages section of the appsettings.json file. |

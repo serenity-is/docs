@@ -4,4 +4,4 @@
 
 > **HeaderColumnEvent** = [`EventData`](EventData.md)\<[`ArgsColumn`](../interfaces/ArgsColumn.md), `Event`\>
 
-Defined in: [src/core/eventargs.ts:149](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L149)
+Defined in: [src/core/eventargs.ts:153](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L153)

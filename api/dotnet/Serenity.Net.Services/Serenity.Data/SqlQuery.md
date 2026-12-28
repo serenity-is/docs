@@ -34,6 +34,7 @@ public class SqlQuery : QueryWithParams, IFilterableQuery, IGetExpressionByName,
 | [OmitParens](SqlQuery/OmitParens.md)(…) | Sets the omit parens flag, e.g. to exclude parens. Parens are normally only included for sub queries. |
 | [OrderBy](SqlQuery/OrderBy.md)(…) | Adds a field name or an SQL expression to the ORDER BY clause. (2 methods) |
 | [OrderByFirst](SqlQuery/OrderByFirst.md)(…) | Inserts a field name or an SQL expression to the start of ORDER BY clause. |
+| [PageByKey](SqlQuery/PageByKey.md)(…) | Sets the expression of a unique key, so that a page of the query may be read in two steps in the same statement: the keys of the page first, and the columns of only the records with these keys after. Otherwise some databases read the joined tables also for all the records that are skipped or sorted. |
 | [RightJoin](SqlQuery/RightJoin.md)(…) | Adds a right join to the query. (2 methods) |
 | [Select](SqlQuery/Select.md)(…) | Adds a field name or an SQL expression to the SELECT statement. (6 methods) |
 | [SelectMany](SqlQuery/SelectMany.md)(…) | Adds field names or SQL expressions to the SELECT statement. |
@@ -55,4 +56,4 @@ public class SqlQuery : QueryWithParams, IFilterableQuery, IGetExpressionByName,
 * interface [IGetExpressionByName](./IGetExpressionByName.md)
 * interface [ISqlQuery](./ISqlQuery.md)
 * interface [ISqlQueryExtensible](./ISqlQueryExtensible.md)
-* **Source:** *[SqlQuery.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Data/FluentSql/SqlQuery.cs)*
+* **Source:** *[SqlQuery.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/services/Data/FluentSql/SqlQuery.cs)*

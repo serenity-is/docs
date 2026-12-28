@@ -28,4 +28,4 @@ public abstract class BaseDynamicDataGenerator
 
 ## See Also
 
-* **Source:** *[BaseDynamicDataGenerator.cs](https://github.com/serenity-is/Serenity/blob/88446beca303039b3d0ead2e38f6c3b940c9df86/src/web/DynamicScript/DynamicDataGenerator/BaseDynamicDataGenerator.cs)*
+* **Source:** *[BaseDynamicDataGenerator.cs](https://github.com/serenity-is/Serenity/blob/f6e8fbd471acf749bf428fea3e2e6e4ed5117595/src/web/DynamicScript/DynamicDataGenerator/BaseDynamicDataGenerator.cs)*

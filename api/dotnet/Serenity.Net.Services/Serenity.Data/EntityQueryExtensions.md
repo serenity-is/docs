@@ -15,8 +15,8 @@ public static class EntityQueryExtensions
 | static [SelectNonTableFields](EntityQueryExtensions/SelectNonTableFields.md)(…) | Adds foreign / calculated table fields in a row to the select list of a query. |
 | static [SelectTableFields](EntityQueryExtensions/SelectTableFields.md)(…) | Adds actual table fields in a row to the select list of a query. (2 methods) |
 | static [Set&lt;T&gt;](EntityQueryExtensions/Set.md)(…) | Sets all field values in a row with auto named parameters (field name prefixed with '@'). (2 methods) |
-| static [WhereEqual&lt;T&gt;](EntityQueryExtensions/WhereEqual.md)(…) | Adds all field values in a row to the where clause with equality operator and auto named parameters (field name prefixed with '@'). |
+| static [WhereEqual&lt;T&gt;](EntityQueryExtensions/WhereEqual.md)(…) | Adds all field values in a row to the where clause with equality operator and auto named parameters (field name prefixed with '@'). An assigned field with a null value matches no record, use the overload with emitIsNull to find the records without a value. (2 methods) |
 
 ## See Also
 
-* **Source:** *[EntityQueryExtensions.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/services/Entity/Extensions/EntityQueryExtensions.cs)*
+* **Source:** *[EntityQueryExtensions.cs](https://github.com/serenity-is/Serenity/blob/c8e27f7409328b37fd3b0b39bd35691b1bad6a04/src/services/Entity/Extensions/EntityQueryExtensions.cs)*

@@ -2,7 +2,7 @@
 
 # Class: LongTextCellEdit
 
-Defined in: [src/editors/editors.tsx:434](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L434)
+Defined in: [src/editors/editors.tsx:457](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L457)
 
 Detached multi-line text editor using a floating `<textarea>` overlay.
 Renders attached to `document.body` (or inline for composite editors) and
@@ -52,7 +52,7 @@ Defined in: [src/editors/editors.tsx:11](https://github.com/serenity-is/Serenity
 
 > `protected` **\_container**: `HTMLElement`
 
-Defined in: [src/editors/editors.tsx:437](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L437)
+Defined in: [src/editors/editors.tsx:460](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L460)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLTextAreaElement`
 
-Defined in: [src/editors/editors.tsx:436](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L436)
+Defined in: [src/editors/editors.tsx:459](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L459)
 
 #### Overrides
 
@@ -84,7 +84,7 @@ Defined in: [src/editors/editors.tsx:436](https://github.com/serenity-is/Serenit
 
 > `protected` **\_wrapper**: `HTMLDivElement`
 
-Defined in: [src/editors/editors.tsx:438](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L438)
+Defined in: [src/editors/editors.tsx:461](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L461)
 
 ## Methods
 
@@ -124,7 +124,7 @@ Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
 
 > **cancel**(): `void`
 
-Defined in: [src/editors/editors.tsx:505](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L505)
+Defined in: [src/editors/editors.tsx:532](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L532)
 
 Cancels editing, restoring the default value and notifying the grid.
 
@@ -138,7 +138,7 @@ Cancels editing, restoring the default value and notifying the grid.
 
 > **destroy**(): `void`
 
-Defined in: [src/editors/editors.tsx:529](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L529)
+Defined in: [src/editors/editors.tsx:556](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L556)
 
 Removes the editor input from the DOM.
 
@@ -194,7 +194,7 @@ Raw string value from the input.
 
 > **handleKeyDown**(`e`): `void`
 
-Defined in: [src/editors/editors.tsx:471](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L471)
+Defined in: [src/editors/editors.tsx:494](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L494)
 
 Handles overlay-specific keys: Ctrl+Enter to save, Esc to cancel, Tab/Shift+Tab
 to navigate cells, and optionally Left/Right to navigate when at string bounds.
@@ -217,7 +217,7 @@ Keyboard event from the textarea.
 
 > **hide**(): `void`
 
-Defined in: [src/editors/editors.tsx:511](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L511)
+Defined in: [src/editors/editors.tsx:538](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L538)
 
 Hides the detached overlay wrapper.
 
@@ -231,7 +231,7 @@ Hides the detached overlay wrapper.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:440](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L440)
+Defined in: [src/editors/editors.tsx:463](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L463)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -295,7 +295,7 @@ Row data item whose field is being edited.
 
 > **position**(`position`): `void`
 
-Defined in: [src/editors/editors.tsx:524](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L524)
+Defined in: [src/editors/editors.tsx:551](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L551)
 
 Positions the detached overlay relative to the cell bounds.
 
@@ -317,7 +317,7 @@ Pixel bounds of the target cell.
 
 > **save**(): `void`
 
-Defined in: [src/editors/editors.tsx:498](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L498)
+Defined in: [src/editors/editors.tsx:525](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L525)
 
 Commits the current textarea value via the grid.
 
@@ -377,7 +377,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **show**(): `void`
 
-Defined in: [src/editors/editors.tsx:516](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L516)
+Defined in: [src/editors/editors.tsx:543](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L543)
 
 Shows the detached overlay wrapper.
 
@@ -391,7 +391,7 @@ Shows the detached overlay wrapper.
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L89)
+Defined in: [src/editors/editors.tsx:93](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L93)
 
 Validates the current value using the column's `validator`, if any.
 

@@ -52,4 +52,4 @@ WKHtmlToPdf converter class.
 ## See Also
 
 * interface [IHtmlToPdfOptions](../../Serenity.Net.Services/Serenity.Reporting/IHtmlToPdfOptions.md)
-* **Source:** *[WKHtmlToPdf.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Reporting/WKHtmlToPdf.cs)*
+* **Source:** *[WKHtmlToPdf.cs](https://github.com/serenity-is/Serenity/blob/c2b62e38c091d8e2f4fd13be7a6f660d149638b9/src/web/Reporting/WKHtmlToPdf.cs)*

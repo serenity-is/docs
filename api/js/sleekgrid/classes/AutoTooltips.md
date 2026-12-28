@@ -39,7 +39,7 @@ Partial options merged with [AutoTooltips.defaults](#defaults).
 
 > **pluginName**: `string` = `"AutoTooltips"`
 
-Defined in: [src/plugins/autotooltips.ts:104](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L104)
+Defined in: [src/plugins/autotooltips.ts:113](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L113)
 
 Plugin name for lookup via `grid.getPluginByName()`.
 
@@ -53,7 +53,7 @@ Plugin name for lookup via `grid.getPluginByName()`.
 
 > `readonly` `static` **defaults**: [`AutoTooltipsOptions`](../interfaces/AutoTooltipsOptions.md)
 
-Defined in: [src/plugins/autotooltips.ts:37](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L37)
+Defined in: [src/plugins/autotooltips.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L40)
 
 Default option values.
 
@@ -63,7 +63,7 @@ Default option values.
 
 > **destroy**(): `void`
 
-Defined in: [src/plugins/autotooltips.ts:61](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L61)
+Defined in: [src/plugins/autotooltips.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L64)
 
 Detaches handlers installed by [AutoTooltips.init](#init).
 
@@ -81,7 +81,7 @@ Detaches handlers installed by [AutoTooltips.init](#init).
 
 > **init**(`grid`): `void`
 
-Defined in: [src/plugins/autotooltips.ts:48](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L48)
+Defined in: [src/plugins/autotooltips.ts:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L51)
 
 Attaches overflow-tooltip handlers based on current options.
 

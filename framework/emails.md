@@ -24,11 +24,13 @@ The sender reads the `SmtpSettings` section:
 | --- | --- | --- |
 | `Host` | | The SMTP server. Without one, the messages are written to the pickup folder. |
 | `Port` | | The port of the SMTP server. |
-| `SecureSocket` | `Auto` | The `SecureSocketOptions` to connect with, e.g. `StartTlsWhenAvailable`. |
+| `SecureSocket` | `Auto` | The `SecureSocketOptions` to connect with, e.g. `StartTls` or `SslOnConnect`. |
 | `Username` / `Password` | | Authenticates with the server when a username is set. |
 | `From` | | The default sender address of the messages that have none. |
 | `PickupPath` | `App_Data/Mail` | The folder, relative to the content root, that the messages are written to when there is no `Host`. |
 | `AutoUseQueue` | `false` | Puts the messages in the [email queue](#the-email-queue) of the application instead of sending them. |
+
+Older templates had a `UseSsl` setting, which has no effect. If you turned it on, you get a warning. Use `SecureSocket` instead.
 
 - An application that sets no `Host`, e.g. one in development, finds the sent messages as `.eml` files in the pickup folder,
   which a mail client opens. The file name is the time of the message with its milliseconds and a random suffix, so two
@@ -131,6 +133,19 @@ The default implementation of `Send` and `Enqueue` expands the message with
 the message for each recipient, gives each copy a Message-ID of its own, and returns one message to all the recipients for
 `Together`. A class that implements the interface without overriding the new overload keeps working: the default
 implementation calls its own `Send(message)` or `Enqueue(message)` for each part.
+
+When a message sent individually can't reach a recipient, the others still get theirs. Set `Failed` to learn who didn't:
+
+```cs
+emailSender.Send("Our new branch is open", body, null, new EmailSendOptions
+{
+    DeliveryMode = EmailDeliveryMode.Individually,
+    Recipients = [new("a@example.com"), new("b@example.com")],
+    Failed = (message, exception) => logger.LogError(exception, "Could not send to {To}", message.To)
+});
+```
+
+If nobody gets the message, `Send` throws the error instead. The email queue, which sends later, doesn't call `Failed`.
 
 ## Personalized Emails
 

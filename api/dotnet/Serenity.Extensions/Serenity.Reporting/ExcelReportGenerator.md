@@ -18,4 +18,4 @@ public static class ExcelReportGenerator
 
 ## See Also
 
-* **Source:** *[ExcelReportGenerator.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/common-features/src/extensions/Modules/Reporting/DataReport/ExcelReportGenerator.cs)*
+* **Source:** *[ExcelReportGenerator.cs](https://github.com/serenity-is/Serenity/blob/c57ca81fde7147e85fcbe551edeb416689c627c5/common-features/src/extensions/Modules/Reporting/DataReport/ExcelReportGenerator.cs)*

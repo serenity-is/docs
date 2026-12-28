@@ -23,6 +23,10 @@ The next number and its serial representation.
 | --- | --- |
 | ValidationError | The requested length is shorter than the prefix, or longer than 100. |
 
+## Remarks
+
+The number is not reserved: two users that ask at the same time get the same one, so the field should have a unique index, or the number should be given while the record is saved.
+
 ## See Also
 
 * class [GetNextNumberResponse](../GetNextNumberResponse.md)

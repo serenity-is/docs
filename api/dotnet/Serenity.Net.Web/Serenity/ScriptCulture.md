@@ -36,4 +36,4 @@ public class ScriptCulture
 
 ## See Also
 
-* **Source:** *[ScriptCulture.cs](https://github.com/serenity-is/Serenity/blob/57fcdff93bb631e41a5563937cceee16300565d9/src/web/Common/ScriptCulture.cs)*
+* **Source:** *[ScriptCulture.cs](https://github.com/serenity-is/Serenity/blob/418551216395f8e2b548a85d1c17cbe77fde26ac/src/web/Common/ScriptCulture.cs)*

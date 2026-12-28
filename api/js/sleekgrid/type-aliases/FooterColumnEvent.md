@@ -4,4 +4,4 @@
 
 > **FooterColumnEvent** = [`HeaderColumnEvent`](HeaderColumnEvent.md)
 
-Defined in: [src/core/eventargs.ts:152](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L152)
+Defined in: [src/core/eventargs.ts:156](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L156)

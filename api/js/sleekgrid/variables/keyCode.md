@@ -4,7 +4,7 @@
 
 > `const` **keyCode**: `object`
 
-Defined in: [src/core/event.ts:335](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L335)
+Defined in: [src/core/event.ts:337](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L337)
 
 Legacy key-code constants.
 

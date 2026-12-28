@@ -24,6 +24,7 @@ public static class Validation
 | const [UserPasswordNotChangeable](TextKeys.Validation/UserPasswordNotChangeable.md) | The password of this user can't be changed here, as it isn't managed by this application. |
 | static class [ListExport](TextKeys.Validation.ListExport.md) | The text keys under "Validation.ListExport". |
 | static class [PermissionGrant](TextKeys.Validation.PermissionGrant.md) | The text keys under "Validation.PermissionGrant". |
+| static class [UserPreference](TextKeys.Validation.UserPreference.md) | The text keys under "Validation.UserPreference". |
 
 ## See Also
 

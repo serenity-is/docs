@@ -2,7 +2,7 @@
 
 # Class: IntegerCellEdit
 
-Defined in: [src/editors/editors.tsx:126](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L126)
+Defined in: [src/editors/editors.tsx:136](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L136)
 
 Integer editor extending [TextCellEdit](TextCellEdit.md). Serializes to `number` and
 validates that the input is a valid integer.
@@ -67,11 +67,41 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:110](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L110)
+Defined in: [src/editors/editors.tsx:114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L114)
 
 #### Inherited from
 
 [`TextCellEdit`](TextCellEdit.md).[`_input`](TextCellEdit.md#_input)
+
+***
+
+### AllowEmptyValue
+
+> `static` **AllowEmptyValue**: `boolean` = `false`
+
+Defined in: [src/editors/editors.tsx:139](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L139)
+
+When `true`, empty input is valid, and serializes to empty string rather than `0`.
+
+***
+
+### parse()
+
+> `static` **parse**: (`text`) => `number` = `parseWholeNumber`
+
+Defined in: [src/editors/editors.tsx:141](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L141)
+
+Reads the text of the editor. Returns `NaN` for a text that isn't a number.
+
+#### Parameters
+
+##### text
+
+`string`
+
+#### Returns
+
+`number`
 
 ## Methods
 
@@ -167,7 +197,7 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:112](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L112)
+Defined in: [src/editors/editors.tsx:116](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L116)
 
 Creates and attaches the editor DOM; called by the constructor.
 
@@ -231,7 +261,7 @@ Row data item whose field is being edited.
 
 > **serializeValue**(): `any`
 
-Defined in: [src/editors/editors.tsx:128](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L128)
+Defined in: [src/editors/editors.tsx:143](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L143)
 
 Serializes the current input value for commit.
 
@@ -277,7 +307,7 @@ Value to set; `null`/`undefined` becomes empty string.
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
 
-Defined in: [src/editors/editors.tsx:132](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L132)
+Defined in: [src/editors/editors.tsx:149](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L149)
 
 Validates the current value using the column's `validator`, if any.
 

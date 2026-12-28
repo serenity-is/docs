@@ -53,7 +53,7 @@ These operate on the row's **assigned fields** (assignment tracking), so only th
 [EntityQueryExtensions](../../api/dotnet/Serenity.Net.Services/Serenity.Data/EntityQueryExtensions.md) provides fluent helpers for building queries from a row:
 
 - `WhereEqual(row)` — adds all assigned field values to the WHERE clause with equality. A field that is set to `null` matches no record, as nothing
-  is equal to `NULL` in SQL. Use `fld.Name.IsNull()` for these.
+  is equal to `NULL` in SQL. Use `WhereEqual(row, emitIsNull: true)` to find the records without a value.
 - `Set(row)` — sets all assigned field values (for `SqlUpdate`/`SqlInsert`).
 - `SelectTableFields(row)` — selects the row's actual table fields.
 

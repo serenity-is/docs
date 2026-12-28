@@ -68,6 +68,8 @@
   You can change them in `ExcelExport` and [`UserPreferences`](../grids/persisting_settings.md).
 - The ClamAV scan takes files up to 100 MB instead of 25 MB, and no longer waits forever for a server that doesn't answer. See
   `MaxStreamSize` and `TimeoutSeconds` in [Antivirus](../av.md).
+- `WhereEqual(row, emitIsNull: true)` finds the records without a value for the fields that you set to `null`. See
+  [Query Building Helpers](../framework/data-access/entity-crud.md#query-building-helpers).
 - You can translate the buttons of the report dialog and the title of the reports page.
 - Your save, delete and undelete behaviors can implement `IRequestEndBehavior` to clean up at the end of each request, also when it fails.
   See [Service Behaviors](../services/behaviors.md#behavior-interfaces).

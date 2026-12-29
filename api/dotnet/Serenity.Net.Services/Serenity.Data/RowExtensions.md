@@ -17,9 +17,10 @@ public static class RowExtensions
 | static [FindFieldByPropertyName](RowExtensions/FindFieldByPropertyName.md)(…) | Finds a field by its C# property name. |
 | static [FindFieldByPropertyOrFieldName](RowExtensions/FindFieldByPropertyOrFieldName.md)(…) | Finds a field by its C# property name, falling back to its column or field name. |
 | static [FindFieldByPublicName](RowExtensions/FindFieldByPublicName.md)(…) | Finds a field by its public name: its C# property name, or its field name when it has no corresponding property. |
+| static [FindFieldByRequestName](RowExtensions/FindFieldByRequestName.md)(…) | Finds a field by a name that comes from a request. It is the same as [`FindFieldByPublicName`](./RowExtensions/FindFieldByPublicName.md), or as [`FindFieldByPropertyOrFieldName`](./RowExtensions/FindFieldByPropertyOrFieldName.md) if [`AllowFieldNamesInRequests`](./EntitySettings/AllowFieldNamesInRequests.md) is on. |
 | static [GetFields](RowExtensions/GetFields.md)(…) | Gets the fields. |
 | static [GetIdField](RowExtensions/GetIdField.md)(…) | Returns Row's IdField. If row's IdField is null it throws. |
 
 ## See Also
 
-* **Source:** *[RowExtensions.cs](https://github.com/serenity-is/Serenity/blob/e229a31867e6332a8e9332cdb032ca8f6c24f2a2/src/services/Entity/Extensions/RowExtensions.cs)*
+* **Source:** *[RowExtensions.cs](https://github.com/serenity-is/Serenity/blob/65f98a384a482081d5ceb3c18fbda0bb830557ad/src/services/Entity/Extensions/RowExtensions.cs)*

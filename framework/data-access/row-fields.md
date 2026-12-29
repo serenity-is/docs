@@ -81,6 +81,24 @@ var field2 = row.FindFieldByPropertyOrFieldName("SomeProperty");
 
 Row serialization, SQL generation, request handlers, lookup / upload, projections, validation and dynamic script call sites all go through these helpers, so a field can no longer be found by one part of the framework and missed by another.
 
+### Column Names in Requests
+
+Say you have a property named `CustomerName` that maps to a `customer_name` column. List requests and rows in JSON accept only `CustomerName`.
+
+Your application may have stored criteria, reports or scripts that use `customer_name`. Turn on [EntitySettings.AllowFieldNamesInRequests](../../api/dotnet/Serenity.Net.Services/Serenity.Data/EntitySettings/AllowFieldNamesInRequests.md) (10.24.1+) to accept both names. It is off by default. Set it once, when your application starts:
+
+```cs
+Serenity.Data.EntitySettings.AllowFieldNamesInRequests = true;
+```
+
+The permissions and flags of a field are still checked. But your own code may compare the names in a request with property names. Such code won't recognize a column name.
+
+To look up a name that comes from a request, use [FindFieldByRequestName](../../api/dotnet/Serenity.Net.Services/Serenity.Data/RowExtensions/FindFieldByRequestName.md). It follows this setting:
+
+```cs
+var field = row.FindFieldByRequestName(name);
+```
+
 ## Sensitive Field Protection
 
 A forgotten `[MinSelectLevel(SelectLevel.Never)]`, `[Insertable(false)]` or `[Updatable(false)]` annotation could leak secrets (password hashes, tokens, API keys) in retrieve/list responses, or allow clients to mass assign them. To prevent this, `RowFieldsBase` detects fields whose property or column names look sensitive (password hash/salt, secrets, API keys, tokens, 2FA data, connection strings, etc.) and synthesizes the following attributes automatically, **only when the matching attribute was not set explicitly**, so you can still override them:

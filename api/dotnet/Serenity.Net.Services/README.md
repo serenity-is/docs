@@ -80,6 +80,7 @@
 | static class [EntityFieldExtensions](./Serenity.Data/EntityFieldExtensions.md) | Contains static extension methods for Field objects. |
 | class [EntityNotesAttribute](./Serenity.Data/EntityNotesAttribute.md) | Indicates whether the records of the entity have notes, a conversation of the users about a record, e.g. in the Notes tab of its dialog: with no argument or true, they have, and with false, they have not. The configuration of the notes can still include or exclude an entity whatever its attribute says. This feature is only available in premium app. |
 | static class [EntityQueryExtensions](./Serenity.Data/EntityQueryExtensions.md) | Extensions for objects implementing the [`IFilterableQuery`](./Serenity.Data/IFilterableQuery.md) interface. |
+| static class [EntitySettings](./Serenity.Data/EntitySettings.md) | Global settings for entities. |
 | static class [EntitySqlHelper](./Serenity.Data/EntitySqlHelper.md) | Contains extension methods to query entities directly. |
 | static class [EntitySqlQueryExtensions](./Serenity.Data/EntitySqlQueryExtensions.md) | Extensions for [`SqlQuery`](./Serenity.Data/SqlQuery.md) related to entities. |
 | static class [EntitySqlQueryProjection](./Serenity.Data/EntitySqlQueryProjection.md) | Extensions for SQL query projections. |

@@ -158,7 +158,9 @@ public class ListRequest : ServiceRequest
 }
 ```
 
-Column names used here should be Property names of corresponding fields. Expressions are not accepted. E.g. this won't work!:
+Use the property names of the fields here, not their database column names. This also applies to `ContainsField`, `EqualityFilter`, `Criteria` and `DistinctFields`. If your application has to send column names, see [Column Names in Requests](../framework/data-access/row-fields.md#column-names-in-requests).
+
+Expressions are not accepted. E.g. this won't work!:
 
 ```cs
 CustomerService.List(connection, new ListRequest

@@ -32,6 +32,7 @@ public class RowFieldsBase : Collection<Field>, IAlias, IHasDialect, IHaveJoins
 | [FindFieldByPropertyName](RowFieldsBase/FindFieldByPropertyName.md)(…) | Finds a field by its C# property name. |
 | [FindFieldByPropertyOrFieldName](RowFieldsBase/FindFieldByPropertyOrFieldName.md)(…) | Finds a field by its C# property name, falling back to its column or field name. |
 | [FindFieldByPublicName](RowFieldsBase/FindFieldByPublicName.md)(…) | Finds a field by its public name: its C# property name, or its field name when it has no corresponding property. |
+| [FindFieldByRequestName](RowFieldsBase/FindFieldByRequestName.md)(…) | Finds a field by a name that comes from a request. It is the same as [`FindFieldByPublicName`](./RowFieldsBase/FindFieldByPublicName.md), or as [`FindFieldByPropertyOrFieldName`](./RowFieldsBase/FindFieldByPropertyOrFieldName.md) if [`AllowFieldNamesInRequests`](./EntitySettings/AllowFieldNamesInRequests.md) is on. |
 | [GetFieldsByAttribute](RowFieldsBase/GetFieldsByAttribute.md)(…) | Gets the fields that have an attribute of the specified type. |
 | [GetFieldsByAttribute&lt;TAttr&gt;](RowFieldsBase/GetFieldsByAttribute.md)() | Gets the fields that have an attribute of the specified type. |
 | [Initialize](RowFieldsBase/Initialize.md)(…) | Initializes the specified annotations. |
@@ -58,4 +59,4 @@ public class RowFieldsBase : Collection<Field>, IAlias, IHasDialect, IHaveJoins
 * interface [IHaveJoins](./IHaveJoins.md)
 * class [Field](./Field.md)
 * interface [IHasDialect](./IHasDialect.md)
-* **Source:** *[RowFieldsBase.cs](https://github.com/serenity-is/Serenity/blob/f6e8fbd471acf749bf428fea3e2e6e4ed5117595/src/services/Entity/Row/RowFieldsBase.cs)*
+* **Source:** *[RowFieldsBase.cs](https://github.com/serenity-is/Serenity/blob/65f98a384a482081d5ceb3c18fbda0bb830557ad/src/services/Entity/Row/RowFieldsBase.cs)*

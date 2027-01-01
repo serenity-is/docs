@@ -2,7 +2,7 @@
 
 # Function: tryGet()
 
-> **tryGet**(`aggKey`): [`IAggregatorConstructor`](../../../../interfaces/IAggregatorConstructor.md)
+> **tryGet**(`aggKey`): [`IAggregatorConstructor`](../../../../interfaces/IAggregatorConstructor.md) \| `undefined`
 
 Defined in: [src/slick/aggregatortyperegistry.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts)
 
@@ -12,12 +12,12 @@ Tries to get an aggregator constructor by its SummaryType or unique key.
 
 ### aggKey
 
-The SummaryType enum value or the unique key of the aggregator (like 'sum', 'avg', etc.)
+`string` \| [`SummaryType`](../../../../enumerations/SummaryType.md)
 
-`string` | [`SummaryType`](../../../../enumerations/SummaryType.md)
+The SummaryType enum value or the unique key of the aggregator (like 'sum', 'avg', etc.)
 
 ## Returns
 
-[`IAggregatorConstructor`](../../../../interfaces/IAggregatorConstructor.md)
+[`IAggregatorConstructor`](../../../../interfaces/IAggregatorConstructor.md) \| `undefined`
 
 The corresponding aggregator constructor, or undefined if not found.

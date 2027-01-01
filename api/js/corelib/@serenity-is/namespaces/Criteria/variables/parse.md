@@ -2,15 +2,31 @@
 
 # Variable: parse()
 
-> `const` **parse**: \{(`expression`, `params?`): `any`[]; (`strings`, ...`values`): `any`[]; \} = `parseCriteria`
+> `const` **parse**: \{ (`expression`, `params?`): `any`[]; (`strings`, ...`values`): `any`[]; \} = `parseCriteria`
 
 Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Alias for [parseCriteria](../../../../functions/parseCriteria.md) — parses a criteria expression string or tagged template.
 
+## Remarks
+
+Accepts either `"A >= @p1"` with a params object, or a tagged template
+`` Criteria.parse`A >= ${value}` ``. See [parseCriteria](../../../../functions/parseCriteria.md) for details.
+
+## Examples
+
+```ts
+Criteria.parse("A >= @p1 and B < @p2", { p1: 5, p2: 4 });
+```
+
+```ts
+let a = 5, b = 4;
+Criteria.parse`A >= ${a} and B < ${b}`;`
+```
+
 ## Call Signature
 
-> (`expression`, `params?`): `any`[]
+> **parse**(`expression`, `params?`): `any`[]
 
 Parses a criteria expression string to Serenity criteria array format.
 
@@ -42,12 +58,12 @@ via a shunting-yard pass; string literals use single quotes with `''` escaping.
 ### Example
 
 ```ts
-`parseCriteria('A >= @p1 and B < @p2', { p1: 5, p2: 4 }) // [[[a], '>=' 5], 'and', [[b], '<', 4]]`
+parseCriteria('A >= @p1 and B < @p2', { p1: 5, p2: 4 }) // [[[a], '>=' 5], 'and', [[b], '<', 4]]
 ```
 
 ## Call Signature
 
-> (`strings`, ...`values`): `any`[]
+> **parse**(`strings`, ...`values`): `any`[]
 
 Parses a tagged-template criteria expression to Serenity criteria array format.
 
@@ -81,20 +97,4 @@ parameter dictionaries and SQL-injection-prone concatenation.
 ```ts
 let a = 5, b = 4;
 parseCriteria`A >= ${a} and B < ${b}`; // [[["A"], ">=", 5], "and", [["B"], "<", 4]]
-```
-
-## Remarks
-
-Accepts either `"A >= @p1"` with a params object, or a tagged template
-`` Criteria.parse`A >= ${value}` ``. See [parseCriteria](../../../../functions/parseCriteria.md) for details.
-
-## Examples
-
-```ts
-Criteria.parse("A >= @p1 and B < @p2", { p1: 5, p2: 4 });
-```
-
-```ts
-let a = 5, b = 4;
-Criteria.parse`A >= ${a} and B < ${b}`;`
 ```

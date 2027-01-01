@@ -11,16 +11,6 @@ viewport and footer row in the main band without pinning or frozen panes.
 
 - [`LayoutEngine`](../interfaces/LayoutEngine.md)
 
-## Constructors
-
-### Constructor
-
-> **new BasicLayout**(): `BasicLayout`
-
-#### Returns
-
-`BasicLayout`
-
 ## Properties
 
 ### host

@@ -41,7 +41,7 @@ Whether [IEventData.preventDefault](#preventdefault) has been called.
 
 ### nativeEvent
 
-> **nativeEvent**: `TEvent`
+> **nativeEvent**: `TEvent` \| `null` \| `undefined`
 
 The wrapped native DOM event, if any.
 

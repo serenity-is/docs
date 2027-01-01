@@ -8,7 +8,9 @@ Full grid surface exposed to plugins, editors and external code.
 
 ## Extends
 
-- [`CellNavigation`](CellNavigation.md).[`EditorHost`](EditorHost.md).[`GridPluginHost`](GridPluginHost.md)
+- [`CellNavigation`](CellNavigation.md)
+- [`EditorHost`](EditorHost.md)
+- [`GridPluginHost`](GridPluginHost.md)
 
 ## Type Parameters
 
@@ -137,18 +139,6 @@ Fired after columns are reordered. [ArgsGrid](ArgsGrid.md) payload.
 > `readonly` **onColumnsResized**: [`EventEmitter`](../classes/EventEmitter.md)\<[`ArgsGrid`](ArgsGrid.md)\>
 
 Fired after columns are resized. [ArgsGrid](ArgsGrid.md) payload.
-
-***
-
-### onCompositeEditorChange
-
-> **onCompositeEditorChange**: [`EventEmitter`](../classes/EventEmitter.md)\<`any`\>
-
-Emits when a composite-editor field value changes; editors forward changes through this.
-
-#### Inherited from
-
-[`EditorHost`](EditorHost.md).[`onCompositeEditorChange`](EditorHost.md#oncompositeeditorchange)
 
 ***
 
@@ -510,6 +500,8 @@ Commits the current edit, running validation.
 
 ##### opt?
 
+`object`
+
 Options; set `{ forceValueChange: true }` to force `onCellChange` even when the value did not appear to change.
 
 ###### forceValueChange?
@@ -622,6 +614,8 @@ Gets the scrollable canvas node that is active for the given event target.
 
 ##### e?
 
+`object`
+
 Optional event target hint for viewport disambiguation.
 
 ###### target
@@ -631,22 +625,6 @@ Optional event target hint for viewport disambiguation.
 #### Returns
 
 `HTMLElement`
-
-***
-
-### getActiveCell()
-
-> **getActiveCell**(): [`RowCell`](RowCell.md)
-
-Returns the currently active cell, or `null` when no cell is active.
-
-#### Returns
-
-[`RowCell`](RowCell.md)
-
-#### Inherited from
-
-[`EditorHost`](EditorHost.md).[`getActiveCell`](EditorHost.md#getactivecell)
 
 ***
 
@@ -671,6 +649,8 @@ Gets the viewport node that is active for the given event target.
 #### Parameters
 
 ##### e?
+
+`object`
 
 Optional event target hint for viewport disambiguation.
 
@@ -698,13 +678,13 @@ Returns all columns in the grid, including hidden ones; order may differ from vi
 
 ### getCanvases()
 
-> **getCanvases**(): `any`
+> **getCanvases**(): `any` \| `HTMLElement`[]
 
 Returns the grid's canvas elements (one per viewport when frozen rows/cols are used).
 
 #### Returns
 
-`any`
+`any` \| `HTMLElement`[]
 
 ***
 
@@ -790,11 +770,11 @@ Row/cell indexes.
 
 ##### cell
 
-> **cell**: `number`
+`number`
 
 ##### row
 
-> **row**: `number`
+`number`
 
 ***
 
@@ -846,11 +826,11 @@ Row/cell indexes.
 
 ##### cell
 
-> **cell**: `number`
+`number`
 
 ##### row
 
-> **row**: `number`
+`number`
 
 ***
 
@@ -910,19 +890,19 @@ Box with `top`, `right`, `bottom`, `left` in pixels.
 
 ##### bottom
 
-> **bottom**: `number`
+`number`
 
 ##### left
 
-> **left**: `number`
+`number`
 
 ##### right
 
-> **right**: `number`
+`number`
 
 ##### top
 
-> **top**: `number`
+`number`
 
 ***
 
@@ -1013,6 +993,8 @@ Gets the index of a column by its id.
 Column id.
 
 ##### opt?
+
+`object`
 
 When `opt.inAll` is `true`, searches all columns; otherwise only visible columns.
 
@@ -1138,11 +1120,11 @@ Returns the currently displayed scrollbar dimensions (accounts for auto-hiding e
 
 ##### height
 
-> **height**: `number`
+`number`
 
 ##### width
 
-> **width**: `number`
+`number`
 
 ***
 
@@ -1155,22 +1137,6 @@ Returns the edit controller that manages the active editor lock.
 #### Returns
 
 [`EditController`](EditController.md)
-
-***
-
-### getEditorFactory()
-
-> **getEditorFactory**(): [`EditorFactory`](EditorFactory.md)
-
-Resolves the editor factory for a given column/row.
-
-#### Returns
-
-[`EditorFactory`](EditorFactory.md)
-
-#### Inherited from
-
-[`EditorHost`](EditorHost.md).[`getEditorFactory`](EditorHost.md#geteditorfactory)
 
 ***
 
@@ -1208,9 +1174,9 @@ Returns the footer row cell element for the given column.
 
 ##### columnIdOrIdx
 
-Column id or visible index.
+`string` \| `number`
 
-`string` | `number`
+Column id or visible index.
 
 #### Returns
 
@@ -1320,9 +1286,9 @@ Returns the header cell element for the given column.
 
 ##### columnIdOrIdx
 
-Column id or visible index.
+`string` \| `number`
 
-`string` | `number`
+Column id or visible index.
 
 #### Returns
 
@@ -1352,9 +1318,9 @@ Returns the header-row cell element for the given column.
 
 ##### columnIdOrIdx
 
-Column id or visible index.
+`string` \| `number`
 
-`string` | `number`
+Column id or visible index.
 
 #### Returns
 
@@ -1383,32 +1349,6 @@ Returns the current grid options.
 #### Returns
 
 [`GridOptions`](GridOptions.md)\<`TItem`\>
-
-***
-
-### getPluginByName()
-
-> **getPluginByName**(`name`): [`GridPlugin`](GridPlugin.md)
-
-Retrieves a plugin by its [GridPlugin.pluginName](GridPlugin.md#pluginname).
-
-#### Parameters
-
-##### name
-
-`string`
-
-Plugin name to look up.
-
-#### Returns
-
-[`GridPlugin`](GridPlugin.md)
-
-The plugin instance, or `null`/`undefined` when not found.
-
-#### Inherited from
-
-[`GridPluginHost`](GridPluginHost.md).[`getPluginByName`](GridPluginHost.md#getpluginbyname)
 
 ***
 
@@ -1503,11 +1443,11 @@ Returns the native scrollbar width/height for the grid, measured from the layout
 
 ##### height
 
-> **height**: `number`
+`number`
 
 ##### width
 
-> **width**: `number`
+`number`
 
 ***
 
@@ -1821,290 +1761,6 @@ Visible column index.
 
 ***
 
-### navigate()
-
-> **navigate**(`dir`): `boolean`
-
-Navigate the active cell in the specified direction.
-
-#### Parameters
-
-##### dir
-
-[`CellNavigationDirection`](../type-aliases/CellNavigationDirection.md)
-
-Navigation direction.
-
-#### Returns
-
-`boolean`
-
-Whether navigation resulted in a change of the active cell.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigate`](CellNavigation.md#navigate)
-
-***
-
-### navigateBottom()
-
-> **navigateBottom**(): `void`
-
-Moves the active cell to the last row of the data set.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateBottom`](CellNavigation.md#navigatebottom)
-
-***
-
-### navigateDown()
-
-> **navigateDown**(): `boolean`
-
-Moves the active cell one row down.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed, `false` if already at the bottom or blocked.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateDown`](CellNavigation.md#navigatedown)
-
-***
-
-### navigateLeft()
-
-> **navigateLeft**(): `boolean`
-
-Moves the active cell one column to the left.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateLeft`](CellNavigation.md#navigateleft)
-
-***
-
-### navigateNext()
-
-> **navigateNext**(): `boolean`
-
-Moves the active cell to the next focusable cell (row-major order, wrapping rows).
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateNext`](CellNavigation.md#navigatenext)
-
-***
-
-### navigatePageDown()
-
-> **navigatePageDown**(): `void`
-
-Scrolls one page down and moves the active cell accordingly.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigatePageDown`](CellNavigation.md#navigatepagedown)
-
-***
-
-### navigatePageUp()
-
-> **navigatePageUp**(): `void`
-
-Scrolls one page up and moves the active cell accordingly.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigatePageUp`](CellNavigation.md#navigatepageup)
-
-***
-
-### navigatePrev()
-
-> **navigatePrev**(): `boolean`
-
-Moves the active cell to the previous focusable cell (reverse row-major order).
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigatePrev`](CellNavigation.md#navigateprev)
-
-***
-
-### navigateRight()
-
-> **navigateRight**(): `boolean`
-
-Moves the active cell one column to the right.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateRight`](CellNavigation.md#navigateright)
-
-***
-
-### navigateRowEnd()
-
-> **navigateRowEnd**(): `boolean`
-
-Moves the active cell to the last cell of the current row.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateRowEnd`](CellNavigation.md#navigaterowend)
-
-***
-
-### navigateRowStart()
-
-> **navigateRowStart**(): `boolean`
-
-Moves the active cell to the first cell of the current row.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateRowStart`](CellNavigation.md#navigaterowstart)
-
-***
-
-### navigateTop()
-
-> **navigateTop**(): `void`
-
-Moves the active cell to the first row of the data set.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateTop`](CellNavigation.md#navigatetop)
-
-***
-
-### navigateToRow()
-
-> **navigateToRow**(`row`): `boolean`
-
-Moves the active cell to the specified row, keeping the current column if possible.
-
-#### Parameters
-
-##### row
-
-`number`
-
-Zero-based row index to navigate to.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateToRow`](CellNavigation.md#navigatetorow)
-
-***
-
-### navigateUp()
-
-> **navigateUp**(): `boolean`
-
-Moves the active cell one row up.
-
-#### Returns
-
-`boolean`
-
-`true` if the active cell changed.
-
-#### Inherited from
-
-[`CellNavigation`](CellNavigation.md).[`navigateUp`](CellNavigation.md#navigateup)
-
-***
-
-### registerPlugin()
-
-> **registerPlugin**(`plugin`): `void`
-
-Registers a plugin and calls its [GridPlugin.init](GridPlugin.md#init).
-
-#### Parameters
-
-##### plugin
-
-[`GridPlugin`](GridPlugin.md)
-
-Plugin to register.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`GridPluginHost`](GridPluginHost.md).[`registerPlugin`](GridPluginHost.md#registerplugin)
-
-***
-
 ### removeCellCssStyles()
 
 > **removeCellCssStyles**(`key`): `void`
@@ -2140,6 +1796,8 @@ Reorders columns based on their ids and optionally updates visibility.
 Ordered list of column ids to become the new visible order.
 
 ##### opt?
+
+`object`
 
 When `opt.notify` is `false`, suppresses `onColumnsReordered`; when `opt.setVisible` is provided, visible columns are set to that list.
 
@@ -2669,6 +2327,8 @@ Ids of columns to make visible, in desired order.
 
 ##### opt?
 
+`object`
+
 When `opt.reorder` is `false`, current order is preserved; when `opt.notify` is `false`, `onColumnsReordered` is suppressed.
 
 ###### notify?
@@ -2682,30 +2342,6 @@ When `opt.reorder` is `false`, current order is preserved; when `opt.notify` is 
 #### Returns
 
 `void`
-
-***
-
-### unregisterPlugin()
-
-> **unregisterPlugin**(`plugin`): `void`
-
-Unregisters a plugin, calling [GridPlugin.destroy](GridPlugin.md#destroy) if defined.
-
-#### Parameters
-
-##### plugin
-
-[`GridPlugin`](GridPlugin.md)
-
-Plugin to remove.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`GridPluginHost`](GridPluginHost.md).[`unregisterPlugin`](GridPluginHost.md#unregisterplugin)
 
 ***
 
@@ -2751,9 +2387,9 @@ Column id whose header should be updated.
 
 ##### title?
 
-New title text or header formatter.
+`string` \| [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`any`\>
 
-`string` | [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`any`\>
+New title text or header formatter.
 
 ##### toolTip?
 
@@ -2776,6 +2412,8 @@ Updates the grid's paging UI from a view/page change.
 #### Parameters
 
 ##### pagingInfo
+
+`object`
 
 Paging descriptor with `pageSize`, `pageNum` and `totalPages`.
 
@@ -2826,3 +2464,11 @@ Recalculates row count after the data view changes and re-renders as needed.
 #### Returns
 
 `void`
+
+## Inherited Members
+
+From [`CellNavigation`](CellNavigation.md): [`navigate`](CellNavigation.md#navigate), [`navigateBottom`](CellNavigation.md#navigatebottom), [`navigateDown`](CellNavigation.md#navigatedown), [`navigateLeft`](CellNavigation.md#navigateleft), [`navigateNext`](CellNavigation.md#navigatenext), [`navigatePageDown`](CellNavigation.md#navigatepagedown), [`navigatePageUp`](CellNavigation.md#navigatepageup), [`navigatePrev`](CellNavigation.md#navigateprev), [`navigateRight`](CellNavigation.md#navigateright), [`navigateRowEnd`](CellNavigation.md#navigaterowend), [`navigateRowStart`](CellNavigation.md#navigaterowstart), [`navigateTop`](CellNavigation.md#navigatetop), [`navigateToRow`](CellNavigation.md#navigatetorow), [`navigateUp`](CellNavigation.md#navigateup)
+
+From [`EditorHost`](EditorHost.md): [`getActiveCell`](EditorHost.md#getactivecell), [`getEditorFactory`](EditorHost.md#geteditorfactory), [`onCompositeEditorChange`](EditorHost.md#oncompositeeditorchange)
+
+From [`GridPluginHost`](GridPluginHost.md): [`getPluginByName`](GridPluginHost.md#getpluginbyname), [`registerPlugin`](GridPluginHost.md#registerplugin), [`unregisterPlugin`](GridPluginHost.md#unregisterplugin)

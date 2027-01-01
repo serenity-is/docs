@@ -80,7 +80,7 @@ True when multiple.
 
 #### Get Signature
 
-> **get** **selectionLoadState**(): `"error"` \| `"loading"` \| `"idle"`
+> **get** **selectionLoadState**(): `"idle"` \| `"loading"` \| `"error"`
 
 Returns the current state of the initial selection load.
 "idle" means there is no pending or failed load. It does not guarantee
@@ -88,7 +88,7 @@ that an item is currently selected.
 
 ##### Returns
 
-`"error"` \| `"loading"` \| `"idle"`
+`"idle"` \| `"loading"` \| `"error"`
 
 ***
 
@@ -96,13 +96,13 @@ that an item is currently selected.
 
 #### Get Signature
 
-> **get** **type**(): `"select2"`
+> **get** **type**(): [`ComboboxType`](../type-aliases/ComboboxType.md)
 
 Returns the combobox provider type.
 
 ##### Returns
 
-`"select2"`
+[`ComboboxType`](../type-aliases/ComboboxType.md)
 
 The provider type, or null.
 
@@ -188,13 +188,13 @@ The selected item.
 
 ### getSelectedItems()
 
-> **getSelectedItems**(): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
+> **getSelectedItems**(): [`ComboboxItem`](../interfaces/ComboboxItem.md)[]
 
 Returns all selected items.
 
 #### Returns
 
-[`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
+[`ComboboxItem`](../interfaces/ComboboxItem.md)[]
 
 The selected items.
 
@@ -274,7 +274,7 @@ Shows the current selection again, e.g. after the texts of the items are changed
 
 ### setValue()
 
-> **setValue**(`value`, `triggerChange`): `void`
+> **setValue**(`value`, `triggerChange?`): `void`
 
 Sets the current value.
 
@@ -286,7 +286,7 @@ Sets the current value.
 
 The value to set.
 
-##### triggerChange
+##### triggerChange?
 
 `boolean` = `false`
 
@@ -300,7 +300,7 @@ When true, triggers a change event.
 
 ### setValues()
 
-> **setValues**(`value`, `triggerChange`): `void`
+> **setValues**(`value`, `triggerChange?`): `void`
 
 Sets the current values.
 
@@ -312,7 +312,7 @@ Sets the current values.
 
 The values to set.
 
-##### triggerChange
+##### triggerChange?
 
 `boolean` = `false`
 
@@ -334,9 +334,9 @@ Returns the combobox instance attached to an element, or null.
 
 ##### el
 
-The element or collection.
+`Element` \| `ArrayLike`\<`Element`\>
 
-`Element` | `ArrayLike`\<`Element`\>
+The element or collection.
 
 #### Returns
 

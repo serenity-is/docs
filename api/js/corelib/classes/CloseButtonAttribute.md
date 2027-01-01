@@ -15,13 +15,13 @@ Applied via `static [Symbol.typeInfo]` metadata or the legacy decorator.
 
 ### Constructor
 
-> **new CloseButtonAttribute**(`value`): `CloseButtonAttribute`
+> **new CloseButtonAttribute**(`value?`): `CloseButtonAttribute`
 
-Creates a new CloseButtonAttribute.
+Creates a new [CloseButtonAttribute](CloseButtonAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
 
 `boolean` = `true`
 
@@ -30,10 +30,6 @@ Whether the title bar should display a close button. Defaults to `true`.
 #### Returns
 
 `CloseButtonAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -45,10 +41,10 @@ Whether the title bar should display a close button. Defaults to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

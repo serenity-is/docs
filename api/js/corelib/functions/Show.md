@@ -36,6 +36,8 @@ Type of the condition value.
 
 ### props
 
+`object`
+
 Props bag.
 
 #### autoDispose?
@@ -46,19 +48,19 @@ When `true` (default), disposes previous function-slot results on switch and dis
 
 #### children?
 
-[`ComponentChildren`](../type-aliases/ComponentChildren.md) \| (`when`) => [`ComponentChildren`](../type-aliases/ComponentChildren.md)
+[`ComponentChildren`](../type-aliases/ComponentChildren.md) \| ((`when`) => [`ComponentChildren`](../type-aliases/ComponentChildren.md))
 
 Content rendered when `when` is truthy. May be children or a function `(when) => children`.
 
 #### fallback?
 
-[`ComponentChildren`](../type-aliases/ComponentChildren.md) \| (`when`) => [`ComponentChildren`](../type-aliases/ComponentChildren.md)
+[`ComponentChildren`](../type-aliases/ComponentChildren.md) \| ((`when`) => [`ComponentChildren`](../type-aliases/ComponentChildren.md))
 
 Content rendered when `when` is falsy. May be children or a function `(when) => children`.
 
 #### when
 
-[`SignalOrValue`](../type-aliases/SignalOrValue.md)\<`TWhen`\>
+[`SignalOrValue`](../type-aliases/SignalOrValue.md)\<`TWhen` \| `undefined` \| `null`\>
 
 Condition; truthiness controls which branch is shown. May be a plain value or a signal.
 

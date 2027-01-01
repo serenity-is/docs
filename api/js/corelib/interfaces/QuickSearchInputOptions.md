@@ -54,27 +54,27 @@ CSS class added to the parent element while a search is in progress.
 
 > `optional` **onSearch**: (`field`, `query`, `done`) => `void`
 
+#### Deprecated
+
+Prefer search
+
 #### Parameters
 
 ##### field
 
-`string`
+[`QuickSearchArgs`](QuickSearchArgs.md)\[`"field"`\]
 
 ##### query
 
-`string`
+[`QuickSearchArgs`](QuickSearchArgs.md)\[`"query"`\]
 
 ##### done
 
-(`found?`) => `void`
+[`QuickSearchArgs`](QuickSearchArgs.md)\[`"done"`\]
 
 #### Returns
 
 `void`
-
-#### Deprecated
-
-Prefer search
 
 ***
 

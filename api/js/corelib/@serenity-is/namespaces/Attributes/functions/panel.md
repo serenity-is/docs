@@ -2,7 +2,7 @@
 
 # Function: panel()
 
-> **panel**(`value`): [`PanelAttribute`](../../../../classes/PanelAttribute.md)
+> **panel**(`value?`): [`PanelAttribute`](../../../../classes/PanelAttribute.md)
 
 Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
@@ -10,7 +10,7 @@ Creates a [PanelAttribute](../../../../classes/PanelAttribute.md).
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 

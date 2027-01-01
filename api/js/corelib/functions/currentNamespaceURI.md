@@ -2,7 +2,7 @@
 
 # Function: currentNamespaceURI()
 
-> **currentNamespaceURI**(`value?`): `string`
+> **currentNamespaceURI**(`value?`): `string` \| `null` \| `undefined`
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -16,7 +16,7 @@ without an explicit `namespaceURI` prop are created via `createElementNS`.
 
 ### value?
 
-`string`
+`string` \| `null`
 
 When arguments are supplied, the namespace is set to this
 value (use `null` to reset to the HTML namespace). When called with no
@@ -24,7 +24,7 @@ arguments the current value is simply returned.
 
 ## Returns
 
-`string`
+`string` \| `null` \| `undefined`
 
 The current namespace URI (no-arg call), or the previous value
 (setter call). May be `null`/`undefined` when no override is active.

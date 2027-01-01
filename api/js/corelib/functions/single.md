@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / single
 
-# ~~Function: single()~~
+# Function: ~~single()~~
 
 > **single**\<`TItem`\>(`array`, `predicate`): `TItem`
 

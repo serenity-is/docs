@@ -29,15 +29,11 @@ grant every permission individually.
 
 ### Permissions?
 
-> `optional` **Permissions**: `object`
+> `optional` **Permissions**: \{ \[`key`: `string`\]: `boolean`; \}
 
 Map of permission keys granted to the user (explicitly or via roles).
 Client-side checks should only drive UI enable/disable; always re-validate
 permissions on the server.
-
-#### Index Signature
-
-\[`key`: `string`\]: `boolean`
 
 ***
 

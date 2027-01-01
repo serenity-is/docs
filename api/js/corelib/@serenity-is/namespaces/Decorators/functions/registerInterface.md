@@ -12,9 +12,9 @@ Registers an interface.
 
 ### nameOrIntf?
 
-Full type name or interface list.
+`string` \| [`InterfaceType`](../../../../type-aliases/InterfaceType.md)[]
 
-`string` | [`InterfaceType`](../../../../type-aliases/InterfaceType.md)[]
+Full type name or interface list.
 
 ### intf2?
 
@@ -24,9 +24,9 @@ Additional interfaces.
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -37,7 +37,3 @@ Class decorator.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`

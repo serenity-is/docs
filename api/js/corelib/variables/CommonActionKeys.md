@@ -11,7 +11,7 @@ their strings when finding a button definition by its action, or when hiding or 
 with `Toolbar.setActionHidden` and `Toolbar.setActionDisabled`. An application or a package can have such an
 object of its own for the actions of its buttons.
 
-## Type Declaration
+## Properties
 
 ### ActionsMenu
 
@@ -19,11 +19,15 @@ object of its own for the actions of its buttons.
 
 The button of the actions menu of a toolbar, which has the buttons that are `inActionsMenu`.
 
+***
+
 ### Add
 
 > `readonly` **Add**: `"add"` = `"add"`
 
 The new record button of a grid.
+
+***
 
 ### AddFile
 
@@ -31,11 +35,15 @@ The new record button of a grid.
 
 The add file button of an upload editor.
 
+***
+
 ### ApplyChanges
 
 > `readonly` **ApplyChanges**: `"apply-changes"` = `"apply-changes"`
 
 The apply changes button of a dialog, which saves and keeps the dialog open.
+
+***
 
 ### Cancel
 
@@ -43,11 +51,15 @@ The apply changes button of a dialog, which saves and keeps the dialog open.
 
 The cancel button of a dialog, which closes it without saving.
 
+***
+
 ### Clone
 
 > `readonly` **Clone**: `"clone"` = `"clone"`
 
 The clone button of a dialog, which is hidden unless the dialog shows it.
+
+***
 
 ### ColumnPicker
 
@@ -55,11 +67,15 @@ The clone button of a dialog, which is hidden unless the dialog shows it.
 
 The column picker button of a grid.
 
+***
+
 ### Delete
 
 > `readonly` **Delete**: `"delete"` = `"delete"`
 
 The delete button of a dialog, or the one that removes the file of an upload editor.
+
+***
 
 ### DiscardChanges
 
@@ -67,11 +83,15 @@ The delete button of a dialog, or the one that removes the file of an upload edi
 
 The button that discards the unsaved changes of a dialog and leaves it, see `EntityDialog.useUnsavedChangesGuard`.
 
+***
+
 ### Edit
 
 > `readonly` **Edit**: `"edit"` = `"edit"`
 
 The edit button of a dialog in view mode.
+
+***
 
 ### EditFilter
 
@@ -79,11 +99,15 @@ The edit button of a dialog in view mode.
 
 The edit filter button of a grid.
 
+***
+
 ### IncludeDeleted
 
 > `readonly` **IncludeDeleted**: `"include-deleted"` = `"include-deleted"`
 
 The toggle of a grid that shows the deleted records.
+
+***
 
 ### KeepEditing
 
@@ -91,11 +115,15 @@ The toggle of a grid that shows the deleted records.
 
 The button that goes back to a dialog with unsaved changes, see `EntityDialog.useUnsavedChangesGuard`.
 
+***
+
 ### Localization
 
 > `readonly` **Localization**: `"localization"` = `"localization"`
 
 The localization button of a dialog.
+
+***
 
 ### NextRecord
 
@@ -103,11 +131,15 @@ The localization button of a dialog.
 
 The button of a dialog that loads the next record of the list it was opened from, see `EntityDialog.navigationSource`.
 
+***
+
 ### PreviousRecord
 
 > `readonly` **PreviousRecord**: `"previous-record"` = `"previous-record"`
 
 The button of a dialog that loads the previous record of the list it was opened from.
+
+***
 
 ### RecordNavigation
 
@@ -115,11 +147,15 @@ The button of a dialog that loads the previous record of the list it was opened 
 
 The stepper of a dialog with its previous and next record buttons.
 
+***
+
 ### Refresh
 
 > `readonly` **Refresh**: `"refresh"` = `"refresh"`
 
 The refresh button of a grid.
+
+***
 
 ### SaveAndClose
 
@@ -127,11 +163,15 @@ The refresh button of a grid.
 
 The save button of a dialog, which saves and closes the dialog.
 
+***
+
 ### SaveAndNew
 
 > `readonly` **SaveAndNew**: `"save-and-new"` = `"save-and-new"`
 
 The save and new item of the save button of a dialog, which saves and loads a new record.
+
+***
 
 ### SaveAndNext
 
@@ -139,11 +179,15 @@ The save and new item of the save button of a dialog, which saves and loads a ne
 
 The save and next item of the save button of a dialog, which saves and loads the next record of the list it was opened from.
 
+***
+
 ### SelectAll
 
 > `readonly` **SelectAll**: `"select-all"` = `"select-all"`
 
 The select all button of a grid with row selection.
+
+***
 
 ### UndoDelete
 

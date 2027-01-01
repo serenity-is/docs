@@ -13,6 +13,8 @@ Hidden when the corresponding frozen/pinned count is `0`.
 
 ### props
 
+`object`
+
 Component props containing band, pane, refs, and signals.
 
 #### band

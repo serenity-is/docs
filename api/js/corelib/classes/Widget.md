@@ -10,17 +10,17 @@ lookup, and provides helpers for id prefixes, validation and rendering.
 
 ## Extended by
 
+- [`BaseDialog`](BaseDialog.md)
+- [`BasePanel`](BasePanel.md)
 - [`DataGrid`](DataGrid.md)
+- [`EditorWidget`](EditorWidget.md)
+- [`FilterWidgetBase`](FilterWidgetBase.md)
+- [`PropertyGrid`](PropertyGrid.md)
 - [`QuickFilterBar`](QuickFilterBar.md)
 - [`QuickSearchInput`](QuickSearchInput.md)
 - [`SlickPager`](SlickPager.md)
-- [`BaseDialog`](BaseDialog.md)
-- [`UIDialogMaximizer`](UIDialogMaximizer.md)
-- [`EditorWidget`](EditorWidget.md)
-- [`FilterWidgetBase`](FilterWidgetBase.md)
-- [`BasePanel`](BasePanel.md)
-- [`PropertyGrid`](PropertyGrid.md)
 - [`Toolbar`](Toolbar.md)
+- [`UIDialogMaximizer`](UIDialogMaximizer.md)
 
 ## Type Parameters
 
@@ -85,9 +85,9 @@ A unique name for this widget instance, used for event namespacing.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 ***
 
@@ -277,7 +277,7 @@ The id relative to the widget's id prefix.
 
 [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
 
-A [Fluent](../functions/Fluent.md) wrapper for the matching element.
+A [Fluent](../interfaces/Fluent.md) wrapper for the matching element.
 
 ***
 
@@ -395,7 +395,7 @@ The space-separated CSS class string.
 
 ### getCustomAttribute()
 
-> `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
+> `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit?`): `TAttr`
 
 Returns a custom attribute applied to the widget's type.
 
@@ -409,11 +409,11 @@ Returns a custom attribute applied to the widget's type.
 
 ##### attrType
 
-(...`args`) => `TAttr`
+\{ new (...`args`): `TAttr`; \}
 
 The attribute type to look up.
 
-##### inherit
+##### inherit?
 
 `boolean` = `true`
 
@@ -437,7 +437,7 @@ Returns the closest `.field` element containing the widget's DOM node.
 
 [`Fluent`](../interfaces/Fluent.md)
 
-A [Fluent](../functions/Fluent.md) wrapper for the grid field.
+A [Fluent](../interfaces/Fluent.md) wrapper for the grid field.
 
 ***
 
@@ -458,7 +458,7 @@ This widget instance.
 
 ### initAsync()
 
-> **initAsync**(): `Promise`\<`Widget`\<`P`\>\>
+> **initAsync**(): `Promise`\<`this`\>
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -466,7 +466,7 @@ constructors.
 
 #### Returns
 
-`Promise`\<`Widget`\<`P`\>\>
+`Promise`\<`this`\>
 
 A promise of this widget, which is rejected when its initialization fails.
 
@@ -517,7 +517,7 @@ True if a legacy template was rendered.
 > **render**(): `any`
 
 Returns the main element for this widget or the document fragment.
-As widgets may get their elements from props unlike regular JSX widgets, 
+As widgets may get their elements from props unlike regular JSX widgets,
 this method should not be overridden. Override renderContents() instead.
 
 #### Returns

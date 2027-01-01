@@ -28,6 +28,8 @@ Creates a new type registry instance.
 
 ##### options
 
+`object`
+
 Configuration options for the registry
 
 ###### defaultSuffix?
@@ -66,13 +68,9 @@ The kind of loading this registry performs for lazy loading
 
 ### registeredTypes
 
-> `protected` **registeredTypes**: `object`
+> `protected` **registeredTypes**: \{ \[`key`: `string`\]: `TType`; \}
 
 Cache of registered types indexed by their keys
-
-#### Index Signature
-
-\[`key`: `string`\]: `TType`
 
 ## Methods
 

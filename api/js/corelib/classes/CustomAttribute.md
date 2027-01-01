@@ -10,31 +10,20 @@ Attributes are stored on `typeInfo.customAttributes` and queried via
 
 ## Extended by
 
-- [`EnumKeyAttribute`](EnumKeyAttribute.md)
-- [`EditorAttribute`](EditorAttribute.md)
-- [`CloseButtonAttribute`](CloseButtonAttribute.md)
-- [`ElementAttribute`](ElementAttribute.md)
 - [`AdvancedFilteringAttribute`](AdvancedFilteringAttribute.md)
+- [`CloseButtonAttribute`](CloseButtonAttribute.md)
+- [`DeferInitAttribute`](DeferInitAttribute.md)
+- [`EditorAttribute`](EditorAttribute.md)
+- [`ElementAttribute`](ElementAttribute.md)
+- [`EnumKeyAttribute`](EnumKeyAttribute.md)
 - [`MaximizableAttribute`](MaximizableAttribute.md)
 - [`OptionAttribute`](OptionAttribute.md)
 - [`PanelAttribute`](PanelAttribute.md)
 - [`ResizableAttribute`](ResizableAttribute.md)
-- [`DeferInitAttribute`](DeferInitAttribute.md)
 - [`StaticPanelAttribute`](StaticPanelAttribute.md)
-
-## Constructors
-
-### Constructor
-
-> **new CustomAttribute**(): `CustomAttribute`
-
-#### Returns
-
-`CustomAttribute`
 
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>

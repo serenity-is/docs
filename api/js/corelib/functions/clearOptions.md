@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / clearOptions
 
-# ~~Function: clearOptions()~~
+# Function: ~~clearOptions()~~
 
 > **clearOptions**(`select`): `void`
 
@@ -12,9 +12,9 @@ Removes all child options/content from a `<select>` element.
 
 ### select
 
-Target element or array-like/jQuery-like wrapper containing it.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like/jQuery-like wrapper containing it.
 
 ## Returns
 

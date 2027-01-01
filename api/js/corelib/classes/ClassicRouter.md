@@ -38,7 +38,7 @@ When `false`, all routing operations become no-ops.
 
 ### mightBeRouteRegex
 
-> **mightBeRouteRegex**: `RegExp`
+> **mightBeRouteRegex**: `RegExp` = `/^(new$|edit\/|![0-9]+$)/`
 
 Regex used to heuristically detect whether a single hash segment might represent a dialog route (e.g., `new`, `edit/…`, `!…`).
 
@@ -74,15 +74,15 @@ Registers a dialog open for hash tracking. The actual hash mutation is deferred 
 
 ##### owner
 
-Owner element that triggered the dialog (array-like collections use the first element).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Owner element that triggered the dialog (array-like collections use the first element).
 
 ##### element
 
-Dialog content element whose `data-qroute` / `data-qprhash` attributes will be managed.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Dialog content element whose `data-qroute` / `data-qprhash` attributes will be managed.
 
 ##### dialogHash
 
@@ -142,13 +142,13 @@ Hash string with or without leading `#`. Empty string clears the hash.
 
 `boolean`
 
-When `true`, uses `history.back()` if the target matches ClassicRouter.oldURL.
+When `true`, uses `history.back()` if the target matches [ClassicRouter.oldURL](ClassicRouter.md).
 
 ##### silent?
 
 `boolean`
 
-When `true`, suppresses the subsequent `hashchange` handling via [ignoreHashChange](../interfaces/IClassicRouter.md#ignorehashchange).
+When `true`, suppresses the subsequent `hashchange` handling via [ignoreHashChange](#ignorehashchange).
 
 #### Returns
 
@@ -178,13 +178,9 @@ The handler.
 
 #### Returns
 
+() => `void`
+
 A function that unregisters the handler.
-
-> (): `void`
-
-##### Returns
-
-`void`
 
 #### Implementation of
 
@@ -196,7 +192,9 @@ A function that unregisters the handler.
 
 > **replace**(`newHash`, `tryBack?`): `void`
 
-Replaces the current hash without adding a history entry (silent navigation).
+Replaces the hash without adding an entry to the history, and without a hashchange event. When the entry was
+added for a dialog that is closing, and the new hash is the one before it, it goes back to that entry instead,
+so the dialog leaves no entry behind for the Back button.
 
 #### Parameters
 

@@ -7,21 +7,11 @@ Defined in: [src/ui/formatters/iinitializecolumn.ts](https://github.com/serenity
 Type token for formatters/editors that need to modify their grid column at setup time
 (e.g. to declare `referencedFields`).
 
-## Constructors
-
-### Constructor
-
-> **new IInitializeColumn**(): `IInitializeColumn`
-
-#### Returns
-
-`IInitializeColumn`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

@@ -27,19 +27,11 @@ toggle on the click that activates the editor.
 
 `CheckboxCellEdit`
 
-#### Inherited from
-
-`BaseCellEdit.constructor`
-
 ## Properties
 
 ### \_args
 
 > `protected` **\_args**: [`EditorOptions`](../interfaces/EditorOptions.md)
-
-#### Inherited from
-
-`BaseCellEdit._args`
 
 ***
 
@@ -47,19 +39,11 @@ toggle on the click that activates the editor.
 
 > `protected` **\_defaultValue**: `any`
 
-#### Inherited from
-
-`BaseCellEdit._defaultValue`
-
 ***
 
 ### \_input
 
 > **\_input**: `HTMLInputElement`
-
-#### Overrides
-
-`BaseCellEdit._input`
 
 ## Methods
 
@@ -81,15 +65,11 @@ Row data item to mutate.
 
 `any`
 
-Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
+Value returned by BaseCellEdit.serializeValue.
 
 #### Returns
 
 `void`
-
-#### Overrides
-
-`BaseCellEdit.applyValue`
 
 ***
 
@@ -103,10 +83,6 @@ Removes the editor input from the DOM.
 
 `void`
 
-#### Inherited from
-
-`BaseCellEdit.destroy`
-
 ***
 
 ### focus()
@@ -118,10 +94,6 @@ Focuses the editor's input element.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-`BaseCellEdit.focus`
 
 ***
 
@@ -137,10 +109,6 @@ Reads the current input value as a string.
 
 Raw string value from the input.
 
-#### Inherited from
-
-`BaseCellEdit.getValue`
-
 ***
 
 ### init()
@@ -152,10 +120,6 @@ Creates and attaches the editor DOM; called by the constructor.
 #### Returns
 
 `void`
-
-#### Overrides
-
-`BaseCellEdit.init`
 
 ***
 
@@ -170,10 +134,6 @@ Tests whether the editor content differs from the loaded default.
 `boolean`
 
 `true` if the value has changed.
-
-#### Overrides
-
-`BaseCellEdit.isValueChanged`
 
 ***
 
@@ -194,10 +154,6 @@ Row data item whose field is being edited.
 #### Returns
 
 `void`
-
-#### Overrides
-
-`BaseCellEdit.loadValue`
 
 ***
 
@@ -223,10 +179,6 @@ Serializes the current input value for commit.
 
 String content of the input.
 
-#### Overrides
-
-`BaseCellEdit.serializeValue`
-
 ***
 
 ### setValue()
@@ -247,10 +199,6 @@ Value to set; `null`/`undefined` becomes empty string.
 
 `void`
 
-#### Inherited from
-
-`BaseCellEdit.setValue`
-
 ***
 
 ### validate()
@@ -267,12 +215,8 @@ Validation result; always valid when no validator is configured.
 
 ##### msg
 
-> **msg**: `string`
+`string`
 
 ##### valid
 
-> **valid**: `boolean` = `true`
-
-#### Overrides
-
-`BaseCellEdit.validate`
+`boolean`

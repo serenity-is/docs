@@ -18,9 +18,9 @@ The label of the item, see [SegmentedOption](SegmentedOption.md).
 
 ### count
 
-The count, null for none.
+`number` \| `string`
 
-`string` | `number`
+The count, null for none.
 
 ### color?
 

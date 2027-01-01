@@ -12,6 +12,8 @@ Top panel container attached to the main band; hidden when `hideTopPanel` is tru
 
 ### props
 
+`object`
+
 Component props containing refs and signals.
 
 #### refs

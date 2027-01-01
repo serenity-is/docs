@@ -27,7 +27,7 @@ Optional debug name for the signal.
 
 ### unwatched()?
 
-> `optional` **unwatched**: (`this`) => `void`
+> `optional` **unwatched**: () => `void`
 
 Called when the signal loses its last subscriber.
 
@@ -45,7 +45,7 @@ Called when the signal loses its last subscriber.
 
 ### watched()?
 
-> `optional` **watched**: (`this`) => `void`
+> `optional` **watched**: () => `void`
 
 Called when the signal gains its first subscriber.
 

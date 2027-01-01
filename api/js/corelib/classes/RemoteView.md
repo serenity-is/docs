@@ -7,15 +7,15 @@ Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/bl
 A data view that supports remote data loading, sorting, filtering, grouping, and paging.
 Extends the functionality of SleekGrid's DataView with server-side data operations.
 
+## Implements
+
+- [`IRemoteView`](../interfaces/IRemoteView.md)\<`TItem`\>
+
 ## Type Parameters
 
 ### TItem
 
 `TItem` = `any`
-
-## Implements
-
-- [`IRemoteView`](../interfaces/IRemoteView.md)\<`TItem`\>
 
 ## Constructors
 
@@ -291,7 +291,7 @@ The URL of the service endpoint for data requests.
 
 ### groupingDelimiter
 
-> `readonly` `static` **groupingDelimiter**: `string`
+> `readonly` `static` **groupingDelimiter**: `string` = `groupingDelimiter`
 
 The text that separates the values of the groups in the grouping key of a group, from the outermost one.
 
@@ -305,21 +305,21 @@ Default configuration for grouping information
 
 ## Accessors
 
-### idField
+### ~~idField~~
 
 #### Get Signature
 
 > **get** **idField**(): `string`
-
-##### Deprecated
-
-Gets the ID property name, for compatibility.
 
 ##### Returns
 
 `string`
 
 The ID property name.
+
+##### Deprecated
+
+Gets the ID property name, for compatibility.
 
 ## Methods
 
@@ -839,15 +839,15 @@ The item metadata, or null.
 
 ### getItemMetadataCallback()
 
-> **getItemMetadataCallback**(): (`item`, `row`) => `ItemMetadata`\<`TItem`\>
+> **getItemMetadataCallback**(): (`item`, `row`) => `ItemMetadata`\<`TItem`\> \| `undefined`
 
 Gets the callback for retrieving item metadata.
 
 #### Returns
 
-The item metadata callback.
+(`item`, `row`) => `ItemMetadata`\<`TItem`\> \| `undefined`
 
-> (`item`, `row`): `ItemMetadata`\<`TItem`\>
+The item metadata callback.
 
 ##### Parameters
 
@@ -858,10 +858,6 @@ The item metadata callback.
 ###### row
 
 `number`
-
-##### Returns
-
-`ItemMetadata`\<`TItem`\>
 
 #### Implementation of
 
@@ -1013,7 +1009,7 @@ Array of all rows.
 
 ### getRowStripe()
 
-> **getRowStripe**(`row`): `"odd"` \| `"even"`
+> **getRowStripe**(`row`): `"odd"` \| `"even"` \| `null`
 
 Gets the stripe (odd / even row style) of the specified row. Without grouping, rows are
 striped by their index. While grouping, the data rows of each group are counted from the
@@ -1030,7 +1026,7 @@ The row index.
 
 #### Returns
 
-`"odd"` \| `"even"`
+`"odd"` \| `"even"` \| `null`
 
 `"odd"`, `"even"`, or null for a group header or totals row.
 
@@ -1196,6 +1192,8 @@ Unlocks population; executes pending populate calls if any.
 
 `boolean`
 
+Whether the pending calls are dropped, e.g. as the caller populates the view itself later.
+
 #### Returns
 
 `void`
@@ -1272,9 +1270,9 @@ Sets the grouping configuration for the view.
 
 ##### groupingInfo
 
-Grouping information or array of grouping information.
+[`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\> \| [`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\>[]
 
-[`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\> | [`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\>[]
+Grouping information or array of grouping information.
 
 #### Returns
 
@@ -1350,9 +1348,9 @@ Array of items to set.
 
 ##### newIdProperty?
 
-Optional new ID property name.
+`string` \| `boolean`
 
-`string` | `boolean`
+Optional new ID property name.
 
 #### Returns
 
@@ -1595,6 +1593,7 @@ The CSS style key.
 
 > **syncGridSelection**(`sleekGrid`, `preserveHidden?`, `preserveHiddenOnSelectionChange?`): `EventEmitter`\<`any`\>
 
+*
 Wires the grid and the DataView together to keep row selection tied to item ids.
 This is useful since, without it, the grid only knows about rows, so if the items
 move around, the same rows stay selected instead of the selection moving along
@@ -1693,7 +1692,7 @@ The totals, or null when the group has no values.
 
 ### findServerGroup()
 
-> `static` **findServerGroup**(`root`, `groupingKey`): [`AggregateGroup`](../interfaces/AggregateGroup.md)
+> `static` **findServerGroup**(`root`, `groupingKey`): [`AggregateGroup`](../interfaces/AggregateGroup.md) \| `null`
 
 Finds the group of the server for the grouping key of a group of a view, by its values from the outermost group, as
 the server returns the groups by the fields of the groupings in the same order.
@@ -1714,7 +1713,7 @@ The grouping key of the group.
 
 #### Returns
 
-[`AggregateGroup`](../interfaces/AggregateGroup.md)
+[`AggregateGroup`](../interfaces/AggregateGroup.md) \| `null`
 
 The group of the server, or null when it has none.
 
@@ -1789,9 +1788,9 @@ The groupings of the view.
 
 ##### sortBy
 
-The sort expressions of the view, which the groups of a field that is sorted descending are in the order of.
+`string` \| `string`[]
 
-`string` | `string`[]
+The sort expressions of the view, which the groups of a field that is sorted descending are in the order of.
 
 #### Returns
 
@@ -1810,9 +1809,9 @@ A field that is also sorted keeps its direction. It only counts for the grouping
 
 ##### sortBy
 
-The sort expressions of the view.
+`string` \| `string`[]
 
-`string` | `string`[]
+The sort expressions of the view.
 
 ##### groupingInfos
 
@@ -1867,9 +1866,9 @@ are replaced with their copies that have the defaults, and the array itself is r
 
 ##### groupingInfo
 
-Grouping information or array of grouping information.
+[`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\> \| [`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\>[]
 
-[`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\> | [`GroupInfo`](../interfaces/GroupInfo.md)\<`TItem`\>[]
+Grouping information or array of grouping information.
 
 ##### defaults?
 
@@ -1905,8 +1904,8 @@ The arguments.
 
 ##### groupingKey
 
-> **groupingKey**: `string`
+`string`
 
 ##### level
 
-> **level**: `number`
+`number`

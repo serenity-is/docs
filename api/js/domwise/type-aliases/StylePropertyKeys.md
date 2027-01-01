@@ -2,7 +2,7 @@
 
 # Type Alias: StylePropertyKeys
 
-> **StylePropertyKeys** = `{ [K in keyof CSSStyleDeclaration]: K extends string ? CSSStyleDeclaration[K] extends string ? K : never : never }`\[keyof `CSSStyleDeclaration`\]
+> **StylePropertyKeys** = \{ \[`K` in keyof `CSSStyleDeclaration`\]: `K` *extends* `string` ? `CSSStyleDeclaration`\[`K`\] *extends* `string` ? `K` : `never` : `never` \}\[keyof `CSSStyleDeclaration`\]
 
 Defined in: [types/style-attributes.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/style-attributes.d.ts)
 

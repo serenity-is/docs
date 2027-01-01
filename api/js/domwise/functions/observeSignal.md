@@ -2,7 +2,7 @@
 
 # Function: observeSignal()
 
-> **observeSignal**\<`T`\>(`signal`, `callback`, `opt?`): [`EffectDisposer`](../type-aliases/EffectDisposer.md) \| `undefined`
+> **observeSignal**\<`T`\>(`signal`, `callback`, `opt?`): [`EffectDisposer`](../type-aliases/EffectDisposer.md) \| `null` \| `undefined`
 
 Defined in: [src/signal-util.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts)
 
@@ -39,6 +39,8 @@ Function called initially and on each change.
 
 ### opt?
 
+`object`
+
 Optional lifecycle wiring.
 
 #### disposeDerivedSignal?
@@ -50,12 +52,16 @@ derived signal to its source) is registered on the lifecycle node too.
 Defaults to `false` so that disposing one consumer of a shared derived
 signal does not tear it down for the others.
 
+When `true`, the observed signal's own `derivedDisposer` is also registered on the lifecycle node. Use only when the caller created the derived signal and owns its lifetime (e.g. `Show`); consumers of a shared derived signal must leave it alone.
+
 #### lifecycleNode?
 
 `EventTarget`
 
 Optional DOM node whose `disposing` event will automatically dispose the
 subscription via [addDisposingListener](addDisposingListener.md).
+
+Explicit node whose `disposing` event will dispose the subscription.
 
 #### useLifecycleRoot?
 
@@ -64,8 +70,10 @@ subscription via [addDisposingListener](addDisposingListener.md).
 When `true`, the current lifecycle root (see [currentLifecycleRoot](currentLifecycleRoot.md))
 at subscription time is recorded as SignalObserveArgs.lifecycleRoot.
 
+When `true`, captures [currentLifecycleRoot](currentLifecycleRoot.md) at call time as the lifecycle root.
+
 ## Returns
 
-[`EffectDisposer`](../type-aliases/EffectDisposer.md) \| `undefined`
+[`EffectDisposer`](../type-aliases/EffectDisposer.md) \| `null` \| `undefined`
 
 A disposer function for the subscription, or `null`/`undefined` if the signal does not expose one.

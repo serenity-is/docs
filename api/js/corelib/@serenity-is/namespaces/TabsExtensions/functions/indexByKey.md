@@ -12,9 +12,9 @@ Returns a mapping of tab keys to their zero-based index.
 
 ### tabs
 
-The tabs element (or array-like of elements).
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The tabs element (or array-like of elements).
 
 ## Returns
 

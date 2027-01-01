@@ -13,9 +13,9 @@ parameter on the view's submit requests.
 
 ### toolDiv
 
-The toolbar element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The toolbar element (or array-like of elements).
 
 ### view
 

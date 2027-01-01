@@ -13,6 +13,8 @@ property items, grouping them by category.
 
 ### props
 
+`object`
+
 Categories rendering props.
 
 #### container?

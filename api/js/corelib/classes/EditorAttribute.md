@@ -11,26 +11,12 @@ Added automatically by [registerEditor](../functions/registerEditor.md) / [edito
 
 - [`CustomAttribute`](CustomAttribute.md)
 
-## Constructors
-
-### Constructor
-
-> **new EditorAttribute**(): `EditorAttribute`
-
-#### Returns
-
-`EditorAttribute`
-
-#### Inherited from
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

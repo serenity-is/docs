@@ -19,13 +19,9 @@ Row item type.
 
 ### columns?
 
-> `optional` **columns**: `object`
+> `optional` **columns**: \{ \[`key`: `string`\]: [`ColumnMetadata`](ColumnMetadata.md)\<`TItem`\>; \}
 
 Per-column metadata overrides for this row.
-
-#### Index Signature
-
-\[`key`: `string`\]: [`ColumnMetadata`](ColumnMetadata.md)\<`TItem`\>
 
 ***
 

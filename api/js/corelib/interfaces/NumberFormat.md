@@ -22,7 +22,7 @@ Used by [formatNumber](../functions/formatNumber.md), [parseDecimal](../function
 
 Symbol appended for currency (`"c"`) formatting.
 
-#### Default Value
+#### Default
 
 `"$"`.
 
@@ -34,7 +34,7 @@ Symbol appended for currency (`"c"`) formatting.
 
 Default number of fractional digits for `"f"` / `"n"` / `"c"` / `"p"` formats.
 
-#### Default Value
+#### Default
 
 `2` (Invariant).
 
@@ -70,7 +70,7 @@ String rendered for `NaN` values.
 
 Symbol for negative numbers.
 
-#### Default Value
+#### Default
 
 `"-"`.
 
@@ -82,7 +82,7 @@ Symbol for negative numbers.
 
 Symbol appended for percent (`"p"`) formatting.
 
-#### Default Value
+#### Default
 
 `"%"`.
 
@@ -94,6 +94,6 @@ Symbol appended for percent (`"p"`) formatting.
 
 Symbol for positive numbers (rarely displayed).
 
-#### Default Value
+#### Default
 
 `"+"`.

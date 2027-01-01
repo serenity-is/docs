@@ -18,14 +18,6 @@ Payload for `onBeforeCellEditorDestroy`.
 
 Editor instance about to be destroyed.
 
-***
+## Inherited Members
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

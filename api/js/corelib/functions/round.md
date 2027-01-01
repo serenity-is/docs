@@ -28,7 +28,7 @@ Number of digits after the decimal point.
 
 The rounded value. `0` is normalized to `0` (not `-0`).
 
-## Default Value
+## Default
 
 `0` (integer rounding).
 

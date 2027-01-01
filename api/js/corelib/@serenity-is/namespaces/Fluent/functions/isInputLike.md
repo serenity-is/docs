@@ -2,7 +2,7 @@
 
 # Function: isInputLike()
 
-> **isInputLike**(`element`): element is HTMLButtonElement \| HTMLInputElement \| HTMLSelectElement \| HTMLTextAreaElement
+> **isInputLike**(`element`): `element` is `HTMLInputElement` \| `HTMLSelectElement` \| `HTMLTextAreaElement` \| `HTMLButtonElement`
 
 Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
@@ -18,6 +18,6 @@ Element to test.
 
 ## Returns
 
-element is HTMLButtonElement \| HTMLInputElement \| HTMLSelectElement \| HTMLTextAreaElement
+`element` is `HTMLInputElement` \| `HTMLSelectElement` \| `HTMLTextAreaElement` \| `HTMLButtonElement`
 
 `true` when the element's tag name matches an input-like tag.

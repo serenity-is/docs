@@ -13,7 +13,7 @@ Polls via an internal timer; supports filtering by width / height and optional d
 
 ### element
 
-() => `Window` \| `HTMLElement`
+() => `HTMLElement` \| `Window`
 
 Factory returning the target `HTMLElement` or `Window` to watch.
 
@@ -24,6 +24,8 @@ Factory returning the target `HTMLElement` or `Window` to watch.
 Callback invoked when a matching size change is detected.
 
 ### opt?
+
+`object`
 
 Watch options.
 

@@ -11,6 +11,11 @@ operations, localization, and toolbar buttons.
 
 - [`BaseDialog`](BaseDialog.md)\<`P`\>
 
+## Implements
+
+- [`IEditDialog`](IEditDialog.md)
+- [`IReadOnly`](IReadOnly.md)
+
 ## Type Parameters
 
 ### TItem
@@ -24,11 +29,6 @@ Entity row type.
 `P` = \{ \}
 
 Widget props type.
-
-## Implements
-
-- [`IEditDialog`](IEditDialog.md)
-- [`IReadOnly`](IReadOnly.md)
 
 ## Constructors
 
@@ -62,18 +62,6 @@ Widget props forwarded to the base dialog.
 
 ***
 
-### autoDisposeWindow
-
-> `protected` **autoDisposeWindow**: `boolean`
-
-Whether the options of the dialog ask for its window to be disposed when it is closed.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`autoDisposeWindow`](BaseDialog.md#autodisposewindow)
-
-***
-
 ### cloneButton
 
 > `protected` **cloneButton**: [`Fluent`](../interfaces/Fluent.md)
@@ -83,28 +71,6 @@ Whether the options of the dialog ask for its window to be disposed when it is c
 ### deleteButton
 
 > `protected` **deleteButton**: [`Fluent`](../interfaces/Fluent.md)
-
-***
-
-### dialog
-
-> `protected` **dialog**: [`Dialog`](Dialog.md)
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`dialog`](BaseDialog.md#dialog)
-
-***
-
-### domNode
-
-> `readonly` **domNode**: `HTMLElement`
-
-The DOM node this widget is bound to.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`domNode`](BaseDialog.md#domnode)
 
 ***
 
@@ -120,30 +86,6 @@ The DOM node this widget is bound to.
 
 ***
 
-### footerTools
-
-> `protected` **footerTools**: `HTMLElement`
-
-The buttons of the toolbar whose `placement` is `footer`, which go into the footer of the dialog.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`footerTools`](BaseDialog.md#footertools)
-
-***
-
-### idPrefix
-
-> `readonly` **idPrefix**: `string`
-
-The id prefix used for this widget's child element ids.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`idPrefix`](BaseDialog.md#idprefix)
-
-***
-
 ### localizer
 
 > `protected` **localizer**: [`EntityLocalizer`](EntityLocalizer.md)
@@ -156,35 +98,11 @@ The id prefix used for this widget's child element ids.
 
 ***
 
-### onAfterInit
-
-> `readonly` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DialogEvent`](../interfaces/DialogEvent.md)\>
-
-Raised after this dialog is initialized.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`onAfterInit`](BaseDialog.md#onafterinit)
-
-***
-
 ### onAfterLoadEntity
 
 > `readonly` **onAfterLoadEntity**: [`PubSub`](PubSub.md)\<[`EntityDialogEvent`](../interfaces/EntityDialogEvent.md)\>
 
 Raised after this dialog loads an entity.
-
-***
-
-### options
-
-> `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-The widget's options/props.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`options`](BaseDialog.md#options)
 
 ***
 
@@ -218,92 +136,23 @@ The widget's options/props.
 
 ***
 
-### sidePane
-
-> `protected` **sidePane**: `HTMLElement`
-
-The pane beside the form, `aside.s-dialog-side-pane`, if [getSidePane](#getsidepane) returned one.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`sidePane`](BaseDialog.md#sidepane)
-
-***
-
-### tabs
-
-> `protected` **tabs**: [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`tabs`](BaseDialog.md#tabs)
-
-***
-
-### toolbar
-
-> `protected` **toolbar**: [`Toolbar`](Toolbar.md)
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`toolbar`](BaseDialog.md#toolbar)
-
-***
-
 ### undeleteButton
 
 > `protected` **undeleteButton**: [`Fluent`](../interfaces/Fluent.md)
 
 ***
 
-### uniqueName
+### \[Symbol.typeInfo\]
 
-> `readonly` **uniqueName**: `string`
-
-A unique name for this widget instance, used for event namespacing.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`uniqueName`](BaseDialog.md#uniquename)
-
-***
-
-### validator
-
-> `protected` **validator**: `any`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`validator`](BaseDialog.md#validator)
-
-***
-
-### \[typeInfo\]
-
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Implementation of
 
-[`IReadOnly`](IReadOnly.md).[`[typeInfo]`](IReadOnly.md#typeinfo)
+[`IEditDialog`](IEditDialog.md).[`[Symbol.typeInfo]`](IEditDialog.md#symboltypeinfo)
 
 #### Overrides
 
-[`BaseDialog`](BaseDialog.md).[`[typeInfo]`](BaseDialog.md#typeinfo)
-
-***
-
-### defaultDeferInit
-
-> `static` **defaultDeferInit**: `boolean` = `false`
-
-Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
-[deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
-default. An application whose widgets are written for deferred
-initialization turns it on in its script init, before any widget is created.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`defaultDeferInit`](BaseDialog.md#defaultdeferinit)
+[`BaseDialog`](BaseDialog.md).[`[Symbol.typeInfo]`](BaseDialog.md#symboltypeinfo)
 
 ***
 
@@ -315,9 +164,11 @@ Settings for all entity dialogs, which an application sets in its script initial
 into the options of a dialog: each dialog reads them when it needs them. A dialog changes one for itself by
 overriding the method that the setting names, e.g. `useSaveSplitButton` for `saveSplitButton`.
 
-#### applyChangesPlacement
+#### Type Declaration
 
-> **applyChangesPlacement**: `"toolbar"` \| `"hint"`
+##### applyChangesPlacement
+
+`"hint"` \| `"toolbar"`
 
 Where the dialogs with `buttonPlacement` have their apply changes button, which does not close the dialog like the
 ones in the footer: `hint` has it as a small button in the hint of its hotkey at the start of the footer, e.g.
@@ -325,9 +176,9 @@ ones in the footer: `hint` has it as a small button in the hint of its hotkey at
 has it as the first button of the toolbar, as an icon with a tooltip.
 A dialog can tell it for itself by overriding `getApplyChangesPlacement`. Default is null, which is `hint`.
 
-#### buttonPlacement
+##### buttonPlacement
 
-> **buttonPlacement**: `boolean`
+`boolean`
 
 Whether the dialogs place their buttons like a modal with a header and a footer, also as a panel: the save
 button, as a primary button, and a cancel button in the footer, the toolbar with the other buttons in the
@@ -335,9 +186,9 @@ title bar, next to the title, and the duplicate and delete buttons in the action
 also `applyChangesPlacement`. A
 dialog can tell it for itself by overriding `useButtonPlacement`. Default is null, which is false.
 
-#### entityToolbarButtons()
+##### entityToolbarButtons()
 
-> **entityToolbarButtons**: (`buttons`, `dialog`) => `void` \| [`ToolButton`](../interfaces/ToolButton.md)[]
+(`buttons`, `dialog`) => [`ToolButton`](../interfaces/ToolButton.md)[] \| `void`
 
 Called with the standard toolbar buttons of each dialog, e.g. to give the apply changes button a title, a
 button a hint or another icon, or to add or remove a button. It can change the buttons in place or return
@@ -347,7 +198,7 @@ of the split button, while `saveSplitButton` and `buttonPlacement` still decide 
 the second argument; it is an `EntityGridDialog` for one, which shares these buttons. A dialog can still
 override `getToolbarButtons` for itself. Default is null.
 
-##### Parameters
+###### Parameters
 
 ###### buttons
 
@@ -357,30 +208,30 @@ override `getToolbarButtons` for itself. Default is null.
 
 `EntityDialog`\<`any`, `any`\>
 
-##### Returns
+###### Returns
 
-`void` \| [`ToolButton`](../interfaces/ToolButton.md)[]
+[`ToolButton`](../interfaces/ToolButton.md)[] \| `void`
 
-#### recordNavigation
+##### recordNavigation
 
-> **recordNavigation**: `boolean`
+`boolean`
 
 Whether the dialogs that have a `navigationSource`, e.g. the grid they were opened from, have previous and
 next record buttons that load the record before or after theirs in it. A dialog can tell it for itself by
 overriding `useRecordNavigation`. Default is null, which is true.
 
-#### saveSplitButton
+##### saveSplitButton
 
-> **saveSplitButton**: `boolean`
+`boolean`
 
 Whether the save and apply changes buttons of the dialogs are one split button: its main part saves and
 closes, and its arrow opens "Save & Keep Open", which is the apply changes button, "Save & New" and
 "Save & Next". With `buttonPlacement`, "Save & Keep Open" is where `applyChangesPlacement` tells instead. A
 dialog can tell it for itself by overriding `useSaveSplitButton`. Default is null, which is false.
 
-#### smallFormFields
+##### smallFormFields
 
-> **smallFormFields**: `number`
+`number`
 
 The most visible fields of a form that opens as a modal dialog, though the entity dialogs open as panels: a
 dialog with no tabs and at most this many fields in its form, unless its class asks for a panel itself, i.e.
@@ -388,9 +239,9 @@ has a panel attribute of its own and not only the one of `EntityDialog`. Opening
 or `openDialogAsPanel` of an inplace add, still makes it a panel. A dialog can tell it for itself by
 overriding `getPreferPanel`. Default is null, which is 6; 0 turns it off.
 
-#### unsavedChangesGuard
+##### unsavedChangesGuard
 
-> **unsavedChangesGuard**: `boolean`
+`boolean`
 
 Whether the dialogs keep a record with unsaved changes from being left by mistake: closing such a dialog
 shows "Keep editing" and "Discard changes" in place of its cancel button, with a message, and every
@@ -398,29 +249,6 @@ further try shakes "Discard changes"; a dialog with no cancel button in its foot
 confirmation. Leaving the page asks too. A dialog can tell it for itself by overriding
 `useUnsavedChangesGuard`. Default is null, which is false. `EntityDialog.enableUnsavedChangesGuard` turns
 it on with a handler that can leave some dialogs out.
-
-***
-
-### isComponent
-
-> `readonly` `static` **isComponent**: `true` = `true`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`isComponent`](BaseDialog.md#iscomponent)
-
-***
-
-### onAfterInit
-
-> `readonly` `static` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DialogEvent`](../interfaces/DialogEvent.md)\>
-
-Static event raised after any dialog is initialized, e.g. when the form, the tabs and the toolbar of an entity
-dialog are there, for a feature that adds a tab or a button to some dialogs, e.g. a help or an assistant.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`onAfterInit`](BaseDialog.md#onafterinit-1)
 
 ***
 
@@ -432,61 +260,6 @@ Static event raised after any entity dialog loads an entity, a new one or one by
 updated its interface for it.
 
 ## Accessors
-
-### dialogTitle
-
-#### Get Signature
-
-> **get** **dialogTitle**(): `string`
-
-Returns the current dialog title.
-
-##### Returns
-
-`string`
-
-The dialog title.
-
-#### Set Signature
-
-> **set** **dialogTitle**(`value`): `void`
-
-Sets the dialog title: a text, or an element or fragment, e.g. a text with a badge after it, whose text is
-what the getter returns.
-
-##### Parameters
-
-###### value
-
-[`RenderableContent`](../type-aliases/RenderableContent.md)
-
-##### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`dialogTitle`](BaseDialog.md#dialogtitle)
-
-***
-
-### element
-
-#### Get Signature
-
-> **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns a Fluent(this.domNode) object
-
-##### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`element`](BaseDialog.md#element)
-
-***
 
 ### entity
 
@@ -504,7 +277,7 @@ The entity.
 
 #### Set Signature
 
-> **set** **entity**(`value`): `void`
+> **set** `protected` **entity**(`value`): `void`
 
 Sets the current entity.
 
@@ -513,10 +286,6 @@ Sets the current entity.
 ###### value
 
 `TItem`
-
-##### Returns
-
-`void`
 
 ***
 
@@ -536,7 +305,7 @@ The entity id.
 
 #### Set Signature
 
-> **set** **entityId**(`value`): `void`
+> **set** `protected` **entityId**(`value`): `void`
 
 Sets the current entity id.
 
@@ -545,10 +314,6 @@ Sets the current entity id.
 ###### value
 
 `any`
-
-##### Returns
-
-`void`
 
 ***
 
@@ -564,25 +329,6 @@ namespace and "Dialog" suffix, unless the dialog gives another one.
 ##### Returns
 
 `string`
-
-***
-
-### initialized
-
-#### Get Signature
-
-> **get** `protected` **initialized**(): `boolean`
-
-Whether the widget is initialized: always for one that initializes in its constructor, and for one that
-defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initialized`](BaseDialog.md#initialized)
 
 ***
 
@@ -610,28 +356,6 @@ for a dialog without these buttons. See also `useRecordNavigation`.
 
 [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
 
-##### Returns
-
-`void`
-
-***
-
-### props
-
-#### Get Signature
-
-> **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Returns the widget's props/options.
-
-##### Returns
-
-[`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`props`](BaseDialog.md#props)
-
 ***
 
 ### readOnly
@@ -657,28 +381,6 @@ Sets whether the dialog is in read-only mode.
 ###### value
 
 `boolean`
-
-##### Returns
-
-`void`
-
-***
-
-### usesDeferredInit
-
-#### Get Signature
-
-> **get** `protected` **usesDeferredInit**(): `boolean`
-
-Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`usesDeferredInit`](BaseDialog.md#usesdeferredinit)
 
 ***
 
@@ -708,27 +410,7 @@ Sets the default language list for localization.
 
 `string`[][]
 
-##### Returns
-
-`void`
-
 ## Methods
-
-### addCssClass()
-
-> `protected` **addCssClass**(): `void`
-
-Hook for subclasses to add CSS classes; the class goes to the dialog/modal/panel element.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`addCssClass`](BaseDialog.md#addcssclass)
-
-***
 
 ### addUnsavedChangesCheck()
 
@@ -750,70 +432,6 @@ Returns whether there is something that would be lost.
 #### Returns
 
 `void`
-
-***
-
-### addValidationRule()
-
-#### Call Signature
-
-> **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-###### uniqueName?
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`addValidationRule`](BaseDialog.md#addvalidationrule)
-
-#### Call Signature
-
-> **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### uniqueName
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`addValidationRule`](BaseDialog.md#addvalidationrule)
 
 ***
 
@@ -842,46 +460,6 @@ Hook invoked after loading an entity; updates the interface and title.
 
 ***
 
-### afterRender()
-
-> `protected` **afterRender**(`callback`): `void`
-
-Queues a callback to run after the widget's contents are rendered.
-
-#### Parameters
-
-##### callback
-
-() => `void`
-
-The callback to run after rendering.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`afterRender`](BaseDialog.md#afterrender)
-
-***
-
-### arrange()
-
-> **arrange**(): `void`
-
-Triggers layout on all elements that require it.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`arrange`](BaseDialog.md#arrange)
-
-***
-
 ### beforeLoadEntity()
 
 > `protected` **beforeLoadEntity**(`entity`): `void`
@@ -899,38 +477,6 @@ The entity being loaded.
 #### Returns
 
 `void`
-
-***
-
-### byId()
-
-> `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-A [Fluent](../functions/Fluent.md) wrapper for the matching element.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`byId`](BaseDialog.md#byid)
 
 ***
 
@@ -959,55 +505,6 @@ for a dialog that should not have it.
 #### Returns
 
 `boolean`
-
-***
-
-### change()
-
-> **change**(`handler`): `void`
-
-Registers a `change` handler on the widget's DOM node.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`change`](BaseDialog.md#change)
-
-***
-
-### changeSelect2()
-
-> **changeSelect2**(`handler`): `void`
-
-Registers a `change` handler that ignores changes originating from
-combobox setting values.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`changeSelect2`](BaseDialog.md#changeselect2)
 
 ***
 
@@ -1110,30 +607,6 @@ The close result.
 
 ***
 
-### dialogOpen()
-
-> **dialogOpen**(`asPanel?`): `void`
-
-Opens the dialog, optionally as a panel.
-
-#### Parameters
-
-##### asPanel?
-
-`boolean`
-
-When true, opens as a panel instead of a modal dialog.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`dialogOpen`](BaseDialog.md#dialogopen)
-
-***
-
 ### doDelete()
 
 > `protected` **doDelete**(`callback`): `PromiseLike`\<[`DeleteResponse`](../interfaces/DeleteResponse.md)\>
@@ -1153,38 +626,6 @@ Callback invoked on success.
 `PromiseLike`\<[`DeleteResponse`](../interfaces/DeleteResponse.md)\>
 
 A promise resolving to the delete response.
-
-***
-
-### findById()
-
-> `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-`TElement`
-
-The matching element, or null if not found.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`findById`](BaseDialog.md#findbyid)
 
 ***
 
@@ -1222,14 +663,14 @@ True when read-only.
 
 ### getApplyChangesPlacement()
 
-> `protected` **getApplyChangesPlacement**(): `"toolbar"` \| `"hint"`
+> `protected` **getApplyChangesPlacement**(): `"hint"` \| `"toolbar"`
 
 Where the dialog has its apply changes button when it places its buttons in its footer and title bar, see
 `EntityDialog.defaultOptions.applyChangesPlacement`, which a dialog can override for itself.
 
 #### Returns
 
-`"toolbar"` \| `"hint"`
+`"hint"` \| `"toolbar"`
 
 ***
 
@@ -1273,62 +714,6 @@ Returns the create service method name.
 `string`
 
 The service method.
-
-***
-
-### getCssClass()
-
-> `protected` **getCssClass**(): `string`
-
-Returns the CSS class(es) applied to the widget's DOM node.
-
-#### Returns
-
-`string`
-
-The space-separated CSS class string.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getCssClass`](BaseDialog.md#getcssclass)
-
-***
-
-### getCustomAttribute()
-
-> `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Returns a custom attribute applied to the widget's type.
-
-#### Type Parameters
-
-##### TAttr
-
-`TAttr` *extends* [`CustomAttribute`](CustomAttribute.md)
-
-#### Parameters
-
-##### attrType
-
-(...`args`) => `TAttr`
-
-The attribute type to look up.
-
-##### inherit
-
-`boolean` = `true`
-
-Whether to search inherited types; defaults to true.
-
-#### Returns
-
-`TAttr`
-
-The matching attribute, or null.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getCustomAttribute`](BaseDialog.md#getcustomattribute)
 
 ***
 
@@ -1393,42 +778,6 @@ Returns the delete service method name.
 `string`
 
 The service method.
-
-***
-
-### getDialogButtons()
-
-> `protected` **getDialogButtons**(): [`DialogButton`](../interfaces/DialogButton.md)[]
-
-Returns the dialog buttons for this dialog.
-
-#### Returns
-
-[`DialogButton`](../interfaces/DialogButton.md)[]
-
-Dialog button definitions.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getDialogButtons`](BaseDialog.md#getdialogbuttons)
-
-***
-
-### getDialogOptions()
-
-> `protected` **getDialogOptions**(): [`DialogOptions`](../interfaces/DialogOptions.md)
-
-Returns the options used to create the underlying dialog.
-
-#### Returns
-
-[`DialogOptions`](../interfaces/DialogOptions.md)
-
-Dialog options.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getDialogOptions`](BaseDialog.md#getdialogoptions)
 
 ***
 
@@ -1516,24 +865,6 @@ The form key.
 
 ***
 
-### getGridField()
-
-> **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns the closest `.field` element containing the widget's DOM node.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-A [Fluent](../functions/Fluent.md) wrapper for the grid field.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getGridField`](BaseDialog.md#getgridfield)
-
-***
-
 ### getIdProperty()
 
 > `protected` **getIdProperty**(): `string`
@@ -1545,24 +876,6 @@ Returns the id property for the entity.
 `string`
 
 The id property name.
-
-***
-
-### getInitialDialogTitle()
-
-> `protected` **getInitialDialogTitle**(): `string`
-
-Returns the initial dialog title.
-
-#### Returns
-
-`string`
-
-The initial title text.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getInitialDialogTitle`](BaseDialog.md#getinitialdialogtitle)
 
 ***
 
@@ -1726,14 +1039,14 @@ The name property name.
 
 ### getPreferPanel()
 
-> `protected` **getPreferPanel**(): `boolean`
+> `protected` **getPreferPanel**(): `boolean` \| `undefined`
 
 Whether the dialog opens as a panel when the one that opens it doesn't tell. A small form opens as a modal dialog,
 unless the class asks for a panel itself, see `EntityDialog.defaultOptions.smallFormFields`.
 
 #### Returns
 
-`boolean`
+`boolean` \| `undefined`
 
 #### Overrides
 
@@ -1801,7 +1114,7 @@ A promise resolving to the property items data.
 
 ### getRecordNavigationButton()
 
-> `protected` **getRecordNavigationButton**(): [`ToolButton`](../interfaces/ToolButton.md)
+> `protected` **getRecordNavigationButton**(): [`ToolButton`](../interfaces/ToolButton.md) \| `null`
 
 Returns the button with the previous and next record buttons of the dialog, a `stepper` with where its record
 is in its `navigationSource` between them, e.g. "3 of 120". It is shown while the record is in a list of more
@@ -1810,13 +1123,13 @@ narrow one; a dialog can return it with `inActionsMenu: false` to keep it there,
 
 #### Returns
 
-[`ToolButton`](../interfaces/ToolButton.md)
+[`ToolButton`](../interfaces/ToolButton.md) \| `null`
 
 ***
 
 ### getRecordPosition()
 
-> `protected` **getRecordPosition**(): [`RecordPosition`](../interfaces/RecordPosition.md)
+> `protected` **getRecordPosition**(): [`RecordPosition`](../interfaces/RecordPosition.md) \| `null`
 
 Returns where the record of the dialog is in its `navigationSource`; null when it has none, does not use it,
 or has no record that is in it, e.g. a new one. A record that was in it and is not any more, e.g. as it does not
@@ -1824,7 +1137,7 @@ match the filters of the grid after a save, has an index of -1, and can still be
 
 #### Returns
 
-[`RecordPosition`](../interfaces/RecordPosition.md)
+[`RecordPosition`](../interfaces/RecordPosition.md) \| `null`
 
 ***
 
@@ -1966,24 +1279,6 @@ The save request.
 
 ***
 
-### getSidePane()
-
-> `protected` **getSidePane**(): `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
-
-Returns the content of a pane that is shown beside the form of the dialog, e.g. a summary of the record that
-stays in view while its tabs are switched; null, the default, for a dialog without one. It is called once, when
-the dialog is created, so a pane whose content changes returns an element and updates what is in it.
-
-#### Returns
-
-`HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getSidePane`](BaseDialog.md#getsidepane)
-
-***
-
 ### getToolbarButtons()
 
 > `protected` **getToolbarButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
@@ -2107,40 +1402,6 @@ The service method.
 
 ***
 
-### getValidatorOptions()
-
-> `protected` **getValidatorOptions**(): `any`
-
-Returns the validator options for the form.
-
-#### Returns
-
-`any`
-
-Validator options.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getValidatorOptions`](BaseDialog.md#getvalidatoroptions)
-
-***
-
-### handleResponsive()
-
-> `protected` **handleResponsive**(): `void`
-
-Handles responsive layout for the dialog.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`handleResponsive`](BaseDialog.md#handleresponsive)
-
-***
-
 ### hasDeletePermission()
 
 > `protected` **hasDeletePermission**(): `boolean`
@@ -2236,45 +1497,6 @@ Hides the guard of the unsaved changes, as "Keep editing" does.
 
 ***
 
-### init()
-
-> **init**(): `this`
-
-Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
-later, see [initAsync](#initasync); others are initialized by their constructors already.
-
-#### Returns
-
-`this`
-
-This widget instance.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`init`](BaseDialog.md#init)
-
-***
-
-### initAsync()
-
-> **initAsync**(): `Promise`\<`EntityDialog`\<`TItem`, `P`\>\>
-
-Initializes the widget once and waits until it is initialized: one that defers its initialization (see
-[isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
-constructors.
-
-#### Returns
-
-`Promise`\<`EntityDialog`\<`TItem`, `P`\>\>
-
-A promise of this widget, which is rejected when its initialization fails.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initAsync`](BaseDialog.md#initasync)
-
-***
-
 ### initDialog()
 
 > `protected` **initDialog**(): `void`
@@ -2303,24 +1525,6 @@ Initializes the entity localizer.
 
 ***
 
-### initNow()
-
-> `protected` **initNow**(): `boolean`
-
-Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
-initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
-[initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initNow`](BaseDialog.md#initnow)
-
-***
-
 ### initPropertyGrid()
 
 > `protected` **initPropertyGrid**(): `void`
@@ -2330,86 +1534,6 @@ Initializes the property grid from the PropertyGrid element.
 #### Returns
 
 `void`
-
-***
-
-### initTabs()
-
-> `protected` **initTabs**(): `void`
-
-Initializes the tabs from the Tabs element.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initTabs`](BaseDialog.md#inittabs)
-
-***
-
-### initToolbar()
-
-> `protected` **initToolbar**(): `void`
-
-Initializes the toolbar from the Toolbar element.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initToolbar`](BaseDialog.md#inittoolbar)
-
-***
-
-### initUIDialog()
-
-> `protected` **initUIDialog**(): `void`
-
-Initializes jQuery UI dialog-specific behavior.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initUIDialog`](BaseDialog.md#inituidialog)
-
-***
-
-### initValidator()
-
-> `protected` **initValidator**(): `void`
-
-Initializes the form validator.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`initValidator`](BaseDialog.md#initvalidator)
-
-***
-
-### internalRenderContents()
-
-> **internalRenderContents**(): `void`
-
-Renders the widget's contents and runs any queued after-render callbacks.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`internalRenderContents`](BaseDialog.md#internalrendercontents)
 
 ***
 
@@ -2496,24 +1620,6 @@ Whether the form is small enough to open as a modal dialog: no tabs, and at most
 
 ***
 
-### isStaticPanel()
-
-> `protected` **isStaticPanel**(): `boolean`
-
-Whether the dialog renders as a static panel.
-
-#### Returns
-
-`boolean`
-
-True when static.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`isStaticPanel`](BaseDialog.md#isstaticpanel)
-
-***
-
 ### isViewMode()
 
 > `protected` **isViewMode**(): `boolean`
@@ -2552,24 +1658,6 @@ The result the dialog is closed with when there is no action.
 #### Returns
 
 `void`
-
-***
-
-### legacyTemplateRender()
-
-> `protected` **legacyTemplateRender**(): `boolean`
-
-Renders the widget from a legacy `getTemplate` string, if defined.
-
-#### Returns
-
-`boolean`
-
-True if a legacy template was rendered.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`legacyTemplateRender`](BaseDialog.md#legacytemplaterender)
 
 ***
 
@@ -2841,45 +1929,13 @@ are discarded, if it has any, see `leaveGuarded`.
 
 ##### direction
 
-1 for the record before it, 1 for the one after it.
+`-1` \| `1`
 
-`-1` | `1`
-
-#### Returns
-
-`void`
-
-***
-
-### onClose()
-
-> **onClose**(`handler`, `opt?`): `void`
-
-Attaches a dialog/modal/panel close event handler. See Dialog.close for more info.
-
-#### Parameters
-
-##### handler
-
-(`result?`, `e?`) => `void`
-
-##### opt?
-
-###### before?
-
-`boolean`
-
-###### oneOff?
-
-`boolean`
+-1 for the record before it, 1 for the one after it.
 
 #### Returns
 
 `void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`onClose`](BaseDialog.md#onclose)
 
 ***
 
@@ -2927,22 +1983,6 @@ The close result.
 
 ***
 
-### onDialogOpen()
-
-> `protected` **onDialogOpen**(): `void`
-
-Hook invoked when the dialog opens; focuses the first input and arranges layout.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`onDialogOpen`](BaseDialog.md#ondialogopen)
-
-***
-
 ### onLoadingData()
 
 > `protected` **onLoadingData**(`data`): `void`
@@ -2960,38 +2000,6 @@ The retrieve response data.
 #### Returns
 
 `void`
-
-***
-
-### onOpen()
-
-> **onOpen**(`handler`, `opt?`): `void`
-
-Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
-
-#### Parameters
-
-##### handler
-
-(`e?`) => `void`
-
-##### opt?
-
-###### before?
-
-`boolean`
-
-###### oneOff?
-
-`boolean`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`onOpen`](BaseDialog.md#onopen)
 
 ***
 
@@ -3021,40 +2029,6 @@ How the save was initiated.
 
 ***
 
-### placeButtons()
-
-> `protected` **placeButtons**(): `void`
-
-Puts the buttons whose `placement` is `footer` into the footer of the dialog, and the toolbar into its title
-bar if [useButtonPlacement](#usebuttonplacement) tells so. It is called once, when the dialog is created, as a modal or a panel.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`placeButtons`](BaseDialog.md#placebuttons)
-
-***
-
-### placeSidePane()
-
-> `protected` **placeSidePane**(): `void`
-
-Puts the pane [getSidePane](#getsidepane) returns into the body of the dialog, after its form, and marks the body with
-`s-has-side-pane`. Its content is in `div.s-dialog-side-pane-content`. The themes lay them out side by side.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`placeSidePane`](BaseDialog.md#placesidepane)
-
-***
-
 ### propertyItemsReady()
 
 > `protected` **propertyItemsReady**(`itemsData`): `void` \| `PromiseLike`\<`void`\>
@@ -3075,24 +2049,6 @@ Property items data.
 
 ***
 
-### raiseAfterInit()
-
-> `protected` **raiseAfterInit**(): `void`
-
-Raises [onAfterInit](BaseDialog.md#onafterinit-1) of the class and of the dialog, once. A dialog that raises it itself, e.g. PropertyDialog, calls
-it when its initialization ends; others may call it at the end of their constructor, else it is called when the
-dialog is opened first.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`raiseAfterInit`](BaseDialog.md#raiseafterinit)
-
-***
-
 ### reloadById()
 
 > `protected` **reloadById**(): `void`
@@ -3102,24 +2058,6 @@ Reloads the current entity by id.
 #### Returns
 
 `void`
-
-***
-
-### render()
-
-> **render**(): `any`
-
-Returns the main element for this widget or the document fragment.
-As widgets may get their elements from props unlike regular JSX widgets, 
-this method should not be overridden. Override renderContents() instead.
-
-#### Returns
-
-`any`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`render`](BaseDialog.md#render)
 
 ***
 
@@ -3137,7 +2075,7 @@ The rendered content.
 
 #### Overrides
 
-[`BaseDialog`](BaseDialog.md).[`renderContents`](BaseDialog.md#rendercontents)
+[`Widget`](Widget.md).[`renderContents`](Widget.md#rendercontents)
 
 ***
 
@@ -3152,22 +2090,6 @@ saved by a service of its own and put into the form.
 #### Returns
 
 `void`
-
-***
-
-### resetValidation()
-
-> `protected` **resetValidation**(): `void`
-
-Resets all validation state.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`resetValidation`](BaseDialog.md#resetvalidation)
 
 ***
 
@@ -3187,7 +2109,7 @@ A promise resolving to the localizations keyed by language.
 
 ### save()
 
-> `protected` **save**(`callback?`, `initiator?`): `false` \| `PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\>
+> `protected` **save**(`callback?`, `initiator?`): `PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\> \| `false`
 
 Validates and saves the entity.
 
@@ -3207,7 +2129,7 @@ How the save was initiated.
 
 #### Returns
 
-`false` \| `PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\>
+`PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\> \| `false`
 
 A promise resolving to the save response, or false when validation fails.
 
@@ -3299,30 +2221,6 @@ True to enable read-only mode.
 
 ***
 
-### setSubtitle()
-
-> **setSubtitle**(`value`): `void`
-
-Sets a short subtitle under the title of the dialog, e.g. whose record it is, see `Dialog.subtitle`.
-
-#### Parameters
-
-##### value
-
-[`RenderableContent`](../type-aliases/RenderableContent.md)
-
-The subtitle, or null or an empty string to remove it.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`setSubtitle`](BaseDialog.md#setsubtitle)
-
-***
-
 ### showSaveSuccessMessage()
 
 > `protected` **showSaveSuccessMessage**(`response`, `initiator?`): `void`
@@ -3346,49 +2244,6 @@ How the save was initiated.
 #### Returns
 
 `void`
-
-***
-
-### syncOrAsyncThen()
-
-> `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Runs a method synchronously or asynchronously depending on the widget's
-`useAsync` flag, then invokes a continuation.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-#### Parameters
-
-##### syncMethod
-
-() => `T`
-
-The synchronous method to run.
-
-##### asyncMethod
-
-() => `PromiseLike`\<`T`\>
-
-The asynchronous method to run.
-
-##### then
-
-(`v`) => `void`
-
-The continuation invoked with the result.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`syncOrAsyncThen`](BaseDialog.md#syncorasyncthen)
 
 ***
 
@@ -3493,24 +2348,6 @@ Whether the dialog places its buttons in its footer and title bar, see
 
 ***
 
-### useIdPrefix()
-
-> `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-Returns an id prefix helper for resolving child element ids.
-
-#### Returns
-
-[`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id prefix.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`useIdPrefix`](BaseDialog.md#useidprefix)
-
-***
-
 ### useRecordNavigation()
 
 > `protected` **useRecordNavigation**(): `boolean`
@@ -3578,79 +2415,6 @@ True when the form is valid.
 
 ***
 
-### validateForm()
-
-> `protected` **validateForm**(): `boolean`
-
-Validates the form.
-
-#### Returns
-
-`boolean`
-
-True when the form is valid.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`validateForm`](BaseDialog.md#validateform)
-
-***
-
-### create()
-
-> `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Creates a widget instance from the given params, appending its element to
-the container and invoking the init/init callbacks.
-
-#### Type Parameters
-
-##### TWidget
-
-`TWidget` *extends* [`Widget`](Widget.md)\<`P`\>
-
-##### P
-
-`P`
-
-#### Parameters
-
-##### params
-
-[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TWidget`, `P`\>
-
-The widget creation params.
-
-#### Returns
-
-`TWidget`
-
-The created widget instance.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`create`](BaseDialog.md#create)
-
-***
-
-### createDefaultElement()
-
-> `static` **createDefaultElement**(): `HTMLDivElement`
-
-Creates the default DOM element for a widget.
-
-#### Returns
-
-`HTMLDivElement`
-
-A new `div` element.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`createDefaultElement`](BaseDialog.md#createdefaultelement)
-
-***
-
 ### enableUnsavedChangesGuard()
 
 > `static` **enableUnsavedChangesGuard**(`handler?`): `void`
@@ -3671,139 +2435,8 @@ Called once for each dialog that is created.
 
 `void`
 
-***
+## Inherited Members
 
-### getWidgetName()
+From [`BaseDialog`](BaseDialog.md): [`addCssClass`](BaseDialog.md#addcssclass), [`arrange`](BaseDialog.md#arrange), [`autoDisposeWindow`](BaseDialog.md#autodisposewindow), [`dialog`](BaseDialog.md#dialog), [`dialogOpen`](BaseDialog.md#dialogopen), [`dialogTitle`](BaseDialog.md#dialogtitle), [`footerTools`](BaseDialog.md#footertools), [`getDialogButtons`](BaseDialog.md#getdialogbuttons), [`getDialogOptions`](BaseDialog.md#getdialogoptions), [`getInitialDialogTitle`](BaseDialog.md#getinitialdialogtitle), [`getSidePane`](BaseDialog.md#getsidepane), [`getValidatorOptions`](BaseDialog.md#getvalidatoroptions), [`handleResponsive`](BaseDialog.md#handleresponsive), [`initTabs`](BaseDialog.md#inittabs), [`initToolbar`](BaseDialog.md#inittoolbar), [`initUIDialog`](BaseDialog.md#inituidialog), [`initValidator`](BaseDialog.md#initvalidator), [`isStaticPanel`](BaseDialog.md#isstaticpanel), [`onAfterInit`](BaseDialog.md#onafterinit), [`onClose`](BaseDialog.md#onclose), [`onDialogOpen`](BaseDialog.md#ondialogopen), [`onOpen`](BaseDialog.md#onopen), [`placeButtons`](BaseDialog.md#placebuttons), [`placeSidePane`](BaseDialog.md#placesidepane), [`raiseAfterInit`](BaseDialog.md#raiseafterinit), [`resetValidation`](BaseDialog.md#resetvalidation), [`setSubtitle`](BaseDialog.md#setsubtitle), [`sidePane`](BaseDialog.md#sidepane), [`tabs`](BaseDialog.md#tabs), [`toolbar`](BaseDialog.md#toolbar), [`validateForm`](BaseDialog.md#validateform), [`validator`](BaseDialog.md#validator), [`createDefaultElement`](BaseDialog.md#createdefaultelement), [`onAfterInit`](BaseDialog.md#onafterinit-1)
 
-> `static` **getWidgetName**(`type`): `string`
-
-Returns the widget name for a type, used for association and unique names.
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-#### Returns
-
-`string`
-
-The widget name.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`getWidgetName`](BaseDialog.md#getwidgetname)
-
-***
-
-### isDeferredInit()
-
-> `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
-[initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
-(see Attributes.deferInit) of the type or a base class says, `true` for a class that overrides
-[deferredInit](#deferredinit), else as [defaultDeferInit](Widget.md#defaultdeferinit) says. It throws when the type and its base classes say
-conflicting things, e.g. a class has `false` but overrides [deferredInit](#deferredinit).
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-##### requested?
-
-`boolean`
-
-Whether the creator of the widget asks for it, see WidgetProps.deferInit, which counts
-only for a class whose own attribute says `"optional"`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`isDeferredInit`](BaseDialog.md#isdeferredinit)
-
-***
-
-### registerClass()
-
-> `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Registers this type as a class with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-The class type info.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`registerClass`](BaseDialog.md#registerclass)
-
-***
-
-### registerEditor()
-
-> `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Registers this type as an editor with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-The editor type info.
-
-#### Inherited from
-
-[`BaseDialog`](BaseDialog.md).[`registerEditor`](BaseDialog.md#registereditor)
+From [`Widget`](Widget.md): [`addValidationRule`](Widget.md#addvalidationrule), [`afterRender`](Widget.md#afterrender), [`byId`](Widget.md#byid), [`change`](Widget.md#change), [`changeSelect2`](Widget.md#changeselect2), [`domNode`](Widget.md#domnode), [`element`](Widget.md#element), [`findById`](Widget.md#findbyid), [`getCssClass`](Widget.md#getcssclass), [`getCustomAttribute`](Widget.md#getcustomattribute), [`getGridField`](Widget.md#getgridfield), [`idPrefix`](Widget.md#idprefix), [`init`](Widget.md#init), [`initAsync`](Widget.md#initasync), [`initialized`](Widget.md#initialized), [`initNow`](Widget.md#initnow), [`internalRenderContents`](Widget.md#internalrendercontents), [`legacyTemplateRender`](Widget.md#legacytemplaterender), [`options`](Widget.md#options), [`props`](Widget.md#props), [`render`](Widget.md#render), [`syncOrAsyncThen`](Widget.md#syncorasyncthen), [`uniqueName`](Widget.md#uniquename), [`useIdPrefix`](Widget.md#useidprefix), [`usesDeferredInit`](Widget.md#usesdeferredinit), [`create`](Widget.md#create), [`defaultDeferInit`](Widget.md#defaultdeferinit), [`getWidgetName`](Widget.md#getwidgetname), [`isComponent`](Widget.md#iscomponent), [`isDeferredInit`](Widget.md#isdeferredinit), [`registerClass`](Widget.md#registerclass), [`registerEditor`](Widget.md#registereditor)

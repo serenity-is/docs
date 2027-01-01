@@ -25,9 +25,9 @@ before the first wait: `return nowOrThen(super.deferredInit(), () => this.initMy
 
 ### value
 
-The value, or a promise of it.
+`T` \| `PromiseLike`\<`T`\>
 
-`T` | `PromiseLike`\<`T`\>
+The value, or a promise of it.
 
 ### then
 

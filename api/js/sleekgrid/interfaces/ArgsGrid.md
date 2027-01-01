@@ -8,15 +8,15 @@ Base payload for all grid events; carries the originating grid reference.
 
 ## Extended by
 
-- [`ArgsColumn`](ArgsColumn.md)
-- [`ArgsDrag`](ArgsDrag.md)
-- [`ArgsHeaderGroupNode`](ArgsHeaderGroupNode.md)
-- [`ArgsSort`](ArgsSort.md)
-- [`ArgsSelectedRowsChange`](ArgsSelectedRowsChange.md)
-- [`ArgsScroll`](ArgsScroll.md)
-- [`ArgsCssStyle`](ArgsCssStyle.md)
 - [`ArgsCell`](ArgsCell.md)
+- [`ArgsColumn`](ArgsColumn.md)
+- [`ArgsCssStyle`](ArgsCssStyle.md)
+- [`ArgsDrag`](ArgsDrag.md)
 - [`ArgsEditorDestroy`](ArgsEditorDestroy.md)
+- [`ArgsHeaderGroupNode`](ArgsHeaderGroupNode.md)
+- [`ArgsScroll`](ArgsScroll.md)
+- [`ArgsSelectedRowsChange`](ArgsSelectedRowsChange.md)
+- [`ArgsSort`](ArgsSort.md)
 
 ## Properties
 

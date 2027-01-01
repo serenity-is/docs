@@ -13,6 +13,8 @@ and hides automatically when the band is empty or the header is hidden.
 
 ### props
 
+`object`
+
 Component props containing band, refs, and signals.
 
 #### band

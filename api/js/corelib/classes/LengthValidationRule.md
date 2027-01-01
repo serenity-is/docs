@@ -10,20 +10,6 @@ Requires the length of a text, or of a list, to be between a minimum and a maxim
 
 - [`ValidationRule`](ValidationRule.md)
 
-## Constructors
-
-### Constructor
-
-> **new LengthValidationRule**(): `LengthValidationRule`
-
-#### Returns
-
-`LengthValidationRule`
-
-#### Inherited from
-
-[`ValidationRule`](ValidationRule.md).[`constructor`](ValidationRule.md#constructor)
-
 ## Properties
 
 ### defaultText
@@ -51,13 +37,13 @@ the attribute gives no message of its own.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`ValidationRule`](ValidationRule.md).[`[typeInfo]`](ValidationRule.md#typeinfo)
+[`ValidationRule`](ValidationRule.md).[`[Symbol.typeInfo]`](ValidationRule.md#symboltypeinfo)
 
 ## Methods
 
@@ -78,7 +64,7 @@ The value, e.g. a number for a decimal editor, or a text.
 
 ##### params
 
-\[`number`, `number`\]
+\[`number`, `number` \| `null`\]
 
 The parameters of the rule, as the server sends them.
 
@@ -98,13 +84,13 @@ Whether the value is valid.
 
 > **getDefaultText**(`params`): `string`
 
-Gets the text of the message for when its key has no text, by default [defaultText](ValidationRule.md#defaulttext).
+Gets the text of the message for when its key has no text, by default [defaultText](#defaulttext).
 
 #### Parameters
 
 ##### params
 
-\[`number`, `number`\]
+\[`number`, `number` \| `null`\]
 
 The parameters of the rule.
 
@@ -128,7 +114,7 @@ Gets what the message has as `{0}`, `{1}` and so on, by default the parameters o
 
 ##### params
 
-\[`number`, `number`\]
+\[`number`, `number` \| `null`\]
 
 The parameters of the rule.
 
@@ -146,14 +132,14 @@ The parameters of the rule.
 
 > **getTextKey**(`params`): `string`
 
-Gets the local text key of the message, by default [textKey](ValidationRule.md#textkey), which a rule can choose by its parameters, e.g.
+Gets the local text key of the message, by default [textKey](#textkey), which a rule can choose by its parameters, e.g.
 a length rule by whether it has a minimum.
 
 #### Parameters
 
 ##### params
 
-\[`number`, `number`\]
+\[`number`, `number` \| `null`\]
 
 The parameters of the rule.
 
@@ -165,32 +151,6 @@ The parameters of the rule.
 
 [`ValidationRule`](ValidationRule.md).[`getTextKey`](ValidationRule.md#gettextkey)
 
-***
+## Inherited Members
 
-### registerRule()
-
-> `protected` `static` **registerRule**\<`TypeName`\>(`typeName`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Registers a rule class by its type key, e.g. `this.registerRule("MyApp.")` for `MyApp.EvenValidationRule`.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The full name of the type, or its namespace ending with a dot.
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-#### Inherited from
-
-[`ValidationRule`](ValidationRule.md).[`registerRule`](ValidationRule.md#registerrule)
+From [`ValidationRule`](ValidationRule.md): [`registerRule`](ValidationRule.md#registerrule)

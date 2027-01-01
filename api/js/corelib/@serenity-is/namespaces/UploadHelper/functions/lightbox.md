@@ -14,7 +14,7 @@ Override this function to use a different lightbox library.
 
 ### link
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
 ## Returns
 

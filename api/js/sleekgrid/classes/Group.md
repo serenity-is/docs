@@ -18,20 +18,6 @@ Represents a group of rows produced by a `DataView` grouping.
 
 Row item type being grouped.
 
-## Constructors
-
-### Constructor
-
-> **new Group**\<`TEntity`\>(): `Group`\<`TEntity`\>
-
-#### Returns
-
-`Group`\<`TEntity`\>
-
-#### Inherited from
-
-[`NonDataRow`](NonDataRow.md).[`constructor`](NonDataRow.md#constructor)
-
 ## Properties
 
 ### \_\_group
@@ -39,19 +25,6 @@ Row item type being grouped.
 > `readonly` **\_\_group**: `true` = `true`
 
 Marker flag identifying this row as a group header.
-
-***
-
-### \_\_nonDataRow
-
-> **\_\_nonDataRow**: `boolean` = `true`
-
-Marker flag used at runtime to identify non-data rows.
-Checked by the grid and `DataView` to skip data-specific handling.
-
-#### Inherited from
-
-[`NonDataRow`](NonDataRow.md).[`__nonDataRow`](NonDataRow.md#__nondatarow)
 
 ***
 
@@ -156,3 +129,7 @@ Group instance to compare to.
 `boolean`
 
 `true` if the groups are equal by the above fields.
+
+## Inherited Members
+
+From [`NonDataRow`](NonDataRow.md): [`__nonDataRow`](NonDataRow.md#__nondatarow)

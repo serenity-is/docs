@@ -23,6 +23,10 @@ The `ul.dropdown-menu` to add to.
 
 The button the item is of.
 
+#### separator?
+
+[`ToolButton`](../interfaces/ToolButton.md)\[`"separator"`\]
+
 ## Returns
 
 `HTMLElement`

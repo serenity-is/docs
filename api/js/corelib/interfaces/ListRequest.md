@@ -26,7 +26,7 @@ They are returned in [ListResponse.Aggregates](ListResponse.md#aggregates). A ha
 
 > `optional` **ColumnSelection**: [`ColumnSelection`](../enumerations/ColumnSelection.md)
 
-Preset that controls which columns are returned. See [ColumnSelection](../enumerations/ColumnSelection.md).
+Preset that controls which columns are returned. See [ColumnSelection](#columnselection).
 
 ***
 

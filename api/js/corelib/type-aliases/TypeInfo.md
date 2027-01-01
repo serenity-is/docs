@@ -91,6 +91,6 @@ Type kind, can be "class", "enum", "interface"
 
 ### typeName
 
-> **typeName**: [`StringLiteral`](StringLiteral.md)\<`TypeName`\> \| `string` & `object`
+> **typeName**: [`StringLiteral`](StringLiteral.md)\<`TypeName`\> \| (`string` & \{ \})
 
 Registered type name

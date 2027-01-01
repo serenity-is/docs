@@ -20,6 +20,8 @@ Event target to dispatch the event on.
 
 ### opt?
 
+`object`
+
 Optional event configuration.
 
 #### bubbles?

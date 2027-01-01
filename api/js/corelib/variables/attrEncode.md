@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / attrEncode
 
-# ~~Variable: attrEncode()~~
+# Variable: ~~attrEncode()~~
 
 > `const` **attrEncode**: (`s`) => `string` = `htmlEncode`
 
@@ -24,12 +24,6 @@ Value to encode. Non-string values are coerced to string; `null`/`undefined` yie
 
 The HTML-escaped string, safe for interpolation into HTML markup.
 
-## Example
-
-```ts
-htmlEncode('<a href="x">a & b</a>'); // "&lt;a href=&quot;x&quot;&gt;a &amp; b&lt;/a&gt;"
-```
-
 ## Deprecated
 
 Use [htmlEncode](../functions/htmlEncode.md) directly (it also encodes quotes). Retained as `attrEncode` compat shim.
@@ -37,3 +31,9 @@ Use [htmlEncode](../functions/htmlEncode.md) directly (it also encodes quotes). 
 ## See
 
 [htmlEncode](../functions/htmlEncode.md)
+
+## Example
+
+```ts
+htmlEncode('<a href="x">a & b</a>'); // "&lt;a href=&quot;x&quot;&gt;a &amp; b&lt;/a&gt;"
+```

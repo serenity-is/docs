@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / success
 
-# ~~Variable: success()~~
+# Variable: ~~success()~~
 
 > `const` **success**: (`message`, `onOk?`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `successDialog`
 
@@ -36,14 +36,6 @@ Additional [MessageDialogOptions](../interfaces/MessageDialogOptions.md).
 
 A [Dialog](../classes/Dialog.md) handle (partial when falling back to the native `alert()`).
 
-## Example
-
-```ts
-successDialog("Operation complete", () => {
-  // do something when OK is clicked
-});
-```
-
 ## Deprecated
 
 Use [successDialog](../functions/successDialog.md) instead.
@@ -51,3 +43,11 @@ Use [successDialog](../functions/successDialog.md) instead.
 ## See
 
 [successDialog](../functions/successDialog.md)
+
+## Example
+
+```ts
+successDialog("Operation complete", () => {
+  // do something when OK is clicked
+});
+```

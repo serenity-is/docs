@@ -24,9 +24,9 @@ Format specifier. `"g"` (general), `"d"`/`"x"`/`"e"`/`"f"`/`"n"`/`"c"`/`"p"`, or
 
 ### decOrLoc?
 
-Either a [Locale](../interfaces/Locale.md) / [NumberFormat](../interfaces/NumberFormat.md) object, or the decimal separator string for a lightweight inline locale.
+`string` \| [`NumberFormat`](../interfaces/NumberFormat.md)
 
-`string` | [`NumberFormat`](../interfaces/NumberFormat.md)
+Either a [Locale](../interfaces/Locale.md) / [NumberFormat](../interfaces/NumberFormat.md) object, or the decimal separator string for a lightweight inline locale.
 
 ### grp?
 
@@ -40,14 +40,14 @@ Group separator when `decOrLoc` is a decimal-separator string. Ignored otherwise
 
 The formatted number string, applying grouping, decimal separator, and locale symbols from `decOrLoc` or [Culture](../variables/Culture.md).
 
-## Default Value
+## Default
 
 `"g"`.
 
 ## Remarks
 
 - `"n"` / `"N"` insert grouping; `"c"`/`"p"` append `currencySymbol`/`percentSymbol` (percent multiplies by 100).
-- Custom patterns quote literals with `'` and escape with ``.
+- Custom patterns quote literals with `'` and escape with `\`.
 
 ## Example
 

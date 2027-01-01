@@ -24,7 +24,7 @@ Provider-specific options can be injected via [DialogOptions.providerOptions](#p
 
 When `true`, [Dialog.dispose](../classes/Dialog.md#dispose) is called automatically on close.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -36,7 +36,7 @@ When `true`, [Dialog.dispose](../classes/Dialog.md#dispose) is called automatica
 
 When `true`, the dialog opens immediately after construction.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -48,7 +48,7 @@ When `true`, the dialog opens immediately after construction.
 
 Backdrop behavior for Bootstrap modals; `"static"` prevents closing on outside click.
 
-#### Default Value
+#### Default
 
 `false`
 
@@ -70,7 +70,7 @@ Vertically centers a Bootstrap modal via `modal-dialog-centered`. When `false`, 
 `--s-modal-top` theme token, so it grows downwards instead of moving as its content changes; combine with
 [scrollable](#scrollable) to scroll its body once it reaches the bottom of the viewport.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -82,7 +82,7 @@ Vertically centers a Bootstrap modal via `modal-dialog-centered`. When `false`, 
 
 Whether to render the header close (`×` / `btn-close`) button.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -95,7 +95,7 @@ Whether to render the header close (`×` / `btn-close`) button.
 Whether pressing <kbd>Escape</kbd> closes the dialog, for a panel too. It does not while something else uses the key,
 e.g. an open list, calendar or menu, or a cell that is edited.
 
-#### Default Value
+#### Default
 
 `true` for a dialog with a close button
 
@@ -111,7 +111,7 @@ Extra CSS class(es) added to the root dialog element (`.modal`, `.ui-dialog`, or
 
 ### element?
 
-> `optional` **element**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| (`element`) => `void`
+> `optional` **element**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| ((`element`) => `void`)
 
 Body element or a callback that populates the freshly created body element. Array-like values are treated as the content node.
 
@@ -123,7 +123,7 @@ Body element or a callback that populates the freshly created body element. Arra
 
 Enables fade animation for Bootstrap modals.
 
-#### Default Value
+#### Default
 
 `false` for message dialogs, `true` otherwise
 
@@ -147,7 +147,7 @@ while its content changes, and its body scrolls. The height is capped to the vie
 keeps its full height. `"auto"`, or leaving it unset, sizes the modal to its content. Only effective for
 Bootstrap modals.
 
-#### Default Value
+#### Default
 
 `undefined` (auto)
 
@@ -207,7 +207,7 @@ Callback invoked after the dialog is opened.
 
 When both providers are available, prefer Bootstrap modal over jQuery UI dialog.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -259,11 +259,11 @@ Makes the Bootstrap modal body scrollable via `modal-dialog-scrollable`.
 
 ### size?
 
-> `optional` **size**: `"md"` \| `"lg"` \| `"xl"` \| `"sm"`
+> `optional` **size**: `"sm"` \| `"md"` \| `"lg"` \| `"xl"`
 
 Bootstrap modal size.
 
-#### Default Value
+#### Default
 
 `"lg"` for regular dialogs, `"md"` for message dialogs
 

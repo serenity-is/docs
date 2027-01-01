@@ -18,7 +18,7 @@ Row item type.
 
 ### onDataChanged?
 
-> `readonly` `optional` **onDataChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<\{ \}\>
+> `optional` `readonly` **onDataChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<\{ \}\>
 
 Event fired when the underlying data set changes.
 
@@ -26,7 +26,7 @@ Event fired when the underlying data set changes.
 
 ### onRowCountChanged?
 
-> `readonly` `optional` **onRowCountChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<\{ `current`: `number`; `previous`: `number`; \}\>
+> `optional` `readonly` **onRowCountChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<\{ `previous`: `number`; `current`: `number`; \}\>
 
 Event fired when the row count changes.
 Payload is `{ previous, current }` with the counts before and after the change.
@@ -35,7 +35,7 @@ Payload is `{ previous, current }` with the counts before and after the change.
 
 ### onRowsChanged?
 
-> `readonly` `optional` **onRowsChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<\{ `rows`: `number`[]; \}\>
+> `optional` `readonly` **onRowsChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<\{ `rows`: `number`[]; \}\>
 
 Event fired when specific view rows change (values or metadata).
 Payload is `{ rows }` with the list of affected view indices.
@@ -73,7 +73,7 @@ The grouping information, one for each level, or `undefined` when not grouped.
 
 ### getItem()
 
-> **getItem**(`row`): [`IGroupTotals`](IGroupTotals.md)\<`any`\> \| `TItem` \| [`Group`](../classes/Group.md)\<`TItem`\>
+> **getItem**(`row`): `TItem` \| [`Group`](../classes/Group.md)\<`TItem`\> \| [`IGroupTotals`](IGroupTotals.md)
 
 Gets the item at the specified view row.
 
@@ -87,7 +87,7 @@ Zero-based view index.
 
 #### Returns
 
-[`IGroupTotals`](IGroupTotals.md)\<`any`\> \| `TItem` \| [`Group`](../classes/Group.md)\<`TItem`\>
+`TItem` \| [`Group`](../classes/Group.md)\<`TItem`\> \| [`IGroupTotals`](IGroupTotals.md)
 
 Data item, `Group` header, or `IGroupTotals` row.
 
@@ -131,7 +131,7 @@ Row count.
 
 ### getRowStripe()?
 
-> `optional` **getRowStripe**(`row`): `"odd"` \| `"even"`
+> `optional` **getRowStripe**(`row`): `"odd"` \| `"even"` \| `null`
 
 Gets the stripe (odd / even row style) of the specified view row. When not implemented,
 rows are striped by their index. Grouping views use it to start each group with an odd
@@ -147,7 +147,7 @@ Zero-based view index.
 
 #### Returns
 
-`"odd"` \| `"even"`
+`"odd"` \| `"even"` \| `null`
 
 `"odd"`, `"even"`, or `null` for a row that has neither class.
 

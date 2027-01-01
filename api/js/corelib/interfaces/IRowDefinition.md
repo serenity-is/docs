@@ -12,7 +12,7 @@ permissions, identity and display name resolution.
 
 ### concurrencyVersionProperty?
 
-> `readonly` `optional` **concurrencyVersionProperty**: `string`
+> `optional` `readonly` **concurrencyVersionProperty**: `string`
 
 Name of the property that holds the optimistic concurrency version, if any.
 
@@ -20,7 +20,7 @@ Name of the property that holds the optimistic concurrency version, if any.
 
 ### deletePermission?
 
-> `readonly` `optional` **deletePermission**: `string`
+> `optional` `readonly` **deletePermission**: `string`
 
 Permission required to delete rows.
 
@@ -28,7 +28,7 @@ Permission required to delete rows.
 
 ### idProperty?
 
-> `readonly` `optional` **idProperty**: `string`
+> `optional` `readonly` **idProperty**: `string`
 
 Name of the identity / primary key property.
 
@@ -36,7 +36,7 @@ Name of the identity / primary key property.
 
 ### insertPermission?
 
-> `readonly` `optional` **insertPermission**: `string`
+> `optional` `readonly` **insertPermission**: `string`
 
 Permission required to insert rows.
 
@@ -44,7 +44,7 @@ Permission required to insert rows.
 
 ### isActiveProperty?
 
-> `readonly` `optional` **isActiveProperty**: `string`
+> `optional` `readonly` **isActiveProperty**: `string`
 
 Name of the boolean property that marks a row as active.
 
@@ -52,7 +52,7 @@ Name of the boolean property that marks a row as active.
 
 ### isDeletedProperty?
 
-> `readonly` `optional` **isDeletedProperty**: `string`
+> `optional` `readonly` **isDeletedProperty**: `string`
 
 Name of the boolean property that marks a row as soft-deleted.
 
@@ -60,7 +60,7 @@ Name of the boolean property that marks a row as soft-deleted.
 
 ### localTextPrefix?
 
-> `readonly` `optional` **localTextPrefix**: `string`
+> `optional` `readonly` **localTextPrefix**: `string`
 
 Local text prefix for entity texts (display names, dialogs).
 
@@ -68,7 +68,7 @@ Local text prefix for entity texts (display names, dialogs).
 
 ### nameProperty?
 
-> `readonly` `optional` **nameProperty**: `string`
+> `optional` `readonly` **nameProperty**: `string`
 
 Name of the property used as the display / name field.
 
@@ -76,7 +76,7 @@ Name of the property used as the display / name field.
 
 ### readPermission?
 
-> `readonly` `optional` **readPermission**: `string`
+> `optional` `readonly` **readPermission**: `string`
 
 Permission required to read rows.
 
@@ -84,7 +84,7 @@ Permission required to read rows.
 
 ### undeletePermission?
 
-> `readonly` `optional` **undeletePermission**: `string`
+> `optional` `readonly` **undeletePermission**: `string`
 
 Permission required to undelete rows.
 
@@ -92,6 +92,6 @@ Permission required to undelete rows.
 
 ### updatePermission?
 
-> `readonly` `optional` **updatePermission**: `string`
+> `optional` `readonly` **updatePermission**: `string`
 
 Permission required to update rows.

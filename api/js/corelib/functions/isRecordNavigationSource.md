@@ -2,7 +2,7 @@
 
 # Function: isRecordNavigationSource()
 
-> **isRecordNavigationSource**(`obj`): `obj is RecordNavigationSource`
+> **isRecordNavigationSource**(`obj`): `obj` is [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
 
 Defined in: [src/ui/helpers/recordnavigationsource.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/recordnavigationsource.ts)
 
@@ -16,4 +16,4 @@ Whether an object is a [RecordNavigationSource](../interfaces/RecordNavigationSo
 
 ## Returns
 
-`obj is RecordNavigationSource`
+`obj` is [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)

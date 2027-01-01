@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../README.md) / PanelPageInit
 
-# ~~Function: PanelPageInit()~~
+# Function: ~~PanelPageInit()~~
 
-> **PanelPageInit**\<`TPanel`, `P`\>(`type`): `HTMLElement`
+> **PanelPageInit**\<`TPanel`, `P`\>(`__namedParameters`): `HTMLElement`
 
 Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts)
 
@@ -21,21 +21,21 @@ Compat shim for the legacy `PanelPageInit` global; wraps initWidgetPage with `#P
 
 ## Parameters
 
-### type
+### \_\_namedParameters
 
-The panel widget class to instantiate.
+`object`
 
 #### props?
 
 [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
+Optional widget properties.
+
 #### type
 
-\{(`options?`): `TPanel`; `prototype`: `TPanel`; \}
+[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TPanel`, `P`\>\[`"type"`\]
 
-#### type.prototype
-
-`TPanel`
+The panel widget class to instantiate.
 
 ## Returns
 

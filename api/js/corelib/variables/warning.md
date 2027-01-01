@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / warning
 
-# ~~Variable: warning()~~
+# Variable: ~~warning()~~
 
 > `const` **warning**: (`message`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `warningDialog`
 
@@ -30,12 +30,6 @@ Additional [MessageDialogOptions](../interfaces/MessageDialogOptions.md).
 
 A [Dialog](../classes/Dialog.md) handle (partial when falling back to the native `alert()`).
 
-## Example
-
-```ts
-warningDialog("Something is odd!");
-```
-
 ## Deprecated
 
 Use [warningDialog](../functions/warningDialog.md) instead.
@@ -43,3 +37,9 @@ Use [warningDialog](../functions/warningDialog.md) instead.
 ## See
 
 [warningDialog](../functions/warningDialog.md)
+
+## Example
+
+```ts
+warningDialog("Something is odd!");
+```

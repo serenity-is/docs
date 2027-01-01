@@ -2,7 +2,7 @@
 
 # Variable: Invariant
 
-> **Invariant**: [`Locale`](../interfaces/Locale.md)
+> `let` **Invariant**: [`Locale`](../interfaces/Locale.md)
 
 Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 

@@ -34,9 +34,9 @@ Optional mixin options.
 
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 ## Accessors
 
@@ -80,13 +80,13 @@ Detaches the mixin from the grid and cleans up event subscriptions.
 
 ### getSelectedAsInt32()
 
-> **getSelectedAsInt32**(): `number`
+> **getSelectedAsInt32**(): `number` \| `null`
 
 Returns the selected key parsed as a 32-bit integer, or null if none is selected.
 
 #### Returns
 
-`number`
+`number` \| `null`
 
 The selected key as an int32, or null.
 
@@ -94,13 +94,13 @@ The selected key as an int32, or null.
 
 ### getSelectedAsInt64()
 
-> **getSelectedAsInt64**(): `number`
+> **getSelectedAsInt64**(): `number` \| `null`
 
 Returns the selected key parsed as a 64-bit integer, or null if none is selected.
 
 #### Returns
 
-`number`
+`number` \| `null`
 
 The selected key as an int64, or null.
 
@@ -206,7 +206,7 @@ The radio button of the row, or an empty string for a row that has none.
 
 ### tryGetInstance()
 
-> `static` **tryGetInstance**(`grid`): `GridRadioSelectionMixin`
+> `static` **tryGetInstance**(`grid`): `GridRadioSelectionMixin` \| `null`
 
 Returns the mixin attached to a grid, if it has one.
 
@@ -214,12 +214,12 @@ Returns the mixin attached to a grid, if it has one.
 
 ##### grid
 
-The data grid, or the sleek grid of it.
+[`IDataGrid`](../interfaces/IDataGrid.md) \| `ISleekGrid`
 
-`ISleekGrid`\<`any`\> | [`IDataGrid`](../interfaces/IDataGrid.md)
+The data grid, or the sleek grid of it.
 
 #### Returns
 
-`GridRadioSelectionMixin`
+`GridRadioSelectionMixin` \| `null`
 
 The mixin, or `null` when the grid has none.

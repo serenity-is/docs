@@ -9,11 +9,11 @@ Successful responses omit `Error`; failed responses populate it and may omit oth
 
 ## Extended by
 
-- [`SaveResponse`](SaveResponse.md)
 - [`DeleteResponse`](DeleteResponse.md)
-- [`UndeleteResponse`](UndeleteResponse.md)
 - [`ListResponse`](ListResponse.md)
 - [`RetrieveResponse`](RetrieveResponse.md)
+- [`SaveResponse`](SaveResponse.md)
+- [`UndeleteResponse`](UndeleteResponse.md)
 - [`UploadResponse`](UploadResponse.md)
 
 ## Properties

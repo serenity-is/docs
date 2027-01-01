@@ -2,7 +2,7 @@
 
 # Function: closeButton()
 
-> **closeButton**(`value`): [`CloseButtonAttribute`](../../../../classes/CloseButtonAttribute.md)
+> **closeButton**(`value?`): [`CloseButtonAttribute`](../../../../classes/CloseButtonAttribute.md)
 
 Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
@@ -10,7 +10,7 @@ Creates a [CloseButtonAttribute](../../../../classes/CloseButtonAttribute.md).
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 

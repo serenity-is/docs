@@ -19,13 +19,13 @@ type.
 
 ### element
 
-The element (or selector/array-like) to search.
+`Element` \| `ArrayLike`\<`HTMLElement`\> \| `string`
 
-`string` | `Element` | `ArrayLike`\<`HTMLElement`\>
+The element (or selector/array-like) to search.
 
 ### type?
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Optional widget type to filter by; when omitted, the first
   associated widget is returned.

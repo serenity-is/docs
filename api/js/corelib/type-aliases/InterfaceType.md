@@ -8,8 +8,8 @@ Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/ma
 
 Interface type — a constructor function carrying an [InterfaceTypeInfo](InterfaceTypeInfo.md) via `[Symbol.typeInfo]`.
 
-## Type Declaration
+## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> **\[typeInfo\]**: [`InterfaceTypeInfo`](InterfaceTypeInfo.md)\<`string`\>
+> **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](InterfaceTypeInfo.md)\<`string`\>

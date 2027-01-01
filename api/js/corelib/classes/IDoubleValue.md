@@ -6,21 +6,11 @@ Defined in: [src/interfaces/idoublevalue.ts](https://github.com/serenity-is/sere
 
 Type token for editors that expose a numeric (double) value.
 
-## Constructors
-
-### Constructor
-
-> **new IDoubleValue**(): `IDoubleValue`
-
-#### Returns
-
-`IDoubleValue`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

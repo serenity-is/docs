@@ -25,20 +25,12 @@ Cell/column index of the event cell.
 
 ***
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
-
-***
-
 ### row
 
 > **row**: `number`
 
 Row index of the event cell.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

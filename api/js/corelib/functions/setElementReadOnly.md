@@ -13,9 +13,9 @@ Toggles the `readonly` CSS class and sets `disabled` (for `select`/`radio`/`chec
 
 ### elements
 
-Single element or array-like collection of elements. No-op if falsy.
+`Element` \| `ArrayLike`\<`Element`\>
 
-`Element` | `ArrayLike`\<`Element`\>
+Single element or array-like collection of elements. No-op if falsy.
 
 ### value
 

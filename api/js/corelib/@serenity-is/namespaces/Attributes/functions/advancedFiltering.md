@@ -2,7 +2,7 @@
 
 # Function: advancedFiltering()
 
-> **advancedFiltering**(`value`): [`AdvancedFilteringAttribute`](../../../../classes/AdvancedFilteringAttribute.md)
+> **advancedFiltering**(`value?`): [`AdvancedFilteringAttribute`](../../../../classes/AdvancedFilteringAttribute.md)
 
 Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
@@ -10,7 +10,7 @@ Creates an [AdvancedFilteringAttribute](../../../../classes/AdvancedFilteringAtt
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 

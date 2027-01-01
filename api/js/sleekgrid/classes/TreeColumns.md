@@ -46,13 +46,9 @@ The columns and the groups, which may be nested.
 
 ### columnsById
 
-> **columnsById**: `object` = `{}`
+> **columnsById**: \{ \[`key`: `string`\]: [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>; \} = `{}`
 
 Index of the columns and the groups by their `id`, populated during [TreeColumns.init](#init).
-
-#### Index Signature
-
-\[`key`: `string`\]: [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>
 
 ## Methods
 
@@ -91,7 +87,7 @@ Tells whether to keep a column or a group. The columns of a group that is left o
 
 ### getById()
 
-> **getById**(`id`): [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>
+> **getById**(`id`): [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\> \| `undefined`
 
 Returns a column, or a group, by its id.
 
@@ -105,7 +101,7 @@ The id to find.
 
 #### Returns
 
-[`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>
+[`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\> \| `undefined`
 
 ***
 
@@ -139,9 +135,9 @@ Returns the columns under groups, at any level.
 
 ##### groups
 
-The group, or the groups.
+[`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\> \| [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>[]
 
-[`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\> | [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>[]
+The group, or the groups.
 
 #### Returns
 
@@ -163,7 +159,7 @@ Returns the number of the levels of the tree, 1 when there are no groups.
 
 ### getInIds()
 
-> **getInIds**(`ids`): [`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>[]
+> **getInIds**(`ids`): ([`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\> \| `undefined`)[]
 
 Returns the columns, or the groups, with the ids.
 
@@ -177,7 +173,7 @@ The ids in the order to return, `undefined` for the ones that are not in the tre
 
 #### Returns
 
-[`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\>[]
+([`TreeColumn`](../type-aliases/TreeColumn.md)\<`TItem`\> \| `undefined`)[]
 
 ***
 

@@ -2,7 +2,7 @@
 
 # Type Alias: AttributeSpecifier
 
-> **AttributeSpecifier** = [`CustomAttribute`](../classes/CustomAttribute.md) \| () => [`CustomAttribute`](../classes/CustomAttribute.md) \| () => [`CustomAttribute`](../classes/CustomAttribute.md)
+> **AttributeSpecifier** = [`CustomAttribute`](../classes/CustomAttribute.md) \| \{ new (): [`CustomAttribute`](../classes/CustomAttribute.md); \} \| (() => [`CustomAttribute`](../classes/CustomAttribute.md))
 
 Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 

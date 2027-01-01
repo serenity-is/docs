@@ -16,21 +16,23 @@ Options passed to [TranslationConfig.translateTexts](../variables/TranslationCon
 
 An array of inputs for translation
 
-#### SourceText?
+#### Type Declaration
 
-> `optional` **SourceText**: `string`
+##### SourceText?
+
+`string`
 
 The source text to be translated
 
-#### TargetLanguageID?
+##### TargetLanguageID?
 
-> `optional` **TargetLanguageID**: `string`
+`string`
 
 The target language ID
 
-#### TextKey?
+##### TextKey?
 
-> `optional` **TextKey**: `string`
+`string`
 
 The text key to be translated
 

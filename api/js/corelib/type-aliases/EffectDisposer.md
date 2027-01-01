@@ -2,7 +2,7 @@
 
 # Type Alias: EffectDisposer
 
-> **EffectDisposer** = () => `void` \| `null`
+> **EffectDisposer** = (() => `void`) \| `null`
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 

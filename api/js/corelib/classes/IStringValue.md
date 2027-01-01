@@ -6,21 +6,11 @@ Defined in: [src/interfaces/istringvalue.ts](https://github.com/serenity-is/sere
 
 Type token for editors that expose a string value.
 
-## Constructors
-
-### Constructor
-
-> **new IStringValue**(): `IStringValue`
-
-#### Returns
-
-`IStringValue`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

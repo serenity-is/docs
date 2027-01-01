@@ -34,6 +34,6 @@ The index of the record among all the records of the list, the first one being 0
 
 ### total
 
-> **total**: `number`
+> **total**: `number` \| `null`
 
 The number of records in the list, in all its pages; null when it is not known.

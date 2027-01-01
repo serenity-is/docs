@@ -2,29 +2,11 @@
 
 # Function: off()
 
-Removes an event listener (implementation).
-
-## Param
-
-Target element.
-
-## Param
-
-Event type; may include a `.namespace`.
-
-## Param
-
-Specific callback to remove.
-
-## Param
-
-Delegated handler to remove.
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 ## Call Signature
 
 > **off**\<`K`\>(`element`, `type`, `listener?`): `void`
-
-Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Removes an event listener (or all listeners for a namespaced type).
 
@@ -50,7 +32,7 @@ Event type; may include a `.namespace`. When only a namespace is handled, all ma
 
 #### listener?
 
-(`this`, `ev`) => `any`
+(`ev`) => `any`
 
 Specific callback to remove. When omitted, all listeners for `type` are removed.
 

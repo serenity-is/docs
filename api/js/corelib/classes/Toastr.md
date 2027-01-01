@@ -61,7 +61,7 @@ Optional container options to resolve which container to clear.
 
 ### error()
 
-> **error**(`message?`, `title?`, `opt?`): `HTMLElement`
+> **error**(`message?`, `title?`, `opt?`): `HTMLElement` \| `null`
 
 Shows an error toast.
 
@@ -87,7 +87,7 @@ Per-toast options that override instance defaults.
 
 #### Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The created toast element, or `null` if suppressed as a duplicate.
 
@@ -123,7 +123,7 @@ The container element, or `null` if not found and `create` is `false`.
 
 ### info()
 
-> **info**(`message?`, `title?`, `opt?`): `HTMLElement`
+> **info**(`message?`, `title?`, `opt?`): `HTMLElement` \| `null`
 
 Shows an info toast.
 
@@ -149,7 +149,7 @@ Per-toast options that override instance defaults.
 
 #### Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The created toast element, or `null` if suppressed as a duplicate.
 
@@ -223,7 +223,7 @@ Function invoked with toast state on show / hide.
 
 ### success()
 
-> **success**(`message?`, `title?`, `opt?`): `HTMLElement`
+> **success**(`message?`, `title?`, `opt?`): `HTMLElement` \| `null`
 
 Shows a success toast.
 
@@ -249,7 +249,7 @@ Per-toast options that override instance defaults.
 
 #### Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The created toast element, or `null` if suppressed as a duplicate.
 
@@ -257,7 +257,7 @@ The created toast element, or `null` if suppressed as a duplicate.
 
 ### warning()
 
-> **warning**(`message?`, `title?`, `opt?`): `HTMLElement`
+> **warning**(`message?`, `title?`, `opt?`): `HTMLElement` \| `null`
 
 Shows a warning toast.
 
@@ -283,6 +283,6 @@ Per-toast options that override instance defaults.
 
 #### Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The created toast element, or `null` if suppressed as a duplicate.

@@ -2,7 +2,7 @@
 
 # Function: removeDisposingListener()
 
-> **removeDisposingListener**\<`T`\>(`target`, `handler`, `regKey?`): `T`
+> **removeDisposingListener**\<`T`\>(`target`, `handler`, `regKey?`): `T` \| `null` \| `undefined`
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -27,24 +27,24 @@ Type of the target event target.
 
 ### target
 
-`T`
+`T` \| `null` \| `undefined`
 
 Element/event target to remove the listener from. No-op when `null`/`undefined`.
 
 ### handler
 
-() => `void`
+(() => `void`) \| `undefined` \| `null`
 
 Callback whose registration should be removed. If `null`/`undefined`, matching falls back to `regKey`.
 
 ### regKey?
 
-`string`
+`string` \| `null`
 
 Optional registration key to match against.
 
 ## Returns
 
-`T`
+`T` \| `null` \| `undefined`
 
 The `target` that was passed in, for chaining.

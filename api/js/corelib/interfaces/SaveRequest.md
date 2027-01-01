@@ -38,10 +38,6 @@ Primary key of the entity to update; omit for inserts (server generates the key)
 
 ### Localizations?
 
-> `optional` **Localizations**: `object`
+> `optional` **Localizations**: \{ \[`languageId`: `string`\]: `Partial`\<`TEntity`\>; \}
 
 Per-language patches for localizable rows, keyed by language ID (e.g. `{ "en": { Name: "Hello" } }`).
-
-#### Index Signature
-
-\[`languageId`: `string`\]: `Partial`\<`TEntity`\>

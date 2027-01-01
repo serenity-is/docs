@@ -2,7 +2,7 @@
 
 # Type Alias: Constructor()\<T\>
 
-> **Constructor**\<`T`\> = (...`args`) => `T`
+> **Constructor**\<`T`\> = new (...`args`) => `T`
 
 Defined in: [src/index.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/index.ts)
 

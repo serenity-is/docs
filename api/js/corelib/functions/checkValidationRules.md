@@ -2,7 +2,7 @@
 
 # Function: checkValidationRules()
 
-> **checkValidationRules**(`validationRules`, `value`, `context?`): `string`
+> **checkValidationRules**(`validationRules`, `value`, `context?`): `string` \| `null`
 
 Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
@@ -14,7 +14,7 @@ with a warning unless its class is still being loaded, see [loadValidationRules]
 
 ### validationRules
 
-[`ClientValidationRule`](../interfaces/ClientValidationRule.md)[]
+[`ClientValidationRule`](../interfaces/ClientValidationRule.md)[] \| `null` \| `undefined`
 
 The rules, as the server sends them.
 
@@ -32,6 +32,6 @@ The element and the other fields.
 
 ## Returns
 
-`string`
+`string` \| `null`
 
 The message of the first rule the value is not valid by, or null.

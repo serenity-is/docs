@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / trim
 
-# ~~Function: trim()~~
+# Function: ~~trim()~~
 
 > **trim**(`s`): `string`
 

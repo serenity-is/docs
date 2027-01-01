@@ -19,13 +19,13 @@ found.
 
 ### element
 
-The element (or selector/array-like) to search.
+`ArrayLike`\<`HTMLElement`\> \| `Element` \| `string`
 
-`string` | `Element` | `ArrayLike`\<`HTMLElement`\>
+The element (or selector/array-like) to search.
 
 ### type?
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Optional widget type to filter by.
 

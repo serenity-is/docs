@@ -45,30 +45,6 @@ Widget props including the filter definitions.
 
 ## Properties
 
-### domNode
-
-> `readonly` **domNode**: `HTMLElement`
-
-The DOM node this widget is bound to.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`domNode`](Widget.md#domnode)
-
-***
-
-### idPrefix
-
-> `readonly` **idPrefix**: `string`
-
-The id prefix used for this widget's child element ids.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`idPrefix`](Widget.md#idprefix)
-
-***
-
 ### onChange()
 
 > **onChange**: (`e`) => `void`
@@ -87,52 +63,13 @@ Callback invoked when a quick filter value changes.
 
 ***
 
-### options
+### \[Symbol.typeInfo\]
 
-> `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-The widget's options/props.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`options`](Widget.md#options)
-
-***
-
-### uniqueName
-
-> `readonly` **uniqueName**: `string`
-
-A unique name for this widget instance, used for event namespacing.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`uniqueName`](Widget.md#uniquename)
-
-***
-
-### \[typeInfo\]
-
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`Widget`](Widget.md).[`[typeInfo]`](Widget.md#typeinfo)
-
-***
-
-### defaultDeferInit
-
-> `static` **defaultDeferInit**: `boolean` = `false`
-
-Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
-[deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
-default. An application whose widgets are written for deferred
-initialization turns it on in its script init, before any widget is created.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`defaultDeferInit`](Widget.md#defaultdeferinit)
+[`Widget`](Widget.md).[`[Symbol.typeInfo]`](Widget.md#symboltypeinfo)
 
 ***
 
@@ -141,89 +78,6 @@ initialization turns it on in its script init, before any widget is created.
 > `readonly` `static` **defaults**: [`QuickFilterBarDefaults`](../interfaces/QuickFilterBarDefaults.md)
 
 The defaults of the quick filter bars, see [QuickFilterBarDefaults](../interfaces/QuickFilterBarDefaults.md).
-
-***
-
-### isComponent
-
-> `readonly` `static` **isComponent**: `true` = `true`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`isComponent`](Widget.md#iscomponent)
-
-## Accessors
-
-### element
-
-#### Get Signature
-
-> **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns a Fluent(this.domNode) object
-
-##### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`element`](Widget.md#element)
-
-***
-
-### initialized
-
-#### Get Signature
-
-> **get** `protected` **initialized**(): `boolean`
-
-Whether the widget is initialized: always for one that initializes in its constructor, and for one that
-defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`initialized`](Widget.md#initialized)
-
-***
-
-### props
-
-#### Get Signature
-
-> **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Returns the widget's props/options.
-
-##### Returns
-
-[`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`props`](Widget.md#props)
-
-***
-
-### usesDeferredInit
-
-#### Get Signature
-
-> **get** `protected` **usesDeferredInit**(): `boolean`
-
-Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`usesDeferredInit`](Widget.md#usesdeferredinit)
 
 ## Methods
 
@@ -299,22 +153,6 @@ The created select editor.
 
 ***
 
-### addCssClass()
-
-> `protected` **addCssClass**(): `void`
-
-Adds the widget's CSS class to its DOM node.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`addCssClass`](Widget.md#addcssclass)
-
-***
-
 ### addDateRange()
 
 > **addDateRange**(`field`, `title?`): [`DateEditor`](DateEditor.md)
@@ -383,175 +221,6 @@ Adds a visual separator to the bar.
 
 ***
 
-### addValidationRule()
-
-#### Call Signature
-
-> **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-###### uniqueName?
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`Widget`](Widget.md).[`addValidationRule`](Widget.md#addvalidationrule)
-
-#### Call Signature
-
-> **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### uniqueName
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`Widget`](Widget.md).[`addValidationRule`](Widget.md#addvalidationrule)
-
-***
-
-### afterRender()
-
-> `protected` **afterRender**(`callback`): `void`
-
-Queues a callback to run after the widget's contents are rendered.
-
-#### Parameters
-
-##### callback
-
-() => `void`
-
-The callback to run after rendering.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`afterRender`](Widget.md#afterrender)
-
-***
-
-### byId()
-
-> `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-A [Fluent](../functions/Fluent.md) wrapper for the matching element.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`byId`](Widget.md#byid)
-
-***
-
-### change()
-
-> **change**(`handler`): `void`
-
-Registers a `change` handler on the widget's DOM node.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`change`](Widget.md#change)
-
-***
-
-### changeSelect2()
-
-> **changeSelect2**(`handler`): `void`
-
-Registers a `change` handler that ignores changes originating from
-combobox setting values.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`changeSelect2`](Widget.md#changeselect2)
-
-***
-
 ### clear()
 
 > **clear**(): `void`
@@ -563,26 +232,6 @@ loading an empty state, and any other one by an empty value.
 #### Returns
 
 `void`
-
-***
-
-### deferredInit()
-
-> `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
-
-Does the initialization of a widget that defers it (see [isDeferredInit](Widget.md#isdeferredinit)), once, when [init](#init) or
-[initAsync](#initasync) is called after all its constructors are done. The base classes initialize what their
-constructors would, e.g. the contents, the form or the columns, and a subclass does the work its constructor
-would do after `await super.deferredInit()`, which may wait too. The part before its first await runs at once,
-so a widget that is made and inited has its contents.
-
-#### Returns
-
-`void` \| `PromiseLike`\<`void`\>
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`deferredInit`](Widget.md#deferredinit)
 
 ***
 
@@ -618,7 +267,7 @@ Finds the widget instance for a quick filter by field name.
 
 ##### type
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Widget constructor type.
 
@@ -636,97 +285,9 @@ The widget instance.
 
 ***
 
-### findById()
-
-> `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-`TElement`
-
-The matching element, or null if not found.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`findById`](Widget.md#findbyid)
-
-***
-
-### getCssClass()
-
-> `protected` **getCssClass**(): `string`
-
-Returns the CSS class(es) applied to the widget's DOM node.
-
-#### Returns
-
-`string`
-
-The space-separated CSS class string.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getCssClass`](Widget.md#getcssclass)
-
-***
-
-### getCustomAttribute()
-
-> `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Returns a custom attribute applied to the widget's type.
-
-#### Type Parameters
-
-##### TAttr
-
-`TAttr` *extends* [`CustomAttribute`](CustomAttribute.md)
-
-#### Parameters
-
-##### attrType
-
-(...`args`) => `TAttr`
-
-The attribute type to look up.
-
-##### inherit
-
-`boolean` = `true`
-
-Whether to search inherited types; defaults to true.
-
-#### Returns
-
-`TAttr`
-
-The matching attribute, or null.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getCustomAttribute`](Widget.md#getcustomattribute)
-
-***
-
 ### getEditorsLoading()
 
-> **getEditorsLoading**(): `Promise`\<`void`\>
+> **getEditorsLoading**(): `Promise`\<`void`\> \| `null`
 
 Gets a promise for the editors of the filters that are still loading, as their types are loaded on demand, or as
 they defer their initialization, e.g. loading their lookups, see [QuickFilterBarOptions.deferInit](../interfaces/QuickFilterBarOptions.md#deferinit), so that
@@ -734,118 +295,9 @@ their values, e.g. the initial ones or the ones of a restored state, are set onc
 
 #### Returns
 
-`Promise`\<`void`\>
+`Promise`\<`void`\> \| `null`
 
 The promise, or null when all the editors are loaded.
-
-***
-
-### getGridField()
-
-> **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns the closest `.field` element containing the widget's DOM node.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-A [Fluent](../functions/Fluent.md) wrapper for the grid field.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getGridField`](Widget.md#getgridfield)
-
-***
-
-### init()
-
-> **init**(): `this`
-
-Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
-later, see [initAsync](#initasync); others are initialized by their constructors already.
-
-#### Returns
-
-`this`
-
-This widget instance.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`init`](Widget.md#init)
-
-***
-
-### initAsync()
-
-> **initAsync**(): `Promise`\<`QuickFilterBar`\<`P`\>\>
-
-Initializes the widget once and waits until it is initialized: one that defers its initialization (see
-[isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
-constructors.
-
-#### Returns
-
-`Promise`\<`QuickFilterBar`\<`P`\>\>
-
-A promise of this widget, which is rejected when its initialization fails.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`initAsync`](Widget.md#initasync)
-
-***
-
-### initNow()
-
-> `protected` **initNow**(): `boolean`
-
-Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
-initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
-[initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`initNow`](Widget.md#initnow)
-
-***
-
-### internalRenderContents()
-
-> **internalRenderContents**(): `void`
-
-Renders the widget's contents and runs any queued after-render callbacks.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`internalRenderContents`](Widget.md#internalrendercontents)
-
-***
-
-### legacyTemplateRender()
-
-> `protected` **legacyTemplateRender**(): `boolean`
-
-Renders the widget from a legacy `getTemplate` string, if defined.
-
-#### Returns
-
-`boolean`
-
-True if a legacy template was rendered.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`legacyTemplateRender`](Widget.md#legacytemplaterender)
 
 ***
 
@@ -866,42 +318,6 @@ The list request being prepared.
 #### Returns
 
 `void`
-
-***
-
-### render()
-
-> **render**(): `any`
-
-Returns the main element for this widget or the document fragment.
-As widgets may get their elements from props unlike regular JSX widgets, 
-this method should not be overridden. Override renderContents() instead.
-
-#### Returns
-
-`any`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`render`](Widget.md#render)
-
-***
-
-### renderContents()
-
-> `protected` **renderContents**(): `any`
-
-Renders the widget's contents. Override this to provide custom content.
-
-#### Returns
-
-`any`
-
-The rendered contents.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`renderContents`](Widget.md#rendercontents)
 
 ***
 
@@ -946,49 +362,6 @@ Whether the bar is narrow.
 
 ***
 
-### syncOrAsyncThen()
-
-> `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Runs a method synchronously or asynchronously depending on the widget's
-`useAsync` flag, then invokes a continuation.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-#### Parameters
-
-##### syncMethod
-
-() => `T`
-
-The synchronous method to run.
-
-##### asyncMethod
-
-() => `PromiseLike`\<`T`\>
-
-The asynchronous method to run.
-
-##### then
-
-(`v`) => `void`
-
-The continuation invoked with the result.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`syncOrAsyncThen`](Widget.md#syncorasyncthen)
-
-***
-
 ### tryFind()
 
 > **tryFind**\<`TWidget`\>(`type`, `field`): `TWidget`
@@ -1005,7 +378,7 @@ Tries to find the widget instance for a quick filter by field name.
 
 ##### type
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Widget constructor type.
 
@@ -1048,27 +421,9 @@ filters are applied, and keeps it at the start of the bar.
 
 ***
 
-### useIdPrefix()
-
-> `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-Returns an id prefix helper for resolving child element ids.
-
-#### Returns
-
-[`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id prefix.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`useIdPrefix`](Widget.md#useidprefix)
-
-***
-
 ### boolean()
 
-> `static` **boolean**(`field`, `title?`, `yes?`, `no?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`SelectEditor`](SelectEditor.md)\<[`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>, [`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>
+> `static` **boolean**(`field`, `title?`, `yes?`, `no?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`SelectEditor`](SelectEditor.md), [`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>
 
 Creates a boolean quick filter definition for the specified field.
 
@@ -1100,70 +455,15 @@ Optional text for the false option.
 
 #### Returns
 
-[`QuickFilter`](../interfaces/QuickFilter.md)\<[`SelectEditor`](SelectEditor.md)\<[`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>, [`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>
+[`QuickFilter`](../interfaces/QuickFilter.md)\<[`SelectEditor`](SelectEditor.md), [`SelectEditorOptions`](../interfaces/SelectEditorOptions.md)\>
 
 A quick filter definition for a boolean value.
 
 ***
 
-### create()
-
-> `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Creates a widget instance from the given params, appending its element to
-the container and invoking the init/init callbacks.
-
-#### Type Parameters
-
-##### TWidget
-
-`TWidget` *extends* [`Widget`](Widget.md)\<`P`\>
-
-##### P
-
-`P`
-
-#### Parameters
-
-##### params
-
-[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TWidget`, `P`\>
-
-The widget creation params.
-
-#### Returns
-
-`TWidget`
-
-The created widget instance.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`create`](Widget.md#create)
-
-***
-
-### createDefaultElement()
-
-> `static` **createDefaultElement**(): `HTMLElement`
-
-Creates the default DOM element for a widget.
-
-#### Returns
-
-`HTMLElement`
-
-A new `div` element.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`createDefaultElement`](Widget.md#createdefaultelement)
-
-***
-
 ### dateEqual()
 
-> `static` **dateEqual**(`field`, `title?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>
+> `static` **dateEqual**(`field`, `title?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md), [`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>
 
 Creates a quick filter of a date field that matches a single date, e.g. the orders of a day. Its value goes to the
 equality filter of the request by default, so the field has to be equal to it. It is the filter of a date column
@@ -1186,7 +486,7 @@ Optional display title.
 
 #### Returns
 
-[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>
+[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md), [`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>
 
 A quick filter definition for a single date.
 
@@ -1194,7 +494,7 @@ A quick filter definition for a single date.
 
 ### dateRange()
 
-> `static` **dateRange**(`field`, `title?`, `quickFilterParams?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
+> `static` **dateRange**(`field`, `title?`, `quickFilterParams?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md), [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
 Creates a date range quick filter definition for the specified field.
 
@@ -1221,7 +521,7 @@ them, e.g. for a column that has `[QuickFilter(Range = false)]`, the filter of a
 
 #### Returns
 
-[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md)\<[`DateEditorOptions`](../interfaces/DateEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
+[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateEditor`](DateEditor.md), [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
 A quick filter definition for a date range, or for a single date.
 
@@ -1229,7 +529,7 @@ A quick filter definition for a date range, or for a single date.
 
 ### dateTimeRange()
 
-> `static` **dateTimeRange**(`field`, `title?`, `useUtc?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateTimeEditor`](DateTimeEditor.md)\<[`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
+> `static` **dateTimeRange**(`field`, `title?`, `useUtc?`): [`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateTimeEditor`](DateTimeEditor.md), [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
 Creates a date-time range quick filter definition for the specified field.
 
@@ -1255,7 +555,7 @@ Whether the editor should use UTC values.
 
 #### Returns
 
-[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateTimeEditor`](DateTimeEditor.md)\<[`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>, [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
+[`QuickFilter`](../interfaces/QuickFilter.md)\<[`DateTimeEditor`](DateTimeEditor.md), [`DateTimeEditorOptions`](../interfaces/DateTimeEditorOptions.md)\>
 
 A quick filter definition for a date-time range.
 
@@ -1263,7 +563,7 @@ A quick filter definition for a date-time range.
 
 ### getItemData()
 
-> `static` **getItemData**\<`TWidget`\>(`filterItem`): [`QuickFilterItemData`](../interfaces/QuickFilterItemData.md)\<`TWidget`\>
+> `static` **getItemData**\<`TWidget`\>(`filterItem`): [`QuickFilterItemData`](../interfaces/QuickFilterItemData.md)\<`TWidget`\> \| `undefined`
 
 Returns the per-item data attached to a quick filter element, if any.
 
@@ -1283,143 +583,10 @@ The quick filter container element.
 
 #### Returns
 
-[`QuickFilterItemData`](../interfaces/QuickFilterItemData.md)\<`TWidget`\>
+[`QuickFilterItemData`](../interfaces/QuickFilterItemData.md)\<`TWidget`\> \| `undefined`
 
 The item data, or undefined if none was attached.
 
-***
+## Inherited Members
 
-### getWidgetName()
-
-> `static` **getWidgetName**(`type`): `string`
-
-Returns the widget name for a type, used for association and unique names.
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-#### Returns
-
-`string`
-
-The widget name.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getWidgetName`](Widget.md#getwidgetname)
-
-***
-
-### isDeferredInit()
-
-> `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
-[initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
-(see Attributes.deferInit) of the type or a base class says, `true` for a class that overrides
-[deferredInit](#deferredinit), else as [defaultDeferInit](Widget.md#defaultdeferinit) says. It throws when the type and its base classes say
-conflicting things, e.g. a class has `false` but overrides [deferredInit](#deferredinit).
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-##### requested?
-
-`boolean`
-
-Whether the creator of the widget asks for it, see WidgetProps.deferInit, which counts
-only for a class whose own attribute says `"optional"`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`isDeferredInit`](Widget.md#isdeferredinit)
-
-***
-
-### registerClass()
-
-> `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Registers this type as a class with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-The class type info.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`registerClass`](Widget.md#registerclass)
-
-***
-
-### registerEditor()
-
-> `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Registers this type as an editor with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-The editor type info.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`registerEditor`](Widget.md#registereditor)
+From [`Widget`](Widget.md): [`addCssClass`](Widget.md#addcssclass), [`addValidationRule`](Widget.md#addvalidationrule), [`afterRender`](Widget.md#afterrender), [`byId`](Widget.md#byid), [`change`](Widget.md#change), [`changeSelect2`](Widget.md#changeselect2), [`deferredInit`](Widget.md#deferredinit), [`domNode`](Widget.md#domnode), [`element`](Widget.md#element), [`findById`](Widget.md#findbyid), [`getCssClass`](Widget.md#getcssclass), [`getCustomAttribute`](Widget.md#getcustomattribute), [`getGridField`](Widget.md#getgridfield), [`idPrefix`](Widget.md#idprefix), [`init`](Widget.md#init), [`initAsync`](Widget.md#initasync), [`initialized`](Widget.md#initialized), [`initNow`](Widget.md#initnow), [`internalRenderContents`](Widget.md#internalrendercontents), [`legacyTemplateRender`](Widget.md#legacytemplaterender), [`options`](Widget.md#options), [`props`](Widget.md#props), [`render`](Widget.md#render), [`renderContents`](Widget.md#rendercontents), [`syncOrAsyncThen`](Widget.md#syncorasyncthen), [`uniqueName`](Widget.md#uniquename), [`useIdPrefix`](Widget.md#useidprefix), [`usesDeferredInit`](Widget.md#usesdeferredinit), [`create`](Widget.md#create), [`createDefaultElement`](Widget.md#createdefaultelement), [`defaultDeferInit`](Widget.md#defaultdeferinit), [`getWidgetName`](Widget.md#getwidgetname), [`isComponent`](Widget.md#iscomponent), [`isDeferredInit`](Widget.md#isdeferredinit), [`registerClass`](Widget.md#registerclass), [`registerEditor`](Widget.md#registereditor)

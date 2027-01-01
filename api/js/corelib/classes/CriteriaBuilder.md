@@ -28,35 +28,11 @@ Criteria("Status").in([1, 2, 3]); // [["Status"], "in", [[1, 2, 3]]]
 
 - `Array`
 
-## Indexable
-
-\[`n`: `number`\]: `any`
-
-## Constructors
-
-### Constructor
-
-> **new CriteriaBuilder**(`arrayLength?`): `CriteriaBuilder`
-
-#### Parameters
-
-##### arrayLength?
-
-`number`
-
-#### Returns
-
-`CriteriaBuilder`
-
-#### Inherited from
-
-`Array.constructor`
-
 ## Methods
 
 ### bw()
 
-> **bw**(`fromInclusive`, `toInclusive`): `any`[]
+> **bw**(`fromInclusive`, `toInclusive`): `Array`\<`any`\>
 
 Creates a BETWEEN (inclusive) criteria: `field >= from AND field <= to`.
 
@@ -76,7 +52,7 @@ Upper bound (inclusive).
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Composite criteria `[[field, ">=", from], "and", [field, "<=", to]]`.
 
@@ -90,7 +66,7 @@ Criteria("Amount").bw(10, 20);
 
 ### contains()
 
-> **contains**(`value`): `any`[]
+> **contains**(`value`): `Array`\<`any`\>
 
 Creates a `LIKE '%value%'` (contains) criteria.
 
@@ -109,7 +85,7 @@ Substring to search for. Wrapped with `%` on both sides.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "like", "%value%"]` or `[field, "like", "%value%", "!"]`.
 
@@ -123,7 +99,7 @@ Criteria("Name").contains("ser"); // [["Name"], "like", "%ser%"]
 
 ### endsWith()
 
-> **endsWith**(`value`): `any`[]
+> **endsWith**(`value`): `Array`\<`any`\>
 
 Creates a `LIKE '%value'` (ends-with) criteria.
 
@@ -142,7 +118,7 @@ Suffix to match. Prefixed with `%`.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "like", "%value"]` or `[field, "like", "%value", "!"]`.
 
@@ -156,7 +132,7 @@ Criteria("Email").endsWith("@example.com");
 
 ### eq()
 
-> **eq**(`value`): `any`[]
+> **eq**(`value`): `Array`\<`any`\>
 
 Creates an equality (`=`) criteria.
 
@@ -170,7 +146,7 @@ Value to compare for equality.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "=", value]`.
 
@@ -184,7 +160,7 @@ Criteria("IsActive").eq(true);
 
 ### ge()
 
-> **ge**(`value`): `any`[]
+> **ge**(`value`): `Array`\<`any`\>
 
 Creates a greater-than-or-equal (`>=`) criteria.
 
@@ -198,7 +174,7 @@ Lower inclusive bound.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, ">=", value]`.
 
@@ -206,7 +182,7 @@ Criteria `[field, ">=", value]`.
 
 ### gt()
 
-> **gt**(`value`): `any`[]
+> **gt**(`value`): `Array`\<`any`\>
 
 Creates a greater-than (`>`) criteria.
 
@@ -220,7 +196,7 @@ Lower exclusive bound.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, ">", value]`.
 
@@ -228,7 +204,7 @@ Criteria `[field, ">", value]`.
 
 ### in()
 
-> **in**(`values`): `any`[]
+> **in**(`values`): `Array`\<`any`\>
 
 Creates an `IN` criteria.
 
@@ -242,7 +218,7 @@ Array of allowed values. Wrapped as `[values]` per Serenity wire format.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "in", [values]]`.
 
@@ -256,13 +232,13 @@ Criteria("Status").in([1, 2]); // [["Status"], "in", [[1, 2]]]
 
 ### isNotNull()
 
-> **isNotNull**(): `any`[]
+> **isNotNull**(): `Array`\<`any`\>
 
 Creates an `IS NOT NULL` criteria.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `["is not null", field]`.
 
@@ -270,13 +246,13 @@ Criteria `["is not null", field]`.
 
 ### isNull()
 
-> **isNull**(): `any`[]
+> **isNull**(): `Array`\<`any`\>
 
 Creates an `IS NULL` criteria.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `["is null", field]`.
 
@@ -284,7 +260,7 @@ Criteria `["is null", field]`.
 
 ### le()
 
-> **le**(`value`): `any`[]
+> **le**(`value`): `Array`\<`any`\>
 
 Creates a less-than-or-equal (`<=`) criteria.
 
@@ -298,7 +274,7 @@ Upper inclusive bound.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "<=", value]`.
 
@@ -306,7 +282,7 @@ Criteria `[field, "<=", value]`.
 
 ### like()
 
-> **like**(`value`): `any`[]
+> **like**(`value`): `Array`\<`any`\>
 
 Creates a `LIKE` criteria with the exact pattern provided.
 
@@ -320,7 +296,7 @@ SQL LIKE pattern (use `%` / `_` wildcards as needed).
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "like", value]`.
 
@@ -334,7 +310,7 @@ Criteria("Name").like("A%");
 
 ### likeEscaped()
 
-> **likeEscaped**(`mask`): `any`[]
+> **likeEscaped**(`mask`): `Array`\<`any`\>
 
 Creates a `LIKE ... ESCAPE '!'` criteria with a pre-escaped mask.
 
@@ -356,7 +332,7 @@ LIKE mask, already escaped for `!`.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "like", mask]` or `[field, "like", mask, "!"]`.
 
@@ -370,7 +346,7 @@ Criteria("Name").likeEscaped("%a!%b%"); // [["Name"], "like", "%a!%b%", "!"]
 
 ### lt()
 
-> **lt**(`value`): `any`[]
+> **lt**(`value`): `Array`\<`any`\>
 
 Creates a less-than (`<`) criteria.
 
@@ -384,7 +360,7 @@ Upper exclusive bound.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "<", value]`.
 
@@ -392,7 +368,7 @@ Criteria `[field, "<", value]`.
 
 ### ne()
 
-> **ne**(`value`): `any`[]
+> **ne**(`value`): `Array`\<`any`\>
 
 Creates a not-equal (`!=`) criteria.
 
@@ -406,7 +382,7 @@ Value that the field must not equal.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "!=", value]`.
 
@@ -414,7 +390,7 @@ Criteria `[field, "!=", value]`.
 
 ### notIn()
 
-> **notIn**(`values`): `any`[]
+> **notIn**(`values`): `Array`\<`any`\>
 
 Creates a `NOT IN` criteria.
 
@@ -428,7 +404,7 @@ Array of disallowed values. Wrapped as `[values]`.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "not in", [values]]`.
 
@@ -436,7 +412,7 @@ Criteria `[field, "not in", [values]]`.
 
 ### notLike()
 
-> **notLike**(`value`): `any`[]
+> **notLike**(`value`): `Array`\<`any`\>
 
 Creates a `NOT LIKE` criteria.
 
@@ -450,7 +426,7 @@ SQL LIKE pattern that the field must not match.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "not like", value]`.
 
@@ -458,7 +434,7 @@ Criteria `[field, "not like", value]`.
 
 ### notLikeEscaped()
 
-> **notLikeEscaped**(`mask`): `any`[]
+> **notLikeEscaped**(`mask`): `Array`\<`any`\>
 
 Creates a `NOT LIKE ... ESCAPE '!'` criteria with a pre-escaped mask.
 
@@ -476,7 +452,7 @@ LIKE mask, already escaped for `!`.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "not like", mask]` or `[field, "not like", mask, "!"]`.
 
@@ -490,7 +466,7 @@ Criteria("Name").notLikeEscaped("%a!%b%"); // [["Name"], "not like", "%a!%b%", "
 
 ### startsWith()
 
-> **startsWith**(`value`): `any`[]
+> **startsWith**(`value`): `Array`\<`any`\>
 
 Creates a `LIKE 'value%'` (starts-with) criteria.
 
@@ -509,7 +485,7 @@ Prefix to match. Suffixed with `%`.
 
 #### Returns
 
-`any`[]
+`Array`\<`any`\>
 
 Criteria `[field, "like", "value%"]` or `[field, "like", "value%", "!"]`.
 

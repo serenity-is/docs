@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / turkishLocaleToLower
 
-# ~~Function: turkishLocaleToLower()~~
+# Function: ~~turkishLocaleToLower()~~
 
 > **turkishLocaleToLower**(`a`): `string`
 

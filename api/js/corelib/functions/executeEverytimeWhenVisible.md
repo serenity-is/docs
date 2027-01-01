@@ -2,7 +2,7 @@
 
 # Function: executeEverytimeWhenVisible()
 
-> **executeEverytimeWhenVisible**(`el`, `callback`, `callNowIfVisible`): `number`
+> **executeEverytimeWhenVisible**(`el`, `callback`, `callNowIfVisible`): `number` \| `null`
 
 Defined in: [src/compat/layouttimer.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts)
 
@@ -13,9 +13,9 @@ Unlike [executeOnceWhenVisible](executeOnceWhenVisible.md), the registration per
 
 ### el
 
-Target element or array-like collection (first element is used).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used).
 
 ### callback
 
@@ -31,7 +31,7 @@ When `true` and the element is already visible, invokes the callback immediately
 
 ## Returns
 
-`number`
+`number` \| `null`
 
 The [LayoutTimer](../@serenity-is/namespaces/LayoutTimer/README.md) registration key, or `null` if the element is missing.
 [DEPRECATED] Prefer `IntersectionObserver` / `ResizeObserver`. Kept for legacy `triggerLayoutOnShow` compatibility.

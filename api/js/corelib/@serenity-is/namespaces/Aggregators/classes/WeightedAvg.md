@@ -96,7 +96,7 @@ Localized display name for this aggregator.
 
 > **accumulate**(`item`): `void`
 
-Accumulates a single item into the aggregator state.
+Accumulates a single row item into the weighted average state using the value and weight fields.
 
 #### Parameters
 
@@ -120,7 +120,7 @@ Row item to accumulate; both value and weight fields must contain valid numeric 
 
 > **init**(): `void`
 
-Initializes state before a new group is processed.
+Initializes the weighted average aggregator state for a new group by resetting the weighted value sum and total weight to zero for the next group's calculation.
 
 #### Returns
 
@@ -136,7 +136,7 @@ Initializes state before a new group is processed.
 
 > **storeResult**(`groupTotals`): `void`
 
-Writes computed totals into the group totals object.
+Stores the computed weighted average into the group totals container for the configured field.
 
 #### Parameters
 

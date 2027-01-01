@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / isValue
 
-# ~~Function: isValue()~~
+# Function: ~~isValue()~~
 
 > **isValue**(`a`): `boolean`
 

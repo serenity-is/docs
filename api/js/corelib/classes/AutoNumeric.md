@@ -6,16 +6,6 @@ Defined in: [src/ui/editors/autonumeric.ts](https://github.com/serenity-is/seren
 
 A jQuery-independent port of the autoNumeric library for formatting numeric inputs.
 
-## Constructors
-
-### Constructor
-
-> **new AutoNumeric**(): `AutoNumeric`
-
-#### Returns
-
-`AutoNumeric`
-
 ## Properties
 
 ### allowedSettingKeys
@@ -203,9 +193,9 @@ The input element.
 
 ##### valueIn
 
-The value to set.
+`number` \| `string`
 
-`string` | `number`
+The value to set.
 
 #### Returns
 

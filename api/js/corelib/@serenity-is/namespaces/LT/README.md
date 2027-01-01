@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../README.md) / LT
 
-# ~~LT~~
+# LT
 
 Legacy namespace for local-text helpers.
 

@@ -2,7 +2,7 @@
 
 # Type Alias: AnyIconClass
 
-> **AnyIconClass** = [`KnownIconClass`](KnownIconClass.md) \| `string` & `object`
+> **AnyIconClass** = [`KnownIconClass`](KnownIconClass.md) \| (`string` & \{ \})
 
 Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 

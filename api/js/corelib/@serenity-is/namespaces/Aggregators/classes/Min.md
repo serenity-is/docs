@@ -58,7 +58,7 @@ Key used to store/lookup this aggregator in totals.
 
 ### summaryType
 
-> `readonly` `static` **summaryType**: [`Min`](../../../../enumerations/SummaryType.md#min) = `SummaryType.Min`
+> `readonly` `static` **summaryType**: [`SummaryType.Min`](../../../../enumerations/SummaryType.md#min) = `SummaryType.Min`
 
 Summary type for this aggregator.
 
@@ -82,7 +82,7 @@ Localized display name for this aggregator.
 
 > **accumulate**(`item`): `void`
 
-Accumulates a single item into the aggregator state.
+Accumulates a single row item by updating the tracked minimum when the field value is smaller.
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Row item to accumulate; numeric field values are compared against the current mi
 
 > **init**(): `void`
 
-Initializes state before a new group is processed.
+Initializes the minimum aggregator state for a new group by resetting the tracked minimum value to null so the next group can determine its own minimum.
 
 #### Returns
 
@@ -122,7 +122,7 @@ Initializes state before a new group is processed.
 
 > **storeResult**(`groupTotals`): `void`
 
-Writes computed totals into the group totals object.
+Stores the computed minimum value into the group totals container for the configured field.
 
 #### Parameters
 

@@ -19,9 +19,9 @@ Creates or wraps a tooltip for an element.
 
 ##### el
 
-Target element or array-like collection (first element is used).
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used).
 
 ##### opt?
 
@@ -63,13 +63,13 @@ Whether a tooltip implementation (Bootstrap or jQuery) is available in the curre
 
 ### delayedDispose()
 
-> **delayedDispose**(`delay`): `void`
+> **delayedDispose**(`delay?`): `void`
 
 Disposes the tooltip after a delay.
 
 #### Parameters
 
-##### delay
+##### delay?
 
 `number` = `5000`
 
@@ -83,13 +83,13 @@ Delay in milliseconds before disposing. Defaults to `5000`.
 
 ### delayedHide()
 
-> **delayedHide**(`delay`): `void`
+> **delayedHide**(`delay?`): `void`
 
 Hides the tooltip after a delay.
 
 #### Parameters
 
-##### delay
+##### delay?
 
 `number` = `5000`
 
@@ -195,9 +195,9 @@ Gets the existing tooltip wrapper for an element, if any.
 
 ##### el
 
-Target element or array-like collection.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection.
 
 #### Returns
 

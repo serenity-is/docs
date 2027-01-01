@@ -27,15 +27,15 @@ Type of the target event target.
 
 ### target
 
-Element/event target to attach the listener to. No-op when `null`/`undefined`.
+`T` \| `null` \| `undefined`
 
-`T` | `null` | `undefined`
+Element/event target to attach the listener to. No-op when `null`/`undefined`.
 
 ### handler
 
-Callback invoked with the element when it is disposing. No-op when `null`/`undefined`.
+((`el`) => `void`) \| `undefined` \| `null`
 
-(`el`) => `void` | `null` | `undefined`
+Callback invoked with the element when it is disposing. No-op when `null`/`undefined`.
 
 ### regKey?
 

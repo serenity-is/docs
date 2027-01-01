@@ -12,15 +12,15 @@ Shows or hides a tab.
 
 ### tabs
 
-The tabs element (or array-like of elements).
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The tabs element (or array-like of elements).
 
 ### tabKey
 
-The tab key or index.
+`string` \| `number`
 
-`string` | `number`
+The tab key or index.
 
 ### visible
 

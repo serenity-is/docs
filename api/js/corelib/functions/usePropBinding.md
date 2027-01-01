@@ -27,9 +27,9 @@ Type of the bound prop value.
 
 ### initialValue?
 
-Optional initial value stored prior to element attachment.
+`T` \| `null` \| `false`
 
-`false` | `T`
+Optional initial value stored prior to element attachment.
 
 ## Returns
 

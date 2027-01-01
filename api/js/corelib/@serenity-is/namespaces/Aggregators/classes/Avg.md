@@ -74,7 +74,7 @@ Key used to store/lookup this aggregator in totals.
 
 ### summaryType
 
-> `readonly` `static` **summaryType**: [`Avg`](../../../../enumerations/SummaryType.md#avg) = `SummaryType.Avg`
+> `readonly` `static` **summaryType**: [`SummaryType.Avg`](../../../../enumerations/SummaryType.md#avg) = `SummaryType.Avg`
 
 Summary type for this aggregator.
 
@@ -98,7 +98,7 @@ Localized display name for this aggregator.
 
 > **accumulate**(`item`): `void`
 
-Accumulates a single item into the aggregator state.
+Accumulates a single row item into the running average state for the configured field.
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Row item to accumulate; the configured field value is parsed as a number when va
 
 > **init**(): `void`
 
-Initializes state before a new group is processed.
+Initializes the aggregator state for a new group by resetting the item count, non-null count, and running sum to zero so the next group starts from a clean state.
 
 #### Returns
 
@@ -138,7 +138,7 @@ Initializes state before a new group is processed.
 
 > **storeResult**(`groupTotals`): `void`
 
-Writes computed totals into the group totals object.
+Stores the computed average into the group totals container for the configured field.
 
 #### Parameters
 

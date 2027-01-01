@@ -2,7 +2,7 @@
 
 # Type Alias: JSXElement
 
-> **JSXElement** = `HTMLElement` \| [`ConfigureElement`](../@serenity-is/namespaces/JSX/interfaces/ConfigureElement.md)\[`"svg"`\] *extends* `false` ? `never` : `SVGElement` \| [`ConfigureElement`](../@serenity-is/namespaces/JSX/interfaces/ConfigureElement.md)\[`"mathml"`\] *extends* `false` ? `never` : `MathMLElement`
+> **JSXElement** = `HTMLElement` \| ([`JSX.ConfigureElement`](../@serenity-is/namespaces/JSX/interfaces/ConfigureElement.md)\[`"svg"`\] *extends* `false` ? `never` : `SVGElement`) \| ([`JSX.ConfigureElement`](../@serenity-is/namespaces/JSX/interfaces/ConfigureElement.md)\[`"mathml"`\] *extends* `false` ? `never` : `MathMLElement`)
 
 Defined in: [types/jsx-namespace.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts)
 

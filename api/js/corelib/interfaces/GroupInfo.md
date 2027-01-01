@@ -118,6 +118,10 @@ Formatter result.
 
 > `optional` **formatter**: (`group`) => `string`
 
+#### Deprecated
+
+Use `format` instead.
+
 #### Parameters
 
 ##### group
@@ -132,15 +136,11 @@ Group object.
 
 Formatted group title.
 
-#### Deprecated
-
-Use `format` instead.
-
 ***
 
 ### getter?
 
-> `optional` **getter**: `string` \| (`item`) => `any`
+> `optional` **getter**: `string` \| ((`item`) => `any`)
 
 Field name or getter for the group value.
 

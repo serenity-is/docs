@@ -8,6 +8,10 @@ Main virtualized grid implementation. Handles viewport layout, column
 sizing, keyboard/cell navigation, editing, selection, and async post rendering.
 Implements [ISleekGrid](../interfaces/ISleekGrid.md).
 
+## Implements
+
+- [`ISleekGrid`](../interfaces/ISleekGrid.md)\<`TItem`\>
+
 ## Type Parameters
 
 ### TItem
@@ -15,10 +19,6 @@ Implements [ISleekGrid](../interfaces/ISleekGrid.md).
 `TItem` = `any`
 
 Data item type.
-
-## Implements
-
-- [`ISleekGrid`](../interfaces/ISleekGrid.md)\<`TItem`\>
 
 ## Constructors
 
@@ -33,9 +33,9 @@ Auto-initializes unless `explicitInitialization` is set.
 
 ##### container
 
-Selector, element or jQuery/array-like container.
+`string` \| `HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`string` | `HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Selector, element or jQuery/array-like container.
 
 ##### data
 
@@ -249,7 +249,7 @@ Forwarded by editors in composite-edit mode when a field value changes.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`onCompositeEditorChange`](../interfaces/ISleekGrid.md#oncompositeeditorchange)
+[`EditorHost`](../interfaces/EditorHost.md).[`onCompositeEditorChange`](../interfaces/EditorHost.md#oncompositeeditorchange)
 
 ***
 
@@ -700,7 +700,7 @@ Clears any active text selection, handling IE `selection` when present.
 
 ### columnsResized()
 
-> **columnsResized**(`invalidate`): `void`
+> **columnsResized**(`invalidate?`): `void`
 
 Notifies the grid that column widths changed externally; updates limits,
 re-applies column widths and re-renders as needed. With `forceFitColumns` and `forceFitLimits`,
@@ -708,7 +708,7 @@ the changed widths become the base widths and the columns fit again.
 
 #### Parameters
 
-##### invalidate
+##### invalidate?
 
 `boolean` = `true`
 
@@ -734,6 +734,8 @@ executing an [EditCommand](../interfaces/EditCommand.md) via `editCommandHandler
 #### Parameters
 
 ##### opt?
+
+`object`
 
 ###### forceValueChange?
 
@@ -873,6 +875,8 @@ resolving from an event for plugin compatibility.
 
 ##### e?
 
+`object`
+
 Optional event whose target is used to resolve the canvas.
 
 ###### target
@@ -901,7 +905,7 @@ Returns the active `row`/`cell`, or `null` when none is active.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`getActiveCell`](../interfaces/ISleekGrid.md#getactivecell)
+[`EditorHost`](../interfaces/EditorHost.md).[`getActiveCell`](../interfaces/EditorHost.md#getactivecell)
 
 ***
 
@@ -930,6 +934,8 @@ Returns the active viewport, optionally resolving from an event for plugin compa
 #### Parameters
 
 ##### e?
+
+`object`
 
 Optional event whose target is used to resolve the viewport.
 
@@ -965,13 +971,13 @@ Returns all columns including hidden ones (in `setColumns` order).
 
 ### getCanvases()
 
-> **getCanvases**(): `any`
+> **getCanvases**(): `any` \| `HTMLElement`[]
 
 Returns all rendered canvases across bands/panes (jQuery-wrapped when available).
 
 #### Returns
 
-`any`
+`any` \| `HTMLElement`[]
 
 #### Implementation of
 
@@ -1070,11 +1076,11 @@ DOM event whose `target` lies inside the desired cell.
 
 ##### cell
 
-> **cell**: `number`
+`number`
 
 ##### row
 
-> **row**: `number`
+`number`
 
 #### Implementation of
 
@@ -1132,11 +1138,11 @@ Vertical pixel offset.
 
 ##### cell
 
-> **cell**: `number`
+`number`
 
 ##### row
 
-> **row**: `number`
+`number`
 
 #### Implementation of
 
@@ -1200,19 +1206,19 @@ Cell index.
 
 ##### bottom
 
-> **bottom**: `number`
+`number`
 
 ##### left
 
-> **left**: `number`
+`number`
 
 ##### right
 
-> **right**: `number`
+`number`
 
 ##### top
 
-> **top**: `number`
+`number`
 
 #### Implementation of
 
@@ -1315,6 +1321,8 @@ Returns the column index for `id`.
 Column id.
 
 ##### opt?
+
+`object`
 
 ###### inAll?
 
@@ -1468,11 +1476,11 @@ Object with `width` and `height` of displayed scrollbar area.
 
 ##### height
 
-> **height**: `number`
+`number`
 
 ##### width
 
-> **width**: `number`
+`number`
 
 #### Implementation of
 
@@ -1508,7 +1516,7 @@ Returns the `editorFactory` from current grid options.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`getEditorFactory`](../interfaces/ISleekGrid.md#geteditorfactory)
+[`EditorHost`](../interfaces/EditorHost.md).[`getEditorFactory`](../interfaces/EditorHost.md#geteditorfactory)
 
 ***
 
@@ -1554,9 +1562,9 @@ Returns the footer-row cell node for `cell`.
 
 ##### cell
 
-Visible column index or column id.
+`string` \| `number`
 
-`string` | `number`
+Visible column index or column id.
 
 #### Returns
 
@@ -1687,9 +1695,9 @@ Returns the header cell node for `cell` (id or visible index).
 
 ##### cell
 
-Visible column index or column id.
+`number` \| `string`
 
-`string` | `number`
+Visible column index or column id.
 
 #### Returns
 
@@ -1727,9 +1735,9 @@ Returns the header-row cell node for `cell`.
 
 ##### cell
 
-Visible column index or column id.
+`string` \| `number`
 
-`string` | `number`
+Visible column index or column id.
 
 #### Returns
 
@@ -1797,7 +1805,7 @@ Matching plugin or `undefined`.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`getPluginByName`](../interfaces/ISleekGrid.md#getpluginbyname)
+[`GridPluginHost`](../interfaces/GridPluginHost.md).[`getPluginByName`](../interfaces/GridPluginHost.md#getpluginbyname)
 
 ***
 
@@ -1910,11 +1918,11 @@ Object with `width` and `height` in pixels.
 
 ##### height
 
-> **height**: `number`
+`number`
 
 ##### width
 
-> **width**: `number`
+`number`
 
 #### Implementation of
 
@@ -2348,7 +2356,7 @@ Direction (`"up"`, `"down"`, `"left"`, `"right"`, `"next"`, `"prev"`, `"home"`, 
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigate`](../interfaces/ISleekGrid.md#navigate)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigate`](../interfaces/CellNavigation.md#navigate)
 
 ***
 
@@ -2364,7 +2372,7 @@ Navigates to the last data row.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateBottom`](../interfaces/ISleekGrid.md#navigatebottom)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateBottom`](../interfaces/CellNavigation.md#navigatebottom)
 
 ***
 
@@ -2380,7 +2388,7 @@ Navigates one row downward.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateDown`](../interfaces/ISleekGrid.md#navigatedown)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateDown`](../interfaces/CellNavigation.md#navigatedown)
 
 ***
 
@@ -2396,7 +2404,7 @@ Navigates one cell to the left.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateLeft`](../interfaces/ISleekGrid.md#navigateleft)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateLeft`](../interfaces/CellNavigation.md#navigateleft)
 
 ***
 
@@ -2412,7 +2420,7 @@ Navigates to the next tabbable cell (including next row wrap).
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateNext`](../interfaces/ISleekGrid.md#navigatenext)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateNext`](../interfaces/CellNavigation.md#navigatenext)
 
 ***
 
@@ -2428,7 +2436,7 @@ Scrolls by one page downward (or paging gap) and updates active cell if navigabl
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigatePageDown`](../interfaces/ISleekGrid.md#navigatepagedown)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigatePageDown`](../interfaces/CellNavigation.md#navigatepagedown)
 
 ***
 
@@ -2444,7 +2452,7 @@ Scrolls by one page upward and updates active cell if navigable.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigatePageUp`](../interfaces/ISleekGrid.md#navigatepageup)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigatePageUp`](../interfaces/CellNavigation.md#navigatepageup)
 
 ***
 
@@ -2460,7 +2468,7 @@ Navigates to the previous tabbable cell (including wrap to prior row).
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigatePrev`](../interfaces/ISleekGrid.md#navigateprev)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigatePrev`](../interfaces/CellNavigation.md#navigateprev)
 
 ***
 
@@ -2476,7 +2484,7 @@ Navigates one cell to the right.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateRight`](../interfaces/ISleekGrid.md#navigateright)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateRight`](../interfaces/CellNavigation.md#navigateright)
 
 ***
 
@@ -2492,7 +2500,7 @@ Navigates to the last focusable cell in the active row.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateRowEnd`](../interfaces/ISleekGrid.md#navigaterowend)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateRowEnd`](../interfaces/CellNavigation.md#navigaterowend)
 
 ***
 
@@ -2508,7 +2516,7 @@ Navigates to the first focusable cell in the active row.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateRowStart`](../interfaces/ISleekGrid.md#navigaterowstart)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateRowStart`](../interfaces/CellNavigation.md#navigaterowstart)
 
 ***
 
@@ -2524,7 +2532,7 @@ Navigates to the first data row.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateTop`](../interfaces/ISleekGrid.md#navigatetop)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateTop`](../interfaces/CellNavigation.md#navigatetop)
 
 ***
 
@@ -2550,7 +2558,7 @@ Target row index.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateToRow`](../interfaces/ISleekGrid.md#navigatetorow)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateToRow`](../interfaces/CellNavigation.md#navigatetorow)
 
 ***
 
@@ -2566,7 +2574,7 @@ Navigates one row upward.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`navigateUp`](../interfaces/ISleekGrid.md#navigateup)
+[`CellNavigation`](../interfaces/CellNavigation.md).[`navigateUp`](../interfaces/CellNavigation.md#navigateup)
 
 ***
 
@@ -2600,7 +2608,7 @@ Grid plugin to add.
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`registerPlugin`](../interfaces/ISleekGrid.md#registerplugin)
+[`GridPluginHost`](../interfaces/GridPluginHost.md).[`registerPlugin`](../interfaces/GridPluginHost.md#registerplugin)
 
 ***
 
@@ -2660,6 +2668,8 @@ Reorders columns by `columnIds` to become the new visible order.
 Desired column id order.
 
 ##### opt?
+
+`object`
 
 ###### notify?
 
@@ -3306,6 +3316,8 @@ Ids of columns to make visible, in desired order.
 
 ##### opt?
 
+`object`
+
 ###### notify?
 
 `boolean`
@@ -3348,7 +3360,7 @@ Plugin instance previously passed to [SleekGrid.registerPlugin](#registerplugin)
 
 #### Implementation of
 
-[`ISleekGrid`](../interfaces/ISleekGrid.md).[`unregisterPlugin`](../interfaces/ISleekGrid.md#unregisterplugin)
+[`GridPluginHost`](../interfaces/GridPluginHost.md).[`unregisterPlugin`](../interfaces/GridPluginHost.md#unregisterplugin)
 
 ***
 
@@ -3398,9 +3410,9 @@ Target column id.
 
 ##### title?
 
-New title text or formatter.
+`string` \| [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`any`\>
 
-`string` | [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`any`\>
+New title text or formatter.
 
 ##### toolTip?
 
@@ -3427,6 +3439,8 @@ Updates add-new-row paging state from a paging descriptor.
 #### Parameters
 
 ##### pagingInfo
+
+`object`
 
 Page size/num/totalPages.
 

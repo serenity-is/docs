@@ -11,7 +11,7 @@ view the dialog was opened from, see `EntityDialog.navigationSource`. `DataGrid`
 
 ### getAdjacentRecordId()
 
-> **getAdjacentRecordId**(`entityId`, `direction`, `lastIndex?`): `any`
+> **getAdjacentRecordId**(`entityId`, `direction`, `lastIndex?`): `any` \| `PromiseLike`\<`any`\>
 
 Returns the ID of the record before or after the one with the ID; null when there is none. It can be a promise,
 e.g. when the record is in another page of the list that has to be loaded first.
@@ -26,9 +26,9 @@ The ID of the record.
 
 ##### direction
 
-1 for the record before it, 1 for the one after it.
+`-1` \| `1`
 
-`-1` | `1`
+-1 for the record before it, 1 for the one after it.
 
 ##### lastIndex?
 
@@ -39,13 +39,13 @@ from when it is not in the list any more, e.g. as it was deleted, or does not ma
 
 #### Returns
 
-`any`
+`any` \| `PromiseLike`\<`any`\>
 
 ***
 
 ### getRecordPosition()
 
-> **getRecordPosition**(`entityId`): [`RecordPosition`](RecordPosition.md)
+> **getRecordPosition**(`entityId`): [`RecordPosition`](RecordPosition.md) \| `null`
 
 Returns where the record with the ID is in the list, or null when it is not in the list, or the list can't be
 stepped through now.
@@ -60,7 +60,7 @@ The ID of the record.
 
 #### Returns
 
-[`RecordPosition`](RecordPosition.md)
+[`RecordPosition`](RecordPosition.md) \| `null`
 
 ***
 
@@ -81,10 +81,6 @@ The handler.
 
 #### Returns
 
+() => `void`
+
 A function that stops calling it.
-
-> (): `void`
-
-##### Returns
-
-`void`

@@ -27,7 +27,7 @@ Expected service response type (must extend [ServiceResponse](ServiceResponse.md
 
 When true (default), a `403` with a `Location` header triggers a top-window redirect.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -39,7 +39,7 @@ When true (default), a `403` with a `Location` header triggers a top-window redi
 
 When `false` a synchronous XHR is used (blocks the UI). Prefer `true` (default).
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -51,7 +51,7 @@ When `false` a synchronous XHR is used (blocks the UI). Prefer `true` (default).
 
 When true (default) the UI is blocked with a loading indicator for the duration of the request.
 
-#### Default Value
+#### Default
 
 `true`
 
@@ -59,7 +59,7 @@ When true (default) the UI is blocked with a loading indicator for the duration 
 
 ### errorMode?
 
-> `optional` **errorMode**: `"none"` \| `"alert"` \| `"notification"`
+> `optional` **errorMode**: `"alert"` \| `"notification"` \| `"none"`
 
 How service errors are surfaced to the user. `"alert"` shows a dialog, `"notification"` shows a toast, `"none"` suppresses default handling.
 
@@ -70,10 +70,6 @@ How service errors are surfaced to the user. `"alert"` shows a dialog, `"notific
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
 Extra HTTP headers merged with defaults (`Accept: application/json`, `Content-Type: application/json`, `X-CSRF-TOKEN` when same-origin).
-
-#### Overrides
-
-`RequestInit.headers`
 
 ***
 
@@ -115,7 +111,7 @@ Callback invoked after the request finishes regardless of success or failure (af
 
 ### onError()?
 
-> `optional` **onError**(`response`, `info?`): `boolean` \| `void`
+> `optional` **onError**(`response`, `info?`): `void` \| `boolean`
 
 Custom error handler. Return `true` to indicate the error was handled and suppress default error display.
 
@@ -135,7 +131,7 @@ HTTP-level error details.
 
 #### Returns
 
-`boolean` \| `void`
+`void` \| `boolean`
 
 `true` if handled (prevents double notification), `false`/`void` to allow default handling.
 

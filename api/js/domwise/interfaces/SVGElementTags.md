@@ -357,4 +357,3 @@ Defined in: [types/jsx-elements.d.ts](https://github.com/serenity-is/serenity/bl
 ### view
 
 > **view**: `ViewSVGAttributes`\<`SVGViewElement`\>
-

@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / indexOf
 
-# ~~Function: indexOf()~~
+# Function: ~~indexOf()~~
 
 > **indexOf**\<`TItem`\>(`array`, `predicate`): `number`
 

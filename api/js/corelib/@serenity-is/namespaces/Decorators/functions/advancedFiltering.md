@@ -2,7 +2,7 @@
 
 # Function: advancedFiltering()
 
-> **advancedFiltering**(`value`): (`target`, `_context?`) => `void`
+> **advancedFiltering**(`value?`): (`target`, `_context?`) => `void`
 
 Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
@@ -11,7 +11,7 @@ Legacy decorator that attaches an [AdvancedFilteringAttribute](../../../../class
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 
@@ -19,9 +19,9 @@ Whether advanced filtering should be enabled. Defaults to `true`.
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -32,7 +32,3 @@ Class decorator.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`

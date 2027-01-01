@@ -12,9 +12,9 @@ Populates a container with file item elements for the given uploaded files.
 
 ### c
 
-The container element (or array-like of elements) to populate.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The container element (or array-like of elements) to populate.
 
 ### items
 

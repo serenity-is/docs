@@ -14,13 +14,15 @@ Formats numeric values via [formatNumber](../functions/formatNumber.md) (default
 
 ### Constructor
 
-> **new NumberFormatter**(`props`): `NumberFormatter`
+> **new NumberFormatter**(`props?`): `NumberFormatter`
 
 Creates a new NumberFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -42,15 +44,17 @@ Number format string (default `"0.##"`).
 
 Formatter options.
 
-#### displayFormat?
+#### Type Declaration
 
-> `optional` **displayFormat**: `string`
+##### displayFormat?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Accessors
 
@@ -81,10 +85,6 @@ Sets the number display format.
 `string`
 
 The display format string.
-
-##### Returns
-
-`void`
 
 ## Methods
 

@@ -18,14 +18,6 @@ Response DTO for `Create` / `Update` handlers.
 
 Primary key of the created / updated entity as assigned / confirmed by the server.
 
-***
+## Inherited Members
 
-### Error?
-
-> `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Error information when the request failed; `undefined` on success.
-
-#### Inherited from
-
-[`ServiceResponse`](ServiceResponse.md).[`Error`](ServiceResponse.md#error)
+From [`ServiceResponse`](ServiceResponse.md): [`Error`](ServiceResponse.md#error)

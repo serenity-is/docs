@@ -12,7 +12,7 @@ Formats a group totals cell (aggregate badge/value) based on the column's summar
 
 ### ctx
 
-`FormatterContext`\<`IGroupTotals`\<`any`\>\>
+`FormatterContext`\<`IGroupTotals`\>
 
 Formatter context containing group totals item and column.
 

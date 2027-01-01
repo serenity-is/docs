@@ -44,6 +44,14 @@ Creates a component instance.
 
 Props passed to the component, including optional `children` and `ref`.
 
+###### children?
+
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
+
+###### ref?
+
+[`Ref`](../type-aliases/Ref.md)\<`any`\>
+
 #### Returns
 
 `Component`\<`T`\>
@@ -60,11 +68,11 @@ Props passed to this component instance, including optional `children` and `ref`
 
 ##### children?
 
-> `optional` **children**: [`ComponentChildren`](../type-aliases/ComponentChildren.md)
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
 
 ##### ref?
 
-> `optional` **ref**: [`Ref`](../type-aliases/Ref.md)\<`any`\>
+[`Ref`](../type-aliases/Ref.md)\<`any`\>
 
 ***
 
@@ -79,13 +87,13 @@ Do not modify.
 
 ### render()
 
-> **render**(): [`JSXElement`](../type-aliases/JSXElement.md)
+> **render**(): [`JSXElement`](../type-aliases/JSXElement.md) \| `null`
 
 Renders the component's output.
 Override in subclasses to return a DOM node, fragment, or `null`.
 
 #### Returns
 
-[`JSXElement`](../type-aliases/JSXElement.md)
+[`JSXElement`](../type-aliases/JSXElement.md) \| `null`
 
 The rendered [JSXElement](../type-aliases/JSXElement.md), or `null` to render nothing.

@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / isTrimmedEmpty
 
-# ~~Function: isTrimmedEmpty()~~
+# Function: ~~isTrimmedEmpty()~~
 
 > **isTrimmedEmpty**(`s`): `boolean`
 

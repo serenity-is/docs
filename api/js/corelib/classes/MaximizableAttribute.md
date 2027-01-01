@@ -18,13 +18,13 @@ Requires jQuery UI and `jquery.dialogextend.js`; not applicable to Bootstrap mod
 
 ### Constructor
 
-> **new MaximizableAttribute**(`value`): `MaximizableAttribute`
+> **new MaximizableAttribute**(`value?`): `MaximizableAttribute`
 
-Creates a new MaximizableAttribute.
+Creates a new [MaximizableAttribute](MaximizableAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
 
 `boolean` = `true`
 
@@ -33,10 +33,6 @@ Whether the dialog may be maximized. Defaults to `true`.
 #### Returns
 
 `MaximizableAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -48,10 +44,10 @@ Whether the dialog may be maximized. Defaults to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

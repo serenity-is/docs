@@ -138,38 +138,9 @@ Restores persisted filter state into the widget.
 
 ### options?
 
-> `optional` **options**: `P` & `object`
+> `optional` **options**: `P` & [`WidgetProps`](../type-aliases/WidgetProps.md)\<\{ \}\>
 
 Options passed to the widget constructor; merged with [WidgetProps](../type-aliases/WidgetProps.md).
-
-#### Type Declaration
-
-##### class?
-
-> `optional` **class**: `string`
-
-Optional CSS class(es) for the widget's DOM node.
-
-##### deferInit?
-
-> `optional` **deferInit**: `boolean`
-
-Asks a widget whose class has `Attributes.deferInit("optional")` to defer its initialization (true), or to
-initialize in its constructor (false), as its creator can wait for it, e.g. a form that defers its own, or
-can't. The other classes ignore it, see Widget.isDeferredInit.
-
-##### element?
-
-> `optional` **element**: `string` \| `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| (`el`) => `void`
-
-The element to bind the widget to, as an element, array-like, selector
- or a callback that receives the created element.
-
-##### id?
-
-> `optional` **id**: `string`
-
-Optional id for the widget's DOM node.
 
 ***
 
@@ -218,7 +189,7 @@ Title / label shown for the filter.
 
 ### type?
 
-> `optional` **type**: \{(`options?`): `TWidget`; `prototype`: `TWidget`; \} \| `PromiseLike`\<\{(`options?`): `TWidget`; `prototype`: `TWidget`; \}\>
+> `optional` **type**: \{ new (`options?`): `TWidget`; `prototype`: `TWidget`; \} \| `PromiseLike`\<\{ new (`options?`): `TWidget`; `prototype`: `TWidget`; \}\>
 
 Widget constructor used to create the filter editor, or a promise for it when the type has to be loaded.
 In that case a placeholder widget that only holds a value is used until the type is loaded, so

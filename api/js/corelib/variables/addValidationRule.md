@@ -14,9 +14,9 @@ Adds a custom validation callback for an element. Multiple callbacks can be regi
 
 ### element
 
-Target element or array-like collection (first element is used).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used).
 
 ### rule
 

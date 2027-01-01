@@ -2,7 +2,7 @@
 
 # Function: maximizable()
 
-> **maximizable**(`value`): [`MaximizableAttribute`](../../../../classes/MaximizableAttribute.md)
+> **maximizable**(`value?`): [`MaximizableAttribute`](../../../../classes/MaximizableAttribute.md)
 
 Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
@@ -10,7 +10,7 @@ Creates a [MaximizableAttribute](../../../../classes/MaximizableAttribute.md).
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 

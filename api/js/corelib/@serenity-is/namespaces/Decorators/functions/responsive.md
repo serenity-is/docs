@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../../../../README.md) / [Decorators](../README.md) / responsive
 
-# ~~Function: responsive()~~
+# Function: ~~responsive()~~
 
-> **responsive**(`value`): (`target`, `_context?`) => `void`
+> **responsive**(`value?`): (`target`, `_context?`) => `void`
 
 Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
@@ -10,7 +10,7 @@ Legacy responsive decorator retained for backward compatibility.
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 
@@ -18,7 +18,7 @@ Whether responsive behavior should be enabled. Defaults to `true`.
 
 ## Returns
 
-> (`target`, `_context?`): `void`
+(`target`, `_context?`) => `void`
 
 ### Parameters
 
@@ -29,10 +29,6 @@ Whether responsive behavior should be enabled. Defaults to `true`.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`
 
 ## Deprecated
 

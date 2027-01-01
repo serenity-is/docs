@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / coalesce
 
-# ~~Function: coalesce()~~
+# Function: ~~coalesce()~~
 
 > **coalesce**(`a`, `b`): `any`
 

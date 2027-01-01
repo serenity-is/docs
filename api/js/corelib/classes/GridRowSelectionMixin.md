@@ -46,9 +46,9 @@ on being told about them.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 ***
 
@@ -406,7 +406,7 @@ The column to check.
 
 ### tryGetInstance()
 
-> `static` **tryGetInstance**(`grid`): `GridRowSelectionMixin`
+> `static` **tryGetInstance**(`grid`): `GridRowSelectionMixin` \| `null`
 
 Returns the mixin attached to a grid, if it has one, e.g. for the column that shows the checkboxes,
 or for a widget that acts on the checked rows.
@@ -415,12 +415,12 @@ or for a widget that acts on the checked rows.
 
 ##### grid
 
-The data grid, or the sleek grid of it.
+[`IDataGrid`](../interfaces/IDataGrid.md) \| `ISleekGrid`
 
-`ISleekGrid`\<`any`\> | [`IDataGrid`](../interfaces/IDataGrid.md)
+The data grid, or the sleek grid of it.
 
 #### Returns
 
-`GridRowSelectionMixin`
+`GridRowSelectionMixin` \| `null`
 
 The mixin, or `null` when the grid has none.

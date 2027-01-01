@@ -13,9 +13,9 @@ the given element.
 
 ### element
 
-The element (or array-like of elements) to cascade from.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The element (or array-like of elements) to cascade from.
 
 ## Returns
 

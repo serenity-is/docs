@@ -18,7 +18,7 @@ Extra headers to send with the upload request.
 
 ### responseType?
 
-> `optional` **responseType**: `"text"` \| `"json"`
+> `optional` **responseType**: `"json"` \| `"text"`
 
 Expected response type. Defaults to `"json"`.
 

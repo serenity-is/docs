@@ -9,13 +9,23 @@ Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/seren
 Props accepted by all widgets, including the target element and common
 element attributes.
 
-## Type Declaration
+## Type Parameters
+
+### P
+
+`P`
+
+The widget's specific options type.
+
+## Properties
 
 ### class?
 
 > `optional` **class**: `string`
 
 Optional CSS class(es) for the widget's DOM node.
+
+***
 
 ### deferInit?
 
@@ -25,23 +35,19 @@ Asks a widget whose class has `Attributes.deferInit("optional")` to defer its in
 initialize in its constructor (false), as its creator can wait for it, e.g. a form that defers its own, or
 can't. The other classes ignore it, see Widget.isDeferredInit.
 
+***
+
 ### element?
 
-> `optional` **element**: (`el`) => `void` \| `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| `string`
+> `optional` **element**: ((`el`) => `void`) \| `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| `string`
 
 The element to bind the widget to, as an element, array-like, selector
  or a callback that receives the created element.
+
+***
 
 ### id?
 
 > `optional` **id**: `string`
 
 Optional id for the widget's DOM node.
-
-## Type Parameters
-
-### P
-
-`P`
-
-The widget's specific options type.

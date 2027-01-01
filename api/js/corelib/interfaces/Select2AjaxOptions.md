@@ -44,15 +44,11 @@ Callback that builds the request data.
 
 Request headers.
 
-#### Overrides
-
-`RequestInit.headers`
-
 ***
 
 ### params?
 
-> `optional` **params**: `any`
+> `optional` **params**: (() => `any`) \| `any`
 
 Additional request parameters.
 
@@ -94,7 +90,7 @@ Callback that processes the response.
 
 ### url?
 
-> `optional` **url**: `string` \| (`term`, `page`, `context`) => `string`
+> `optional` **url**: `string` \| ((`term`, `page`, `context`) => `string`)
 
 The URL or a function returning it.
 
@@ -102,7 +98,7 @@ The URL or a function returning it.
 
 ### onError()?
 
-> `optional` **onError**(`response`, `info?`): `boolean` \| `void`
+> `optional` **onError**(`response`, `info?`): `void` \| `boolean`
 
 Callback invoked when the ajax request fails.
 
@@ -122,7 +118,7 @@ Additional error info.
 
 #### Returns
 
-`boolean` \| `void`
+`void` \| `boolean`
 
 ***
 

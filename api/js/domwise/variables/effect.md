@@ -25,10 +25,6 @@ Optional effect options (`name`).
 
 ## Returns
 
+() => `void`
+
 A disposer function to stop the effect.
-
-> (): `void`
-
-### Returns
-
-`void`

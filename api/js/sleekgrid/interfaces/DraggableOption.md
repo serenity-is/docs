@@ -28,7 +28,7 @@ closest ancestors matches this selector (checked via `Element.closest()`).
 
 ### containerElement?
 
-> `optional` **containerElement**: `Document` \| `HTMLElement`
+> `optional` **containerElement**: `HTMLElement` \| `Document`
 
 Container DOM element to listen for mousedown/touchstart on.
 Defaults to `document.body` when omitted.
@@ -141,7 +141,7 @@ Current drag position and range.
 
 ### preventDragFromKeys?
 
-> `optional` **preventDragFromKeys**: (`"altKey"` \| `"ctrlKey"` \| `"metaKey"` \| `"shiftKey"`)[]
+> `optional` **preventDragFromKeys**: `Array`\<`"altKey"` \| `"ctrlKey"` \| `"metaKey"` \| `"shiftKey"`\>
 
 Keys that, when pressed during the interaction, prevent draggable events from firing.
 Defaults to `['ctrlKey', 'metaKey']` at the call site (e.g. prevents drag when Ctrl is held).

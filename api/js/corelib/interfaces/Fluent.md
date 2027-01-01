@@ -25,15 +25,11 @@ Gets the element at the specified index.
 
 ## Properties
 
-### \[iterator\]
+### \[Symbol.iterator\]
 
-> **\[iterator\]**: `TElement`[]
+> **\[Symbol.iterator\]**: `TElement`[]
 
 Gets an iterator for the elements in the Fluent object.
-
-#### Returns
-
-An iterator for the elements in the Fluent object.
 
 ***
 
@@ -42,10 +38,6 @@ An iterator for the elements in the Fluent object.
 > `readonly` **length**: `number`
 
 Gets the number of elements in the Fluent object. Can only be 1 or 0.
-
-#### Overrides
-
-`ArrayLike.length`
 
 ## Methods
 
@@ -59,9 +51,9 @@ Adds one or more classes to the element. Any falsy value is ignored.
 
 ##### value
 
-The class or classes to add. It can be a string, boolean, or an array of strings or booleans.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+The class or classes to add. It can be a string, boolean, or an array of strings or booleans.
 
 #### Returns
 
@@ -81,9 +73,9 @@ Inserts content after the element.
 
 ##### content
 
-The content to insert. It can be a string, a Node object, or another Fluent object.
+`string` \| `Node` \| `Fluent`\<`any`\>
 
-`string` | `Node` | `Fluent`\<`any`\>
+The content to insert. It can be a string, a Node object, or another Fluent object.
 
 #### Returns
 
@@ -103,9 +95,9 @@ Appends content to the element.
 
 ##### child
 
-The content to append. It can be a string, a Node object, or another Fluent object.
+`string` \| `Node` \| `Fluent`\<`any`\>
 
-`string` | `Node` | `Fluent`\<`any`\>
+The content to append. It can be a string, a Node object, or another Fluent object.
 
 #### Returns
 
@@ -125,9 +117,9 @@ Appends the element to the specified parent element.
 
 ##### parent
 
-The parent element to append to. It can be an Element object or another Fluent object.
+`Element` \| `Fluent`\<`any`\>
 
-`Element` | `Fluent`\<`any`\>
+The parent element to append to. It can be an Element object or another Fluent object.
 
 #### Returns
 
@@ -175,9 +167,9 @@ The name of the attribute.
 
 ###### value
 
-The value of the attribute. If the value is falsy the attribute is removed.
+`string` \| `number` \| `boolean` \| `null` \| `undefined`
 
-`string` | `number` | `boolean`
+The value of the attribute. If the value is falsy the attribute is removed.
 
 ##### Returns
 
@@ -197,9 +189,9 @@ Inserts content before the element.
 
 ##### content
 
-The content to insert. It can be a string, a Node object, or another Fluent object.
+`string` \| `Node` \| `Fluent`\<`any`\>
 
-`string` | `Node` | `Fluent`\<`any`\>
+The content to insert. It can be a string, a Node object, or another Fluent object.
 
 #### Returns
 
@@ -247,9 +239,9 @@ Sets (overrides) the class attribute of the element. Any falsy value is ignored.
 
 ##### value
 
-The class or classes to add. It can be a string, boolean, or an array of strings or booleans.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+The class or classes to add. It can be a string, boolean, or an array of strings or booleans.
 
 #### Returns
 
@@ -543,7 +535,7 @@ Gets the widget associated with the element.
 
 ##### type?
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Optional. The constructor function of the widget.
 
@@ -645,9 +637,9 @@ Inserts the element after the specified reference element.
 
 ##### referenceNode
 
-The reference element to insert after. It can be an HTMLElement object or another Fluent object.
+`HTMLElement` \| `Fluent`\<`HTMLElement`\>
 
-`HTMLElement` | `Fluent`\<`HTMLElement`\>
+The reference element to insert after. It can be an HTMLElement object or another Fluent object.
 
 #### Returns
 
@@ -667,9 +659,9 @@ Inserts the element before the specified reference element.
 
 ##### referenceNode
 
-The reference element to insert before. It can be an HTMLElement object or another Fluent object.
+`HTMLElement` \| `Fluent`\<`HTMLElement`\>
 
-`HTMLElement` | `Fluent`\<`HTMLElement`\>
+The reference element to insert before. It can be an HTMLElement object or another Fluent object.
 
 #### Returns
 
@@ -747,7 +739,7 @@ Event type, may include a `.namespace` suffix (e.g. `"click.myNs"`).
 
 ###### listener
 
-(`this`, `ev`) => `any`
+(`ev`) => `any`
 
 Event listener to remove.
 
@@ -789,7 +781,7 @@ Removes an event listener from the element.
 
 `string`
 
-Event type, may include a `.namespace`.
+Event type, may include a `.namespace` suffix (e.g. `"click.myNs"`).
 
 ###### listener
 
@@ -861,7 +853,7 @@ Event type, may include a `.namespace` suffix.
 
 ###### listener
 
-(`this`, `ev`) => `any`
+(`ev`) => `any`
 
 Event listener to add.
 
@@ -955,7 +947,7 @@ Event type, may include a `.namespace` suffix.
 
 ###### listener
 
-(`this`, `ev`) => `any`
+(`ev`) => `any`
 
 Event listener to add.
 
@@ -1055,9 +1047,9 @@ Prepends content to the element.
 
 ##### child
 
-The content to prepend. It can be a string, a Node object, or another Fluent object.
+`string` \| `Node` \| `Fluent`\<`any`\>
 
-`string` | `Node` | `Fluent`\<`any`\>
+The content to prepend. It can be a string, a Node object, or another Fluent object.
 
 #### Returns
 
@@ -1077,9 +1069,9 @@ Prepends the element to the specified parent element.
 
 ##### parent
 
-The parent element to prepend to. It can be an Element object or another Fluent object.
+`Element` \| `Fluent`\<`any`\>
 
-`Element` | `Fluent`\<`any`\>
+The parent element to prepend to. It can be an Element object or another Fluent object.
 
 #### Returns
 
@@ -1157,9 +1149,9 @@ Removes one or more classes from the element. Any falsy value is ignored.
 
 ##### value
 
-The class or classes to remove. It can be a string, boolean, or an array of strings or booleans.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+The class or classes to remove. It can be a string, boolean, or an array of strings or booleans.
 
 #### Returns
 
@@ -1273,9 +1265,9 @@ Toggles one or more classes on the element. If the class exists, it is removed; 
 
 ##### value
 
-Class or classes to toggle. Strings are split on whitespace; arrays are flattened; falsy entries are ignored.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+Class or classes to toggle. Strings are split on whitespace; arrays are flattened; falsy entries are ignored.
 
 ##### add?
 
@@ -1335,7 +1327,7 @@ Tries to get the widget associated with the element.
 
 ##### type?
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Optional. The constructor function of the widget.
 

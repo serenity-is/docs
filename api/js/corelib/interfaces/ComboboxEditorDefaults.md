@@ -11,7 +11,7 @@ in its script initialization, before the editors are created. An option of an ed
 
 ### emptyItemText
 
-> **emptyItemText**: `string` \| () => `string`
+> **emptyItemText**: `string` \| (() => `string`)
 
 The text of the empty item, which is the placeholder of an editor that has nothing selected, when the editor has
 no placeholder of its own. Default is an empty string, which shows no text, but still lets the selection be

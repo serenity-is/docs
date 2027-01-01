@@ -12,7 +12,7 @@ Metadata bundle for a form or columns set.
 
 > **additionalItems**: [`PropertyItem`](PropertyItem.md)[]
 
-Extra fields not shown by default but available via column picker or customization (e.g. audit fields).
+Extra fields available on demand (e.g. via column picker); not rendered initially.
 
 ***
 
@@ -26,7 +26,7 @@ Primary fields / columns in display order.
 
 ### labelPlacement?
 
-> `optional` **labelPlacement**: `"top"` \| `"side"`
+> `optional` **labelPlacement**: `"side"` \| `"top"`
 
 Where the labels of the fields of the form are, from the `LabelPlacementAttribute` on the form class: "side",
 beside the editors, or "top", over them. Without it, `PropertyGrid.defaultOptions.labelPlacement` applies.

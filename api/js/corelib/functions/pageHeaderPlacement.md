@@ -25,27 +25,13 @@ The header and the actions of the buttons to place in it.
 
 The options to pass to the grid.
 
-### buttonElement()
+### buttonElement
 
-> **buttonElement**: (`button`, `tb`) => `void`
-
-#### Parameters
-
-##### button
-
-`HTMLElement`
-
-##### tb
-
-[`ToolButton`](../interfaces/ToolButton.md)
-
-#### Returns
-
-`void`
+[`DataGridOptions`](../interfaces/DataGridOptions.md)\[`"buttonElement"`\]
 
 ### titleElement()
 
-> **titleElement**: (`title`) => `void`
+(`title`) => `void`
 
 #### Parameters
 

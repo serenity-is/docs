@@ -103,7 +103,7 @@ Normalized string value.
 
 ### onclick?
 
-> `optional` **onclick**: `boolean` \| [`ValidateEventDelegate`](../type-aliases/ValidateEventDelegate.md)
+> `optional` **onclick**: [`ValidateEventDelegate`](../type-aliases/ValidateEventDelegate.md) \| `boolean`
 
 Boolean or Function. Validate checkboxes and radio buttons on click. Set to false to disable.
 
@@ -176,7 +176,7 @@ Static rule definitions keyed by field name.
 
 ### success?
 
-> `optional` **success**: `string` \| (`label`, `validatedInput`) => `void`
+> `optional` **success**: `string` \| ((`label`, `validatedInput`) => `void`)
 
 String or Function. If specified, the error label is displayed to show a valid element. If a String is given, it is added as
 a class to the label. If a Function is given, it is called with the label and the validated input (as a DOM element).
@@ -331,7 +331,7 @@ Owning validator instance.
 
 ### submitHandler()?
 
-> `optional` **submitHandler**(`form`, `event`, `validator`): `boolean` \| `void`
+> `optional` **submitHandler**(`form`, `event`, `validator`): `void` \| `boolean`
 
 Callback for handling the actual submit when the form is valid. Gets the form and the event object. Replaces the default submit.
 The right place to submit a form via Ajax after it is validated.
@@ -352,7 +352,7 @@ The right place to submit a form via Ajax after it is validated.
 
 #### Returns
 
-`boolean` \| `void`
+`void` \| `boolean`
 
 ***
 

@@ -88,6 +88,8 @@ Checks whether the current editor value differs from the original.
 
 ##### args
 
+`object`
+
 Flags influencing the check (e.g. whether a commit is in progress).
 
 ###### commitEdit?

@@ -67,7 +67,7 @@ Unsubscribes handlers installed by [RowSelectionModel.init](#init).
 
 #### Implementation of
 
-[`SelectionModel`](../interfaces/SelectionModel.md).[`destroy`](../interfaces/SelectionModel.md#destroy)
+[`GridPlugin`](../interfaces/GridPlugin.md).[`destroy`](../interfaces/GridPlugin.md#destroy)
 
 ***
 
@@ -119,7 +119,7 @@ Host grid instance.
 
 #### Implementation of
 
-[`SelectionModel`](../interfaces/SelectionModel.md).[`init`](../interfaces/SelectionModel.md#init)
+[`GridPlugin`](../interfaces/GridPlugin.md).[`init`](../interfaces/GridPlugin.md#init)
 
 ***
 

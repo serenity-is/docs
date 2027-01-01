@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / first
 
-# ~~Function: first()~~
+# Function: ~~first()~~
 
 > **first**\<`TItem`\>(`array`, `predicate`): `TItem`
 

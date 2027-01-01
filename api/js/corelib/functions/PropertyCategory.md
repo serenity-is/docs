@@ -12,6 +12,8 @@ Renders a collapsible category container holding its child fields.
 
 ### props
 
+`object`
+
 Category rendering props.
 
 #### category?

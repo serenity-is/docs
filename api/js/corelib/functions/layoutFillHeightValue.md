@@ -13,9 +13,9 @@ Compat shim for `layoutFillHeightValue`. Sums the outer heights of visible sibli
 
 ### element
 
-Target element or array-like collection (first element is used).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used).
 
 ## Returns
 

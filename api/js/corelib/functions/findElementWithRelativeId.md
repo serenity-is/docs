@@ -12,9 +12,9 @@ Resolves a sibling/related element by a suffix relative to a source element's id
 
 ### element
 
-Source element or array-like/jQuery-like wrapper containing it.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Source element or array-like/jQuery-like wrapper containing it.
 
 ### relativeId
 

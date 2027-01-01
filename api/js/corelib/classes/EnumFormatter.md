@@ -14,13 +14,15 @@ Renders enum values as localized text via `Enums.<EnumKey>.<Name>`.
 
 ### Constructor
 
-> **new EnumFormatter**(`props`): `EnumFormatter`
+> **new EnumFormatter**(`props?`): `EnumFormatter`
 
 Creates a new EnumFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -42,15 +44,17 @@ Full enum key (e.g. `"MyProject.MyEnum"`). Resolved via [EnumTypeRegistry](../va
 
 Formatter options.
 
-#### enumKey?
+#### Type Declaration
 
-> `optional` **enumKey**: `string`
+##### enumKey?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Accessors
 
@@ -81,10 +85,6 @@ Sets the enum key used to resolve the enum type.
 `string`
 
 The enum key.
-
-##### Returns
-
-`void`
 
 ## Methods
 
@@ -203,7 +203,7 @@ Localized string (falls back to name).
 > `static` **toText**(`enumType`, `value`): `string`
 
 Returns the localized text of an enum value as plain text, e.g. for the content of an element, unlike
-[format](#format-2), which encodes it to be a part of HTML.
+[format](#format), which encodes it to be a part of HTML.
 
 #### Parameters
 

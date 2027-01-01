@@ -8,5 +8,4 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 
 ### children
 
-> **children**: `object`
-
+> **children**: \{ \}

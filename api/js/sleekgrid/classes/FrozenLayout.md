@@ -13,16 +13,6 @@ Bottom-frozen rows are unsupported; when requested, `frozenRows` are left unfroz
 
 - [`LayoutEngine`](../interfaces/LayoutEngine.md)
 
-## Constructors
-
-### Constructor
-
-> **new FrozenLayout**(): `FrozenLayout`
-
-#### Returns
-
-`FrozenLayout`
-
 ## Properties
 
 ### layoutName
@@ -145,7 +135,7 @@ Layout host.
 
 ### reorderViewColumns()
 
-> **reorderViewColumns**(`viewCols`, `refs`): [`Column`](../interfaces/Column.md)\<`any`\>[]
+> **reorderViewColumns**(`viewCols`, `refs`): [`Column`](../interfaces/Column.md)[]
 
 Reorders visible columns so that pinned (non-`"end"`) columns come first.
 Also writes `refs.config.pinnedStartCols` for later layout calculations.
@@ -154,7 +144,7 @@ Also writes `refs.config.pinnedStartCols` for later layout calculations.
 
 ##### viewCols
 
-[`Column`](../interfaces/Column.md)\<`any`\>[]
+[`Column`](../interfaces/Column.md)[]
 
 Visible columns in current order.
 
@@ -166,7 +156,7 @@ Mutable layout refs to update.
 
 #### Returns
 
-[`Column`](../interfaces/Column.md)\<`any`\>[]
+[`Column`](../interfaces/Column.md)[]
 
 Reordered columns when pinning exists, `null` otherwise.
 

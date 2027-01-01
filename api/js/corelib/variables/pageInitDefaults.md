@@ -8,7 +8,7 @@ Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/
 
 Defaults of [gridPageInit](../functions/gridPageInit.md) and [panelPageInit](../functions/panelPageInit.md).
 
-## Type Declaration
+## Properties
 
 ### pageHeader
 
@@ -19,6 +19,8 @@ actions in pageHeaderActions, in the header of its page, the `section.content-he
 that contains it, which is created when the layout has none, see [pageHeaderPlacement](../functions/pageHeaderPlacement.md). It is skipped
 when that header already has an `h1`, when the props set titleElement or buttonElement, and for a widget that
 is passed already created. Other widgets ignore these options. Default is null, which is false.
+
+***
 
 ### pageHeaderActions
 

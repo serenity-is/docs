@@ -6,21 +6,11 @@ Defined in: [src/interfaces/idialog.ts](https://github.com/serenity-is/serenity/
 
 Type token for dialog widgets. Implemented by dialogs that can be opened as modal or panel.
 
-## Constructors
-
-### Constructor
-
-> **new IDialog**(): `IDialog`
-
-#### Returns
-
-`IDialog`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

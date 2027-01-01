@@ -27,4 +27,3 @@ Set to true to leave the addon out of the dialog.
 ### dialog
 
 > **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
-

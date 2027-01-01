@@ -12,6 +12,8 @@ Blocks user interaction by overlaying the page with a transparent, wait-cursor l
 
 ### options?
 
+`object`
+
 Optional behavior tuning.
 
 #### useTimeout?

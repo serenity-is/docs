@@ -49,15 +49,15 @@ Registers a dialog open for hash tracking. The actual hash mutation is deferred 
 
 ##### owner
 
-Owner element that triggered the dialog (array-like collections use the first element).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Owner element that triggered the dialog (array-like collections use the first element).
 
 ##### element
 
-Dialog content element whose `data-qroute` / `data-qprhash` attributes will be managed.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Dialog content element whose `data-qroute` / `data-qprhash` attributes will be managed.
 
 ##### dialogHash
 
@@ -109,7 +109,7 @@ Hash string with or without leading `#`. Empty string clears the hash.
 
 `boolean`
 
-When `true`, uses `history.back()` if the target matches ClassicRouter.oldURL.
+When `true`, uses `history.back()` if the target matches [ClassicRouter.oldURL](../classes/ClassicRouter.md).
 
 ##### silent?
 
@@ -141,13 +141,9 @@ The handler.
 
 #### Returns
 
+() => `void`
+
 A function that unregisters the handler.
-
-> (): `void`
-
-##### Returns
-
-`void`
 
 ***
 

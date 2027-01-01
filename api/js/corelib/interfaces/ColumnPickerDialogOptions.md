@@ -10,7 +10,7 @@ Options for the [ColumnPickerDialog](../classes/ColumnPickerDialog.md).
 
 ### columns?
 
-> `optional` **columns**: `Column`\<`any`\>[] \| () => `Column`\<`any`\>[]
+> `optional` **columns**: `Column`[] \| (() => `Column`[])
 
 Columns to display in the picker, or a function returning them.
 
@@ -26,7 +26,7 @@ Data grid the picker is associated with.
 
 ### defaultOrder?
 
-> `optional` **defaultOrder**: `string`[] \| () => `string`[]
+> `optional` **defaultOrder**: `string`[] \| (() => `string`[])
 
 Default column order, or a function returning it.
 
@@ -34,7 +34,7 @@ Default column order, or a function returning it.
 
 ### defaultVisible?
 
-> `optional` **defaultVisible**: `string`[] \| () => `string`[]
+> `optional` **defaultVisible**: `string`[] \| (() => `string`[])
 
 Default visible column ids, or a function returning them.
 
@@ -90,7 +90,7 @@ SleekGrid instance the picker operates on.
 
 ### toggleColumns()?
 
-> `optional` **toggleColumns**: (`columnIds`, `show?`) => `Column`\<`any`\>[]
+> `optional` **toggleColumns**: (`columnIds`, `show?`) => `Column`[]
 
 Custom handler for toggling column visibility.
 
@@ -106,4 +106,4 @@ Custom handler for toggling column visibility.
 
 #### Returns
 
-`Column`\<`any`\>[]
+`Column`[]

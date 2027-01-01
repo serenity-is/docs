@@ -12,7 +12,7 @@ Finds an item by its ID, whose case can differ, as it doesn't matter for some da
 
 ### TItem
 
-`TItem` *extends* `object`
+`TItem` *extends* \{ `id?`: `any`; \}
 
 ## Parameters
 

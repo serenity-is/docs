@@ -27,7 +27,7 @@ Creates a cascaded widget link.
 
 ##### parentType
 
-(...`args`) => `TParent`
+\{ new (...`args`): `TParent`; \}
 
 Constructor of the parent widget type.
 
@@ -49,9 +49,9 @@ Callback invoked when the parent changes.
 
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 
@@ -117,12 +117,12 @@ The parent id.
 
 ### unbind()
 
-> **unbind**(): `HTMLElement`
+> **unbind**(): `HTMLElement` \| `null`
 
 Unbinds the link from the parent widget.
 
 #### Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The parent node, or null.

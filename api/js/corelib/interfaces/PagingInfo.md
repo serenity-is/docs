@@ -65,7 +65,7 @@ Current page number (1-based)
 
 ### pagingMode?
 
-> `optional` **pagingMode**: `"rows"` \| `"pages"`
+> `optional` **pagingMode**: `"pages"` \| `"rows"`
 
 Whether the view shows a page of the rows, or a range of them, e.g. the rows it has loaded, or the
 ones in the viewport of the grid. A range view has no pages, so a pager shows no page navigation

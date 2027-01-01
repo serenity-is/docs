@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / endsWith
 
-# ~~Function: endsWith()~~
+# Function: ~~endsWith()~~
 
 > **endsWith**(`s`, `suffix`): `boolean`
 

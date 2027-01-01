@@ -25,6 +25,8 @@ Callback invoked on height change.
 
 ### opt?
 
+`object`
+
 Optional debounce configuration.
 
 #### debounceTimes?

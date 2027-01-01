@@ -2,7 +2,7 @@
 
 # Function: isCustomViewRow()
 
-> **isCustomViewRow**(`row`): `row is ICustomViewRow`
+> **isCustomViewRow**(`row`): `row` is [`ICustomViewRow`](../interfaces/ICustomViewRow.md)
 
 Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
@@ -16,4 +16,4 @@ Whether a row of a view is a custom row, see [ICustomViewRow](../interfaces/ICus
 
 ## Returns
 
-`row is ICustomViewRow`
+`row` is [`ICustomViewRow`](../interfaces/ICustomViewRow.md)

@@ -21,4 +21,3 @@ The type of the referenced value.
 ### current
 
 > **current**: `T` \| `null`
-

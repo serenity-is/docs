@@ -1,6 +1,6 @@
 [@serenity-is/domwise](../README.md) / BasicClassList
 
-# Interface: BasicClassList()
+# Interface: BasicClassList
 
 Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
@@ -13,11 +13,13 @@ hook to reactively bind the `class` attribute; see [useClassList](../functions/u
 
 - [`PropHook`](PropHook.md)\<`Element`\>
 
+## Call Signature
+
 > **BasicClassList**(): `DOMTokenList`
 
 Returns the underlying `DOMTokenList` (detached before binding, live after).
 
-## Returns
+### Returns
 
 `DOMTokenList`
 
@@ -38,30 +40,6 @@ Number of tokens in the list.
 Space-separated string of all tokens (mirrors `DOMTokenList.value`).
 
 ## Methods
-
-### \[initPropHookSymbol\]()
-
-> **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-#### Parameters
-
-##### node
-
-`Element`
-
-##### propName
-
-`string`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`PropHook`](PropHook.md).[`[initPropHookSymbol]`](PropHook.md#initprophooksymbol)
-
-***
 
 ### add()
 
@@ -150,3 +128,7 @@ When provided, forces add (`true`) or remove (`false`).
 `boolean`
 
 `true` if the token is now present, otherwise `false`.
+
+## Inherited Members
+
+From [`PropHook`](PropHook.md): [`[initPropHookSymbol]`](PropHook.md#initprophooksymbol)

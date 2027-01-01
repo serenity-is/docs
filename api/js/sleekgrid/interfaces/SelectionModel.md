@@ -13,65 +13,13 @@ Implements [GridPlugin](GridPlugin.md) so it can be registered via `grid.setSele
 
 ## Properties
 
-### destroy()?
-
-> `optional` **destroy**: () => `void`
-
-Optional teardown hook; called when the grid or plugin is unregistered.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`GridPlugin`](GridPlugin.md).[`destroy`](GridPlugin.md#destroy)
-
-***
-
 ### onSelectedRangesChanged
 
 > **onSelectedRangesChanged**: [`EventEmitter`](../classes/EventEmitter.md)\<[`CellRange`](../classes/CellRange.md)[]\>
 
 Emits when the selected ranges change; payload is the new `CellRange[]`.
 
-***
-
-### pluginName?
-
-> `optional` **pluginName**: `string`
-
-Optional unique name used by [GridPluginHost.getPluginByName](GridPluginHost.md#getpluginbyname) for lookup.
-
-#### Inherited from
-
-[`GridPlugin`](GridPlugin.md).[`pluginName`](GridPlugin.md#pluginname)
-
 ## Methods
-
-### init()
-
-> **init**(`grid`): `void`
-
-Called by the grid when the plugin is registered.
-
-#### Parameters
-
-##### grid
-
-[`ISleekGrid`](ISleekGrid.md)
-
-Host grid instance the plugin attaches to.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`GridPlugin`](GridPlugin.md).[`init`](GridPlugin.md#init)
-
-***
 
 ### refreshSelections()?
 
@@ -103,3 +51,7 @@ New selected ranges; implementations should normalize/clamp them.
 #### Returns
 
 `void`
+
+## Inherited Members
+
+From [`GridPlugin`](GridPlugin.md): [`destroy`](GridPlugin.md#destroy), [`init`](GridPlugin.md#init), [`pluginName`](GridPlugin.md#pluginname)

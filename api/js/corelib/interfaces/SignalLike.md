@@ -10,8 +10,8 @@ exposes `value`, `peek`, and `subscribe`.
 
 ## Extended by
 
-- [`Signal`](Signal.md)
 - [`Computed`](Computed.md)
+- [`Signal`](Signal.md)
 
 ## Type Parameters
 
@@ -53,7 +53,7 @@ The current value.
 
 ### subscribe()
 
-> **subscribe**(`fn`): () => `void`
+> **subscribe**(`fn`): [`EffectDisposer`](../type-aliases/EffectDisposer.md)
 
 Subscribes to value changes.
 
@@ -67,10 +67,6 @@ Callback invoked with each new value (and typically immediately with the current
 
 #### Returns
 
+[`EffectDisposer`](../type-aliases/EffectDisposer.md)
+
 A disposer that unsubscribes, or `null` if unsubscription is not supported.
-
-> (): `void`
-
-##### Returns
-
-`void`

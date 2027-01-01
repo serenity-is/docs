@@ -12,9 +12,9 @@ Triggers a data change event on the given element.
 
 ### element
 
-The element (or array-like of elements) to trigger the event on.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The element (or array-like of elements) to trigger the event on.
 
 ## Returns
 

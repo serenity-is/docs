@@ -13,4 +13,3 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx](https://github.com/ser
 ### Editor
 
 > **Editor**: `any`
-

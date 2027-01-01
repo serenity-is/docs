@@ -10,9 +10,9 @@ Legacy decorator that registers a type via `registerType`.
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -20,10 +20,10 @@ Class decorator.
 
 `Function` & `object`
 
-#### \_context?
+##### \[Symbol.typeInfo\]
 
 `any`
 
-### Returns
+#### \_context?
 
-`void`
+`any`

@@ -12,18 +12,6 @@ The response returned by a file upload service.
 
 ## Properties
 
-### Error?
-
-> `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Error information when the request failed; `undefined` on success.
-
-#### Inherited from
-
-[`ServiceResponse`](ServiceResponse.md).[`Error`](ServiceResponse.md#error)
-
-***
-
 ### Height
 
 > **Height**: `number`
@@ -61,3 +49,7 @@ The temporary file name.
 > **Width**: `number`
 
 The image width.
+
+## Inherited Members
+
+From [`ServiceResponse`](ServiceResponse.md): [`Error`](ServiceResponse.md#error)

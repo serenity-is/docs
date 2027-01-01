@@ -25,6 +25,8 @@ Callback invoked on width change.
 
 ### opt?
 
+`object`
+
 Optional debounce configuration.
 
 #### debounceTimes?

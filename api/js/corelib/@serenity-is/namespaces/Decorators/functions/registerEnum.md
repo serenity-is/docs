@@ -18,7 +18,15 @@ Enum object.
 
 ### optOrEnumKey?
 
-`string` | \{ `enumIcons?`: `Record`\<`number`, `string`\>; `enumKey?`: `string`; \}
+`string` \| `object`
+
+#### enumIcons?
+
+`Record`\<`number`, `string`\>
+
+#### enumKey?
+
+`string`
 
 ### name?
 

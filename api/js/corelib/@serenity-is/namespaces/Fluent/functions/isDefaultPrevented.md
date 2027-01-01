@@ -12,15 +12,21 @@ Tests whether `preventDefault()` was called on the event, supporting both native
 
 ### event
 
+`object`
+
 Event object, possibly with a jQuery `isDefaultPrevented()` method.
 
 #### defaultPrevented?
 
 `boolean`
 
-#### isDefaultPrevented?
+#### isDefaultPrevented()?
 
 () => `boolean`
+
+##### Returns
+
+`boolean`
 
 ## Returns
 

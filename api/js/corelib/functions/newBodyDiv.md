@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / newBodyDiv
 
-# ~~Function: newBodyDiv()~~
+# Function: ~~newBodyDiv()~~
 
 > **newBodyDiv**(): `HTMLDivElement`
 

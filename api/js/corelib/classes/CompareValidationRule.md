@@ -10,20 +10,6 @@ Requires the same value as another field, the name of which is the parameter, an
 
 - [`ValidationRule`](ValidationRule.md)
 
-## Constructors
-
-### Constructor
-
-> **new CompareValidationRule**(): `CompareValidationRule`
-
-#### Returns
-
-`CompareValidationRule`
-
-#### Inherited from
-
-[`ValidationRule`](ValidationRule.md).[`constructor`](ValidationRule.md#constructor)
-
 ## Properties
 
 ### defaultText
@@ -51,13 +37,13 @@ the attribute gives no message of its own.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`ValidationRule`](ValidationRule.md).[`[typeInfo]`](ValidationRule.md#typeinfo)
+[`ValidationRule`](ValidationRule.md).[`[Symbol.typeInfo]`](ValidationRule.md#symboltypeinfo)
 
 ## Methods
 
@@ -100,30 +86,6 @@ Whether the value is valid.
 
 ***
 
-### getDefaultText()
-
-> **getDefaultText**(`params`): `string`
-
-Gets the text of the message for when its key has no text, by default [defaultText](ValidationRule.md#defaulttext).
-
-#### Parameters
-
-##### params
-
-`any`
-
-The parameters of the rule.
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-[`ValidationRule`](ValidationRule.md).[`getDefaultText`](ValidationRule.md#getdefaulttext)
-
-***
-
 ### getMessageArgs()
 
 > **getMessageArgs**(): `any`[]
@@ -138,57 +100,6 @@ Gets what the message has as `{0}`, `{1}` and so on, by default the parameters o
 
 [`ValidationRule`](ValidationRule.md).[`getMessageArgs`](ValidationRule.md#getmessageargs)
 
-***
+## Inherited Members
 
-### getTextKey()
-
-> **getTextKey**(`params`): `string`
-
-Gets the local text key of the message, by default [textKey](ValidationRule.md#textkey), which a rule can choose by its parameters, e.g.
-a length rule by whether it has a minimum.
-
-#### Parameters
-
-##### params
-
-`any`
-
-The parameters of the rule.
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-[`ValidationRule`](ValidationRule.md).[`getTextKey`](ValidationRule.md#gettextkey)
-
-***
-
-### registerRule()
-
-> `protected` `static` **registerRule**\<`TypeName`\>(`typeName`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Registers a rule class by its type key, e.g. `this.registerRule("MyApp.")` for `MyApp.EvenValidationRule`.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The full name of the type, or its namespace ending with a dot.
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-#### Inherited from
-
-[`ValidationRule`](ValidationRule.md).[`registerRule`](ValidationRule.md#registerrule)
+From [`ValidationRule`](ValidationRule.md): [`getDefaultText`](ValidationRule.md#getdefaulttext), [`getTextKey`](ValidationRule.md#gettextkey), [`registerRule`](ValidationRule.md#registerrule)

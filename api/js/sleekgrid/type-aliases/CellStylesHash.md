@@ -2,12 +2,12 @@
 
 # Type Alias: CellStylesHash
 
-> **CellStylesHash** = `object`
+> **CellStylesHash** = \{ \[`row`: `number`\]: \{ \[`columnId`: `string`\]: `string`; \}; \}
 
 Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Hash mapping `row -> columnId -> cssClass` for per-cell styling via `setCellCssStyles`.
 
-## Index Signature
+## Indexable
 
-\[`row`: `number`\]: `object`
+\[`row`: `number`\]: \{ \[`columnId`: `string`\]: `string`; \}

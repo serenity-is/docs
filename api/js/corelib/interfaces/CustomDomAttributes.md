@@ -36,9 +36,11 @@ Child nodes / JSX children for the element.
 
 Raw HTML to assign via `innerHTML`. Use with caution — content is not escaped.
 
-#### \_\_html
+#### Type Declaration
 
-> **\_\_html**: `string`
+##### \_\_html
+
+`string`
 
 ***
 

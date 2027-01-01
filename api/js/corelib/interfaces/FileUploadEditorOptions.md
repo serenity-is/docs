@@ -17,18 +17,6 @@ Options for the [FileUploadEditor](../classes/FileUploadEditor.md).
 
 ## Properties
 
-### allowNonImage?
-
-> `optional` **allowNonImage**: `boolean`
-
-Whether non-image files are allowed.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`allowNonImage`](FileUploadConstraints.md#allownonimage)
-
-***
-
 ### displayFileName?
 
 > `optional` **displayFileName**: `boolean`
@@ -51,90 +39,6 @@ The text of the drop box while the editor has no file, in place of "Drop a file 
 > `optional` **dropHintDetail**: `string`
 
 A line under the text of the drop box, e.g. the kind or the size of the files, as a text or a local text key.
-
-***
-
-### maxHeight?
-
-> `optional` **maxHeight**: `number`
-
-The maximum image height.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`maxHeight`](FileUploadConstraints.md#maxheight)
-
-***
-
-### maxSize?
-
-> `optional` **maxSize**: `number`
-
-The maximum file size in bytes.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`maxSize`](FileUploadConstraints.md#maxsize)
-
-***
-
-### maxWidth?
-
-> `optional` **maxWidth**: `number`
-
-The maximum image width.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`maxWidth`](FileUploadConstraints.md#maxwidth)
-
-***
-
-### minHeight?
-
-> `optional` **minHeight**: `number`
-
-The minimum image height.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`minHeight`](FileUploadConstraints.md#minheight)
-
-***
-
-### minSize?
-
-> `optional` **minSize**: `number`
-
-The minimum file size in bytes.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`minSize`](FileUploadConstraints.md#minsize)
-
-***
-
-### minWidth?
-
-> `optional` **minWidth**: `number`
-
-The minimum image width.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`minWidth`](FileUploadConstraints.md#minwidth)
-
-***
-
-### originalNameProperty?
-
-> `optional` **originalNameProperty**: `string`
-
-The name of the property holding the original file name.
-
-#### Inherited from
-
-[`FileUploadConstraints`](FileUploadConstraints.md).[`originalNameProperty`](FileUploadConstraints.md#originalnameproperty)
 
 ***
 
@@ -170,3 +74,7 @@ Upload URL.
 > `optional` **urlPrefix**: `string`
 
 URL prefix for file links.
+
+## Inherited Members
+
+From [`FileUploadConstraints`](FileUploadConstraints.md): [`allowNonImage`](FileUploadConstraints.md#allownonimage), [`maxHeight`](FileUploadConstraints.md#maxheight), [`maxSize`](FileUploadConstraints.md#maxsize), [`maxWidth`](FileUploadConstraints.md#maxwidth), [`minHeight`](FileUploadConstraints.md#minheight), [`minSize`](FileUploadConstraints.md#minsize), [`minWidth`](FileUploadConstraints.md#minwidth), [`originalNameProperty`](FileUploadConstraints.md#originalnameproperty)

@@ -13,6 +13,8 @@ the current breakpoint, or null otherwise.
 
 ### props
 
+`object`
+
 Line-break rendering props.
 
 #### item

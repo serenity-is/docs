@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / isEmptyOrNull
 
-# ~~Function: isEmptyOrNull()~~
+# Function: ~~isEmptyOrNull()~~
 
 > **isEmptyOrNull**(`s`): `boolean`
 

@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / turkishLocaleToUpper
 
-# ~~Function: turkishLocaleToUpper()~~
+# Function: ~~turkishLocaleToUpper()~~
 
 > **turkishLocaleToUpper**(`a`): `string`
 

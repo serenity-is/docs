@@ -12,32 +12,14 @@ Payload for `onAddNewRow`.
 
 ## Properties
 
-### column
-
-> **column**: [`Column`](Column.md)
-
-Column related to the event.
-
-#### Inherited from
-
-[`ArgsColumn`](ArgsColumn.md).[`column`](ArgsColumn.md#column)
-
-***
-
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsColumn`](ArgsColumn.md).[`grid`](ArgsColumn.md#grid)
-
-***
-
 ### item
 
 > **item**: `any`
 
 Provisional new data item being added.
+
+## Inherited Members
+
+From [`ArgsColumn`](ArgsColumn.md): [`column`](ArgsColumn.md#column)
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

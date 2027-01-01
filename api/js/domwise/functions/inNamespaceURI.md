@@ -17,9 +17,9 @@ without setting `namespaceURI` on every element.
 
 ### namespaceURI
 
-Namespace URI to activate, or `null` for the HTML namespace.
+`string` \| `null`
 
-`string` | `null`
+Namespace URI to activate, or `null` for the HTML namespace.
 
 ### children
 

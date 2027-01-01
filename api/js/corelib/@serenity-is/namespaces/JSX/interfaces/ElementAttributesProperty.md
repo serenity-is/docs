@@ -9,4 +9,3 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 ### props
 
 > **props**: `unknown`
-

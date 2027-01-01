@@ -75,4 +75,3 @@ Defined in: [src/ui/editors/htmlcontenteditor-tiptap.tsx](https://github.com/ser
 ### undoRedo?
 
 > `optional` **undoRedo**: `boolean`
-

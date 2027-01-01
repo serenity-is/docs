@@ -12,9 +12,9 @@ Destroys a tabs control, cleaning up jQuery UI or Bootstrap tab instances.
 
 ### tabs
 
-The tabs element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The tabs element (or array-like of elements).
 
 ## Returns
 

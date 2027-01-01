@@ -25,6 +25,8 @@ Callback invoked when the element is shown.
 
 ### opt?
 
+`object`
+
 Optional debounce configuration.
 
 #### debounceTimes?

@@ -2,7 +2,7 @@
 
 # Variable: executeOnceWhenShown()
 
-> `const` **executeOnceWhenShown**: (`el`, `callback`) => `number` = `executeOnceWhenVisible`
+> `const` **executeOnceWhenShown**: (`el`, `callback`) => `number` \| `null` = `executeOnceWhenVisible`
 
 Defined in: [src/ui/helpers/lazyloadhelper.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/lazyloadhelper.ts)
 
@@ -16,9 +16,9 @@ Otherwise registers via [LayoutTimer.onShown](../../LayoutTimer/functions/onShow
 
 ### el
 
-Target element or array-like collection (first element is used).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used).
 
 ### callback
 
@@ -28,7 +28,7 @@ Function to invoke when visible.
 
 ## Returns
 
-`number`
+`number` \| `null`
 
 The [LayoutTimer](../../LayoutTimer/README.md) registration key, or `null` if already visible / element missing.
 [DEPRECATED] Prefer `IntersectionObserver` or `ResizeObserver`. Kept for legacy `triggerLayoutOnShow` compatibility.

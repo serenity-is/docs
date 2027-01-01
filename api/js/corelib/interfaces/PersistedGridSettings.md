@@ -60,13 +60,9 @@ Whether the include-deleted toggle was pressed.
 
 ### quickFilters?
 
-> `optional` **quickFilters**: `object`
+> `optional` **quickFilters**: \{ \[`key`: `string`\]: `any`; \}
 
 Quick filter widget states keyed by field name.
-
-#### Index Signature
-
-\[`key`: `string`\]: `any`
 
 ***
 

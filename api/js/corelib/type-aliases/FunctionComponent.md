@@ -29,6 +29,10 @@ The type of the DOM node the component renders.
 
 `P` & `object`
 
+#### children?
+
+[`ComponentChildren`](ComponentChildren.md)
+
 ## Returns
 
 `T` \| `null`

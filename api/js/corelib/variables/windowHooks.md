@@ -11,7 +11,7 @@ e.g. for tests, which replace them so that navigation is recorded instead of don
 once. Unlike a spy on those functions, a hook also reaches the calls inside corelib itself, e.g. of the router.
 A hook that returns `undefined` falls back to the window's own object.
 
-## Type Declaration
+## Properties
 
 ### history()
 
@@ -23,6 +23,8 @@ Returns the history to use instead of the window's, or `undefined`.
 
 ##### opt?
 
+`object`
+
 ###### top?
 
 `boolean`
@@ -30,6 +32,8 @@ Returns the history to use instead of the window's, or `undefined`.
 #### Returns
 
 `History`
+
+***
 
 ### location()
 
@@ -40,6 +44,8 @@ Returns the location to use instead of the window's, or `undefined`.
 #### Parameters
 
 ##### opt?
+
+`object`
 
 ###### top?
 

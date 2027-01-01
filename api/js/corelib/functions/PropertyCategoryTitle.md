@@ -12,6 +12,8 @@ Renders a category title with localized text.
 
 ### props
 
+`object`
+
 Category title rendering props.
 
 #### category

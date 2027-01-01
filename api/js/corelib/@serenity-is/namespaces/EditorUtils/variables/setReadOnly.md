@@ -17,7 +17,7 @@ If you don't want this behavior, use setElementReadOnly method.
 
 ### elements
 
-`Element` | [`Widget`](../../../../classes/Widget.md)\<`any`\> | `ArrayLike`\<`Element` \| [`Widget`](../../../../classes/Widget.md)\<\{ \}\>\>
+`Element` \| [`Widget`](../../../../classes/Widget.md)\<`any`\> \| `ArrayLike`\<`Element` \| [`Widget`](../../../../classes/Widget.md)\>
 
 ### value
 

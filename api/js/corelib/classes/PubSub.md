@@ -12,16 +12,6 @@ A simple publisher-subscriber implementation.
 
 `TEvent` = \{ \}
 
-## Constructors
-
-### Constructor
-
-> **new PubSub**\<`TEvent`\>(): `PubSub`\<`TEvent`\>
-
-#### Returns
-
-`PubSub`\<`TEvent`\>
-
 ## Methods
 
 ### clear()
@@ -46,9 +36,21 @@ A simple publisher-subscriber implementation.
 
 ##### opt?
 
-###### isCancelled
+`object`
+
+###### isCancelled()
 
 (`e`) => `boolean`
+
+###### Parameters
+
+###### e
+
+`TEvent`
+
+###### Returns
+
+`boolean`
 
 #### Returns
 

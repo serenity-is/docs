@@ -10,10 +10,10 @@ Arguments for RemoteView data events.
 
 - [`ArgsGroupToggle`](ArgsGroupToggle.md)
 - [`ArgsPagingInfo`](ArgsPagingInfo.md)
+- [`ArgsRecalcRows`](ArgsRecalcRows.md)
 - [`ArgsRowCountChanged`](ArgsRowCountChanged.md)
 - [`ArgsRowsChanged`](ArgsRowsChanged.md)
 - [`ArgsRowsOrCountChanged`](ArgsRowsOrCountChanged.md)
-- [`ArgsRecalcRows`](ArgsRecalcRows.md)
 
 ## Properties
 

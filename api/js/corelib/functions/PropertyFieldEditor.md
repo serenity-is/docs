@@ -13,6 +13,8 @@ editor params, max length, placeholder and editor addons.
 
 ### props
 
+`object`
+
 Editor rendering props.
 
 #### deferInit?

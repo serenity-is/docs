@@ -2,7 +2,7 @@
 
 # Function: isArrayLike()
 
-> **isArrayLike**(`obj`): `obj is ArrayLike<any>`
+> **isArrayLike**(`obj`): `obj` is `ArrayLike`\<`any`\>
 
 Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
@@ -20,6 +20,6 @@ Object to check
 
 ## Returns
 
-`obj is ArrayLike<any>`
+`obj` is `ArrayLike`\<`any`\>
 
 True if the object is array-like

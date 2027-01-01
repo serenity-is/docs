@@ -12,9 +12,9 @@ Converts a `ForceFitLimits.minGridWidth` value to pixels. Unknown names and empt
 
 ### value
 
-A width in pixels or a breakpoint name.
+`number` \| [`GridBreakpoint`](../type-aliases/GridBreakpoint.md)
 
-`number` | [`GridBreakpoint`](../type-aliases/GridBreakpoint.md)
+A width in pixels or a breakpoint name.
 
 ## Returns
 

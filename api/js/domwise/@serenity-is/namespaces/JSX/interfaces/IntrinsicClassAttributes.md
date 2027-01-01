@@ -15,4 +15,3 @@ Defined in: [types/jsx-namespace.d.ts](https://github.com/serenity-is/serenity/b
 ### ref?
 
 > `optional` **ref**: [`Ref`](../../../../type-aliases/Ref.md)\<`T`\>
-

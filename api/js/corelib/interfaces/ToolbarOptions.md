@@ -59,7 +59,7 @@ Optional default context element for hotkey bindings.
 
 ### inActionsMenu()?
 
-> `optional` **inActionsMenu**: (`tb`) => [`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md)
+> `optional` **inActionsMenu**: (`tb`) => [`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md) \| `null` \| `undefined`
 
 Tells which buttons go into the actions menu of the toolbar, instead of the `inActionsMenu` of each button,
 e.g. for the dialogs of an application to have their delete, clone and localization buttons there. What it
@@ -73,7 +73,7 @@ returns is used unless it is undefined, which leaves it to the button.
 
 #### Returns
 
-[`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md)
+[`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md) \| `null` \| `undefined`
 
 ***
 

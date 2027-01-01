@@ -10,7 +10,7 @@ The record that addons are for, see [DialogAddons.createContext](../@serenity-is
 
 ### dialog?
 
-> `optional` **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
+> `optional` **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\> \| `null`
 
 The entity dialog of the record, if it is in one.
 

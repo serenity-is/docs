@@ -8,7 +8,7 @@ Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/ma
 
 Register an interface with the type system. There is no runtime representation of interfaces
 in JavaScript, so Serenity uses classes decorated with some special symbols to emulate
-interfaces to some degree. This is used by the type system to support isAssignableFrom and 
+interfaces to some degree. This is used by the type system to support isAssignableFrom and
 isInstanceOfType functions for interfaces.
 
 ## Parameters

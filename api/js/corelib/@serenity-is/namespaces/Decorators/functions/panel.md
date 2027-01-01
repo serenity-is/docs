@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../../../../README.md) / [Decorators](../README.md) / panel
 
-# ~~Function: panel()~~
+# Function: ~~panel()~~
 
-> **panel**(`value`): (`target`, `_context?`) => `void`
+> **panel**(`value?`): (`target`, `_context?`) => `void`
 
 Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
@@ -10,7 +10,7 @@ Legacy decorator that attaches a [PanelAttribute](../../../../classes/PanelAttri
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 
@@ -18,9 +18,9 @@ Whether the dialog should prefer panel mode. Defaults to `true`.
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -31,10 +31,6 @@ Class decorator.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`
 
 ## Deprecated
 

@@ -13,10 +13,10 @@ Compat shim for `layoutFillHeight`. Computes the value via [layoutFillHeightValu
 
 ### element
 
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
+
 Target element or array-like collection (first element is used).
 [DEPRECATED] Prefer CSS flex / grid layouts. Kept for legacy full-height grid pages.
-
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
 
 ## Returns
 

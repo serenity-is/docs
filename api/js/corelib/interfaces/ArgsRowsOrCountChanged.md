@@ -20,18 +20,6 @@ Current row count after the change.
 
 ***
 
-### dataView
-
-> **dataView**: [`IRemoteView`](IRemoteView.md)
-
-The data view that raised the event.
-
-#### Inherited from
-
-[`ArgsRemoteView`](ArgsRemoteView.md).[`dataView`](ArgsRemoteView.md#dataview)
-
-***
-
 ### previousRowCount
 
 > **previousRowCount**: `number`
@@ -61,3 +49,7 @@ Whether any rows changed.
 > **rowsDiff**: `number`[]
 
 Indices of the rows that changed.
+
+## Inherited Members
+
+From [`ArgsRemoteView`](ArgsRemoteView.md): [`dataView`](ArgsRemoteView.md#dataview)

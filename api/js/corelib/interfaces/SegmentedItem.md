@@ -10,7 +10,7 @@ An item of a [Segmented](../functions/Segmented.md) control.
 
 ### count?
 
-> `optional` **count**: `string` \| `number`
+> `optional` **count**: `number` \| `string`
 
 A number, or a short text, shown in a badge after the text, e.g. how many records the item filters to.
 

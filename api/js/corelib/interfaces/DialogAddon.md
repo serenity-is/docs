@@ -65,7 +65,7 @@ The order of the addon among the others, lower first.
 
 ### Placement?
 
-> `optional` **Placement**: `string`
+> `optional` **Placement**: [`DialogAddonPlacement`](../type-aliases/DialogAddonPlacement.md) \| `string`
 
 Where it is placed, a tab by default.
 

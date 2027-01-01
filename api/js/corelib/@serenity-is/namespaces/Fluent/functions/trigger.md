@@ -33,3 +33,11 @@ Optional properties merged into the created `Event` / `CustomEvent` (`detail`, `
 `Event` & `object`
 
 The dispatched event. Use [Fluent.isDefaultPrevented](isDefaultPrevented.md) to test whether `preventDefault()` was called.
+
+### isDefaultPrevented()?
+
+(): `boolean`
+
+#### Returns
+
+`boolean`

@@ -36,7 +36,7 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 
 > **menclose**: `MathMLMencloseElementAttributes`\<`MathMLElement`\>
 
-#### Non-standard
+@non-standard
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 
 #### Deprecated
 
-#### Non-standard
+@non-standard
 
 ***
 
@@ -203,4 +203,3 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 ### semantics
 
 > **semantics**: `MathMLSemanticsElementAttributes`\<`MathMLElement`\>
-

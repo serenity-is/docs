@@ -13,91 +13,6 @@ and separator support.
 
 ## Properties
 
-### action?
-
-> `optional` **action**: [`ActionKey`](../type-aliases/ActionKey.md)
-
-Optional action name stored on the button's `data-action` attribute, see [CommonActionKeys](../variables/CommonActionKeys.md).
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`action`](ToolButtonProps.md#action)
-
-***
-
-### checked?
-
-> `optional` **checked**: `boolean` \| () => `boolean`
-
-Whether a `switch` is on, which is a value or a function like [pressed](ToolButtonProps.md#pressed).
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`checked`](ToolButtonProps.md#checked)
-
-***
-
-### count?
-
-> `optional` **count**: `string` \| `number` \| () => `string` \| `number`
-
-A number, or a short text, in a badge after the title of a segment of a `segmented` control, e.g. how many
-records it filters to. A function is called for it again when the toolbar updates its interface.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`count`](ToolButtonProps.md#count)
-
-***
-
-### countColor?
-
-> `optional` **countColor**: [`UtilityColor`](../type-aliases/UtilityColor.md)
-
-The color of the badge of the [count](ToolButtonProps.md#count), e.g. `danger` or `success`, which is a neutral one by default.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`countColor`](ToolButtonProps.md#countcolor)
-
-***
-
-### cssClass?
-
-> `optional` **cssClass**: `string`
-
-Optional CSS class(es) applied to the button.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`cssClass`](ToolButtonProps.md#cssclass)
-
-***
-
-### disabled?
-
-> `optional` **disabled**: `boolean` \| () => `boolean`
-
-Whether the button is disabled; may be a function evaluated on update.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`disabled`](ToolButtonProps.md#disabled)
-
-***
-
-### hint?
-
-> `optional` **hint**: `string`
-
-Optional tooltip hint shown on hover.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`hint`](ToolButtonProps.md#hint)
-
-***
-
 ### hotkey?
 
 > `optional` **hotkey**: `string` \| `string`[]
@@ -126,32 +41,6 @@ Optional context element to which the hotkey is bound.
 
 ***
 
-### icon?
-
-> `optional` **icon**: [`IconClassName`](../type-aliases/IconClassName.md)
-
-Optional icon class name to display before the title.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`icon`](ToolButtonProps.md#icon)
-
-***
-
-### iconColor?
-
-> `optional` **iconColor**: [`TextColor`](../type-aliases/TextColor.md)
-
-The color of the icon of a plain button, e.g. `green` for the new record button of a grid. It is not used
-when the button has a [kind](ToolButtonProps.md#kind), as its icon has the color of its text then, or when the icon has a color
-class (`text-*`) of its own.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`iconColor`](ToolButtonProps.md#iconcolor)
-
-***
-
 ### inActionsMenu?
 
 > `optional` **inActionsMenu**: [`ToolButtonInActionsMenu`](../type-aliases/ToolButtonInActionsMenu.md)
@@ -164,229 +53,21 @@ The `inActionsMenu` option of the toolbar can tell it for all its buttons instea
 
 ***
 
-### items?
-
-> `optional` **items**: `ToolButton`[]
-
-The items of a `menu` or `split` button. They are tool buttons themselves, so they have a title, icon,
-action, `visible`, `disabled` and hotkey like the others, and `Toolbar.setActionHidden` and
-`Toolbar.setActionDisabled` apply to them by their action. An item whose `kind` is `danger` is red and comes
-after a divider, as an item with a `separator` does. A menu none of whose items is shown is hidden,
-and a split button none of whose items is shown has no arrow, so it is a button.
-
-For a `segmented` control they are its segments: each has a [value](ToolButtonProps.md#value), and a title, an icon or both, and
-can have a [count](ToolButtonProps.md#count), a hint, `visible` and `disabled`.
-
-For a `stepper` they are its two buttons, the previous and the next one: each has an action, an icon, a hint,
-which is also its title in the actions menu, an `onClick`, and can have `disabled` and a hotkey.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`items`](ToolButtonProps.md#items)
-
-***
-
-### kind?
-
-> `optional` **kind**: [`ToolButtonKind`](../type-aliases/ToolButtonKind.md)
-
-Makes the button a Bootstrap button of a kind, e.g. `primary` for the main action of a dialog, `danger`, or
-`outline-secondary`, instead of the plain tool button it is by default. Its icon has the color of its text
-then, so [iconColor](ToolButtonProps.md#iconcolor) and a color class in the icon are left out.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`kind`](ToolButtonProps.md#kind)
-
-***
-
-### onChange()?
-
-> `optional` **onChange**: (`value`, `e`) => `void`
-
-Called when a segment of a `segmented` control is chosen, with its value.
-
-#### Parameters
-
-##### value
-
-`string`
-
-##### e
-
-`Event`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`onChange`](ToolButtonProps.md#onchange)
-
-***
-
-### onClick()?
-
-> `optional` **onClick**: (`e`) => `void`
-
-Handler invoked when the button is clicked.
-
-#### Parameters
-
-##### e
-
-`MouseEvent` & `object`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`onClick`](ToolButtonProps.md#onclick)
-
-***
-
-### onToggle()?
-
-> `optional` **onToggle**: (`value`, `e`) => `void`
-
-Called when a `toggle` button or a `switch` is clicked, with its new state: whether it is pressed, or on.
-
-#### Parameters
-
-##### value
-
-`boolean`
-
-##### e
-
-`MouseEvent` & `object`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`onToggle`](ToolButtonProps.md#ontoggle)
-
-***
-
 ### placement?
 
-> `optional` **placement**: `"footer"` \| `"toolbar"`
+> `optional` **placement**: `"toolbar"` \| `"footer"`
 
 Where a dialog puts the button: in its `toolbar` by default, or in its `footer`, e.g. its save and cancel
 buttons. A toolbar that is not the one of a dialog ignores it.
 
 ***
 
-### pressed?
-
-> `optional` **pressed**: `boolean` \| () => `boolean`
-
-Whether a `toggle` button is pressed. With a value, the button keeps its state itself, starting with the
-value and changing when it is clicked. With a function, the state is the one of the application: the
-function is called for it when the button is created, clicked, and when the toolbar updates its interface,
-and [onToggle](ToolButtonProps.md#ontoggle) is what changes it.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`pressed`](ToolButtonProps.md#pressed)
-
-***
-
-### ref()?
-
-> `optional` **ref**: (`el`) => `void`
-
-Callback invoked with the created button element.
-
-#### Parameters
-
-##### el
-
-`HTMLElement`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`ref`](ToolButtonProps.md#ref)
-
-***
-
 ### separator?
 
-> `optional` **separator**: `boolean` \| `"left"` \| `"right"` \| `"both"`
+> `optional` **separator**: `false` \| `true` \| `"left"` \| `"right"` \| `"both"`
 
 Whether (and where) a separator should be rendered before the button.
 
-***
+## Inherited Members
 
-### text?
-
-> `optional` **text**: `string` \| () => `string`
-
-The text between the two buttons of a `stepper`, e.g. "3 of 120". A function is called for it again when the
-toolbar updates its interface. A stepper without a text is only its two buttons.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`text`](ToolButtonProps.md#text)
-
-***
-
-### title?
-
-> `optional` **title**: `string` \| `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
-
-The button's title (text or element).
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`title`](ToolButtonProps.md#title)
-
-***
-
-### type?
-
-> `optional` **type**: [`ToolButtonType`](../type-aliases/ToolButtonType.md)
-
-The type of the button: a `button` by default, or a `menu` when it has [items](ToolButtonProps.md#items). A `split` button has
-its own [onClick](ToolButtonProps.md#onclick) for its main part, and an arrow that opens its items.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`type`](ToolButtonProps.md#type)
-
-***
-
-### value?
-
-> `optional` **value**: `string` \| () => `string`
-
-The value of the segment that is on for a `segmented` control, and the value of the segment for one of its
-items. With a value, the control keeps what is chosen itself, starting with the value. With a function, it is
-the state of the application: the function is called for it when the control is created, a segment is chosen,
-and when the toolbar updates its interface, and [onChange](ToolButtonProps.md#onchange) is what changes it.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`value`](ToolButtonProps.md#value)
-
-***
-
-### visible?
-
-> `optional` **visible**: `boolean` \| () => `boolean`
-
-Whether the button is visible; may be a function evaluated on update.
-
-#### Inherited from
-
-[`ToolButtonProps`](ToolButtonProps.md).[`visible`](ToolButtonProps.md#visible)
+From [`ToolButtonProps`](ToolButtonProps.md): [`action`](ToolButtonProps.md#action), [`checked`](ToolButtonProps.md#checked), [`count`](ToolButtonProps.md#count), [`countColor`](ToolButtonProps.md#countcolor), [`cssClass`](ToolButtonProps.md#cssclass), [`disabled`](ToolButtonProps.md#disabled), [`hint`](ToolButtonProps.md#hint), [`icon`](ToolButtonProps.md#icon), [`iconColor`](ToolButtonProps.md#iconcolor), [`items`](ToolButtonProps.md#items), [`kind`](ToolButtonProps.md#kind), [`onChange`](ToolButtonProps.md#onchange), [`onClick`](ToolButtonProps.md#onclick), [`onToggle`](ToolButtonProps.md#ontoggle), [`pressed`](ToolButtonProps.md#pressed), [`ref`](ToolButtonProps.md#ref), [`text`](ToolButtonProps.md#text), [`title`](ToolButtonProps.md#title), [`type`](ToolButtonProps.md#type), [`value`](ToolButtonProps.md#value), [`visible`](ToolButtonProps.md#visible)

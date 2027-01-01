@@ -18,7 +18,7 @@ Whether negative values are allowed.
 
 ### maxValue?
 
-> `optional` **maxValue**: `string` \| `number` \| `bigint`
+> `optional` **maxValue**: `number` \| `bigint` \| `string`
 
 Maximum allowed value.
 
@@ -26,6 +26,6 @@ Maximum allowed value.
 
 ### minValue?
 
-> `optional` **minValue**: `string` \| `number` \| `bigint`
+> `optional` **minValue**: `number` \| `bigint` \| `string`
 
 Minimum allowed value.

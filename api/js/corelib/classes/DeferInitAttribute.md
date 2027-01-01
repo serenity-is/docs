@@ -26,26 +26,22 @@ that is not registered can add it with `static { addCustomAttribute(this, Attrib
 
 ### Constructor
 
-> **new DeferInitAttribute**(`value`): `DeferInitAttribute`
+> **new DeferInitAttribute**(`value?`): `DeferInitAttribute`
 
-Creates a new DeferInitAttribute.
+Creates a new [DeferInitAttribute](DeferInitAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
+
+`boolean` \| `"optional"` = `true`
 
 Whether the class defers its initialization, or `"optional"` when it supports both. Defaults
 to `true`.
 
-`boolean` | `"optional"`
-
 #### Returns
 
 `DeferInitAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -58,10 +54,10 @@ to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

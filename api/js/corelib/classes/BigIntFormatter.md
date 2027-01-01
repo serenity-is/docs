@@ -21,13 +21,15 @@ formatted from their `bigint` representation, so no digits are lost.
 
 ### Constructor
 
-> **new BigIntFormatter**(`props`): `BigIntFormatter`
+> **new BigIntFormatter**(`props?`): `BigIntFormatter`
 
 Creates a BigIntFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -49,15 +51,17 @@ Number format string (default `"0"`).
 
 Formatter options.
 
-#### displayFormat?
+#### Type Declaration
 
-> `optional` **displayFormat**: `string`
+##### displayFormat?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Accessors
 
@@ -88,10 +92,6 @@ Sets the number display format.
 `string`
 
 The display format string.
-
-##### Returns
-
-`void`
 
 ## Methods
 
@@ -180,7 +180,7 @@ Formatted string.
 
 ### getAsBigIntIfUnsafe()
 
-> `static` **getAsBigIntIfUnsafe**(`value`): `bigint`
+> `static` **getAsBigIntIfUnsafe**(`value`): `bigint` \| `null`
 
 Returns the value as a bigint only when it is an integer outside the safe JavaScript
 integer range (where a number would lose precision); otherwise `null`, so the caller
@@ -196,6 +196,6 @@ Number, numeric string or bigint.
 
 #### Returns
 
-`bigint`
+`bigint` \| `null`
 
 The value as a bigint, or `null`.

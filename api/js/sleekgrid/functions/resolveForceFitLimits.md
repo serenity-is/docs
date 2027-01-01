@@ -2,7 +2,7 @@
 
 # Function: resolveForceFitLimits()
 
-> **resolveForceFitLimits**(`value`): [`ForceFitLimits`](../interfaces/ForceFitLimits.md)
+> **resolveForceFitLimits**(`value`): [`ForceFitLimits`](../interfaces/ForceFitLimits.md) \| `null`
 
 Defined in: [src/core/column-fit.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts)
 
@@ -13,10 +13,10 @@ Returns the limits of fitting the columns that a `forceFitLimits` option gives, 
 
 ### value
 
-The `forceFitLimits` option of a grid.
+[`ForceFitLimits`](../interfaces/ForceFitLimits.md) \| `"none"`
 
-`"none"` | [`ForceFitLimits`](../interfaces/ForceFitLimits.md)
+The `forceFitLimits` option of a grid.
 
 ## Returns
 
-[`ForceFitLimits`](../interfaces/ForceFitLimits.md)
+[`ForceFitLimits`](../interfaces/ForceFitLimits.md) \| `null`

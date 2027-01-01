@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [GridUtils](../README.md) / addQuickSearchInputCustom
 
-# ~~Function: addQuickSearchInputCustom()~~
+# Function: ~~addQuickSearchInputCustom()~~
 
 > **addQuickSearchInputCustom**(`container`, `search`, `fields?`): [`QuickSearchInput`](../../../../classes/QuickSearchInput.md)
 
@@ -10,9 +10,9 @@ Defined in: [src/ui/helpers/gridutils.tsx](https://github.com/serenity-is/sereni
 
 ### container
 
-The container element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The container element (or array-like of elements).
 
 ### search
 

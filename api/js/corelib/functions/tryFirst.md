@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / tryFirst
 
-# ~~Function: tryFirst()~~
+# Function: ~~tryFirst()~~
 
 > **tryFirst**\<`TItem`\>(`array`, `predicate`): `TItem`
 

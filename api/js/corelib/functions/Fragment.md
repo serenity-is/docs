@@ -16,6 +16,8 @@ when `jsxFragment` is set to `Fragment`). Accepts the standard
 
 ### attr
 
+`object`
+
 Props bag with optional `children` to append to the fragment.
 
 #### children?

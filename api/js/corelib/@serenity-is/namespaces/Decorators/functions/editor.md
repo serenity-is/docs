@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [Decorators](../README.md) / editor
 
-# ~~Function: editor()~~
+# Function: ~~editor()~~
 
 > **editor**(): (`target`, `_context?`) => `void`
 
@@ -10,9 +10,9 @@ Legacy decorator that attaches an [EditorAttribute](../../../../classes/EditorAt
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -23,10 +23,6 @@ Class decorator.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`
 
 ## Deprecated
 

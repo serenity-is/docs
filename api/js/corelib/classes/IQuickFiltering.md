@@ -6,21 +6,11 @@ Defined in: [src/ui/filtering/iquickfiltering.ts](https://github.com/serenity-is
 
 Interface for filtering handlers that can initialize a quick filter.
 
-## Constructors
-
-### Constructor
-
-> **new IQuickFiltering**(): `IQuickFiltering`
-
-#### Returns
-
-`IQuickFiltering`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

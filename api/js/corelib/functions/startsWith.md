@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / startsWith
 
-# ~~Function: startsWith()~~
+# Function: ~~startsWith()~~
 
 > **startsWith**(`s`, `prefix`): `boolean`
 

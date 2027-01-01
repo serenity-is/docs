@@ -26,7 +26,7 @@ Column identifier (matches Column.id).
 
 ### pin?
 
-> `optional` **pin**: `false` \| `"start"` \| `"end"`
+> `optional` **pin**: `"start"` \| `"end"` \| `false`
 
 Frozen / pinned state of the column.
 

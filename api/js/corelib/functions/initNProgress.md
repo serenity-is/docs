@@ -6,7 +6,7 @@
 
 Defined in: [src/compat/init-global-mappings.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts)
 
-Wires NProgress to global `ajaxStart`/`ajaxStop` events (via [Fluent](Fluent.md)).
+Wires NProgress to global `ajaxStart`/`ajaxStop` events (via [Fluent](../interfaces/Fluent.md)).
 
 ## Parameters
 

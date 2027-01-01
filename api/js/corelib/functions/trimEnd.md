@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / trimEnd
 
-# ~~Function: trimEnd()~~
+# Function: ~~trimEnd()~~
 
 > **trimEnd**(`s`): `any`
 

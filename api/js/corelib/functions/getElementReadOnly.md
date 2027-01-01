@@ -2,7 +2,7 @@
 
 # Function: getElementReadOnly()
 
-> **getElementReadOnly**(`el`): `boolean`
+> **getElementReadOnly**(`el`): `boolean` \| `null`
 
 Defined in: [src/base/html.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts)
 
@@ -20,6 +20,6 @@ Element to inspect. Returns `null` if `el` is `null`/`undefined`.
 
 ## Returns
 
-`boolean`
+`boolean` \| `null`
 
 `true` if read-only/disabled, `false` otherwise, or `null` when `el` is absent.

@@ -12,9 +12,9 @@ Returns the outer HTML markup of an element (including the element itself).
 
 ### element
 
-Target element, `Element`, or array-like/jQuery-like wrapper containing it.
+`Element` \| `ArrayLike`\<`HTMLElement`\>
 
-`Element` | `ArrayLike`\<`HTMLElement`\>
+Target element, `Element`, or array-like/jQuery-like wrapper containing it.
 
 ## Returns
 

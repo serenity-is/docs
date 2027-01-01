@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / count
 
-# ~~Function: count()~~
+# Function: ~~count()~~
 
 > **count**\<`TItem`\>(`array`, `predicate`): `number`
 

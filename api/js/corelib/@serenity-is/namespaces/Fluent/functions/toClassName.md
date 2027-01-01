@@ -12,9 +12,9 @@ Normalizes a class value (string, boolean flag, or nested array) to a space-sepa
 
 ### value
 
-Value to normalize. Non-string primitives are stringified; booleans and `null` / `undefined` yield `""`; arrays are recursively flattened and falsy entries dropped.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+Value to normalize. Non-string primitives are stringified; booleans and `null` / `undefined` yield `""`; arrays are recursively flattened and falsy entries dropped.
 
 ## Returns
 

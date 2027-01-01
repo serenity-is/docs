@@ -12,18 +12,6 @@ Payload for `onValidationError`.
 
 ## Properties
 
-### cell
-
-> **cell**: `number`
-
-Cell/column index of the event cell.
-
-#### Inherited from
-
-[`ArgsCell`](ArgsCell.md).[`cell`](ArgsCell.md#cell)
-
-***
-
 ### cellNode
 
 > **cellNode**: `HTMLElement`
@@ -48,32 +36,14 @@ Editor that failed validation.
 
 ***
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsCell`](ArgsCell.md).[`grid`](ArgsCell.md#grid)
-
-***
-
-### row
-
-> **row**: `number`
-
-Row index of the event cell.
-
-#### Inherited from
-
-[`ArgsCell`](ArgsCell.md).[`row`](ArgsCell.md#row)
-
-***
-
 ### validationResults
 
 > **validationResults**: [`ValidationResult`](ValidationResult.md)
 
 Validation result containing `valid` flag and message.
+
+## Inherited Members
+
+From [`ArgsCell`](ArgsCell.md): [`cell`](ArgsCell.md#cell), [`row`](ArgsCell.md#row)
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

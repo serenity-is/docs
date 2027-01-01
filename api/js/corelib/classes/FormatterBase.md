@@ -11,21 +11,11 @@ used by formatter subclasses with `static [Symbol.typeInfo] = this.registerForma
 
 - [`Formatter`](../interfaces/Formatter.md)
 
-## Constructors
-
-### Constructor
-
-> **new FormatterBase**(): `FormatterBase`
-
-#### Returns
-
-`FormatterBase`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

@@ -23,7 +23,7 @@ An object with:
 
 ### computed()
 
-> **computed**: \<`T`\>(`fn`) => [`Computed`](../interfaces/Computed.md)\<`T`\>
+\<`T`\>(`fn`) => [`Computed`](../interfaces/Computed.md)\<`T`\>
 
 #### Type Parameters
 
@@ -43,7 +43,7 @@ An object with:
 
 ### update()
 
-> **update**: () => `void`
+() => `void`
 
 #### Returns
 

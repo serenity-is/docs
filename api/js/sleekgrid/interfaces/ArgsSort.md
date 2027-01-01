@@ -12,18 +12,6 @@ Payload for `onSort` events.
 
 ## Properties
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
-
-***
-
 ### multiColumnSort
 
 > **multiColumnSort**: `boolean`
@@ -53,3 +41,7 @@ Primary sort column (for single-column sort).
 > **sortCols**: [`ArgsSortCol`](../type-aliases/ArgsSortCol.md)[]
 
 All active sort columns for multi-sort.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

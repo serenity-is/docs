@@ -58,7 +58,7 @@ Key used to store/lookup this aggregator in totals.
 
 ### summaryType
 
-> `readonly` `static` **summaryType**: [`Max`](../../../../enumerations/SummaryType.md#max) = `SummaryType.Max`
+> `readonly` `static` **summaryType**: [`SummaryType.Max`](../../../../enumerations/SummaryType.md#max) = `SummaryType.Max`
 
 Summary type for this aggregator.
 
@@ -82,7 +82,7 @@ Localized display name for this aggregator.
 
 > **accumulate**(`item`): `void`
 
-Accumulates a single item into the aggregator state.
+Accumulates a single row item by updating the tracked maximum when the field value is larger.
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Row item to accumulate; numeric field values are compared against the current ma
 
 > **init**(): `void`
 
-Initializes state before a new group is processed.
+Initializes the maximum aggregator state for a new group by resetting the tracked maximum value to null so the next group can determine its own maximum.
 
 #### Returns
 
@@ -122,7 +122,7 @@ Initializes state before a new group is processed.
 
 > **storeResult**(`groupTotals`): `void`
 
-Writes computed totals into the group totals object.
+Stores the computed maximum value into the group totals container for the configured field.
 
 #### Parameters
 

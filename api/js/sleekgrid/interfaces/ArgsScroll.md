@@ -12,18 +12,6 @@ Payload for `onScroll`.
 
 ## Properties
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
-
-***
-
 ### scrollLeft
 
 > **scrollLeft**: `number`
@@ -37,3 +25,7 @@ Horizontal scroll offset in pixels.
 > **scrollTop**: `number`
 
 Vertical scroll offset in pixels.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

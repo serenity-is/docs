@@ -8,10 +8,10 @@ Base event arguments for data grid events.
 
 ## Extended by
 
-- [`DataGridSubmitEvent`](DataGridSubmitEvent.md)
 - [`DataGridFilteringEvent`](DataGridFilteringEvent.md)
-- [`DataGridProcessEvent`](DataGridProcessEvent.md)
 - [`DataGridPersistenceEvent`](DataGridPersistenceEvent.md)
+- [`DataGridProcessEvent`](DataGridProcessEvent.md)
+- [`DataGridSubmitEvent`](DataGridSubmitEvent.md)
 
 ## Properties
 

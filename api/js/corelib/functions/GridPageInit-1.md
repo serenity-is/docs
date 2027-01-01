@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../README.md) / GridPageInit
 
-# ~~Function: GridPageInit()~~
+# Function: ~~GridPageInit()~~
 
-> **GridPageInit**\<`TGrid`, `P`\>(`type`): `HTMLElement`
+> **GridPageInit**\<`TGrid`, `P`\>(`__namedParameters`): `HTMLElement`
 
 Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts)
 
@@ -21,21 +21,21 @@ Compat shim for the legacy `GridPageInit` global; wraps initWidgetPage with `#Gr
 
 ## Parameters
 
-### type
+### \_\_namedParameters
 
-The widget class to instantiate.
+`object`
 
 #### props?
 
 [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
+Optional widget properties passed to the widget constructor.
+
 #### type
 
-\{(`options?`): `TGrid`; `prototype`: `TGrid`; \}
+[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TGrid`, `P`\>\[`"type"`\]
 
-#### type.prototype
-
-`TGrid`
+The widget class to instantiate.
 
 ## Returns
 

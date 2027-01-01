@@ -9,6 +9,10 @@ Property access for common DOM fields (e.g. `clientX`, `key`, `target`) and arg 
 (`grid`, `row`, `cell`) is dynamically proxied via getters installed by
 `initializeEventDataProps()`.
 
+## Implements
+
+- [`IEventData`](../interfaces/IEventData.md)\<`TArgs`, `TEvent`\>
+
 ## Type Parameters
 
 ### TArgs
@@ -23,10 +27,6 @@ Event payload type.
 
 Wrapped native event type.
 
-## Implements
-
-- [`IEventData`](../interfaces/IEventData.md)\<`TArgs`, `TEvent`\>
-
 ## Constructors
 
 ### Constructor
@@ -37,7 +37,7 @@ Wrapped native event type.
 
 ##### event?
 
-`TEvent`
+`TEvent` \| `null`
 
 ##### args?
 
@@ -61,8 +61,6 @@ Payload supplied by the event emitter (e.g. `{row, cell, grid}`).
 
 `TArgs`
 
-Payload supplied by the event emitter (e.g. `{row, cell, grid}`).
-
 #### Implementation of
 
 [`IEventData`](../interfaces/IEventData.md).[`args`](../interfaces/IEventData.md#args)
@@ -81,8 +79,6 @@ Whether [IEventData.preventDefault](../interfaces/IEventData.md#preventdefault) 
 
 `boolean`
 
-Whether [IEventData.preventDefault](../interfaces/IEventData.md#preventdefault) has been called.
-
 #### Implementation of
 
 [`IEventData`](../interfaces/IEventData.md).[`defaultPrevented`](../interfaces/IEventData.md#defaultprevented)
@@ -93,15 +89,13 @@ Whether [IEventData.preventDefault](../interfaces/IEventData.md#preventdefault) 
 
 #### Get Signature
 
-> **get** **nativeEvent**(): `TEvent`
+> **get** **nativeEvent**(): `TEvent` \| `null` \| `undefined`
 
 The wrapped native DOM event, if any.
 
 ##### Returns
 
-`TEvent`
-
-The wrapped native DOM event, if any.
+`TEvent` \| `null` \| `undefined`
 
 #### Implementation of
 

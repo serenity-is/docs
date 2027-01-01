@@ -36,18 +36,6 @@ Element that was pressed, while the target of the events is the one under the po
 
 ***
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
-
-***
-
 ### helper
 
 > **helper**: `HTMLElement`
@@ -77,3 +65,7 @@ Drag mode/category (e.g. `"cell"`, `"column"`).
 > **row**: `number`
 
 Row index where the drag originated.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

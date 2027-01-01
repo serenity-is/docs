@@ -80,6 +80,8 @@ Called periodically with upload progress for the current batch.
 
 ##### data
 
+`object`
+
 ###### batch
 
 [`UploaderBatch`](UploaderBatch.md)
@@ -116,6 +118,8 @@ Called when an individual batch is about to be uploaded.
 
 ##### data
 
+`object`
+
 ###### batch
 
 [`UploaderBatch`](UploaderBatch.md)
@@ -135,6 +139,8 @@ Called when an individual batch finishes uploading or fails.
 #### Parameters
 
 ##### data
+
+`object`
 
 ###### batch
 

@@ -12,18 +12,6 @@ Arguments for the recalc rows event.
 
 ## Properties
 
-### dataView
-
-> **dataView**: [`IRemoteView`](IRemoteView.md)
-
-The data view that raised the event.
-
-#### Inherited from
-
-[`ArgsRemoteView`](ArgsRemoteView.md).[`dataView`](ArgsRemoteView.md#dataview)
-
-***
-
 ### newRows
 
 > **newRows**: `any`[]
@@ -37,3 +25,7 @@ Rows after recalculation.
 > **oldRows**: `any`[]
 
 Rows before recalculation.
+
+## Inherited Members
+
+From [`ArgsRemoteView`](ArgsRemoteView.md): [`dataView`](ArgsRemoteView.md#dataview)

@@ -2,7 +2,7 @@
 
 # Function: fillTemplate()
 
-> **fillTemplate**(`template`, `data`, `encode`): `string`
+> **fillTemplate**(`template`, `data`, `encode?`): `string` \| `null`
 
 Defined in: [src/ui/dialogs/dialogaddons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx)
 
@@ -13,18 +13,18 @@ is an address.
 
 ### template
 
-`string`
+`string` \| `null` \| `undefined`
 
 ### data
 
 `any`
 
-### encode
+### encode?
 
 `boolean` = `false`
 
 ## Returns
 
-`string`
+`string` \| `null`
 
 The text, or null when a placeholder has no value, so that what it is for is not shown until it has one.

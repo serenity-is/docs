@@ -89,7 +89,7 @@ Whether to close the dropdown on select.
 
 ### containerCss?
 
-> `optional` **containerCss**: `Record`\<`string`, `string`\> \| () => `Record`\<`string`, `string`\>
+> `optional` **containerCss**: `Record`\<`string`, `string`\> \| (() => `Record`\<`string`, `string`\>)
 
 Container CSS.
 
@@ -97,7 +97,7 @@ Container CSS.
 
 ### containerCssClass?
 
-> `optional` **containerCssClass**: `string` \| () => `string`
+> `optional` **containerCssClass**: `string` \| (() => `string`)
 
 Container CSS class.
 
@@ -123,7 +123,7 @@ Callback that creates a search choice.
 
 ### createSearchChoicePosition?
 
-> `optional` **createSearchChoicePosition**: `string` \| (`list`, `item`) => `void`
+> `optional` **createSearchChoicePosition**: `string` \| ((`list`, `item`) => `void`)
 
 Position of the create-search-choice item.
 
@@ -149,7 +149,7 @@ keeps the widest width it took while it is open, so that it does not shrink as w
 
 ### dropdownCss?
 
-> `optional` **dropdownCss**: `Record`\<`string`, `string`\> \| () => `Record`\<`string`, `string`\>
+> `optional` **dropdownCss**: `Record`\<`string`, `string`\> \| (() => `Record`\<`string`, `string`\>)
 
 Dropdown CSS.
 
@@ -157,7 +157,7 @@ Dropdown CSS.
 
 ### dropdownCssClass?
 
-> `optional` **dropdownCssClass**: `string` \| () => `string`
+> `optional` **dropdownCssClass**: `string` \| (() => `string`)
 
 Dropdown CSS class.
 
@@ -564,7 +564,7 @@ Maximum input length.
 
 ### maximumSelectionSize?
 
-> `optional` **maximumSelectionSize**: `number` \| () => `number`
+> `optional` **maximumSelectionSize**: `number` \| (() => `number`)
 
 Maximum number of selectable items.
 
@@ -643,7 +643,7 @@ the placeholder text when nothing is selected.
 
 ### placeholderOption?
 
-> `optional` **placeholderOption**: `"first"` \| (`select`) => `HTMLOptionElement`
+> `optional` **placeholderOption**: `"first"` \| ((`select`) => `HTMLOptionElement`)
 
 Placeholder option.
 
@@ -808,7 +808,7 @@ Callback that sorts results.
 
 ### tags?
 
-> `optional` **tags**: (`string` \| [`Select2Item`](Select2Item.md))[] \| () => (`string` \| [`Select2Item`](Select2Item.md))[]
+> `optional` **tags**: (`string` \| [`Select2Item`](Select2Item.md))[] \| (() => (`string` \| [`Select2Item`](Select2Item.md))[])
 
 Tags for tag mode.
 
@@ -854,6 +854,6 @@ Token separators.
 
 ### width?
 
-> `optional` **width**: `string` \| () => `string`
+> `optional` **width**: `string` \| (() => `string`)
 
 Width of the widget.

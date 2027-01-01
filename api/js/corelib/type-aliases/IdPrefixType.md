@@ -2,7 +2,7 @@
 
 # Type Alias: IdPrefixType
 
-> **IdPrefixType** = `object`
+> **IdPrefixType** = \{ \[`key`: `string`\]: `string`; `Form`: `string`; `Tabs`: `string`; `Toolbar`: `string`; `PropertyGrid`: `string`; \}
 
 Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
@@ -36,4 +36,3 @@ the `Form`, `Tabs`, `Toolbar` and `PropertyGrid` keys.
 ### Toolbar
 
 > **Toolbar**: `string`
-

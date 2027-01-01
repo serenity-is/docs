@@ -15,13 +15,15 @@ Renders a value as a hyperlink with configurable URL / display mapping.
 
 ### Constructor
 
-> **new UrlFormatter**(`props`): `UrlFormatter`
+> **new UrlFormatter**(`props?`): `UrlFormatter`
 
 Creates a new UrlFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -67,35 +69,37 @@ Item field used for URL (defaults to cell value).
 
 Formatter options.
 
-#### displayFormat?
+#### Type Declaration
 
-> `optional` **displayFormat**: `string`
+##### displayFormat?
 
-#### displayProperty?
+`string`
 
-> `optional` **displayProperty**: `string`
+##### displayProperty?
 
-#### target?
+`string`
 
-> `optional` **target**: `string`
+##### target?
 
-#### urlFormat?
+`string`
 
-> `optional` **urlFormat**: `string`
+##### urlFormat?
 
-#### urlProperty?
+`string`
 
-> `optional` **urlProperty**: `string`
+##### urlProperty?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 #### Implementation of
 
-[`IInitializeColumn`](IInitializeColumn.md).[`[typeInfo]`](IInitializeColumn.md#typeinfo)
+[`IInitializeColumn`](IInitializeColumn.md).[`[Symbol.typeInfo]`](IInitializeColumn.md#symboltypeinfo)
 
 ## Accessors
 
@@ -127,10 +131,6 @@ Sets the format string applied to the display value.
 
 The display format string.
 
-##### Returns
-
-`void`
-
 ***
 
 ### displayProperty
@@ -160,10 +160,6 @@ Sets the field used for link text.
 `string`
 
 The display property name.
-
-##### Returns
-
-`void`
 
 ***
 
@@ -195,10 +191,6 @@ Sets the anchor target.
 
 The target value (e.g. `"_blank"`).
 
-##### Returns
-
-`void`
-
 ***
 
 ### urlFormat
@@ -229,10 +221,6 @@ Sets the format string applied to the URL value.
 
 The URL format string.
 
-##### Returns
-
-`void`
-
 ***
 
 ### urlProperty
@@ -262,10 +250,6 @@ Sets the field used for the URL.
 `string`
 
 The URL property name.
-
-##### Returns
-
-`void`
 
 ## Methods
 

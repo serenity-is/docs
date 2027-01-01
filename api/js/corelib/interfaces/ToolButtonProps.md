@@ -22,7 +22,7 @@ Optional action name stored on the button's `data-action` attribute, see [Common
 
 ### checked?
 
-> `optional` **checked**: `boolean` \| () => `boolean`
+> `optional` **checked**: `boolean` \| (() => `boolean`)
 
 Whether a `switch` is on, which is a value or a function like [pressed](#pressed).
 
@@ -30,7 +30,7 @@ Whether a `switch` is on, which is a value or a function like [pressed](#pressed
 
 ### count?
 
-> `optional` **count**: `string` \| `number` \| () => `string` \| `number`
+> `optional` **count**: `number` \| `string` \| (() => `number` \| `string`)
 
 A number, or a short text, in a badge after the title of a segment of a `segmented` control, e.g. how many
 records it filters to. A function is called for it again when the toolbar updates its interface.
@@ -55,7 +55,7 @@ Optional CSS class(es) applied to the button.
 
 ### disabled?
 
-> `optional` **disabled**: `boolean` \| () => `boolean`
+> `optional` **disabled**: `boolean` \| (() => `boolean`)
 
 Whether the button is disabled; may be a function evaluated on update.
 
@@ -149,6 +149,10 @@ Handler invoked when the button is clicked.
 
 `MouseEvent` & `object`
 
+###### currentTarget
+
+`EventTarget` & `HTMLElement`
+
 #### Returns
 
 `void`
@@ -171,6 +175,10 @@ Called when a `toggle` button or a `switch` is clicked, with its new state: whet
 
 `MouseEvent` & `object`
 
+###### currentTarget
+
+`EventTarget` & `HTMLElement`
+
 #### Returns
 
 `void`
@@ -179,7 +187,7 @@ Called when a `toggle` button or a `switch` is clicked, with its new state: whet
 
 ### pressed?
 
-> `optional` **pressed**: `boolean` \| () => `boolean`
+> `optional` **pressed**: `boolean` \| (() => `boolean`)
 
 Whether a `toggle` button is pressed. With a value, the button keeps its state itself, starting with the
 value and changing when it is clicked. With a function, the state is the one of the application: the
@@ -208,7 +216,7 @@ Callback invoked with the created button element.
 
 ### text?
 
-> `optional` **text**: `string` \| () => `string`
+> `optional` **text**: `string` \| (() => `string`)
 
 The text between the two buttons of a `stepper`, e.g. "3 of 120". A function is called for it again when the
 toolbar updates its interface. A stepper without a text is only its two buttons.
@@ -217,7 +225,7 @@ toolbar updates its interface. A stepper without a text is only its two buttons.
 
 ### title?
 
-> `optional` **title**: `string` \| `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
+> `optional` **title**: `string` \| `HTMLElement` \| `SVGElement` \| `MathMLElement` \| `DocumentFragment`
 
 The button's title (text or element).
 
@@ -234,7 +242,7 @@ its own [onClick](#onclick) for its main part, and an arrow that opens its items
 
 ### value?
 
-> `optional` **value**: `string` \| () => `string`
+> `optional` **value**: `string` \| (() => `string`)
 
 The value of the segment that is on for a `segmented` control, and the value of the segment for one of its
 items. With a value, the control keeps what is chosen itself, starting with the value. With a function, it is
@@ -245,6 +253,6 @@ and when the toolbar updates its interface, and [onChange](#onchange) is what ch
 
 ### visible?
 
-> `optional` **visible**: `boolean` \| () => `boolean`
+> `optional` **visible**: `boolean` \| (() => `boolean`)
 
 Whether the button is visible; may be a function evaluated on update.

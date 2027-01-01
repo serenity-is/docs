@@ -20,11 +20,19 @@ Creates a new prefixed context.
 
 ##### prefixOrWidget
 
+`string` \| `object`
+
 Either a string id prefix, or an object exposing
   `idPrefix` and `domNode` (such as a widget) from which the prefix and
   context are derived.
 
-`string` | \{ `domNode`: `HTMLElement`; `idPrefix`: `string`; \}
+###### domNode
+
+`HTMLElement`
+
+###### idPrefix
+
+`string`
 
 ##### context?
 
@@ -73,7 +81,7 @@ The id relative to the context's id prefix.
 
 [`Fluent`](../interfaces/Fluent.md)
 
-A [Fluent](../functions/Fluent.md) wrapper for the matching element, or an empty
+A [Fluent](../interfaces/Fluent.md) wrapper for the matching element, or an empty
   Fluent object if no element matches.
 
 ***
@@ -112,7 +120,7 @@ The id relative to the context's id prefix.
 
 ##### type
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 The widget type to look up.
 

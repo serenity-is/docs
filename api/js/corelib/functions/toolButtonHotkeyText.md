@@ -2,7 +2,7 @@
 
 # Function: toolButtonHotkeyText()
 
-> **toolButtonHotkeyText**(`tb`): `string`
+> **toolButtonHotkeyText**(`tb`): `string` \| `null`
 
 Defined in: [src/ui/widgets/toolbar.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx)
 
@@ -19,4 +19,4 @@ The button.
 
 ## Returns
 
-`string`
+`string` \| `null`

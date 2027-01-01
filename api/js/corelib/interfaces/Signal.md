@@ -34,58 +34,10 @@ Current value; reading may track a dependency when inside an effect/computed.
 
 `T`
 
-##### Returns
-
-`void`
-
 #### Overrides
 
 [`SignalLike`](SignalLike.md).[`value`](SignalLike.md#value)
 
-## Methods
+## Inherited Members
 
-### peek()
-
-> **peek**(): `T`
-
-Returns the current value without creating a dependency.
-
-#### Returns
-
-`T`
-
-The current value.
-
-#### Inherited from
-
-[`SignalLike`](SignalLike.md).[`peek`](SignalLike.md#peek)
-
-***
-
-### subscribe()
-
-> **subscribe**(`fn`): () => `void`
-
-Subscribes to value changes.
-
-#### Parameters
-
-##### fn
-
-(`value`) => `void`
-
-Callback invoked with each new value (and typically immediately with the current value).
-
-#### Returns
-
-A disposer that unsubscribes, or `null` if unsubscription is not supported.
-
-> (): `void`
-
-##### Returns
-
-`void`
-
-#### Inherited from
-
-[`SignalLike`](SignalLike.md).[`subscribe`](SignalLike.md#subscribe)
+From [`SignalLike`](SignalLike.md): [`peek`](SignalLike.md#peek), [`subscribe`](SignalLike.md#subscribe)

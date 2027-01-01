@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / trimStart
 
-# ~~Function: trimStart()~~
+# Function: ~~trimStart()~~
 
 > **trimStart**(`s`): `any`
 

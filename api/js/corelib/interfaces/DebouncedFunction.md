@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / DebouncedFunction
 
-# Interface: DebouncedFunction()\<T\>
+# Interface: DebouncedFunction\<T\>
 
 Defined in: [src/base/debounce.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts)
 
@@ -27,21 +27,23 @@ onResize.clear(); // cancel pending call
 
 The original function type being debounced.
 
-> **DebouncedFunction**(...`args`): `ReturnType`\<`T`\>
+## Call Signature
+
+> **DebouncedFunction**(...`args`): `ReturnType`\<`T`\> \| `undefined`
 
 Invokes the debounced function, applying debounce timing rules.
 
-## Parameters
+### Parameters
 
-### args
+#### args
 
 ...`Parameters`\<`T`\>
 
 Arguments forwarded to the original function `T`.
 
-## Returns
+### Returns
 
-`ReturnType`\<`T`\>
+`ReturnType`\<`T`\> \| `undefined`
 
 Return value of the last immediate invocation, or `undefined` if the call was deferred / never invoked.
 
@@ -68,13 +70,13 @@ fn(); fn.clear(); // save will not run
 
 ### flush()
 
-> **flush**(): `ReturnType`\<`T`\>
+> **flush**(): `ReturnType`\<`T`\> \| `undefined`
 
 Immediately invokes the pending debounced call (if any) and returns its result.
 
 #### Returns
 
-`ReturnType`\<`T`\>
+`ReturnType`\<`T`\> \| `undefined`
 
 Return value of the flushed invocation, or the last invocation's return value if nothing was pending, or `undefined` if never invoked.
 

@@ -36,18 +36,6 @@ Rows that became unselected in this change.
 
 ***
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
-
-***
-
 ### previousSelectedRows
 
 > **previousSelectedRows**: `number`[]
@@ -61,3 +49,7 @@ Selected rows before the change.
 > **rows**: `number`[]
 
 Currently selected row indices after the change.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

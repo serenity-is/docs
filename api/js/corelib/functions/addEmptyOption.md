@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / addEmptyOption
 
-# ~~Function: addEmptyOption()~~
+# Function: ~~addEmptyOption()~~
 
 > **addEmptyOption**(`select`): `void`
 
@@ -12,9 +12,9 @@ Appends an empty (placeholder) option to a `<select>` element.
 
 ### select
 
-Target `<select>` or array-like/jQuery-like wrapper containing it.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLSelectElement`
 
-`HTMLSelectElement` | `ArrayLike`\<`HTMLElement`\>
+Target `<select>` or array-like/jQuery-like wrapper containing it.
 
 ## Returns
 
@@ -26,4 +26,4 @@ Use [addOption](addOption.md) with an empty key.
 
 ## Remarks
 
-Uses SelectEditorTexts.EmptyItemText as the display text and `""` as the value; delegates to [addOption](addOption.md). Compat helper from `addEmptyOption`.
+Uses [SelectEditorTexts.EmptyItemText](../variables/SelectEditorTexts.md) as the display text and `""` as the value; delegates to [addOption](addOption.md). Compat helper from `addEmptyOption`.

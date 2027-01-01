@@ -12,6 +12,8 @@ Renders a single tab pane that hosts the fields of a tab.
 
 ### props
 
+`object`
+
 Tab pane rendering props.
 
 #### active?

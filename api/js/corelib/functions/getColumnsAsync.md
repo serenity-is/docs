@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / getColumnsAsync
 
-# ~~Function: getColumnsAsync()~~
+# Function: ~~getColumnsAsync()~~
 
 > **getColumnsAsync**(`key`): `Promise`\<[`PropertyItem`](../interfaces/PropertyItem.md)[]\>
 

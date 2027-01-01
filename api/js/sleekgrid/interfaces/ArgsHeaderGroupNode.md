@@ -14,21 +14,9 @@ Payload for the header cell of a group of columns.
 
 ### columns
 
-> **columns**: [`Column`](Column.md)\<`any`\>[]
+> **columns**: [`Column`](Column.md)[]
 
 The columns under the header.
-
-***
-
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
 
 ***
 
@@ -53,3 +41,7 @@ The level of the header, 0 for the top one.
 > **node**: `HTMLElement`
 
 The header cell of the group.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

@@ -2,7 +2,7 @@
 
 # Function: isReadonlySignal()
 
-> **isReadonlySignal**\<`T`\>(`obj`): `obj is Computed<T>`
+> **isReadonlySignal**\<`T`\>(`obj`): `obj` is [`Computed`](../interfaces/Computed.md)\<`T`\>
 
 Defined in: [src/signal-util.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts)
 
@@ -25,6 +25,6 @@ The object to check.
 
 ## Returns
 
-`obj is Computed<T>`
+`obj` is [`Computed`](../interfaces/Computed.md)\<`T`\>
 
 `true` if the object is a readonly signal.

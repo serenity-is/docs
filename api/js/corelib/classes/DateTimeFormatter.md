@@ -14,13 +14,15 @@ Variant of [DateFormatter](DateFormatter.md) that defaults to `Culture.dateTimeF
 
 ### Constructor
 
-> **new DateTimeFormatter**(`props`): `DateTimeFormatter`
+> **new DateTimeFormatter**(`props?`): `DateTimeFormatter`
 
 Creates a new DateTimeFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -40,122 +42,14 @@ Date-time format string (default `Culture.dateTimeFormat`).
 
 ## Properties
 
-### props
+### \[Symbol.typeInfo\]
 
-> `readonly` **props**: `object` = `{}`
-
-Formatter options.
-
-#### displayFormat?
-
-> `optional` **displayFormat**: `string`
-
-#### Inherited from
-
-[`DateFormatter`](DateFormatter.md).[`props`](DateFormatter.md#props)
-
-***
-
-### \[typeInfo\]
-
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`DateFormatter`](DateFormatter.md).[`[typeInfo]`](DateFormatter.md#typeinfo)
+[`DateFormatter`](DateFormatter.md).[`[Symbol.typeInfo]`](DateFormatter.md#symboltypeinfo)
 
-## Accessors
+## Inherited Members
 
-### displayFormat
-
-#### Get Signature
-
-> **get** **displayFormat**(): `string`
-
-Gets the date display format.
-
-##### Returns
-
-`string`
-
-The display format string.
-
-#### Set Signature
-
-> **set** **displayFormat**(`value`): `void`
-
-Sets the date display format.
-
-##### Parameters
-
-###### value
-
-`string`
-
-The display format string.
-
-##### Returns
-
-`void`
-
-#### Inherited from
-
-[`DateFormatter`](DateFormatter.md).[`displayFormat`](DateFormatter.md#displayformat)
-
-## Methods
-
-### format()
-
-> **format**(`ctx`): `string`
-
-Formats the cell value as a date string.
-
-#### Parameters
-
-##### ctx
-
-`FormatterContext`
-
-Formatter context containing the cell value.
-
-#### Returns
-
-`string`
-
-HTML-encoded formatted date string.
-
-#### Inherited from
-
-[`DateFormatter`](DateFormatter.md).[`format`](DateFormatter.md#format)
-
-***
-
-### format()
-
-> `static` **format**(`value`, `format?`): `string`
-
-Static helper to format any date-like value.
-
-#### Parameters
-
-##### value
-
-`any`
-
-Date instance or ISO string.
-
-##### format?
-
-`string`
-
-Format string (defaults to culture format).
-
-#### Returns
-
-`string`
-
-HTML-encoded formatted string.
-
-#### Inherited from
-
-[`DateFormatter`](DateFormatter.md).[`format`](DateFormatter.md#format-2)
+From [`DateFormatter`](DateFormatter.md): [`displayFormat`](DateFormatter.md#displayformat), [`format`](DateFormatter.md#format), [`props`](DateFormatter.md#props), [`format`](DateFormatter.md#format-1)

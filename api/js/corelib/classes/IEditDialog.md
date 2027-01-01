@@ -6,21 +6,11 @@ Defined in: [src/interfaces/ieditdialog.ts](https://github.com/serenity-is/seren
 
 Type token for dialogs that can load an entity by id or instance.
 
-## Constructors
-
-### Constructor
-
-> **new IEditDialog**(): `IEditDialog`
-
-#### Returns
-
-`IEditDialog`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

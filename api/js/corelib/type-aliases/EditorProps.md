@@ -8,44 +8,6 @@ Defined in: [src/ui/editors/editorwidget.ts](https://github.com/serenity-is/sere
 
 Props for editor widgets, extending widget props with editor-specific options.
 
-## Type Declaration
-
-### initialValue?
-
-> `optional` **initialValue**: `any`
-
-Initial value for the editor.
-
-### maxLength?
-
-> `optional` **maxLength**: `number`
-
-Maximum input length.
-
-### name?
-
-> `optional` **name**: `string`
-
-Field name.
-
-### placeholder?
-
-> `optional` **placeholder**: `string`
-
-Placeholder text.
-
-### readOnly?
-
-> `optional` **readOnly**: `boolean`
-
-Whether the editor is read-only.
-
-### required?
-
-> `optional` **required**: `boolean`
-
-Whether the field is required.
-
 ## Type Parameters
 
 ### T
@@ -53,3 +15,51 @@ Whether the field is required.
 `T`
 
 Widget props type.
+
+## Properties
+
+### initialValue?
+
+> `optional` **initialValue**: `any`
+
+Initial value for the editor.
+
+***
+
+### maxLength?
+
+> `optional` **maxLength**: `number`
+
+Maximum input length.
+
+***
+
+### name?
+
+> `optional` **name**: `string`
+
+Field name.
+
+***
+
+### placeholder?
+
+> `optional` **placeholder**: `string`
+
+Placeholder text.
+
+***
+
+### readOnly?
+
+> `optional` **readOnly**: `boolean`
+
+Whether the editor is read-only.
+
+***
+
+### required?
+
+> `optional` **required**: `boolean`
+
+Whether the field is required.

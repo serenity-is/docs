@@ -50,7 +50,7 @@ Whether group rows can receive focus. Defaults to `true`.
 
 ### groupFormat?
 
-> `optional` **groupFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<[`Group`](../classes/Group.md)\<`any`\>\>
+> `optional` **groupFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<[`Group`](../classes/Group.md)\>
 
 Modern formatter for the group title/aggregated content.
 
@@ -58,7 +58,7 @@ Modern formatter for the group title/aggregated content.
 
 ### ~~groupFormatter?~~
 
-> `optional` **groupFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<[`Group`](../classes/Group.md)\<`any`\>\>
+> `optional` **groupFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<[`Group`](../classes/Group.md)\>
 
 Legacy formatter for group rows.
 
@@ -192,7 +192,7 @@ Whether totals rows can receive focus. Defaults to `false`.
 
 ### totalsFormat?
 
-> `optional` **totalsFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<[`IGroupTotals`](IGroupTotals.md)\<`any`\>\>
+> `optional` **totalsFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<[`IGroupTotals`](IGroupTotals.md)\>
 
 Modern formatter for totals rows.
 
@@ -200,7 +200,7 @@ Modern formatter for totals rows.
 
 ### ~~totalsFormatter?~~
 
-> `optional` **totalsFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<[`IGroupTotals`](IGroupTotals.md)\<`any`\>\>
+> `optional` **totalsFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<[`IGroupTotals`](IGroupTotals.md)\>
 
 Legacy formatter for totals rows.
 

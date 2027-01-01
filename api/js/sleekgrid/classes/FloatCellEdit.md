@@ -11,57 +11,7 @@ places via `column.editorFixedDecimalPlaces` or [FloatCellEdit.DefaultDecimalPla
 
 - [`TextCellEdit`](TextCellEdit.md)
 
-## Constructors
-
-### Constructor
-
-> **new FloatCellEdit**(`args`): `FloatCellEdit`
-
-#### Parameters
-
-##### args
-
-[`EditorOptions`](../interfaces/EditorOptions.md)
-
-#### Returns
-
-`FloatCellEdit`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`constructor`](TextCellEdit.md#constructor)
-
 ## Properties
-
-### \_args
-
-> `protected` **\_args**: [`EditorOptions`](../interfaces/EditorOptions.md)
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`_args`](TextCellEdit.md#_args)
-
-***
-
-### \_defaultValue
-
-> `protected` **\_defaultValue**: `any`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`_defaultValue`](TextCellEdit.md#_defaultvalue)
-
-***
-
-### \_input
-
-> **\_input**: `HTMLInputElement`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`_input`](TextCellEdit.md#_input)
-
-***
 
 ### AllowEmptyValue
 
@@ -93,7 +43,7 @@ Shows a number in the editor, e.g. `1.5`.
 
 ##### decimalPlaces
 
-`number`
+`number` \| `null`
 
 #### Returns
 
@@ -120,68 +70,6 @@ format of a language, also set [FloatCellEdit.format](#format), as the editor sh
 
 ## Methods
 
-### applyValue()
-
-> **applyValue**(`item`, `state`): `void`
-
-Writes the serialized value back to the data item's field.
-
-#### Parameters
-
-##### item
-
-`any`
-
-Row data item to mutate.
-
-##### state
-
-`any`
-
-Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`applyValue`](TextCellEdit.md#applyvalue)
-
-***
-
-### destroy()
-
-> **destroy**(): `void`
-
-Removes the editor input from the DOM.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`destroy`](TextCellEdit.md#destroy)
-
-***
-
-### focus()
-
-> **focus**(): `void`
-
-Focuses the editor's input element.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`focus`](TextCellEdit.md#focus)
-
-***
-
 ### getDecimalPlaces()
 
 > **getDecimalPlaces**(): `number`
@@ -193,58 +81,6 @@ Resolves the number of fixed decimal places to use.
 `number`
 
 Number of places, or `null` when none is configured.
-
-***
-
-### getValue()
-
-> **getValue**(): `string`
-
-Reads the current input value as a string.
-
-#### Returns
-
-`string`
-
-Raw string value from the input.
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`getValue`](TextCellEdit.md#getvalue)
-
-***
-
-### init()
-
-> **init**(): `void`
-
-Creates and attaches the editor DOM; called by the constructor.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`init`](TextCellEdit.md#init)
-
-***
-
-### isValueChanged()
-
-> **isValueChanged**(): `boolean`
-
-Tests whether the editor content differs from the loaded default.
-
-#### Returns
-
-`boolean`
-
-`true` if the value has changed.
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`isValueChanged`](TextCellEdit.md#isvaluechanged)
 
 ***
 
@@ -290,30 +126,6 @@ String content of the input.
 
 ***
 
-### setValue()
-
-> **setValue**(`val`): `void`
-
-Writes a string value into the input.
-
-#### Parameters
-
-##### val
-
-`string`
-
-Value to set; `null`/`undefined` becomes empty string.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`TextCellEdit`](TextCellEdit.md).[`setValue`](TextCellEdit.md#setvalue)
-
-***
-
 ### validate()
 
 > **validate**(): [`ValidationResult`](../interfaces/ValidationResult.md)
@@ -329,3 +141,7 @@ Validation result; always valid when no validator is configured.
 #### Overrides
 
 [`TextCellEdit`](TextCellEdit.md).[`validate`](TextCellEdit.md#validate)
+
+## Inherited Members
+
+From [`TextCellEdit`](TextCellEdit.md): [`_args`](TextCellEdit.md#_args), [`_defaultValue`](TextCellEdit.md#_defaultvalue), [`_input`](TextCellEdit.md#_input), [`applyValue`](TextCellEdit.md#applyvalue), [`constructor`](TextCellEdit.md#constructor), [`destroy`](TextCellEdit.md#destroy), [`focus`](TextCellEdit.md#focus), [`getValue`](TextCellEdit.md#getvalue), [`init`](TextCellEdit.md#init), [`isValueChanged`](TextCellEdit.md#isvaluechanged), [`setValue`](TextCellEdit.md#setvalue)

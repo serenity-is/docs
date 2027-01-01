@@ -11,26 +11,12 @@ does not support it, but it is kept for backward compatibility.
 
 - [`CustomAttribute`](CustomAttribute.md)
 
-## Constructors
-
-### Constructor
-
-> **new OptionAttribute**(): `OptionAttribute`
-
-#### Returns
-
-`OptionAttribute`
-
-#### Inherited from
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

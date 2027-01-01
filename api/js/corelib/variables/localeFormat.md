@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../README.md) / localeFormat
 
-# ~~Variable: localeFormat()~~
+# Variable: ~~localeFormat()~~
 
-> **localeFormat**: (`l`, `format`, ...`prm`) => `string` = `stringFormatLocale`
+> `let` **localeFormat**: (`l`, `format`, ...`prm`) => `string` = `stringFormatLocale`
 
 Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 

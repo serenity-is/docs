@@ -14,6 +14,8 @@ just like jQuery $.extend does.
 
 ### x
 
+\{ \[`key`: `string`\]: `any`; \}
+
 Object to omit undefined properties from
 
 ## Returns

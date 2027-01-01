@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [ScriptData](../README.md) / canLoad
 
-# ~~Variable: canLoad()~~
+# Variable: ~~canLoad()~~
 
 > `const` **canLoad**: (`name`) => `boolean` = `canLoadScriptData`
 

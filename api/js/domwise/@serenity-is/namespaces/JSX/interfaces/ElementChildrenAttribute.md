@@ -8,5 +8,4 @@ Defined in: [types/jsx-namespace.d.ts](https://github.com/serenity-is/serenity/b
 
 ### children
 
-> **children**: `object`
-
+> **children**: \{ \}

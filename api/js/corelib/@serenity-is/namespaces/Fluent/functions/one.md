@@ -2,29 +2,11 @@
 
 # Function: one()
 
-Adds a one-time event listener (implementation).
-
-## Param
-
-Target element to listen on.
-
-## Param
-
-Event type; may include a `.namespace` suffix.
-
-## Param
-
-Event listener or selector when delegating.
-
-## Param
-
-Delegated handler when `handler` is a selector.
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 ## Call Signature
 
 > **one**\<`K`\>(`element`, `type`, `listener`): `void`
-
-Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Adds a one-time event listener that is automatically removed after the first invocation.
 
@@ -50,7 +32,7 @@ Event type; may include a `.namespace` suffix.
 
 #### listener
 
-(`this`, `ev`) => `any`
+(`ev`) => `any`
 
 Callback to invoke once when the event fires.
 

@@ -25,6 +25,8 @@ The width in pixels.
 
 ### opt?
 
+`object`
+
 #### fixed?
 
 `boolean`

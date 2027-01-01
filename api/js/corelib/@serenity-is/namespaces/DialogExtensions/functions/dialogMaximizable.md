@@ -12,9 +12,9 @@ Adds a maximize button to a jQuery UI dialog.
 
 ### dialog
 
-The dialog element or jQuery collection.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The dialog element or jQuery collection.
 
 ## Returns
 

@@ -10,9 +10,9 @@ Marks a property/field as a reflective option (adds [OptionAttribute](../../../.
 
 ## Returns
 
-Property decorator.
+(`target`, `propertyKey`) => `void`
 
-> (`target`, `propertyKey`): `void`
+Property decorator.
 
 ### Parameters
 
@@ -23,7 +23,3 @@ Property decorator.
 #### propertyKey
 
 `string`
-
-### Returns
-
-`void`

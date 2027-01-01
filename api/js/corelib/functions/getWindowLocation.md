@@ -15,6 +15,8 @@ jsdom does not implement navigation.
 
 ### opt?
 
+`object`
+
 pass `{ top: true }` to get the top window's location, e.g. to
 break out of an iframe.
 

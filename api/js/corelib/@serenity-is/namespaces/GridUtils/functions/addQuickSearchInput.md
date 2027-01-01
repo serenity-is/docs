@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [GridUtils](../README.md) / addQuickSearchInput
 
-# ~~Function: addQuickSearchInput()~~
+# Function: ~~addQuickSearchInput()~~
 
 > **addQuickSearchInput**(`toolDiv`, `view`, `fields?`, `onChange?`): [`QuickSearchInput`](../../../../classes/QuickSearchInput.md)
 
@@ -10,9 +10,9 @@ Defined in: [src/ui/helpers/gridutils.tsx](https://github.com/serenity-is/sereni
 
 ### toolDiv
 
-The toolbar element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The toolbar element (or array-like of elements).
 
 ### view
 

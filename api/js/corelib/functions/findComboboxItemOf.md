@@ -12,7 +12,7 @@ Finds the item of an ID among several, which can differ only by case, so the ite
 
 ### TItem
 
-`TItem` *extends* `object`
+`TItem` *extends* \{ `id?`: `any`; \}
 
 ## Parameters
 

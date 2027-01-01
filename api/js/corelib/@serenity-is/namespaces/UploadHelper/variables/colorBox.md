@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [UploadHelper](../README.md) / colorBox
 
-# ~~Variable: colorBox()~~
+# Variable: ~~colorBox()~~
 
 > `const` **colorBox**: (`link`) => `void` = `lightbox`
 
@@ -14,7 +14,9 @@ Override this function to use a different lightbox library.
 
 ### link
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
+
+The anchor element (or array-like of elements) to open in a lightbox.
 
 ## Returns
 
@@ -24,7 +26,3 @@ Override this function to use a different lightbox library.
 
 use lightbox
 Creates a lightbox for a single upload thumbnail anchor element.
-
-## Param
-
-The anchor element (or array-like of elements) to open in a lightbox.

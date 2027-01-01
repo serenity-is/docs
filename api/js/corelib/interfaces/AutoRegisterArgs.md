@@ -28,7 +28,7 @@ Set to true to cancel the auto register process for this grid / dataGrid
 
 ### dataGrid?
 
-> `optional` **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`, [`DataGridOptions`](DataGridOptions.md)\>
+> `optional` **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\> \| `null`
 
 The data grid instance if available
 
@@ -39,24 +39,14 @@ The data grid instance if available
 > **options**: `Partial`\<`P`\>
 
 Options that can be modified by the callback, which are passed to the plugin/mixin constructor.
-Note that the options set here only applies to the auto registered instance and 
+Note that the options set here only applies to the auto registered instance and
 not to any manually created instance.
 
 ***
 
-### pluginType()
+### pluginType
 
-> **pluginType**: (`props`) => `T`
-
-#### Parameters
-
-##### props
-
-`P`
-
-#### Returns
-
-`T`
+> **pluginType**: \{ new (`props`): `T`; \}
 
 ***
 

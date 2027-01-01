@@ -9,21 +9,10 @@ Narrower than [ISleekGrid](ISleekGrid.md); only what layouts need is exposed.
 
 ## Extends
 
-- `Pick`\<[`ISleekGrid`](ISleekGrid.md), `"getAllColumns"` \| `"getColumns"` \| `"getOptions"` \| `"getContainerNode"` \| `"getDataLength"` \| `"onAfterInit"`\>.[`GridPluginHost`](GridPluginHost.md)
+- `Pick`\<[`ISleekGrid`](ISleekGrid.md), `"getAllColumns"` \| `"getColumns"` \| `"getOptions"` \| `"getContainerNode"` \| `"getDataLength"` \| `"onAfterInit"`\>
+- [`GridPluginHost`](GridPluginHost.md)
 
 ## Properties
-
-### onAfterInit
-
-> `readonly` **onAfterInit**: [`EventEmitter`](../classes/EventEmitter.md)\<[`ArgsGrid`](ArgsGrid.md)\>
-
-Fired once after `init()` completes. [ArgsGrid](ArgsGrid.md) payload.
-
-#### Inherited from
-
-`Pick.onAfterInit`
-
-***
 
 ### refs
 
@@ -32,112 +21,6 @@ Fired once after `init()` completes. [ArgsGrid](ArgsGrid.md) payload.
 Mutable refs tracking per-band DOM nodes and pinning/frozen state.
 
 ## Methods
-
-### getAllColumns()
-
-> **getAllColumns**(): [`Column`](Column.md)\<`any`\>[]
-
-Returns all columns in the grid, including hidden ones; order may differ from visible columns due to pinning/reordering.
-
-#### Returns
-
-[`Column`](Column.md)\<`any`\>[]
-
-#### Inherited from
-
-`Pick.getAllColumns`
-
-***
-
-### getColumns()
-
-> **getColumns**(): [`Column`](Column.md)\<`any`\>[]
-
-Returns only the visible columns in display order.
-
-#### Returns
-
-[`Column`](Column.md)\<`any`\>[]
-
-#### Inherited from
-
-`Pick.getColumns`
-
-***
-
-### getContainerNode()
-
-> **getContainerNode**(): `HTMLElement`
-
-Returns the root container element of the grid.
-
-#### Returns
-
-`HTMLElement`
-
-#### Inherited from
-
-`Pick.getContainerNode`
-
-***
-
-### getDataLength()
-
-> **getDataLength**(): `number`
-
-Returns the number of rows in the grid's data source/view.
-
-#### Returns
-
-`number`
-
-#### Inherited from
-
-`Pick.getDataLength`
-
-***
-
-### getOptions()
-
-> **getOptions**(): [`GridOptions`](GridOptions.md)\<`any`\>
-
-Returns the current grid options.
-
-#### Returns
-
-[`GridOptions`](GridOptions.md)\<`any`\>
-
-#### Inherited from
-
-`Pick.getOptions`
-
-***
-
-### getPluginByName()
-
-> **getPluginByName**(`name`): [`GridPlugin`](GridPlugin.md)
-
-Retrieves a plugin by its [GridPlugin.pluginName](GridPlugin.md#pluginname).
-
-#### Parameters
-
-##### name
-
-`string`
-
-Plugin name to look up.
-
-#### Returns
-
-[`GridPlugin`](GridPlugin.md)
-
-The plugin instance, or `null`/`undefined` when not found.
-
-#### Inherited from
-
-[`GridPluginHost`](GridPluginHost.md).[`getPluginByName`](GridPluginHost.md#getpluginbyname)
-
-***
 
 ### getSignals()
 
@@ -167,30 +50,6 @@ Current [ViewportInfo](ViewportInfo.md).
 
 ***
 
-### registerPlugin()
-
-> **registerPlugin**(`plugin`): `void`
-
-Registers a plugin and calls its [GridPlugin.init](GridPlugin.md#init).
-
-#### Parameters
-
-##### plugin
-
-[`GridPlugin`](GridPlugin.md)
-
-Plugin to register.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`GridPluginHost`](GridPluginHost.md).[`registerPlugin`](GridPluginHost.md#registerplugin)
-
-***
-
 ### removeNode()
 
 > **removeNode**(`node`): `void`
@@ -209,26 +68,8 @@ Element to remove.
 
 `void`
 
-***
+## Inherited Members
 
-### unregisterPlugin()
+From [`GridPluginHost`](GridPluginHost.md): [`getPluginByName`](GridPluginHost.md#getpluginbyname), [`registerPlugin`](GridPluginHost.md#registerplugin), [`unregisterPlugin`](GridPluginHost.md#unregisterplugin)
 
-> **unregisterPlugin**(`plugin`): `void`
-
-Unregisters a plugin, calling [GridPlugin.destroy](GridPlugin.md#destroy) if defined.
-
-#### Parameters
-
-##### plugin
-
-[`GridPlugin`](GridPlugin.md)
-
-Plugin to remove.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`GridPluginHost`](GridPluginHost.md).[`unregisterPlugin`](GridPluginHost.md#unregisterplugin)
+From `Pick`\<[`ISleekGrid`](ISleekGrid.md), `"getAllColumns"` \| `"getColumns"` \| `"getOptions"` \| `"getContainerNode"` \| `"getDataLength"` \| `"onAfterInit"`\>: [`getAllColumns`](ISleekGrid.md#getallcolumns), [`getColumns`](ISleekGrid.md#getcolumns), [`getContainerNode`](ISleekGrid.md#getcontainernode), [`getDataLength`](ISleekGrid.md#getdatalength), [`getOptions`](ISleekGrid.md#getoptions), [`onAfterInit`](ISleekGrid.md#onafterinit)

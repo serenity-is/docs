@@ -17,7 +17,7 @@ Used by the widget factory to create the default DOM element.
 
 > **new ElementAttribute**(`value`): `ElementAttribute`
 
-Creates a new ElementAttribute.
+Creates a new [ElementAttribute](ElementAttribute.md).
 
 #### Parameters
 
@@ -31,10 +31,6 @@ Tag name for the widget's root element (e.g. `"div"`).
 
 `ElementAttribute`
 
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
-
 ## Properties
 
 ### value
@@ -45,10 +41,10 @@ Tag name for the widget's root element (e.g. `"div"`).
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

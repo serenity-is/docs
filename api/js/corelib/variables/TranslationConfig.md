@@ -9,7 +9,7 @@ Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob
 Global configuration hooks for the optional translation service integration.
 Assign these before invoking translation features in the UI.
 
-## Type Declaration
+## Properties
 
 ### getLanguageList()
 
@@ -20,6 +20,8 @@ Retrieves the list of available languages
 #### Returns
 
 [`LanguageList`](../type-aliases/LanguageList.md)
+
+***
 
 ### translateTexts()
 

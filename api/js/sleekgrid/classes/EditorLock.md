@@ -8,16 +8,6 @@ Locking helper that ensures only a single [EditController](../interfaces/EditCon
 Prevents concurrent edits and validation races; the grid queries this before
 navigating, sorting, or scrolling while an edit is open.
 
-## Constructors
-
-### Constructor
-
-> **new EditorLock**(): `EditorLock`
-
-#### Returns
-
-`EditorLock`
-
 ## Methods
 
 ### activate()

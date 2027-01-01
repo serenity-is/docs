@@ -22,7 +22,7 @@ Consumed by [formatDate](../functions/formatDate.md) and [parseDate](../function
 
 Designator for AM hours (used with `t`/`tt` tokens).
 
-#### Default Value
+#### Default
 
 `"AM"`.
 
@@ -125,7 +125,7 @@ Full month names starting with January — 12 entries plus a trailing empty slot
 
 Designator for PM hours (used with `t`/`tt` tokens).
 
-#### Default Value
+#### Default
 
 `"PM"`.
 
@@ -161,7 +161,7 @@ Abbreviated month names (e.g. `"Jan"`, `"Feb"`). — 12 entries plus a trailing 
 
 Character separating time parts.
 
-#### Default Value
+#### Default
 
 `":"`.
 

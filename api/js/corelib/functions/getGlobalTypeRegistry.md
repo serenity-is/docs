@@ -2,10 +2,10 @@
 
 # Function: getGlobalTypeRegistry()
 
-> **getGlobalTypeRegistry**(): `object`
+> **getGlobalTypeRegistry**(): \{ \[`key`: `string`\]: `any`; \}
 
 Defined in: [src/base/system-internal.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system-internal.ts)
 
 ## Returns
 
-`object`
+\{ \[`key`: `string`\]: `any`; \}

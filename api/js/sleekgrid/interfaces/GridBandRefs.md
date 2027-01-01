@@ -14,21 +14,23 @@ DOM and layout state for a single horizontal band (`start`/`main`/`end`).
 
 Canvas elements per vertical pane.
 
-#### body
+#### Type Declaration
 
-> **body**: `HTMLElement`
+##### body
+
+`HTMLElement`
 
 Main body viewport canvas.
 
-#### bottom?
+##### bottom?
 
-> `optional` **bottom**: `HTMLElement`
+`HTMLElement`
 
 Bottom-frozen pane canvas, if enabled.
 
-#### top?
+##### top?
 
-> `optional` **top**: `HTMLElement`
+`HTMLElement`
 
 Top-frozen pane canvas, if enabled.
 

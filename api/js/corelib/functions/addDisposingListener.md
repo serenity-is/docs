@@ -2,7 +2,7 @@
 
 # Function: addDisposingListener()
 
-> **addDisposingListener**\<`T`\>(`target`, `handler`, `regKey?`): `T`
+> **addDisposingListener**\<`T`\>(`target`, `handler`, `regKey?`): `T` \| `null` \| `undefined`
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -27,13 +27,13 @@ Type of the target event target.
 
 ### target
 
-`T`
+`T` \| `null` \| `undefined`
 
 Element/event target to attach the listener to. No-op when `null`/`undefined`.
 
 ### handler
 
-(`el`) => `void`
+((`el`) => `void`) \| `undefined` \| `null`
 
 Callback invoked with the element when it is disposing. No-op when `null`/`undefined`.
 
@@ -45,7 +45,7 @@ Optional registration key used to de-duplicate or later remove this listener.
 
 ## Returns
 
-`T`
+`T` \| `null` \| `undefined`
 
 The `target` that was passed in, for chaining.
 

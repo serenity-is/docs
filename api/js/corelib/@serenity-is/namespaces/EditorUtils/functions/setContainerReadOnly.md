@@ -12,9 +12,9 @@ Sets all editors within a container to read-only.
 
 ### container
 
-The container element.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The container element.
 
 ### readOnly
 

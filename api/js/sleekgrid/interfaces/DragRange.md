@@ -14,13 +14,15 @@ Logical start/end row/cell range accumulated during a drag (e.g. for column reor
 
 Ending row/cell for the drag range.
 
-#### cell?
+#### Type Declaration
 
-> `optional` **cell**: `number`
+##### cell?
 
-#### row?
+`number`
 
-> `optional` **row**: `number`
+##### row?
+
+`number`
 
 ***
 
@@ -30,10 +32,12 @@ Ending row/cell for the drag range.
 
 Starting row/cell for the drag range.
 
-#### cell?
+#### Type Declaration
 
-> `optional` **cell**: `number`
+##### cell?
 
-#### row?
+`number`
 
-> `optional` **row**: `number`
+##### row?
+
+`number`

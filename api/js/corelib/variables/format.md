@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../README.md) / format
 
-# ~~Variable: format()~~
+# Variable: ~~format()~~
 
-> **format**: (`format`, ...`prm`) => `string` = `stringFormat`
+> `let` **format**: (`format`, ...`prm`) => `string` = `stringFormat`
 
 Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
@@ -30,12 +30,6 @@ Values to substitute; each may be a number, `Date`, or any object with a `format
 
 The formatted string.
 
-## Example
-
-```ts
-stringFormat("Hello {0}, balance {1:c}", "Alice", 1234.5); // uses Culture currency symbol
-```
-
 ## Deprecated
 
 Use [stringFormat](../functions/stringFormat.md) directly.
@@ -43,3 +37,9 @@ Use [stringFormat](../functions/stringFormat.md) directly.
 ## See
 
 [stringFormat](../functions/stringFormat.md)
+
+## Example
+
+```ts
+stringFormat("Hello {0}, balance {1:c}", "Alice", 1234.5); // uses Culture currency symbol
+```

@@ -64,7 +64,7 @@ Called with the value of the item that is chosen.
 
 ### size?
 
-> `optional` **size**: `"lg"` \| `"sm"`
+> `optional` **size**: `"sm"` \| `"lg"`
 
 `sm` for a small one, `lg` for a large one.
 

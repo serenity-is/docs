@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / PropBinding
 
-# Interface: PropBinding()\<T, TElement\>
+# Interface: PropBinding\<T, TElement\>
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -59,26 +59,6 @@ New value to store and propagate to the DOM.
 
 The value that was set.
 
-## Methods
+## Inherited Members
 
-### \[initPropHookSymbol\]()
-
-> **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-#### Parameters
-
-##### node
-
-`TElement`
-
-##### propName
-
-`string`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`PropHook`](PropHook.md).[`[initPropHookSymbol]`](PropHook.md#initprophooksymbol)
+From [`PropHook`](PropHook.md): [`[initPropHookSymbol]`](PropHook.md#initprophooksymbol)

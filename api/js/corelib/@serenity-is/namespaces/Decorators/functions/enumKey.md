@@ -18,9 +18,9 @@ Lookup key for the enum.
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -31,7 +31,3 @@ Class decorator.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`

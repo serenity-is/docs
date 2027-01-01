@@ -83,19 +83,21 @@ Quick search input text. Only persists when explicitly set to true.
 
 ### restoreOptions?
 
-> `optional` **restoreOptions**: `object`
+> `optional` **restoreOptions**: `object` \| `null`
 
 Restore-only options; not stored in snapshots. Null values inherit defaults.
 
-#### newVisibleColumns?
+#### Type Declaration
 
-> `optional` **newVisibleColumns**: `boolean`
+##### newVisibleColumns?
+
+`boolean` \| `null`
 
 Show default-visible columns absent from a complete snapshot. Defaults to true for personal settings restored from storage, false otherwise.
 
-#### onRevisionMismatch?
+##### onRevisionMismatch?
 
-> `optional` **onRevisionMismatch**: `"reset"` \| `"merge"`
+`"reset"` \| `"merge"` \| `null`
 
 Reset the column layout to the initial one, or keep (merge) the saved one when the columns revision differs. Defaults to "reset" for personal settings restored from storage, "merge" otherwise.
 

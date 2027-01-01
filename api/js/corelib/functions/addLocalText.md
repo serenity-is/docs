@@ -12,9 +12,9 @@ Adds one or more entries to the global localization table.
 
 ### obj
 
-Either a single key (string) whose value is `pre`, or a nested object map where leaf string values are stored under dot-joined keys (recursively). Pass `null`/`undefined`/empty to no-op.
+`string` \| `Record`\<`string`, `string` \| `Record`\<`string`, `any`\>\>
 
-`string` | `Record`\<`string`, `string` \| `Record`\<`string`, `any`\>\>
+Either a single key (string) whose value is `pre`, or a nested object map where leaf string values are stored under dot-joined keys (recursively). Pass `null`/`undefined`/empty to no-op.
 
 ### pre?
 

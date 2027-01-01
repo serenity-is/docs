@@ -20,20 +20,12 @@ Row type displayed in the grid.
 
 ## Properties
 
-### dataGrid
-
-> **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
-
-The data grid that raised the event.
-
-#### Inherited from
-
-[`DataGridEvent`](DataGridEvent.md).[`dataGrid`](DataGridEvent.md#datagrid)
-
-***
-
 ### response
 
 > **response**: [`ListResponse`](ListResponse.md)\<`TItem`\>
 
 The list response being processed.
+
+## Inherited Members
+
+From [`DataGridEvent`](DataGridEvent.md): [`dataGrid`](DataGridEvent.md#datagrid)

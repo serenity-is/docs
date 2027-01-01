@@ -20,18 +20,6 @@ Row type displayed in the grid.
 
 ## Properties
 
-### dataGrid
-
-> **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
-
-The data grid that raised the event.
-
-#### Inherited from
-
-[`DataGridEvent`](DataGridEvent.md).[`dataGrid`](DataGridEvent.md#datagrid)
-
-***
-
 ### ignoreCollapsed?
 
 > `optional` **ignoreCollapsed**: `boolean`
@@ -53,3 +41,7 @@ Whether the item matches the filter; subscribers may change this.
 > **item**: `TItem`
 
 The item being filtered.
+
+## Inherited Members
+
+From [`DataGridEvent`](DataGridEvent.md): [`dataGrid`](DataGridEvent.md#datagrid)

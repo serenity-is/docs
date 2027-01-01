@@ -2,21 +2,11 @@
 
 # Function: parseCriteria()
 
-Parses a criteria expression (string or tagged template) to Serenity criteria array format.
-
-## Param
-
-Expression string or template strings array.
-
-## Param
-
-Parameter values or interpolated template values.
+Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 ## Call Signature
 
 > **parseCriteria**(`expression`, `params?`): `any`[]
-
-Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Parses a criteria expression string to Serenity criteria array format.
 
@@ -48,7 +38,7 @@ via a shunting-yard pass; string literals use single quotes with `''` escaping.
 ### Example
 
 ```ts
-`parseCriteria('A >= @p1 and B < @p2', { p1: 5, p2: 4 }) // [[[a], '>=' 5], 'and', [[b], '<', 4]]`
+parseCriteria('A >= @p1 and B < @p2', { p1: 5, p2: 4 }) // [[[a], '>=' 5], 'and', [[b], '<', 4]]
 ```
 
 ## Call Signature

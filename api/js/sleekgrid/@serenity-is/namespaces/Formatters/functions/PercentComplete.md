@@ -1,6 +1,6 @@
 [@serenity-is/sleekgrid](../../../../README.md) / [Formatters](../README.md) / PercentComplete
 
-# ~~Function: PercentComplete()~~
+# Function: PercentComplete()
 
 > **PercentComplete**(`_row`, `_cell`, `value`): [`FormatterResult`](../../../../type-aliases/FormatterResult.md)
 

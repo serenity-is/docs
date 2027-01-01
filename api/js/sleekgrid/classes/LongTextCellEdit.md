@@ -28,19 +28,11 @@ implements `show`/`hide`/`position` for the overlay lifecycle.
 
 `LongTextCellEdit`
 
-#### Inherited from
-
-`BaseCellEdit.constructor`
-
 ## Properties
 
 ### \_args
 
 > `protected` **\_args**: [`EditorOptions`](../interfaces/EditorOptions.md)
-
-#### Inherited from
-
-`BaseCellEdit._args`
 
 ***
 
@@ -54,19 +46,11 @@ implements `show`/`hide`/`position` for the overlay lifecycle.
 
 > `protected` **\_defaultValue**: `any`
 
-#### Inherited from
-
-`BaseCellEdit._defaultValue`
-
 ***
 
 ### \_input
 
 > **\_input**: `HTMLTextAreaElement`
-
-#### Overrides
-
-`BaseCellEdit._input`
 
 ***
 
@@ -94,15 +78,11 @@ Row data item to mutate.
 
 `any`
 
-Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
+Value returned by BaseCellEdit.serializeValue.
 
 #### Returns
 
 `void`
-
-#### Inherited from
-
-`BaseCellEdit.applyValue`
 
 ***
 
@@ -128,10 +108,6 @@ Removes the editor input from the DOM.
 
 `void`
 
-#### Overrides
-
-`BaseCellEdit.destroy`
-
 ***
 
 ### focus()
@@ -143,10 +119,6 @@ Focuses the editor's input element.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-`BaseCellEdit.focus`
 
 ***
 
@@ -161,10 +133,6 @@ Reads the current input value as a string.
 `string`
 
 Raw string value from the input.
-
-#### Inherited from
-
-`BaseCellEdit.getValue`
 
 ***
 
@@ -211,10 +179,6 @@ Creates and attaches the editor DOM; called by the constructor.
 
 `void`
 
-#### Overrides
-
-`BaseCellEdit.init`
-
 ***
 
 ### isValueChanged()
@@ -228,10 +192,6 @@ Tests whether the editor content differs from the loaded default.
 `boolean`
 
 `true` if the value has changed.
-
-#### Inherited from
-
-`BaseCellEdit.isValueChanged`
 
 ***
 
@@ -252,10 +212,6 @@ Row data item whose field is being edited.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-`BaseCellEdit.loadValue`
 
 ***
 
@@ -303,10 +259,6 @@ Serializes the current input value for commit.
 
 String content of the input.
 
-#### Inherited from
-
-`BaseCellEdit.serializeValue`
-
 ***
 
 ### setValue()
@@ -326,10 +278,6 @@ Value to set; `null`/`undefined` becomes empty string.
 #### Returns
 
 `void`
-
-#### Inherited from
-
-`BaseCellEdit.setValue`
 
 ***
 
@@ -356,7 +304,3 @@ Validates the current value using the column's `validator`, if any.
 [`ValidationResult`](../interfaces/ValidationResult.md)
 
 Validation result; always valid when no validator is configured.
-
-#### Inherited from
-
-`BaseCellEdit.validate`

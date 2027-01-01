@@ -17,25 +17,15 @@ Base class for filtering handlers that build criteria and editors for a field.
 - [`IFiltering`](IFiltering.md)
 - [`IQuickFiltering`](IQuickFiltering.md)
 
-## Constructors
-
-### Constructor
-
-> **new BaseFiltering**(): `BaseFiltering`
-
-#### Returns
-
-`BaseFiltering`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Implementation of
 
-[`IQuickFiltering`](IQuickFiltering.md).[`[typeInfo]`](IQuickFiltering.md#typeinfo)
+[`IFiltering`](IFiltering.md).[`[Symbol.typeInfo]`](IFiltering.md#symboltypeinfo)
 
 ## Methods
 

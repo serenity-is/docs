@@ -4,11 +4,10 @@
 
 Defined in: [src/ui/dialogs/basedialog.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx)
 
-The arguments of the events of a dialog, e.g. [BaseDialog.onAfterInit](../classes/BaseDialog.md#onafterinit-1).
+The arguments of the events of a dialog, e.g. [BaseDialog.onAfterInit](../classes/BaseDialog.md#onafterinit).
 
 ## Properties
 
 ### dialog
 
 > **dialog**: [`BaseDialog`](../classes/BaseDialog.md)\<`any`\>
-

@@ -18,6 +18,6 @@ The actions of the toolbar buttons that go into the header, see ToolButton.actio
 
 ### header
 
-> **header**: `HTMLElement` \| () => `HTMLElement`
+> **header**: `HTMLElement` \| (() => `HTMLElement`)
 
 The header of the page, e.g. `section.content-header`, or a function that returns it when it is first needed.

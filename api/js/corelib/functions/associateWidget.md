@@ -13,6 +13,8 @@ Associates a widget with its DOM node so it can later be retrieved via
 
 ### widget
 
+`object`
+
 The widget to associate.
 
 #### domNode

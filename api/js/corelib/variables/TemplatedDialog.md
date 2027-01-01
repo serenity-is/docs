@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / TemplatedDialog
 
-# ~~Variable: TemplatedDialog~~
+# Variable: ~~TemplatedDialog~~
 
 > `const` **TemplatedDialog**: *typeof* [`BaseDialog`](../classes/BaseDialog.md) = `BaseDialog`
 

@@ -40,7 +40,7 @@ Vertical delta in pixels since drag start.
 
 ### dragHandle
 
-> **dragHandle**: `HTMLElement`
+> **dragHandle**: `HTMLElement` \| `null`
 
 Element on which the drag gesture started.
 
@@ -48,7 +48,7 @@ Element on which the drag gesture started.
 
 ### dragSource
 
-> **dragSource**: `Document` \| `HTMLElement`
+> **dragSource**: `HTMLElement` \| `Document` \| `null`
 
 Element or document that the draggable was bound to.
 
@@ -60,38 +60,6 @@ Element or document that the draggable was bound to.
 
 Current DOM element under the pointer during the drag.
 
-***
+## Inherited Members
 
-### range
-
-> **range**: [`DragRange`](DragRange.md)
-
-Logical grid range derived from pointer movement, if applicable.
-
-#### Inherited from
-
-[`DragPosition`](DragPosition.md).[`range`](DragPosition.md#range)
-
-***
-
-### startX
-
-> **startX**: `number`
-
-Scroll-adjusted X coordinate where the drag started.
-
-#### Inherited from
-
-[`DragPosition`](DragPosition.md).[`startX`](DragPosition.md#startx)
-
-***
-
-### startY
-
-> **startY**: `number`
-
-Scroll-adjusted Y coordinate where the drag started.
-
-#### Inherited from
-
-[`DragPosition`](DragPosition.md).[`startY`](DragPosition.md#starty)
+From [`DragPosition`](DragPosition.md): [`range`](DragPosition.md#range), [`startX`](DragPosition.md#startx), [`startY`](DragPosition.md#starty)

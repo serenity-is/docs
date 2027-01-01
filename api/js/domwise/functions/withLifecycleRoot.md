@@ -24,9 +24,9 @@ Return type of `fn`.
 
 ### root
 
-Root to install for the duration of `fn` (`null`/`undefined` clears it).
+`Element` \| `null` \| `undefined`
 
-`Element` | `null` | `undefined`
+Root to install for the duration of `fn` (`null`/`undefined` clears it).
 
 ### fn
 

@@ -2,7 +2,7 @@
 
 # Function: isSignalLike()
 
-> **isSignalLike**\<`T`\>(`obj`): `obj is SignalLike<T>`
+> **isSignalLike**\<`T`\>(`obj`): `obj` is [`SignalLike`](../interfaces/SignalLike.md)\<`T`\>
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -25,6 +25,6 @@ The object to check.
 
 ## Returns
 
-`obj is SignalLike<T>`
+`obj` is [`SignalLike`](../interfaces/SignalLike.md)\<`T`\>
 
 `true` if the object is signal-like.

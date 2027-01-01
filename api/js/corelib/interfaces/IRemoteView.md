@@ -36,10 +36,6 @@ Callback invoked before making AJAX calls
 
 Event fired when the underlying data changes
 
-#### Overrides
-
-`IDataView.onDataChanged`
-
 ***
 
 ### onDataLoaded
@@ -60,7 +56,7 @@ Event fired when data loading begins
 
 ### onGroupCollapsed?
 
-> `readonly` `optional` **onGroupCollapsed**: `EventEmitter`\<[`ArgsGroupToggle`](ArgsGroupToggle.md)\>
+> `optional` `readonly` **onGroupCollapsed**: `EventEmitter`\<[`ArgsGroupToggle`](ArgsGroupToggle.md)\>
 
 Event fired when a group is collapsed
 
@@ -68,7 +64,7 @@ Event fired when a group is collapsed
 
 ### onGroupExpanded?
 
-> `readonly` `optional` **onGroupExpanded**: `EventEmitter`\<[`ArgsGroupToggle`](ArgsGroupToggle.md)\>
+> `optional` `readonly` **onGroupExpanded**: `EventEmitter`\<[`ArgsGroupToggle`](ArgsGroupToggle.md)\>
 
 Event fired when a group is expanded
 
@@ -104,28 +100,22 @@ Event fired when rows need to be recalculated
 
 Event fired when the row count changes
 
-#### Overrides
-
-`IDataView.onRowCountChanged`
-
 ***
 
 ### onRowsChanged?
 
-> `readonly` `optional` **onRowsChanged**: `EventEmitter`\<\{ `rows`: `number`[]; \}\>
+> `optional` `readonly` **onRowsChanged**: `EventEmitter`\<\{ `rows`: `number`[]; \}\>
 
 Event fired when specific view rows change (values or metadata).
 Payload is `{ rows }` with the list of affected view indices.
 
-#### Inherited from
-
-`IDataView.onRowsChanged`
+Defined in: [../sleekgrid/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/sleekgrid/dist/index.d.ts)
 
 ***
 
 ### onRowsOrCountChanged?
 
-> `readonly` `optional` **onRowsOrCountChanged**: `EventEmitter`\<[`ArgsRowsOrCountChanged`](ArgsRowsOrCountChanged.md)\>
+> `optional` `readonly` **onRowsOrCountChanged**: `EventEmitter`\<[`ArgsRowsOrCountChanged`](ArgsRowsOrCountChanged.md)\>
 
 Event fired when rows or count change
 
@@ -393,10 +383,6 @@ Gets grand totals aggregated over the entire data set.
 
 Grand totals object containing `sum`/`avg`/`min`/`max`, if any.
 
-#### Inherited from
-
-`IDataView.getGrandTotals`
-
 ***
 
 ### getGrouping()?
@@ -410,10 +396,6 @@ Gets the current grouping configuration.
 [`GroupInfo`](GroupInfo.md)\<`TItem`\>[]
 
 Array of grouping information
-
-#### Overrides
-
-`IDataView.getGrouping`
 
 ***
 
@@ -483,7 +465,7 @@ The index of the item, or undefined if not found
 
 ### getItem()
 
-> **getItem**(`row`): `IGroupTotals`\<`any`\> \| `TItem` \| `Group`\<`TItem`\>
+> **getItem**(`row`): `TItem` \| `Group`\<`TItem`\> \| `IGroupTotals`
 
 Gets the item at the specified view row.
 
@@ -497,13 +479,9 @@ Zero-based view index.
 
 #### Returns
 
-`IGroupTotals`\<`any`\> \| `TItem` \| `Group`\<`TItem`\>
+`TItem` \| `Group`\<`TItem`\> \| `IGroupTotals`
 
 Data item, `Group` header, or `IGroupTotals` row.
-
-#### Inherited from
-
-`IDataView.getItem`
 
 ***
 
@@ -571,21 +549,17 @@ Zero-based view index.
 
 Metadata object or `undefined` when none applies.
 
-#### Inherited from
-
-`IDataView.getItemMetadata`
-
 ***
 
 ### getItemMetadataCallback()
 
-> **getItemMetadataCallback**(): (`item`, `row`) => `ItemMetadata`\<`TItem`\>
+> **getItemMetadataCallback**(): (`item`, `row`) => `ItemMetadata`\<`TItem`\> \| `undefined`
 
 Gets a callback function to retrieve item metadata. This can be used to dynamically assign CSS classes or other properties to items.
 
 #### Returns
 
-> (`item`, `row`): `ItemMetadata`\<`TItem`\>
+(`item`, `row`) => `ItemMetadata`\<`TItem`\> \| `undefined`
 
 ##### Parameters
 
@@ -596,10 +570,6 @@ Gets a callback function to retrieve item metadata. This can be used to dynamica
 ###### row
 
 `number`
-
-##### Returns
-
-`ItemMetadata`\<`TItem`\>
 
 ***
 
@@ -628,10 +598,6 @@ Gets the total number of rows currently in the view (including group headers/tot
 `number`
 
 Row count.
-
-#### Inherited from
-
-`IDataView.getLength`
 
 ***
 
@@ -740,7 +706,7 @@ Array of all rows
 
 ### getRowStripe()?
 
-> `optional` **getRowStripe**(`row`): `"odd"` \| `"even"`
+> `optional` **getRowStripe**(`row`): `"odd"` \| `"even"` \| `null`
 
 Gets the stripe (odd / even row style) of the specified view row. When not implemented,
 rows are striped by their index. Grouping views use it to start each group with an odd
@@ -756,13 +722,9 @@ Zero-based view index.
 
 #### Returns
 
-`"odd"` \| `"even"`
+`"odd"` \| `"even"` \| `null`
 
 `"odd"`, `"even"`, or `null` for a row that has neither class.
-
-#### Inherited from
-
-`IDataView.getRowStripe`
 
 ***
 
@@ -895,9 +857,9 @@ Sets the grouping configuration for the view.
 
 ##### groupingInfo
 
-Grouping information or array of grouping information
+[`GroupInfo`](GroupInfo.md)\<`TItem`\> \| [`GroupInfo`](GroupInfo.md)\<`TItem`\>[]
 
-[`GroupInfo`](GroupInfo.md)\<`TItem`\> | [`GroupInfo`](GroupInfo.md)\<`TItem`\>[]
+Grouping information or array of grouping information
 
 #### Returns
 
@@ -922,10 +884,6 @@ The metadata provider to set
 #### Returns
 
 `void`
-
-#### Overrides
-
-`IDataView.setGroupItemMetadataProvider`
 
 ***
 
@@ -965,9 +923,9 @@ Array of items to set
 
 ##### newIdProperty?
 
-Optional new ID property name, or boolean to reset
+`string` \| `boolean`
 
-`string` | `boolean`
+Optional new ID property name, or boolean to reset
 
 #### Returns
 
@@ -1137,6 +1095,7 @@ The CSS style key.
 
 > `optional` **syncGridSelection**(`grid`, `preserveHidden?`, `preserveHiddenOnSelectionChange?`): `EventEmitter`\<`any`, \{ \}\>
 
+*
 Wires the grid and the DataView together to keep row selection tied to item ids.
 
 #### Parameters

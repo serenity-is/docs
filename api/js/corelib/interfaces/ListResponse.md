@@ -37,21 +37,9 @@ Page of entities matching the request.
 
 ***
 
-### Error?
-
-> `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Error information when the request failed; `undefined` on success.
-
-#### Inherited from
-
-[`ServiceResponse`](ServiceResponse.md).[`Error`](ServiceResponse.md#error)
-
-***
-
 ### More?
 
-> `optional` **More**: `boolean`
+> `optional` **More**: `boolean` \| `null`
 
 Whether more records are available beyond the returned page, when requested.
 
@@ -86,3 +74,7 @@ Total number of records matching the filter (before paging), unless `ExcludeTota
 > `optional` **Values**: `any`[]
 
 Alternative `Values` array used by some handlers that return raw values instead of entities.
+
+## Inherited Members
+
+From [`ServiceResponse`](ServiceResponse.md): [`Error`](ServiceResponse.md#error)

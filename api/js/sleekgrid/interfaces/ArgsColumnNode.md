@@ -12,32 +12,14 @@ Payload for events that reference both a column and its DOM node.
 
 ## Properties
 
-### column
-
-> **column**: [`Column`](Column.md)
-
-Column related to the event.
-
-#### Inherited from
-
-[`ArgsColumn`](ArgsColumn.md).[`column`](ArgsColumn.md#column)
-
-***
-
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsColumn`](ArgsColumn.md).[`grid`](ArgsColumn.md#grid)
-
-***
-
 ### node
 
 > **node**: `HTMLElement`
 
 Header/footer cell node for the column.
+
+## Inherited Members
+
+From [`ArgsColumn`](ArgsColumn.md): [`column`](ArgsColumn.md#column)
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

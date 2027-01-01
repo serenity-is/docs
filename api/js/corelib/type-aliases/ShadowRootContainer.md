@@ -18,39 +18,41 @@ via `attachShadow`. See [ShadowRootNode](../functions/ShadowRootNode.md).
 
 `ShadowRootInit` options forwarded to `attachShadow`.
 
-#### clonable?
+#### Type Declaration
 
-> `optional` **clonable**: `boolean`
+##### clonable?
+
+`boolean`
 
 Whether the shadow root should be clonable.
 
-#### customElementRegistry?
+##### customElementRegistry?
 
-> `optional` **customElementRegistry**: `CustomElementRegistry`
+`CustomElementRegistry`
 
 Custom element registry for the shadow tree.
 
-#### delegatesFocus?
+##### delegatesFocus?
 
-> `optional` **delegatesFocus**: `boolean`
+`boolean`
 
 Whether focus should delegate to the shadow host.
 
-#### mode
+##### mode
 
-> **mode**: `ShadowRootMode`
+`ShadowRootMode`
 
 Shadow root mode (`"open"` or `"closed"`).
 
-#### serializable?
+##### serializable?
 
-> `optional` **serializable**: `boolean`
+`boolean`
 
 Whether the shadow root is serializable.
 
-#### slotAssignment?
+##### slotAssignment?
 
-> `optional` **slotAssignment**: `SlotAssignmentMode`
+`SlotAssignmentMode`
 
 Slot assignment mode (`"manual"` or `"named"`).
 

@@ -2,7 +2,7 @@
 
 # Function: resizable()
 
-> **resizable**(`value`): [`ResizableAttribute`](../../../../classes/ResizableAttribute.md)
+> **resizable**(`value?`): [`ResizableAttribute`](../../../../classes/ResizableAttribute.md)
 
 Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
@@ -10,7 +10,7 @@ Creates a [ResizableAttribute](../../../../classes/ResizableAttribute.md).
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 

@@ -2,7 +2,7 @@
 
 # Type Alias: Grouping\<TItem\>
 
-> **Grouping**\<`TItem`\> = `object`
+> **Grouping**\<`TItem`\> = \{ \[`key`: `string`\]: `TItem`[]; \}
 
 Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
@@ -17,6 +17,6 @@ Produced by [toGrouping](../functions/toGrouping.md).
 
 Element type of the source array.
 
-## Index Signature
+## Indexable
 
 \[`key`: `string`\]: `TItem`[]

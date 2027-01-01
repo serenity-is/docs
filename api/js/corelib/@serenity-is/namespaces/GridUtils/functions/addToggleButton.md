@@ -12,9 +12,9 @@ Adds a toggle button to a toolbar.
 
 ### toolDiv
 
-The toolbar element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The toolbar element (or array-like of elements).
 
 ### cssClass
 

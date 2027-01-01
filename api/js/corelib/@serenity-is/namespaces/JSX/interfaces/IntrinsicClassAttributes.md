@@ -15,4 +15,3 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 ### ref?
 
 > `optional` **ref**: [`Ref`](../../../../type-aliases/Ref.md)\<`T`\>
-

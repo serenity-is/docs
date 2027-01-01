@@ -13,11 +13,18 @@ Base editor that renders a searchable combobox over a set of items.
 ## Extended by
 
 - [`EnumEditor`](EnumEditor.md)
+- [`FilterFieldSelect`](FilterFieldSelect.md)
+- [`FilterOperatorSelect`](FilterOperatorSelect.md)
 - [`LookupEditorBase`](LookupEditorBase.md)
 - [`SelectEditor`](SelectEditor.md)
 - [`ServiceLookupEditorBase`](ServiceLookupEditorBase.md)
-- [`FilterFieldSelect`](FilterFieldSelect.md)
-- [`FilterOperatorSelect`](FilterOperatorSelect.md)
+
+## Implements
+
+- [`ISetEditValue`](ISetEditValue.md)
+- [`IGetEditValue`](IGetEditValue.md)
+- [`IStringValue`](IStringValue.md)
+- [`IReadOnly`](IReadOnly.md)
 
 ## Type Parameters
 
@@ -32,13 +39,6 @@ Widget props type.
 `TItem`
 
 The item type.
-
-## Implements
-
-- [`ISetEditValue`](ISetEditValue.md)
-- [`IGetEditValue`](IGetEditValue.md)
-- [`IStringValue`](IStringValue.md)
-- [`IReadOnly`](IReadOnly.md)
 
 ## Constructors
 
@@ -80,19 +80,7 @@ The hidden input element that backs the combobox editor.
 
 #### Overrides
 
-[`EditorWidget`](EditorWidget.md).[`domNode`](EditorWidget.md#domnode)
-
-***
-
-### idPrefix
-
-> `readonly` **idPrefix**: `string`
-
-The id prefix used for this widget's child element ids.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`idPrefix`](EditorWidget.md#idprefix)
+[`Widget`](Widget.md).[`domNode`](Widget.md#domnode)
 
 ***
 
@@ -128,56 +116,17 @@ Whether the in-place add dialog opens as a panel.
 
 ***
 
-### options
+### \[Symbol.typeInfo\]
 
-> `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<[`EditorProps`](../type-aliases/EditorProps.md)\<`P`\>\>
-
-The widget's options/props.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`options`](EditorWidget.md#options)
-
-***
-
-### uniqueName
-
-> `readonly` **uniqueName**: `string`
-
-A unique name for this widget instance, used for event namespacing.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`uniqueName`](EditorWidget.md#uniquename)
-
-***
-
-### \[typeInfo\]
-
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Implementation of
 
-[`IReadOnly`](IReadOnly.md).[`[typeInfo]`](IReadOnly.md#typeinfo)
+[`ISetEditValue`](ISetEditValue.md).[`[Symbol.typeInfo]`](ISetEditValue.md#symboltypeinfo)
 
 #### Overrides
 
-[`EditorWidget`](EditorWidget.md).[`[typeInfo]`](EditorWidget.md#typeinfo)
-
-***
-
-### defaultDeferInit
-
-> `static` **defaultDeferInit**: `boolean` = `false`
-
-Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
-[deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
-default. An application whose widgets are written for deferred
-initialization turns it on in its script init, before any widget is created.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`defaultDeferInit`](EditorWidget.md#defaultdeferinit)
+[`EditorWidget`](EditorWidget.md).[`[Symbol.typeInfo]`](EditorWidget.md#symboltypeinfo)
 
 ***
 
@@ -186,16 +135,6 @@ initialization turns it on in its script init, before any widget is created.
 > `readonly` `static` **defaults**: [`ComboboxEditorDefaults`](../interfaces/ComboboxEditorDefaults.md)
 
 The defaults of the combobox editors, see [ComboboxEditorDefaults](../interfaces/ComboboxEditorDefaults.md).
-
-***
-
-### isComponent
-
-> `readonly` `static` **isComponent**: `true` = `true`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`isComponent`](EditorWidget.md#iscomponent)
 
 ## Accessors
 
@@ -227,10 +166,6 @@ Sets the cascade field name.
 
 The field name used for cascading.
 
-##### Returns
-
-`void`
-
 ***
 
 ### cascadeFrom
@@ -260,10 +195,6 @@ Sets the cascade-from parent id.
 `string`
 
 The parent editor id to cascade from.
-
-##### Returns
-
-`void`
 
 ***
 
@@ -295,10 +226,6 @@ Sets the cascade value.
 
 The cascade value to filter by.
 
-##### Returns
-
-`void`
-
 ***
 
 ### comboboxOptions
@@ -312,24 +239,6 @@ The options of the editor that the comboboxes share, see [ComboboxCommonOptions]
 ##### Returns
 
 [`ComboboxCommonOptions`](../interfaces/ComboboxCommonOptions.md)
-
-***
-
-### element
-
-#### Get Signature
-
-> **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns a Fluent(this.domNode) object
-
-##### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`element`](EditorWidget.md#element)
 
 ***
 
@@ -361,10 +270,6 @@ Sets the filter field name.
 
 The field name used for filtering.
 
-##### Returns
-
-`void`
-
 ***
 
 ### filterValue
@@ -395,40 +300,17 @@ Sets the filter value.
 
 The filter value to apply.
 
-##### Returns
-
-`void`
-
-***
-
-### initialized
-
-#### Get Signature
-
-> **get** `protected` **initialized**(): `boolean`
-
-Whether the widget is initialized: always for one that initializes in its constructor, and for one that
-defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`initialized`](EditorWidget.md#initialized)
-
 ***
 
 ### itemById
 
 #### Get Signature
 
-> **get** `protected` **itemById**(): `object`
+> **get** `protected` **itemById**(): \{ \[`key`: `string`\]: [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>; \}
 
 ##### Returns
 
-`object`
+\{ \[`key`: `string`\]: [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>; \}
 
 #### Set Signature
 
@@ -438,9 +320,7 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 ###### value
 
-##### Returns
-
-`void`
+\{ \[`key`: `string`\]: [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>; \}
 
 ***
 
@@ -456,17 +336,13 @@ are in place, e.g. a select editor, not to the ones that search them on the serv
 
 ##### Returns
 
-> (`item`): `boolean`
+(`item`) => `boolean`
 
 ###### Parameters
 
 ###### item
 
 [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>
-
-###### Returns
-
-`boolean`
 
 #### Set Signature
 
@@ -477,10 +353,6 @@ are in place, e.g. a select editor, not to the ones that search them on the serv
 ###### value
 
 (`item`) => `boolean`
-
-##### Returns
-
-`void`
 
 ***
 
@@ -511,64 +383,6 @@ Sets the items in the editor.
 [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>[]
 
 The combobox items to set.
-
-##### Returns
-
-`void`
-
-***
-
-### props
-
-#### Get Signature
-
-> **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Returns the widget's props/options.
-
-##### Returns
-
-[`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`props`](EditorWidget.md#props)
-
-***
-
-### readOnly
-
-#### Get Signature
-
-> **get** **readOnly**(): `boolean`
-
-Returns whether the editor is read-only.
-
-##### Returns
-
-`boolean`
-
-True when read-only.
-
-#### Set Signature
-
-> **set** **readOnly**(`value`): `void`
-
-Sets whether the editor is read-only.
-
-##### Parameters
-
-###### value
-
-`boolean`
-
-##### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`readOnly`](EditorWidget.md#readonly)
 
 ***
 
@@ -608,7 +422,7 @@ The selected items.
 
 #### Get Signature
 
-> **get** **selectionLoadState**(): `"error"` \| `"loading"` \| `"idle"`
+> **get** **selectionLoadState**(): `"idle"` \| `"loading"` \| `"error"`
 
 Returns the current state of the initial selection load.
 "idle" means there is no pending or failed load. It does not guarantee
@@ -616,7 +430,7 @@ that an item is currently selected.
 
 ##### Returns
 
-`"error"` \| `"loading"` \| `"idle"`
+`"idle"` \| `"loading"` \| `"error"`
 
 ***
 
@@ -633,24 +447,6 @@ Returns the display text of the current selection.
 `string`
 
 The comma-joined display text of the selected item(s).
-
-***
-
-### usesDeferredInit
-
-#### Get Signature
-
-> **get** `protected` **usesDeferredInit**(): `boolean`
-
-Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`usesDeferredInit`](EditorWidget.md#usesdeferredinit)
 
 ***
 
@@ -682,10 +478,6 @@ Sets the current value.
 
 The single value to set.
 
-##### Returns
-
-`void`
-
 ***
 
 ### values
@@ -716,10 +508,6 @@ Sets the current values.
 
 The array of selected values to set.
 
-##### Returns
-
-`void`
-
 ## Methods
 
 ### abortPendingQuery()
@@ -731,22 +519,6 @@ Aborts any pending search query.
 #### Returns
 
 `void`
-
-***
-
-### addCssClass()
-
-> `protected` **addCssClass**(): `void`
-
-Adds the widget's CSS class to its DOM node.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`addCssClass`](EditorWidget.md#addcssclass)
 
 ***
 
@@ -834,94 +606,6 @@ Whether the option is disabled.
 
 ***
 
-### addValidationRule()
-
-#### Call Signature
-
-> **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-###### uniqueName?
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`addValidationRule`](EditorWidget.md#addvalidationrule)
-
-#### Call Signature
-
-> **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### uniqueName
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`addValidationRule`](EditorWidget.md#addvalidationrule)
-
-***
-
-### afterRender()
-
-> `protected` **afterRender**(`callback`): `void`
-
-Queues a callback to run after the widget's contents are rendered.
-
-#### Parameters
-
-##### callback
-
-() => `void`
-
-The callback to run after rendering.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`afterRender`](EditorWidget.md#afterrender)
-
-***
-
 ### allowClear()
 
 > `protected` **allowClear**(): `boolean`
@@ -979,38 +663,6 @@ A promise resolving to the search result.
 
 ***
 
-### byId()
-
-> `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-A [Fluent](../functions/Fluent.md) wrapper for the matching element.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`byId`](EditorWidget.md#byid)
-
-***
-
 ### cascadeItems()
 
 > `protected` **cascadeItems**(`items`): `TItem`[]
@@ -1030,55 +682,6 @@ The items to filter.
 `TItem`[]
 
 The filtered items.
-
-***
-
-### change()
-
-> **change**(`handler`): `void`
-
-Registers a `change` handler on the widget's DOM node.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`change`](EditorWidget.md#change)
-
-***
-
-### changeSelect2()
-
-> **changeSelect2**(`handler`): `void`
-
-Registers a `change` handler that ignores changes originating from
-combobox setting values.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`changeSelect2`](EditorWidget.md#changeselect2)
 
 ***
 
@@ -1114,26 +717,6 @@ Callback invoked with the created dialog.
 
 ***
 
-### deferredInit()
-
-> `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
-
-Does the initialization of a widget that defers it (see [isDeferredInit](Widget.md#isdeferredinit)), once, when [init](#init) or
-[initAsync](#initasync) is called after all its constructors are done. The base classes initialize what their
-constructors would, e.g. the contents, the form or the columns, and a subclass does the work its constructor
-would do after `await super.deferredInit()`, which may wait too. The part before its first await runs at once,
-so a widget that is made and inited has its contents.
-
-#### Returns
-
-`void` \| `PromiseLike`\<`void`\>
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`deferredInit`](EditorWidget.md#deferredinit)
-
-***
-
 ### destroy()
 
 > **destroy**(): `void`
@@ -1146,7 +729,7 @@ Disposes the combobox, unbinds the cascade link and delegates to the base destro
 
 #### Overrides
 
-[`EditorWidget`](EditorWidget.md).[`destroy`](EditorWidget.md#destroy)
+[`Widget`](Widget.md).[`destroy`](Widget.md#destroy)
 
 ***
 
@@ -1214,41 +797,9 @@ The filtered items.
 
 ***
 
-### findById()
-
-> `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-`TElement`
-
-The matching element, or null if not found.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`findById`](EditorWidget.md#findbyid)
-
-***
-
 ### formatCheckListContent()
 
-> `protected` **formatCheckListContent**(`item`, `query`): `string` \| `Element` \| `DocumentFragment` \| `SVGElement`
+> `protected` **formatCheckListContent**(`item`, `query`): `string` \| `DocumentFragment` \| `Element` \| `SVGElement`
 
 Renders the icon of an item, when it has one, and its text, which the matching part of the search is marked in.
 
@@ -1264,7 +815,7 @@ Renders the icon of an item, when it has one, and its text, which the matching p
 
 #### Returns
 
-`string` \| `Element` \| `DocumentFragment` \| `SVGElement`
+`string` \| `DocumentFragment` \| `Element` \| `SVGElement`
 
 ***
 
@@ -1403,13 +954,13 @@ The filter value.
 
 ### get\_itemByKey()
 
-> `protected` **get\_itemByKey**(): `object`
+> `protected` **get\_itemByKey**(): \{ \[`key`: `string`\]: [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>; \}
 
 Returns the item-by-id map.
 
 #### Returns
 
-`object`
+\{ \[`key`: `string`\]: [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>; \}
 
 The item map.
 
@@ -1545,7 +1096,7 @@ Combobox options.
 
 ### getCreateSearchChoice()
 
-> **getCreateSearchChoice**(`getName`): (`s`, `results?`) => `object`
+> **getCreateSearchChoice**(`getName`): (`s`, `results?`) => \{ `id`: `string`; `text`: `string`; \}
 
 Returns a callback that creates a search choice for a term.
 
@@ -1559,9 +1110,9 @@ Optional callback to get the name of an item.
 
 #### Returns
 
-The search choice callback.
+(`s`, `results?`) => \{ `id`: `string`; `text`: `string`; \}
 
-> (`s`, `results?`): `object`
+The search choice callback.
 
 ##### Parameters
 
@@ -1572,36 +1123,6 @@ The search choice callback.
 ###### results?
 
 [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`TItem`\>[]
-
-##### Returns
-
-`object`
-
-###### id
-
-> **id**: `string`
-
-###### text
-
-> **text**: `string`
-
-***
-
-### getCssClass()
-
-> `protected` **getCssClass**(): `string`
-
-Returns the CSS class(es) applied to the widget's DOM node.
-
-#### Returns
-
-`string`
-
-The space-separated CSS class string.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`getCssClass`](EditorWidget.md#getcssclass)
 
 ***
 
@@ -1615,44 +1136,6 @@ lookup can also tell in its script.
 #### Returns
 
 `string`
-
-***
-
-### getCustomAttribute()
-
-> `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Returns a custom attribute applied to the widget's type.
-
-#### Type Parameters
-
-##### TAttr
-
-`TAttr` *extends* [`CustomAttribute`](CustomAttribute.md)
-
-#### Parameters
-
-##### attrType
-
-(...`args`) => `TAttr`
-
-The attribute type to look up.
-
-##### inherit
-
-`boolean` = `true`
-
-Whether to search inherited types; defaults to true.
-
-#### Returns
-
-`TAttr`
-
-The matching attribute, or null.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`getCustomAttribute`](EditorWidget.md#getcustomattribute)
 
 ***
 
@@ -1709,24 +1192,6 @@ The target object.
 #### Implementation of
 
 [`IGetEditValue`](IGetEditValue.md).[`getEditValue`](IGetEditValue.md#geteditvalue)
-
-***
-
-### getGridField()
-
-> **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns the closest `.field` element containing the widget's DOM node.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-A [Fluent](../functions/Fluent.md) wrapper for the grid field.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`getGridField`](EditorWidget.md#getgridfield)
 
 ***
 
@@ -1855,45 +1320,6 @@ True when async.
 
 ***
 
-### init()
-
-> **init**(): `this`
-
-Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
-later, see [initAsync](#initasync); others are initialized by their constructors already.
-
-#### Returns
-
-`this`
-
-This widget instance.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`init`](EditorWidget.md#init)
-
-***
-
-### initAsync()
-
-> **initAsync**(): `Promise`\<`ComboboxEditor`\<`P`, `TItem`\>\>
-
-Initializes the widget once and waits until it is initialized: one that defers its initialization (see
-[isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
-constructors.
-
-#### Returns
-
-`Promise`\<`ComboboxEditor`\<`P`, `TItem`\>\>
-
-A promise of this widget, which is rejected when its initialization fails.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`initAsync`](EditorWidget.md#initasync)
-
-***
-
 ### initNewEntity()
 
 > `protected` **initNewEntity**(`entity`): `void`
@@ -1914,24 +1340,6 @@ The new entity.
 
 ***
 
-### initNow()
-
-> `protected` **initNow**(): `boolean`
-
-Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
-initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
-[initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`initNow`](EditorWidget.md#initnow)
-
-***
-
 ### inplaceCreateClick()
 
 > `protected` **inplaceCreateClick**(`e`): `void`
@@ -1949,22 +1357,6 @@ The click event.
 #### Returns
 
 `void`
-
-***
-
-### internalRenderContents()
-
-> **internalRenderContents**(): `void`
-
-Renders the widget's contents and runs any queued after-render callbacks.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`internalRenderContents`](EditorWidget.md#internalrendercontents)
 
 ***
 
@@ -2115,24 +1507,6 @@ Whether values that are not in the list are kept, see [ComboboxCommonOptions.kee
 
 ***
 
-### legacyTemplateRender()
-
-> `protected` **legacyTemplateRender**(): `boolean`
-
-Renders the widget from a legacy `getTemplate` string, if defined.
-
-#### Returns
-
-`boolean`
-
-True if a legacy template was rendered.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`legacyTemplateRender`](EditorWidget.md#legacytemplaterender)
-
-***
-
 ### localizeItemText()
 
 > `protected` **localizeItemText**(`text`, `source?`): `string`
@@ -2146,7 +1520,7 @@ or an empty text is no text, which the styles show as an empty cell, not as a mi
 
 ##### text
 
-`string`
+`string` \| `null` \| `undefined`
 
 ##### source?
 
@@ -2182,7 +1556,7 @@ The combobox item.
 
 ### mapItems()
 
-> `protected` **mapItems**(`items`): [`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
+> `protected` **mapItems**(`items`): [`ComboboxItem`](../interfaces/ComboboxItem.md)[]
 
 Maps a list of items to combobox items.
 
@@ -2196,7 +1570,7 @@ The items.
 
 #### Returns
 
-[`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
+[`ComboboxItem`](../interfaces/ComboboxItem.md)[]
 
 The combobox items.
 
@@ -2226,42 +1600,6 @@ Shows the selection again after the texts of the items are changed.
 
 ***
 
-### render()
-
-> **render**(): `any`
-
-Returns the main element for this widget or the document fragment.
-As widgets may get their elements from props unlike regular JSX widgets, 
-this method should not be overridden. Override renderContents() instead.
-
-#### Returns
-
-`any`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`render`](EditorWidget.md#render)
-
-***
-
-### renderContents()
-
-> `protected` **renderContents**(): `any`
-
-Renders the widget's contents. Override this to provide custom content.
-
-#### Returns
-
-`any`
-
-The rendered contents.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`renderContents`](EditorWidget.md#rendercontents)
-
-***
-
 ### renderSelectionSummary()
 
 > `protected` **renderSelectionSummary**(`items`, `container`): `void`
@@ -2273,7 +1611,7 @@ the placeholder of the editor, with [ComboboxCommonOptions.placeholderIcon](../i
 
 ##### items
 
-[`ComboboxItem`](../interfaces/ComboboxItem.md)\<`any`\>[]
+[`ComboboxItem`](../interfaces/ComboboxItem.md)[]
 
 ##### container
 
@@ -2555,49 +1893,6 @@ The edit dialog.
 
 ***
 
-### syncOrAsyncThen()
-
-> `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Runs a method synchronously or asynchronously depending on the widget's
-`useAsync` flag, then invokes a continuation.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-#### Parameters
-
-##### syncMethod
-
-() => `T`
-
-The synchronous method to run.
-
-##### asyncMethod
-
-() => `PromiseLike`\<`T`\>
-
-The asynchronous method to run.
-
-##### then
-
-(`v`) => `void`
-
-The continuation invoked with the result.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`syncOrAsyncThen`](EditorWidget.md#syncorasyncthen)
-
-***
-
 ### updateItems()
 
 > `protected` **updateItems**(): `void`
@@ -2622,24 +1917,6 @@ Whether the editor shows a multiple selection as a checklist, see [ComboboxCommo
 
 ***
 
-### useIdPrefix()
-
-> `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-Returns an id prefix helper for resolving child element ids.
-
-#### Returns
-
-[`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id prefix.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`useIdPrefix`](EditorWidget.md#useidprefix)
-
-***
-
 ### useInplaceAdd()
 
 > `protected` **useInplaceAdd**(): `boolean`
@@ -2651,43 +1928,6 @@ Whether in-place add is enabled.
 `boolean`
 
 True when enabled.
-
-***
-
-### create()
-
-> `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Creates a widget instance from the given params, appending its element to
-the container and invoking the init/init callbacks.
-
-#### Type Parameters
-
-##### TWidget
-
-`TWidget` *extends* [`Widget`](Widget.md)\<`P`\>
-
-##### P
-
-`P`
-
-#### Parameters
-
-##### params
-
-[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TWidget`, `P`\>
-
-The widget creation params.
-
-#### Returns
-
-`TWidget`
-
-The created widget instance.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`create`](EditorWidget.md#create)
 
 ***
 
@@ -2705,7 +1945,7 @@ The hidden input element.
 
 #### Overrides
 
-[`EditorWidget`](EditorWidget.md).[`createDefaultElement`](EditorWidget.md#createdefaultelement)
+[`Widget`](Widget.md).[`createDefaultElement`](Widget.md#createdefaultelement)
 
 ***
 
@@ -2747,139 +1987,8 @@ The search term.
 
 The filtered items.
 
-***
+## Inherited Members
 
-### getWidgetName()
+From [`EditorWidget`](EditorWidget.md): [`readOnly`](EditorWidget.md#readonly)
 
-> `static` **getWidgetName**(`type`): `string`
-
-Returns the widget name for a type, used for association and unique names.
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-#### Returns
-
-`string`
-
-The widget name.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`getWidgetName`](EditorWidget.md#getwidgetname)
-
-***
-
-### isDeferredInit()
-
-> `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
-[initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
-(see Attributes.deferInit) of the type or a base class says, `true` for a class that overrides
-[deferredInit](#deferredinit), else as [defaultDeferInit](Widget.md#defaultdeferinit) says. It throws when the type and its base classes say
-conflicting things, e.g. a class has `false` but overrides [deferredInit](#deferredinit).
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-##### requested?
-
-`boolean`
-
-Whether the creator of the widget asks for it, see WidgetProps.deferInit, which counts
-only for a class whose own attribute says `"optional"`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`isDeferredInit`](EditorWidget.md#isdeferredinit)
-
-***
-
-### registerClass()
-
-> `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Registers this type as a class with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-The class type info.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`registerClass`](EditorWidget.md#registerclass)
-
-***
-
-### registerEditor()
-
-> `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Registers this type as an editor with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-The editor type info.
-
-#### Inherited from
-
-[`EditorWidget`](EditorWidget.md).[`registerEditor`](EditorWidget.md#registereditor)
+From [`Widget`](Widget.md): [`addCssClass`](Widget.md#addcssclass), [`addValidationRule`](Widget.md#addvalidationrule), [`afterRender`](Widget.md#afterrender), [`byId`](Widget.md#byid), [`change`](Widget.md#change), [`changeSelect2`](Widget.md#changeselect2), [`deferredInit`](Widget.md#deferredinit), [`element`](Widget.md#element), [`findById`](Widget.md#findbyid), [`getCssClass`](Widget.md#getcssclass), [`getCustomAttribute`](Widget.md#getcustomattribute), [`getGridField`](Widget.md#getgridfield), [`idPrefix`](Widget.md#idprefix), [`init`](Widget.md#init), [`initAsync`](Widget.md#initasync), [`initialized`](Widget.md#initialized), [`initNow`](Widget.md#initnow), [`internalRenderContents`](Widget.md#internalrendercontents), [`legacyTemplateRender`](Widget.md#legacytemplaterender), [`options`](Widget.md#options), [`props`](Widget.md#props), [`render`](Widget.md#render), [`renderContents`](Widget.md#rendercontents), [`syncOrAsyncThen`](Widget.md#syncorasyncthen), [`uniqueName`](Widget.md#uniquename), [`useIdPrefix`](Widget.md#useidprefix), [`usesDeferredInit`](Widget.md#usesdeferredinit), [`create`](Widget.md#create), [`defaultDeferInit`](Widget.md#defaultdeferinit), [`getWidgetName`](Widget.md#getwidgetname), [`isComponent`](Widget.md#iscomponent), [`isDeferredInit`](Widget.md#isdeferredinit), [`registerClass`](Widget.md#registerclass), [`registerEditor`](Widget.md#registereditor)

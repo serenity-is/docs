@@ -44,7 +44,7 @@ that does the same. The default is `DataGrid.defaultOptions.hideRefreshWithPager
 
 ### titleElement?
 
-> `optional` **titleElement**: `string` \| `HTMLElement` \| (`title`) => `void`
+> `optional` **titleElement**: `HTMLElement` \| `string` \| ((`title`) => `void`)
 
 Where the title of the grid goes: an element or a selector it is appended to, or a callback that receives
 the title element (`div.grid-title`) to place it. A title the callback leaves detached is not shown, while

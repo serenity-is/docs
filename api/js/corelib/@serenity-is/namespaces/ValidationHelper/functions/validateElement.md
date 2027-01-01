@@ -13,9 +13,9 @@ No-ops if no validator is attached to the element's form.
 
 ### elem
 
-The element (or array-like wrapper) to validate.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The element (or array-like wrapper) to validate.
 
 ## Returns
 

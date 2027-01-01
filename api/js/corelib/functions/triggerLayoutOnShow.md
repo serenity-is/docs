@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / triggerLayoutOnShow
 
-# ~~Function: triggerLayoutOnShow()~~
+# Function: ~~triggerLayoutOnShow()~~
 
 > **triggerLayoutOnShow**(`element`): `void`
 
@@ -12,9 +12,9 @@ Triggers a `layout` event each time the element becomes visible.
 
 ### element
 
-Target element or array-like collection (first element is used). No-op if the element is missing.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used). No-op if the element is missing.
 
 ## Returns
 

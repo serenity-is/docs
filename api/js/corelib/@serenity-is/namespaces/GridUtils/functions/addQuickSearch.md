@@ -13,11 +13,23 @@ class when it does not search the view by itself, e.g. as it has a `search` opti
 
 ### options
 
+`object`
+
 The quick search options.
 
-#### beforeSearch?
+#### beforeSearch()?
 
 (`args`) => `void`
+
+##### Parameters
+
+###### args
+
+[`QuickSearchArgs`](../../../../interfaces/QuickSearchArgs.md)
+
+##### Returns
+
+`void`
 
 #### container
 
@@ -27,9 +39,19 @@ The quick search options.
 
 [`QuickSearchField`](../../../../interfaces/QuickSearchField.md)[]
 
-#### search?
+#### search()?
 
 (`args`) => `void`
+
+##### Parameters
+
+###### args
+
+[`QuickSearchArgs`](../../../../interfaces/QuickSearchArgs.md)
+
+##### Returns
+
+`void`
 
 #### view?
 

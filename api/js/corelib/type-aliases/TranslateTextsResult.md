@@ -16,20 +16,22 @@ Result returned by [TranslationConfig.translateTexts](../variables/TranslationCo
 
 An array of resulting translations
 
-#### TargetLanguageID?
+#### Type Declaration
 
-> `optional` **TargetLanguageID**: `string`
+##### TargetLanguageID?
+
+`string`
 
 The target language ID
 
-#### TextKey?
+##### TextKey?
 
-> `optional` **TextKey**: `string`
+`string`
 
 The text key that was translated
 
-#### TranslatedText?
+##### TranslatedText?
 
-> `optional` **TranslatedText**: `string`
+`string`
 
 The translated text

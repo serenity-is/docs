@@ -2,7 +2,7 @@
 
 # Function: isWritableSignal()
 
-> **isWritableSignal**\<`T`\>(`obj`): `obj is Signal<T>`
+> **isWritableSignal**\<`T`\>(`obj`): `obj` is [`Signal`](../interfaces/Signal.md)\<`T`\>
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -25,6 +25,6 @@ The object to check.
 
 ## Returns
 
-`obj is Signal<T>`
+`obj` is [`Signal`](../interfaces/Signal.md)\<`T`\>
 
 `true` if the object is a writable signal.

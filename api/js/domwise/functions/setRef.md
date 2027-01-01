@@ -24,9 +24,9 @@ Type of the node/value being assigned.
 
 ### ref
 
-Target `RefObject`, callback, or `null`/`undefined`.
+[`Ref`](../type-aliases/Ref.md)\<`T`\> \| `undefined`
 
-[`Ref`](../type-aliases/Ref.md)\<`T`\> | `undefined`
+Target `RefObject`, callback, or `null`/`undefined`.
 
 ### current
 

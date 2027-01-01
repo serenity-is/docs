@@ -22,7 +22,7 @@ Whether this is the after phase of the operation.
 
 ### automaticRestore?
 
-> `readonly` `optional` **automaticRestore**: `boolean`
+> `optional` `readonly` **automaticRestore**: `boolean`
 
 True when restoring the user's personal settings from storage, e.g. on startup, where unset restore options get their defaults after the event.
 
@@ -38,7 +38,7 @@ True after restoring when a revision mismatch discarded the saved column layout.
 
 ### columnResized?
 
-> `readonly` `optional` **columnResized**: `boolean`
+> `optional` `readonly` **columnResized**: `boolean`
 
 True when persistence was triggered by a column resize.
 
@@ -49,18 +49,6 @@ True when persistence was triggered by a column resize.
 > `optional` **columnWidthsRestored**: `boolean`
 
 True after restoring when at least one saved column width was applied.
-
-***
-
-### dataGrid
-
-> **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
-
-The data grid that raised the event.
-
-#### Inherited from
-
-[`DataGridEvent`](DataGridEvent.md).[`dataGrid`](DataGridEvent.md#datagrid)
 
 ***
 
@@ -109,3 +97,7 @@ True while the grid is restoring settings.
 > **settings**: [`PersistedGridSettings`](PersistedGridSettings.md)
 
 Settings being persisted or restored.
+
+## Inherited Members
+
+From [`DataGridEvent`](DataGridEvent.md): [`dataGrid`](DataGridEvent.md#datagrid)

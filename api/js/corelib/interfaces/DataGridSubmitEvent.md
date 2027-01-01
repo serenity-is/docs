@@ -18,14 +18,6 @@ Event raised to determine whether the grid view submit should proceed.
 
 When true, the submit is cancelled.
 
-***
+## Inherited Members
 
-### dataGrid
-
-> **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
-
-The data grid that raised the event.
-
-#### Inherited from
-
-[`DataGridEvent`](DataGridEvent.md).[`dataGrid`](DataGridEvent.md#datagrid)
+From [`DataGridEvent`](DataGridEvent.md): [`dataGrid`](DataGridEvent.md#datagrid)

@@ -211,11 +211,11 @@ The first and the last navigable cell, both `null` when there is none.
 
 ##### first
 
-> **first**: `number`
+`number`
 
 ##### last
 
-> **last**: `number`
+`number`
 
 ***
 
@@ -281,11 +281,11 @@ on the row of the group, so that the group cell spans the rest of the row).
 
 ##### cell
 
-> **cell**: `number`
+`number`
 
 ##### colspan
 
-> **colspan**: `number` \| `"*"`
+`number` \| `"*"`
 
 ***
 

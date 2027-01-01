@@ -14,9 +14,11 @@ Validates that the typeInfo exists and has a `typeName`.
 
 ### type
 
+`object`
+
 Class / interface object carrying `[Symbol.typeInfo]` and a `name` property.
 
-#### [typeInfo]
+#### \[Symbol.typeInfo\]
 
 [`TypeInfo`](../type-aliases/TypeInfo.md)\<`any`\>
 

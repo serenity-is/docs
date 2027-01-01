@@ -117,7 +117,7 @@ Layout host providing grid state, signals and refs.
 
 ### reorderViewColumns()?
 
-> `optional` **reorderViewColumns**(`viewCols`, `refs`): [`Column`](Column.md)\<`any`\>[]
+> `optional` **reorderViewColumns**(`viewCols`, `refs`): [`Column`](Column.md)[]
 
 Optionally reorders the visible columns before they are laid out.
 May be called before [LayoutEngine.init](#init) during early option setup.
@@ -126,7 +126,7 @@ May be called before [LayoutEngine.init](#init) during early option setup.
 
 ##### viewCols
 
-[`Column`](Column.md)\<`any`\>[]
+[`Column`](Column.md)[]
 
 Current visible columns in display order.
 
@@ -138,6 +138,6 @@ Mutable layout refs whose config may be updated.
 
 #### Returns
 
-[`Column`](Column.md)\<`any`\>[]
+[`Column`](Column.md)[]
 
 Reordered columns, or `null` when no reorder is needed.

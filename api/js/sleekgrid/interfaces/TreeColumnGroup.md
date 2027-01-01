@@ -26,56 +26,12 @@ The columns, and the groups, under this group.
 
 ***
 
-### headerCssClass?
-
-> `optional` **headerCssClass**: `string`
-
-CSS class(es) applied to the header cell of the group.
-
-#### Inherited from
-
-[`ColumnGroup`](ColumnGroup.md).[`headerCssClass`](ColumnGroup.md#headercssclass)
-
-***
-
-### id?
-
-> `optional` **id**: `string`
-
-Identifies the group, its `name` by default. Adjacent columns are under the same header when their groups have the same id.
-
-#### Inherited from
-
-[`ColumnGroup`](ColumnGroup.md).[`id`](ColumnGroup.md#id)
-
-***
-
-### name?
-
-> `optional` **name**: `string`
-
-The title of the group.
-
-#### Inherited from
-
-[`ColumnGroup`](ColumnGroup.md).[`name`](ColumnGroup.md#name)
-
-***
-
-### toolTip?
-
-> `optional` **toolTip**: `string`
-
-Tooltip of the header cell of the group.
-
-#### Inherited from
-
-[`ColumnGroup`](ColumnGroup.md).[`toolTip`](ColumnGroup.md#tooltip)
-
-***
-
 ### visible?
 
 > `optional` **visible**: `boolean`
 
 Whether the columns of the group are included in [TreeColumns.visibleColumns](../classes/TreeColumns.md#visiblecolumns), `true` by default.
+
+## Inherited Members
+
+From [`ColumnGroup`](ColumnGroup.md): [`headerCssClass`](ColumnGroup.md#headercssclass), [`id`](ColumnGroup.md#id), [`name`](ColumnGroup.md#name), [`toolTip`](ColumnGroup.md#tooltip)

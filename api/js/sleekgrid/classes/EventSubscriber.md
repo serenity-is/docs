@@ -8,16 +8,6 @@ Aggregates subscriptions across multiple emitters and allows bulk unsubscribe.
 Useful for plugins/components that subscribe to many grid events and need
 a single `unsubscribeAll()` on destroy.
 
-## Constructors
-
-### Constructor
-
-> **new EventSubscriber**(): `EventSubscriber`
-
-#### Returns
-
-`EventSubscriber`
-
 ## Methods
 
 ### subscribe()

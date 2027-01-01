@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [Decorators](../README.md) / element
 
-# ~~Function: element()~~
+# Function: ~~element()~~
 
 > **element**(`value`): (`target`, `_context?`) => `void`
 
@@ -18,9 +18,9 @@ Tag name for the widget root element (e.g. `"div"`).
 
 ## Returns
 
-Class decorator.
+(`target`, `_context?`) => `void`
 
-> (`target`, `_context?`): `void`
+Class decorator.
 
 ### Parameters
 
@@ -31,10 +31,6 @@ Class decorator.
 #### \_context?
 
 `any`
-
-### Returns
-
-`void`
 
 ## Deprecated
 

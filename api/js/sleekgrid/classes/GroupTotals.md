@@ -11,6 +11,10 @@ so they can store computed data that is later accessed by group-totals formatter
 
 - [`NonDataRow`](NonDataRow.md)
 
+## Implements
+
+- [`IGroupTotals`](../interfaces/IGroupTotals.md)\<`TEntity`\>
+
 ## Type Parameters
 
 ### TEntity
@@ -18,24 +22,6 @@ so they can store computed data that is later accessed by group-totals formatter
 `TEntity` = `any`
 
 Row item type.
-
-## Implements
-
-- [`IGroupTotals`](../interfaces/IGroupTotals.md)\<`TEntity`\>
-
-## Constructors
-
-### Constructor
-
-> **new GroupTotals**\<`TEntity`\>(): `GroupTotals`\<`TEntity`\>
-
-#### Returns
-
-`GroupTotals`\<`TEntity`\>
-
-#### Inherited from
-
-[`NonDataRow`](NonDataRow.md).[`constructor`](NonDataRow.md#constructor)
 
 ## Properties
 
@@ -48,23 +34,6 @@ Marker identifying this row as a group-totals row.
 #### Implementation of
 
 [`IGroupTotals`](../interfaces/IGroupTotals.md).[`__groupTotals`](../interfaces/IGroupTotals.md#__grouptotals)
-
-***
-
-### \_\_nonDataRow
-
-> **\_\_nonDataRow**: `boolean` = `true`
-
-Marker flag used at runtime to identify non-data rows.
-Checked by the grid and `DataView` to skip data-specific handling.
-
-#### Implementation of
-
-[`IGroupTotals`](../interfaces/IGroupTotals.md).[`__nonDataRow`](../interfaces/IGroupTotals.md#__nondatarow)
-
-#### Inherited from
-
-[`NonDataRow`](NonDataRow.md).[`__nonDataRow`](NonDataRow.md#__nondatarow)
 
 ***
 
@@ -138,3 +107,7 @@ Per-field sum values computed by aggregators.
 #### Implementation of
 
 [`IGroupTotals`](../interfaces/IGroupTotals.md).[`sum`](../interfaces/IGroupTotals.md#sum)
+
+## Inherited Members
+
+From [`NonDataRow`](NonDataRow.md): [`__nonDataRow`](NonDataRow.md#__nondatarow)

@@ -2,29 +2,11 @@
 
 # Function: on()
 
-Adds an event listener (implementation).
-
-## Param
-
-Target element to listen on.
-
-## Param
-
-Event type; may include a `.namespace` suffix.
-
-## Param
-
-Event listener or selector when delegating.
-
-## Param
-
-Delegated handler when `handler` is a selector.
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 ## Call Signature
 
 > **on**\<`K`\>(`element`, `type`, `listener`): `void`
-
-Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Adds an event listener, with optional delegation and namespace support.
 
@@ -50,7 +32,7 @@ Event type; may include a `.namespace` suffix (e.g. `"click.myNs"`).
 
 #### listener
 
-(`this`, `ev`) => `any`
+(`ev`) => `any`
 
 Callback to invoke when the event fires.
 

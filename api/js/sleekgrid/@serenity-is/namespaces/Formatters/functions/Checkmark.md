@@ -1,6 +1,6 @@
 [@serenity-is/sleekgrid](../../../../README.md) / [Formatters](../README.md) / Checkmark
 
-# ~~Function: Checkmark()~~
+# Function: Checkmark()
 
 > **Checkmark**(`_row`, `_cell`, `value`): [`FormatterResult`](../../../../type-aliases/FormatterResult.md)
 

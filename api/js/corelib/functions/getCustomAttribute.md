@@ -2,7 +2,7 @@
 
 # Function: getCustomAttribute()
 
-> **getCustomAttribute**\<`TAttr`\>(`type`, `attrType`, `inherit`): `TAttr`
+> **getCustomAttribute**\<`TAttr`\>(`type`, `attrType`, `inherit?`): `TAttr`
 
 Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
@@ -24,11 +24,11 @@ Type to get the attribute from
 
 ### attrType
 
-(...`args`) => `TAttr`
+\{ new (...`args`): `TAttr`; \}
 
 Attribute type to get
 
-### inherit
+### inherit?
 
 `boolean` = `true`
 

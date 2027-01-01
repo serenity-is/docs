@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../README.md) / padLeft
 
-# ~~Function: padLeft()~~
+# Function: ~~padLeft()~~
 
-> **padLeft**(`s`, `len`, `ch`): `any`
+> **padLeft**(`s`, `len`, `ch?`): `any`
 
 Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
@@ -12,9 +12,9 @@ Pads the string representation of `s` on the left to reach `len` characters.
 
 ### s
 
-The value to pad; `null`/`undefined` is treated as an empty string.
+`string` \| `number`
 
-`string` | `number`
+The value to pad; `null`/`undefined` is treated as an empty string.
 
 ### len
 
@@ -22,7 +22,7 @@ The value to pad; `null`/`undefined` is treated as an empty string.
 
 The desired total length after padding.
 
-### ch
+### ch?
 
 `string` = `' '`
 

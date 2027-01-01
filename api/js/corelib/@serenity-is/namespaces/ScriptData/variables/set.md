@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [ScriptData](../README.md) / set
 
-# ~~Variable: set()~~
+# Variable: ~~set()~~
 
 > `const` **set**: (`name`, `value`) => `void` = `setScriptData`
 

@@ -2,11 +2,11 @@
 
 # Function: jsx()
 
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
+
 ## Call Signature
 
 > **jsx**\<`THtmlTag`, `TElement`\>(`type`, `props?`): `TElement`
-
-Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Creates a JSX element. This is the automatic JSX factory used by the
 compiler (imported as `jsx` and `jsxs`). Handles HTML/SVG/MathML elements
@@ -26,11 +26,11 @@ Unlike [createElement](createElement.md) / `h`, children are expected inside `pr
 
 #### THtmlTag
 
-`THtmlTag` *extends* `"object"` \| `"map"` \| `"search"` \| `"link"` \| `"small"` \| `"sub"` \| `"sup"` \| `"dialog"` \| `"a"` \| `"abbr"` \| `"address"` \| `"area"` \| `"article"` \| `"aside"` \| `"audio"` \| `"b"` \| `"base"` \| `"bdi"` \| `"bdo"` \| `"blockquote"` \| `"body"` \| `"br"` \| `"button"` \| `"canvas"` \| `"caption"` \| `"cite"` \| `"code"` \| `"col"` \| `"colgroup"` \| `"data"` \| `"datalist"` \| `"dd"` \| `"del"` \| `"details"` \| `"dfn"` \| `"div"` \| `"dl"` \| `"dt"` \| `"em"` \| `"embed"` \| `"fieldset"` \| `"figcaption"` \| `"figure"` \| `"footer"` \| `"form"` \| `"h1"` \| `"h2"` \| `"h3"` \| `"h4"` \| `"h5"` \| `"h6"` \| `"head"` \| `"header"` \| `"hgroup"` \| `"hr"` \| `"html"` \| `"i"` \| `"iframe"` \| `"img"` \| `"input"` \| `"ins"` \| `"kbd"` \| `"label"` \| `"legend"` \| `"li"` \| `"main"` \| `"mark"` \| `"menu"` \| `"meta"` \| `"meter"` \| `"nav"` \| `"noscript"` \| `"ol"` \| `"optgroup"` \| `"option"` \| `"output"` \| `"p"` \| `"picture"` \| `"pre"` \| `"progress"` \| `"q"` \| `"rp"` \| `"rt"` \| `"ruby"` \| `"s"` \| `"samp"` \| `"script"` \| `"section"` \| `"select"` \| `"slot"` \| `"source"` \| `"span"` \| `"strong"` \| `"style"` \| `"summary"` \| `"table"` \| `"tbody"` \| `"td"` \| `"template"` \| `"textarea"` \| `"tfoot"` \| `"th"` \| `"thead"` \| `"time"` \| `"title"` \| `"tr"` \| `"track"` \| `"u"` \| `"ul"` \| `"var"` \| `"video"` \| `"wbr"`
+`THtmlTag` *extends* keyof `HTMLElementTagNameMap` & keyof [`HTMLElementTags`](../interfaces/HTMLElementTags.md)
 
 #### TElement
 
-`TElement` *extends* `HTMLLinkElement` \| `HTMLElement` \| `HTMLObjectElement` \| `HTMLMapElement` \| `HTMLDialogElement` \| `HTMLAnchorElement` \| `HTMLAreaElement` \| `HTMLAudioElement` \| `HTMLBaseElement` \| `HTMLQuoteElement` \| `HTMLBodyElement` \| `HTMLBRElement` \| `HTMLButtonElement` \| `HTMLCanvasElement` \| `HTMLTableCaptionElement` \| `HTMLTableColElement` \| `HTMLDataElement` \| `HTMLDataListElement` \| `HTMLModElement` \| `HTMLDetailsElement` \| `HTMLDivElement` \| `HTMLDListElement` \| `HTMLEmbedElement` \| `HTMLFieldSetElement` \| `HTMLFormElement` \| `HTMLHeadingElement` \| `HTMLHeadElement` \| `HTMLHRElement` \| `HTMLHtmlElement` \| `HTMLIFrameElement` \| `HTMLImageElement` \| `HTMLInputElement` \| `HTMLLabelElement` \| `HTMLLegendElement` \| `HTMLLIElement` \| `HTMLMenuElement` \| `HTMLMetaElement` \| `HTMLMeterElement` \| `HTMLOListElement` \| `HTMLOptGroupElement` \| `HTMLOptionElement` \| `HTMLOutputElement` \| `HTMLParagraphElement` \| `HTMLPictureElement` \| `HTMLPreElement` \| `HTMLProgressElement` \| `HTMLScriptElement` \| `HTMLSelectElement` \| `HTMLSlotElement` \| `HTMLSourceElement` \| `HTMLSpanElement` \| `HTMLStyleElement` \| `HTMLTableElement` \| `HTMLTableSectionElement` \| `HTMLTableCellElement` \| `HTMLTemplateElement` \| `HTMLTextAreaElement` \| `HTMLTimeElement` \| `HTMLTitleElement` \| `HTMLTableRowElement` \| `HTMLTrackElement` \| `HTMLUListElement` \| `HTMLVideoElement`
+`TElement` *extends* `HTMLElementTagNameMap`\[`THtmlTag`\]
 
 ### Parameters
 
@@ -42,7 +42,7 @@ HTML/SVG/MathML tag name or a component function/class.
 
 #### props?
 
-[`HTMLElementTags`](../interfaces/HTMLElementTags.md)\[`THtmlTag`\] & `Record`\<`` `data-${string}` ``, `string` \| `number`\>
+([`HTMLElementTags`](../interfaces/HTMLElementTags.md)\[`THtmlTag`\] & `Record`\<`DataKeys`, `string` \| `number`\>) \| `null`
 
 Attributes/props for the element. Children are read from `props.children`; may be `null`.
 
@@ -74,11 +74,11 @@ Unlike [createElement](createElement.md) / `h`, children are expected inside `pr
 
 #### TSVGTag
 
-`TSVGTag` *extends* `"symbol"` \| `"filter"` \| `"animate"` \| `"animateMotion"` \| `"animateTransform"` \| `"circle"` \| `"clipPath"` \| `"defs"` \| `"desc"` \| `"ellipse"` \| `"feBlend"` \| `"feColorMatrix"` \| `"feComponentTransfer"` \| `"feComposite"` \| `"feConvolveMatrix"` \| `"feDiffuseLighting"` \| `"feDisplacementMap"` \| `"feDistantLight"` \| `"feDropShadow"` \| `"feFlood"` \| `"feFuncA"` \| `"feFuncB"` \| `"feFuncG"` \| `"feFuncR"` \| `"feGaussianBlur"` \| `"feImage"` \| `"feMerge"` \| `"feMergeNode"` \| `"feMorphology"` \| `"feOffset"` \| `"fePointLight"` \| `"feSpecularLighting"` \| `"feSpotLight"` \| `"feTile"` \| `"feTurbulence"` \| `"foreignObject"` \| `"g"` \| `"image"` \| `"line"` \| `"linearGradient"` \| `"marker"` \| `"mask"` \| `"metadata"` \| `"mpath"` \| `"path"` \| `"pattern"` \| `"polygon"` \| `"polyline"` \| `"radialGradient"` \| `"rect"` \| `"set"` \| `"stop"` \| `"svg"` \| `"switch"` \| `"text"` \| `"textPath"` \| `"tspan"` \| `"use"` \| `"view"`
+`TSVGTag` *extends* keyof `SVGElementTagNameMap` & keyof [`SVGElementTags`](../interfaces/SVGElementTags.md)
 
 #### TElement
 
-`TElement` *extends* `SVGSymbolElement` \| `SVGFilterElement` \| `SVGAnimateElement` \| `SVGAnimateMotionElement` \| `SVGAnimateTransformElement` \| `SVGCircleElement` \| `SVGClipPathElement` \| `SVGDefsElement` \| `SVGDescElement` \| `SVGEllipseElement` \| `SVGFEBlendElement` \| `SVGFEColorMatrixElement` \| `SVGFEComponentTransferElement` \| `SVGFECompositeElement` \| `SVGFEConvolveMatrixElement` \| `SVGFEDiffuseLightingElement` \| `SVGFEDisplacementMapElement` \| `SVGFEDistantLightElement` \| `SVGFEDropShadowElement` \| `SVGFEFloodElement` \| `SVGFEFuncAElement` \| `SVGFEFuncBElement` \| `SVGFEFuncGElement` \| `SVGFEFuncRElement` \| `SVGFEGaussianBlurElement` \| `SVGFEImageElement` \| `SVGFEMergeElement` \| `SVGFEMergeNodeElement` \| `SVGFEMorphologyElement` \| `SVGFEOffsetElement` \| `SVGFEPointLightElement` \| `SVGFESpecularLightingElement` \| `SVGFESpotLightElement` \| `SVGFETileElement` \| `SVGFETurbulenceElement` \| `SVGForeignObjectElement` \| `SVGGElement` \| `SVGImageElement` \| `SVGLineElement` \| `SVGLinearGradientElement` \| `SVGMarkerElement` \| `SVGMaskElement` \| `SVGMetadataElement` \| `SVGMPathElement` \| `SVGPathElement` \| `SVGPatternElement` \| `SVGPolygonElement` \| `SVGPolylineElement` \| `SVGRadialGradientElement` \| `SVGRectElement` \| `SVGSetElement` \| `SVGStopElement` \| `SVGSVGElement` \| `SVGSwitchElement` \| `SVGTextElement` \| `SVGTextPathElement` \| `SVGTSpanElement` \| `SVGUseElement` \| `SVGViewElement`
+`TElement` *extends* `SVGElementTagNameMap`\[`TSVGTag`\]
 
 ### Parameters
 
@@ -90,7 +90,7 @@ HTML/SVG/MathML tag name or a component function/class.
 
 #### props?
 
-[`SVGElementTags`](../interfaces/SVGElementTags.md)\[`TSVGTag`\] & `Record`\<`` `data-${string}` ``, `string` \| `number`\>
+([`SVGElementTags`](../interfaces/SVGElementTags.md)\[`TSVGTag`\] & `Record`\<`DataKeys`, `string` \| `number`\>) \| `null`
 
 Attributes/props for the element. Children are read from `props.children`; may be `null`.
 
@@ -128,7 +128,7 @@ HTML/SVG/MathML tag name or a component function/class.
 
 #### props?
 
-[`ElementAttributes`](../interfaces/ElementAttributes.md)\<[`JSXElement`](../type-aliases/JSXElement.md)\> & `Record`\<`` `data-${string}` ``, `string` \| `number`\>
+([`ElementAttributes`](../interfaces/ElementAttributes.md)\<[`JSXElement`](../type-aliases/JSXElement.md)\> & `Record`\<`DataKeys`, `string` \| `number`\>) \| `null`
 
 Attributes/props for the element. Children are read from `props.children`; may be `null`.
 
@@ -160,7 +160,7 @@ Unlike [createElement](createElement.md) / `h`, children are expected inside `pr
 
 #### P
 
-`P` *extends* `object`
+`P` *extends* \{ \}
 
 #### TElement
 
@@ -176,9 +176,17 @@ HTML/SVG/MathML tag name or a component function/class.
 
 #### props?
 
-`P` & `object`
+`P` & `object` \| `null`
 
 Attributes/props for the element. Children are read from `props.children`; may be `null`.
+
+##### children?
+
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
+
+##### ref?
+
+[`Ref`](../type-aliases/Ref.md)\<`TElement`\>
 
 ### Returns
 

@@ -12,20 +12,12 @@ Arguments for rows changed events.
 
 ## Properties
 
-### dataView
-
-> **dataView**: [`IRemoteView`](IRemoteView.md)
-
-The data view that raised the event.
-
-#### Inherited from
-
-[`ArgsRemoteView`](ArgsRemoteView.md).[`dataView`](ArgsRemoteView.md#dataview)
-
-***
-
 ### rows
 
 > **rows**: `number`[]
 
 Indices of the rows that changed.
+
+## Inherited Members
+
+From [`ArgsRemoteView`](ArgsRemoteView.md): [`dataView`](ArgsRemoteView.md#dataview)

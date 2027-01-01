@@ -2,7 +2,7 @@
 
 # Function: createComponent()
 
-> **createComponent**(`host`, `context`): [`DialogAddonComponent`](../../../../interfaces/DialogAddonComponent.md)
+> **createComponent**(`host`, `context`): [`DialogAddonComponent`](../../../../interfaces/DialogAddonComponent.md) \| `null`
 
 Defined in: [src/ui/dialogs/dialogaddons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx)
 
@@ -20,6 +20,6 @@ Creates the component of an addon in a host element.
 
 ## Returns
 
-[`DialogAddonComponent`](../../../../interfaces/DialogAddonComponent.md)
+[`DialogAddonComponent`](../../../../interfaces/DialogAddonComponent.md) \| `null`
 
 The component, or null when it is not registered.

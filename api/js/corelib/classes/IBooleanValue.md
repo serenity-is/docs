@@ -7,21 +7,11 @@ Defined in: [src/interfaces/ibooleanvalue.ts](https://github.com/serenity-is/ser
 Type token for widgets/editors that expose a boolean value.
 Implement [IBooleanValue.get\_value](#get_value) / [IBooleanValue.set\_value](#set_value) and register with the interface type system.
 
-## Constructors
-
-### Constructor
-
-> **new IBooleanValue**(): `IBooleanValue`
-
-#### Returns
-
-`IBooleanValue`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

@@ -15,6 +15,8 @@ effect at once, as jsdom runs it asynchronously.
 
 ### opt?
 
+`object`
+
 pass `{ top: true }` to get the top window's history.
 
 #### top?

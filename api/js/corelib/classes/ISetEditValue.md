@@ -6,21 +6,11 @@ Defined in: [src/interfaces/iseteditvalue.ts](https://github.com/serenity-is/ser
 
 Type token for editors that can be populated from a source object.
 
-## Constructors
-
-### Constructor
-
-> **new ISetEditValue**(): `ISetEditValue`
-
-#### Returns
-
-`ISetEditValue`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

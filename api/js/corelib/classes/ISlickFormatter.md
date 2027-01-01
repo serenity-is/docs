@@ -7,19 +7,8 @@ Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/ma
 Marker interface for SleekGrid / DataGrid formatters.
 Formatters implementing this interface declare a `format(ctx)` method and are registered via [registerFormatter](../functions/registerFormatter.md) / [formatterTypeInfo](../functions/formatterTypeInfo.md).
 
-## Constructors
-
-### Constructor
-
-> **new ISlickFormatter**(): `ISlickFormatter`
-
-#### Returns
-
-`ISlickFormatter`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
-
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>

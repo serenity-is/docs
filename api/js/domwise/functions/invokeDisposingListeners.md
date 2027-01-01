@@ -22,6 +22,8 @@ Target whose disposing listeners should be invoked. No-op when falsy.
 
 ### opt?
 
+`object`
+
 Optional behavior flags.
 
 #### descendants?

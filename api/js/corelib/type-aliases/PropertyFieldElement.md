@@ -9,7 +9,7 @@ Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/ser
 A field element rendered by the property grid, augmented with the editor
 widget, its loading promise and the associated [PropertyItem](../interfaces/PropertyItem.md).
 
-## Type Declaration
+## Properties
 
 ### editorInitPromise?
 
@@ -17,17 +17,23 @@ widget, its loading promise and the associated [PropertyItem](../interfaces/Prop
 
 A promise that resolves when an editor that defers its initialization, see PropertyGridOptions.deferInit, is initialized.
 
+***
+
 ### editorPromise?
 
 > `optional` **editorPromise**: `PromiseLike`\<`void`\>
 
 A promise that resolves when the editor type finishes loading.
 
+***
+
 ### editorWidget?
 
 > `optional` **editorWidget**: [`Widget`](../classes/Widget.md)\<`any`\>
 
 The editor widget created for this field, once loaded.
+
+***
 
 ### propertyItem?
 

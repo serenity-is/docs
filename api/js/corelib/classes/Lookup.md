@@ -4,7 +4,7 @@
 
 Defined in: [src/base/lookup.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts)
 
-Concrete implementation of the Lookup interface for client-side use.
+Concrete implementation of the [Lookup](Lookup.md) interface for client-side use.
 Maintains `items` and a `itemById` index synchronized via [Lookup.update](#update).
 
 ## Example
@@ -54,7 +54,7 @@ Optional initial item array. If provided, [update](#update) is called immediatel
 
 > **cssClassField**: `string`
 
-Name of the CSS class field (copied from [LookupOptions.cssClassField](../interfaces/LookupOptions.md#cssclassfield)).
+Name of the field that holds the CSS class of an item (from constructor options).
 
 ***
 
@@ -62,7 +62,7 @@ Name of the CSS class field (copied from [LookupOptions.cssClassField](../interf
 
 > **iconField**: `string`
 
-Name of the icon field (copied from [LookupOptions.iconField](../interfaces/LookupOptions.md#iconfield)).
+Name of the field that holds the icon for an item (from constructor options).
 
 ***
 
@@ -70,19 +70,15 @@ Name of the icon field (copied from [LookupOptions.iconField](../interfaces/Look
 
 > **idField**: `string`
 
-Name of the ID field (copied from [LookupOptions.idField](../interfaces/LookupOptions.md#idfield)).
+Name of the ID field (from constructor options).
 
 ***
 
 ### itemById
 
-> **itemById**: `object`
+> **itemById**: \{ \[`key`: `string`\]: `TItem`; \}
 
-Dictionary mapping stringified [LookupOptions.idField](../interfaces/LookupOptions.md#idfield) values to their corresponding items.
-
-#### Index Signature
-
-\[`key`: `string`\]: `TItem`
+Dictionary mapping stringified ID values to items, rebuilt on every [update](#update).
 
 ***
 
@@ -98,7 +94,7 @@ Flat array of all lookup items.
 
 > **parentIdField**: `string`
 
-Name of the parent-ID field for hierarchical lookups (copied from [LookupOptions.parentIdField](../interfaces/LookupOptions.md#parentidfield)).
+Name of the parent-ID field for hierarchical lookups (from constructor options).
 
 ***
 
@@ -106,7 +102,7 @@ Name of the parent-ID field for hierarchical lookups (copied from [LookupOptions
 
 > **textField**: `string`
 
-Name of the display-text field (copied from [LookupOptions.textField](../interfaces/LookupOptions.md#textfield)).
+Name of the display-text field (from constructor options).
 
 ***
 
@@ -114,7 +110,7 @@ Name of the display-text field (copied from [LookupOptions.textField](../interfa
 
 > **textKeyField**: `string`
 
-Name of the text key field (copied from [LookupOptions.textKeyField](../interfaces/LookupOptions.md#textkeyfield)).
+Name of the field that holds the local text key of an item (from constructor options).
 
 ## Methods
 

@@ -12,6 +12,8 @@ Renders the container that holds the tab panes.
 
 ### \_?
 
+\{ \}
+
 ## Returns
 
 `HTMLElement`

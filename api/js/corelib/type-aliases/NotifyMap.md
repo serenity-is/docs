@@ -6,7 +6,7 @@
 
 Defined in: [src/base/toastr2.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx)
 
-Internal descriptor for a toast notification passed to Toastr.notify.
+Internal descriptor for a toast notification passed to [Toastr.notify](../classes/Toastr.md).
 
 ## Properties
 

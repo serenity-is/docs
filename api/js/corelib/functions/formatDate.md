@@ -12,9 +12,9 @@ Formats a `Date` (or date string) using .NET-style format tokens and locale sett
 
 ### d
 
-Date to format, or an ISO / locale date string that is first parsed. Falsy yields `""`.
+`Date` \| `string`
 
-`string` | `Date`
+Date to format, or an ISO / locale date string that is first parsed. Falsy yields `""`.
 
 ### format?
 

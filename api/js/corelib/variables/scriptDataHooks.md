@@ -10,7 +10,7 @@ Global hooks for script-data loading.
 Allows tests or custom bootstrapping to intercept `fetchScriptData` / `ensureScriptDataSync`.
 When the hook returns `undefined` the default `fetch` / XHR implementation is used.
 
-## Type Declaration
+## Properties
 
 ### fetchScriptData()
 

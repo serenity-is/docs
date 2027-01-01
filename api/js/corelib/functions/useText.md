@@ -2,7 +2,7 @@
 
 # Function: useText()
 
-> **useText**(`initialValue?`): readonly \[`Text`, (`value`) => `void`\]
+> **useText**(`initialValue?`): readonly \[`text`: `Text`, `setText`: (`value`) => `void`\]
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -22,7 +22,7 @@ Optional initial text content. If omitted the node starts empty.
 
 ## Returns
 
-readonly \[`Text`, (`value`) => `void`\]
+readonly \[`text`: `Text`, `setText`: (`value`) => `void`\]
 
 A readonly tuple `[textNode, setText]` where `setText` assigns `textContent`.
 

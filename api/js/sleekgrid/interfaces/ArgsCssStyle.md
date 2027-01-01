@@ -12,18 +12,6 @@ Payload for `onCellCssStylesChanged` / cell-style setter events.
 
 ## Properties
 
-### grid
-
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsGrid`](ArgsGrid.md).[`grid`](ArgsGrid.md#grid)
-
-***
-
 ### hash
 
 > **hash**: [`CellStylesHash`](../type-aliases/CellStylesHash.md)
@@ -37,3 +25,7 @@ Hash of `row -> columnId -> cssClass` describing the new styles.
 > **key**: `string`
 
 Style key/bucket name.
+
+## Inherited Members
+
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

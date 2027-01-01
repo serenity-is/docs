@@ -11,7 +11,7 @@ Unified wrapper over jQuery UI dialogs, Bootstrap modals, and Serenity inline pa
 Provider selection is automatic: `preferPanel` wins, otherwise jQuery UI vs. Bootstrap
 is chosen via [hasUIDialog](../functions/hasUIDialog.md), [hasBSModal](../functions/hasBSModal.md), and `preferBSModal`.
 Lifecycle events (`panel*`, `dialog*`, `show.bs.modal` / `hide.bs.modal`) are normalized
-so that [Dialog.onOpen](#onopen-2) / [Dialog.onClose](#onclose-2) work uniformly across providers.
+so that [Dialog.onOpen](#onopen) / [Dialog.onClose](#onclose) work uniformly across providers.
 
 ## Example
 
@@ -55,7 +55,7 @@ and `preferPanel` / `preferBSModal` flags.
 
 > `static` **defaults**: [`DialogOptions`](../interfaces/DialogOptions.md)
 
-Default options applied to every Dialog before caller-supplied `opt` is merged.
+Default options applied to every [Dialog](Dialog.md) before caller-supplied `opt` is merged.
 
 ***
 
@@ -75,15 +75,15 @@ Default options applied to helper message dialogs (`alertDialog`, `confirmDialog
 
 Result code of the last button that closed the dialog.
 
-##### Remarks
-
-Mirrors `element.dataset.dialogResult`; survives disposal via the fallback field.
-
 ##### Returns
 
 `string`
 
 The result string (e.g. `"ok"`, `"yes"`, `"cancel"`) or `null`/`undefined` when not yet closed.
+
+##### Remarks
+
+Mirrors `element.dataset.dialogResult`; survives disposal via the fallback field.
 
 ***
 
@@ -241,6 +241,8 @@ Callback invoked with the dialog result and the close event. Call `preventDefaul
 
 ##### opt?
 
+`object`
+
 Subscription options.
 
 ###### before?
@@ -279,6 +281,8 @@ Callback invoked when the dialog is opened; `preventDefault()` cancels the open 
 
 ##### opt?
 
+`object`
+
 Subscription options.
 
 ###### before?
@@ -303,13 +307,13 @@ The dialog instance for chaining.
 
 ### open()
 
-> **open**(): `Dialog`
+> **open**(): `this`
 
 Opens the dialog.
 
 #### Returns
 
-`Dialog`
+`this`
 
 The dialog instance for chaining.
 
@@ -388,9 +392,9 @@ Gets the dialog instance for the specified element.
 
 ##### el
 
-The dialog body element (.s-Panel, .ui-dialog-content, or .modal-body) or the root element (.modal, .ui-dialog, .s-Panel)
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The dialog body element (.s-Panel, .ui-dialog-content, or .modal-body) or the root element (.modal, .ui-dialog, .s-Panel)
 
 #### Returns
 
@@ -410,9 +414,9 @@ Static helper that subscribes to the close event for a dialog element that may n
 
 ##### el
 
-Dialog body element (`.s-Panel`, `.ui-dialog-content`, or `.modal-body`) or an array-like wrapper.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Dialog body element (`.s-Panel`, `.ui-dialog-content`, or `.modal-body`) or an array-like wrapper.
 
 ##### handler
 
@@ -421,6 +425,8 @@ Dialog body element (`.s-Panel`, `.ui-dialog-content`, or `.modal-body`) or an a
 Callback invoked with the dialog result and the close event; `preventDefault()` cancels the close when `opt.before` is `true`.
 
 ##### opt?
+
+`object`
 
 Subscription options.
 
@@ -452,9 +458,9 @@ Static helper that subscribes to the open event for a dialog element that may no
 
 ##### el
 
-Dialog body element (`.s-Panel`, `.ui-dialog-content`, or `.modal-body`) or an array-like wrapper.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Dialog body element (`.s-Panel`, `.ui-dialog-content`, or `.modal-body`) or an array-like wrapper.
 
 ##### handler
 
@@ -463,6 +469,8 @@ Dialog body element (`.s-Panel`, `.ui-dialog-content`, or `.modal-body`) or an a
 Callback invoked when the dialog is opened; `preventDefault()` cancels the open when `opt.before` is `true`.
 
 ##### opt?
+
+`object`
 
 Subscription options.
 

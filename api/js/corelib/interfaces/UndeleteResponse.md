@@ -10,14 +10,6 @@ Response DTO for `Undelete` handlers. No additional fields beyond [ServiceRespon
 
 - [`ServiceResponse`](ServiceResponse.md)
 
-## Properties
+## Inherited Members
 
-### Error?
-
-> `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Error information when the request failed; `undefined` on success.
-
-#### Inherited from
-
-[`ServiceResponse`](ServiceResponse.md).[`Error`](ServiceResponse.md#error)
+From [`ServiceResponse`](ServiceResponse.md): [`Error`](ServiceResponse.md#error)

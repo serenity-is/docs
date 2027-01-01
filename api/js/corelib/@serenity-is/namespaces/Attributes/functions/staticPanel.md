@@ -2,7 +2,7 @@
 
 # Function: staticPanel()
 
-> **staticPanel**(`value`): [`StaticPanelAttribute`](../../../../classes/StaticPanelAttribute.md)
+> **staticPanel**(`value?`): [`StaticPanelAttribute`](../../../../classes/StaticPanelAttribute.md)
 
 Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
@@ -10,7 +10,7 @@ Creates a [StaticPanelAttribute](../../../../classes/StaticPanelAttribute.md).
 
 ## Parameters
 
-### value
+### value?
 
 `boolean` = `true`
 

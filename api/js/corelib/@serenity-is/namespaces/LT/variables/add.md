@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [LT](../README.md) / add
 
-# ~~Variable: add()~~
+# Variable: ~~add()~~
 
 > `const` **add**: (`obj`, `pre?`) => `void` = `addLocalText`
 
@@ -14,9 +14,9 @@ Adds one or more entries to the global localization table.
 
 ### obj
 
-Either a single key (string) whose value is `pre`, or a nested object map where leaf string values are stored under dot-joined keys (recursively). Pass `null`/`undefined`/empty to no-op.
+`string` \| `Record`\<`string`, `string` \| `Record`\<`string`, `any`\>\>
 
-`string` | `Record`\<`string`, `string` \| `Record`\<`string`, `any`\>\>
+Either a single key (string) whose value is `pre`, or a nested object map where leaf string values are stored under dot-joined keys (recursively). Pass `null`/`undefined`/empty to no-op.
 
 ### pre?
 
@@ -27,6 +27,10 @@ Prefix prepended to each key, or the value when `obj` is a string. Defaults to `
 ## Returns
 
 `void`
+
+## Deprecated
+
+Use [addLocalText](../../../../functions/addLocalText.md) directly.
 
 ## Remarks
 
@@ -40,7 +44,3 @@ addLocalText({ "Db.Northwind.CustomerName": "Customer Name" });
 addLocalText("Db.Northwind.CustomerName", "Customer Name");
 addLocalText({ Customer: { Name: "Name" } }, "Db.Northwind.");
 ```
-
-## Deprecated
-
-Use [addLocalText](../../../../functions/addLocalText.md) directly.

@@ -10,21 +10,11 @@ Formats an integer minute count as `HH:mm` (e.g. 90 → `"01:30"`).
 
 - [`Formatter`](../interfaces/Formatter.md)
 
-## Constructors
-
-### Constructor
-
-> **new MinuteFormatter**(): `MinuteFormatter`
-
-#### Returns
-
-`MinuteFormatter`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

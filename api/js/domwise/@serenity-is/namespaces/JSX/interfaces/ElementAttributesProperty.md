@@ -9,4 +9,3 @@ Defined in: [types/jsx-namespace.d.ts](https://github.com/serenity-is/serenity/b
 ### props
 
 > **props**: `unknown`
-

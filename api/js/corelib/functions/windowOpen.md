@@ -16,9 +16,9 @@ and it cannot always be spied on.
 
 ### url?
 
-The address.
+`string` \| `URL`
 
-`string` | `URL`
+The address.
 
 ### target?
 

@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / alert
 
-# ~~Variable: alert()~~
+# Variable: ~~alert()~~
 
 > `const` **alert**: (`message`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `alertDialog`
 
@@ -30,6 +30,14 @@ Additional [MessageDialogOptions](../interfaces/MessageDialogOptions.md).
 
 A [Dialog](../classes/Dialog.md) handle (partial when falling back to the native `alert()`), whose `result` is `"ok"`.
 
+## Deprecated
+
+Use [alertDialog](../functions/alertDialog.md) from `"@serenity-is/corelib"` instead. This re-export is retained for compat with code that imports `alert` / `Serenity.alert`.
+
+## See
+
+[alertDialog](../functions/alertDialog.md)
+
 ## Remarks
 
 Falls back to the native `alert()` when neither Bootstrap modal nor jQuery UI dialog is available.
@@ -39,11 +47,3 @@ Falls back to the native `alert()` when neither Bootstrap modal nor jQuery UI di
 ```ts
 alertDialog("An error occurred!");
 ```
-
-## Deprecated
-
-Use [alertDialog](../functions/alertDialog.md) from `"@serenity-is/corelib"` instead. This re-export is retained for compat with code that imports `alert` / `Serenity.alert`.
-
-## See
-
-[alertDialog](../functions/alertDialog.md)

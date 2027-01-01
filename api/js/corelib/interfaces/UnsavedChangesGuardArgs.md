@@ -19,4 +19,3 @@ Set to true to leave the dialog without the guard.
 ### dialog
 
 > **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
-

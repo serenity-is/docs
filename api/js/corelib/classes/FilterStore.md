@@ -28,9 +28,9 @@ The filterable fields.
 
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 
@@ -84,13 +84,13 @@ The display text.
 
 ### get\_fieldByName()
 
-> **get\_fieldByName**(): `object`
+> **get\_fieldByName**(): \{ \[`key`: `string`\]: [`PropertyItem`](../interfaces/PropertyItem.md); \}
 
 Returns the fields by name.
 
 #### Returns
 
-`object`
+\{ \[`key`: `string`\]: [`PropertyItem`](../interfaces/PropertyItem.md); \}
 
 The field map.
 

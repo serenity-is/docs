@@ -14,8 +14,14 @@ and toolbar integration.
 
 ## Extended by
 
-- [`EntityGrid`](EntityGrid.md)
 - [`CheckTreeEditor`](CheckTreeEditor.md)
+- [`EntityGrid`](EntityGrid.md)
+
+## Implements
+
+- [`IDataGrid`](../interfaces/IDataGrid.md)
+- [`IReadOnly`](IReadOnly.md)
+- [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
 
 ## Type Parameters
 
@@ -30,12 +36,6 @@ Row type displayed in the grid.
 `P` = [`DataGridOptions`](../interfaces/DataGridOptions.md)
 
 Widget props type.
-
-## Implements
-
-- [`IDataGrid`](../interfaces/IDataGrid.md)
-- [`IReadOnly`](IReadOnly.md)
-- [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
 
 ## Constructors
 
@@ -63,35 +63,11 @@ Widget props forwarded to the base widget.
 
 ## Properties
 
-### domNode
-
-> `readonly` **domNode**: `HTMLElement`
-
-The DOM node this widget is bound to.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`domNode`](Widget.md#domnode)
-
-***
-
 ### filterBar
 
 > `protected` **filterBar**: [`FilterDisplayBar`](FilterDisplayBar.md)
 
 The advanced filter bar widget.
-
-***
-
-### idPrefix
-
-> `readonly` **idPrefix**: `string`
-
-The id prefix used for this widget's child element ids.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`idPrefix`](Widget.md#idprefix)
 
 ***
 
@@ -167,18 +143,6 @@ Whether dialogs opened from this grid should be shown as panels.
 
 ***
 
-### options
-
-> `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-The widget's options/props.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`options`](Widget.md#options)
-
-***
-
 ### propertyItemsData
 
 > `protected` **propertyItemsData**: [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
@@ -235,18 +199,6 @@ The toolbar widget.
 
 ***
 
-### uniqueName
-
-> `readonly` **uniqueName**: `string`
-
-A unique name for this widget instance, used for event namespacing.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`uniqueName`](Widget.md#uniquename)
-
-***
-
 ### view
 
 > **view**: [`IRemoteView`](../interfaces/IRemoteView.md)\<`TItem`\>
@@ -255,32 +207,17 @@ The remote view used for paging and server communication.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Implementation of
 
-[`IReadOnly`](IReadOnly.md).[`[typeInfo]`](IReadOnly.md#typeinfo)
+[`IReadOnly`](IReadOnly.md).[`[Symbol.typeInfo]`](IReadOnly.md#symboltypeinfo)
 
 #### Overrides
 
-[`Widget`](Widget.md).[`[typeInfo]`](Widget.md#typeinfo)
-
-***
-
-### defaultDeferInit
-
-> `static` **defaultDeferInit**: `boolean` = `false`
-
-Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
-[deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
-default. An application whose widgets are written for deferred
-initialization turns it on in its script init, before any widget is created.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`defaultDeferInit`](Widget.md#defaultdeferinit)
+[`Widget`](Widget.md).[`[Symbol.typeInfo]`](Widget.md#symboltypeinfo)
 
 ***
 
@@ -292,21 +229,23 @@ Settings for all data grids, which an application sets in its script initializat
 the options of a grid: each grid reads them when it needs them. Where a setting names an option or a method,
 e.g. the `hideRefreshWithPager` option, a grid changes it for itself with that.
 
-#### columnWidthDelta
+#### Type Declaration
 
-> **columnWidthDelta**: `number`
+##### columnWidthDelta
+
+`number`
 
 Default column width delta. This value if specified, is added to the width of columns defined server side. Default is null
 
-#### columnWidthScale
+##### columnWidthScale
 
-> **columnWidthScale**: `number`
+`number`
 
 Default column width scale. This value if specified, is multiplied with the width of columns defined server side. Default is null
 
-#### displayTotalsRow
+##### displayTotalsRow
 
-> **displayTotalsRow**: `boolean` \| `"groupheader"`
+`boolean` \| `"groupheader"`
 
 Where the totals of a group, e.g. the aggregates of the summary columns, are shown by default:
 on a row of their own (`true`), on the row of the group itself (`"groupheader"`), or not at all
@@ -314,9 +253,9 @@ on a row of their own (`true`), on the row of the group itself (`"groupheader"`)
 that don't set it. Default is null, which leaves it to the `groupingInfoDefaults` of `RemoteView`,
 which is `true`, i.e. a row of their own.
 
-#### editLinks
+##### editLinks
 
-> **editLinks**: `"primary"` \| `"all"`
+`"all"` \| `"primary"`
 
 How the columns with an edit link to the record of their row, e.g. the ones with the EditLink attribute
 and no item type of their own, show it: each as a link (`"all"`), or only the first visible one of them,
@@ -324,9 +263,9 @@ the primary, while the others are quiet links, which look like the text of the c
 hovered or the link has the focus, and open the record all the same (`"primary"`). Links to the records
 of other types are always shown. Default is null, which is `"all"`.
 
-#### editorLock()
+##### editorLock()
 
-> **editorLock**: (`grid`) => `EditorLock`
+(`grid`) => `EditorLock` \| `null`
 
 Returns the editor lock of a grid, e.g. to share one between the grids of a dialog. Only one cell is edited at a
 time in the grids that share a lock, and a click in another one of them ends the edit. A grid has its own lock when
@@ -334,78 +273,68 @@ this is not set, which is the default, or returns null. Return `GlobalEditorLock
 all the grids of the page. It is called while the grid is created, so the grid has its element, but no SleekGrid yet.
 For a single grid, set the `editorLock` option in `getSlickOptions`.
 
-##### Parameters
+###### Parameters
 
 ###### grid
 
 `DataGrid`\<`any`\>
 
-##### Returns
+###### Returns
 
-`EditorLock`
+`EditorLock` \| `null`
 
-#### enableAdvancedFiltering
+##### enableAdvancedFiltering
 
-> **enableAdvancedFiltering**: `boolean` \| (`grid`) => `boolean`
+`boolean` \| ((`grid`) => `boolean`)
 
 Controls whether to enable advanced filtering, e.g. via filter dialog/bar. Default is null.
 
-#### hideRefreshWithPager
+##### hideRefreshWithPager
 
-> **hideRefreshWithPager**: `boolean`
+`boolean`
 
 Controls whether the grids with a pager hide the refresh button of their toolbar, as the pager has a reload
 button that does the same. A grid can set it for itself with the `hideRefreshWithPager` option. Default is
 null, which is false.
 
-#### indentDataRows
+##### indentDataRows
 
-> **indentDataRows**: `boolean`
+`boolean`
 
 Controls whether the first cell of the data rows inside a group is indented according to the
 grouping level, so the data rows line up under their group rows. It is passed to the view in
 getViewOptions, and to the group item metadata provider as its `indentDataRows` option. Default
 is null, which leaves it to `GroupItemMetadataProvider.defaults.indentDataRows`, which is true.
 
-#### openDialogsAsPanel
+##### openDialogsAsPanel
 
-> **openDialogsAsPanel**: `boolean`
+`boolean`
 
 Controls whether to open dialogs as panels. Default is null.
 
-#### persistenceFlags
+##### persistenceFlags
 
-> **persistenceFlags**: [`GridPersistenceFlags`](../interfaces/GridPersistenceFlags.md) = `defaultGridPersistenceFlags`
+[`GridPersistenceFlags`](../interfaces/GridPersistenceFlags.md)
 
 Default persistence flags. Defaults are true except quickSearch and quickFilterText
 
-#### persistenceStorage
+##### persistenceStorage
 
-> **persistenceStorage**: [`SettingStorage`](../interfaces/SettingStorage.md)
+[`SettingStorage`](../interfaces/SettingStorage.md)
 
 Default persistence storage. Default is null
 
-#### rowHeight
+##### rowHeight
 
-> **rowHeight**: `number`
+`number`
 
 Default row height. Default is null.
 
-#### serverAggregates
+##### serverAggregates
 
-> **serverAggregates**: `boolean`
+`boolean`
 
 Controls whether the views of the grids ask the server for the aggregates of the summary options, e.g. the totals in the footer, from all the rows and not only the page. Grids can override it in getViewOptions. Default is null, which is false.
-
-***
-
-### isComponent
-
-> `readonly` `static` **isComponent**: `true` = `true`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`isComponent`](Widget.md#iscomponent)
 
 ***
 
@@ -421,13 +350,13 @@ Static event raised after any grid is initialized.
 
 #### Get Signature
 
-> **get** **allColumns**(): `Column`\<`any`\>[]
+> **get** **allColumns**(): `Column`[]
 
 All columns including hidden ones.
 
 ##### Returns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 All columns from the underlying SleekGrid.
 
@@ -447,43 +376,6 @@ The currently visible columns.
 
 ***
 
-### element
-
-#### Get Signature
-
-> **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns a Fluent(this.domNode) object
-
-##### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`element`](Widget.md#element)
-
-***
-
-### initialized
-
-#### Get Signature
-
-> **get** `protected` **initialized**(): `boolean`
-
-Whether the widget is initialized: always for one that initializes in its constructor, and for one that
-defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`initialized`](Widget.md#initialized)
-
-***
-
 ### initialSettings
 
 #### Get Signature
@@ -498,7 +390,7 @@ The initial persisted settings captured at startup.
 
 #### Set Signature
 
-> **set** **initialSettings**(`value`): `void`
+> **set** `protected` **initialSettings**(`value`): `void`
 
 Sets the initial persisted settings.
 
@@ -507,28 +399,6 @@ Sets the initial persisted settings.
 ###### value
 
 [`PersistedGridSettings`](../interfaces/PersistedGridSettings.md)
-
-##### Returns
-
-`void`
-
-***
-
-### props
-
-#### Get Signature
-
-> **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Returns the widget's props/options.
-
-##### Returns
-
-[`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`props`](Widget.md#props)
 
 ***
 
@@ -559,10 +429,6 @@ Sets whether the grid is in read-only mode.
 `boolean`
 
 `true` to enable read-only mode, `false` to disable.
-
-##### Returns
-
-`void`
 
 ***
 
@@ -600,7 +466,7 @@ The current SleekGrid instance.
 
 #### Set Signature
 
-> **set** **sleekGrid**(`value`): `void`
+> **set** `protected` **sleekGrid**(`value`): `void`
 
 Sets the underlying SleekGrid instance.
 
@@ -612,21 +478,13 @@ Sets the underlying SleekGrid instance.
 
 SleekGrid instance to set.
 
-##### Returns
-
-`void`
-
 ***
 
-### slickGrid
+### ~~slickGrid~~
 
 #### Get Signature
 
 > **get** **slickGrid**(): `ISleekGrid`\<`TItem`\>
-
-##### Deprecated
-
-Use `sleekGrid` or `getGrid()`.
 
 ##### Returns
 
@@ -634,23 +492,9 @@ Use `sleekGrid` or `getGrid()`.
 
 The underlying SleekGrid instance.
 
-***
+##### Deprecated
 
-### usesDeferredInit
-
-#### Get Signature
-
-> **get** `protected` **usesDeferredInit**(): `boolean`
-
-Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`usesDeferredInit`](Widget.md#usesdeferredinit)
+Use `sleekGrid` or `getGrid()`.
 
 ***
 
@@ -682,10 +526,6 @@ Sets the default column width delta applied to all grids.
 
 Delta in pixels added to each column width.
 
-##### Returns
-
-`void`
-
 ***
 
 ### defaultColumnWidthScale
@@ -716,21 +556,13 @@ Sets the default column width scale applied to all grids.
 
 Scale factor (e.g. `1.1` for 10% wider).
 
-##### Returns
-
-`void`
-
 ***
 
-### defaultPersistanceStorage
+### ~~defaultPersistanceStorage~~
 
 #### Get Signature
 
 > **get** `static` **defaultPersistanceStorage**(): [`SettingStorage`](../interfaces/SettingStorage.md)
-
-##### Deprecated
-
-Use `defaultPersistenceStorage` — this has a typo.
 
 ##### Returns
 
@@ -738,13 +570,13 @@ Use `defaultPersistenceStorage` — this has a typo.
 
 The current persistence storage.
 
-#### Set Signature
-
-> **set** `static` **defaultPersistanceStorage**(`value`): `void`
-
 ##### Deprecated
 
 Use `defaultPersistenceStorage` — this has a typo.
+
+#### Set Signature
+
+> **set** `static` **defaultPersistanceStorage**(`value`): `void`
 
 ##### Parameters
 
@@ -754,9 +586,9 @@ Use `defaultPersistenceStorage` — this has a typo.
 
 Persistence storage to set.
 
-##### Returns
+##### Deprecated
 
-`void`
+Use `defaultPersistenceStorage` — this has a typo.
 
 ***
 
@@ -787,10 +619,6 @@ Sets the default storage used for grid persistence.
 [`SettingStorage`](../interfaces/SettingStorage.md)
 
 Persistence storage to use (e.g. `localStorage`-backed).
-
-##### Returns
-
-`void`
 
 ***
 
@@ -845,22 +673,6 @@ Optional text for the false option.
 [`SelectEditor`](SelectEditor.md)
 
 The created select editor.
-
-***
-
-### addCssClass()
-
-> `protected` **addCssClass**(): `void`
-
-Adds the widget's CSS class to its DOM node.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`addCssClass`](Widget.md#addcssclass)
 
 ***
 
@@ -964,70 +776,6 @@ The created widget instance.
 
 ***
 
-### addValidationRule()
-
-#### Call Signature
-
-> **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-###### uniqueName?
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`Widget`](Widget.md).[`addValidationRule`](Widget.md#addvalidationrule)
-
-#### Call Signature
-
-> **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Adds a validation rule to the widget's DOM node.
-
-##### Parameters
-
-###### uniqueName
-
-`string`
-
-A unique name for the rule, or the rule function when
-  the two-argument overload is used.
-
-###### rule
-
-(`input`) => `string`
-
-The validation rule function, or a unique name when the
-  two-argument overload is used.
-
-##### Returns
-
-`void`
-
-##### Inherited from
-
-[`Widget`](Widget.md).[`addValidationRule`](Widget.md#addvalidationrule)
-
-***
-
 ### afterInit()
 
 > `protected` **afterInit**(): `void`
@@ -1040,30 +788,6 @@ this work after `await super.deferredInit()` instead.
 #### Returns
 
 `void`
-
-***
-
-### afterRender()
-
-> `protected` **afterRender**(`callback`): `void`
-
-Queues a callback to run after the widget's contents are rendered.
-
-#### Parameters
-
-##### callback
-
-() => `void`
-
-The callback to run after rendering.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`afterRender`](Widget.md#afterrender)
 
 ***
 
@@ -1151,38 +875,6 @@ A quick filter definition.
 
 ***
 
-### byId()
-
-> `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-A [Fluent](../functions/Fluent.md) wrapper for the matching element.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`byId`](Widget.md#byid)
-
-***
-
 ### canFilterColumn()
 
 > `protected` **canFilterColumn**(`column`): `boolean`
@@ -1202,55 +894,6 @@ Column to check.
 `boolean`
 
 True when the column is filterable.
-
-***
-
-### change()
-
-> **change**(`handler`): `void`
-
-Registers a `change` handler on the widget's DOM node.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`change`](Widget.md#change)
-
-***
-
-### changeSelect2()
-
-> **changeSelect2**(`handler`): `void`
-
-Registers a `change` handler that ignores changes originating from
-combobox setting values.
-
-#### Parameters
-
-##### handler
-
-(`e`) => `void`
-
-The change event handler.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`changeSelect2`](Widget.md#changeselect2)
 
 ***
 
@@ -1366,13 +1009,13 @@ The grid container element.
 
 ### createSlickGrid()
 
-> `protected` **createSlickGrid**(): `ISleekGrid`\<`TItem`\>
+> `protected` **createSlickGrid**(): `ISleekGrid`\<`TItem`\> \| `null`
 
 Creates the underlying SleekGrid instance with the processed columns.
 
 #### Returns
 
-`ISleekGrid`\<`TItem`\>
+`ISleekGrid`\<`TItem`\> \| `null`
 
 The created grid instance.
 
@@ -1592,6 +1235,8 @@ Renders an edit link for the item in current row. Returns a DocumentFragment for
 
 ##### props
 
+`object`
+
 ###### children?
 
 `any`
@@ -1634,11 +1279,11 @@ The item type to link to. Defaults to this.getItemType()
 
 The tabindex to assign to the link, default is undefined
 
-###### tabIndex?
+###### ~~tabIndex?~~
 
 `number`
 
-**Deprecated**
+###### Deprecated
 
 Use tabindex.
 
@@ -1688,38 +1333,6 @@ Handles filter store changes by persisting settings and refreshing.
 
 ***
 
-### findById()
-
-> `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Finds a child element by its prefix-relative id.
-
-#### Type Parameters
-
-##### TElement
-
-`TElement` *extends* `HTMLElement` = `HTMLElement`
-
-#### Parameters
-
-##### id
-
-`string`
-
-The id relative to the widget's id prefix.
-
-#### Returns
-
-`TElement`
-
-The matching element, or null if not found.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`findById`](Widget.md#findbyid)
-
-***
-
 ### findQuickFilter()
 
 > `protected` **findQuickFilter**\<`TWidget`\>(`type`, `field`): `TWidget`
@@ -1736,7 +1349,7 @@ Finds a quick filter widget by field name.
 
 ##### type
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Widget constructor type.
 
@@ -1788,7 +1401,7 @@ The add button caption.
 
 ### getAdjacentRecordId()
 
-> **getAdjacentRecordId**(`entityId`, `direction`, `lastIndex?`): `any`
+> **getAdjacentRecordId**(`entityId`, `direction`, `lastIndex?`): `any` \| `PromiseLike`\<`any`\>
 
 Returns the ID of the record before or after the one with the ID; null when there is none. It can be a promise,
 e.g. when the record is in another page of the list that has to be loaded first.
@@ -1803,9 +1416,9 @@ The ID of the record.
 
 ##### direction
 
-1 for the record before it, 1 for the one after it.
+`-1` \| `1`
 
-`-1` | `1`
+-1 for the record before it, 1 for the one after it.
 
 ##### lastIndex?
 
@@ -1816,7 +1429,7 @@ from when it is not in the list any more, e.g. as it was deleted, or does not ma
 
 #### Returns
 
-`any`
+`any` \| `PromiseLike`\<`any`\>
 
 #### Implementation of
 
@@ -1908,24 +1521,6 @@ The column width scale.
 
 ***
 
-### getCssClass()
-
-> `protected` **getCssClass**(): `string`
-
-Returns the CSS class(es) applied to the widget's DOM node.
-
-#### Returns
-
-`string`
-
-The space-separated CSS class string.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getCssClass`](Widget.md#getcssclass)
-
-***
-
 ### getCurrentSettings()
 
 > **getCurrentSettings**(`flags?`): [`PersistedGridSettings`](../interfaces/PersistedGridSettings.md)
@@ -1948,44 +1543,6 @@ The current grid settings.
 
 ***
 
-### getCustomAttribute()
-
-> `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Returns a custom attribute applied to the widget's type.
-
-#### Type Parameters
-
-##### TAttr
-
-`TAttr` *extends* [`CustomAttribute`](CustomAttribute.md)
-
-#### Parameters
-
-##### attrType
-
-(...`args`) => `TAttr`
-
-The attribute type to look up.
-
-##### inherit
-
-`boolean` = `true`
-
-Whether to search inherited types; defaults to true.
-
-#### Returns
-
-`TAttr`
-
-The matching attribute, or null.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getCustomAttribute`](Widget.md#getcustomattribute)
-
-***
-
 ### getDefaultSortBy()
 
 > `protected` **getDefaultSortBy**(): `any`[]
@@ -2002,7 +1559,7 @@ Array of sort descriptors.
 
 ### getEditLinks()
 
-> `protected` **getEditLinks**(): `"primary"` \| `"all"`
+> `protected` **getEditLinks**(): `"all"` \| `"primary"`
 
 Returns how the columns with an edit link to the record of their row show it, `"all"` for each as a link,
 or `"primary"` for only the primary one, see `getPrimaryEditLinkColumn`, while the others are quiet links.
@@ -2011,7 +1568,7 @@ full link as it says, in both. Defaults to `DataGrid.defaultOptions.editLinks`, 
 
 #### Returns
 
-`"primary"` \| `"all"`
+`"all"` \| `"primary"`
 
 ***
 
@@ -2083,24 +1640,6 @@ True when the grid can load.
 
 ***
 
-### getGridField()
-
-> **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
-
-Returns the closest `.field` element containing the widget's DOM node.
-
-#### Returns
-
-[`Fluent`](../interfaces/Fluent.md)
-
-A [Fluent](../functions/Fluent.md) wrapper for the grid field.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getGridField`](Widget.md#getgridfield)
-
-***
-
 ### getIdProperty()
 
 > `protected` **getIdProperty**(): `string`
@@ -2125,6 +1664,8 @@ Collects the fields and referenced fields of all columns into the given map.
 
 ##### include
 
+\{ \[`key`: `string`\]: `boolean`; \}
+
 Map to populate with column field names.
 
 #### Returns
@@ -2148,7 +1689,7 @@ Returns the include-deleted toggle: the button of the toolbar, wherever it is pl
 
 ### getInitialGridStyle()
 
-> `protected` **getInitialGridStyle**(): [`GridStyle`](../enumerations/GridStyle.md)
+> `protected` **getInitialGridStyle**(): [`GridStyle`](../enumerations/GridStyle.md) \| `null`
 
 What the grid hides of the look its theme gives to grids, so it looks more like a plain table, which is nothing
 by default, so the grid looks as the theme says. It is called while the grid is being created, so it can only
@@ -2156,7 +1697,7 @@ use the options and static values.
 
 #### Returns
 
-[`GridStyle`](../enumerations/GridStyle.md)
+[`GridStyle`](../enumerations/GridStyle.md) \| `null`
 
 The members of [GridStyle](../enumerations/GridStyle.md) to apply, combined, or null.
 
@@ -2386,7 +1927,7 @@ are quiet.
 
 ##### columns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 The visible columns with an edit link to the record of their row, which are not quiet by
 their attribute, in the order shown.
@@ -2473,7 +2014,7 @@ The quick search fields, or null for none.
 
 ### getRecordNavigationSource()
 
-> `protected` **getRecordNavigationSource**(): [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
+> `protected` **getRecordNavigationSource**(): [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md) \| `null`
 
 Returns what the dialogs the grid opens for its records step through with their previous and next record
 buttons, see `EntityDialog.navigationSource`: the grid itself by default. A grid that returns null has dialogs
@@ -2481,13 +2022,13 @@ without these buttons.
 
 #### Returns
 
-[`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
+[`RecordNavigationSource`](../interfaces/RecordNavigationSource.md) \| `null`
 
 ***
 
 ### getRecordPosition()
 
-> **getRecordPosition**(`entityId`): [`RecordPosition`](../interfaces/RecordPosition.md)
+> **getRecordPosition**(`entityId`): [`RecordPosition`](../interfaces/RecordPosition.md) \| `null`
 
 Returns where the record with the ID is in the list, or null when it is not in the list, or the list can't be
 stepped through now.
@@ -2502,7 +2043,7 @@ The ID of the record.
 
 #### Returns
 
-[`RecordPosition`](../interfaces/RecordPosition.md)
+[`RecordPosition`](../interfaces/RecordPosition.md) \| `null`
 
 #### Implementation of
 
@@ -2771,45 +2312,6 @@ and shown again once the pager is created, if it has no reload button, e.g. with
 
 ***
 
-### init()
-
-> **init**(): `this`
-
-Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
-later, see [initAsync](#initasync); others are initialized by their constructors already.
-
-#### Returns
-
-`this`
-
-This widget instance.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`init`](Widget.md#init)
-
-***
-
-### initAsync()
-
-> **initAsync**(): `Promise`\<`DataGrid`\<`TItem`, `P`\>\>
-
-Initializes the widget once and waits until it is initialized: one that defers its initialization (see
-[isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
-constructors.
-
-#### Returns
-
-`Promise`\<`DataGrid`\<`TItem`, `P`\>\>
-
-A promise of this widget, which is rejected when its initialization fails.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`initAsync`](Widget.md#initasync)
-
-***
-
 ### initializeFilterBar()
 
 > `protected` **initializeFilterBar**(): `void`
@@ -2831,24 +2333,6 @@ Performs the initial data population, optionally waiting until visible.
 #### Returns
 
 `void`
-
-***
-
-### initNow()
-
-> `protected` **initNow**(): `boolean`
-
-Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
-initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
-[initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`initNow`](Widget.md#initnow)
 
 ***
 
@@ -2888,22 +2372,6 @@ Performs the actual data refresh by populating the view.
 #### Returns
 
 `void`
-
-***
-
-### internalRenderContents()
-
-> **internalRenderContents**(): `void`
-
-Renders the widget's contents and runs any queued after-render callbacks.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`internalRenderContents`](Widget.md#internalrendercontents)
 
 ***
 
@@ -3043,24 +2511,6 @@ instead, which gives it a height of its own, so it scrolls.
 #### Returns
 
 `void`
-
-***
-
-### legacyTemplateRender()
-
-> `protected` **legacyTemplateRender**(): `boolean`
-
-Renders the widget from a legacy `getTemplate` string, if defined.
-
-#### Returns
-
-`boolean`
-
-True if a legacy template was rendered.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`legacyTemplateRender`](Widget.md#legacytemplaterender)
 
 ***
 
@@ -3329,7 +2779,7 @@ True when population waits for visibility.
 
 ### postProcessColumns()
 
-> `protected` **postProcessColumns**(`columns`): `Column`\<`any`\>[]
+> `protected` **postProcessColumns**(`columns`): `Column`[]
 
 Applies defaults and width adjustments to the given columns.
 
@@ -3337,13 +2787,13 @@ Applies defaults and width adjustments to the given columns.
 
 ##### columns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 Columns to post-process.
 
 #### Returns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 The processed columns.
 
@@ -3387,7 +2837,7 @@ Property items and additional items for the grid.
 
 ### propertyItemsToColumns()
 
-> `protected` **propertyItemsToColumns**(`propertyItems`): `Column`\<`any`\>[]
+> `protected` **propertyItemsToColumns**(`propertyItems`): `Column`[]
 
 Converts property items to grid columns, wrapping edit-link columns.
 
@@ -3401,7 +2851,7 @@ Property items to convert.
 
 #### Returns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 The grid columns.
 
@@ -3448,42 +2898,6 @@ Refreshes the grid if a refresh was requested while hidden.
 #### Returns
 
 `void`
-
-***
-
-### render()
-
-> **render**(): `any`
-
-Returns the main element for this widget or the document fragment.
-As widgets may get their elements from props unlike regular JSX widgets, 
-this method should not be overridden. Override renderContents() instead.
-
-#### Returns
-
-`any`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`render`](Widget.md#render)
-
-***
-
-### renderContents()
-
-> `protected` **renderContents**(): `any`
-
-Renders the widget's contents. Override this to provide custom content.
-
-#### Returns
-
-`any`
-
-The rendered contents.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`renderContents`](Widget.md#rendercontents)
 
 ***
 
@@ -3658,7 +3072,7 @@ to 0, so the theme decides for the others.
 
 ##### style
 
-[`GridStyle`](../enumerations/GridStyle.md)
+[`GridStyle`](../enumerations/GridStyle.md) \| `null` \| `undefined`
 
 The members of [GridStyle](../enumerations/GridStyle.md) to apply, combined, or null for the look of the theme. A number
 given as text, as an enum editor stores it, is accepted.
@@ -3796,60 +3210,13 @@ The handler.
 
 #### Returns
 
+() => `void`
+
 A function that stops calling it.
-
-> (): `void`
-
-##### Returns
-
-`void`
 
 #### Implementation of
 
 [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md).[`subscribeRecordsChanged`](../interfaces/RecordNavigationSource.md#subscriberecordschanged)
-
-***
-
-### syncOrAsyncThen()
-
-> `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Runs a method synchronously or asynchronously depending on the widget's
-`useAsync` flag, then invokes a continuation.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-#### Parameters
-
-##### syncMethod
-
-() => `T`
-
-The synchronous method to run.
-
-##### asyncMethod
-
-() => `PromiseLike`\<`T`\>
-
-The asynchronous method to run.
-
-##### then
-
-(`v`) => `void`
-
-The continuation invoked with the result.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`syncOrAsyncThen`](Widget.md#syncorasyncthen)
 
 ***
 
@@ -3869,7 +3236,7 @@ Tries to find a quick filter widget by field name.
 
 ##### type
 
-(...`args`) => `TWidget`
+\{ new (...`args`): `TWidget`; \}
 
 Widget constructor type.
 
@@ -3915,24 +3282,6 @@ True when async loading is used; false by default.
 
 Defer the initialization instead, see [Widget.isDeferredInit](Widget.md#isdeferredinit), which loads them asynchronously and waits for
 them.
-
-***
-
-### useIdPrefix()
-
-> `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-Returns an id prefix helper for resolving child element ids.
-
-#### Returns
-
-[`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id prefix.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`useIdPrefix`](Widget.md#useidprefix)
 
 ***
 
@@ -4017,125 +3366,9 @@ Property item describing the edit link.
 
 ***
 
-### create()
-
-> `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Creates a widget instance from the given params, appending its element to
-the container and invoking the init/init callbacks.
-
-#### Type Parameters
-
-##### TWidget
-
-`TWidget` *extends* [`Widget`](Widget.md)\<`P`\>
-
-##### P
-
-`P`
-
-#### Parameters
-
-##### params
-
-[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TWidget`, `P`\>
-
-The widget creation params.
-
-#### Returns
-
-`TWidget`
-
-The created widget instance.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`create`](Widget.md#create)
-
-***
-
-### createDefaultElement()
-
-> `static` **createDefaultElement**(): `HTMLElement`
-
-Creates the default DOM element for a widget.
-
-#### Returns
-
-`HTMLElement`
-
-A new `div` element.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`createDefaultElement`](Widget.md#createdefaultelement)
-
-***
-
-### getWidgetName()
-
-> `static` **getWidgetName**(`type`): `string`
-
-Returns the widget name for a type, used for association and unique names.
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-#### Returns
-
-`string`
-
-The widget name.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`getWidgetName`](Widget.md#getwidgetname)
-
-***
-
-### isDeferredInit()
-
-> `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
-[initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
-(see Attributes.deferInit) of the type or a base class says, `true` for a class that overrides
-[deferredInit](#deferredinit), else as [defaultDeferInit](Widget.md#defaultdeferinit) says. It throws when the type and its base classes say
-conflicting things, e.g. a class has `false` but overrides [deferredInit](#deferredinit).
-
-#### Parameters
-
-##### type
-
-`Function`
-
-The widget type.
-
-##### requested?
-
-`boolean`
-
-Whether the creator of the widget asks for it, see WidgetProps.deferInit, which counts
-only for a class whose own attribute says `"optional"`.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`isDeferredInit`](Widget.md#isdeferredinit)
-
-***
-
 ### propertyItemToQuickFilter()
 
-> `static` **propertyItemToQuickFilter**(`item`): [`QuickFilter`](../interfaces/QuickFilter.md)\<`any`, `any`\>
+> `static` **propertyItemToQuickFilter**(`item`): [`QuickFilter`](../interfaces/QuickFilter.md)\<`any`, `any`\> \| `null`
 
 Converts a property item to a quick filter definition.
 
@@ -4149,82 +3382,10 @@ Property item to convert.
 
 #### Returns
 
-[`QuickFilter`](../interfaces/QuickFilter.md)\<`any`, `any`\>
+[`QuickFilter`](../interfaces/QuickFilter.md)\<`any`, `any`\> \| `null`
 
 The quick filter definition, or null if not applicable.
 
-***
+## Inherited Members
 
-### registerClass()
-
-> `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Registers this type as a class with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-The class type info.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`registerClass`](Widget.md#registerclass)
-
-***
-
-### registerEditor()
-
-> `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Registers this type as an editor with the given type name.
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-The type name to register.
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-Optional interfaces and attributes.
-
-#### Returns
-
-[`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-The editor type info.
-
-#### Inherited from
-
-[`Widget`](Widget.md).[`registerEditor`](Widget.md#registereditor)
+From [`Widget`](Widget.md): [`addCssClass`](Widget.md#addcssclass), [`addValidationRule`](Widget.md#addvalidationrule), [`afterRender`](Widget.md#afterrender), [`byId`](Widget.md#byid), [`change`](Widget.md#change), [`changeSelect2`](Widget.md#changeselect2), [`domNode`](Widget.md#domnode), [`element`](Widget.md#element), [`findById`](Widget.md#findbyid), [`getCssClass`](Widget.md#getcssclass), [`getCustomAttribute`](Widget.md#getcustomattribute), [`getGridField`](Widget.md#getgridfield), [`idPrefix`](Widget.md#idprefix), [`init`](Widget.md#init), [`initAsync`](Widget.md#initasync), [`initialized`](Widget.md#initialized), [`initNow`](Widget.md#initnow), [`internalRenderContents`](Widget.md#internalrendercontents), [`legacyTemplateRender`](Widget.md#legacytemplaterender), [`options`](Widget.md#options), [`props`](Widget.md#props), [`render`](Widget.md#render), [`renderContents`](Widget.md#rendercontents), [`syncOrAsyncThen`](Widget.md#syncorasyncthen), [`uniqueName`](Widget.md#uniquename), [`useIdPrefix`](Widget.md#useidprefix), [`usesDeferredInit`](Widget.md#usesdeferredinit), [`create`](Widget.md#create), [`createDefaultElement`](Widget.md#createdefaultelement), [`defaultDeferInit`](Widget.md#defaultdeferinit), [`getWidgetName`](Widget.md#getwidgetname), [`isComponent`](Widget.md#iscomponent), [`isDeferredInit`](Widget.md#isdeferredinit), [`registerClass`](Widget.md#registerclass), [`registerEditor`](Widget.md#registereditor)

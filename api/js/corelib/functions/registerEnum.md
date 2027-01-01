@@ -24,11 +24,7 @@ Name to register the enum under
 
 ### optOrEnumKey?
 
-Alternative enum key or options for the enum registration, including alternative key and icon classes.
-
-`string` |
-
-\{ `enumFlags?`: `boolean`; `enumIcons?`: `Record`\<`string` \| `number`, `string`\>; `enumKey?`: `string`; `enumTextKeys?`: `Record`\<`string` \| `number`, `string`\>; `enumTexts?`: `Record`\<`string` \| `number`, `string`\>; `lazyLoadInclude?`: `string` \| `boolean`; \}
+`string` \| `object`
 
 Alternative enum key or options for the enum registration, including alternative key and icon classes.
 
@@ -66,7 +62,7 @@ Texts of the members that are shown as they are, i.e. the ones that have no loca
 
 #### lazyLoadInclude?
 
-`string` \| `boolean`
+`boolean` \| `string`
 
 Makes the enum loaded when it is first needed, by its enum key, like a class implementing `LazyLoadInclude`: true, or
 the name of its group, like `LazyLoadInclude<"Group">`. It is read by the type lister of sergen, which adds the enum to the

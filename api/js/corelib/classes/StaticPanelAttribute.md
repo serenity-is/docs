@@ -16,13 +16,13 @@ Useful for embedding widgets directly in page layout.
 
 ### Constructor
 
-> **new StaticPanelAttribute**(`value`): `StaticPanelAttribute`
+> **new StaticPanelAttribute**(`value?`): `StaticPanelAttribute`
 
-Creates a new StaticPanelAttribute.
+Creates a new [StaticPanelAttribute](StaticPanelAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
 
 `boolean` = `true`
 
@@ -31,10 +31,6 @@ Whether the widget should render as a static panel. Defaults to `true`.
 #### Returns
 
 `StaticPanelAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -46,10 +42,10 @@ Whether the widget should render as a static panel. Defaults to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

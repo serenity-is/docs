@@ -15,13 +15,13 @@ Panels are rendered docked to the side rather than as centered modals.
 
 ### Constructor
 
-> **new PanelAttribute**(`value`): `PanelAttribute`
+> **new PanelAttribute**(`value?`): `PanelAttribute`
 
-Creates a new PanelAttribute.
+Creates a new [PanelAttribute](PanelAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
 
 `boolean` = `true`
 
@@ -30,10 +30,6 @@ Whether the dialog should prefer panel mode. Defaults to `true`.
 #### Returns
 
 `PanelAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -45,10 +41,10 @@ Whether the dialog should prefer panel mode. Defaults to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

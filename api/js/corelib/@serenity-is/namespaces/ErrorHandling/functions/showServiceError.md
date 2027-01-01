@@ -24,9 +24,9 @@ Low-level request metadata (HTTP status, `responseText`, etc.). When `error` is 
 
 ### errorMode?
 
-Presentation mode. `"notification"` uses [notifyError](../../../../functions/notifyError.md); any other value (or omitted) uses [alertDialog](../../../../functions/alertDialog.md) / [iframeDialog](../../../../functions/iframeDialog.md).
+`"alert"` \| `"notification"`
 
-`"alert"` | `"notification"`
+Presentation mode. `"notification"` uses [notifyError](../../../../functions/notifyError.md); any other value (or omitted) uses [alertDialog](../../../../functions/alertDialog.md) / [iframeDialog](../../../../functions/iframeDialog.md).
 
 ## Returns
 

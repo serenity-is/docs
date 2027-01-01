@@ -6,21 +6,11 @@ Defined in: [src/ui/filtering/ifiltering.ts](https://github.com/serenity-is/sere
 
 Interface for filtering handlers that build criteria and editors for a field.
 
-## Constructors
-
-### Constructor
-
-> **new IFiltering**(): `IFiltering`
-
-#### Returns
-
-`IFiltering`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

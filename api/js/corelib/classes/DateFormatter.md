@@ -18,13 +18,15 @@ Formats date values using [formatDate](../functions/formatDate.md) / [Culture.da
 
 ### Constructor
 
-> **new DateFormatter**(`props`): `DateFormatter`
+> **new DateFormatter**(`props?`): `DateFormatter`
 
 Creates a new DateFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -46,15 +48,17 @@ Date format string (default `Culture.dateFormat`).
 
 Formatter options.
 
-#### displayFormat?
+#### Type Declaration
 
-> `optional` **displayFormat**: `string`
+##### displayFormat?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Accessors
 
@@ -85,10 +89,6 @@ Sets the date display format.
 `string`
 
 The display format string.
-
-##### Returns
-
-`void`
 
 ## Methods
 

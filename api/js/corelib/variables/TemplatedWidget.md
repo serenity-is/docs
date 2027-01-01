@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / TemplatedWidget
 
-# ~~Variable: TemplatedWidget~~
+# Variable: ~~TemplatedWidget~~
 
 > `const` **TemplatedWidget**: *typeof* [`Widget`](../classes/Widget.md) = `Widget`
 

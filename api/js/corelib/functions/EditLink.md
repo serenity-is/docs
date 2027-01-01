@@ -16,6 +16,8 @@ and does not accept FormatterResult (e.g. html string markup) as children.
 
 ### props
 
+`object`
+
 The properties for the edit link.
 
 #### children?
@@ -48,11 +50,11 @@ The type of the item, e.g. "Northwind.Customer".
 
 Tab index for the link. Default is null, which means no tabindex attribute.
 
-#### tabIndex?
+#### ~~tabIndex?~~
 
 `number`
 
-**Deprecated**
+##### Deprecated
 
 Use tabindex.
 

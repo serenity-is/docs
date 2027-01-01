@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / insert
 
-# ~~Function: insert()~~
+# Function: ~~insert()~~
 
 > **insert**(`obj`, `index`, `item`): `void`
 

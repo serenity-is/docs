@@ -183,7 +183,7 @@ Use [Column.format](#format) instead.
 
 ### frozen?
 
-> `optional` **frozen**: `boolean` \| `"end"` \| `"start"`
+> `optional` **frozen**: `boolean` \| `"start"` \| `"end"`
 
 Freezing / pinning of the column. `true`/`"start"` pins to the start side, `"end"` to the end side.
 
@@ -213,6 +213,10 @@ Formatter used to render group-totals rows for this column.
 
 Legacy group-totals formatter.
 
+#### Deprecated
+
+Use [Column.groupTotalsFormat](#grouptotalsformat) instead.
+
 #### Parameters
 
 ##### totals?
@@ -230,10 +234,6 @@ Legacy group-totals formatter.
 #### Returns
 
 `string`
-
-#### Deprecated
-
-Use [Column.groupTotalsFormat](#grouptotalsformat) instead.
 
 ***
 

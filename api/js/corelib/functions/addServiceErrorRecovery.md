@@ -20,10 +20,6 @@ The function, see [ServiceErrorRecovery](../type-aliases/ServiceErrorRecovery.md
 
 ## Returns
 
+() => `void`
+
 A function that removes it.
-
-> (): `void`
-
-### Returns
-
-`void`

@@ -138,13 +138,15 @@ the link has the focus (`true`), a full link (`false`), or as the grid decides (
 
 Addons rendered alongside the editor (e.g. buttons). Each entry specifies a type key or [EditorAddon](../type-aliases/EditorAddon.md) callback and optional params.
 
-#### params?
+#### Type Declaration
 
-> `optional` **params**: `any`
+##### params?
 
-#### type
+`any`
 
-> **type**: `string` \| [`EditorAddon`](../type-aliases/EditorAddon.md)
+##### type
+
+`string` \| [`EditorAddon`](../type-aliases/EditorAddon.md)
 
 ***
 
@@ -166,7 +168,7 @@ Options passed to the editor constructor.
 
 ### editorType?
 
-> `optional` **editorType**: `string` \| (`props?`) => `any` \| `PromiseLike`\<(`props?`) => `any`\>
+> `optional` **editorType**: `string` \| \{ new (`props?`): `any`; \} \| `PromiseLike`\<\{ new (`props?`): `any`; \}\>
 
 Editor type key (e.g. `"String"`, `"Date"`) or a constructor / lazy import for a custom editor.
 
@@ -206,7 +208,7 @@ When true the field appears only in filter dialogs / panels and not in the grid 
 
 ### fit?
 
-> `optional` **fit**: `"manual"` \| `"flexible"` \| `"rigid"`
+> `optional` **fit**: `"flexible"` \| `"rigid"` \| `"manual"`
 
 How the column takes part when the columns are fit to the width of the grid, see `Column.fit`. By its data type
 when it is empty.
@@ -231,7 +233,7 @@ Options passed to the formatter.
 
 ### formatterType?
 
-> `optional` **formatterType**: `string` \| (`props?`) => `object` \| `PromiseLike`\<(`props?`) => `object`\>
+> `optional` **formatterType**: `string` \| \{ new (`props?`): \{ `format`(`ctx`): `string`; \}; \} \| `PromiseLike`\<\{ new (`props?`): \{ `format`(`ctx`): `string`; \}; \}\>
 
 Formatter type key or constructor / lazy import used to render the cell value.
 
@@ -385,7 +387,7 @@ use [skipOnSave](#skiponsave) instead — kept for backward compatibility.
 
 ### pin?
 
-> `optional` **pin**: `boolean` \| `"start"` \| `"end"`
+> `optional` **pin**: `"start"` \| `"end"` \| `boolean`
 
 Pin / freeze the column to the start (left) or end (right) of the grid, or `true` for start.
 

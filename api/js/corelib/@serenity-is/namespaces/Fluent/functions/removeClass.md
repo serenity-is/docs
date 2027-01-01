@@ -18,9 +18,9 @@ Target element.
 
 ### value
 
-Class name(s) to remove. Falsy entries are ignored.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+Class name(s) to remove. Falsy entries are ignored.
 
 ## Returns
 

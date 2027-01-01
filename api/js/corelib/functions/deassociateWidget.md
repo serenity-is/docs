@@ -12,6 +12,8 @@ Removes the association between a widget and its DOM node.
 
 ### widget
 
+`object`
+
 The widget to deassociate.
 
 #### domNode

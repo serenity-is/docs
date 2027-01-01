@@ -16,11 +16,11 @@ without an explicit `namespaceURI` prop are created via `createElementNS`.
 
 ### value?
 
+`string` \| `null`
+
 When arguments are supplied, the namespace is set to this
 value (use `null` to reset to the HTML namespace). When called with no
 arguments the current value is simply returned.
-
-`string` | `null`
 
 ## Returns
 

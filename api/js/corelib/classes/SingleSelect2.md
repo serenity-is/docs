@@ -8,265 +8,13 @@ Defined in: [src/ui/editors/select2.tsx](https://github.com/serenity-is/serenity
 
 - [`AbstractSelect2`](AbstractSelect2.md)
 
-## Constructors
-
-### Constructor
-
-> **new SingleSelect2**(): `SingleSelect2`
-
-#### Returns
-
-`SingleSelect2`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`constructor`](AbstractSelect2.md#constructor)
-
 ## Properties
-
-### \_touchEvent
-
-> `protected` **\_touchEvent**: `boolean`
-
-Whether the results were touched, when the click that follows selects what is highlighted, see handleDropdownClick.
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`_touchEvent`](AbstractSelect2.md#_touchevent)
-
-***
-
-### autofocus
-
-> `protected` **autofocus**: `boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`autofocus`](AbstractSelect2.md#autofocus)
-
-***
-
-### container
-
-> **container**: `HTMLElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`container`](AbstractSelect2.md#container)
-
-***
-
-### containerEventName
-
-> `protected` **containerEventName**: `string`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`containerEventName`](AbstractSelect2.md#containereventname)
-
-***
-
-### containerId
-
-> `protected` **containerId**: `string`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`containerId`](AbstractSelect2.md#containerid)
-
-***
-
-### context
-
-> `protected` **context**: `any`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`context`](AbstractSelect2.md#context)
-
-***
-
-### dropdown
-
-> **dropdown**: `HTMLElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`dropdown`](AbstractSelect2.md#dropdown)
-
-***
-
-### elementTabIndex
-
-> `protected` **elementTabIndex**: `string`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`elementTabIndex`](AbstractSelect2.md#elementtabindex)
-
-***
-
-### enabledInterface
-
-> `protected` **enabledInterface**: `boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`enabledInterface`](AbstractSelect2.md#enabledinterface)
-
-***
 
 ### focusser
 
 > `protected` **focusser**: `HTMLInputElement`
 
-***
-
-### highlightNavigated
-
-> `protected` **highlightNavigated**: `boolean`
-
-Whether the highlight was moved with the arrow keys since the dropdown was opened, see [tabSelects](AbstractSelect2.md#tabselects).
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`highlightNavigated`](AbstractSelect2.md#highlightnavigated)
-
-***
-
-### id()
-
-> `protected` **id**: (`item`) => `string`
-
-#### Parameters
-
-##### item
-
-`any`
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`id`](AbstractSelect2.md#id)
-
-***
-
-### nextSearchTerm
-
-> `protected` **nextSearchTerm**: `string`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`nextSearchTerm`](AbstractSelect2.md#nextsearchterm)
-
-***
-
-### opts
-
-> `protected` **opts**: [`Select2Options`](../interfaces/Select2Options.md)
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`opts`](AbstractSelect2.md#opts)
-
-***
-
-### propertyObserver
-
-> `protected` **propertyObserver**: `MutationObserver`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`propertyObserver`](AbstractSelect2.md#propertyobserver)
-
-***
-
-### queryCount
-
-> `protected` **queryCount**: `number`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`queryCount`](AbstractSelect2.md#querycount)
-
-***
-
-### results
-
-> `protected` **results**: `HTMLElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`results`](AbstractSelect2.md#results)
-
-***
-
-### resultsPage
-
-> `protected` **resultsPage**: `number`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`resultsPage`](AbstractSelect2.md#resultspage)
-
-***
-
-### search
-
-> **search**: `HTMLInputElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`search`](AbstractSelect2.md#search)
-
-***
-
-### select
-
-> `protected` **select**: `HTMLSelectElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`select`](AbstractSelect2.md#select)
-
-***
-
-### selection
-
-> `protected` **selection**: `HTMLElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`selection`](AbstractSelect2.md#selection)
-
-***
-
-### showSearchInput
-
-> `protected` **showSearchInput**: `boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`showSearchInput`](AbstractSelect2.md#showsearchinput)
-
 ## Methods
-
-### blur()
-
-> `protected` **blur**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`blur`](AbstractSelect2.md#blur)
-
-***
 
 ### cancel()
 
@@ -304,20 +52,6 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 
 ***
 
-### clearDropdownAlignmentPreference()
-
-> `protected` **clearDropdownAlignmentPreference**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`clearDropdownAlignmentPreference`](AbstractSelect2.md#cleardropdownalignmentpreference)
-
-***
-
 ### clearSearch()
 
 > `protected` **clearSearch**(): `void`
@@ -332,20 +66,6 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 
 ***
 
-### clearTouchMoved()
-
-> `protected` **clearTouchMoved**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`clearTouchMoved`](AbstractSelect2.md#cleartouchmoved)
-
-***
-
 ### close()
 
 > **close**(): `void`
@@ -357,20 +77,6 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 #### Overrides
 
 [`AbstractSelect2`](AbstractSelect2.md).[`close`](AbstractSelect2.md#close)
-
-***
-
-### countSelectableResults()
-
-> `protected` **countSelectableResults**(): `number`
-
-#### Returns
-
-`number`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`countSelectableResults`](AbstractSelect2.md#countselectableresults)
 
 ***
 
@@ -422,40 +128,6 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 
 ***
 
-### disable()
-
-> **disable**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`disable`](AbstractSelect2.md#disable)
-
-***
-
-### enable()
-
-> **enable**(`enabled?`): `void`
-
-#### Parameters
-
-##### enabled?
-
-`boolean`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`enable`](AbstractSelect2.md#enable)
-
-***
-
 ### enableInterface()
 
 > `protected` **enableInterface**(): `boolean`
@@ -467,56 +139,6 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 #### Overrides
 
 [`AbstractSelect2`](AbstractSelect2.md).[`enableInterface`](AbstractSelect2.md#enableinterface)
-
-***
-
-### ensureHighlightVisible()
-
-> `protected` **ensureHighlightVisible**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`ensureHighlightVisible`](AbstractSelect2.md#ensurehighlightvisible)
-
-***
-
-### externalSearch()
-
-> `protected` **externalSearch**(`term`): `void`
-
-Opens control, sets input value, and updates results.
-
-#### Parameters
-
-##### term
-
-`string`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`externalSearch`](AbstractSelect2.md#externalsearch)
-
-***
-
-### findHighlightableChoices()
-
-> `protected` **findHighlightableChoices**(): `Element`[]
-
-#### Returns
-
-`Element`[]
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`findHighlightableChoices`](AbstractSelect2.md#findhighlightablechoices)
 
 ***
 
@@ -534,34 +156,6 @@ Opens control, sets input value, and updates results.
 
 ***
 
-### focusSearch()
-
-> `protected` **focusSearch**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`focusSearch`](AbstractSelect2.md#focussearch)
-
-***
-
-### getMaximumSelectionSize()
-
-> `protected` **getMaximumSelectionSize**(): `any`
-
-#### Returns
-
-`any`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`getMaximumSelectionSize`](AbstractSelect2.md#getmaximumselectionsize)
-
-***
-
 ### getPlaceholder()
 
 > `protected` **getPlaceholder**(): `string`
@@ -576,178 +170,6 @@ Opens control, sets input value, and updates results.
 
 ***
 
-### getPlaceholderOption()
-
-> `protected` **getPlaceholderOption**(): `HTMLOptionElement`
-
-#### Returns
-
-`HTMLOptionElement`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`getPlaceholderOption`](AbstractSelect2.md#getplaceholderoption)
-
-***
-
-### handleDropdownMouseUp()
-
-> `protected` **handleDropdownMouseUp**(`e`): `void`
-
-#### Parameters
-
-##### e
-
-`Event`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`handleDropdownMouseUp`](AbstractSelect2.md#handledropdownmouseup)
-
-***
-
-### handleEnter()
-
-> `protected` **handleEnter**(): `void`
-
-Handles Enter while the dropdown is open, which selects the highlighted result, unless a select does otherwise, see
-[MultiSelect2](MultiSelect2.md), whose checklist accepts its selection with it, and closes.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`handleEnter`](AbstractSelect2.md#handleenter)
-
-***
-
-### handleSearchBlur()
-
-> `protected` **handleSearchBlur**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`handleSearchBlur`](AbstractSelect2.md#handlesearchblur)
-
-***
-
-### handleSearchFocus()
-
-> `protected` **handleSearchFocus**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`handleSearchFocus`](AbstractSelect2.md#handlesearchfocus)
-
-***
-
-### handleSearchInput()
-
-> `protected` **handleSearchInput**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`handleSearchInput`](AbstractSelect2.md#handlesearchinput)
-
-***
-
-### handleSpace()
-
-> `protected` **handleSpace**(): `boolean`
-
-Handles Space while the dropdown is open, before it is typed in the search input, which it is when this returns
-false, see [MultiSelect2](MultiSelect2.md), whose checklist ticks the item that selects all the results with it.
-
-#### Returns
-
-`boolean`
-
-True when Space was handled.
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`handleSpace`](AbstractSelect2.md#handlespace)
-
-***
-
-### highlight()
-
-> `protected` **highlight**(`index?`): `number`
-
-#### Parameters
-
-##### index?
-
-`number`
-
-#### Returns
-
-`number`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`highlight`](AbstractSelect2.md#highlight)
-
-***
-
-### highlightUnderEvent()
-
-> `protected` **highlightUnderEvent**(`event`): `void`
-
-#### Parameters
-
-##### event
-
-`Event`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`highlightUnderEvent`](AbstractSelect2.md#highlightunderevent)
-
-***
-
-### init()
-
-> **init**(`opts`): `void`
-
-#### Parameters
-
-##### opts
-
-[`Select2Options`](../interfaces/Select2Options.md)
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`init`](AbstractSelect2.md#init)
-
-***
-
 ### initContainer()
 
 > **initContainer**(): `void`
@@ -759,25 +181,6 @@ True when Space was handled.
 #### Overrides
 
 [`AbstractSelect2`](AbstractSelect2.md).[`initContainer`](AbstractSelect2.md#initcontainer)
-
-***
-
-### initContainerWidth()
-
-> `protected` **initContainerWidth**(): `void`
-
-Get the desired width for the container element.  This is
-derived first from option `width` passed to select2, then
-the inline 'style' on the original element, and finally
-falls back to the jQuery calculated element width.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`initContainerWidth`](AbstractSelect2.md#initcontainerwidth)
 
 ***
 
@@ -811,20 +214,6 @@ Sets selection based on source element's value
 
 ***
 
-### isInterfaceEnabled()
-
-> `protected` **isInterfaceEnabled**(): `boolean`
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`isInterfaceEnabled`](AbstractSelect2.md#isinterfaceenabled)
-
-***
-
 ### isPlaceholderOptionSelected()
 
 > `protected` **isPlaceholderOptionSelected**(): `boolean`
@@ -832,79 +221,6 @@ Sets selection based on source element's value
 #### Returns
 
 `boolean`
-
-***
-
-### isSelectAllItem()
-
-> `protected` **isSelectAllItem**(`item`): `boolean`
-
-Whether an item is the one that selects all the results that are shown, or clears them, which the select adds
-itself, see [Select2Options.selectAll](../interfaces/Select2Options.md#selectall). Only a multiple select has one.
-
-#### Parameters
-
-##### item
-
-[`Select2Item`](../interfaces/Select2Item.md)
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`isSelectAllItem`](AbstractSelect2.md#isselectallitem)
-
-***
-
-### loadMoreIfNeeded()
-
-> `protected` **loadMoreIfNeeded**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`loadMoreIfNeeded`](AbstractSelect2.md#loadmoreifneeded)
-
-***
-
-### monitorSource()
-
-> `protected` **monitorSource**(): `void`
-
-Monitor the original element for changes and update select2 accordingly
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`monitorSource`](AbstractSelect2.md#monitorsource)
-
-***
-
-### moveHighlight()
-
-> `protected` **moveHighlight**(`delta`): `void`
-
-#### Parameters
-
-##### delta
-
-`number`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`moveHighlight`](AbstractSelect2.md#movehighlight)
 
 ***
 
@@ -932,39 +248,6 @@ Monitor the original element for changes and update select2 accordingly
 
 ***
 
-### open()
-
-> **open**(): `boolean`
-
-Opens the dropdown
-
-#### Returns
-
-`boolean`
-
-whether or not dropdown was opened. This method will return false if, for example,
-the dropdown is already open, or if the 'open' event listener on the element called preventDefault().
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`open`](AbstractSelect2.md#open)
-
-***
-
-### opened()
-
-> **opened**(): `boolean`
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`opened`](AbstractSelect2.md#opened)
-
-***
-
 ### opening()
 
 > `protected` **opening**(): `void`
@@ -976,40 +259,6 @@ the dropdown is already open, or if the 'open' event listener on the element cal
 #### Overrides
 
 [`AbstractSelect2`](AbstractSelect2.md).[`opening`](AbstractSelect2.md#opening)
-
-***
-
-### optionToData()
-
-> **optionToData**(`element`): [`Select2Item`](../interfaces/Select2Item.md)
-
-#### Parameters
-
-##### element
-
-`HTMLOptGroupElement` | `HTMLOptionElement`
-
-#### Returns
-
-[`Select2Item`](../interfaces/Select2Item.md)
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`optionToData`](AbstractSelect2.md#optiontodata)
-
-***
-
-### positionDropdown()
-
-> **positionDropdown**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`positionDropdown`](AbstractSelect2.md#positiondropdown)
 
 ***
 
@@ -1061,60 +310,6 @@ the dropdown is already open, or if the 'open' event listener on the element cal
 
 ***
 
-### readonly()
-
-> **readonly**(`enabled?`): `void`
-
-#### Parameters
-
-##### enabled?
-
-`boolean`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`readonly`](AbstractSelect2.md#readonly)
-
-***
-
-### removeHighlight()
-
-> `protected` **removeHighlight**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`removeHighlight`](AbstractSelect2.md#removehighlight)
-
-***
-
-### selectHighlighted()
-
-> `protected` **selectHighlighted**(`options?`): `void`
-
-#### Parameters
-
-##### options?
-
-`any`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`selectHighlighted`](AbstractSelect2.md#selecthighlighted)
-
-***
-
 ### setPlaceholder()
 
 > `protected` **setPlaceholder**(): `void`
@@ -1122,191 +317,6 @@ the dropdown is already open, or if the 'open' event listener on the element cal
 #### Returns
 
 `void`
-
-***
-
-### shouldOpen()
-
-> `protected` **shouldOpen**(): `boolean`
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`shouldOpen`](AbstractSelect2.md#shouldopen)
-
-***
-
-### showSearch()
-
-> `protected` **showSearch**(`showSearchInput`): `void`
-
-Shows or hides the search box of the dropdown, which stays focusable when it is hidden, so that the keys still
-reach the results. Only a select that has its search box in the dropdown has one, e.g. a single select, or a
-checklist, see [Select2Options.checkList](../interfaces/Select2Options.md#checklist).
-
-#### Parameters
-
-##### showSearchInput
-
-`boolean`
-
-Whether to show the search box.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`showSearch`](AbstractSelect2.md#showsearch)
-
-***
-
-### tabOut()
-
-> `protected` **tabOut**(`e`, `from`): `void`
-
-Leaves the control with Tab, or Shift+Tab, from its dropdown: closes it, which the select does before, and moves
-the focus to the next element, or the previous one, from the control, as the search input is in the dropdown, at
-the end of the page, from which the browser would move it.
-
-#### Parameters
-
-##### e
-
-`KeyboardEvent`
-
-The key event.
-
-##### from
-
-`HTMLElement`
-
-The element of the control that takes the focus, from which the focus moves.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`tabOut`](AbstractSelect2.md#tabout)
-
-***
-
-### tabSelects()
-
-> `protected` **tabSelects**(): `boolean`
-
-Whether Tab selects the highlighted result as it leaves the control: only when the user pointed at it, by typing a
-search, which highlights a result that is found, or by moving the highlight with the arrow keys, so that opening
-the dropdown and leaving it with Tab does not change the value to the result that happens to be highlighted. The
-mouse does not count, as it often rests over the results by chance.
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`tabSelects`](AbstractSelect2.md#tabselects)
-
-***
-
-### tokenize()
-
-> `protected` **tokenize**(): `string`
-
-Default tokenizer function which does nothing
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`tokenize`](AbstractSelect2.md#tokenize)
-
-***
-
-### touchMoved()
-
-> `protected` **touchMoved**(): `void`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`touchMoved`](AbstractSelect2.md#touchmoved)
-
-***
-
-### triggerChange()
-
-> `protected` **triggerChange**(`details?`): `void`
-
-Triggers the change event on the source element
-
-#### Parameters
-
-##### details?
-
-`any`
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`triggerChange`](AbstractSelect2.md#triggerchange)
-
-***
-
-### triggerSelect()
-
-> `protected` **triggerSelect**(`data`): `boolean`
-
-#### Parameters
-
-##### data
-
-[`Select2Item`](../interfaces/Select2Item.md)
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`triggerSelect`](AbstractSelect2.md#triggerselect)
-
-***
-
-### updateResults()
-
-> `protected` **updateResults**(`initial?`): `void`
-
-#### Parameters
-
-##### initial?
-
-`boolean`
-
-whether or not this is the call to this method right after the dropdown has been opened
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`updateResults`](AbstractSelect2.md#updateresults)
 
 ***
 
@@ -1348,31 +358,6 @@ whether or not this is the call to this method right after the dropdown has been
 
 [`AbstractSelect2`](AbstractSelect2.md).[`val`](AbstractSelect2.md#val)
 
-***
+## Inherited Members
 
-### withSelectAllItem()
-
-> `protected` **withSelectAllItem**(`results`, `more?`): [`Select2Item`](../interfaces/Select2Item.md)[]
-
-Returns the first page of results with the item that selects them all, when the select has one, see
-[Select2Options.selectAll](../interfaces/Select2Options.md#selectall). The results are not changed.
-
-#### Parameters
-
-##### results
-
-[`Select2Item`](../interfaces/Select2Item.md)[]
-
-The first page of results.
-
-##### more?
-
-`boolean`
-
-#### Returns
-
-[`Select2Item`](../interfaces/Select2Item.md)[]
-
-#### Inherited from
-
-[`AbstractSelect2`](AbstractSelect2.md).[`withSelectAllItem`](AbstractSelect2.md#withselectallitem)
+From [`AbstractSelect2`](AbstractSelect2.md): [`_touchEvent`](AbstractSelect2.md#_touchevent), [`autofocus`](AbstractSelect2.md#autofocus), [`blur`](AbstractSelect2.md#blur), [`clearDropdownAlignmentPreference`](AbstractSelect2.md#cleardropdownalignmentpreference), [`clearTouchMoved`](AbstractSelect2.md#cleartouchmoved), [`container`](AbstractSelect2.md#container), [`containerEventName`](AbstractSelect2.md#containereventname), [`containerId`](AbstractSelect2.md#containerid), [`context`](AbstractSelect2.md#context), [`countSelectableResults`](AbstractSelect2.md#countselectableresults), [`disable`](AbstractSelect2.md#disable), [`dropdown`](AbstractSelect2.md#dropdown), [`elementTabIndex`](AbstractSelect2.md#elementtabindex), [`enable`](AbstractSelect2.md#enable), [`enabledInterface`](AbstractSelect2.md#enabledinterface), [`ensureHighlightVisible`](AbstractSelect2.md#ensurehighlightvisible), [`externalSearch`](AbstractSelect2.md#externalsearch), [`findHighlightableChoices`](AbstractSelect2.md#findhighlightablechoices), [`focusSearch`](AbstractSelect2.md#focussearch), [`getMaximumSelectionSize`](AbstractSelect2.md#getmaximumselectionsize), [`getPlaceholderOption`](AbstractSelect2.md#getplaceholderoption), [`handleDropdownMouseUp`](AbstractSelect2.md#handledropdownmouseup), [`handleEnter`](AbstractSelect2.md#handleenter), [`handleSearchBlur`](AbstractSelect2.md#handlesearchblur), [`handleSearchFocus`](AbstractSelect2.md#handlesearchfocus), [`handleSearchInput`](AbstractSelect2.md#handlesearchinput), [`handleSpace`](AbstractSelect2.md#handlespace), [`highlight`](AbstractSelect2.md#highlight), [`highlightNavigated`](AbstractSelect2.md#highlightnavigated), [`highlightUnderEvent`](AbstractSelect2.md#highlightunderevent), [`id`](AbstractSelect2.md#id), [`init`](AbstractSelect2.md#init), [`initContainerWidth`](AbstractSelect2.md#initcontainerwidth), [`isInterfaceEnabled`](AbstractSelect2.md#isinterfaceenabled), [`isSelectAllItem`](AbstractSelect2.md#isselectallitem), [`loadMoreIfNeeded`](AbstractSelect2.md#loadmoreifneeded), [`monitorSource`](AbstractSelect2.md#monitorsource), [`moveHighlight`](AbstractSelect2.md#movehighlight), [`nextSearchTerm`](AbstractSelect2.md#nextsearchterm), [`open`](AbstractSelect2.md#open), [`opened`](AbstractSelect2.md#opened), [`optionToData`](AbstractSelect2.md#optiontodata), [`opts`](AbstractSelect2.md#opts), [`positionDropdown`](AbstractSelect2.md#positiondropdown), [`propertyObserver`](AbstractSelect2.md#propertyobserver), [`queryCount`](AbstractSelect2.md#querycount), [`readonly`](AbstractSelect2.md#readonly), [`removeHighlight`](AbstractSelect2.md#removehighlight), [`results`](AbstractSelect2.md#results), [`resultsPage`](AbstractSelect2.md#resultspage), [`search`](AbstractSelect2.md#search), [`select`](AbstractSelect2.md#select), [`selectHighlighted`](AbstractSelect2.md#selecthighlighted), [`selection`](AbstractSelect2.md#selection), [`shouldOpen`](AbstractSelect2.md#shouldopen), [`showSearch`](AbstractSelect2.md#showsearch), [`showSearchInput`](AbstractSelect2.md#showsearchinput), [`tabOut`](AbstractSelect2.md#tabout), [`tabSelects`](AbstractSelect2.md#tabselects), [`tokenize`](AbstractSelect2.md#tokenize), [`touchMoved`](AbstractSelect2.md#touchmoved), [`triggerChange`](AbstractSelect2.md#triggerchange), [`triggerSelect`](AbstractSelect2.md#triggerselect), [`updateResults`](AbstractSelect2.md#updateresults), [`withSelectAllItem`](AbstractSelect2.md#withselectallitem)

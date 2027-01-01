@@ -17,5 +17,4 @@ Corresponding types are generated server-side as simple classes; this empty inte
 
 ### \[transformIncludeTypeNameSymbol\]?
 
-> `readonly` `optional` **\[transformIncludeTypeNameSymbol\]**: `TypeName`
-
+> `optional` `readonly` **\[transformIncludeTypeNameSymbol\]**: `TypeName`

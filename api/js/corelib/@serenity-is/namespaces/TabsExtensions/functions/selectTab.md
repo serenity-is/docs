@@ -12,15 +12,15 @@ Selects (activates) the tab with the given key or index.
 
 ### tabs
 
-The tabs element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The tabs element (or array-like of elements).
 
 ### tabKey
 
-The tab key or index to select.
+`string` \| `number`
 
-`string` | `number`
+The tab key or index to select.
 
 ## Returns
 

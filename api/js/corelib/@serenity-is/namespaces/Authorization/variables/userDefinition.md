@@ -2,7 +2,7 @@
 
 # Variable: userDefinition
 
-> **userDefinition**: [`UserDefinition`](../../../../interfaces/UserDefinition.md)
+> `let` **userDefinition**: [`UserDefinition`](../../../../interfaces/UserDefinition.md)
 
 Defined in: [src/base/authorization.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts)
 

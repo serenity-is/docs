@@ -2,7 +2,7 @@
 
 # Function: activePropertyTabKey()
 
-> **activePropertyTabKey**(`container`): `string`
+> **activePropertyTabKey**(`container`): `string` \| `null`
 
 Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx)
 
@@ -19,6 +19,6 @@ The element of the property grid, or one that contains it.
 
 ## Returns
 
-`string`
+`string` \| `null`
 
 The key of the active tab, or null when the grid has no tabs.

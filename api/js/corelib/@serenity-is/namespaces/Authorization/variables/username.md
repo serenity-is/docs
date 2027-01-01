@@ -2,7 +2,7 @@
 
 # Variable: username
 
-> **username**: `string`
+> `let` **username**: `string`
 
 Defined in: [src/base/authorization.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts)
 

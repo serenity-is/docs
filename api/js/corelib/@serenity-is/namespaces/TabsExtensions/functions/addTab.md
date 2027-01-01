@@ -2,7 +2,7 @@
 
 # Function: addTab()
 
-> **addTab**(`tabs`, `opt`): `HTMLElement`
+> **addTab**(`tabs`, `opt`): `HTMLElement` \| `null`
 
 Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
@@ -12,11 +12,13 @@ Adds a tab after the others of a tabs control that is initialized, e.g. the tabs
 
 ### tabs
 
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
+
 The tabs element (or array-like of elements).
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
-
 ### opt
+
+`object`
 
 The key of the tab, e.g. "History", its title, and the id of its pane.
 
@@ -34,6 +36,6 @@ The key of the tab, e.g. "History", its title, and the id of its pane.
 
 ## Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The pane of the tab to fill, or null when there are no tabs, or they are jQuery UI ones.

@@ -84,13 +84,9 @@ Sets the current data.
 
 ###### value
 
+[`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[]
+
 The data to set.
-
-[`Select2Item`](../interfaces/Select2Item.md) | [`Select2Item`](../interfaces/Select2Item.md)[]
-
-##### Returns
-
-`void`
 
 ***
 
@@ -198,13 +194,9 @@ Sets the current value.
 
 ###### value
 
+`string` \| `string`[]
+
 The value to set.
-
-`string` | `string`[]
-
-##### Returns
-
-`void`
 
 ## Methods
 

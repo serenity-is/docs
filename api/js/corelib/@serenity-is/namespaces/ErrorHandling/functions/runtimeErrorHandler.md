@@ -12,9 +12,9 @@ Global runtime error handler suitable for `window.onerror`.
 
 ### messageOrEvent
 
-Error message string, or the `ErrorEvent` dispatched by the browser.
+`string` \| `ErrorEvent`
 
-`string` | `ErrorEvent`
+Error message string, or the `ErrorEvent` dispatched by the browser.
 
 ### filename?
 

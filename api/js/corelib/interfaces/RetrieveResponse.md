@@ -28,24 +28,12 @@ The retrieved entity, or `undefined` if not found (depending on handler).
 
 ***
 
-### Error?
-
-> `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Error information when the request failed; `undefined` on success.
-
-#### Inherited from
-
-[`ServiceResponse`](ServiceResponse.md).[`Error`](ServiceResponse.md#error)
-
-***
-
 ### Localizations?
 
-> `optional` **Localizations**: `object`
+> `optional` **Localizations**: \{ \[`languageId`: `string`\]: `Partial`\<`TEntity`\>; \}
 
 Per-language values for localizable fields, keyed by language ID.
 
-#### Index Signature
+## Inherited Members
 
-\[`languageId`: `string`\]: `Partial`\<`TEntity`\>
+From [`ServiceResponse`](ServiceResponse.md): [`Error`](ServiceResponse.md#error)

@@ -2,7 +2,7 @@
 
 # Function: currentLifecycleRoot()
 
-> **currentLifecycleRoot**(...`args`): `Element`
+> **currentLifecycleRoot**(...`args`): `Element` \| `null`
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
@@ -28,6 +28,6 @@ When called with no arguments the current root (or `null` if none) is returned.
 
 ## Returns
 
-`Element`
+`Element` \| `null`
 
 The current lifecycle root, or the previous root when a new one is being set. Returns `null` if none is set.

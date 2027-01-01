@@ -12,9 +12,9 @@ Makes a jQuery UI dialog resizable and applies optional size constraints.
 
 ### dialog
 
-The dialog element or jQuery collection.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The dialog element or jQuery collection.
 
 ### w?
 

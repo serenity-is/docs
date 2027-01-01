@@ -13,6 +13,8 @@ added to one from the query string, unless it has its own, as a redirect to the 
 
 ### opt?
 
+`object`
+
 Options controlling lookup behavior.
 
 #### ignoreUnsafe?
@@ -21,17 +23,23 @@ Options controlling lookup behavior.
 
 Whether to ignore unsafe URLs. If false or null (default), the function will only return safe URLs.
 
+When `true`, unsafe URLs are returned as-is; otherwise unsafe values are discarded (`null`).
+
 #### purpose?
 
 `string`
 
 The purpose of the return URL. This can be used to determine the default return URL if none is found in the query string.
 
+Purpose key forwarded to `Config.defaultReturnUrl` when no query-string value is found.
+
 #### queryOnly?
 
 `boolean`
 
 Whether to only consider the query string. If true, the function will not check the default return URL.
+
+When `true`, only the query string is checked; skips [Config.defaultReturnUrl](../variables/Config.md#defaultreturnurl).
 
 ## Returns
 

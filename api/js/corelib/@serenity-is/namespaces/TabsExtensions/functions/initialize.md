@@ -13,9 +13,9 @@ emulating them with Bootstrap.
 
 ### tabs
 
-The tabs element (or array-like of elements).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The tabs element (or array-like of elements).
 
 ### activeChange
 

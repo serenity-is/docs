@@ -12,6 +12,8 @@ Positions a cascaded dialog relative to the element that opened it.
 
 ### cascadedDialog
 
+`object`
+
 The cascaded dialog to position.
 
 #### domNode
@@ -20,9 +22,9 @@ The cascaded dialog to position.
 
 ### ofElement
 
-The element (or array-like of elements) the dialog is cascaded from.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The element (or array-like of elements) the dialog is cascaded from.
 
 ## Returns
 

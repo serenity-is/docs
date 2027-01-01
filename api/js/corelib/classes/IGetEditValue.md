@@ -6,21 +6,11 @@ Defined in: [src/interfaces/igeteditvalue.ts](https://github.com/serenity-is/ser
 
 Type token for editors that can write their value into a target object.
 
-## Constructors
-
-### Constructor
-
-> **new IGetEditValue**(): `IGetEditValue`
-
-#### Returns
-
-`IGetEditValue`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

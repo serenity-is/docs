@@ -31,6 +31,8 @@ Cell DOM node to update.
 
 ### opt?
 
+`object`
+
 When `contentOnly` is `true`, only the inner content is updated; decoration cleanup is skipped.
 
 #### contentOnly?

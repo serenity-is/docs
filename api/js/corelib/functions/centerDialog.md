@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / centerDialog
 
-# ~~Function: centerDialog()~~
+# Function: ~~centerDialog()~~
 
 > **centerDialog**(`el`): `void`
 
@@ -13,9 +13,9 @@ Compat shim for `centerDialog`. Requires jQuery and jQuery UI `position`; clamps
 
 ### el
 
-An element inside the dialog (e.g., `.ui-dialog-content`) or the dialog element itself; array-like collections use the first element.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+An element inside the dialog (e.g., `.ui-dialog-content`) or the dialog element itself; array-like collections use the first element.
 
 ## Returns
 

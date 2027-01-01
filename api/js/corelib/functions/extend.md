@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / extend
 
-# ~~Function: extend()~~
+# Function: ~~extend()~~
 
 > **extend**\<`T`\>(`a`, `b`): `T`
 

@@ -10,8 +10,8 @@ exposes `value`, `peek`, and `subscribe`.
 
 ## Extended by
 
-- [`Signal`](Signal.md)
 - [`Computed`](Computed.md)
+- [`Signal`](Signal.md)
 
 ## Type Parameters
 

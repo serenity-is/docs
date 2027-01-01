@@ -15,13 +15,15 @@ Falls back to `DialogTexts.YesButton` / `NoButton` when no explicit texts are pr
 
 ### Constructor
 
-> **new BooleanFormatter**(`props`): `BooleanFormatter`
+> **new BooleanFormatter**(`props?`): `BooleanFormatter`
 
 Creates a new BooleanFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -85,43 +87,45 @@ Text for `true` values.
 
 Formatter options.
 
-#### falseIcon?
+#### Type Declaration
 
-> `optional` **falseIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+##### falseIcon?
 
-#### falseText?
+[`IconClassName`](../type-aliases/IconClassName.md)
 
-> `optional` **falseText**: `string`
+##### falseText?
 
-#### nullIcon?
+`string`
 
-> `optional` **nullIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+##### nullIcon?
 
-#### nullText?
+[`IconClassName`](../type-aliases/IconClassName.md)
 
-> `optional` **nullText**: `string`
+##### nullText?
 
-#### showHint?
+`string`
 
-> `optional` **showHint**: `boolean`
+##### showHint?
 
-#### showText?
+`boolean`
 
-> `optional` **showText**: `boolean`
+##### showText?
 
-#### trueIcon?
+`boolean`
 
-> `optional` **trueIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+##### trueIcon?
 
-#### trueText?
+[`IconClassName`](../type-aliases/IconClassName.md)
 
-> `optional` **trueText**: `string`
+##### trueText?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Accessors
 
@@ -153,10 +157,6 @@ Sets the text for `false` values.
 
 The false text.
 
-##### Returns
-
-`void`
-
 ***
 
 ### trueText
@@ -186,10 +186,6 @@ Sets the text for `true` values.
 `string`
 
 The true text.
-
-##### Returns
-
-`void`
 
 ## Methods
 

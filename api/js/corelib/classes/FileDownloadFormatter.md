@@ -15,13 +15,15 @@ Renders a DB file path as a download link with an icon and optional original nam
 
 ### Constructor
 
-> **new FileDownloadFormatter**(`props`): `FileDownloadFormatter`
+> **new FileDownloadFormatter**(`props?`): `FileDownloadFormatter`
 
 Creates a new FileDownloadFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -55,27 +57,29 @@ Field holding the original file name.
 
 Formatter options.
 
-#### displayFormat?
+#### Type Declaration
 
-> `optional` **displayFormat**: `string`
+##### displayFormat?
 
-#### iconClass?
+`string`
 
-> `optional` **iconClass**: `string`
+##### iconClass?
 
-#### originalNameProperty?
+`string`
 
-> `optional` **originalNameProperty**: `string`
+##### originalNameProperty?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 #### Implementation of
 
-[`IInitializeColumn`](IInitializeColumn.md).[`[typeInfo]`](IInitializeColumn.md#typeinfo)
+[`IInitializeColumn`](IInitializeColumn.md).[`[Symbol.typeInfo]`](IInitializeColumn.md#symboltypeinfo)
 
 ## Accessors
 
@@ -107,10 +111,6 @@ Sets the format string for link text.
 
 The display format string.
 
-##### Returns
-
-`void`
-
 ***
 
 ### iconClass
@@ -141,10 +141,6 @@ Sets the icon class for the download icon.
 
 The icon class.
 
-##### Returns
-
-`void`
-
 ***
 
 ### originalNameProperty
@@ -174,10 +170,6 @@ Sets the field holding the original file name.
 `string`
 
 The original name property.
-
-##### Returns
-
-`void`
 
 ## Methods
 

@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / TemplatedPanel
 
-# ~~Variable: TemplatedPanel~~
+# Variable: ~~TemplatedPanel~~
 
 > `const` **TemplatedPanel**: *typeof* [`BasePanel`](../classes/BasePanel.md) = `BasePanel`
 

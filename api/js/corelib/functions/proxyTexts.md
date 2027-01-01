@@ -37,15 +37,31 @@ Template object whose shape defines the available text keys; leaf values determi
 
 ### mode?
 
-Lookup strategy: `undefined` uses [localText](localText.md) (returns key on miss), `"asTry"` uses [tryGetText](tryGetText.md) (returns `undefined` on miss), `"asKey"` returns the generated key without any lookup.
+`"asTry"` \| `"asKey"`
 
-`"asTry"` | `"asKey"`
+Lookup strategy: `undefined` uses [localText](localText.md) (returns key on miss), `"asTry"` uses [tryGetText](tryGetText.md) (returns `undefined` on miss), `"asKey"` returns the generated key without any lookup.
 
 ## Returns
 
 `Record`\<`string`, `any`\> & `object`
 
 A proxy over `obj` augmented with `asTry()` and `asKey()` mode-switchers. Access a leaf string like `proxy.foo.bar` to get the localized text for `"<pfx>foo.bar"`.
+
+### asKey()
+
+(): `T`
+
+#### Returns
+
+`T`
+
+### asTry()
+
+(): `T`
+
+#### Returns
+
+`T`
 
 ## Example
 

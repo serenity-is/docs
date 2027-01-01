@@ -2,7 +2,7 @@
 
 # Function: isPermissionInSet()
 
-> **isPermissionInSet**(`permissionSet`, `permission`, `isLoggedIn`): `boolean`
+> **isPermissionInSet**(`permissionSet`, `permission`, `isLoggedIn?`): `boolean`
 
 Defined in: [src/base/authorization.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts)
 
@@ -12,6 +12,8 @@ Tests whether a permission hash-set contains the specified permission or express
 
 ### permissionSet
 
+\{ \[`key`: `string`\]: `boolean`; \}
+
 Dictionary of granted permissions (key → `true`). `null`/`undefined` yields `false`.
 
 ### permission
@@ -20,7 +22,7 @@ Dictionary of granted permissions (key → `true`). `null`/`undefined` yields `f
 
 Permission key or expression with `&`, `|`, `!` and parentheses. `null` returns `false`.
 
-### isLoggedIn
+### isLoggedIn?
 
 `boolean` = `true`
 

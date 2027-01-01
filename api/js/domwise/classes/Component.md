@@ -44,6 +44,14 @@ Creates a component instance.
 
 Props passed to the component, including optional `children` and `ref`.
 
+###### children?
+
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
+
+###### ref?
+
+[`Ref`](../type-aliases/Ref.md)\<`any`\>
+
 #### Returns
 
 `Component`\<`T`\>
@@ -60,11 +68,11 @@ Props passed to this component instance, including optional `children` and `ref`
 
 ##### children?
 
-> `optional` **children**: [`ComponentChildren`](../type-aliases/ComponentChildren.md)
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
 
 ##### ref?
 
-> `optional` **ref**: [`Ref`](../type-aliases/Ref.md)\<`any`\>
+[`Ref`](../type-aliases/Ref.md)\<`any`\>
 
 ***
 

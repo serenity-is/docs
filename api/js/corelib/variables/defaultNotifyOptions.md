@@ -2,7 +2,7 @@
 
 # Variable: defaultNotifyOptions
 
-> **defaultNotifyOptions**: [`ToastrOptions`](../type-aliases/ToastrOptions.md)
+> `let` **defaultNotifyOptions**: [`ToastrOptions`](../type-aliases/ToastrOptions.md)
 
 Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 

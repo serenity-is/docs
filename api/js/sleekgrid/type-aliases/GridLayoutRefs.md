@@ -14,53 +14,55 @@ Aggregated refs for all bands and derived pinning/frozen indices.
 
 > **config**: `object`
 
-Writable config inputs; setters trigger [createGridSignalsAndRefs](createGridSignalsAndRefs.md) recalculation.
+Writable config inputs; setters trigger createGridSignalsAndRefs recalculation.
 
-#### colCount?
+#### Type Declaration
 
-> `optional` **colCount**: `number`
+##### colCount?
+
+`number`
 
 Total column count driving index calculations.
 
-#### dataLength?
+##### dataLength?
 
-> `optional` **dataLength**: `number`
+`number`
 
 Total data row count driving frozen calculations.
 
-#### frozenBottomRows?
+##### frozenBottomRows?
 
-> `optional` **frozenBottomRows**: `number`
+`number`
 
 Desired bottom-frozen row count.
 
-#### frozenLimit?
+##### frozenLimit?
 
-> `optional` **frozenLimit**: `number` \| `null`
+`number` \| `null`
 
 Maximum total frozen rows, or `null` to allow all.
 
-#### frozenTopRows?
+##### frozenTopRows?
 
-> `optional` **frozenTopRows**: `number`
+`number`
 
 Desired top-frozen row count.
 
-#### pinnedEndCols?
+##### pinnedEndCols?
 
-> `optional` **pinnedEndCols**: `number`
+`number`
 
 Desired end-pinned column count.
 
-#### pinnedLimit?
+##### pinnedLimit?
 
-> `optional` **pinnedLimit**: `number` \| `null`
+`number` \| `null`
 
 Maximum total pinned columns, or `null` to allow all.
 
-#### pinnedStartCols?
+##### pinnedStartCols?
 
-> `optional` **pinnedStartCols**: `number`
+`number`
 
 Desired start-pinned column count.
 

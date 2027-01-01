@@ -16,13 +16,15 @@ of a group it is the text.
 
 ### Constructor
 
-> **new CheckboxFormatter**(`props`): `CheckboxFormatter`
+> **new CheckboxFormatter**(`props?`): `CheckboxFormatter`
 
 Creates a new CheckboxFormatter.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Formatter options.
 
@@ -93,47 +95,49 @@ Text for `true`.
 
 Formatter options.
 
-#### falseIcon?
+#### Type Declaration
 
-> `optional` **falseIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+##### falseIcon?
 
-#### falseText?
+[`IconClassName`](../type-aliases/IconClassName.md)
 
-> `optional` **falseText**: `string`
+##### falseText?
 
-#### nullIcon?
+`string`
 
-> `optional` **nullIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+##### nullIcon?
 
-#### nullText?
+[`IconClassName`](../type-aliases/IconClassName.md)
 
-> `optional` **nullText**: `string`
+##### nullText?
 
-#### showCheckbox?
+`string`
 
-> `optional` **showCheckbox**: `boolean`
+##### showCheckbox?
 
-#### showHint?
+`boolean`
 
-> `optional` **showHint**: `boolean`
+##### showHint?
 
-#### showText?
+`boolean`
 
-> `optional` **showText**: `boolean`
+##### showText?
 
-#### trueIcon?
+`boolean`
 
-> `optional` **trueIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
+##### trueIcon?
 
-#### trueText?
+[`IconClassName`](../type-aliases/IconClassName.md)
 
-> `optional` **trueText**: `string`
+##### trueText?
+
+`string`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

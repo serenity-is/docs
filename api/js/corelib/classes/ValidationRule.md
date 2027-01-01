@@ -22,22 +22,12 @@ export class EvenValidationRule extends ValidationRule implements LazyLoadInclud
 
 ## Extended by
 
-- [`RangeValidationRule`](RangeValidationRule.md)
+- [`CompareValidationRule`](CompareValidationRule.md)
+- [`EmailValidationRule`](EmailValidationRule.md)
 - [`LengthValidationRule`](LengthValidationRule.md)
 - [`PatternValidationRule`](PatternValidationRule.md)
-- [`EmailValidationRule`](EmailValidationRule.md)
+- [`RangeValidationRule`](RangeValidationRule.md)
 - [`UrlValidationRule`](UrlValidationRule.md)
-- [`CompareValidationRule`](CompareValidationRule.md)
-
-## Constructors
-
-### Constructor
-
-> **new ValidationRule**(): `ValidationRule`
-
-#### Returns
-
-`ValidationRule`
 
 ## Properties
 
@@ -58,9 +48,9 @@ the attribute gives no message of its own.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 
@@ -101,7 +91,7 @@ Whether the value is valid.
 
 ### getDefaultText()
 
-> **getDefaultText**(`params`): `string`
+> **getDefaultText**(`params`): `string` \| `undefined`
 
 Gets the text of the message for when its key has no text, by default [defaultText](#defaulttext).
 
@@ -115,7 +105,7 @@ The parameters of the rule.
 
 #### Returns
 
-`string`
+`string` \| `undefined`
 
 ***
 

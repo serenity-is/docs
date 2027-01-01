@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / information
 
-# ~~Variable: information()~~
+# Variable: ~~information()~~
 
 > `const` **information**: (`message`, `onOk?`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `informationDialog`
 
@@ -36,14 +36,6 @@ Additional [MessageDialogOptions](../interfaces/MessageDialogOptions.md).
 
 A [Dialog](../classes/Dialog.md) handle (partial when falling back to the native `alert()`).
 
-## Example
-
-```ts
-informationDialog("Operation complete", () => {
-  // do something when OK is clicked
-});
-```
-
 ## Deprecated
 
 Use [informationDialog](../functions/informationDialog.md) instead.
@@ -51,3 +43,11 @@ Use [informationDialog](../functions/informationDialog.md) instead.
 ## See
 
 [informationDialog](../functions/informationDialog.md)
+
+## Example
+
+```ts
+informationDialog("Operation complete", () => {
+  // do something when OK is clicked
+});
+```

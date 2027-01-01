@@ -2,7 +2,7 @@
 
 # Function: isPromiseLike()
 
-> **isPromiseLike**(`obj`): `obj is PromiseLike<any>`
+> **isPromiseLike**(`obj`): `obj` is `PromiseLike`\<`any`\>
 
 Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
@@ -19,6 +19,6 @@ Object to check
 
 ## Returns
 
-`obj is PromiseLike<any>`
+`obj` is `PromiseLike`\<`any`\>
 
 True if the object is Promise-like

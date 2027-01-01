@@ -20,11 +20,13 @@ Configuration controlling drag source, filters and callbacks.
 
 ## Returns
 
+`object`
+
 Handle with a `destroy` method to remove all listeners.
 
 ### destroy()
 
-> **destroy**: () => `void`
+() => `void`
 
 Removes all event listeners installed by this draggable instance.
 

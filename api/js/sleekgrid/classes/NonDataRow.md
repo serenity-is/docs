@@ -13,16 +13,6 @@ data view to distinguish them from plain data rows via the marker property.
 - [`Group`](Group.md)
 - [`GroupTotals`](GroupTotals.md)
 
-## Constructors
-
-### Constructor
-
-> **new NonDataRow**(): `NonDataRow`
-
-#### Returns
-
-`NonDataRow`
-
 ## Properties
 
 ### \_\_nonDataRow

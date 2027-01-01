@@ -24,8 +24,8 @@ An object containing the created input element and uploader.
 
 ### input
 
-> **input**: `HTMLInputElement`
+`HTMLInputElement`
 
 ### uploader
 
-> **uploader**: [`Uploader`](../../../../classes/Uploader.md)
+[`Uploader`](../../../../classes/Uploader.md)

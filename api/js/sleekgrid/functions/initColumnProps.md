@@ -13,7 +13,7 @@ Mutates the `columns` array in place.
 
 ### columns
 
-[`Column`](../interfaces/Column.md)\<`any`\>[]
+[`Column`](../interfaces/Column.md)[]
 
 Column definitions to initialize.
 

@@ -2,11 +2,11 @@
 
 # Function: gridPageInit()
 
+Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts)
+
 ## Call Signature
 
 > **gridPageInit**\<`TGrid`, `P`\>(`grid`): `TGrid`
-
-Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts)
 
 Initializes a Serenity grid page that fills the available viewport height.
 Compat shim for the legacy `gridPageInit` / `Serenity.gridPageInit` API. Accepts either an existing widget instance or a widget class + props.
@@ -28,6 +28,10 @@ Compat shim for the legacy `gridPageInit` / `Serenity.gridPageInit` API. Accepts
 `TGrid` & `object`
 
 An existing grid widget instance (must expose `domNode`).
+
+##### domNode
+
+`HTMLElement`
 
 ### Returns
 
@@ -55,13 +59,9 @@ Initializes a Serenity grid page that fills the available viewport height.
 
 #### type
 
-\{(`options?`): `TGrid`; `prototype`: `TGrid`; \}
+[`CreateWidgetParams`](../interfaces/CreateWidgetParams.md)\<`TGrid`, `P`\>\[`"type"`\]
 
 Grid widget class to instantiate.
-
-##### prototype
-
-`TGrid`
 
 #### props?
 

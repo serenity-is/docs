@@ -2,7 +2,7 @@
 
 # Type Alias: ActionKey
 
-> **ActionKey** = *typeof* [`CommonActionKeys`](../variables/CommonActionKeys.md)\[keyof *typeof* [`CommonActionKeys`](../variables/CommonActionKeys.md)\] \| `string` & `object`
+> **ActionKey** = *typeof* [`CommonActionKeys`](../variables/CommonActionKeys.md)\[keyof *typeof* [`CommonActionKeys`](../variables/CommonActionKeys.md)\] \| (`string` & \{ \})
 
 Defined in: [src/ui/widgets/toolbar.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx)
 

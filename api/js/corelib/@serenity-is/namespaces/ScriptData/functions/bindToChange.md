@@ -2,7 +2,7 @@
 
 # Function: bindToChange()
 
-> **bindToChange**(`name`, `onChange`): `void` \| () => `void`
+> **bindToChange**(`name`, `onChange`): `void` \| (() => `void`)
 
 Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
@@ -24,6 +24,6 @@ Callback invoked when script data for `name` changes.
 
 ## Returns
 
-`void` \| () => `void`
+`void` \| (() => `void`)
 
 An unbind function that removes the listener and clears the callback, or `void` when `document` is unavailable.

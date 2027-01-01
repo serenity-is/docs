@@ -137,13 +137,13 @@ Options for the localization property grid.
 
 ### retrieveLocalizations()
 
-> **retrieveLocalizations**: () => `PromiseLike`\<\{\[`languageId`: `string`\]: `any`; \}\>
+> **retrieveLocalizations**: () => `PromiseLike`\<\{ \[`languageId`: `string`\]: `any`; \}\>
 
 Retrieves existing localizations for the entity.
 
 #### Returns
 
-`PromiseLike`\<\{\[`languageId`: `string`\]: `any`; \}\>
+`PromiseLike`\<\{ \[`languageId`: `string`\]: `any`; \}\>
 
 ***
 

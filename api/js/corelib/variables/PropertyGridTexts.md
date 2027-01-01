@@ -2,6 +2,6 @@
 
 # Variable: PropertyGridTexts
 
-> `const` **PropertyGridTexts**: *typeof* `PropertyGrid` = `textsProxy.Controls.PropertyGrid`
+> `const` **PropertyGridTexts**: *typeof* `webTexts.Controls.PropertyGrid` = `textsProxy.Controls.PropertyGrid`
 
 Defined in: [src/base/texts/webtexts.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts)

@@ -2,7 +2,7 @@
 
 # Function: toColumns()
 
-> **toColumns**(`items`): `Column`\<`any`\>[]
+> **toColumns**(`items`): `Column`[]
 
 Defined in: [src/ui/helpers/propertyitemcolumnconverter.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/propertyitemcolumnconverter.tsx)
 
@@ -18,6 +18,6 @@ The property items to convert.
 
 ## Returns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 The resulting column definitions.

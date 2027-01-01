@@ -12,6 +12,8 @@ Renders the tab list (nav) element for the property tabs.
 
 ### props?
 
+`object`
+
 Optional children to place inside the tab list.
 
 #### children?

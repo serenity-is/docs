@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / setEquality
 
-# ~~Function: setEquality()~~
+# Function: ~~setEquality()~~
 
 > **setEquality**(`request`, `field`, `value`): `void`
 

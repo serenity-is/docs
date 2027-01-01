@@ -36,7 +36,7 @@ The property items to render as fields.
 
 ### labelPlacement?
 
-> `optional` **labelPlacement**: `"top"` \| `"side"`
+> `optional` **labelPlacement**: `"side"` \| `"top"`
 
 Where the labels of the fields are: "side", beside the editors, or "top", over them, which suits a form whose
 fields are in columns. Without it, `PropertyGrid.defaultOptions.labelPlacement` applies. A dialog passes the one

@@ -15,13 +15,13 @@ When disabled the filter panel and advanced filter dialog are hidden.
 
 ### Constructor
 
-> **new AdvancedFilteringAttribute**(`value`): `AdvancedFilteringAttribute`
+> **new AdvancedFilteringAttribute**(`value?`): `AdvancedFilteringAttribute`
 
-Creates a new AdvancedFilteringAttribute.
+Creates a new [AdvancedFilteringAttribute](AdvancedFilteringAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
 
 `boolean` = `true`
 
@@ -30,10 +30,6 @@ Whether advanced filtering should be enabled. Defaults to `true`.
 #### Returns
 
 `AdvancedFilteringAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -45,10 +41,10 @@ Whether advanced filtering should be enabled. Defaults to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

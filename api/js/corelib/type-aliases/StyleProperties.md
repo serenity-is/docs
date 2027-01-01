@@ -2,7 +2,7 @@
 
 # Type Alias: StyleProperties
 
-> **StyleProperties** = \{ \[K in StylePropertyKeys\]?: SignalOrValue\<string \| number \| undefined\> \} & `object`
+> **StyleProperties** = \{ \[`K` in [`StylePropertyKeys`](StylePropertyKeys.md)\]?: [`SignalOrValue`](SignalOrValue.md)\<`string` \| `number` \| `undefined`\> \} & \{ \[`key`: `` `--${string}` ``\]: [`SignalOrValue`](SignalOrValue.md)\<`string` \| `number` \| `undefined`\>; \}
 
 Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 

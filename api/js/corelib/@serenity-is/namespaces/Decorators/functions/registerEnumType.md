@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [Decorators](../README.md) / registerEnumType
 
-# ~~Function: registerEnumType()~~
+# Function: ~~registerEnumType()~~
 
 > **registerEnumType**(`target`, `name?`, `enumKey?`): `void`
 

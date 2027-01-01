@@ -41,43 +41,27 @@ Validator options merged over [Validator.defaults](#defaults).
 
 Handlers for depend-type checks used by [Validator.depend](#depend).
 
-#### boolean()
+#### Type Declaration
 
-> **boolean**: (`param`) => `any`
+##### boolean()
 
-##### Parameters
+(`param`): `any`
 
-###### param
-
-`any`
-
-##### Returns
-
-`any`
-
-#### function()
-
-> **function**: (`param`, `element`) => `any`
-
-##### Parameters
+###### Parameters
 
 ###### param
 
 `any`
 
-###### element
-
-[`ValidatableElement`](../interfaces/ValidatableElement.md)
-
-##### Returns
+###### Returns
 
 `any`
 
-#### string()
+##### function()
 
-> **string**: (`param`, `element`) => `boolean`
+(`param`, `element`): `any`
 
-##### Parameters
+###### Parameters
 
 ###### param
 
@@ -87,7 +71,25 @@ Handlers for depend-type checks used by [Validator.depend](#depend).
 
 [`ValidatableElement`](../interfaces/ValidatableElement.md)
 
-##### Returns
+###### Returns
+
+`any`
+
+##### string()
+
+(`param`, `element`): `boolean`
+
+###### Parameters
+
+###### param
+
+`any`
+
+###### element
+
+[`ValidatableElement`](../interfaces/ValidatableElement.md)
+
+###### Returns
 
 `boolean`
 
@@ -284,6 +286,8 @@ Resolves the default error message for a rule, checking custom messages, data at
 Target element.
 
 ##### rule
+
+`object`
 
 Rule descriptor with method and parameters.
 
@@ -527,6 +531,8 @@ Formats the error message for a failed rule and records it in the error map/list
 Element that failed.
 
 ##### rule
+
+`object`
 
 Rule that failed.
 
@@ -900,7 +906,7 @@ The validation target, or `undefined` if filtered out.
 
 > **validElements**(): [`ValidatableElement`](../interfaces/ValidatableElement.md)[]
 
-Gets elements among Validator.currentElements that are currently valid.
+Gets elements among [Validator.currentElements](Validator.md) that are currently valid.
 
 #### Returns
 
@@ -920,7 +926,7 @@ Adds validation rules associated with a CSS class.
 
 ##### className
 
-`any`
+`string` \| `any`
 
 Class name or map of class names to rules.
 
@@ -946,9 +952,9 @@ Adds a custom validation callback for an element. Multiple callbacks can be regi
 
 ##### element
 
-Target element or array-like collection (first element is used).
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection (first element is used).
 
 ##### rule
 
@@ -1152,9 +1158,9 @@ Gets the validator instance associated with a form or an element inside a form.
 
 ##### element
 
-Form element, form-associated element, or array-like collection.
+`HTMLFormElement` \| `Node` \| `ArrayLike`\<`HTMLElement`\>
 
-`Node` | `HTMLFormElement` | `ArrayLike`\<`HTMLElement`\>
+Form element, form-associated element, or array-like collection.
 
 #### Returns
 
@@ -1195,7 +1201,7 @@ Length of the value.
 
 ### isCheckOrRadio()
 
-> `static` **isCheckOrRadio**(`element`): `element is HTMLInputElement`
+> `static` **isCheckOrRadio**(`element`): `element` is `HTMLInputElement`
 
 Whether the element is a checkbox or radio input.
 
@@ -1209,7 +1215,7 @@ Element to test.
 
 #### Returns
 
-`element is HTMLInputElement`
+`element` is `HTMLInputElement`
 
 `true` if checkbox or radio.
 
@@ -1239,7 +1245,7 @@ Element to test.
 
 ### isValidatableElement()
 
-> `static` **isValidatableElement**(`element`): `element is ValidatableElement`
+> `static` **isValidatableElement**(`element`): `element` is [`ValidatableElement`](../interfaces/ValidatableElement.md)
 
 Checks if `element` is validatable (`input`, `select`, `textarea`).
 
@@ -1253,7 +1259,7 @@ The element to check.
 
 #### Returns
 
-`element is ValidatableElement`
+`element` is [`ValidatableElement`](../interfaces/ValidatableElement.md)
 
 `true` if validatable, otherwise `false`.
 
@@ -1287,9 +1293,9 @@ Rule method name.
 
 ##### value
 
-Raw attribute value.
+[`ValidationValue`](../type-aliases/ValidationValue.md) \| `bigint`
 
-`bigint` | [`ValidationValue`](../type-aliases/ValidationValue.md)
+Raw attribute value.
 
 #### Returns
 
@@ -1363,9 +1369,9 @@ Removes a custom validation callback previously added with [Validator.addCustomR
 
 ##### element
 
-Target element or array-like collection.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection.
 
 ##### uniqueName
 
@@ -1395,9 +1401,9 @@ Target element.
 
 ##### command?
 
-`"add"` to add rules, `"remove"` to remove rules, or omitted to read.
+`"add"` \| `"remove"`
 
-`"remove"` | `"add"`
+`"add"` to add rules, `"remove"` to remove rules, or omitted to read.
 
 ##### argument?
 
@@ -1445,9 +1451,9 @@ Validates a form or a single element using its associated validator.
 
 ##### element
 
-Form or field element (or array-like collection; first element is used).
+`HTMLFormElement` \| [`ValidatableElement`](../interfaces/ValidatableElement.md) \| `ArrayLike`\<[`ValidatableElement`](../interfaces/ValidatableElement.md)\>
 
-`HTMLFormElement` | [`ValidatableElement`](../interfaces/ValidatableElement.md) | `ArrayLike`\<[`ValidatableElement`](../interfaces/ValidatableElement.md)\>
+Form or field element (or array-like collection; first element is used).
 
 #### Returns
 

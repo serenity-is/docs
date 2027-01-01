@@ -2,7 +2,7 @@
 
 # Fluent
 
-Static helpers that operate on raw DOM elements without requiring a [Fluent](../../../functions/Fluent.md) wrapper.
+Static helpers that operate on raw DOM elements without requiring a [Fluent](../../../interfaces/Fluent.md) wrapper.
 
 ## Remarks
 

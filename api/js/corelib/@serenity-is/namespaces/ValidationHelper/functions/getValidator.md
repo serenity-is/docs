@@ -12,9 +12,9 @@ Gets the [Validator](../../../../classes/Validator.md) instance associated with 
 
 ### elem
 
-The form/element (or array-like wrapper) to look up the validator for.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The form/element (or array-like wrapper) to look up the validator for.
 
 ## Returns
 

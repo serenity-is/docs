@@ -9,7 +9,7 @@ Defined in: [src/base/toastr2.tsx](https://github.com/serenity-is/serenity/blob/
 Full option set for a toast notification. Extends [ToastContainerOptions](ToastContainerOptions.md)
 with display, timing, styling, and lifecycle callbacks.
 
-## Type Declaration
+## Properties
 
 ### closeButton?
 
@@ -17,17 +17,23 @@ with display, timing, styling, and lifecycle callbacks.
 
 Show a close button, default is false. Pass an HTMLElement for a custom button element.
 
+***
+
 ### closeClass?
 
 > `optional` **closeClass**: `string`
 
 CSS class for the close button. Defaults to `"toast-close-button"`.
 
+***
+
 ### closeOnHover?
 
 > `optional` **closeOnHover**: `boolean`
 
-If `true` (default) the toast stays open while hovered and closes after ToastrOptions.extendedTimeOut when the mouse leaves.
+If `true` (default) the toast stays open while hovered and closes after [ToastrOptions.extendedTimeOut](#extendedtimeout) when the mouse leaves.
+
+***
 
 ### ~~escapeHtml?~~
 
@@ -37,11 +43,15 @@ If `true` (default) the toast stays open while hovered and closes after ToastrOp
 
 Escape message html, default is true. Pass an HTML element to message instead.
 
+***
+
 ### extendedTimeOut?
 
 > `optional` **extendedTimeOut**: `number`
 
-Timeout in ms after mouse-leave before the toast closes when ToastrOptions.closeOnHover is enabled. Defaults to `1000`.
+Timeout in ms after mouse-leave before the toast closes when [ToastrOptions.closeOnHover](#closeonhover) is enabled. Defaults to `1000`.
+
+***
 
 ### iconClass?
 
@@ -49,17 +59,23 @@ Timeout in ms after mouse-leave before the toast closes when ToastrOptions.close
 
 CSS class for the toast icon (e.g. `"toast-info"`, `"toast-error"`).
 
+***
+
 ### messageClass?
 
 > `optional` **messageClass**: `string`
 
 CSS class for the message element. Defaults to `"toast-message"`.
 
+***
+
 ### newestOnTop?
 
 > `optional` **newestOnTop**: `boolean`
 
 When `true` the newest toast is inserted at the top of the container.
+
+***
 
 ### onclick()?
 
@@ -77,6 +93,8 @@ Callback invoked when the toast element is clicked.
 
 `void`
 
+***
+
 ### onCloseClick()?
 
 > `optional` **onCloseClick**: (`event`) => `void`
@@ -93,6 +111,8 @@ Callback invoked when the close button is clicked.
 
 `void`
 
+***
+
 ### onHidden()?
 
 > `optional` **onHidden**: () => `void`
@@ -102,6 +122,8 @@ Callback invoked after the toast is hidden and removed.
 #### Returns
 
 `void`
+
+***
 
 ### onShown()?
 
@@ -113,11 +135,15 @@ Callback invoked after the toast is shown.
 
 `void`
 
+***
+
 ### positionClass?
 
 > `optional` **positionClass**: `string`
 
 CSS class for toast positioning (also on container). Defaults to `"toast-top-right"`.
+
+***
 
 ### preventDuplicates?
 
@@ -125,11 +151,15 @@ CSS class for toast positioning (also on container). Defaults to `"toast-top-rig
 
 When `true` suppresses consecutive toasts with identical messages. Defaults to `false`.
 
+***
+
 ### preWrap?
 
 > `optional` **preWrap**: `boolean`
 
 When `true` the toast message element is styled with `white-space: pre-wrap`.
+
+***
 
 ### rtl?
 
@@ -137,11 +167,15 @@ When `true` the toast message element is styled with `white-space: pre-wrap`.
 
 Enables right-to-left layout for the toast.
 
+***
+
 ### tapToDismiss?
 
 > `optional` **tapToDismiss**: `boolean`
 
 When `true` (default) clicking the toast dismisses it.
+
+***
 
 ### target?
 
@@ -149,17 +183,23 @@ When `true` (default) clicking the toast dismisses it.
 
 CSS selector for the parent element that hosts the container. Defaults to `"body"`.
 
+***
+
 ### timeOut?
 
 > `optional` **timeOut**: `number`
 
 Duration in ms the toast stays visible. Set to `0` for sticky or `-1` to disable auto-hide (extended timeout is then ignored). Defaults to `5000`.
 
+***
+
 ### titleClass?
 
 > `optional` **titleClass**: `string`
 
 CSS class for the title element. Defaults to `"toast-title"`.
+
+***
 
 ### toastClass?
 

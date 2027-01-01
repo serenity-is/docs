@@ -20,16 +20,6 @@ Payload type.
 
 Wrapped native event type.
 
-## Constructors
-
-### Constructor
-
-> **new EventEmitter**\<`TArgs`, `TEvent`\>(): `EventEmitter`\<`TArgs`, `TEvent`\>
-
-#### Returns
-
-`EventEmitter`\<`TArgs`, `TEvent`\>
-
 ## Methods
 
 ### clear()

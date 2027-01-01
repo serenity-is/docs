@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / getTypes
 
-# ~~Function: getTypes()~~
+# Function: ~~getTypes()~~
 
 > **getTypes**(): `any`[]
 

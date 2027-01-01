@@ -1,14 +1,14 @@
 [@serenity-is/corelib](../README.md) / getTypeRegistry
 
-# ~~Variable: getTypeRegistry()~~
+# Variable: ~~getTypeRegistry()~~
 
-> `const` **getTypeRegistry**: () => `object` = `getGlobalTypeRegistry`
+> `const` **getTypeRegistry**: () => \{ \[`key`: `string`\]: `any`; \} = `getGlobalTypeRegistry`
 
 Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 ## Returns
 
-`object`
+\{ \[`key`: `string`\]: `any`; \}
 
 ## Deprecated
 

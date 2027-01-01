@@ -36,7 +36,7 @@ Defined in: [types/jsx-elements.d.ts](https://github.com/serenity-is/serenity/bl
 
 > **menclose**: `MathMLMencloseElementAttributes`\<`MathMLElement`\>
 
-#### Non-standard
+@non-standard
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [types/jsx-elements.d.ts](https://github.com/serenity-is/serenity/bl
 
 #### Deprecated
 
-#### Non-standard
+@non-standard
 
 ***
 
@@ -203,4 +203,3 @@ Defined in: [types/jsx-elements.d.ts](https://github.com/serenity-is/serenity/bl
 ### semantics
 
 > **semantics**: `MathMLSemanticsElementAttributes`\<`MathMLElement`\>
-

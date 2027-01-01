@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / any
 
-# ~~Function: any()~~
+# Function: ~~any()~~
 
 > **any**\<`TItem`\>(`array`, `predicate`): `boolean`
 

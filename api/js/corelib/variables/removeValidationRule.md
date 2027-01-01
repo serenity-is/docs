@@ -14,9 +14,9 @@ Removes a custom validation callback previously added with [Validator.addCustomR
 
 ### element
 
-Target element or array-like collection.
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+Target element or array-like collection.
 
 ### uniqueName
 

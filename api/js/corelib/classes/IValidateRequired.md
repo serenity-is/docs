@@ -6,21 +6,11 @@ Defined in: [src/interfaces/ivalidaterequired.ts](https://github.com/serenity-is
 
 Type token for editors that support a required-field flag.
 
-## Constructors
-
-### Constructor
-
-> **new IValidateRequired**(): `IValidateRequired`
-
-#### Returns
-
-`IValidateRequired`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

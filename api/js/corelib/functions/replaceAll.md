@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../README.md) / replaceAll
 
-# ~~Function: replaceAll()~~
+# Function: ~~replaceAll()~~
 
 > **replaceAll**(`str`, `find`, `replace`): `string`
 

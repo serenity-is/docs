@@ -14,9 +14,9 @@ Sets `abortHandler` to allow cancellation via [validatorAbortHandler](../../../.
 
 ### form
 
-The form element or array-like wrapper containing the form.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLElement`
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\>
+The form element or array-like wrapper containing the form.
 
 ### validateBeforeSave
 

@@ -12,9 +12,9 @@ Appends an `<option>` to a `<select>` element.
 
 ### select
 
-Target `<select>` or array-like/jQuery-like wrapper containing it.
+`ArrayLike`\<`HTMLElement`\> \| `HTMLSelectElement`
 
-`HTMLSelectElement` | `ArrayLike`\<`HTMLElement`\>
+Target `<select>` or array-like/jQuery-like wrapper containing it.
 
 ### key
 

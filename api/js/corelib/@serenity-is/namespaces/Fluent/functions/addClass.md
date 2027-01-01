@@ -18,9 +18,9 @@ Target element.
 
 ### value
 
-Class name(s) to add. Strings are split on whitespace; arrays are flattened; falsy entries are ignored.
+`string` \| `boolean` \| (`string` \| `boolean`)[]
 
-`string` | `boolean` | (`string` \| `boolean`)[]
+Class name(s) to add. Strings are split on whitespace; arrays are flattened; falsy entries are ignored.
 
 ## Returns
 

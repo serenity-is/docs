@@ -2,7 +2,7 @@
 
 # Function: loadValidationRules()
 
-> **loadValidationRules**(`validationRules`): `void` \| `Promise`\<`void`\>
+> **loadValidationRules**(`validationRules`): `Promise`\<`void`\> \| `void`
 
 Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
@@ -13,12 +13,12 @@ by the time the form is submitted. A form calls it once it is created.
 
 ### validationRules
 
-[`ClientValidationRule`](../interfaces/ClientValidationRule.md)[]
+[`ClientValidationRule`](../interfaces/ClientValidationRule.md)[] \| `null` \| `undefined`
 
 The rules, as the server sends them.
 
 ## Returns
 
-`void` \| `Promise`\<`void`\>
+`Promise`\<`void`\> \| `void`
 
 A promise that resolves when they are loaded, or nothing when they are all loaded already.

@@ -12,6 +12,8 @@ Footer row shell for a single band.
 
 ### props
 
+`object`
+
 Component props containing band, refs, and signals.
 
 #### band

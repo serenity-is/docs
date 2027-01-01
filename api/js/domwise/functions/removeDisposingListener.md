@@ -27,21 +27,21 @@ Type of the target event target.
 
 ### target
 
-Element/event target to remove the listener from. No-op when `null`/`undefined`.
+`T` \| `null` \| `undefined`
 
-`T` | `null` | `undefined`
+Element/event target to remove the listener from. No-op when `null`/`undefined`.
 
 ### handler
 
-Callback whose registration should be removed. If `null`/`undefined`, matching falls back to `regKey`.
+(() => `void`) \| `undefined` \| `null`
 
-() => `void` | `null` | `undefined`
+Callback whose registration should be removed. If `null`/`undefined`, matching falls back to `regKey`.
 
 ### regKey?
 
-Optional registration key to match against.
+`string` \| `null`
 
-`string` | `null`
+Optional registration key to match against.
 
 ## Returns
 

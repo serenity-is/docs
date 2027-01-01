@@ -22,13 +22,9 @@ formatterContext helper to create a new instance.
 
 ### addAttrs?
 
-> `optional` **addAttrs**: `object`
+> `optional` **addAttrs**: \{ \[`key`: `string`\]: `string`; \}
 
 Additional attributes to be added to the cell node.
-
-#### Index Signature
-
-\[`key`: `string`\]: `string`
 
 ***
 
@@ -86,7 +82,7 @@ The item of the row.
 
 ### purpose?
 
-> `optional` **purpose**: `"print"` \| `"auto-width"` \| `"excel-export"` \| `"group-header"` \| `"grand-totals"` \| `"group-totals"` \| `"header-filter"` \| `"pdf-export"`
+> `optional` **purpose**: `"auto-width"` \| `"excel-export"` \| `"group-header"` \| `"grand-totals"` \| `"group-totals"` \| `"header-filter"` \| `"pdf-export"` \| `"print"`
 
 Purpose of the call, e.g. "auto-width", "excel-export", "group-header", "header-filter", "pdf-export", "print".
 

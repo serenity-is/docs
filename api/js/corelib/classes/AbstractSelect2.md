@@ -6,18 +6,8 @@ Defined in: [src/ui/editors/select2.tsx](https://github.com/serenity-is/serenity
 
 ## Extended by
 
-- [`SingleSelect2`](SingleSelect2.md)
 - [`MultiSelect2`](MultiSelect2.md)
-
-## Constructors
-
-### Constructor
-
-> **new AbstractSelect2**(): `AbstractSelect2`
-
-#### Returns
-
-`AbstractSelect2`
+- [`SingleSelect2`](SingleSelect2.md)
 
 ## Properties
 
@@ -249,13 +239,13 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 
 ### data()
 
-> `abstract` **data**(`value?`, `triggerChange?`): `void` \| [`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[]
+> `abstract` **data**(`value?`, `triggerChange?`): [`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[] \| `void`
 
 #### Parameters
 
 ##### value?
 
-[`Select2Item`](../interfaces/Select2Item.md) | [`Select2Item`](../interfaces/Select2Item.md)[]
+[`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[]
 
 ##### triggerChange?
 
@@ -263,7 +253,7 @@ Whether the highlight was moved with the arrow keys since the dropdown was opene
 
 #### Returns
 
-`void` \| [`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[]
+[`Select2Item`](../interfaces/Select2Item.md) \| [`Select2Item`](../interfaces/Select2Item.md)[] \| `void`
 
 ***
 
@@ -647,6 +637,8 @@ Monitor the original element for changes and update select2 accordingly
 
 ##### options?
 
+`object`
+
 ###### noFocus
 
 `boolean`
@@ -700,7 +692,7 @@ the dropdown is already open, or if the 'open' event listener on the element cal
 
 ##### element
 
-`HTMLOptGroupElement` | `HTMLOptionElement`
+`HTMLOptionElement` \| `HTMLOptGroupElement`
 
 #### Returns
 
@@ -957,7 +949,7 @@ whether or not this is the call to this method right after the dropdown has been
 
 ##### value?
 
-`string` | `string`[]
+`string` \| `string`[]
 
 #### Returns
 

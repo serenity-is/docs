@@ -20,20 +20,12 @@ Current row count.
 
 ***
 
-### dataView
-
-> **dataView**: [`IRemoteView`](IRemoteView.md)
-
-The data view that raised the event.
-
-#### Inherited from
-
-[`ArgsRemoteView`](ArgsRemoteView.md).[`dataView`](ArgsRemoteView.md#dataview)
-
-***
-
 ### previous
 
 > **previous**: `number`
 
 Previous row count.
+
+## Inherited Members
+
+From [`ArgsRemoteView`](ArgsRemoteView.md): [`dataView`](ArgsRemoteView.md#dataview)

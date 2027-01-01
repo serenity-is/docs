@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [LT](../README.md) / getDefault
 
-# ~~Variable: getDefault()~~
+# Variable: ~~getDefault()~~
 
 > `const` **getDefault**: (`key`, `defaultText?`) => `string` = `localText`
 
@@ -30,13 +30,13 @@ Optional fallback returned when the key is not found. When omitted, the key itse
 
 The localized value, `defaultText` if provided, the key itself, or `""` for nullish keys.
 
+## Deprecated
+
+Use [localText](../../../../functions/localText.md) directly.
+
 ## Example
 
 ```ts
 localText("Dialogs.YesButton"); // "Yes" if registered, otherwise "Dialogs.YesButton"
 localText("Missing.Key", "Fallback"); // "Fallback"
 ```
-
-## Deprecated
-
-Use [localText](../../../../functions/localText.md) directly.

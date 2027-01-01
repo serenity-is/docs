@@ -14,13 +14,15 @@ A filtering handler that uses an editor type resolved from the editor type regis
 
 ### Constructor
 
-> **new EditorFiltering**(`props`): `EditorFiltering`
+> **new EditorFiltering**(`props?`): `EditorFiltering`
 
 Creates an editor filtering handler.
 
 #### Parameters
 
-##### props
+##### props?
+
+`object` = `{}`
 
 Options including the editor type and operator flags.
 
@@ -46,55 +48,35 @@ Options including the editor type and operator flags.
 
 ## Properties
 
-### editor
-
-> `protected` **editor**: [`Widget`](Widget.md)
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`editor`](BaseEditorFiltering.md#editor)
-
-***
-
-### editorTypeRef
-
-> **editorTypeRef**: `any`
-
-Constructor of the editor widget type.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`editorTypeRef`](BaseEditorFiltering.md#editortyperef)
-
-***
-
 ### props
 
 > `readonly` **props**: `object` = `{}`
 
 Options including the editor type and operator flags.
 
-#### editorType?
+#### Type Declaration
 
-> `optional` **editorType**: `string`
+##### editorType?
 
-#### useLike?
+`string`
 
-> `optional` **useLike**: `boolean`
+##### useLike?
 
-#### useRelative?
+`boolean`
 
-> `optional` **useRelative**: `boolean`
+##### useRelative?
+
+`boolean`
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`[typeInfo]`](BaseEditorFiltering.md#typeinfo)
+[`BaseEditorFiltering`](BaseEditorFiltering.md).[`[Symbol.typeInfo]`](BaseEditorFiltering.md#symboltypeinfo)
 
 ## Accessors
 
@@ -122,10 +104,6 @@ Sets the editor type key.
 
 `string`
 
-##### Returns
-
-`void`
-
 ***
 
 ### useLike
@@ -151,10 +129,6 @@ Sets whether like operators are used.
 ###### value
 
 `boolean`
-
-##### Returns
-
-`void`
 
 ***
 
@@ -182,81 +156,7 @@ Sets whether relative comparison operators are used.
 
 `boolean`
 
-##### Returns
-
-`void`
-
 ## Methods
-
-### appendComparisonOperators()
-
-> `protected` **appendComparisonOperators**(`list`): [`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-Appends the comparison operators (eq, ne, lt, le, gt, ge).
-
-#### Parameters
-
-##### list
-
-[`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-The operator list.
-
-#### Returns
-
-[`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-The operator list.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`appendComparisonOperators`](BaseEditorFiltering.md#appendcomparisonoperators)
-
-***
-
-### appendNullableOperators()
-
-> `protected` **appendNullableOperators**(`list`): [`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-Appends the is-null and is-not-null operators when the field is nullable.
-
-#### Parameters
-
-##### list
-
-[`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-The operator list.
-
-#### Returns
-
-[`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-The operator list.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`appendNullableOperators`](BaseEditorFiltering.md#appendnullableoperators)
-
-***
-
-### argumentNull()
-
-> `protected` **argumentNull**(): `Error`
-
-Returns the error thrown when a required value is missing.
-
-#### Returns
-
-`Error`
-
-The error.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`argumentNull`](BaseEditorFiltering.md#argumentnull)
-
-***
 
 ### createEditor()
 
@@ -275,146 +175,6 @@ type is loaded, and until then the state methods work with the state that will b
 
 ***
 
-### displayText()
-
-> `protected` **displayText**(`op`, `values?`): `string`
-
-Builds the display text for an operator and its values.
-
-#### Parameters
-
-##### op
-
-[`FilterOperator`](../interfaces/FilterOperator.md)
-
-The operator.
-
-##### values?
-
-`any`[]
-
-The filter values.
-
-#### Returns
-
-`string`
-
-The display text.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`displayText`](BaseEditorFiltering.md#displaytext)
-
-***
-
-### get\_container()
-
-> **get\_container**(): `HTMLElement`
-
-Returns the container element for the editor.
-
-#### Returns
-
-`HTMLElement`
-
-The container element.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`get_container`](BaseEditorFiltering.md#get_container)
-
-***
-
-### get\_field()
-
-> **get\_field**(): [`PropertyItem`](../interfaces/PropertyItem.md)
-
-Returns the field being filtered.
-
-#### Returns
-
-[`PropertyItem`](../interfaces/PropertyItem.md)
-
-The field.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`get_field`](BaseEditorFiltering.md#get_field)
-
-***
-
-### get\_operator()
-
-> **get\_operator**(): [`FilterOperator`](../interfaces/FilterOperator.md)
-
-Returns the current operator.
-
-#### Returns
-
-[`FilterOperator`](../interfaces/FilterOperator.md)
-
-The operator.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`get_operator`](BaseEditorFiltering.md#get_operator)
-
-***
-
-### getCriteria()
-
-> **getCriteria**(): `CriteriaWithText`
-
-Returns the criteria and display text for the current operator.
-
-#### Returns
-
-`CriteriaWithText`
-
-The criteria with display text.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`getCriteria`](BaseEditorFiltering.md#getcriteria)
-
-***
-
-### getCriteriaField()
-
-> **getCriteriaField**(): `string`
-
-Returns the criteria field name, using the filtering id field when applicable.
-
-#### Returns
-
-`string`
-
-The criteria field name.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`getCriteriaField`](BaseEditorFiltering.md#getcriteriafield)
-
-***
-
-### getEditorOptions()
-
-> **getEditorOptions**(): `any`
-
-Returns the options for the editor widget.
-
-#### Returns
-
-`any`
-
-The editor options.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`getEditorOptions`](BaseEditorFiltering.md#geteditoroptions)
-
-***
-
 ### getEditorText()
 
 > **getEditorText**(): `string`
@@ -429,7 +189,7 @@ The editor text.
 
 #### Overrides
 
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`getEditorText`](BaseEditorFiltering.md#geteditortext)
+[`BaseFiltering`](BaseFiltering.md).[`getEditorText`](BaseFiltering.md#geteditortext)
 
 ***
 
@@ -465,33 +225,7 @@ The operators.
 
 #### Overrides
 
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`getOperators`](BaseEditorFiltering.md#getoperators)
-
-***
-
-### getTitle()
-
-> `protected` **getTitle**(`field`): `string`
-
-Returns the localized title of a field.
-
-#### Parameters
-
-##### field
-
-[`PropertyItem`](../interfaces/PropertyItem.md)
-
-The field.
-
-#### Returns
-
-`string`
-
-The title.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`getTitle`](BaseEditorFiltering.md#gettitle)
+[`BaseFiltering`](BaseFiltering.md).[`getOperators`](BaseFiltering.md#getoperators)
 
 ***
 
@@ -519,24 +253,6 @@ The quick filter to initialize.
 
 ***
 
-### isNullable()
-
-> `protected` **isNullable**(): `boolean`
-
-Whether the field is nullable.
-
-#### Returns
-
-`boolean`
-
-True when the field is not required.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`isNullable`](BaseEditorFiltering.md#isnullable)
-
-***
-
 ### loadState()
 
 > **loadState**(`state`): `void`
@@ -561,32 +277,6 @@ The persisted state.
 
 ***
 
-### operatorFormat()
-
-> `protected` **operatorFormat**(`op`): `string`
-
-Returns the format string for an operator.
-
-#### Parameters
-
-##### op
-
-[`FilterOperator`](../interfaces/FilterOperator.md)
-
-The operator.
-
-#### Returns
-
-`string`
-
-The format string.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`operatorFormat`](BaseEditorFiltering.md#operatorformat)
-
-***
-
 ### saveState()
 
 > **saveState**(): `any`
@@ -602,78 +292,6 @@ The saved state.
 #### Overrides
 
 [`BaseEditorFiltering`](BaseEditorFiltering.md).[`saveState`](BaseEditorFiltering.md#savestate)
-
-***
-
-### set\_container()
-
-> **set\_container**(`value`): `void`
-
-Sets the container element for the editor.
-
-#### Parameters
-
-##### value
-
-`HTMLElement`
-
-The container element.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`set_container`](BaseEditorFiltering.md#set_container)
-
-***
-
-### set\_field()
-
-> **set\_field**(`value`): `void`
-
-Sets the field being filtered.
-
-#### Parameters
-
-##### value
-
-[`PropertyItem`](../interfaces/PropertyItem.md)
-
-The field.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`set_field`](BaseEditorFiltering.md#set_field)
-
-***
-
-### set\_operator()
-
-> **set\_operator**(`value`): `void`
-
-Sets the current operator.
-
-#### Parameters
-
-##### value
-
-[`FilterOperator`](../interfaces/FilterOperator.md)
-
-The operator.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`set_operator`](BaseEditorFiltering.md#set_operator)
 
 ***
 
@@ -711,58 +329,8 @@ True when an editor is used.
 
 [`BaseEditorFiltering`](BaseEditorFiltering.md).[`useIdField`](BaseEditorFiltering.md#useidfield)
 
-***
+## Inherited Members
 
-### validateEditorValue()
+From [`BaseEditorFiltering`](BaseEditorFiltering.md): [`editor`](BaseEditorFiltering.md#editor), [`editorTypeRef`](BaseEditorFiltering.md#editortyperef), [`getCriteriaField`](BaseEditorFiltering.md#getcriteriafield), [`getEditorOptions`](BaseEditorFiltering.md#geteditoroptions)
 
-> **validateEditorValue**(`value`): `string`
-
-Validates the editor value.
-
-#### Parameters
-
-##### value
-
-`string`
-
-The value to validate.
-
-#### Returns
-
-`string`
-
-The validated value.
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`validateEditorValue`](BaseEditorFiltering.md#validateeditorvalue)
-
-***
-
-### registerClass()
-
-> `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-#### Type Parameters
-
-##### TypeName
-
-`TypeName`
-
-#### Parameters
-
-##### typeName
-
-[`StringLiteral`](../type-aliases/StringLiteral.md)\<`TypeName`\>
-
-##### intfAndAttr?
-
-([`InterfaceType`](../type-aliases/InterfaceType.md) \| [`AttributeSpecifier`](../type-aliases/AttributeSpecifier.md))[]
-
-#### Returns
-
-[`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-#### Inherited from
-
-[`BaseEditorFiltering`](BaseEditorFiltering.md).[`registerClass`](BaseEditorFiltering.md#registerclass)
+From [`BaseFiltering`](BaseFiltering.md): [`appendComparisonOperators`](BaseFiltering.md#appendcomparisonoperators), [`appendNullableOperators`](BaseFiltering.md#appendnullableoperators), [`argumentNull`](BaseFiltering.md#argumentnull), [`displayText`](BaseFiltering.md#displaytext), [`get_container`](BaseFiltering.md#get_container), [`get_field`](BaseFiltering.md#get_field), [`get_operator`](BaseFiltering.md#get_operator), [`getCriteria`](BaseFiltering.md#getcriteria), [`getTitle`](BaseFiltering.md#gettitle), [`isNullable`](BaseFiltering.md#isnullable), [`operatorFormat`](BaseFiltering.md#operatorformat), [`set_container`](BaseFiltering.md#set_container), [`set_field`](BaseFiltering.md#set_field), [`set_operator`](BaseFiltering.md#set_operator), [`validateEditorValue`](BaseFiltering.md#validateeditorvalue), [`registerClass`](BaseFiltering.md#registerclass)

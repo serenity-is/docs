@@ -18,7 +18,7 @@ The addon, as its source gave it.
 
 ### dialog
 
-> **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
+> **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\> \| `null`
 
 The entity dialog, or null when a page shows the addon, see [DialogAddons.createContext](../@serenity-is/namespaces/DialogAddons/functions/createContext.md).
 
@@ -67,7 +67,7 @@ null or zero. It does nothing for an addon that is not a tab.
 
 ##### count
 
-`number`
+`number` \| `null`
 
 #### Returns
 

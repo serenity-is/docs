@@ -2,7 +2,7 @@
 
 # Function: addPropertyTab()
 
-> **addPropertyTab**(`container`, `opt`): `HTMLElement`
+> **addPropertyTab**(`container`, `opt`): `HTMLElement` \| `null`
 
 Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx)
 
@@ -20,6 +20,8 @@ The element of the property grid, or one that contains it.
 
 ### opt
 
+`object`
+
 The key of the tab, e.g. "History", its title, and the id of its pane.
 
 #### key
@@ -36,6 +38,6 @@ The key of the tab, e.g. "History", its title, and the id of its pane.
 
 ## Returns
 
-`HTMLElement`
+`HTMLElement` \| `null`
 
 The pane of the tab, or null when the grid has no tabs.

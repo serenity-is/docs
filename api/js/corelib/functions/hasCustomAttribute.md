@@ -2,7 +2,7 @@
 
 # Function: hasCustomAttribute()
 
-> **hasCustomAttribute**\<`TAttr`\>(`type`, `attrType`, `inherit`): `boolean`
+> **hasCustomAttribute**\<`TAttr`\>(`type`, `attrType`, `inherit?`): `boolean`
 
 Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
@@ -24,11 +24,11 @@ Type to check
 
 ### attrType
 
-(...`args`) => `TAttr`
+\{ new (...`args`): `TAttr`; \}
 
 Attribute type to check
 
-### inherit
+### inherit?
 
 `boolean` = `true`
 

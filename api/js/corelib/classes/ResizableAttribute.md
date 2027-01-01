@@ -15,13 +15,13 @@ Has no effect on Bootstrap modal dialogs.
 
 ### Constructor
 
-> **new ResizableAttribute**(`value`): `ResizableAttribute`
+> **new ResizableAttribute**(`value?`): `ResizableAttribute`
 
-Creates a new ResizableAttribute.
+Creates a new [ResizableAttribute](ResizableAttribute.md).
 
 #### Parameters
 
-##### value
+##### value?
 
 `boolean` = `true`
 
@@ -30,10 +30,6 @@ Whether the dialog may be resized by the user. Defaults to `true`.
 #### Returns
 
 `ResizableAttribute`
-
-#### Overrides
-
-[`CustomAttribute`](CustomAttribute.md).[`constructor`](CustomAttribute.md#constructor)
 
 ## Properties
 
@@ -45,10 +41,10 @@ Whether the dialog may be resized by the user. Defaults to `true`.
 
 ***
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
 #### Overrides
 
-[`CustomAttribute`](CustomAttribute.md).[`[typeInfo]`](CustomAttribute.md#typeinfo)
+[`CustomAttribute`](CustomAttribute.md).[`[Symbol.typeInfo]`](CustomAttribute.md#symboltypeinfo)

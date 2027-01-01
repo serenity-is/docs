@@ -13,6 +13,8 @@ marker and localized title/hint text.
 
 ### props
 
+`object`
+
 Caption rendering props.
 
 #### idPrefix?

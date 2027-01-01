@@ -11,7 +11,14 @@ Global `Element` + `Node` interface keys, shared by all tags regardless of their
 
 ## Extends
 
-- [`CustomDomAttributes`](CustomDomAttributes.md)\<`T`\>.`DirectiveAttributes`.`DirectiveFunctionAttributes`\<`T`\>.`PropAttributes`.`OnAttributes`\<`T`\>.`EventHandlersElement`\<`T`\>.`AriaAttributes`.`CapturePhaseEventHandlers`\<`T`\>
+- [`CustomDomAttributes`](CustomDomAttributes.md)\<`T`\>
+- `DirectiveAttributes`
+- `DirectiveFunctionAttributes`\<`T`\>
+- `PropAttributes`
+- `OnAttributes`\<`T`\>
+- `EventHandlersElement`\<`T`\>
+- `AriaAttributes`
+- `CapturePhaseEventHandlers`\<`T`\>
 
 ## Type Parameters
 
@@ -28,36 +35,24 @@ Global `Element` + `Node` interface keys, shared by all tags regardless of their
 Identifies the currently active element when DOM focus is on a composite widget, textbox,
 group, or application.
 
-#### Inherited from
-
-`AriaAttributes.aria-activedescendant`
-
 ***
 
 ### aria-atomic?
 
-> `optional` **aria-atomic**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-atomic**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates whether assistive technologies will present all, or only parts of, the changed
 region based on the change notifications defined by the aria-relevant attribute.
-
-#### Inherited from
-
-`AriaAttributes.aria-atomic`
 
 ***
 
 ### aria-autocomplete?
 
-> `optional` **aria-autocomplete**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"none"` \| `"inline"` \| `"list"` \| `"both"`\>
+> `optional` **aria-autocomplete**: [`PropValue`](../type-aliases/PropValue.md)\<`"none"` \| `"inline"` \| `"list"` \| `"both"` \| `RemoveAttribute`\>
 
 Indicates whether inputting text could trigger display of one or more predictions of the
 user's intended value for an input and specifies how predictions would be presented if they
 are made.
-
-#### Inherited from
-
-`AriaAttributes.aria-autocomplete`
 
 ***
 
@@ -71,10 +66,6 @@ which is intended to be converted into Braille.
 #### See
 
 aria-label.
-
-#### Inherited from
-
-`AriaAttributes.aria-braillelabel`
 
 ***
 
@@ -96,45 +87,34 @@ improved user experience with braille interfaces.
 
 aria-roledescription.
 
-#### Inherited from
-
-`AriaAttributes.aria-brailleroledescription`
-
 ***
 
 ### aria-busy?
 
-> `optional` **aria-busy**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-busy**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates an element is being modified and that assistive technologies MAY want to wait until
 the modifications are complete before exposing them to the user.
-
-#### Inherited from
-
-`AriaAttributes.aria-busy`
 
 ***
 
 ### aria-checked?
 
-> `optional` **aria-checked**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean` \| `"mixed"`\>
+> `optional` **aria-checked**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `"mixed"` \| `RemoveAttribute`\>
 
 Indicates the current "checked" state of checkboxes, radio buttons, and other widgets.
 
 #### See
 
- - aria-pressed
- - aria-selected.
+aria-pressed
 
-#### Inherited from
-
-`AriaAttributes.aria-checked`
+aria-selected.
 
 ***
 
 ### aria-colcount?
 
-> `optional` **aria-colcount**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-colcount**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the total number of columns in a table, grid, or treegrid.
 
@@ -142,57 +122,43 @@ Defines the total number of columns in a table, grid, or treegrid.
 
 aria-colindex.
 
-#### Inherited from
-
-`AriaAttributes.aria-colcount`
-
 ***
 
 ### aria-colindex?
 
-> `optional` **aria-colindex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-colindex**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines an element's column index or position with respect to the total number of columns
 within a table, grid, or treegrid.
 
 #### See
 
- - aria-colcount
- - aria-colspan.
+aria-colcount
 
-#### Inherited from
-
-`AriaAttributes.aria-colindex`
+aria-colspan.
 
 ***
 
 ### aria-colindextext?
 
-> `optional` **aria-colindextext**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-colindextext**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines a human-readable text alternative of the numeric aria-colindex.
-
-#### Inherited from
-
-`AriaAttributes.aria-colindextext`
 
 ***
 
 ### aria-colspan?
 
-> `optional` **aria-colspan**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-colspan**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the number of columns spanned by a cell or gridcell within a table, grid, or
 treegrid.
 
 #### See
 
- - aria-colindex
- - aria-rowspan.
+aria-colindex
 
-#### Inherited from
-
-`AriaAttributes.aria-colspan`
+aria-rowspan.
 
 ***
 
@@ -207,22 +173,14 @@ element.
 
 aria-owns.
 
-#### Inherited from
-
-`AriaAttributes.aria-controls`
-
 ***
 
 ### aria-current?
 
-> `optional` **aria-current**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean` \| `"page"` \| `"step"` \| `"location"` \| `"date"` \| `"time"`\>
+> `optional` **aria-current**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `"page"` \| `"step"` \| `"location"` \| `"date"` \| `"time"` \| `RemoveAttribute`\>
 
 Indicates the element that represents the current item within a container or set of related
 elements.
-
-#### Inherited from
-
-`AriaAttributes.aria-current`
 
 ***
 
@@ -236,10 +194,6 @@ Identifies the element (or elements) that describes the object.
 
 aria-labelledby
 
-#### Inherited from
-
-`AriaAttributes.aria-describedby`
-
 ***
 
 ### aria-description?
@@ -251,10 +205,6 @@ Defines a string value that describes or annotates the current element.
 #### See
 
 aria-describedby
-
-#### Inherited from
-
-`AriaAttributes.aria-description`
 
 ***
 
@@ -268,33 +218,26 @@ Identifies the element that provides a detailed, extended description for the ob
 
 aria-describedby.
 
-#### Inherited from
-
-`AriaAttributes.aria-details`
-
 ***
 
 ### aria-disabled?
 
-> `optional` **aria-disabled**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-disabled**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates that the element is perceivable but disabled, so it is not editable or otherwise
 operable.
 
 #### See
 
- - aria-hidden
- - aria-readonly.
+aria-hidden
 
-#### Inherited from
-
-`AriaAttributes.aria-disabled`
+aria-readonly.
 
 ***
 
 ### ~~aria-dropeffect?~~
 
-> `optional` **aria-dropeffect**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"link"` \| `"none"` \| `"copy"` \| `"execute"` \| `"move"` \| `"popup"`\>
+> `optional` **aria-dropeffect**: [`PropValue`](../type-aliases/PropValue.md)\<`"none"` \| `"copy"` \| `"execute"` \| `"link"` \| `"move"` \| `"popup"` \| `RemoveAttribute`\>
 
 Indicates what functions can be performed when a dragged object is released on the drop
 target.
@@ -302,10 +245,6 @@ target.
 #### Deprecated
 
 In ARIA 1.1
-
-#### Inherited from
-
-`AriaAttributes.aria-dropeffect`
 
 ***
 
@@ -317,25 +256,18 @@ Identifies the element that provides an error message for the object.
 
 #### See
 
- - aria-invalid
- - aria-describedby.
+aria-invalid
 
-#### Inherited from
-
-`AriaAttributes.aria-errormessage`
+aria-describedby.
 
 ***
 
 ### aria-expanded?
 
-> `optional` **aria-expanded**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-expanded**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates whether the element, or another grouping element it controls, is currently expanded
 or collapsed.
-
-#### Inherited from
-
-`AriaAttributes.aria-expanded`
 
 ***
 
@@ -347,15 +279,11 @@ Identifies the next element (or elements) in an alternate reading order of conte
 the user's discretion, allows assistive technology to override the general default of reading
 in document source order.
 
-#### Inherited from
-
-`AriaAttributes.aria-flowto`
-
 ***
 
 ### ~~aria-grabbed?~~
 
-> `optional` **aria-grabbed**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-grabbed**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates an element's "grabbed" state in a drag-and-drop operation.
 
@@ -363,28 +291,20 @@ Indicates an element's "grabbed" state in a drag-and-drop operation.
 
 In ARIA 1.1
 
-#### Inherited from
-
-`AriaAttributes.aria-grabbed`
-
 ***
 
 ### aria-haspopup?
 
-> `optional` **aria-haspopup**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean` \| `"grid"` \| `"menu"` \| `"listbox"` \| `"tree"` \| `"dialog"`\>
+> `optional` **aria-haspopup**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `"menu"` \| `"listbox"` \| `"tree"` \| `"grid"` \| `"dialog"` \| `RemoveAttribute`\>
 
 Indicates the availability and type of interactive popup element, such as menu or dialog,
 that can be triggered by an element.
-
-#### Inherited from
-
-`AriaAttributes.aria-haspopup`
 
 ***
 
 ### aria-hidden?
 
-> `optional` **aria-hidden**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-hidden**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates whether the element is exposed to an accessibility API.
 
@@ -392,25 +312,17 @@ Indicates whether the element is exposed to an accessibility API.
 
 aria-disabled.
 
-#### Inherited from
-
-`AriaAttributes.aria-hidden`
-
 ***
 
 ### aria-invalid?
 
-> `optional` **aria-invalid**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean` \| `"grammar"` \| `"spelling"`\>
+> `optional` **aria-invalid**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `"grammar"` \| `"spelling"` \| `RemoveAttribute`\>
 
 Indicates the entered value does not conform to the format expected by the application.
 
 #### See
 
 aria-errormessage.
-
-#### Inherited from
-
-`AriaAttributes.aria-invalid`
 
 ***
 
@@ -420,10 +332,6 @@ aria-errormessage.
 
 Indicates keyboard shortcuts that an author has implemented to activate or give focus to an
 element.
-
-#### Inherited from
-
-`AriaAttributes.aria-keyshortcuts`
 
 ***
 
@@ -437,10 +345,6 @@ Defines a string value that labels the current element.
 
 aria-labelledby.
 
-#### Inherited from
-
-`AriaAttributes.aria-label`
-
 ***
 
 ### aria-labelledby?
@@ -453,83 +357,55 @@ Identifies the element (or elements) that labels the current element.
 
 aria-describedby.
 
-#### Inherited from
-
-`AriaAttributes.aria-labelledby`
-
 ***
 
 ### aria-level?
 
-> `optional` **aria-level**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-level**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the hierarchical level of an element within a structure.
-
-#### Inherited from
-
-`AriaAttributes.aria-level`
 
 ***
 
 ### aria-live?
 
-> `optional` **aria-live**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"off"` \| `"assertive"` \| `"polite"`\>
+> `optional` **aria-live**: [`PropValue`](../type-aliases/PropValue.md)\<`"off"` \| `"assertive"` \| `"polite"` \| `RemoveAttribute`\>
 
 Indicates that an element will be updated, and describes the types of updates the user
 agents, assistive technologies, and user can expect from the live region.
-
-#### Inherited from
-
-`AriaAttributes.aria-live`
 
 ***
 
 ### aria-modal?
 
-> `optional` **aria-modal**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-modal**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates whether an element is modal when displayed.
-
-#### Inherited from
-
-`AriaAttributes.aria-modal`
 
 ***
 
 ### aria-multiline?
 
-> `optional` **aria-multiline**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-multiline**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates whether a text box accepts multiple lines of input or only a single line.
-
-#### Inherited from
-
-`AriaAttributes.aria-multiline`
 
 ***
 
 ### aria-multiselectable?
 
-> `optional` **aria-multiselectable**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-multiselectable**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates that the user may select more than one item from the current selectable
 descendants.
-
-#### Inherited from
-
-`AriaAttributes.aria-multiselectable`
 
 ***
 
 ### aria-orientation?
 
-> `optional` **aria-orientation**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"horizontal"` \| `"vertical"`\>
+> `optional` **aria-orientation**: [`PropValue`](../type-aliases/PropValue.md)\<`"horizontal"` \| `"vertical"` \| `RemoveAttribute`\>
 
 Indicates whether the element's orientation is horizontal, vertical, or unknown/ambiguous.
-
-#### Inherited from
-
-`AriaAttributes.aria-orientation`
 
 ***
 
@@ -545,10 +421,6 @@ represent the relationship.
 
 aria-controls.
 
-#### Inherited from
-
-`AriaAttributes.aria-owns`
-
 ***
 
 ### aria-placeholder?
@@ -559,15 +431,11 @@ Defines a short hint (a word or short phrase) intended to aid the user with data
 the control has no value. A hint could be a sample value or a brief description of the
 expected format.
 
-#### Inherited from
-
-`AriaAttributes.aria-placeholder`
-
 ***
 
 ### aria-posinset?
 
-> `optional` **aria-posinset**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-posinset**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines an element's number or position in the current set of listitems or treeitems. Not
 required if all elements in the set are present in the DOM.
@@ -576,32 +444,25 @@ required if all elements in the set are present in the DOM.
 
 aria-setsize.
 
-#### Inherited from
-
-`AriaAttributes.aria-posinset`
-
 ***
 
 ### aria-pressed?
 
-> `optional` **aria-pressed**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean` \| `"mixed"`\>
+> `optional` **aria-pressed**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `"mixed"` \| `RemoveAttribute`\>
 
 Indicates the current "pressed" state of toggle buttons.
 
 #### See
 
- - aria-checked
- - aria-selected.
+aria-checked
 
-#### Inherited from
-
-`AriaAttributes.aria-pressed`
+aria-selected.
 
 ***
 
 ### aria-readonly?
 
-> `optional` **aria-readonly**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-readonly**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates that the element is not editable, but is otherwise operable.
 
@@ -609,15 +470,11 @@ Indicates that the element is not editable, but is otherwise operable.
 
 aria-disabled.
 
-#### Inherited from
-
-`AriaAttributes.aria-readonly`
-
 ***
 
 ### aria-relevant?
 
-> `optional` **aria-relevant**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"all"` \| `"additions"` \| `"additions removals"` \| `"additions text"` \| `"removals"` \| `"removals additions"` \| `"removals text"` \| `"text"` \| `"text additions"` \| `"text removals"`\>
+> `optional` **aria-relevant**: [`PropValue`](../type-aliases/PropValue.md)\<`"additions"` \| `"additions removals"` \| `"additions text"` \| `"all"` \| `"removals"` \| `"removals additions"` \| `"removals text"` \| `"text"` \| `"text additions"` \| `"text removals"` \| `RemoveAttribute`\>
 
 Indicates what notifications the user agent will trigger when the accessibility tree within a
 live region is modified.
@@ -626,21 +483,13 @@ live region is modified.
 
 aria-atomic.
 
-#### Inherited from
-
-`AriaAttributes.aria-relevant`
-
 ***
 
 ### aria-required?
 
-> `optional` **aria-required**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-required**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates that user input is required on the element before a form may be submitted.
-
-#### Inherited from
-
-`AriaAttributes.aria-required`
 
 ***
 
@@ -650,15 +499,11 @@ Indicates that user input is required on the element before a form may be submit
 
 Defines a human-readable, author-localized description for the role of an element.
 
-#### Inherited from
-
-`AriaAttributes.aria-roledescription`
-
 ***
 
 ### aria-rowcount?
 
-> `optional` **aria-rowcount**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-rowcount**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the total number of rows in a table, grid, or treegrid.
 
@@ -666,79 +511,62 @@ Defines the total number of rows in a table, grid, or treegrid.
 
 aria-rowindex.
 
-#### Inherited from
-
-`AriaAttributes.aria-rowcount`
-
 ***
 
 ### aria-rowindex?
 
-> `optional` **aria-rowindex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-rowindex**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines an element's row index or position with respect to the total number of rows within a
 table, grid, or treegrid.
 
 #### See
 
- - aria-rowcount
- - aria-rowspan.
+aria-rowcount
 
-#### Inherited from
-
-`AriaAttributes.aria-rowindex`
+aria-rowspan.
 
 ***
 
 ### aria-rowindextext?
 
-> `optional` **aria-rowindextext**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-rowindextext**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines a human-readable text alternative of aria-rowindex.
-
-#### Inherited from
-
-`AriaAttributes.aria-rowindextext`
 
 ***
 
 ### aria-rowspan?
 
-> `optional` **aria-rowspan**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-rowspan**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the number of rows spanned by a cell or gridcell within a table, grid, or treegrid.
 
 #### See
 
- - aria-rowindex
- - aria-colspan.
+aria-rowindex
 
-#### Inherited from
-
-`AriaAttributes.aria-rowspan`
+aria-colspan.
 
 ***
 
 ### aria-selected?
 
-> `optional` **aria-selected**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `EnumeratedPseudoBoolean`\>
+> `optional` **aria-selected**: [`PropValue`](../type-aliases/PropValue.md)\<`EnumeratedPseudoBoolean` \| `RemoveAttribute`\>
 
 Indicates the current "selected" state of various widgets.
 
 #### See
 
- - aria-checked
- - aria-pressed.
+aria-checked
 
-#### Inherited from
-
-`AriaAttributes.aria-selected`
+aria-pressed.
 
 ***
 
 ### aria-setsize?
 
-> `optional` **aria-setsize**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-setsize**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the number of items in the current set of listitems or treeitems. Not required if all
 elements in the set are present in the DOM.
@@ -747,61 +575,41 @@ elements in the set are present in the DOM.
 
 aria-posinset.
 
-#### Inherited from
-
-`AriaAttributes.aria-setsize`
-
 ***
 
 ### aria-sort?
 
-> `optional` **aria-sort**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"none"` \| `"ascending"` \| `"descending"` \| `"other"`\>
+> `optional` **aria-sort**: [`PropValue`](../type-aliases/PropValue.md)\<`"none"` \| `"ascending"` \| `"descending"` \| `"other"` \| `RemoveAttribute`\>
 
 Indicates if items in a table or grid are sorted in ascending or descending order.
-
-#### Inherited from
-
-`AriaAttributes.aria-sort`
 
 ***
 
 ### aria-valuemax?
 
-> `optional` **aria-valuemax**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-valuemax**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the maximum allowed value for a range widget.
-
-#### Inherited from
-
-`AriaAttributes.aria-valuemax`
 
 ***
 
 ### aria-valuemin?
 
-> `optional` **aria-valuemin**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-valuemin**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the minimum allowed value for a range widget.
-
-#### Inherited from
-
-`AriaAttributes.aria-valuemin`
 
 ***
 
 ### aria-valuenow?
 
-> `optional` **aria-valuenow**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **aria-valuenow**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 Defines the current value for a range widget.
 
 #### See
 
 aria-valuetext.
-
-#### Inherited from
-
-`AriaAttributes.aria-valuenow`
 
 ***
 
@@ -811,57 +619,25 @@ aria-valuetext.
 
 Defines the human readable text alternative of aria-valuenow for a range widget.
 
-#### Inherited from
-
-`AriaAttributes.aria-valuetext`
-
 ***
 
 ### autofocus?
 
-> `optional` **autofocus**: [`PropValue`](../type-aliases/PropValue.md)\<`boolean` \| `""` \| `undefined`\>
-
-***
-
-### children?
-
-> `optional` **children**: [`ComponentChildren`](../type-aliases/ComponentChildren.md)
-
-Child nodes / JSX children for the element.
-
-#### Inherited from
-
-[`CustomDomAttributes`](CustomDomAttributes.md).[`children`](CustomDomAttributes.md#children)
+> `optional` **autofocus**: [`PropValue`](../type-aliases/PropValue.md)\<`BooleanAttribute` \| `RemoveAttribute`\>
 
 ***
 
 ### class?
 
-> `optional` **class**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false` \| `DOMTokenList` \| [`SignalLike`](SignalLike.md)\<`string` \| `boolean` \| `null` \| `undefined`\> \| \{\[`key`: `string`\]: `boolean` \| [`SignalLike`](SignalLike.md)\<`string` \| `boolean` \| `null` \| `undefined`\>; \} \| [`ClassName`](../type-aliases/ClassName.md)[] \| `Iterable`\<[`ClassName`](../type-aliases/ClassName.md), `any`, `any`\> \| `null` \| `undefined`\> \| \{\[`key`: `string`\]: [`PropValue`](../type-aliases/PropValue.md)\<true \| RemoveAttribute\>; \}
+> `optional` **class**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| [`ClassNames`](../type-aliases/ClassNames.md) \| `RemoveAttribute`\> \| \{ \[`key`: `string`\]: [`PropValue`](../type-aliases/PropValue.md)\<`boolean` \| `RemoveAttribute`\>; \}
 
 ***
 
 ### className?
 
-> `optional` **className**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false` \| `DOMTokenList` \| [`SignalLike`](SignalLike.md)\<`string` \| `boolean` \| `null` \| `undefined`\> \| \{\[`key`: `string`\]: `boolean` \| [`SignalLike`](SignalLike.md)\<`string` \| `boolean` \| `null` \| `undefined`\>; \} \| [`ClassName`](../type-aliases/ClassName.md)[] \| `Iterable`\<[`ClassName`](../type-aliases/ClassName.md), `any`, `any`\> \| `null` \| `undefined`\> \| \{\[`key`: `string`\]: [`PropValue`](../type-aliases/PropValue.md)\<true \| RemoveAttribute\>; \}
+> `optional` **className**: `ElementAttributes`\<`T`\>\[`"class"`\]
 
 Defined in: [types/custom-attributes.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/custom-attributes.d.ts)
-
-***
-
-### dangerouslySetInnerHTML?
-
-> `optional` **dangerouslySetInnerHTML**: `object`
-
-Raw HTML to assign via `innerHTML`. Use with caution — content is not escaped.
-
-#### \_\_html
-
-> **\_\_html**: `string`
-
-#### Inherited from
-
-[`CustomDomAttributes`](CustomDomAttributes.md).[`dangerouslySetInnerHTML`](CustomDomAttributes.md#dangerouslysetinnerhtml)
 
 ***
 
@@ -889,1831 +665,699 @@ Raw HTML to assign via `innerHTML`. Use with caution — content is not escaped.
 
 ***
 
-### on?
-
-> `optional` **on**: `Record`\<`string`, `Function`\>
-
-Compatibility event map for `on*` handlers (jsx-dom / React style).
-
-#### Inherited from
-
-[`CustomDomAttributes`](CustomDomAttributes.md).[`on`](CustomDomAttributes.md#on)
-
-***
-
 ### onAbort?
 
-> `optional` **onAbort**: `EventHandler`\<`T`, `UIEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onAbort`
-
-***
-
-### onAbortCapture?
-
-> `optional` **onAbortCapture**: `EventHandler`\<`T`, `UIEvent`\>
+> `optional` **onAbort**: `EventHandlerUnion`\<`T`, `UIEvent`\>
 
 ***
 
 ### onAnimationCancel?
 
-> `optional` **onAnimationCancel**: `EventHandler`\<`T`, `AnimationEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onAnimationCancel`
-
-***
-
-### onAnimationCancelCapture?
-
-> `optional` **onAnimationCancelCapture**: `EventHandler`\<`T`, `AnimationEvent`\>
+> `optional` **onAnimationCancel**: `EventHandlerUnion`\<`T`, `AnimationEvent`\>
 
 ***
 
 ### onAnimationEnd?
 
-> `optional` **onAnimationEnd**: `EventHandler`\<`T`, `AnimationEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onAnimationEnd`
-
-***
-
-### onAnimationEndCapture?
-
-> `optional` **onAnimationEndCapture**: `EventHandler`\<`T`, `AnimationEvent`\>
+> `optional` **onAnimationEnd**: `EventHandlerUnion`\<`T`, `AnimationEvent`\>
 
 ***
 
 ### onAnimationIteration?
 
-> `optional` **onAnimationIteration**: `EventHandler`\<`T`, `AnimationEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onAnimationIteration`
-
-***
-
-### onAnimationIterationCapture?
-
-> `optional` **onAnimationIterationCapture**: `EventHandler`\<`T`, `AnimationEvent`\>
+> `optional` **onAnimationIteration**: `EventHandlerUnion`\<`T`, `AnimationEvent`\>
 
 ***
 
 ### onAnimationStart?
 
-> `optional` **onAnimationStart**: `EventHandler`\<`T`, `AnimationEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onAnimationStart`
-
-***
-
-### onAnimationStartCapture?
-
-> `optional` **onAnimationStartCapture**: `EventHandler`\<`T`, `AnimationEvent`\>
+> `optional` **onAnimationStart**: `EventHandlerUnion`\<`T`, `AnimationEvent`\>
 
 ***
 
 ### onAuxClick?
 
-> `optional` **onAuxClick**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onAuxClick`
-
-***
-
-### onAuxClickCapture?
-
-> `optional` **onAuxClickCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onAuxClick**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onBeforeCopy?
 
-> `optional` **onBeforeCopy**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforeCopy`
-
-***
-
-### onBeforeCopyCapture?
-
-> `optional` **onBeforeCopyCapture**: `EventHandler`\<`T`, `ClipboardEvent`\>
+> `optional` **onBeforeCopy**: `EventHandlerUnion`\<`T`, `ClipboardEvent`\>
 
 ***
 
 ### onBeforeCut?
 
-> `optional` **onBeforeCut**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforeCut`
-
-***
-
-### onBeforeCutCapture?
-
-> `optional` **onBeforeCutCapture**: `EventHandler`\<`T`, `ClipboardEvent`\>
+> `optional` **onBeforeCut**: `EventHandlerUnion`\<`T`, `ClipboardEvent`\>
 
 ***
 
 ### onBeforeInput?
 
-> `optional` **onBeforeInput**: `InputEventHandler`\<`T`, `InputEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforeInput`
-
-***
-
-### onBeforeInputCapture?
-
-> `optional` **onBeforeInputCapture**: `InputEventHandler`\<`T`, `InputEvent`\>
+> `optional` **onBeforeInput**: `InputEventHandlerUnion`\<`T`, `InputEvent`\>
 
 ***
 
 ### onBeforeMatch?
 
-> `optional` **onBeforeMatch**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforeMatch`
-
-***
-
-### onBeforeMatchCapture?
-
-> `optional` **onBeforeMatchCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onBeforeMatch**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onBeforePaste?
 
-> `optional` **onBeforePaste**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforePaste`
-
-***
-
-### onBeforePasteCapture?
-
-> `optional` **onBeforePasteCapture**: `EventHandler`\<`T`, `ClipboardEvent`\>
+> `optional` **onBeforePaste**: `EventHandlerUnion`\<`T`, `ClipboardEvent`\>
 
 ***
 
 ### onBeforeToggle?
 
-> `optional` **onBeforeToggle**: `EventHandler`\<`T`, `ToggleEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforeToggle`
-
-***
-
-### onBeforeToggleCapture?
-
-> `optional` **onBeforeToggleCapture**: `EventHandler`\<`T`, `ToggleEvent`\>
+> `optional` **onBeforeToggle**: `EventHandlerUnion`\<`T`, `ToggleEvent`\>
 
 ***
 
 ### onBeforeXRSelect?
 
-> `optional` **onBeforeXRSelect**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBeforeXRSelect`
-
-***
-
-### onBeforeXRSelectCapture?
-
-> `optional` **onBeforeXRSelectCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onBeforeXRSelect**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onBlur?
 
-> `optional` **onBlur**: `FocusEventHandler`\<`T`, `FocusEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onBlur`
-
-***
-
-### onBlurCapture?
-
-> `optional` **onBlurCapture**: `FocusEventHandler`\<`T`, `FocusEvent`\>
+> `optional` **onBlur**: `FocusEventHandlerUnion`\<`T`, `FocusEvent`\>
 
 ***
 
 ### onCancel?
 
-> `optional` **onCancel**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCancel`
-
-***
-
-### onCancelCapture?
-
-> `optional` **onCancelCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onCancel**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onCanPlay?
 
-> `optional` **onCanPlay**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCanPlay`
-
-***
-
-### onCanPlayCapture?
-
-> `optional` **onCanPlayCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onCanPlay**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onCanPlayThrough?
 
-> `optional` **onCanPlayThrough**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCanPlayThrough`
-
-***
-
-### onCanPlayThroughCapture?
-
-> `optional` **onCanPlayThroughCapture**: `EventHandler`\<`T`, `Event`\>
-
-***
-
-### onCapture?
-
-> `optional` **onCapture**: `Record`\<`string`, `Function`\>
-
-Compatibility event map for capture-phase handlers.
-
-#### Inherited from
-
-[`CustomDomAttributes`](CustomDomAttributes.md).[`onCapture`](CustomDomAttributes.md#oncapture)
+> `optional` **onCanPlayThrough**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onChange?
 
-> `optional` **onChange**: `ChangeEventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onChange`
-
-***
-
-### onChangeCapture?
-
-> `optional` **onChangeCapture**: `ChangeEventHandler`\<`T`, `Event`\>
+> `optional` **onChange**: `ChangeEventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onClick?
 
-> `optional` **onClick**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onClick`
+> `optional` **onClick**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onClickCapture?
 
-> `optional` **onClickCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onClickCapture**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onClose?
 
-> `optional` **onClose**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onClose`
-
-***
-
-### onCloseCapture?
-
-> `optional` **onCloseCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onClose**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onCommand?
 
-> `optional` **onCommand**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCommand`
-
-***
-
-### onCommandCapture?
-
-> `optional` **onCommandCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onCommand**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onCompositionEnd?
 
-> `optional` **onCompositionEnd**: `EventHandler`\<`T`, `CompositionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCompositionEnd`
-
-***
-
-### onCompositionEndCapture?
-
-> `optional` **onCompositionEndCapture**: `EventHandler`\<`T`, `CompositionEvent`\>
+> `optional` **onCompositionEnd**: `EventHandlerUnion`\<`T`, `CompositionEvent`\>
 
 ***
 
 ### onCompositionStart?
 
-> `optional` **onCompositionStart**: `EventHandler`\<`T`, `CompositionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCompositionStart`
-
-***
-
-### onCompositionStartCapture?
-
-> `optional` **onCompositionStartCapture**: `EventHandler`\<`T`, `CompositionEvent`\>
+> `optional` **onCompositionStart**: `EventHandlerUnion`\<`T`, `CompositionEvent`\>
 
 ***
 
 ### onCompositionUpdate?
 
-> `optional` **onCompositionUpdate**: `EventHandler`\<`T`, `CompositionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCompositionUpdate`
-
-***
-
-### onCompositionUpdateCapture?
-
-> `optional` **onCompositionUpdateCapture**: `EventHandler`\<`T`, `CompositionEvent`\>
+> `optional` **onCompositionUpdate**: `EventHandlerUnion`\<`T`, `CompositionEvent`\>
 
 ***
 
 ### onContentVisibilityAutoStateChange?
 
-> `optional` **onContentVisibilityAutoStateChange**: `EventHandler`\<`T`, `ContentVisibilityAutoStateChangeEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onContentVisibilityAutoStateChange`
-
-***
-
-### onContentVisibilityAutoStateChangeCapture?
-
-> `optional` **onContentVisibilityAutoStateChangeCapture**: `EventHandler`\<`T`, `ContentVisibilityAutoStateChangeEvent`\>
+> `optional` **onContentVisibilityAutoStateChange**: `EventHandlerUnion`\<`T`, `ContentVisibilityAutoStateChangeEvent`\>
 
 ***
 
 ### onContextLost?
 
-> `optional` **onContextLost**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onContextLost`
-
-***
-
-### onContextLostCapture?
-
-> `optional` **onContextLostCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onContextLost**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onContextMenu?
 
-> `optional` **onContextMenu**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onContextMenu`
-
-***
-
-### onContextMenuCapture?
-
-> `optional` **onContextMenuCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onContextMenu**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onContextRestored?
 
-> `optional` **onContextRestored**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onContextRestored`
-
-***
-
-### onContextRestoredCapture?
-
-> `optional` **onContextRestoredCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onContextRestored**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onCopy?
 
-> `optional` **onCopy**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCopy`
-
-***
-
-### onCopyCapture?
-
-> `optional` **onCopyCapture**: `EventHandler`\<`T`, `ClipboardEvent`\>
+> `optional` **onCopy**: `EventHandlerUnion`\<`T`, `ClipboardEvent`\>
 
 ***
 
 ### onCueChange?
 
-> `optional` **onCueChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCueChange`
-
-***
-
-### onCueChangeCapture?
-
-> `optional` **onCueChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onCueChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onCut?
 
-> `optional` **onCut**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onCut`
-
-***
-
-### onCutCapture?
-
-> `optional` **onCutCapture**: `EventHandler`\<`T`, `ClipboardEvent`\>
+> `optional` **onCut**: `EventHandlerUnion`\<`T`, `ClipboardEvent`\>
 
 ***
 
 ### onDblClick?
 
-> `optional` **onDblClick**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDblClick`
+> `optional` **onDblClick**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onDblClickCapture?
 
-> `optional` **onDblClickCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onDblClickCapture**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onDoubleClick?
 
-> `optional` **onDoubleClick**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onDoubleClick**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onDoubleClickCapture?
 
-> `optional` **onDoubleClickCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onDoubleClickCapture**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onDrag?
 
-> `optional` **onDrag**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDrag`
-
-***
-
-### onDragCapture?
-
-> `optional` **onDragCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDrag**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDragEnd?
 
-> `optional` **onDragEnd**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDragEnd`
-
-***
-
-### onDragEndCapture?
-
-> `optional` **onDragEndCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDragEnd**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDragEnter?
 
-> `optional` **onDragEnter**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDragEnter`
-
-***
-
-### onDragEnterCapture?
-
-> `optional` **onDragEnterCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDragEnter**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDragExit?
 
-> `optional` **onDragExit**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDragExit`
-
-***
-
-### onDragExitCapture?
-
-> `optional` **onDragExitCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDragExit**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDragLeave?
 
-> `optional` **onDragLeave**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDragLeave`
-
-***
-
-### onDragLeaveCapture?
-
-> `optional` **onDragLeaveCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDragLeave**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDragOver?
 
-> `optional` **onDragOver**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDragOver`
-
-***
-
-### onDragOverCapture?
-
-> `optional` **onDragOverCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDragOver**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDragStart?
 
-> `optional` **onDragStart**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDragStart`
-
-***
-
-### onDragStartCapture?
-
-> `optional` **onDragStartCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDragStart**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDrop?
 
-> `optional` **onDrop**: `EventHandler`\<`T`, `DragEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDrop`
-
-***
-
-### onDropCapture?
-
-> `optional` **onDropCapture**: `EventHandler`\<`T`, `DragEvent`\>
+> `optional` **onDrop**: `EventHandlerUnion`\<`T`, `DragEvent`\>
 
 ***
 
 ### onDurationChange?
 
-> `optional` **onDurationChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onDurationChange`
-
-***
-
-### onDurationChangeCapture?
-
-> `optional` **onDurationChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onDurationChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onEmptied?
 
-> `optional` **onEmptied**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onEmptied`
-
-***
-
-### onEmptiedCapture?
-
-> `optional` **onEmptiedCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onEmptied**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onEnded?
 
-> `optional` **onEnded**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onEnded`
-
-***
-
-### onEndedCapture?
-
-> `optional` **onEndedCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onEnded**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onError?
 
-> `optional` **onError**: `EventHandler`\<`T`, `ErrorEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onError`
-
-***
-
-### onErrorCapture?
-
-> `optional` **onErrorCapture**: `EventHandler`\<`T`, `ErrorEvent`\>
+> `optional` **onError**: `EventHandlerUnion`\<`T`, `ErrorEvent`\>
 
 ***
 
 ### onFocus?
 
-> `optional` **onFocus**: `FocusEventHandler`\<`T`, `FocusEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onFocus`
-
-***
-
-### onFocusCapture?
-
-> `optional` **onFocusCapture**: `FocusEventHandler`\<`T`, `FocusEvent`\>
+> `optional` **onFocus**: `FocusEventHandlerUnion`\<`T`, `FocusEvent`\>
 
 ***
 
 ### onFocusIn?
 
-> `optional` **onFocusIn**: `FocusEventHandler`\<`T`, `FocusEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onFocusIn`
-
-***
-
-### onFocusInCapture?
-
-> `optional` **onFocusInCapture**: `FocusEventHandler`\<`T`, `FocusEvent`\>
+> `optional` **onFocusIn**: `FocusEventHandlerUnion`\<`T`, `FocusEvent`\>
 
 ***
 
 ### onFocusOut?
 
-> `optional` **onFocusOut**: `FocusEventHandler`\<`T`, `FocusEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onFocusOut`
-
-***
-
-### onFocusOutCapture?
-
-> `optional` **onFocusOutCapture**: `FocusEventHandler`\<`T`, `FocusEvent`\>
+> `optional` **onFocusOut**: `FocusEventHandlerUnion`\<`T`, `FocusEvent`\>
 
 ***
 
 ### onFormData?
 
-> `optional` **onFormData**: `EventHandler`\<`T`, `FormDataEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onFormData`
-
-***
-
-### onFormDataCapture?
-
-> `optional` **onFormDataCapture**: `EventHandler`\<`T`, `FormDataEvent`\>
+> `optional` **onFormData**: `EventHandlerUnion`\<`T`, `FormDataEvent`\>
 
 ***
 
 ### onFullscreenChange?
 
-> `optional` **onFullscreenChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onFullscreenChange`
-
-***
-
-### onFullscreenChangeCapture?
-
-> `optional` **onFullscreenChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onFullscreenChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onFullscreenError?
 
-> `optional` **onFullscreenError**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onFullscreenError`
-
-***
-
-### onFullscreenErrorCapture?
-
-> `optional` **onFullscreenErrorCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onFullscreenError**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onGotPointerCapture?
 
-> `optional` **onGotPointerCapture**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onGotPointerCapture`
-
-***
-
-### onGotPointerCaptureCapture?
-
-> `optional` **onGotPointerCaptureCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onGotPointerCapture**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onInput?
 
-> `optional` **onInput**: `InputEventHandler`\<`T`, `InputEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onInput`
-
-***
-
-### onInputCapture?
-
-> `optional` **onInputCapture**: `InputEventHandler`\<`T`, `InputEvent`\>
+> `optional` **onInput**: `InputEventHandlerUnion`\<`T`, `InputEvent`\>
 
 ***
 
 ### onInvalid?
 
-> `optional` **onInvalid**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onInvalid`
-
-***
-
-### onInvalidCapture?
-
-> `optional` **onInvalidCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onInvalid**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onKeyDown?
 
-> `optional` **onKeyDown**: `EventHandler`\<`T`, `KeyboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onKeyDown`
-
-***
-
-### onKeyDownCapture?
-
-> `optional` **onKeyDownCapture**: `EventHandler`\<`T`, `KeyboardEvent`\>
+> `optional` **onKeyDown**: `EventHandlerUnion`\<`T`, `KeyboardEvent`\>
 
 ***
 
 ### onKeyPress?
 
-> `optional` **onKeyPress**: `EventHandler`\<`T`, `KeyboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onKeyPress`
-
-***
-
-### onKeyPressCapture?
-
-> `optional` **onKeyPressCapture**: `EventHandler`\<`T`, `KeyboardEvent`\>
+> `optional` **onKeyPress**: `EventHandlerUnion`\<`T`, `KeyboardEvent`\>
 
 ***
 
 ### onKeyUp?
 
-> `optional` **onKeyUp**: `EventHandler`\<`T`, `KeyboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onKeyUp`
-
-***
-
-### onKeyUpCapture?
-
-> `optional` **onKeyUpCapture**: `EventHandler`\<`T`, `KeyboardEvent`\>
+> `optional` **onKeyUp**: `EventHandlerUnion`\<`T`, `KeyboardEvent`\>
 
 ***
 
 ### onLoad?
 
-> `optional` **onLoad**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onLoad`
-
-***
-
-### onLoadCapture?
-
-> `optional` **onLoadCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onLoad**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onLoadedData?
 
-> `optional` **onLoadedData**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onLoadedData`
-
-***
-
-### onLoadedDataCapture?
-
-> `optional` **onLoadedDataCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onLoadedData**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onLoadedMetadata?
 
-> `optional` **onLoadedMetadata**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onLoadedMetadata`
-
-***
-
-### onLoadedMetadataCapture?
-
-> `optional` **onLoadedMetadataCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onLoadedMetadata**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onLoadStart?
 
-> `optional` **onLoadStart**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onLoadStart`
-
-***
-
-### onLoadStartCapture?
-
-> `optional` **onLoadStartCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onLoadStart**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onLostPointerCapture?
 
-> `optional` **onLostPointerCapture**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onLostPointerCapture`
-
-***
-
-### onLostPointerCaptureCapture?
-
-> `optional` **onLostPointerCaptureCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onLostPointerCapture**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onMouseDown?
 
-> `optional` **onMouseDown**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseDown`
-
-***
-
-### onMouseDownCapture?
-
-> `optional` **onMouseDownCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseDown**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onMouseEnter?
 
-> `optional` **onMouseEnter**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseEnter`
-
-***
-
-### onMouseEnterCapture?
-
-> `optional` **onMouseEnterCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseEnter**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onMouseLeave?
 
-> `optional` **onMouseLeave**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseLeave`
-
-***
-
-### onMouseLeaveCapture?
-
-> `optional` **onMouseLeaveCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseLeave**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onMouseMove?
 
-> `optional` **onMouseMove**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseMove`
-
-***
-
-### onMouseMoveCapture?
-
-> `optional` **onMouseMoveCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseMove**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onMouseOut?
 
-> `optional` **onMouseOut**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseOut`
-
-***
-
-### onMouseOutCapture?
-
-> `optional` **onMouseOutCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseOut**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onMouseOver?
 
-> `optional` **onMouseOver**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseOver`
-
-***
-
-### onMouseOverCapture?
-
-> `optional` **onMouseOverCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseOver**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onMouseUp?
 
-> `optional` **onMouseUp**: `EventHandler`\<`T`, `MouseEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onMouseUp`
-
-***
-
-### onMouseUpCapture?
-
-> `optional` **onMouseUpCapture**: `EventHandler`\<`T`, `MouseEvent`\>
+> `optional` **onMouseUp**: `EventHandlerUnion`\<`T`, `MouseEvent`\>
 
 ***
 
 ### onPaste?
 
-> `optional` **onPaste**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPaste`
-
-***
-
-### onPasteCapture?
-
-> `optional` **onPasteCapture**: `EventHandler`\<`T`, `ClipboardEvent`\>
+> `optional` **onPaste**: `EventHandlerUnion`\<`T`, `ClipboardEvent`\>
 
 ***
 
 ### onPause?
 
-> `optional` **onPause**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPause`
-
-***
-
-### onPauseCapture?
-
-> `optional` **onPauseCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onPause**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onPlay?
 
-> `optional` **onPlay**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPlay`
-
-***
-
-### onPlayCapture?
-
-> `optional` **onPlayCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onPlay**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onPlaying?
 
-> `optional` **onPlaying**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPlaying`
-
-***
-
-### onPlayingCapture?
-
-> `optional` **onPlayingCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onPlaying**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onPointerCancel?
 
-> `optional` **onPointerCancel**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerCancel`
-
-***
-
-### onPointerCancelCapture?
-
-> `optional` **onPointerCancelCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerCancel**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerDown?
 
-> `optional` **onPointerDown**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerDown`
-
-***
-
-### onPointerDownCapture?
-
-> `optional` **onPointerDownCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerDown**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerEnter?
 
-> `optional` **onPointerEnter**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerEnter`
-
-***
-
-### onPointerEnterCapture?
-
-> `optional` **onPointerEnterCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerEnter**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerLeave?
 
-> `optional` **onPointerLeave**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerLeave`
-
-***
-
-### onPointerLeaveCapture?
-
-> `optional` **onPointerLeaveCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerLeave**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerMove?
 
-> `optional` **onPointerMove**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerMove`
-
-***
-
-### onPointerMoveCapture?
-
-> `optional` **onPointerMoveCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerMove**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerOut?
 
-> `optional` **onPointerOut**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerOut`
-
-***
-
-### onPointerOutCapture?
-
-> `optional` **onPointerOutCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerOut**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerOver?
 
-> `optional` **onPointerOver**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerOver`
-
-***
-
-### onPointerOverCapture?
-
-> `optional` **onPointerOverCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerOver**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerRawUpdate?
 
-> `optional` **onPointerRawUpdate**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerRawUpdate`
-
-***
-
-### onPointerRawUpdateCapture?
-
-> `optional` **onPointerRawUpdateCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerRawUpdate**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onPointerUp?
 
-> `optional` **onPointerUp**: `EventHandler`\<`T`, `PointerEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onPointerUp`
-
-***
-
-### onPointerUpCapture?
-
-> `optional` **onPointerUpCapture**: `EventHandler`\<`T`, `PointerEvent`\>
+> `optional` **onPointerUp**: `EventHandlerUnion`\<`T`, `PointerEvent`\>
 
 ***
 
 ### onProgress?
 
-> `optional` **onProgress**: `EventHandler`\<`T`, `ProgressEvent`\<`EventTarget`\>\>
-
-#### Inherited from
-
-`EventHandlersElement.onProgress`
-
-***
-
-### onProgressCapture?
-
-> `optional` **onProgressCapture**: `EventHandler`\<`T`, `ProgressEvent`\<`EventTarget`\>\>
+> `optional` **onProgress**: `EventHandlerUnion`\<`T`, `ProgressEvent`\>
 
 ***
 
 ### onRateChange?
 
-> `optional` **onRateChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onRateChange`
-
-***
-
-### onRateChangeCapture?
-
-> `optional` **onRateChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onRateChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onReset?
 
-> `optional` **onReset**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onReset`
-
-***
-
-### onResetCapture?
-
-> `optional` **onResetCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onReset**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onResize?
 
-> `optional` **onResize**: `EventHandler`\<`T`, `UIEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onResize`
-
-***
-
-### onResizeCapture?
-
-> `optional` **onResizeCapture**: `EventHandler`\<`T`, `UIEvent`\>
+> `optional` **onResize**: `EventHandlerUnion`\<`T`, `UIEvent`\>
 
 ***
 
 ### onScroll?
 
-> `optional` **onScroll**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onScroll`
-
-***
-
-### onScrollCapture?
-
-> `optional` **onScrollCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onScroll**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onScrollEnd?
 
-> `optional` **onScrollEnd**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onScrollEnd`
-
-***
-
-### onScrollEndCapture?
-
-> `optional` **onScrollEndCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onScrollEnd**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onScrollSnapChange?
 
-> `optional` **onScrollSnapChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onScrollSnapChange`
-
-***
-
-### onScrollSnapChangeCapture?
-
-> `optional` **onScrollSnapChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onScrollSnapChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onScrollSnapChanging?
 
-> `optional` **onScrollSnapChanging**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onScrollSnapChanging`
-
-***
-
-### onScrollSnapChangingCapture?
-
-> `optional` **onScrollSnapChangingCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onScrollSnapChanging**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSecurityPolicyViolation?
 
-> `optional` **onSecurityPolicyViolation**: `EventHandler`\<`T`, `SecurityPolicyViolationEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSecurityPolicyViolation`
-
-***
-
-### onSecurityPolicyViolationCapture?
-
-> `optional` **onSecurityPolicyViolationCapture**: `EventHandler`\<`T`, `SecurityPolicyViolationEvent`\>
+> `optional` **onSecurityPolicyViolation**: `EventHandlerUnion`\<`T`, `SecurityPolicyViolationEvent`\>
 
 ***
 
 ### onSeeked?
 
-> `optional` **onSeeked**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSeeked`
-
-***
-
-### onSeekedCapture?
-
-> `optional` **onSeekedCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSeeked**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSeeking?
 
-> `optional` **onSeeking**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSeeking`
-
-***
-
-### onSeekingCapture?
-
-> `optional` **onSeekingCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSeeking**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSelect?
 
-> `optional` **onSelect**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSelect`
-
-***
-
-### onSelectCapture?
-
-> `optional` **onSelectCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSelect**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSelectionChange?
 
-> `optional` **onSelectionChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSelectionChange`
-
-***
-
-### onSelectionChangeCapture?
-
-> `optional` **onSelectionChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSelectionChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSelectStart?
 
-> `optional` **onSelectStart**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSelectStart`
-
-***
-
-### onSelectStartCapture?
-
-> `optional` **onSelectStartCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSelectStart**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSlotChange?
 
-> `optional` **onSlotChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSlotChange`
-
-***
-
-### onSlotChangeCapture?
-
-> `optional` **onSlotChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSlotChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onStalled?
 
-> `optional` **onStalled**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onStalled`
-
-***
-
-### onStalledCapture?
-
-> `optional` **onStalledCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onStalled**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onSubmit?
 
-> `optional` **onSubmit**: `EventHandler`\<`T`, `SubmitEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSubmit`
-
-***
-
-### onSubmitCapture?
-
-> `optional` **onSubmitCapture**: `EventHandler`\<`T`, `SubmitEvent`\>
+> `optional` **onSubmit**: `EventHandlerUnion`\<`T`, `SubmitEvent`\>
 
 ***
 
 ### onSuspend?
 
-> `optional` **onSuspend**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onSuspend`
-
-***
-
-### onSuspendCapture?
-
-> `optional` **onSuspendCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onSuspend**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onTimeUpdate?
 
-> `optional` **onTimeUpdate**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTimeUpdate`
-
-***
-
-### onTimeUpdateCapture?
-
-> `optional` **onTimeUpdateCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onTimeUpdate**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onToggle?
 
-> `optional` **onToggle**: `EventHandler`\<`T`, `ToggleEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onToggle`
-
-***
-
-### onToggleCapture?
-
-> `optional` **onToggleCapture**: `EventHandler`\<`T`, `ToggleEvent`\>
+> `optional` **onToggle**: `EventHandlerUnion`\<`T`, `ToggleEvent`\>
 
 ***
 
 ### onTouchCancel?
 
-> `optional` **onTouchCancel**: `EventHandler`\<`T`, `TouchEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTouchCancel`
-
-***
-
-### onTouchCancelCapture?
-
-> `optional` **onTouchCancelCapture**: `EventHandler`\<`T`, `TouchEvent`\>
+> `optional` **onTouchCancel**: `EventHandlerUnion`\<`T`, `TouchEvent`\>
 
 ***
 
 ### onTouchEnd?
 
-> `optional` **onTouchEnd**: `EventHandler`\<`T`, `TouchEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTouchEnd`
-
-***
-
-### onTouchEndCapture?
-
-> `optional` **onTouchEndCapture**: `EventHandler`\<`T`, `TouchEvent`\>
+> `optional` **onTouchEnd**: `EventHandlerUnion`\<`T`, `TouchEvent`\>
 
 ***
 
 ### onTouchMove?
 
-> `optional` **onTouchMove**: `EventHandler`\<`T`, `TouchEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTouchMove`
-
-***
-
-### onTouchMoveCapture?
-
-> `optional` **onTouchMoveCapture**: `EventHandler`\<`T`, `TouchEvent`\>
+> `optional` **onTouchMove**: `EventHandlerUnion`\<`T`, `TouchEvent`\>
 
 ***
 
 ### onTouchStart?
 
-> `optional` **onTouchStart**: `EventHandler`\<`T`, `TouchEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTouchStart`
-
-***
-
-### onTouchStartCapture?
-
-> `optional` **onTouchStartCapture**: `EventHandler`\<`T`, `TouchEvent`\>
+> `optional` **onTouchStart**: `EventHandlerUnion`\<`T`, `TouchEvent`\>
 
 ***
 
 ### onTransitionCancel?
 
-> `optional` **onTransitionCancel**: `EventHandler`\<`T`, `TransitionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTransitionCancel`
-
-***
-
-### onTransitionCancelCapture?
-
-> `optional` **onTransitionCancelCapture**: `EventHandler`\<`T`, `TransitionEvent`\>
+> `optional` **onTransitionCancel**: `EventHandlerUnion`\<`T`, `TransitionEvent`\>
 
 ***
 
 ### onTransitionEnd?
 
-> `optional` **onTransitionEnd**: `EventHandler`\<`T`, `TransitionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTransitionEnd`
-
-***
-
-### onTransitionEndCapture?
-
-> `optional` **onTransitionEndCapture**: `EventHandler`\<`T`, `TransitionEvent`\>
+> `optional` **onTransitionEnd**: `EventHandlerUnion`\<`T`, `TransitionEvent`\>
 
 ***
 
 ### onTransitionRun?
 
-> `optional` **onTransitionRun**: `EventHandler`\<`T`, `TransitionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTransitionRun`
-
-***
-
-### onTransitionRunCapture?
-
-> `optional` **onTransitionRunCapture**: `EventHandler`\<`T`, `TransitionEvent`\>
+> `optional` **onTransitionRun**: `EventHandlerUnion`\<`T`, `TransitionEvent`\>
 
 ***
 
 ### onTransitionStart?
 
-> `optional` **onTransitionStart**: `EventHandler`\<`T`, `TransitionEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onTransitionStart`
-
-***
-
-### onTransitionStartCapture?
-
-> `optional` **onTransitionStartCapture**: `EventHandler`\<`T`, `TransitionEvent`\>
+> `optional` **onTransitionStart**: `EventHandlerUnion`\<`T`, `TransitionEvent`\>
 
 ***
 
 ### onVolumeChange?
 
-> `optional` **onVolumeChange**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onVolumeChange`
-
-***
-
-### onVolumeChangeCapture?
-
-> `optional` **onVolumeChangeCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onVolumeChange**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onWaiting?
 
-> `optional` **onWaiting**: `EventHandler`\<`T`, `Event`\>
-
-#### Inherited from
-
-`EventHandlersElement.onWaiting`
-
-***
-
-### onWaitingCapture?
-
-> `optional` **onWaitingCapture**: `EventHandler`\<`T`, `Event`\>
+> `optional` **onWaiting**: `EventHandlerUnion`\<`T`, `Event`\>
 
 ***
 
 ### onWheel?
 
-> `optional` **onWheel**: `EventHandler`\<`T`, `WheelEvent`\>
-
-#### Inherited from
-
-`EventHandlersElement.onWheel`
-
-***
-
-### onWheelCapture?
-
-> `optional` **onWheelCapture**: `EventHandler`\<`T`, `WheelEvent`\>
+> `optional` **onWheel**: `EventHandlerUnion`\<`T`, `WheelEvent`\>
 
 ***
 
@@ -2723,25 +1367,9 @@ Compatibility event map for capture-phase handlers.
 
 ***
 
-### ref?
-
-> `optional` **ref**: [`Ref`](../type-aliases/Ref.md)\<`T`\>
-
-Ref object or callback that receives the created DOM node.
-
-#### Inherited from
-
-[`CustomDomAttributes`](CustomDomAttributes.md).[`ref`](CustomDomAttributes.md#ref)
-
-***
-
 ### role?
 
-> `optional` **role**: [`PropValue`](../type-aliases/PropValue.md)\<`RemoveAttribute` \| `"grid"` \| `"search"` \| `"link"` \| `"none"` \| `"list"` \| `"menu"` \| `"listbox"` \| `"tree"` \| `"dialog"` \| `"alert"` \| `"alertdialog"` \| `"application"` \| `"article"` \| `"banner"` \| `"button"` \| `"cell"` \| `"checkbox"` \| `"columnheader"` \| `"combobox"` \| `"complementary"` \| `"contentinfo"` \| `"definition"` \| `"directory"` \| `"document"` \| `"feed"` \| `"figure"` \| `"form"` \| `"gridcell"` \| `"group"` \| `"heading"` \| `"img"` \| `"listitem"` \| `"log"` \| `"main"` \| `"marquee"` \| `"math"` \| `"menubar"` \| `"menuitem"` \| `"menuitemcheckbox"` \| `"menuitemradio"` \| `"meter"` \| `"navigation"` \| `"note"` \| `"option"` \| `"presentation"` \| `"progressbar"` \| `"radio"` \| `"radiogroup"` \| `"region"` \| `"row"` \| `"rowgroup"` \| `"rowheader"` \| `"scrollbar"` \| `"searchbox"` \| `"separator"` \| `"slider"` \| `"spinbutton"` \| `"status"` \| `"switch"` \| `"tab"` \| `"table"` \| `"tablist"` \| `"tabpanel"` \| `"term"` \| `"textbox"` \| `"timer"` \| `"toolbar"` \| `"tooltip"` \| `"treegrid"` \| `"treeitem"`\>
-
-#### Inherited from
-
-`AriaAttributes.role`
+> `optional` **role**: [`PropValue`](../type-aliases/PropValue.md)\<`"alert"` \| `"alertdialog"` \| `"application"` \| `"article"` \| `"banner"` \| `"button"` \| `"cell"` \| `"checkbox"` \| `"columnheader"` \| `"combobox"` \| `"complementary"` \| `"contentinfo"` \| `"definition"` \| `"dialog"` \| `"directory"` \| `"document"` \| `"feed"` \| `"figure"` \| `"form"` \| `"grid"` \| `"gridcell"` \| `"group"` \| `"heading"` \| `"img"` \| `"link"` \| `"list"` \| `"listbox"` \| `"listitem"` \| `"log"` \| `"main"` \| `"marquee"` \| `"math"` \| `"menu"` \| `"menubar"` \| `"menuitem"` \| `"menuitemcheckbox"` \| `"menuitemradio"` \| `"meter"` \| `"navigation"` \| `"none"` \| `"note"` \| `"option"` \| `"presentation"` \| `"progressbar"` \| `"radio"` \| `"radiogroup"` \| `"region"` \| `"row"` \| `"rowgroup"` \| `"rowheader"` \| `"scrollbar"` \| `"search"` \| `"searchbox"` \| `"separator"` \| `"slider"` \| `"spinbutton"` \| `"status"` \| `"switch"` \| `"tab"` \| `"table"` \| `"tablist"` \| `"tabpanel"` \| `"term"` \| `"textbox"` \| `"timer"` \| `"toolbar"` \| `"tooltip"` \| `"tree"` \| `"treegrid"` \| `"treeitem"` \| `RemoveAttribute`\>
 
 ***
 
@@ -2753,19 +1381,19 @@ Ref object or callback that receives the created DOM node.
 
 ### style?
 
-> `optional` **style**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `RemoveAttribute` \| [`StyleProperties`](../type-aliases/StyleProperties.md) \| [`StyleProperties`](../type-aliases/StyleProperties.md)[]\>
+> `optional` **style**: [`PropValue`](../type-aliases/PropValue.md)\<`CSSProperties` \| `CSSProperties`[] \| `string` \| `RemoveAttribute`\>
 
 ***
 
 ### tabindex?
 
-> `optional` **tabindex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **tabindex**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 ***
 
 ### tabIndex?
 
-> `optional` **tabIndex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `RemoveAttribute`\>
+> `optional` **tabIndex**: [`PropValue`](../type-aliases/PropValue.md)\<`number` \| `string` \| `RemoveAttribute`\>
 
 ***
 
@@ -2773,3 +1401,8 @@ Ref object or callback that receives the created DOM node.
 
 > `optional` **textContent**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number`\>
 
+## Inherited Members
+
+From [`CustomDomAttributes`](CustomDomAttributes.md): [`children`](CustomDomAttributes.md#children), [`dangerouslySetInnerHTML`](CustomDomAttributes.md#dangerouslysetinnerhtml), [`on`](CustomDomAttributes.md#on), [`onCapture`](CustomDomAttributes.md#oncapture), [`ref`](CustomDomAttributes.md#ref)
+
+From `CapturePhaseEventHandlers`\<`T`\>: `onAbortCapture`, `onAnimationCancelCapture`, `onAnimationEndCapture`, `onAnimationIterationCapture`, `onAnimationStartCapture`, `onAuxClickCapture`, `onBeforeCopyCapture`, `onBeforeCutCapture`, `onBeforeInputCapture`, `onBeforeMatchCapture`, `onBeforePasteCapture`, `onBeforeToggleCapture`, `onBeforeXRSelectCapture`, `onBlurCapture`, `onCancelCapture`, `onCanPlayCapture`, `onCanPlayThroughCapture`, `onChangeCapture`, `onCloseCapture`, `onCommandCapture`, `onCompositionEndCapture`, `onCompositionStartCapture`, `onCompositionUpdateCapture`, `onContentVisibilityAutoStateChangeCapture`, `onContextLostCapture`, `onContextMenuCapture`, `onContextRestoredCapture`, `onCopyCapture`, `onCueChangeCapture`, `onCutCapture`, `onDragCapture`, `onDragEndCapture`, `onDragEnterCapture`, `onDragExitCapture`, `onDragLeaveCapture`, `onDragOverCapture`, `onDragStartCapture`, `onDropCapture`, `onDurationChangeCapture`, `onEmptiedCapture`, `onEndedCapture`, `onErrorCapture`, `onFocusCapture`, `onFocusInCapture`, `onFocusOutCapture`, `onFormDataCapture`, `onFullscreenChangeCapture`, `onFullscreenErrorCapture`, `onGotPointerCaptureCapture`, `onInputCapture`, `onInvalidCapture`, `onKeyDownCapture`, `onKeyPressCapture`, `onKeyUpCapture`, `onLoadCapture`, `onLoadedDataCapture`, `onLoadedMetadataCapture`, `onLoadStartCapture`, `onLostPointerCaptureCapture`, `onMouseDownCapture`, `onMouseEnterCapture`, `onMouseLeaveCapture`, `onMouseMoveCapture`, `onMouseOutCapture`, `onMouseOverCapture`, `onMouseUpCapture`, `onPasteCapture`, `onPauseCapture`, `onPlayCapture`, `onPlayingCapture`, `onPointerCancelCapture`, `onPointerDownCapture`, `onPointerEnterCapture`, `onPointerLeaveCapture`, `onPointerMoveCapture`, `onPointerOutCapture`, `onPointerOverCapture`, `onPointerRawUpdateCapture`, `onPointerUpCapture`, `onProgressCapture`, `onRateChangeCapture`, `onResetCapture`, `onResizeCapture`, `onScrollCapture`, `onScrollEndCapture`, `onScrollSnapChangeCapture`, `onScrollSnapChangingCapture`, `onSecurityPolicyViolationCapture`, `onSeekedCapture`, `onSeekingCapture`, `onSelectCapture`, `onSelectionChangeCapture`, `onSelectStartCapture`, `onSlotChangeCapture`, `onStalledCapture`, `onSubmitCapture`, `onSuspendCapture`, `onTimeUpdateCapture`, `onToggleCapture`, `onTouchCancelCapture`, `onTouchEndCapture`, `onTouchMoveCapture`, `onTouchStartCapture`, `onTransitionCancelCapture`, `onTransitionEndCapture`, `onTransitionRunCapture`, `onTransitionStartCapture`, `onVolumeChangeCapture`, `onWaitingCapture`, `onWheelCapture`

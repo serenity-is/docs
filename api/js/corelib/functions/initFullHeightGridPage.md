@@ -13,11 +13,17 @@ Compat shim for the legacy `initFullHeightGridPage`. Adds `full-height-page` / `
 
 ### gridDiv
 
+`HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| `object`
+
 Target container: an HTMLElement, array-like collection, or an object with a `domNode` property.
 
-`HTMLElement` | `ArrayLike`\<`HTMLElement`\> | \{ `domNode`: `HTMLElement`; \}
+#### domNode
+
+`HTMLElement`
 
 ### opt?
+
+`object`
 
 Layout options.
 

@@ -10,13 +10,9 @@ A record view of a [PropertyItem](PropertyItem.md), see [PropertyItem.recordView
 
 ### params?
 
-> `optional` **params**: `object`
+> `optional` **params**: \{ \[`key`: `string`\]: `any`; \}
 
 The options of the view, including the `idField` that has the id of its record.
-
-#### Index Signature
-
-\[`key`: `string`\]: `any`
 
 ***
 

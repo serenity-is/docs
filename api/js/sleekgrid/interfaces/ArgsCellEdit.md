@@ -12,56 +12,16 @@ Payload for cell-edit lifecycle events.
 
 ## Properties
 
-### cell
-
-> **cell**: `number`
-
-Cell/column index of the event cell.
-
-#### Inherited from
-
-[`ArgsCellChange`](ArgsCellChange.md).[`cell`](ArgsCellChange.md#cell)
-
-***
-
 ### column
 
 > **column**: [`Column`](Column.md)
 
 Column definition for `cell`.
 
-***
+## Inherited Members
 
-### grid
+From [`ArgsCellChange`](ArgsCellChange.md): [`item`](ArgsCellChange.md#item)
 
-> **grid**: [`ISleekGrid`](ISleekGrid.md)
+From [`ArgsCell`](ArgsCell.md): [`cell`](ArgsCell.md#cell), [`row`](ArgsCell.md#row)
 
-Grid instance that emitted the event.
-
-#### Inherited from
-
-[`ArgsCellChange`](ArgsCellChange.md).[`grid`](ArgsCellChange.md#grid)
-
-***
-
-### item
-
-> **item**: `any`
-
-Data item at `row`.
-
-#### Inherited from
-
-[`ArgsCellChange`](ArgsCellChange.md).[`item`](ArgsCellChange.md#item)
-
-***
-
-### row
-
-> **row**: `number`
-
-Row index of the event cell.
-
-#### Inherited from
-
-[`ArgsCellChange`](ArgsCellChange.md).[`row`](ArgsCellChange.md#row)
+From [`ArgsGrid`](ArgsGrid.md): [`grid`](ArgsGrid.md#grid)

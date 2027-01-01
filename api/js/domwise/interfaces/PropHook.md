@@ -26,8 +26,6 @@ The type of the DOM node the hook binds to.
 
 > **\[initPropHookSymbol\]**(`node`, `propName`): `void`
 
-Defined in: [src/prop-hook.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/prop-hook.ts)
-
 #### Parameters
 
 ##### node
@@ -41,3 +39,5 @@ Defined in: [src/prop-hook.ts](https://github.com/serenity-is/serenity/blob/mast
 #### Returns
 
 `void`
+
+Defined in: [src/prop-hook.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/prop-hook.ts)

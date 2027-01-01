@@ -22,6 +22,18 @@ created `ShadowRoot`.
 
 Shadow root init options (`mode`, `delegatesFocus`, etc.) plus optional `ref` and `children`.
 
+#### children?
+
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
+
+Children to render inside the shadow root.
+
+#### ref?
+
+[`Ref`](../type-aliases/Ref.md)\<`ShadowRoot`\>
+
+Optional ref to receive the created `ShadowRoot`.
+
 ## Returns
 
 `any`

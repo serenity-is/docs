@@ -43,11 +43,7 @@ True when there are more groups than the ones in `Groups`, as their number is li
 
 ### Values?
 
-> `optional` **Values**: `object`
+> `optional` **Values**: \{ \[`type`: `string`\]: \{ \[`field`: `string`\]: `any`; \}; \}
 
 The values of the aggregates by the key of their type (`count`, `sum`, `avg`, `min`, `max`, `distinct`), then by
 the name of their field, e.g. `Values.sum.Freight`, as the totals of a grid are.
-
-#### Index Signature
-
-\[`type`: `string`\]: `object`

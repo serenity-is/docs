@@ -12,6 +12,8 @@ Renders a single tab item in the property tab list.
 
 ### props
 
+`object`
+
 Tab item rendering props.
 
 #### active?

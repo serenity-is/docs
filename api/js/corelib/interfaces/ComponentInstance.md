@@ -40,7 +40,7 @@ Optional display name used in devtools / error messages.
 
 ### props?
 
-> `readonly` `optional` **props**: `P` & `object`
+> `optional` `readonly` **props**: `P` & `object`
 
 Props passed to the instance, including optional `children`.
 
@@ -48,18 +48,18 @@ Props passed to the instance, including optional `children`.
 
 ##### children?
 
-> `optional` **children**: [`ComponentChildren`](../type-aliases/ComponentChildren.md)
+[`ComponentChildren`](../type-aliases/ComponentChildren.md)
 
 ## Methods
 
 ### render()
 
-> **render**(): [`JSXElement`](../type-aliases/JSXElement.md)
+> **render**(): [`JSXElement`](../type-aliases/JSXElement.md) \| `null`
 
 Renders the component.
 
 #### Returns
 
-[`JSXElement`](../type-aliases/JSXElement.md)
+[`JSXElement`](../type-aliases/JSXElement.md) \| `null`
 
 The rendered `JSXElement` or `null`.

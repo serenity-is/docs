@@ -17,7 +17,7 @@ that result code.
 
 ### click()?
 
-> `optional` **click**: (`e`) => `false` \| `void` \| `Promise`\<`false` \| `void`\>
+> `optional` **click**: (`e`) => `void` \| `false` \| `Promise`\<`void` \| `false`\>
 
 Click handler invoked when the button is activated.
 
@@ -31,7 +31,7 @@ The originating mouse event.
 
 #### Returns
 
-`false` \| `void` \| `Promise`\<`false` \| `void`\>
+`void` \| `false` \| `Promise`\<`void` \| `false`\>
 
 `false` to prevent the automatic close, or a `Promise` that resolves to `false` to cancel asynchronously.
 

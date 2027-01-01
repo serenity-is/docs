@@ -12,18 +12,6 @@ Arguments for group expand/collapse events.
 
 ## Properties
 
-### dataView
-
-> **dataView**: [`IRemoteView`](IRemoteView.md)
-
-The data view that raised the event.
-
-#### Inherited from
-
-[`ArgsRemoteView`](ArgsRemoteView.md).[`dataView`](ArgsRemoteView.md#dataview)
-
-***
-
 ### groupingKey
 
 > **groupingKey**: `string`
@@ -37,3 +25,7 @@ The grouping key of the toggled group.
 > **level**: `number`
 
 The grouping level of the toggled group (0-based).
+
+## Inherited Members
+
+From [`ArgsRemoteView`](ArgsRemoteView.md): [`dataView`](ArgsRemoteView.md#dataview)

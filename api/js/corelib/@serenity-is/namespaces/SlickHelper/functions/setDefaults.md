@@ -13,7 +13,7 @@ and localized names.
 
 ### columns
 
-`Column`\<`any`\>[]
+`Column`[]
 
 The column definitions to update.
 

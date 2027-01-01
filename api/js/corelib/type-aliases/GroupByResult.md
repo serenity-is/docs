@@ -24,13 +24,9 @@ Element type of the source array.
 
 ### byKey
 
-> **byKey**: `object`
+> **byKey**: \{ \[`key`: `string`\]: [`GroupByElement`](GroupByElement.md)\<`TItem`\>; \}
 
 Dictionary mapping stringified key to its [GroupByElement](GroupByElement.md).
-
-#### Index Signature
-
-\[`key`: `string`\]: [`GroupByElement`](GroupByElement.md)\<`TItem`\>
 
 ***
 

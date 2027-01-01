@@ -6,21 +6,11 @@ Defined in: [src/interfaces/ireadonly.ts](https://github.com/serenity-is/serenit
 
 Type token for widgets that support read-only mode.
 
-## Constructors
-
-### Constructor
-
-> **new IReadOnly**(): `IReadOnly`
-
-#### Returns
-
-`IReadOnly`
-
 ## Properties
 
-### \[typeInfo\]
+### \[Symbol.typeInfo\]
 
-> `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
+> `static` **\[Symbol.typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
 ## Methods
 

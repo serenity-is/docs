@@ -13,6 +13,8 @@ Used via [PropertyItem.editorAddons](../interfaces/PropertyItem.md#editoraddons)
 
 ### props
 
+`object`
+
 Context supplied to the addon.
 
 #### documentFragment?

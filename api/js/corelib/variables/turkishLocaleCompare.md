@@ -1,8 +1,8 @@
 [@serenity-is/corelib](../README.md) / turkishLocaleCompare
 
-# ~~Variable: turkishLocaleCompare()~~
+# Variable: ~~turkishLocaleCompare()~~
 
-> **turkishLocaleCompare**: (`a`, `b`) => `number` = `Culture.stringCompare`
+> `let` **turkishLocaleCompare**: (`a`, `b`) => `number` = `Culture.stringCompare`
 
 Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 

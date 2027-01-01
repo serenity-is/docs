@@ -357,4 +357,3 @@ Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity
 ### view
 
 > **view**: `ViewSVGAttributes`\<`SVGViewElement`\>
-

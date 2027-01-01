@@ -387,7 +387,7 @@ Set `forceFitLimits` to bound how much the columns may shrink or grow while fitt
 
 ### forceFitLimits?
 
-> `optional` **forceFitLimits**: `"none"` \| [`ForceFitLimits`](ForceFitLimits.md)
+> `optional` **forceFitLimits**: [`ForceFitLimits`](ForceFitLimits.md) \| `"none"`
 
 Defaults to `null`, which, like `"none"`, fits the columns the classic way: they shrink down to their minimum
 width and grow without limit, and the fitted widths replace the widths of the columns. Use `"none"` in a grid
@@ -428,7 +428,7 @@ Factory function for creating custom formatters. Default is `null`.
 
 ### frozenBottom?
 
-> `optional` **frozenBottom**: `number` \| `boolean`
+> `optional` **frozenBottom**: `boolean` \| `number`
 
 Defaults to `false`. If `true`, requests frozen rows at the bottom edge of the grid.
 Layouts without bottom-frozen row support leave `frozenRows` unfrozen.
@@ -502,6 +502,10 @@ Function to format group totals for display in the grouping panel.
 
 Function to format group totals for display in the grouping panel.
 
+#### Deprecated
+
+Use `groupTotalsFormat` with `FormatterContext<IGroupTotals>` signature instead.
+
 #### Parameters
 
 ##### totals?
@@ -519,10 +523,6 @@ Function to format group totals for display in the grouping panel.
 #### Returns
 
 `string`
-
-#### Deprecated
-
-Use `groupTotalsFormat` with `FormatterContext<IGroupTotals>` signature instead.
 
 ***
 
@@ -551,19 +551,21 @@ class of the container, which this option sets.
 
 jQuery object for compatibility or custom integration purposes. Default is `undefined` unless jQuery is available in the global object (e.g. window).
 
-#### fn
+#### Type Declaration
 
-> **fn**: `any`
+##### fn
 
-#### ready
+`any`
 
-> **ready**: `any`
+##### ready
+
+`any`
 
 ***
 
 ### layoutEngine?
 
-> `optional` **layoutEngine**: [`LayoutEngine`](LayoutEngine.md) \| () => [`LayoutEngine`](LayoutEngine.md)
+> `optional` **layoutEngine**: [`LayoutEngine`](LayoutEngine.md) \| (() => [`LayoutEngine`](LayoutEngine.md))
 
 Layout engine for custom grid layouts. Default is `BasicLayout`. Use FrozenLayout to enable frozen columns / rows.
 
@@ -797,7 +799,7 @@ Defaults to null which means the top panel height is calculated based on CSS rul
 
 ### useCssVars?
 
-> `optional` **useCssVars**: `number` \| `boolean`
+> `optional` **useCssVars**: `boolean` \| `number`
 
 Defaults to `true` which is equivalent to 100. If `true`, uses CSS variables for styling (for up to 100 cols).
 If set to a number, enables CSS variables only if column count is less than or equal to that number.

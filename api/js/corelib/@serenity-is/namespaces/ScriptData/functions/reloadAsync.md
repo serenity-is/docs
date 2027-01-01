@@ -1,6 +1,6 @@
 [@serenity-is/corelib](../../../../README.md) / [ScriptData](../README.md) / reloadAsync
 
-# ~~Function: reloadAsync()~~
+# Function: ~~reloadAsync()~~
 
 > **reloadAsync**\<`TData`\>(`name`): `Promise`\<`TData`\>
 

@@ -19,4 +19,4 @@ public class StructuredReportResult
 
 ## See Also
 
-* **Source:** *[StructuredReportResult.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/src/services/Reporting/Structured/StructuredReportResult.cs)*
+* **Source:** *[StructuredReportResult.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/Structured/StructuredReportResult.cs)*

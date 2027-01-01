@@ -15,4 +15,4 @@ public interface IPropertyItemsTextPrefixProvider
 
 ## See Also
 
-* **Source:** *[IPropertyItemsTextPrefixProvider.cs](https://github.com/serenity-is/Serenity/blob/a4842a60049901fa3af24426a1275a3c6a3ee6c3/src/core/Localization/IPropertyItemsTextPrefixProvider.cs)*
+* **Source:** *[IPropertyItemsTextPrefixProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/IPropertyItemsTextPrefixProvider.cs)*

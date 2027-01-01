@@ -4,7 +4,7 @@
 
 > **insert**(`obj`, `index`, `item`): `void`
 
-Defined in: [src/compat/arrays-compat.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L149)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Inserts an item into an array at the given index.
 

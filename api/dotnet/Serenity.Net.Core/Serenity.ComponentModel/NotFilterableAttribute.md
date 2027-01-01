@@ -21,4 +21,4 @@ Initializes a new instance of the [`NotFilterableAttribute`](./NotFilterableAttr
 ## See Also
 
 * class [FilterableAttribute](./FilterableAttribute.md)
-* **Source:** *[NotFilterableAttribute.cs](https://github.com/serenity-is/Serenity/blob/d25d8234d5d47750c7fc36779de766d0541b2868/src/core/ComponentModel/Columns/Filtering/NotFilterableAttribute.cs)*
+* **Source:** *[NotFilterableAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/Filtering/NotFilterableAttribute.cs)*

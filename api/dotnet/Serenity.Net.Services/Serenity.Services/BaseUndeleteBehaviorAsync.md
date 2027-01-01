@@ -29,4 +29,4 @@ public abstract class BaseUndeleteBehaviorAsync : IUndeleteBehaviorAsync, IUndel
 
 * interface [IUndeleteBehaviorAsync](./IUndeleteBehaviorAsync.md)
 * interface [IUndeleteExceptionBehavior](./IUndeleteExceptionBehavior.md)
-* **Source:** *[BaseUndeleteBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/62e26a99abba7fd00c7409a1334581e3c5ccd1f4/src/services/RequestHandlers/Undelete/BaseUndeleteBehaviorAsync.cs)*
+* **Source:** *[BaseUndeleteBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Undelete/BaseUndeleteBehaviorAsync.cs)*

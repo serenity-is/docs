@@ -17,4 +17,4 @@ public class SaveResponse : ServiceResponse
 ## See Also
 
 * class [ServiceResponse](./ServiceResponse.md)
-* **Source:** *[SaveResponse.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Models/SaveResponse.cs)*
+* **Source:** *[SaveResponse.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/SaveResponse.cs)*

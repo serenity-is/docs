@@ -16,4 +16,4 @@ public interface IWKHtmlToPdfConverter : IHtmlToPdfConverter
 ## See Also
 
 * interface [IHtmlToPdfConverter](./IHtmlToPdfConverter.md)
-* **Source:** *[IWKHtmlToPdfConverter.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/services/Reporting/HtmlToPdf/IWKHtmlToPdfConverter.cs)*
+* **Source:** *[IWKHtmlToPdfConverter.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/HtmlToPdf/IWKHtmlToPdfConverter.cs)*

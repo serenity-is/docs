@@ -4,7 +4,7 @@
 
 > **selectTab**(`tabs`, `tabKey`): `void`
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L163)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Selects (activates) the tab with the given key or index.
 

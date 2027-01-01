@@ -4,7 +4,7 @@
 
 > **TranslateTextsResult** = `object`
 
-Defined in: [src/base/localtext.ts:176](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L176)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Result returned by [TranslationConfig.translateTexts](../variables/TranslationConfig.md#translatetexts) containing translated entries.
 
@@ -13,8 +13,6 @@ Result returned by [TranslationConfig.translateTexts](../variables/TranslationCo
 ### Translations?
 
 > `optional` **Translations**: `object`[]
-
-Defined in: [src/base/localtext.ts:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L178)
 
 An array of resulting translations
 

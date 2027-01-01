@@ -4,7 +4,7 @@
 
 > **store**(`key`): `void`
 
-Defined in: [src/compat/layouttimer.ts:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L117)
+Defined in: [src/compat/layouttimer.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts)
 
 Captures and stores the current size of a registered element without firing its handler.
 Used to reset the baseline so the next poll compares against the current dimensions.

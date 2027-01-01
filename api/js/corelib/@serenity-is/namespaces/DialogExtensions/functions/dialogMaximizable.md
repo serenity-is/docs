@@ -4,7 +4,7 @@
 
 > **dialogMaximizable**(`dialog`): `void`
 
-Defined in: [src/ui/dialogs/dialogextensions.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts#L43)
+Defined in: [src/ui/dialogs/dialogextensions.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts)
 
 Adds a maximize button to a jQuery UI dialog.
 

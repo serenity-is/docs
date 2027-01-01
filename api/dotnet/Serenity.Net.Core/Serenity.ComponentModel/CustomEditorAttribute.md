@@ -34,4 +34,4 @@ Initializes a new instance of the [`CustomEditorAttribute`](./CustomEditorAttrib
 ## See Also
 
 * class [EditorTypeAttribute](./EditorTypeAttribute.md)
-* **Source:** *[CustomEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/ComponentModel/PropertyGrid/Editing/CustomEditorAttribute.cs)*
+* **Source:** *[CustomEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/Editing/CustomEditorAttribute.cs)*

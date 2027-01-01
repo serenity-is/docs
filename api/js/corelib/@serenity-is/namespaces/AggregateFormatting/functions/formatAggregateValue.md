@@ -4,7 +4,7 @@
 
 > **formatAggregateValue**(`column`, `value`, `ctx?`): `FormatterResult`
 
-Defined in: [src/slick/aggregateformatting.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregateformatting.tsx#L27)
+Defined in: [src/slick/aggregateformatting.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregateformatting.tsx)
 
 Formats the value of an aggregate, e.g. a total, as the cells of a totals row show it, so that a text
 like the totals of a pager uses the same formatting. It uses the formatter of the column, and falls

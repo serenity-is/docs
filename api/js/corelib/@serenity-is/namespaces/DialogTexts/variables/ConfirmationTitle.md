@@ -4,6 +4,6 @@
 
 > `const` **ConfirmationTitle**: `string`
 
-Defined in: [src/base/dialogs.tsx:935](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L935)
+Defined in: [src/base/dialogs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx)
 
 Title for confirmation dialogs.

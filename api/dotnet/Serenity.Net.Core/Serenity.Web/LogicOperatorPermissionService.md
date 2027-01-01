@@ -37,4 +37,4 @@ Creates a new instance of the [`LogicOperatorPermissionService`](./LogicOperator
 
 * interface [IPermissionService](../Serenity.Abstractions/IPermissionService.md)
 * interface [ITransientGrantor](../Serenity.Abstractions/ITransientGrantor.md)
-* **Source:** *[LogicOperatorPermissionService.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/core/Authorization/LogicOperatorPermissionService.cs)*
+* **Source:** *[LogicOperatorPermissionService.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/LogicOperatorPermissionService.cs)*

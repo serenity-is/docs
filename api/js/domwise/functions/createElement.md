@@ -4,7 +4,7 @@
 
 > **createElement**(`tag`, `attr`, ...`children`): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [src/compat-api.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/compat-api.ts#L22)
+Defined in: [src/compat-api.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/compat-api.ts)
 
 Creates a JSX element using the classic (non-automatic) JSX factory signature.
 

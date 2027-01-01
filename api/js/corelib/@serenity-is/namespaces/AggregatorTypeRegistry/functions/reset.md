@@ -4,7 +4,7 @@
 
 > **reset**(): `void`
 
-Defined in: [src/slick/aggregatortyperegistry.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L46)
+Defined in: [src/slick/aggregatortyperegistry.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts)
 
 Resets the registry by clearing all registered aggregators and re-registering the standard ones.
 

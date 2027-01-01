@@ -2,7 +2,7 @@
 
 # Interface: CellNavigation
 
-Defined in: [src/core/cellnavigation.ts:14](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L14)
+Defined in: [src/core/cellnavigation.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts)
 
 Contract for keyboard / programmatic navigation of the active cell.
 Implemented by the grid so that editors, plugins and external code can move
@@ -17,8 +17,6 @@ focus without coupling to internal navigation logic.
 ### navigate()
 
 > **navigate**(`dir`): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:95](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L95)
 
 Navigate the active cell in the specified direction.
 
@@ -42,8 +40,6 @@ Whether navigation resulted in a change of the active cell.
 
 > **navigateBottom**(): `void`
 
-Defined in: [src/core/cellnavigation.ts:18](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L18)
-
 Moves the active cell to the last row of the data set.
 
 #### Returns
@@ -55,8 +51,6 @@ Moves the active cell to the last row of the data set.
 ### navigateDown()
 
 > **navigateDown**(): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:24](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L24)
 
 Moves the active cell one row down.
 
@@ -72,8 +66,6 @@ Moves the active cell one row down.
 
 > **navigateLeft**(): `boolean`
 
-Defined in: [src/core/cellnavigation.ts:30](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L30)
-
 Moves the active cell one column to the left.
 
 #### Returns
@@ -87,8 +79,6 @@ Moves the active cell one column to the left.
 ### navigateNext()
 
 > **navigateNext**(): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:36](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L36)
 
 Moves the active cell to the next focusable cell (row-major order, wrapping rows).
 
@@ -104,8 +94,6 @@ Moves the active cell to the next focusable cell (row-major order, wrapping rows
 
 > **navigatePageDown**(): `void`
 
-Defined in: [src/core/cellnavigation.ts:41](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L41)
-
 Scrolls one page down and moves the active cell accordingly.
 
 #### Returns
@@ -118,8 +106,6 @@ Scrolls one page down and moves the active cell accordingly.
 
 > **navigatePageUp**(): `void`
 
-Defined in: [src/core/cellnavigation.ts:46](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L46)
-
 Scrolls one page up and moves the active cell accordingly.
 
 #### Returns
@@ -131,8 +117,6 @@ Scrolls one page up and moves the active cell accordingly.
 ### navigatePrev()
 
 > **navigatePrev**(): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:52](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L52)
 
 Moves the active cell to the previous focusable cell (reverse row-major order).
 
@@ -148,8 +132,6 @@ Moves the active cell to the previous focusable cell (reverse row-major order).
 
 > **navigateRight**(): `boolean`
 
-Defined in: [src/core/cellnavigation.ts:58](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L58)
-
 Moves the active cell one column to the right.
 
 #### Returns
@@ -163,8 +145,6 @@ Moves the active cell one column to the right.
 ### navigateRowEnd()
 
 > **navigateRowEnd**(): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L64)
 
 Moves the active cell to the last cell of the current row.
 
@@ -180,8 +160,6 @@ Moves the active cell to the last cell of the current row.
 
 > **navigateRowStart**(): `boolean`
 
-Defined in: [src/core/cellnavigation.ts:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L70)
-
 Moves the active cell to the first cell of the current row.
 
 #### Returns
@@ -196,8 +174,6 @@ Moves the active cell to the first cell of the current row.
 
 > **navigateTop**(): `void`
 
-Defined in: [src/core/cellnavigation.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L75)
-
 Moves the active cell to the first row of the data set.
 
 #### Returns
@@ -209,8 +185,6 @@ Moves the active cell to the first row of the data set.
 ### navigateToRow()
 
 > **navigateToRow**(`row`): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:82](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L82)
 
 Moves the active cell to the specified row, keeping the current column if possible.
 
@@ -233,8 +207,6 @@ Zero-based row index to navigate to.
 ### navigateUp()
 
 > **navigateUp**(): `boolean`
-
-Defined in: [src/core/cellnavigation.ts:88](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L88)
 
 Moves the active cell one row up.
 

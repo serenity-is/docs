@@ -2,7 +2,7 @@
 
 # Interface: EntityLocalizerOptions
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L7)
+Defined in: [src/ui/dialogs/entitylocalizer.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx)
 
 Options for the [EntityLocalizer](../classes/EntityLocalizer.md).
 
@@ -11,8 +11,6 @@ Options for the [EntityLocalizer](../classes/EntityLocalizer.md).
 ### byId()
 
 > **byId**: (`id`) => [`Fluent`](Fluent.md)
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L9)
 
 Resolves an element by id within the dialog.
 
@@ -32,8 +30,6 @@ Resolves an element by id within the dialog.
 
 > **getButton**: () => [`Fluent`](Fluent.md)
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L22)
-
 Returns the localization toggle button.
 
 #### Returns
@@ -45,8 +41,6 @@ Returns the localization toggle button.
 ### getEntity()
 
 > **getEntity**: () => `any`
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L24)
 
 Returns the current entity.
 
@@ -60,8 +54,6 @@ Returns the current entity.
 
 > **getLanguages**: () => [`LanguageList`](../type-aliases/LanguageList.md)
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L26)
-
 Returns the list of available languages.
 
 #### Returns
@@ -73,8 +65,6 @@ Returns the list of available languages.
 ### getPropertyGrid()
 
 > **getPropertyGrid**: () => [`Fluent`](Fluent.md)
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L28)
 
 Returns the property grid element.
 
@@ -88,8 +78,6 @@ Returns the property grid element.
 
 > **getToolButtons**: () => `HTMLElement`[]
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L30)
-
 Returns the toolbar button elements.
 
 #### Returns
@@ -102,8 +90,6 @@ Returns the toolbar button elements.
 
 > **idPrefix**: `string`
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L11)
-
 Id prefix used for generated elements.
 
 ***
@@ -111,8 +97,6 @@ Id prefix used for generated elements.
 ### isNew()
 
 > **isNew**: () => `boolean`
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L13)
 
 Whether the entity is new (no id).
 
@@ -125,8 +109,6 @@ Whether the entity is new (no id).
 ### mapSourceItem()?
 
 > `optional` **mapSourceItem**: (`item`) => [`PropertyItem`](PropertyItem.md)
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L20)
 
 Maps a source property item to the item used in the localization grid. The default
 returns the item as is. Return an item with `localizable: false` to skip it, or a copy
@@ -149,8 +131,6 @@ with modified permissions / insertable / updatable flags to customize editabilit
 
 > **pgOptions**: [`PropertyGridOptions`](PropertyGridOptions.md)
 
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L32)
-
 Options for the localization property grid.
 
 ***
@@ -158,8 +138,6 @@ Options for the localization property grid.
 ### retrieveLocalizations()
 
 > **retrieveLocalizations**: () => `PromiseLike`\<\{\[`languageId`: `string`\]: `any`; \}\>
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L34)
 
 Retrieves existing localizations for the entity.
 
@@ -172,8 +150,6 @@ Retrieves existing localizations for the entity.
 ### validateForm()
 
 > **validateForm**: () => `boolean`
-
-Defined in: [src/ui/dialogs/entitylocalizer.tsx:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitylocalizer.tsx#L36)
 
 Validates the main form before switching modes.
 

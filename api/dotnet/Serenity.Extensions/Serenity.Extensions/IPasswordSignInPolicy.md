@@ -15,4 +15,4 @@ public interface IPasswordSignInPolicy
 
 ## See Also
 
-* **Source:** *[IPasswordSignInPolicy.cs](https://github.com/serenity-is/Serenity/blob/768f3e85c9e24e8cb00f2510123bd87d08298854/common-features/src/extensions/Modules/Membership/PasswordSignIn/IPasswordSignInPolicy.cs)*
+* **Source:** *[IPasswordSignInPolicy.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordSignIn/IPasswordSignInPolicy.cs)*

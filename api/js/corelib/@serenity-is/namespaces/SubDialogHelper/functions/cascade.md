@@ -4,7 +4,7 @@
 
 > **cascade**(`cascadedDialog`, `ofElement`): `any`
 
-Defined in: [src/ui/helpers/subdialoghelper.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts#L80)
+Defined in: [src/ui/helpers/subdialoghelper.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts)
 
 Positions a cascaded dialog relative to the element that opened it.
 

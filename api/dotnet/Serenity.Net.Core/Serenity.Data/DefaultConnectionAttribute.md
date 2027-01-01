@@ -18,4 +18,4 @@ public class DefaultConnectionAttribute : ConnectionKeyAttribute
 ## See Also
 
 * class [ConnectionKeyAttribute](./ConnectionKeyAttribute.md)
-* **Source:** *[DefaultConnectionAttribute.cs](https://github.com/serenity-is/Serenity/blob/5a4f4fe11b63b33138eef44d2abe2d781823550d/src/core/ComponentModel/Connection/DefaultConnectionAttribute.cs)*
+* **Source:** *[DefaultConnectionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Connection/DefaultConnectionAttribute.cs)*

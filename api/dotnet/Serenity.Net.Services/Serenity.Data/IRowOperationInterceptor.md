@@ -20,4 +20,4 @@ public interface IRowOperationInterceptor
 
 ## See Also
 
-* **Source:** *[IRowOperationInterceptor.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Entity/Interceptors/IRowOperationInterceptor.cs)*
+* **Source:** *[IRowOperationInterceptor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Interceptors/IRowOperationInterceptor.cs)*

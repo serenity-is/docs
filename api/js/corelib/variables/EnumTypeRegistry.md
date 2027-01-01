@@ -4,6 +4,6 @@
 
 > `const` **EnumTypeRegistry**: `EnumTypeRegistryImpl`
 
-Defined in: [src/types/enumtyperegistry.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/enumtyperegistry.ts#L38)
+Defined in: [src/types/enumtyperegistry.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/enumtyperegistry.ts)
 
 Singleton registry for enum types (keyed by full name and optional [EnumKeyAttribute](../classes/EnumKeyAttribute.md) value).

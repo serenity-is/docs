@@ -16,4 +16,4 @@ public interface IDeleteRequestProcessorAsync : IDeleteRequestHandler
 ## See Also
 
 * interface [IDeleteRequestHandler](./IDeleteRequestHandler.md)
-* **Source:** *[IDeleteRequestProcessorAsync.cs](https://github.com/serenity-is/Serenity/blob/a8d7b8ad81c84c4caad371e2eeca49085cf8de96/src/services/RequestHandlers/Delete/IDeleteRequestProcessorAsync.cs)*
+* **Source:** *[IDeleteRequestProcessorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Delete/IDeleteRequestProcessorAsync.cs)*

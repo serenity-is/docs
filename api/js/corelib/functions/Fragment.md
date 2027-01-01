@@ -4,7 +4,7 @@
 
 > **Fragment**(`attr`): `any`
 
-Defined in: [../domwise/dist/index.d.ts:2923](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2923)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Creates a `DocumentFragment` containing the given children.
 

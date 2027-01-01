@@ -22,4 +22,4 @@ Initializes a new instance of the attribute.
 
 ## See Also
 
-* **Source:** *[AuditedAttribute.cs](https://github.com/serenity-is/Serenity/blob/2f3f3b44da07b46883e5eebd37533bb48449280e/src/services/Data/Mapping/AuditedAttribute.cs)*
+* **Source:** *[AuditedAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/AuditedAttribute.cs)*

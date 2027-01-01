@@ -4,7 +4,7 @@
 
 > **defaultNotifyOptions**: [`ToastrOptions`](../type-aliases/ToastrOptions.md)
 
-Defined in: [src/base/notify.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts#L14)
+Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 
 Default options applied to every toast notification.
 Individual calls may override these via their `options` argument.

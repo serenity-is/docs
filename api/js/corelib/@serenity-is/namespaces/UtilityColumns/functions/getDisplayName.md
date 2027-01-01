@@ -4,7 +4,7 @@
 
 > **getDisplayName**(`column`): `string`
 
-Defined in: [src/ui/helpers/utilitycolumns.tsx:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/utilitycolumns.tsx#L57)
+Defined in: [src/ui/helpers/utilitycolumns.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/utilitycolumns.tsx)
 
 Gets the text that identifies a column to the user in places like the column picker.
 For a utility column, the name is often blank, so this falls back to its tooltip,

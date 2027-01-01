@@ -52,4 +52,4 @@ public class OracleDialect : ISqlDialect
 ## See Also
 
 * interface [ISqlDialect](./ISqlDialect.md)
-* **Source:** *[OracleDialect.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Dialects/OracleDialect.cs)*
+* **Source:** *[OracleDialect.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Dialects/OracleDialect.cs)*

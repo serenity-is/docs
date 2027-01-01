@@ -28,4 +28,4 @@ Initializes a new instance of the [`PlaceholderAttribute`](./PlaceholderAttribut
 ## See Also
 
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[PlaceholderAttribute.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/src/core/ComponentModel/PropertyGrid/PlaceholderAttribute.cs)*
+* **Source:** *[PlaceholderAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/PlaceholderAttribute.cs)*

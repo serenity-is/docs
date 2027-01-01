@@ -18,4 +18,4 @@ public class TableName
 
 ## See Also
 
-* **Source:** *[TableName.cs](https://github.com/serenity-is/Serenity/blob/2a28525933e32e2024b92a826ed8ec67fa1a48e0/src/services/Data/Schema/TableName.cs)*
+* **Source:** *[TableName.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Schema/TableName.cs)*

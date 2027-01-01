@@ -2,7 +2,7 @@
 
 # Class: TimeSpanEditor\<P\>
 
-Defined in: [src/ui/editors/timeeditor.ts:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L266)
+Defined in: [src/ui/editors/timeeditor.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts)
 
 This editor is for TimeSpan fields. It uses a string value in the format "HH:mm".
 
@@ -21,8 +21,6 @@ This editor is for TimeSpan fields. It uses a string value in the format "HH:mm"
 ### Constructor
 
 > **new TimeSpanEditor**\<`P`\>(`props`): `TimeSpanEditor`\<`P`\>
-
-Defined in: [src/ui/editors/timeeditor.ts:274](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L274)
 
 Creates a time span editor.
 
@@ -48,8 +46,6 @@ Widget props.
 
 > `readonly` **domNode**: `HTMLSelectElement`
 
-Defined in: [src/ui/editors/timeeditor.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L32)
-
 The hour select element that backs the editor.
 
 #### Inherited from
@@ -61,8 +57,6 @@ The hour select element that backs the editor.
 ### idPrefix
 
 > `readonly` **idPrefix**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
 
 The id prefix used for this widget's child element ids.
 
@@ -76,8 +70,6 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **minutes**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/editors/timeeditor.ts:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L34)
-
 #### Inherited from
 
 [`TimeEditorBase`](TimeEditorBase.md).[`minutes`](TimeEditorBase.md#minutes)
@@ -87,8 +79,6 @@ Defined in: [src/ui/editors/timeeditor.ts:34](https://github.com/serenity-is/ser
 ### options
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<[`EditorProps`](../type-aliases/EditorProps.md)\<`P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
 
 The widget's options/props.
 
@@ -102,8 +92,6 @@ The widget's options/props.
 
 > `readonly` **uniqueName**: `string`
 
-Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
-
 A unique name for this widget instance, used for event namespacing.
 
 #### Inherited from
@@ -116,8 +104,6 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/timeeditor.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L268)
-
 #### Overrides
 
 [`TimeEditorBase`](TimeEditorBase.md).[`[typeInfo]`](TimeEditorBase.md#typeinfo)
@@ -127,8 +113,6 @@ Defined in: [src/ui/editors/timeeditor.ts:268](https://github.com/serenity-is/se
 ### defaultDeferInit
 
 > `static` **defaultDeferInit**: `boolean` = `false`
-
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
 
 Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
 [deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
@@ -145,8 +129,6 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
-
 #### Inherited from
 
 [`TimeEditorBase`](TimeEditorBase.md).[`isComponent`](TimeEditorBase.md#iscomponent)
@@ -158,8 +140,6 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 #### Get Signature
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
 
 Returns a Fluent(this.domNode) object
 
@@ -178,8 +158,6 @@ Returns a Fluent(this.domNode) object
 #### Get Signature
 
 > **get** **hour**(): `number`
-
-Defined in: [src/ui/editors/timeeditor.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L71)
 
 Returns the selected hour.
 
@@ -201,8 +179,6 @@ The hour value.
 
 > **get** **hourAndMin**(): `string`
 
-Defined in: [src/ui/editors/timeeditor.ts:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L103)
-
 Returns the combined time value in HH:mm format.
 
 ##### Returns
@@ -214,8 +190,6 @@ The time string, or null when empty.
 #### Set Signature
 
 > **set** **hourAndMin**(`value`): `void`
-
-Defined in: [src/ui/editors/timeeditor.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L114)
 
 Sets the combined time value in HH:mm format.
 
@@ -243,8 +217,6 @@ The time string to set.
 
 > **get** `protected` **initialized**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
-
 Whether the widget is initialized: always for one that initializes in its constructor, and for one that
 defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
 
@@ -263,8 +235,6 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 #### Get Signature
 
 > **get** **minute**(): `number`
-
-Defined in: [src/ui/editors/timeeditor.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L79)
 
 Returns the selected minute.
 
@@ -286,8 +256,6 @@ The minute value.
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
-
 Returns the widget's props/options.
 
 ##### Returns
@@ -306,8 +274,6 @@ Returns the widget's props/options.
 
 > **get** **readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/editorwidget.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L42)
-
 Returns whether the editor is read-only.
 
 ##### Returns
@@ -319,8 +285,6 @@ True when read-only.
 #### Set Signature
 
 > **set** **readOnly**(`value`): `void`
-
-Defined in: [src/ui/editors/editorwidget.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L48)
 
 Sets whether the editor is read-only.
 
@@ -346,8 +310,6 @@ Sets whether the editor is read-only.
 
 > **get** `protected` **usesDeferredInit**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
-
 Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
 
 ##### Returns
@@ -366,8 +328,6 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/timeeditor.ts:299](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L299)
-
 Returns the current time span value.
 
 ##### Returns
@@ -379,8 +339,6 @@ The value in "HH:mm" format.
 #### Set Signature
 
 > **set** **value**(`value`): `void`
-
-Defined in: [src/ui/editors/timeeditor.ts:305](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L305)
 
 Sets the time span value.
 
@@ -402,8 +360,6 @@ The time span string to set.
 
 > `protected` **addCssClass**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L223)
-
 Adds the widget's CSS class to its DOM node.
 
 #### Returns
@@ -421,8 +377,6 @@ Adds the widget's CSS class to its DOM node.
 #### Call Signature
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -453,8 +407,6 @@ A unique name for the rule, or the rule function when
 #### Call Signature
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -488,8 +440,6 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterRender**(`callback`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
-
 Queues a callback to run after the widget's contents are rendered.
 
 #### Parameters
@@ -513,8 +463,6 @@ The callback to run after rendering.
 ### byId()
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -548,8 +496,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > **change**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
-
 Registers a `change` handler on the widget's DOM node.
 
 #### Parameters
@@ -573,8 +519,6 @@ The change event handler.
 ### changeSelect2()
 
 > **changeSelect2**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -601,8 +545,6 @@ The change event handler.
 
 > `protected` **clearTime**(): `void`
 
-Defined in: [src/ui/editors/timeeditor.ts:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L125)
-
 Selects the empty option, or the first hour if there is none.
 
 #### Returns
@@ -618,8 +560,6 @@ Selects the empty option, or the first hour if there is none.
 ### deferredInit()
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
-
-Defined in: [src/ui/widgets/widget.ts:440](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L440)
 
 Does the initialization of a widget that defers it (see [isDeferredInit](Widget.md#isdeferredinit)), once, when [init](#init) or
 [initAsync](#initasync) is called after all its constructors are done. The base classes initialize what their
@@ -641,8 +581,6 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:195](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L195)
-
 Destroys the widget, removing its association with the DOM node, its CSS
 classes and its event handlers.
 
@@ -659,8 +597,6 @@ classes and its event handlers.
 ### findById()
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -694,8 +630,6 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/timeeditor.ts:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L87)
-
 Returns whether the editor is read-only.
 
 #### Returns
@@ -714,8 +648,6 @@ True when read-only.
 
 > `protected` **get\_value**(): `string`
 
-Defined in: [src/ui/editors/timeeditor.ts:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L285)
-
 Returns the current time span value.
 
 #### Returns
@@ -729,8 +661,6 @@ The value in "HH:mm" format.
 ### getCssClass()
 
 > `protected` **getCssClass**(): `string`
-
-Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
 
 Returns the CSS class(es) applied to the widget's DOM node.
 
@@ -749,8 +679,6 @@ The space-separated CSS class string.
 ### getCustomAttribute()
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -790,8 +718,6 @@ The matching attribute, or null.
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
-
 Returns the closest `.field` element containing the widget's DOM node.
 
 #### Returns
@@ -810,8 +736,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getShownValue**(): `any`
 
-Defined in: [src/ui/editors/timeeditor.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L149)
-
 Returns the value of [setShownValue](#setshownvalue), or undefined if there is none or another time is selected.
 
 #### Returns
@@ -827,8 +751,6 @@ Returns the value of [setShownValue](#setshownvalue), or undefined if there is n
 ### init()
 
 > **init**(): `this`
-
-Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
 
 Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
 later, see [initAsync](#initasync); others are initialized by their constructors already.
@@ -848,8 +770,6 @@ This widget instance.
 ### initAsync()
 
 > **initAsync**(): `Promise`\<`TimeSpanEditor`\<`P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -871,8 +791,6 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initNow**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
-
 Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
 initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
 [initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
@@ -891,8 +809,6 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > **internalRenderContents**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
-
 Renders the widget's contents and runs any queued after-render callbacks.
 
 #### Returns
@@ -908,8 +824,6 @@ Renders the widget's contents and runs any queued after-render callbacks.
 ### legacyTemplateRender()
 
 > `protected` **legacyTemplateRender**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
 
 Renders the widget from a legacy `getTemplate` string, if defined.
 
@@ -929,8 +843,6 @@ True if a legacy template was rendered.
 
 > **render**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
-
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
 this method should not be overridden. Override renderContents() instead.
@@ -949,8 +861,6 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L477)
-
 Renders the widget's contents. Override this to provide custom content.
 
 #### Returns
@@ -968,8 +878,6 @@ The rendered contents.
 ### set\_readOnly()
 
 > **set\_readOnly**(`value`): `void`
-
-Defined in: [src/ui/editors/timeeditor.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L95)
 
 Sets whether the editor is read-only.
 
@@ -995,8 +903,6 @@ True to enable read-only mode.
 
 > `protected` **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/timeeditor.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L291)
-
 Sets the time span value.
 
 #### Parameters
@@ -1016,8 +922,6 @@ The time span value to set.
 ### setShownValue()
 
 > `protected` **setShownValue**(`value`): `void`
-
-Defined in: [src/ui/editors/timeeditor.ts:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L144)
 
 Remembers a value the hour and minute can't tell, which [getShownValue](#getshownvalue) returns until another time is selected.
 
@@ -1040,8 +944,6 @@ Remembers a value the hour and minute can't tell, which [getShownValue](#getshow
 ### showTime()
 
 > `protected` **showTime**(`hour`, `minute`): `void`
-
-Defined in: [src/ui/editors/timeeditor.ts:136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L136)
 
 Selects an hour and minute, and adds the ones that are not in the lists, e.g. 16:33 for an interval of 5 minutes, as the
 record would lose its value otherwise.
@@ -1069,8 +971,6 @@ record would lose its value otherwise.
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -1115,8 +1015,6 @@ The continuation invoked with the result.
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
 
-Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
-
 Returns an id prefix helper for resolving child element ids.
 
 #### Returns
@@ -1134,8 +1032,6 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 ### create()
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -1174,8 +1070,6 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLElement`
 
-Defined in: [src/ui/editors/timeeditor.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L30)
-
 Creates the default select element for the time editor.
 
 #### Returns
@@ -1193,8 +1087,6 @@ The hour select element.
 ### getWidgetName()
 
 > `static` **getWidgetName**(`type`): `string`
-
-Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -1221,8 +1113,6 @@ The widget name.
 ### isDeferredInit()
 
 > `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
 
 Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
 [initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
@@ -1258,8 +1148,6 @@ only for a class whose own attribute says `"optional"`.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -1298,8 +1186,6 @@ The class type info.
 ### registerEditor()
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
 
 Registers this type as an editor with the given type name.
 

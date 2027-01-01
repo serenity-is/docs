@@ -4,4 +4,4 @@
 
 > `const` **ColumnPickerDialogTexts**: *typeof* `ColumnPickerDialog` = `textsProxy.Controls.ColumnPickerDialog`
 
-Defined in: [src/base/texts/webtexts.ts:338](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L338)
+Defined in: [src/base/texts/webtexts.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts)

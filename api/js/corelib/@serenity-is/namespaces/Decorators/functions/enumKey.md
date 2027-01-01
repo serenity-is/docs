@@ -4,7 +4,7 @@
 
 > **enumKey**(`value`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L82)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Attaches an [EnumKeyAttribute](../../../../classes/EnumKeyAttribute.md) to an enum.
 

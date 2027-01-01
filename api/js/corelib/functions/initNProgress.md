@@ -4,7 +4,7 @@
 
 > **initNProgress**(`nprogress?`): `boolean`
 
-Defined in: [src/compat/init-global-mappings.ts:206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts#L206)
+Defined in: [src/compat/init-global-mappings.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts)
 
 Wires NProgress to global `ajaxStart`/`ajaxStop` events (via [Fluent](Fluent.md)).
 

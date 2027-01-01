@@ -18,4 +18,4 @@ public class PermissionGrantListResponse : ServiceResponse
 ## See Also
 
 * class [ServiceResponse](../../Serenity.Net.Services/Serenity.Services/ServiceResponse.md)
-* **Source:** *[PermissionGrantListResponse.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/PermissionGrantListResponse.cs)*
+* **Source:** *[PermissionGrantListResponse.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/PermissionGrantListResponse.cs)*

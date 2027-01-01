@@ -2,7 +2,7 @@
 
 # Class: DeferInitAttribute
 
-Defined in: [src/types/attributes.ts:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L123)
+Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
 Sets whether a widget class defers its initialization to `deferredInit()`, which runs once all its constructors are
 done and may wait, instead of doing it in its constructor, see Widget.isDeferredInit.
@@ -27,8 +27,6 @@ that is not registered can add it with `static { addCustomAttribute(this, Attrib
 ### Constructor
 
 > **new DeferInitAttribute**(`value`): `DeferInitAttribute`
-
-Defined in: [src/types/attributes.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L131)
 
 Creates a new DeferInitAttribute.
 
@@ -55,8 +53,6 @@ to `true`.
 
 > **value**: `boolean` \| `"optional"` = `true`
 
-Defined in: [src/types/attributes.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L131)
-
 Whether the class defers its initialization, or `"optional"` when it supports both. Defaults
 to `true`.
 
@@ -65,8 +61,6 @@ to `true`.
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/types/attributes.ts:124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L124)
 
 #### Overrides
 

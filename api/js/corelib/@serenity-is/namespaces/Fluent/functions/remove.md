@@ -4,7 +4,7 @@
 
 > **remove**(`element`): `void`
 
-Defined in: [src/base/fluent.ts:697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L697)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Removes the element from the DOM, clearing Fluent event handlers and firing `disposing` notifications for the element and its descendants.
 

@@ -4,7 +4,7 @@
 
 > **count**\<`TItem`\>(`array`, `predicate`): `number`
 
-Defined in: [src/compat/arrays-compat.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L23)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Counts elements that satisfy the predicate.
 

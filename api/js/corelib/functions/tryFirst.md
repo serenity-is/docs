@@ -4,7 +4,7 @@
 
 > **tryFirst**\<`TItem`\>(`array`, `predicate`): `TItem`
 
-Defined in: [src/compat/arrays-compat.ts:236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L236)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Returns the first element satisfying the predicate, or `undefined` if none matches (LINQ `FirstOrDefault`).
 

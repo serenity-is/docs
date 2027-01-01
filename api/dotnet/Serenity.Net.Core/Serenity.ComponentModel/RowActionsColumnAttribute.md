@@ -19,4 +19,4 @@ public class RowActionsColumnAttribute : Attribute, IIntrinsicPropertyAttributeP
 ## See Also
 
 * interface [IIntrinsicPropertyAttributeProvider](../Serenity.Reflection/IIntrinsicPropertyAttributeProvider.md)
-* **Source:** *[RowActionsColumnAttribute.cs](https://github.com/serenity-is/Serenity/blob/9655de582f30c04635fddf7c9c8ee6114db6b40e/src/core/ComponentModel/Columns/RowActionsColumnAttribute.cs)*
+* **Source:** *[RowActionsColumnAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/RowActionsColumnAttribute.cs)*

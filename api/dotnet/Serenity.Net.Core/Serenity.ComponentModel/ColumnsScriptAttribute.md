@@ -25,4 +25,4 @@ public sealed class ColumnsScriptAttribute : Attribute, IPropertyItemsTextPrefix
 ## See Also
 
 * interface [IPropertyItemsTextPrefixProvider](../Serenity.Abstractions/IPropertyItemsTextPrefixProvider.md)
-* **Source:** *[ColumnsScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/a4842a60049901fa3af24426a1275a3c6a3ee6c3/src/core/ComponentModel/Extensibility/ColumnsScriptAttribute.cs)*
+* **Source:** *[ColumnsScriptAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Extensibility/ColumnsScriptAttribute.cs)*

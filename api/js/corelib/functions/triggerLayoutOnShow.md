@@ -4,7 +4,7 @@
 
 > **triggerLayoutOnShow**(`element`): `void`
 
-Defined in: [src/compat/layout.ts:282](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L282)
+Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts)
 
 Triggers a `layout` event each time the element becomes visible.
 

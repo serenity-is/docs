@@ -26,4 +26,4 @@ Set [`CheckBeforeSave`](./UniqueConstraintAttribute/CheckBeforeSave.md) to `fals
 
 ## See Also
 
-* **Source:** *[UniqueConstraintAttribute.cs](https://github.com/serenity-is/Serenity/blob/129785379640a01aa65d383053b7eb95a1f6890d/src/services/Data/Mapping/UniqueConstraintAttribute.cs)*
+* **Source:** *[UniqueConstraintAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/UniqueConstraintAttribute.cs)*

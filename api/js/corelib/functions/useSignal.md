@@ -4,7 +4,7 @@
 
 > **useSignal**\<`T`\>(`initialValue`): [`Signal`](../interfaces/Signal.md)\<`T`\>
 
-Defined in: [../domwise/dist/index.d.ts:3398](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3398)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Creates a writable signal with the given initial value.
 Convenience wrapper around [signal](../variables/signal.md).

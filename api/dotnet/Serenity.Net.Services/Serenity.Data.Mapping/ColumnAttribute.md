@@ -17,4 +17,4 @@ public class ColumnAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[ColumnAttribute.cs](https://github.com/serenity-is/Serenity/blob/58a96041936e2723b36180dfb2dcaa910540d074/src/services/Data/Mapping/ColumnAttribute.cs)*
+* **Source:** *[ColumnAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/ColumnAttribute.cs)*

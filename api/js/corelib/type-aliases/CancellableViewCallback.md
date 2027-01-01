@@ -4,7 +4,7 @@
 
 > **CancellableViewCallback**\<`TItem`\> = (`view`) => `boolean` \| `void`
 
-Defined in: [src/slick/iremoteview.ts:368](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L368)
+Defined in: [src/slick/iremoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts)
 
 Callback function that can cancel a view operation
 

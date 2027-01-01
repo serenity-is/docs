@@ -4,7 +4,7 @@
 
 > `const` **commonIcons**: [`CommonIcons`](../interfaces/CommonIcons.md)
 
-Defined in: [src/base/icons.ts:364](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L364)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 The CSS classes of the icons the framework uses for the purposes shared between its widgets and pages. They are
 read when something renders, so an application can replace an icon everywhere at once in its script

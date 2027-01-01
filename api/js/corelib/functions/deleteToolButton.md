@@ -4,7 +4,7 @@
 
 > **deleteToolButton**(`opt?`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L111)
+Defined in: [src/ui/dialogs/entitytoolbuttons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx)
 
 Creates a toolbar button that deletes the entity.
 

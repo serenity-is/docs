@@ -4,6 +4,6 @@
 
 > `const` **SuccessTitle**: `string`
 
-Defined in: [src/base/dialogs.tsx:970](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L970)
+Defined in: [src/base/dialogs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx)
 
 Title for success dialogs.

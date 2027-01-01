@@ -17,4 +17,4 @@ public class HandleControllerExceptionAttribute : ExceptionFilterAttribute
 
 ## See Also
 
-* **Source:** *[HandleControllerExceptionAttribute.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Filters/HandleControllerExceptionAttribute.cs)*
+* **Source:** *[HandleControllerExceptionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Filters/HandleControllerExceptionAttribute.cs)*

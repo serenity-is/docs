@@ -16,4 +16,4 @@ public static class LabelPlacements
 
 ## See Also
 
-* **Source:** *[LabelPlacements.cs](https://github.com/serenity-is/Serenity/blob/2fc7635689c95c42a9a1cf9f1ced37dfcffefed5/src/core/ComponentModel/PropertyGrid/Layout/LabelPlacements.cs)*
+* **Source:** *[LabelPlacements.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/Layout/LabelPlacements.cs)*

@@ -13,4 +13,4 @@ All retrieve behaviors should implement either [`IRetrieveBehaviorSync`](./IRetr
 
 ## See Also
 
-* **Source:** *[IRetrieveBehavior.cs](https://github.com/serenity-is/Serenity/blob/aa5433b74475d7a249a3550344ee8ccea8e5a8eb/src/services/RequestHandlers/Retrieve/IRetrieveBehavior.cs)*
+* **Source:** *[IRetrieveBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Retrieve/IRetrieveBehavior.cs)*

@@ -20,4 +20,4 @@ public class LocalizablePropertyProcessor : PropertyProcessor
 ## See Also
 
 * class [PropertyProcessor](./PropertyProcessor.md)
-* **Source:** *[LocalizablePropertyProcessor.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/services/RequestHandlers/IntegratedFeatures/Localization/LocalizablePropertyProcessor.cs)*
+* **Source:** *[LocalizablePropertyProcessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/Localization/LocalizablePropertyProcessor.cs)*

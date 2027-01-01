@@ -4,7 +4,7 @@
 
 > **AsyncPostCleanup**\<`TItem`\> = (`cellNode`, `row?`, `column?`) => `void`
 
-Defined in: [src/core/formatting.ts:161](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L161)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Cleanup counterpart to [AsyncPostRender](AsyncPostRender.md); invoked before the cell node is removed.
 

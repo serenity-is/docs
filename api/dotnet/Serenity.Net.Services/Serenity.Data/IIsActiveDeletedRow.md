@@ -14,4 +14,4 @@ Because the deleted value (`-1`) is stored in the same column as the active (`1`
 ## See Also
 
 * interface [IIsActiveRow](./IIsActiveRow.md)
-* **Source:** *[IIsActiveDeletedRow.cs](https://github.com/serenity-is/Serenity/blob/199b7985edf2a6725f2b409095cec74fcb9cb0a8/src/services/Entity/Contracts/IIsActiveDeletedRow.cs)*
+* **Source:** *[IIsActiveDeletedRow.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Contracts/IIsActiveDeletedRow.cs)*

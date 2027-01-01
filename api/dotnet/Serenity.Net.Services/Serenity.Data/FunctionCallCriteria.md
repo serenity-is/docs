@@ -37,4 +37,4 @@ Function-call criteria can be rendered to SQL and represented in criteria JSON. 
 ## See Also
 
 * class [BaseCriteria](./BaseCriteria.md)
-* **Source:** *[FunctionCallCriteria.cs](https://github.com/serenity-is/Serenity/blob/f3eca49ad489958e462afe254d2a02ea3b61aa6e/src/services/Data/Criteria/FunctionCallCriteria.cs)*
+* **Source:** *[FunctionCallCriteria.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/FunctionCallCriteria.cs)*

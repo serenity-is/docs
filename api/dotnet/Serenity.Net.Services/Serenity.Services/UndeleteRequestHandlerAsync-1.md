@@ -33,4 +33,4 @@ Initializes a new instance of the class.
 * interface [IUndeleteHandlerAsync&lt;TRow&gt;](./IUndeleteHandlerAsync-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
-* **Source:** *[UndeleteRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/574b0f91eebdcc8cdd7f9af77f617c5cf3fc4aec/src/services/RequestHandlers/Undelete/UndeleteRequestHandlerAsyncT.cs)*
+* **Source:** *[UndeleteRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Undelete/UndeleteRequestHandlerAsyncT.cs)*

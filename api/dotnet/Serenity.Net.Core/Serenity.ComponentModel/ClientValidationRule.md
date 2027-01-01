@@ -19,4 +19,4 @@ public class ClientValidationRule
 
 ## See Also
 
-* **Source:** *[ClientValidationRule.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ClientValidationRule.cs)*
+* **Source:** *[ClientValidationRule.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Validation/ClientValidationRule.cs)*

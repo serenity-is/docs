@@ -19,4 +19,4 @@ It is called once for a request, after all other methods of the behaviors, also 
 
 ## See Also
 
-* **Source:** *[IRequestEndBehavior.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/src/services/RequestHandlers/Behavior/IRequestEndBehavior.cs)*
+* **Source:** *[IRequestEndBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Behavior/IRequestEndBehavior.cs)*

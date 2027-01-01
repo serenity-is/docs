@@ -15,4 +15,4 @@ public static class QuickFilterBarTexts
 
 ## See Also
 
-* **Source:** *[QuickFilterBarTexts.cs](https://github.com/serenity-is/Serenity/blob/fe7652eca1aa5e441a755f989050d264af4967e9/src/web/texts/QuickFilterBarTexts.cs)*
+* **Source:** *[QuickFilterBarTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/QuickFilterBarTexts.cs)*

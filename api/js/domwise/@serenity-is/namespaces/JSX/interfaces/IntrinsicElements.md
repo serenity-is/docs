@@ -2,7 +2,7 @@
 
 # Interface: IntrinsicElements
 
-Defined in: [types/jsx-namespace.d.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts#L84)
+Defined in: [types/jsx-namespace.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-namespace.d.ts)
 
 Augment to declare custom HTML element tag/type mappings.
 
@@ -16,8 +16,6 @@ Augment to declare custom HTML element tag/type mappings.
 
 > **a**: `AnchorHTMLAttributes`\<`HTMLAnchorElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2181](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2181)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.a`
@@ -27,8 +25,6 @@ Defined in: [types/jsx-elements.d.ts:2181](https://github.com/serenity-is/sereni
 ### abbr
 
 > **abbr**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2182](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2182)
 
 #### Inherited from
 
@@ -40,8 +36,6 @@ Defined in: [types/jsx-elements.d.ts:2182](https://github.com/serenity-is/sereni
 
 > **address**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2183](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2183)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.address`
@@ -51,8 +45,6 @@ Defined in: [types/jsx-elements.d.ts:2183](https://github.com/serenity-is/sereni
 ### animate
 
 > **animate**: `AnimateSVGAttributes`\<`SVGAnimateElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2309](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2309)
 
 #### Inherited from
 
@@ -64,8 +56,6 @@ Defined in: [types/jsx-elements.d.ts:2309](https://github.com/serenity-is/sereni
 
 > **animateMotion**: `AnimateMotionSVGAttributes`\<`SVGAnimateMotionElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2310](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2310)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.animateMotion`
@@ -75,8 +65,6 @@ Defined in: [types/jsx-elements.d.ts:2310](https://github.com/serenity-is/sereni
 ### animateTransform
 
 > **animateTransform**: `AnimateTransformSVGAttributes`\<`SVGAnimateTransformElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2311](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2311)
 
 #### Inherited from
 
@@ -88,8 +76,6 @@ Defined in: [types/jsx-elements.d.ts:2311](https://github.com/serenity-is/sereni
 
 > **annotation**: `MathMLAnnotationElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2371](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2371)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.annotation`
@@ -99,8 +85,6 @@ Defined in: [types/jsx-elements.d.ts:2371](https://github.com/serenity-is/sereni
 ### annotation-xml
 
 > **annotation-xml**: `MathMLAnnotationXmlElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2372](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2372)
 
 #### Inherited from
 
@@ -112,8 +96,6 @@ Defined in: [types/jsx-elements.d.ts:2372](https://github.com/serenity-is/sereni
 
 > **area**: `AreaHTMLAttributes`\<`HTMLAreaElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2184](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2184)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.area`
@@ -123,8 +105,6 @@ Defined in: [types/jsx-elements.d.ts:2184](https://github.com/serenity-is/sereni
 ### article
 
 > **article**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2185](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2185)
 
 #### Inherited from
 
@@ -136,8 +116,6 @@ Defined in: [types/jsx-elements.d.ts:2185](https://github.com/serenity-is/sereni
 
 > **aside**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2186](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2186)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.aside`
@@ -147,8 +125,6 @@ Defined in: [types/jsx-elements.d.ts:2186](https://github.com/serenity-is/sereni
 ### audio
 
 > **audio**: `AudioHTMLAttributes`\<`HTMLAudioElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2187](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2187)
 
 #### Inherited from
 
@@ -160,8 +136,6 @@ Defined in: [types/jsx-elements.d.ts:2187](https://github.com/serenity-is/sereni
 
 > **b**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2188](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2188)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.b`
@@ -171,8 +145,6 @@ Defined in: [types/jsx-elements.d.ts:2188](https://github.com/serenity-is/sereni
 ### base
 
 > **base**: `BaseHTMLAttributes`\<`HTMLBaseElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2189](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2189)
 
 #### Inherited from
 
@@ -184,8 +156,6 @@ Defined in: [types/jsx-elements.d.ts:2189](https://github.com/serenity-is/sereni
 
 > **bdi**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2190](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2190)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.bdi`
@@ -195,8 +165,6 @@ Defined in: [types/jsx-elements.d.ts:2190](https://github.com/serenity-is/sereni
 ### bdo
 
 > **bdo**: `BdoHTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2191](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2191)
 
 #### Inherited from
 
@@ -208,8 +176,6 @@ Defined in: [types/jsx-elements.d.ts:2191](https://github.com/serenity-is/sereni
 
 > **blockquote**: `BlockquoteHTMLAttributes`\<`HTMLQuoteElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2192](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2192)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.blockquote`
@@ -219,8 +185,6 @@ Defined in: [types/jsx-elements.d.ts:2192](https://github.com/serenity-is/sereni
 ### body
 
 > **body**: `BodyHTMLAttributes`\<`HTMLBodyElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2193](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2193)
 
 #### Inherited from
 
@@ -232,8 +196,6 @@ Defined in: [types/jsx-elements.d.ts:2193](https://github.com/serenity-is/sereni
 
 > **br**: `HTMLAttributes`\<`HTMLBRElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2194](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2194)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.br`
@@ -243,8 +205,6 @@ Defined in: [types/jsx-elements.d.ts:2194](https://github.com/serenity-is/sereni
 ### button
 
 > **button**: `ButtonHTMLAttributes`\<`HTMLButtonElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2195](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2195)
 
 #### Inherited from
 
@@ -256,8 +216,6 @@ Defined in: [types/jsx-elements.d.ts:2195](https://github.com/serenity-is/sereni
 
 > **canvas**: `CanvasHTMLAttributes`\<`HTMLCanvasElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2196](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2196)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.canvas`
@@ -267,8 +225,6 @@ Defined in: [types/jsx-elements.d.ts:2196](https://github.com/serenity-is/sereni
 ### caption
 
 > **caption**: `CaptionHTMLAttributes`\<`HTMLTableCaptionElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2197](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2197)
 
 #### Inherited from
 
@@ -280,8 +236,6 @@ Defined in: [types/jsx-elements.d.ts:2197](https://github.com/serenity-is/sereni
 
 > **circle**: `CircleSVGAttributes`\<`SVGCircleElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2312](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2312)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.circle`
@@ -291,8 +245,6 @@ Defined in: [types/jsx-elements.d.ts:2312](https://github.com/serenity-is/sereni
 ### cite
 
 > **cite**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2198](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2198)
 
 #### Inherited from
 
@@ -304,8 +256,6 @@ Defined in: [types/jsx-elements.d.ts:2198](https://github.com/serenity-is/sereni
 
 > **clipPath**: `ClipPathSVGAttributes`\<`SVGClipPathElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2313](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2313)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.clipPath`
@@ -315,8 +265,6 @@ Defined in: [types/jsx-elements.d.ts:2313](https://github.com/serenity-is/sereni
 ### code
 
 > **code**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2199](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2199)
 
 #### Inherited from
 
@@ -328,8 +276,6 @@ Defined in: [types/jsx-elements.d.ts:2199](https://github.com/serenity-is/sereni
 
 > **col**: `ColHTMLAttributes`\<`HTMLTableColElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2200](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2200)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.col`
@@ -339,8 +285,6 @@ Defined in: [types/jsx-elements.d.ts:2200](https://github.com/serenity-is/sereni
 ### colgroup
 
 > **colgroup**: `ColgroupHTMLAttributes`\<`HTMLTableColElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2201](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2201)
 
 #### Inherited from
 
@@ -352,8 +296,6 @@ Defined in: [types/jsx-elements.d.ts:2201](https://github.com/serenity-is/sereni
 
 > **data**: `DataHTMLAttributes`\<`HTMLDataElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2202](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2202)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.data`
@@ -363,8 +305,6 @@ Defined in: [types/jsx-elements.d.ts:2202](https://github.com/serenity-is/sereni
 ### datalist
 
 > **datalist**: `HTMLAttributes`\<`HTMLDataListElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2203](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2203)
 
 #### Inherited from
 
@@ -376,8 +316,6 @@ Defined in: [types/jsx-elements.d.ts:2203](https://github.com/serenity-is/sereni
 
 > **dd**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2204](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2204)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.dd`
@@ -387,8 +325,6 @@ Defined in: [types/jsx-elements.d.ts:2204](https://github.com/serenity-is/sereni
 ### defs
 
 > **defs**: `DefsSVGAttributes`\<`SVGDefsElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2314](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2314)
 
 #### Inherited from
 
@@ -400,8 +336,6 @@ Defined in: [types/jsx-elements.d.ts:2314](https://github.com/serenity-is/sereni
 
 > **del**: `ModHTMLAttributes`\<`HTMLModElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2205](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2205)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.del`
@@ -411,8 +345,6 @@ Defined in: [types/jsx-elements.d.ts:2205](https://github.com/serenity-is/sereni
 ### desc
 
 > **desc**: `DescSVGAttributes`\<`SVGDescElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2315](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2315)
 
 #### Inherited from
 
@@ -424,8 +356,6 @@ Defined in: [types/jsx-elements.d.ts:2315](https://github.com/serenity-is/sereni
 
 > **details**: `DetailsHtmlAttributes`\<`HTMLDetailsElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2206](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2206)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.details`
@@ -435,8 +365,6 @@ Defined in: [types/jsx-elements.d.ts:2206](https://github.com/serenity-is/sereni
 ### dfn
 
 > **dfn**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2207](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2207)
 
 #### Inherited from
 
@@ -448,8 +376,6 @@ Defined in: [types/jsx-elements.d.ts:2207](https://github.com/serenity-is/sereni
 
 > **dialog**: `DialogHtmlAttributes`\<`HTMLDialogElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2208](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2208)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.dialog`
@@ -459,8 +385,6 @@ Defined in: [types/jsx-elements.d.ts:2208](https://github.com/serenity-is/sereni
 ### div
 
 > **div**: `HTMLAttributes`\<`HTMLDivElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2209](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2209)
 
 #### Inherited from
 
@@ -472,8 +396,6 @@ Defined in: [types/jsx-elements.d.ts:2209](https://github.com/serenity-is/sereni
 
 > **dl**: `HTMLAttributes`\<`HTMLDListElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2210](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2210)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.dl`
@@ -483,8 +405,6 @@ Defined in: [types/jsx-elements.d.ts:2210](https://github.com/serenity-is/sereni
 ### dt
 
 > **dt**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2211](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2211)
 
 #### Inherited from
 
@@ -496,8 +416,6 @@ Defined in: [types/jsx-elements.d.ts:2211](https://github.com/serenity-is/sereni
 
 > **ellipse**: `EllipseSVGAttributes`\<`SVGEllipseElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2316](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2316)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ellipse`
@@ -507,8 +425,6 @@ Defined in: [types/jsx-elements.d.ts:2316](https://github.com/serenity-is/sereni
 ### em
 
 > **em**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2212](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2212)
 
 #### Inherited from
 
@@ -520,8 +436,6 @@ Defined in: [types/jsx-elements.d.ts:2212](https://github.com/serenity-is/sereni
 
 > **embed**: `EmbedHTMLAttributes`\<`HTMLEmbedElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2213](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2213)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.embed`
@@ -531,8 +445,6 @@ Defined in: [types/jsx-elements.d.ts:2213](https://github.com/serenity-is/sereni
 ### feBlend
 
 > **feBlend**: `FeBlendSVGAttributes`\<`SVGFEBlendElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2317](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2317)
 
 #### Inherited from
 
@@ -544,8 +456,6 @@ Defined in: [types/jsx-elements.d.ts:2317](https://github.com/serenity-is/sereni
 
 > **feColorMatrix**: `FeColorMatrixSVGAttributes`\<`SVGFEColorMatrixElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2318](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2318)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feColorMatrix`
@@ -555,8 +465,6 @@ Defined in: [types/jsx-elements.d.ts:2318](https://github.com/serenity-is/sereni
 ### feComponentTransfer
 
 > **feComponentTransfer**: `FeComponentTransferSVGAttributes`\<`SVGFEComponentTransferElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2319](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2319)
 
 #### Inherited from
 
@@ -568,8 +476,6 @@ Defined in: [types/jsx-elements.d.ts:2319](https://github.com/serenity-is/sereni
 
 > **feComposite**: `FeCompositeSVGAttributes`\<`SVGFECompositeElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2320](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2320)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feComposite`
@@ -579,8 +485,6 @@ Defined in: [types/jsx-elements.d.ts:2320](https://github.com/serenity-is/sereni
 ### feConvolveMatrix
 
 > **feConvolveMatrix**: `FeConvolveMatrixSVGAttributes`\<`SVGFEConvolveMatrixElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2321](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2321)
 
 #### Inherited from
 
@@ -592,8 +496,6 @@ Defined in: [types/jsx-elements.d.ts:2321](https://github.com/serenity-is/sereni
 
 > **feDiffuseLighting**: `FeDiffuseLightingSVGAttributes`\<`SVGFEDiffuseLightingElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2322](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2322)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feDiffuseLighting`
@@ -603,8 +505,6 @@ Defined in: [types/jsx-elements.d.ts:2322](https://github.com/serenity-is/sereni
 ### feDisplacementMap
 
 > **feDisplacementMap**: `FeDisplacementMapSVGAttributes`\<`SVGFEDisplacementMapElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2323](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2323)
 
 #### Inherited from
 
@@ -616,8 +516,6 @@ Defined in: [types/jsx-elements.d.ts:2323](https://github.com/serenity-is/sereni
 
 > **feDistantLight**: `FeDistantLightSVGAttributes`\<`SVGFEDistantLightElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2324](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2324)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feDistantLight`
@@ -627,8 +525,6 @@ Defined in: [types/jsx-elements.d.ts:2324](https://github.com/serenity-is/sereni
 ### feDropShadow
 
 > **feDropShadow**: `FeDropShadowSVGAttributes`\<`SVGFEDropShadowElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2325](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2325)
 
 #### Inherited from
 
@@ -640,8 +536,6 @@ Defined in: [types/jsx-elements.d.ts:2325](https://github.com/serenity-is/sereni
 
 > **feFlood**: `FeFloodSVGAttributes`\<`SVGFEFloodElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2326](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2326)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feFlood`
@@ -651,8 +545,6 @@ Defined in: [types/jsx-elements.d.ts:2326](https://github.com/serenity-is/sereni
 ### feFuncA
 
 > **feFuncA**: `FeFuncSVGAttributes`\<`SVGFEFuncAElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2327](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2327)
 
 #### Inherited from
 
@@ -664,8 +556,6 @@ Defined in: [types/jsx-elements.d.ts:2327](https://github.com/serenity-is/sereni
 
 > **feFuncB**: `FeFuncSVGAttributes`\<`SVGFEFuncBElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2328](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2328)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feFuncB`
@@ -675,8 +565,6 @@ Defined in: [types/jsx-elements.d.ts:2328](https://github.com/serenity-is/sereni
 ### feFuncG
 
 > **feFuncG**: `FeFuncSVGAttributes`\<`SVGFEFuncGElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2329](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2329)
 
 #### Inherited from
 
@@ -688,8 +576,6 @@ Defined in: [types/jsx-elements.d.ts:2329](https://github.com/serenity-is/sereni
 
 > **feFuncR**: `FeFuncSVGAttributes`\<`SVGFEFuncRElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2330](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2330)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feFuncR`
@@ -699,8 +585,6 @@ Defined in: [types/jsx-elements.d.ts:2330](https://github.com/serenity-is/sereni
 ### feGaussianBlur
 
 > **feGaussianBlur**: `FeGaussianBlurSVGAttributes`\<`SVGFEGaussianBlurElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2331](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2331)
 
 #### Inherited from
 
@@ -712,8 +596,6 @@ Defined in: [types/jsx-elements.d.ts:2331](https://github.com/serenity-is/sereni
 
 > **feImage**: `FeImageSVGAttributes`\<`SVGFEImageElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2332](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2332)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feImage`
@@ -723,8 +605,6 @@ Defined in: [types/jsx-elements.d.ts:2332](https://github.com/serenity-is/sereni
 ### feMerge
 
 > **feMerge**: `FeMergeSVGAttributes`\<`SVGFEMergeElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2333](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2333)
 
 #### Inherited from
 
@@ -736,8 +616,6 @@ Defined in: [types/jsx-elements.d.ts:2333](https://github.com/serenity-is/sereni
 
 > **feMergeNode**: `FeMergeNodeSVGAttributes`\<`SVGFEMergeNodeElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2334](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2334)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feMergeNode`
@@ -747,8 +625,6 @@ Defined in: [types/jsx-elements.d.ts:2334](https://github.com/serenity-is/sereni
 ### feMorphology
 
 > **feMorphology**: `FeMorphologySVGAttributes`\<`SVGFEMorphologyElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2335](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2335)
 
 #### Inherited from
 
@@ -760,8 +636,6 @@ Defined in: [types/jsx-elements.d.ts:2335](https://github.com/serenity-is/sereni
 
 > **feOffset**: `FeOffsetSVGAttributes`\<`SVGFEOffsetElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2336](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2336)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feOffset`
@@ -771,8 +645,6 @@ Defined in: [types/jsx-elements.d.ts:2336](https://github.com/serenity-is/sereni
 ### fePointLight
 
 > **fePointLight**: `FePointLightSVGAttributes`\<`SVGFEPointLightElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2337](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2337)
 
 #### Inherited from
 
@@ -784,8 +656,6 @@ Defined in: [types/jsx-elements.d.ts:2337](https://github.com/serenity-is/sereni
 
 > **feSpecularLighting**: `FeSpecularLightingSVGAttributes`\<`SVGFESpecularLightingElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2338](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2338)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feSpecularLighting`
@@ -795,8 +665,6 @@ Defined in: [types/jsx-elements.d.ts:2338](https://github.com/serenity-is/sereni
 ### feSpotLight
 
 > **feSpotLight**: `FeSpotLightSVGAttributes`\<`SVGFESpotLightElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2339](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2339)
 
 #### Inherited from
 
@@ -808,8 +676,6 @@ Defined in: [types/jsx-elements.d.ts:2339](https://github.com/serenity-is/sereni
 
 > **feTile**: `FeTileSVGAttributes`\<`SVGFETileElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2340](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2340)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feTile`
@@ -819,8 +685,6 @@ Defined in: [types/jsx-elements.d.ts:2340](https://github.com/serenity-is/sereni
 ### feTurbulence
 
 > **feTurbulence**: `FeTurbulanceSVGAttributes`\<`SVGFETurbulenceElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2341](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2341)
 
 #### Inherited from
 
@@ -832,8 +696,6 @@ Defined in: [types/jsx-elements.d.ts:2341](https://github.com/serenity-is/sereni
 
 > **fieldset**: `FieldsetHTMLAttributes`\<`HTMLFieldSetElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2214](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2214)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.fieldset`
@@ -843,8 +705,6 @@ Defined in: [types/jsx-elements.d.ts:2214](https://github.com/serenity-is/sereni
 ### figcaption
 
 > **figcaption**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2215](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2215)
 
 #### Inherited from
 
@@ -856,8 +716,6 @@ Defined in: [types/jsx-elements.d.ts:2215](https://github.com/serenity-is/sereni
 
 > **figure**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2216](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2216)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.figure`
@@ -867,8 +725,6 @@ Defined in: [types/jsx-elements.d.ts:2216](https://github.com/serenity-is/sereni
 ### filter
 
 > **filter**: `FilterSVGAttributes`\<`SVGFilterElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2342](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2342)
 
 #### Inherited from
 
@@ -880,8 +736,6 @@ Defined in: [types/jsx-elements.d.ts:2342](https://github.com/serenity-is/sereni
 
 > **footer**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2217](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2217)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.footer`
@@ -891,8 +745,6 @@ Defined in: [types/jsx-elements.d.ts:2217](https://github.com/serenity-is/sereni
 ### foreignObject
 
 > **foreignObject**: `ForeignObjectSVGAttributes`\<`SVGForeignObjectElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2343](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2343)
 
 #### Inherited from
 
@@ -904,8 +756,6 @@ Defined in: [types/jsx-elements.d.ts:2343](https://github.com/serenity-is/sereni
 
 > **form**: `FormHTMLAttributes`\<`HTMLFormElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2218](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2218)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.form`
@@ -915,8 +765,6 @@ Defined in: [types/jsx-elements.d.ts:2218](https://github.com/serenity-is/sereni
 ### g
 
 > **g**: `GSVGAttributes`\<`SVGGElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2344](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2344)
 
 #### Inherited from
 
@@ -928,8 +776,6 @@ Defined in: [types/jsx-elements.d.ts:2344](https://github.com/serenity-is/sereni
 
 > **h1**: `HTMLAttributes`\<`HTMLHeadingElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2219](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2219)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.h1`
@@ -939,8 +785,6 @@ Defined in: [types/jsx-elements.d.ts:2219](https://github.com/serenity-is/sereni
 ### h2
 
 > **h2**: `HTMLAttributes`\<`HTMLHeadingElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2220](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2220)
 
 #### Inherited from
 
@@ -952,8 +796,6 @@ Defined in: [types/jsx-elements.d.ts:2220](https://github.com/serenity-is/sereni
 
 > **h3**: `HTMLAttributes`\<`HTMLHeadingElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2221](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2221)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.h3`
@@ -963,8 +805,6 @@ Defined in: [types/jsx-elements.d.ts:2221](https://github.com/serenity-is/sereni
 ### h4
 
 > **h4**: `HTMLAttributes`\<`HTMLHeadingElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2222](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2222)
 
 #### Inherited from
 
@@ -976,8 +816,6 @@ Defined in: [types/jsx-elements.d.ts:2222](https://github.com/serenity-is/sereni
 
 > **h5**: `HTMLAttributes`\<`HTMLHeadingElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2223](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2223)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.h5`
@@ -987,8 +825,6 @@ Defined in: [types/jsx-elements.d.ts:2223](https://github.com/serenity-is/sereni
 ### h6
 
 > **h6**: `HTMLAttributes`\<`HTMLHeadingElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2224](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2224)
 
 #### Inherited from
 
@@ -1000,8 +836,6 @@ Defined in: [types/jsx-elements.d.ts:2224](https://github.com/serenity-is/sereni
 
 > **head**: `HTMLAttributes`\<`HTMLHeadElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2225](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2225)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.head`
@@ -1011,8 +845,6 @@ Defined in: [types/jsx-elements.d.ts:2225](https://github.com/serenity-is/sereni
 ### header
 
 > **header**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2226](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2226)
 
 #### Inherited from
 
@@ -1024,8 +856,6 @@ Defined in: [types/jsx-elements.d.ts:2226](https://github.com/serenity-is/sereni
 
 > **hgroup**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2227](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2227)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.hgroup`
@@ -1035,8 +865,6 @@ Defined in: [types/jsx-elements.d.ts:2227](https://github.com/serenity-is/sereni
 ### hr
 
 > **hr**: `HTMLAttributes`\<`HTMLHRElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2228](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2228)
 
 #### Inherited from
 
@@ -1048,8 +876,6 @@ Defined in: [types/jsx-elements.d.ts:2228](https://github.com/serenity-is/sereni
 
 > **html**: `HTMLAttributes`\<`HTMLHtmlElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2229](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2229)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.html`
@@ -1059,8 +885,6 @@ Defined in: [types/jsx-elements.d.ts:2229](https://github.com/serenity-is/sereni
 ### i
 
 > **i**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2230](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2230)
 
 #### Inherited from
 
@@ -1072,8 +896,6 @@ Defined in: [types/jsx-elements.d.ts:2230](https://github.com/serenity-is/sereni
 
 > **iframe**: `IframeHTMLAttributes`\<`HTMLIFrameElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2231](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2231)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.iframe`
@@ -1083,8 +905,6 @@ Defined in: [types/jsx-elements.d.ts:2231](https://github.com/serenity-is/sereni
 ### image
 
 > **image**: `ImageSVGAttributes`\<`SVGImageElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2345](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2345)
 
 #### Inherited from
 
@@ -1096,8 +916,6 @@ Defined in: [types/jsx-elements.d.ts:2345](https://github.com/serenity-is/sereni
 
 > **img**: `ImgHTMLAttributes`\<`HTMLImageElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2232](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2232)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.img`
@@ -1107,8 +925,6 @@ Defined in: [types/jsx-elements.d.ts:2232](https://github.com/serenity-is/sereni
 ### input
 
 > **input**: `InputHTMLAttributes`\<`HTMLInputElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2233](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2233)
 
 #### Inherited from
 
@@ -1120,8 +936,6 @@ Defined in: [types/jsx-elements.d.ts:2233](https://github.com/serenity-is/sereni
 
 > **ins**: `ModHTMLAttributes`\<`HTMLModElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2234](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2234)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ins`
@@ -1131,8 +945,6 @@ Defined in: [types/jsx-elements.d.ts:2234](https://github.com/serenity-is/sereni
 ### kbd
 
 > **kbd**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2235](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2235)
 
 #### Inherited from
 
@@ -1144,8 +956,6 @@ Defined in: [types/jsx-elements.d.ts:2235](https://github.com/serenity-is/sereni
 
 > **label**: `LabelHTMLAttributes`\<`HTMLLabelElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2236](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2236)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.label`
@@ -1155,8 +965,6 @@ Defined in: [types/jsx-elements.d.ts:2236](https://github.com/serenity-is/sereni
 ### legend
 
 > **legend**: `HTMLAttributes`\<`HTMLLegendElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2237](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2237)
 
 #### Inherited from
 
@@ -1168,8 +976,6 @@ Defined in: [types/jsx-elements.d.ts:2237](https://github.com/serenity-is/sereni
 
 > **li**: `LiHTMLAttributes`\<`HTMLLIElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2238](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2238)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.li`
@@ -1179,8 +985,6 @@ Defined in: [types/jsx-elements.d.ts:2238](https://github.com/serenity-is/sereni
 ### line
 
 > **line**: `LineSVGAttributes`\<`SVGLineElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2346](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2346)
 
 #### Inherited from
 
@@ -1192,8 +996,6 @@ Defined in: [types/jsx-elements.d.ts:2346](https://github.com/serenity-is/sereni
 
 > **linearGradient**: `LinearGradientSVGAttributes`\<`SVGLinearGradientElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2347](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2347)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.linearGradient`
@@ -1204,8 +1006,6 @@ Defined in: [types/jsx-elements.d.ts:2347](https://github.com/serenity-is/sereni
 
 > **link**: `LinkHTMLAttributes`\<`HTMLLinkElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2239](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2239)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.link`
@@ -1215,8 +1015,6 @@ Defined in: [types/jsx-elements.d.ts:2239](https://github.com/serenity-is/sereni
 ### ~~maction~~
 
 > **maction**: `MathMLMactionElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2403](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2403)
 
 #### Deprecated
 
@@ -1230,8 +1028,6 @@ Defined in: [types/jsx-elements.d.ts:2403](https://github.com/serenity-is/sereni
 
 > **main**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2240](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2240)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.main`
@@ -1241,8 +1037,6 @@ Defined in: [types/jsx-elements.d.ts:2240](https://github.com/serenity-is/sereni
 ### map
 
 > **map**: `MapHTMLAttributes`\<`HTMLMapElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2241](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2241)
 
 #### Inherited from
 
@@ -1254,8 +1048,6 @@ Defined in: [types/jsx-elements.d.ts:2241](https://github.com/serenity-is/sereni
 
 > **mark**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2242](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2242)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mark`
@@ -1265,8 +1057,6 @@ Defined in: [types/jsx-elements.d.ts:2242](https://github.com/serenity-is/sereni
 ### marker
 
 > **marker**: `MarkerSVGAttributes`\<`SVGMarkerElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2348](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2348)
 
 #### Inherited from
 
@@ -1278,8 +1068,6 @@ Defined in: [types/jsx-elements.d.ts:2348](https://github.com/serenity-is/sereni
 
 > **mask**: `MaskSVGAttributes`\<`SVGMaskElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2349](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2349)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mask`
@@ -1290,8 +1078,6 @@ Defined in: [types/jsx-elements.d.ts:2349](https://github.com/serenity-is/sereni
 
 > **math**: `MathMLMathElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2373](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2373)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.math`
@@ -1301,8 +1087,6 @@ Defined in: [types/jsx-elements.d.ts:2373](https://github.com/serenity-is/sereni
 ### menclose
 
 > **menclose**: `MathMLMencloseElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2401](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2401)
 
 #### Non-standard
 
@@ -1316,8 +1100,6 @@ Defined in: [types/jsx-elements.d.ts:2401](https://github.com/serenity-is/sereni
 
 > **menu**: `MenuHTMLAttributes`\<`HTMLMenuElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2243](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2243)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.menu`
@@ -1327,8 +1109,6 @@ Defined in: [types/jsx-elements.d.ts:2243](https://github.com/serenity-is/sereni
 ### merror
 
 > **merror**: `MathMLMerrorElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2374](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2374)
 
 #### Inherited from
 
@@ -1340,8 +1120,6 @@ Defined in: [types/jsx-elements.d.ts:2374](https://github.com/serenity-is/sereni
 
 > **meta**: `MetaHTMLAttributes`\<`HTMLMetaElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2244](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2244)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.meta`
@@ -1351,8 +1129,6 @@ Defined in: [types/jsx-elements.d.ts:2244](https://github.com/serenity-is/sereni
 ### metadata
 
 > **metadata**: `MetadataSVGAttributes`\<`SVGMetadataElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2350](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2350)
 
 #### Inherited from
 
@@ -1364,8 +1140,6 @@ Defined in: [types/jsx-elements.d.ts:2350](https://github.com/serenity-is/sereni
 
 > **meter**: `MeterHTMLAttributes`\<`HTMLMeterElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2245](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2245)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.meter`
@@ -1375,8 +1149,6 @@ Defined in: [types/jsx-elements.d.ts:2245](https://github.com/serenity-is/sereni
 ### ~~mfenced~~
 
 > **mfenced**: `MathMLMfencedElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2405](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2405)
 
 #### Deprecated
 
@@ -1392,8 +1164,6 @@ Defined in: [types/jsx-elements.d.ts:2405](https://github.com/serenity-is/sereni
 
 > **mfrac**: `MathMLMfracElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2375](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2375)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mfrac`
@@ -1403,8 +1173,6 @@ Defined in: [types/jsx-elements.d.ts:2375](https://github.com/serenity-is/sereni
 ### mi
 
 > **mi**: `MathMLMiElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2376](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2376)
 
 #### Inherited from
 
@@ -1416,8 +1184,6 @@ Defined in: [types/jsx-elements.d.ts:2376](https://github.com/serenity-is/sereni
 
 > **mmultiscripts**: `MathMLMmultiscriptsElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2377](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2377)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mmultiscripts`
@@ -1427,8 +1193,6 @@ Defined in: [types/jsx-elements.d.ts:2377](https://github.com/serenity-is/sereni
 ### mn
 
 > **mn**: `MathMLMnElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2378](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2378)
 
 #### Inherited from
 
@@ -1440,8 +1204,6 @@ Defined in: [types/jsx-elements.d.ts:2378](https://github.com/serenity-is/sereni
 
 > **mo**: `MathMLMoElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2379](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2379)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mo`
@@ -1451,8 +1213,6 @@ Defined in: [types/jsx-elements.d.ts:2379](https://github.com/serenity-is/sereni
 ### mover
 
 > **mover**: `MathMLMoverElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2380](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2380)
 
 #### Inherited from
 
@@ -1464,8 +1224,6 @@ Defined in: [types/jsx-elements.d.ts:2380](https://github.com/serenity-is/sereni
 
 > **mpadded**: `MathMLMpaddedElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2381](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2381)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mpadded`
@@ -1475,8 +1233,6 @@ Defined in: [types/jsx-elements.d.ts:2381](https://github.com/serenity-is/sereni
 ### mpath
 
 > **mpath**: `MPathSVGAttributes`\<`SVGMPathElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2351](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2351)
 
 #### Inherited from
 
@@ -1488,8 +1244,6 @@ Defined in: [types/jsx-elements.d.ts:2351](https://github.com/serenity-is/sereni
 
 > **mphantom**: `MathMLMphantomElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2382](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2382)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mphantom`
@@ -1499,8 +1253,6 @@ Defined in: [types/jsx-elements.d.ts:2382](https://github.com/serenity-is/sereni
 ### mprescripts
 
 > **mprescripts**: `MathMLMprescriptsElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2383](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2383)
 
 #### Inherited from
 
@@ -1512,8 +1264,6 @@ Defined in: [types/jsx-elements.d.ts:2383](https://github.com/serenity-is/sereni
 
 > **mroot**: `MathMLMrootElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2384](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2384)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mroot`
@@ -1523,8 +1273,6 @@ Defined in: [types/jsx-elements.d.ts:2384](https://github.com/serenity-is/sereni
 ### mrow
 
 > **mrow**: `MathMLMrowElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2385](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2385)
 
 #### Inherited from
 
@@ -1536,8 +1284,6 @@ Defined in: [types/jsx-elements.d.ts:2385](https://github.com/serenity-is/sereni
 
 > **ms**: `MathMLMsElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2386](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2386)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ms`
@@ -1547,8 +1293,6 @@ Defined in: [types/jsx-elements.d.ts:2386](https://github.com/serenity-is/sereni
 ### mspace
 
 > **mspace**: `MathMLMspaceElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2387](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2387)
 
 #### Inherited from
 
@@ -1560,8 +1304,6 @@ Defined in: [types/jsx-elements.d.ts:2387](https://github.com/serenity-is/sereni
 
 > **msqrt**: `MathMLMsqrtElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2388](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2388)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.msqrt`
@@ -1571,8 +1313,6 @@ Defined in: [types/jsx-elements.d.ts:2388](https://github.com/serenity-is/sereni
 ### mstyle
 
 > **mstyle**: `MathMLMstyleElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2389](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2389)
 
 #### Inherited from
 
@@ -1584,8 +1324,6 @@ Defined in: [types/jsx-elements.d.ts:2389](https://github.com/serenity-is/sereni
 
 > **msub**: `MathMLMsubElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2390](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2390)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.msub`
@@ -1595,8 +1333,6 @@ Defined in: [types/jsx-elements.d.ts:2390](https://github.com/serenity-is/sereni
 ### msubsup
 
 > **msubsup**: `MathMLMsubsupElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2391](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2391)
 
 #### Inherited from
 
@@ -1608,8 +1344,6 @@ Defined in: [types/jsx-elements.d.ts:2391](https://github.com/serenity-is/sereni
 
 > **msup**: `MathMLMsupElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2392](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2392)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.msup`
@@ -1619,8 +1353,6 @@ Defined in: [types/jsx-elements.d.ts:2392](https://github.com/serenity-is/sereni
 ### mtable
 
 > **mtable**: `MathMLMtableElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2393](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2393)
 
 #### Inherited from
 
@@ -1632,8 +1364,6 @@ Defined in: [types/jsx-elements.d.ts:2393](https://github.com/serenity-is/sereni
 
 > **mtd**: `MathMLMtdElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2394](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2394)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mtd`
@@ -1643,8 +1373,6 @@ Defined in: [types/jsx-elements.d.ts:2394](https://github.com/serenity-is/sereni
 ### mtext
 
 > **mtext**: `MathMLMtextElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2395](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2395)
 
 #### Inherited from
 
@@ -1656,8 +1384,6 @@ Defined in: [types/jsx-elements.d.ts:2395](https://github.com/serenity-is/sereni
 
 > **mtr**: `MathMLMtrElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2396](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2396)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mtr`
@@ -1667,8 +1393,6 @@ Defined in: [types/jsx-elements.d.ts:2396](https://github.com/serenity-is/sereni
 ### munder
 
 > **munder**: `MathMLMunderElementAttributes`\<`MathMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2397](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2397)
 
 #### Inherited from
 
@@ -1680,8 +1404,6 @@ Defined in: [types/jsx-elements.d.ts:2397](https://github.com/serenity-is/sereni
 
 > **munderover**: `MathMLMunderoverElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2398](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2398)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.munderover`
@@ -1691,8 +1413,6 @@ Defined in: [types/jsx-elements.d.ts:2398](https://github.com/serenity-is/sereni
 ### nav
 
 > **nav**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2246](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2246)
 
 #### Inherited from
 
@@ -1704,8 +1424,6 @@ Defined in: [types/jsx-elements.d.ts:2246](https://github.com/serenity-is/sereni
 
 > **noscript**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2247](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2247)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.noscript`
@@ -1715,8 +1433,6 @@ Defined in: [types/jsx-elements.d.ts:2247](https://github.com/serenity-is/sereni
 ### object
 
 > **object**: `ObjectHTMLAttributes`\<`HTMLObjectElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2248](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2248)
 
 #### Inherited from
 
@@ -1728,8 +1444,6 @@ Defined in: [types/jsx-elements.d.ts:2248](https://github.com/serenity-is/sereni
 
 > **ol**: `OlHTMLAttributes`\<`HTMLOListElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2249](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2249)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ol`
@@ -1739,8 +1453,6 @@ Defined in: [types/jsx-elements.d.ts:2249](https://github.com/serenity-is/sereni
 ### optgroup
 
 > **optgroup**: `OptgroupHTMLAttributes`\<`HTMLOptGroupElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2250](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2250)
 
 #### Inherited from
 
@@ -1752,8 +1464,6 @@ Defined in: [types/jsx-elements.d.ts:2250](https://github.com/serenity-is/sereni
 
 > **option**: `OptionHTMLAttributes`\<`HTMLOptionElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2251](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2251)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.option`
@@ -1763,8 +1473,6 @@ Defined in: [types/jsx-elements.d.ts:2251](https://github.com/serenity-is/sereni
 ### output
 
 > **output**: `OutputHTMLAttributes`\<`HTMLOutputElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2252](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2252)
 
 #### Inherited from
 
@@ -1776,8 +1484,6 @@ Defined in: [types/jsx-elements.d.ts:2252](https://github.com/serenity-is/sereni
 
 > **p**: `HTMLAttributes`\<`HTMLParagraphElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2253](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2253)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.p`
@@ -1787,8 +1493,6 @@ Defined in: [types/jsx-elements.d.ts:2253](https://github.com/serenity-is/sereni
 ### path
 
 > **path**: `PathSVGAttributes`\<`SVGPathElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2352](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2352)
 
 #### Inherited from
 
@@ -1800,8 +1504,6 @@ Defined in: [types/jsx-elements.d.ts:2352](https://github.com/serenity-is/sereni
 
 > **pattern**: `PatternSVGAttributes`\<`SVGPatternElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2353](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2353)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.pattern`
@@ -1811,8 +1513,6 @@ Defined in: [types/jsx-elements.d.ts:2353](https://github.com/serenity-is/sereni
 ### picture
 
 > **picture**: `HTMLAttributes`\<`HTMLPictureElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2254](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2254)
 
 #### Inherited from
 
@@ -1824,8 +1524,6 @@ Defined in: [types/jsx-elements.d.ts:2254](https://github.com/serenity-is/sereni
 
 > **polygon**: `PolygonSVGAttributes`\<`SVGPolygonElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2354](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2354)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.polygon`
@@ -1835,8 +1533,6 @@ Defined in: [types/jsx-elements.d.ts:2354](https://github.com/serenity-is/sereni
 ### polyline
 
 > **polyline**: `PolylineSVGAttributes`\<`SVGPolylineElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2355](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2355)
 
 #### Inherited from
 
@@ -1848,8 +1544,6 @@ Defined in: [types/jsx-elements.d.ts:2355](https://github.com/serenity-is/sereni
 
 > **pre**: `HTMLAttributes`\<`HTMLPreElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2255](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2255)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.pre`
@@ -1859,8 +1553,6 @@ Defined in: [types/jsx-elements.d.ts:2255](https://github.com/serenity-is/sereni
 ### progress
 
 > **progress**: `ProgressHTMLAttributes`\<`HTMLProgressElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2256](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2256)
 
 #### Inherited from
 
@@ -1872,8 +1564,6 @@ Defined in: [types/jsx-elements.d.ts:2256](https://github.com/serenity-is/sereni
 
 > **q**: `QuoteHTMLAttributes`\<`HTMLQuoteElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2257](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2257)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.q`
@@ -1883,8 +1573,6 @@ Defined in: [types/jsx-elements.d.ts:2257](https://github.com/serenity-is/sereni
 ### radialGradient
 
 > **radialGradient**: `RadialGradientSVGAttributes`\<`SVGRadialGradientElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2356](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2356)
 
 #### Inherited from
 
@@ -1896,8 +1584,6 @@ Defined in: [types/jsx-elements.d.ts:2356](https://github.com/serenity-is/sereni
 
 > **rect**: `RectSVGAttributes`\<`SVGRectElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2357](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2357)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.rect`
@@ -1907,8 +1593,6 @@ Defined in: [types/jsx-elements.d.ts:2357](https://github.com/serenity-is/sereni
 ### rp
 
 > **rp**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2258](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2258)
 
 #### Inherited from
 
@@ -1920,8 +1604,6 @@ Defined in: [types/jsx-elements.d.ts:2258](https://github.com/serenity-is/sereni
 
 > **rt**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2259](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2259)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.rt`
@@ -1931,8 +1613,6 @@ Defined in: [types/jsx-elements.d.ts:2259](https://github.com/serenity-is/sereni
 ### ruby
 
 > **ruby**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2260](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2260)
 
 #### Inherited from
 
@@ -1944,8 +1624,6 @@ Defined in: [types/jsx-elements.d.ts:2260](https://github.com/serenity-is/sereni
 
 > **s**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2261](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2261)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.s`
@@ -1955,8 +1633,6 @@ Defined in: [types/jsx-elements.d.ts:2261](https://github.com/serenity-is/sereni
 ### samp
 
 > **samp**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2262](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2262)
 
 #### Inherited from
 
@@ -1968,8 +1644,6 @@ Defined in: [types/jsx-elements.d.ts:2262](https://github.com/serenity-is/sereni
 
 > **script**: `ScriptHTMLAttributes`\<`HTMLScriptElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2263](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2263)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.script`
@@ -1979,8 +1653,6 @@ Defined in: [types/jsx-elements.d.ts:2263](https://github.com/serenity-is/sereni
 ### search
 
 > **search**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2264](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2264)
 
 #### Inherited from
 
@@ -1992,8 +1664,6 @@ Defined in: [types/jsx-elements.d.ts:2264](https://github.com/serenity-is/sereni
 
 > **section**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2265](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2265)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.section`
@@ -2003,8 +1673,6 @@ Defined in: [types/jsx-elements.d.ts:2265](https://github.com/serenity-is/sereni
 ### select
 
 > **select**: `SelectHTMLAttributes`\<`HTMLSelectElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2266](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2266)
 
 #### Inherited from
 
@@ -2016,8 +1684,6 @@ Defined in: [types/jsx-elements.d.ts:2266](https://github.com/serenity-is/sereni
 
 > **semantics**: `MathMLSemanticsElementAttributes`\<`MathMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2399](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2399)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.semantics`
@@ -2027,8 +1693,6 @@ Defined in: [types/jsx-elements.d.ts:2399](https://github.com/serenity-is/sereni
 ### set
 
 > **set**: `SetSVGAttributes`\<`SVGSetElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2358](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2358)
 
 #### Inherited from
 
@@ -2040,8 +1704,6 @@ Defined in: [types/jsx-elements.d.ts:2358](https://github.com/serenity-is/sereni
 
 > **slot**: `HTMLSlotElementAttributes`\<`HTMLSlotElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2267](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2267)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.slot`
@@ -2051,8 +1713,6 @@ Defined in: [types/jsx-elements.d.ts:2267](https://github.com/serenity-is/sereni
 ### small
 
 > **small**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2268](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2268)
 
 #### Inherited from
 
@@ -2064,8 +1724,6 @@ Defined in: [types/jsx-elements.d.ts:2268](https://github.com/serenity-is/sereni
 
 > **source**: `SourceHTMLAttributes`\<`HTMLSourceElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2269](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2269)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.source`
@@ -2075,8 +1733,6 @@ Defined in: [types/jsx-elements.d.ts:2269](https://github.com/serenity-is/sereni
 ### span
 
 > **span**: `HTMLAttributes`\<`HTMLSpanElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2270](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2270)
 
 #### Inherited from
 
@@ -2088,8 +1744,6 @@ Defined in: [types/jsx-elements.d.ts:2270](https://github.com/serenity-is/sereni
 
 > **stop**: `StopSVGAttributes`\<`SVGStopElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2359](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2359)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.stop`
@@ -2099,8 +1753,6 @@ Defined in: [types/jsx-elements.d.ts:2359](https://github.com/serenity-is/sereni
 ### strong
 
 > **strong**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2271](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2271)
 
 #### Inherited from
 
@@ -2112,8 +1764,6 @@ Defined in: [types/jsx-elements.d.ts:2271](https://github.com/serenity-is/sereni
 
 > **style**: `StyleHTMLAttributes`\<`HTMLStyleElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2272](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2272)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.style`
@@ -2123,8 +1773,6 @@ Defined in: [types/jsx-elements.d.ts:2272](https://github.com/serenity-is/sereni
 ### sub
 
 > **sub**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2273](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2273)
 
 #### Inherited from
 
@@ -2136,8 +1784,6 @@ Defined in: [types/jsx-elements.d.ts:2273](https://github.com/serenity-is/sereni
 
 > **summary**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2274](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2274)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.summary`
@@ -2147,8 +1793,6 @@ Defined in: [types/jsx-elements.d.ts:2274](https://github.com/serenity-is/sereni
 ### sup
 
 > **sup**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2275](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2275)
 
 #### Inherited from
 
@@ -2160,8 +1804,6 @@ Defined in: [types/jsx-elements.d.ts:2275](https://github.com/serenity-is/sereni
 
 > **svg**: `SvgSVGAttributes`\<`SVGSVGElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2360](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2360)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.svg`
@@ -2171,8 +1813,6 @@ Defined in: [types/jsx-elements.d.ts:2360](https://github.com/serenity-is/sereni
 ### switch
 
 > **switch**: `SwitchSVGAttributes`\<`SVGSwitchElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2361](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2361)
 
 #### Inherited from
 
@@ -2184,8 +1824,6 @@ Defined in: [types/jsx-elements.d.ts:2361](https://github.com/serenity-is/sereni
 
 > **symbol**: `SymbolSVGAttributes`\<`SVGSymbolElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2362](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2362)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.symbol`
@@ -2195,8 +1833,6 @@ Defined in: [types/jsx-elements.d.ts:2362](https://github.com/serenity-is/sereni
 ### table
 
 > **table**: `HTMLAttributes`\<`HTMLTableElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2276](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2276)
 
 #### Inherited from
 
@@ -2208,8 +1844,6 @@ Defined in: [types/jsx-elements.d.ts:2276](https://github.com/serenity-is/sereni
 
 > **tbody**: `HTMLAttributes`\<`HTMLTableSectionElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2277](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2277)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.tbody`
@@ -2219,8 +1853,6 @@ Defined in: [types/jsx-elements.d.ts:2277](https://github.com/serenity-is/sereni
 ### td
 
 > **td**: `TdHTMLAttributes`\<`HTMLTableCellElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2278](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2278)
 
 #### Inherited from
 
@@ -2232,8 +1864,6 @@ Defined in: [types/jsx-elements.d.ts:2278](https://github.com/serenity-is/sereni
 
 > **template**: `TemplateHTMLAttributes`\<`HTMLTemplateElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2279](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2279)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.template`
@@ -2243,8 +1873,6 @@ Defined in: [types/jsx-elements.d.ts:2279](https://github.com/serenity-is/sereni
 ### text
 
 > **text**: `TextSVGAttributes`\<`SVGTextElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2363](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2363)
 
 #### Inherited from
 
@@ -2256,8 +1884,6 @@ Defined in: [types/jsx-elements.d.ts:2363](https://github.com/serenity-is/sereni
 
 > **textarea**: `TextareaHTMLAttributes`\<`HTMLTextAreaElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2280](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2280)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.textarea`
@@ -2267,8 +1893,6 @@ Defined in: [types/jsx-elements.d.ts:2280](https://github.com/serenity-is/sereni
 ### textPath
 
 > **textPath**: `TextPathSVGAttributes`\<`SVGTextPathElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2364](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2364)
 
 #### Inherited from
 
@@ -2280,8 +1904,6 @@ Defined in: [types/jsx-elements.d.ts:2364](https://github.com/serenity-is/sereni
 
 > **tfoot**: `HTMLAttributes`\<`HTMLTableSectionElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2281](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2281)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.tfoot`
@@ -2291,8 +1913,6 @@ Defined in: [types/jsx-elements.d.ts:2281](https://github.com/serenity-is/sereni
 ### th
 
 > **th**: `ThHTMLAttributes`\<`HTMLTableCellElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2282](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2282)
 
 #### Inherited from
 
@@ -2304,8 +1924,6 @@ Defined in: [types/jsx-elements.d.ts:2282](https://github.com/serenity-is/sereni
 
 > **thead**: `HTMLAttributes`\<`HTMLTableSectionElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2283](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2283)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.thead`
@@ -2315,8 +1933,6 @@ Defined in: [types/jsx-elements.d.ts:2283](https://github.com/serenity-is/sereni
 ### time
 
 > **time**: `TimeHTMLAttributes`\<`HTMLTimeElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2284](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2284)
 
 #### Inherited from
 
@@ -2328,8 +1944,6 @@ Defined in: [types/jsx-elements.d.ts:2284](https://github.com/serenity-is/sereni
 
 > **title**: `HTMLAttributes`\<`HTMLTitleElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2285](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2285)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.title`
@@ -2339,8 +1953,6 @@ Defined in: [types/jsx-elements.d.ts:2285](https://github.com/serenity-is/sereni
 ### tr
 
 > **tr**: `HTMLAttributes`\<`HTMLTableRowElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2286](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2286)
 
 #### Inherited from
 
@@ -2352,8 +1964,6 @@ Defined in: [types/jsx-elements.d.ts:2286](https://github.com/serenity-is/sereni
 
 > **track**: `TrackHTMLAttributes`\<`HTMLTrackElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2287](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2287)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.track`
@@ -2363,8 +1973,6 @@ Defined in: [types/jsx-elements.d.ts:2287](https://github.com/serenity-is/sereni
 ### tspan
 
 > **tspan**: `TSpanSVGAttributes`\<`SVGTSpanElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2365](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2365)
 
 #### Inherited from
 
@@ -2376,8 +1984,6 @@ Defined in: [types/jsx-elements.d.ts:2365](https://github.com/serenity-is/sereni
 
 > **u**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2288](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2288)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.u`
@@ -2387,8 +1993,6 @@ Defined in: [types/jsx-elements.d.ts:2288](https://github.com/serenity-is/sereni
 ### ul
 
 > **ul**: `HTMLAttributes`\<`HTMLUListElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2289](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2289)
 
 #### Inherited from
 
@@ -2400,8 +2004,6 @@ Defined in: [types/jsx-elements.d.ts:2289](https://github.com/serenity-is/sereni
 
 > **use**: `UseSVGAttributes`\<`SVGUseElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2366](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2366)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.use`
@@ -2411,8 +2013,6 @@ Defined in: [types/jsx-elements.d.ts:2366](https://github.com/serenity-is/sereni
 ### var
 
 > **var**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2290](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2290)
 
 #### Inherited from
 
@@ -2424,8 +2024,6 @@ Defined in: [types/jsx-elements.d.ts:2290](https://github.com/serenity-is/sereni
 
 > **video**: `VideoHTMLAttributes`\<`HTMLVideoElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2291](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2291)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.video`
@@ -2435,8 +2033,6 @@ Defined in: [types/jsx-elements.d.ts:2291](https://github.com/serenity-is/sereni
 ### view
 
 > **view**: `ViewSVGAttributes`\<`SVGViewElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2367](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2367)
 
 #### Inherited from
 
@@ -2448,8 +2044,6 @@ Defined in: [types/jsx-elements.d.ts:2367](https://github.com/serenity-is/sereni
 
 > **wbr**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [types/jsx-elements.d.ts:2292](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2292)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.wbr`
@@ -2459,8 +2053,6 @@ Defined in: [types/jsx-elements.d.ts:2292](https://github.com/serenity-is/sereni
 ### webview
 
 > **webview**: `WebViewHTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [types/jsx-elements.d.ts:2294](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/jsx-elements.d.ts#L2294)
 
 #### Url
 

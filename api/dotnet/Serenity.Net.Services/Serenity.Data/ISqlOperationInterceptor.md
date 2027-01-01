@@ -24,4 +24,4 @@ Interception happens before command creation, so operation arguments carry the p
 
 ## See Also
 
-* **Source:** *[ISqlOperationInterceptor.cs](https://github.com/serenity-is/Serenity/blob/02fb2df9a284f16814fdb41a40669396f827f41f/src/services/Data/Interceptors/ISqlOperationInterceptor.cs)*
+* **Source:** *[ISqlOperationInterceptor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Interceptors/ISqlOperationInterceptor.cs)*

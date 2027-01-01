@@ -15,4 +15,4 @@ public static class EsmAccessApplicationBuilderExtensions
 
 ## See Also
 
-* **Source:** *[EsmAccessApplicationBuilderExtensions.cs](https://github.com/serenity-is/Serenity/blob/58a4ac92bb07648887fd898e518e8e0e5c846ac3/src/web/Mvc/EsmAccess/EsmAccessApplicationBuilderExtensions.cs)*
+* **Source:** *[EsmAccessApplicationBuilderExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/EsmAccess/EsmAccessApplicationBuilderExtensions.cs)*

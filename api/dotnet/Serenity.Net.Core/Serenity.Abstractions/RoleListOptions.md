@@ -17,4 +17,4 @@ public class RoleListOptions
 
 ## See Also
 
-* **Source:** *[RoleListOptions.cs](https://github.com/serenity-is/Serenity/blob/882461e9795b4808b6c6068fb00cfed131e6a69d/src/core/Authorization/RoleListOptions.cs)*
+* **Source:** *[RoleListOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/RoleListOptions.cs)*

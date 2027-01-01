@@ -4,7 +4,7 @@
 
 > **setCollapsed**\<`TItem`\>(`items`, `collapsed`): `void`
 
-Defined in: [src/ui/helpers/slicktreehelper.tsx:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx#L58)
+Defined in: [src/ui/helpers/slicktreehelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx)
 
 Sets the collapsed state of all given items.
 

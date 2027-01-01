@@ -4,6 +4,6 @@
 
 > **PaneKey** = `"top"` \| `"body"` \| `"bottom"`
 
-Defined in: [src/layouts/layout-refs.tsx:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L7)
+Defined in: [src/layouts/layout-refs.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx)
 
 Logical vertical pane key within each band.

@@ -2,7 +2,7 @@
 
 # Interface: QuickFilter\<TWidget, P\>
 
-Defined in: [src/ui/datagrid/quickfilter.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L30)
+Defined in: [src/ui/datagrid/quickfilter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts)
 
 Definition for a single quick filter rendered in the grid toolbar.
 
@@ -26,8 +26,6 @@ Props/options type for the widget.
 
 > `optional` **cssClass**: `string`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L53)
-
 Extra CSS class applied to the filter item container.
 
 ***
@@ -35,8 +33,6 @@ Extra CSS class applied to the filter item container.
 ### displayText()?
 
 > `optional` **displayText**: (`w`, `label`) => `string`
-
-Defined in: [src/ui/datagrid/quickfilter.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L64)
 
 Returns human-readable text for the active filter display.
 
@@ -60,8 +56,6 @@ Returns human-readable text for the active filter display.
 
 > `optional` **element**: (`e`) => `void`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L47)
-
 Optional callback to customize the filter container element.
 
 #### Parameters
@@ -80,8 +74,6 @@ Optional callback to customize the filter container element.
 
 > `optional` **field**: `string`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L32)
-
 Field name associated with the quick filter.
 
 ***
@@ -89,8 +81,6 @@ Field name associated with the quick filter.
 ### handler()?
 
 > `optional` **handler**: (`h`) => `void`
-
-Defined in: [src/ui/datagrid/quickfilter.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L41)
 
 Callback invoked when the list request is prepared; may mutate the request.
 
@@ -110,8 +100,6 @@ Callback invoked when the list request is prepared; may mutate the request.
 
 > `optional` **init**: (`w`) => `void`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L49)
-
 Callback invoked after the widget instance is created for additional setup.
 
 #### Parameters
@@ -129,8 +117,6 @@ Callback invoked after the widget instance is created for additional setup.
 ### loadState()?
 
 > `optional` **loadState**: (`w`, `state`) => `void`
-
-Defined in: [src/ui/datagrid/quickfilter.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L60)
 
 Restores persisted filter state into the widget.
 
@@ -153,8 +139,6 @@ Restores persisted filter state into the widget.
 ### options?
 
 > `optional` **options**: `P` & `object`
-
-Defined in: [src/ui/datagrid/quickfilter.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L45)
 
 Options passed to the widget constructor; merged with [WidgetProps](../type-aliases/WidgetProps.md).
 
@@ -193,8 +177,6 @@ Optional id for the widget's DOM node.
 
 > `optional` **pinned**: `boolean`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L58)
-
 When true, the filter stays visible while the bar is collapsed behind its "Filters" button, which it is when it
 is narrow, e.g. on a phone, see [QuickFilterBarOptions.collapsible](QuickFilterBarOptions.md#collapsible).
 
@@ -203,8 +185,6 @@ is narrow, e.g. on a phone, see [QuickFilterBarOptions.collapsible](QuickFilterB
 ### saveState()?
 
 > `optional` **saveState**: (`w`) => `any`
-
-Defined in: [src/ui/datagrid/quickfilter.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L62)
 
 Persists widget state for grid settings.
 
@@ -224,8 +204,6 @@ Persists widget state for grid settings.
 
 > `optional` **separator**: `boolean`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L51)
-
 When true, a visual separator is rendered before this filter.
 
 ***
@@ -234,8 +212,6 @@ When true, a visual separator is rendered before this filter.
 
 > `optional` **title**: `string`
 
-Defined in: [src/ui/datagrid/quickfilter.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L43)
-
 Title / label shown for the filter.
 
 ***
@@ -243,8 +219,6 @@ Title / label shown for the filter.
 ### type?
 
 > `optional` **type**: \{(`options?`): `TWidget`; `prototype`: `TWidget`; \} \| `PromiseLike`\<\{(`options?`): `TWidget`; `prototype`: `TWidget`; \}\>
-
-Defined in: [src/ui/datagrid/quickfilter.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilter.ts#L39)
 
 Widget constructor used to create the filter editor, or a promise for it when the type has to be loaded.
 In that case a placeholder widget that only holds a value is used until the type is loaded, so

@@ -17,4 +17,4 @@ public interface IAlias
 
 ## See Also
 
-* **Source:** *[IAlias.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Data/Join/IAlias.cs)*
+* **Source:** *[IAlias.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Join/IAlias.cs)*

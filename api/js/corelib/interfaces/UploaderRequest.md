@@ -2,7 +2,7 @@
 
 # Interface: UploaderRequest
 
-Defined in: [src/base/uploader.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L52)
+Defined in: [src/base/uploader.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts)
 
 Request configuration for [Uploader.uploadBatch](../classes/Uploader.md#uploadbatch).
 
@@ -12,8 +12,6 @@ Request configuration for [Uploader.uploadBatch](../classes/Uploader.md#uploadba
 
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [src/base/uploader.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L54)
-
 Extra headers to send with the upload request.
 
 ***
@@ -22,8 +20,6 @@ Extra headers to send with the upload request.
 
 > `optional` **responseType**: `"text"` \| `"json"`
 
-Defined in: [src/base/uploader.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L56)
-
 Expected response type. Defaults to `"json"`.
 
 ***
@@ -31,7 +27,5 @@ Expected response type. Defaults to `"json"`.
 ### url?
 
 > `optional` **url**: `string`
-
-Defined in: [src/base/uploader.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L58)
 
 Endpoint URL for the upload. Defaults to `~/File/TemporaryUpload`.

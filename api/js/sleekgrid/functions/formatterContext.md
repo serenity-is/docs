@@ -4,7 +4,7 @@
 
 > **formatterContext**\<`TItem`\>(`opt?`): [`FormatterContext`](../interfaces/FormatterContext.md)\<`TItem`\>
 
-Defined in: [src/core/formatting.ts:282](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L282)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Creates a [FormatterContext](../interfaces/FormatterContext.md) populated with sensible defaults from the grid
 options and DOMPurify (when available).

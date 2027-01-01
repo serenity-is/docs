@@ -15,4 +15,4 @@ public static class HtmlLazyTypesExtensions
 
 ## See Also
 
-* **Source:** *[HtmlLazyTypesExtensions.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Html/HtmlLazyTypesExtensions.cs)*
+* **Source:** *[HtmlLazyTypesExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Html/HtmlLazyTypesExtensions.cs)*

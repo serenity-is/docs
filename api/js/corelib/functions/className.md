@@ -4,7 +4,7 @@
 
 > **className**(`value`): `string`
 
-Defined in: [../domwise/dist/index.d.ts:2747](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2747)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Converts a heterogeneous class value to a normalized space-separated class string.
 

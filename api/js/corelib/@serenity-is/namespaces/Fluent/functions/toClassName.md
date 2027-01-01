@@ -4,7 +4,7 @@
 
 > **toClassName**(`value`): `string`
 
-Defined in: [src/base/fluent.ts:766](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L766)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Normalizes a class value (string, boolean flag, or nested array) to a space-separated class string.
 

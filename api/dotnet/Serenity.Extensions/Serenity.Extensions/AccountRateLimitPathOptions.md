@@ -17,4 +17,4 @@ public class AccountRateLimitPathOptions
 
 ## See Also
 
-* **Source:** *[AccountRateLimitPathOptions.cs](https://github.com/serenity-is/Serenity/blob/5617fc9b23de45d251e2a49ef9c55f8751f28d66/common-features/src/extensions/Modules/RateLimiting/AccountRateLimitPathOptions.cs)*
+* **Source:** *[AccountRateLimitPathOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/RateLimiting/AccountRateLimitPathOptions.cs)*

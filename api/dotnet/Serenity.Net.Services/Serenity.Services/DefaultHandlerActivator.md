@@ -31,4 +31,4 @@ Initializes a new instance of the class.
 ## See Also
 
 * interface [IHandlerActivator](./IHandlerActivator.md)
-* **Source:** *[DefaultHandlerActivator.cs](https://github.com/serenity-is/Serenity/blob/df6fb676c90d207452f30ac96d17cc9ba967a264/src/services/RequestHandlers/Handler/DefaultHandlerActivator.cs)*
+* **Source:** *[DefaultHandlerActivator.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Handler/DefaultHandlerActivator.cs)*

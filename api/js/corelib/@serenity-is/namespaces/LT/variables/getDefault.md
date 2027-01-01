@@ -4,7 +4,7 @@
 
 > `const` **getDefault**: (`key`, `defaultText?`) => `string` = `localText`
 
-Defined in: [src/base/localtext.ts:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L219)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Alias for [localText](../../../../functions/localText.md).
 

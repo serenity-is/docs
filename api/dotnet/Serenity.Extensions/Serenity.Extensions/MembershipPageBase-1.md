@@ -32,4 +32,4 @@ public abstract class MembershipPageBase<TUserRow> : Controller
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [IEmailRow](../../Serenity.Net.Services/Serenity.Data/IEmailRow.md)
 * interface [IPasswordRow](../../Serenity.Net.Services/Serenity.Data/IPasswordRow.md)
-* **Source:** *[MembershipPageBase.cs](https://github.com/serenity-is/Serenity/blob/7c0f582cf36afe8ab94e273aec530b82444aa3c6/common-features/src/extensions/Modules/Membership/MembershipPageBase.cs)*
+* **Source:** *[MembershipPageBase.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/MembershipPageBase.cs)*

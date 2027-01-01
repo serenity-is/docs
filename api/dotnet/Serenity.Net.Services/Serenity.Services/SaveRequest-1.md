@@ -25,4 +25,4 @@ public class SaveRequest<TEntity> : ServiceRequest, ISaveRequest
 
 * class [ServiceRequest](./ServiceRequest.md)
 * interface [ISaveRequest](./ISaveRequest.md)
-* **Source:** *[SaveRequest.cs](https://github.com/serenity-is/Serenity/blob/d947fc2cb1fa45d4549127cb6158b7af08071c3d/src/services/Models/SaveRequest.cs)*
+* **Source:** *[SaveRequest.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/SaveRequest.cs)*

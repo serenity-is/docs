@@ -4,7 +4,7 @@
 
 > **getWindowHistory**(`opt?`): `History`
 
-Defined in: [src/base/services.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L93)
+Defined in: [src/base/services.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts)
 
 Returns the window history object.
 Applications should use the history through this function instead of referencing

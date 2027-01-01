@@ -30,4 +30,4 @@ public class ValidateRangeAttribute : RangeAttribute, IClientValidationRule, IHa
 
 * interface [IClientValidationRule](./IClientValidationRule.md)
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ValidateRangeAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/Validation/ValidateRangeAttribute.cs)*
+* **Source:** *[ValidateRangeAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Validation/ValidateRangeAttribute.cs)*

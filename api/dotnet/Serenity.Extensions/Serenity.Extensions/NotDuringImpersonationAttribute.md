@@ -16,4 +16,4 @@ public sealed class NotDuringImpersonationAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[NotDuringImpersonationAttribute.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/Impersonation/NotDuringImpersonationAttribute.cs)*
+* **Source:** *[NotDuringImpersonationAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Impersonation/NotDuringImpersonationAttribute.cs)*

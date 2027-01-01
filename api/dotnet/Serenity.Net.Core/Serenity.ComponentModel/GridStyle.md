@@ -20,4 +20,4 @@ public enum GridStyle
 
 ## See Also
 
-* **Source:** *[GridStyle.cs](https://github.com/serenity-is/Serenity/blob/36bda26605866f3bc47ab0cf10907c1b16ecee4b/src/core/ComponentModel/Columns/GridStyle.cs)*
+* **Source:** *[GridStyle.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/GridStyle.cs)*

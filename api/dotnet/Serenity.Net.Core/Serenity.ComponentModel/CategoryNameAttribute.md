@@ -23,4 +23,4 @@ public class CategoryNameAttribute : CategoryAttribute, IHasTextKey
 ## See Also
 
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[CategoryNameAttribute.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/src/core/ComponentModel/Common/CategoryNameAttribute.cs)*
+* **Source:** *[CategoryNameAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Common/CategoryNameAttribute.cs)*

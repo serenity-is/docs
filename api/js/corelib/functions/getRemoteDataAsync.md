@@ -4,7 +4,7 @@
 
 > **getRemoteDataAsync**\<`TData`\>(`key`): `Promise`\<`TData`\>
 
-Defined in: [src/base/scriptdata.ts:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts#L273)
+Defined in: [src/base/scriptdata.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/scriptdata.ts)
 
 Loads a `RemoteData` script by key.
 

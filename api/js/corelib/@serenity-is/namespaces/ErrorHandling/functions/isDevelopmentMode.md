@@ -4,7 +4,7 @@
 
 > **isDevelopmentMode**(): `boolean`
 
-Defined in: [src/base/errorhandling.tsx:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L134)
+Defined in: [src/base/errorhandling.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx)
 
 Determines whether the current host should be treated as a development environment.
 

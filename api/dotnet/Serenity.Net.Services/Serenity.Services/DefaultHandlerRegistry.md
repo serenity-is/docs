@@ -23,4 +23,4 @@ Scans the ITypeSource lazily on first use and caches the concrete IRequestHandle
 ## See Also
 
 * interface [IDefaultHandlerRegistry](./IDefaultHandlerRegistry.md)
-* **Source:** *[DefaultHandlerRegistry.cs](https://github.com/serenity-is/Serenity/blob/95342587aebf71b494e0c09221452e4fd9429d1b/src/services/RequestHandlers/Handler/DefaultHandlerRegistry.cs)*
+* **Source:** *[DefaultHandlerRegistry.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Handler/DefaultHandlerRegistry.cs)*

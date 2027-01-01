@@ -30,4 +30,4 @@ This is a bridging adapter that blocks on the wrapped asynchronous behavior (syn
 
 * interface [IListBehaviorSync](./IListBehaviorSync.md)
 * interface [IWrappedBehavior](./IWrappedBehavior.md)
-* **Source:** *[AsyncToSyncListBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/44900868017cc7651dfdf50e177002884d4c35e1/src/services/RequestHandlers/List/AsyncToSyncListBehaviorWrapper.cs)*
+* **Source:** *[AsyncToSyncListBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/AsyncToSyncListBehaviorWrapper.cs)*

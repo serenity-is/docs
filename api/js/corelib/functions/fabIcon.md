@@ -4,7 +4,7 @@
 
 > **fabIcon**(`key`, `color?`): `string`
 
-Defined in: [src/base/icons.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L66)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 Builds the CSS class string for a Font Awesome Brands icon.
 

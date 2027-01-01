@@ -4,7 +4,7 @@
 
 > `const` **pageInitDefaults**: `object`
 
-Defined in: [src/compat/layout.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts#L11)
+Defined in: [src/compat/layout.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layout.ts)
 
 Defaults of [gridPageInit](../functions/gridPageInit.md) and [panelPageInit](../functions/panelPageInit.md).
 

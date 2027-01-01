@@ -4,7 +4,7 @@
 
 > **localeFormat**: (`l`, `format`, ...`prm`) => `string` = `stringFormatLocale`
 
-Defined in: [src/compat/formatting-compat.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L51)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Legacy alias for [stringFormatLocale](../functions/stringFormatLocale.md).
 

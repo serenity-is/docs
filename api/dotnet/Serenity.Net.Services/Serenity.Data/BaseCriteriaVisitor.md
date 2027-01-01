@@ -22,4 +22,4 @@ public abstract class BaseCriteriaVisitor
 
 ## See Also
 
-* **Source:** *[BaseCriteriaVisitor.cs](https://github.com/serenity-is/Serenity/blob/489f72f785a9733fa81e465e1a3854209296a6c0/src/services/Data/Criteria/BaseCriteriaVisitor.cs)*
+* **Source:** *[BaseCriteriaVisitor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/BaseCriteriaVisitor.cs)*

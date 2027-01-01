@@ -2,7 +2,7 @@
 
 # Interface: PropertyGridOptions
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1198)
+Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx)
 
 Options for configuring a [PropertyGrid](../classes/PropertyGrid.md).
 
@@ -11,8 +11,6 @@ Options for configuring a [PropertyGrid](../classes/PropertyGrid.md).
 ### deferInit?
 
 > `optional` **deferInit**: `boolean`
-
-Defined in: [src/ui/widgets/propertygrid.tsx:1214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1214)
 
 Asks the editors whose classes support both (see Widget.isDeferredInit) to defer their initialization (true), e.g. to
 load their lookups asynchronously, which a form that defers its own sets, or to initialize in their constructors
@@ -24,8 +22,6 @@ load their lookups asynchronously, which a form that defers its own sets, or to 
 
 > `optional` **idPrefix**: `string`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1200)
-
 Optional id prefix used for field element ids.
 
 ***
@@ -34,8 +30,6 @@ Optional id prefix used for field element ids.
 
 > **items**: [`PropertyItem`](PropertyItem.md)[]
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1202)
-
 The property items to render as fields.
 
 ***
@@ -43,8 +37,6 @@ The property items to render as fields.
 ### labelPlacement?
 
 > `optional` **labelPlacement**: `"top"` \| `"side"`
-
-Defined in: [src/ui/widgets/propertygrid.tsx:1220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1220)
 
 Where the labels of the fields are: "side", beside the editors, or "top", over them, which suits a form whose
 fields are in columns. Without it, `PropertyGrid.defaultOptions.labelPlacement` applies. A dialog passes the one
@@ -56,8 +48,6 @@ of its form, see `LabelPlacementAttribute`.
 
 > `optional` **localTextPrefix**: `string`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1204](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1204)
-
 Optional local text prefix used to localize captions and hints.
 
 ***
@@ -66,8 +56,6 @@ Optional local text prefix used to localize captions and hints.
 
 > `optional` **mode**: [`PropertyGridMode`](../enumerations/PropertyGridMode.md)
 
-Defined in: [src/ui/widgets/propertygrid.tsx:1208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1208)
-
 The grid mode; defaults to [PropertyGridMode.insert](../enumerations/PropertyGridMode.md#insert).
 
 ***
@@ -75,7 +63,5 @@ The grid mode; defaults to [PropertyGridMode.insert](../enumerations/PropertyGri
 ### value?
 
 > `optional` **value**: `any`
-
-Defined in: [src/ui/widgets/propertygrid.tsx:1206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L1206)
 
 Optional initial value to load into the editors.

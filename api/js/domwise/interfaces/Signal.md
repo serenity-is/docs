@@ -2,7 +2,7 @@
 
 # Interface: Signal\<T\>
 
-Defined in: [types/basic-types.d.ts:104](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L104)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A writable signal whose `value` can be set.
 
@@ -26,8 +26,6 @@ The type of the signal's value.
 
 > **set** **value**(`value`): `void`
 
-Defined in: [types/basic-types.d.ts:105](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L105)
-
 Current value; reading may track a dependency when inside an effect/computed.
 
 ##### Parameters
@@ -50,8 +48,6 @@ Current value; reading may track a dependency when inside an effect/computed.
 
 > **peek**(): `T`
 
-Defined in: [types/basic-types.d.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L91)
-
 Returns the current value without creating a dependency.
 
 #### Returns
@@ -69,8 +65,6 @@ The current value.
 ### subscribe()
 
 > **subscribe**(`fn`): [`EffectDisposer`](../type-aliases/EffectDisposer.md)
-
-Defined in: [types/basic-types.d.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L97)
 
 Subscribes to value changes.
 

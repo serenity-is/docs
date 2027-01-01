@@ -22,4 +22,4 @@ Scans the [`ITypeSource`](../Serenity.Abstractions/ITypeSource.md) on first use 
 ## See Also
 
 * interface [IAnnotationTypeRegistry](./IAnnotationTypeRegistry.md)
-* **Source:** *[AnnotationTypeRegistry.cs](https://github.com/serenity-is/Serenity/blob/3a648dbc4563c28fe7955824687f80567aed9dd1/src/core/Reflection/AnnotationTypeRegistry.cs)*
+* **Source:** *[AnnotationTypeRegistry.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Reflection/AnnotationTypeRegistry.cs)*

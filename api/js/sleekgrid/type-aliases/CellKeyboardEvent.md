@@ -4,4 +4,4 @@
 
 > **CellKeyboardEvent** = [`EventData`](EventData.md)\<[`ArgsCell`](../interfaces/ArgsCell.md), `KeyboardEvent`\>
 
-Defined in: [src/core/eventargs.ts:151](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L151)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)

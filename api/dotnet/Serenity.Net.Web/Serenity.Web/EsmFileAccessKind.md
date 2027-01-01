@@ -18,4 +18,4 @@ public enum EsmFileAccessKind
 
 ## See Also
 
-* **Source:** *[EsmFileAccessKind.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/src/web/Mvc/EsmAccess/EsmFileAccessKind.cs)*
+* **Source:** *[EsmFileAccessKind.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/EsmAccess/EsmFileAccessKind.cs)*

@@ -16,7 +16,7 @@ Parameter values or interpolated template values.
 
 > **parseCriteria**(`expression`, `params?`): `any`[]
 
-Defined in: [src/base/criteria.ts:981](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L981)
+Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Parses a criteria expression string to Serenity criteria array format.
 
@@ -54,8 +54,6 @@ via a shunting-yard pass; string literals use single quotes with `''` escaping.
 ## Call Signature
 
 > **parseCriteria**(`strings`, ...`values`): `any`[]
-
-Defined in: [src/base/criteria.ts:995](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L995)
 
 Parses a tagged-template criteria expression to Serenity criteria array format.
 

@@ -19,4 +19,4 @@ public sealed class NestedLocalTextsAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[NestedLocalTextsAttribute.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/core/ComponentModel/Extensibility/NestedLocalTextsAttribute.cs)*
+* **Source:** *[NestedLocalTextsAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Extensibility/NestedLocalTextsAttribute.cs)*

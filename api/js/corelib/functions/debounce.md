@@ -4,7 +4,7 @@
 
 > **debounce**\<`T`\>(`func`, `wait?`, `immediate?`): [`DebouncedFunction`](../interfaces/DebouncedFunction.md)\<`T`\>
 
-Defined in: [src/base/debounce.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts#L66)
+Defined in: [src/base/debounce.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts)
 
 Creates a debounced function that delays invoking `func` until after `wait` ms have elapsed
 since the last time it was invoked.

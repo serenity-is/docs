@@ -15,4 +15,4 @@ public static class PrefixHelper
 
 ## See Also
 
-* **Source:** *[PrefixHelper.cs](https://github.com/serenity-is/Serenity/blob/3aa135fe051f157a6b64566c603b06755fac757b/src/services/RequestHandlers/Helpers/PrefixHelper.cs)*
+* **Source:** *[PrefixHelper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Helpers/PrefixHelper.cs)*

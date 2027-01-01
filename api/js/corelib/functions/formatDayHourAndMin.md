@@ -4,7 +4,7 @@
 
 > **formatDayHourAndMin**(`n`): `string`
 
-Defined in: [src/compat/formatting-compat.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L62)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Formats a duration given in minutes as `"d.hh:mm"` (days, hours, minutes).
 

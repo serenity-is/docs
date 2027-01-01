@@ -2,7 +2,7 @@
 
 # Abstract Class: IStringValue
 
-Defined in: [src/interfaces/istringvalue.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/istringvalue.ts#L6)
+Defined in: [src/interfaces/istringvalue.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/istringvalue.ts)
 
 Type token for editors that expose a string value.
 
@@ -22,15 +22,11 @@ Type token for editors that expose a string value.
 
 > `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/interfaces/istringvalue.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/istringvalue.ts#L7)
-
 ## Methods
 
 ### get\_value()
 
 > **get\_value**(): `string`
-
-Defined in: [src/interfaces/istringvalue.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/istringvalue.ts#L12)
 
 Gets the current string value.
 
@@ -45,8 +41,6 @@ Current value.
 ### set\_value()
 
 > **set\_value**(`value`): `void`
-
-Defined in: [src/interfaces/istringvalue.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/istringvalue.ts#L14)
 
 Sets the string value.
 

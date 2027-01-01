@@ -29,4 +29,4 @@ Tag comparison is case sensitive, as in FluentMigrator. See [`CreateMatcher`](./
 
 ## See Also
 
-* **Source:** *[MigrationTagUtils.cs](https://github.com/serenity-is/Serenity/blob/adf2390792b97eb9cd7cc6be227249ddb2b3b9d6/common-features/src/extensions/Modules/MigrationUtils/MigrationTagUtils.cs)*
+* **Source:** *[MigrationTagUtils.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/MigrationTagUtils.cs)*

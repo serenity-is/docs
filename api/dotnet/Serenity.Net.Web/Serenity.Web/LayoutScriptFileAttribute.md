@@ -22,4 +22,4 @@ public class LayoutScriptFileAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LayoutScriptFileAttribute.cs](https://github.com/serenity-is/Serenity/blob/58a4ac92bb07648887fd898e518e8e0e5c846ac3/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileAttribute.cs)*
+* **Source:** *[LayoutScriptFileAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileAttribute.cs)*

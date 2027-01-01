@@ -2,7 +2,7 @@
 
 # Class: CheckboxFormatter
 
-Defined in: [src/ui/formatters/checkboxformatter.tsx:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/checkboxformatter.tsx#L10)
+Defined in: [src/ui/formatters/checkboxformatter.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/checkboxformatter.tsx)
 
 Renders a boolean as a checkbox in the cells that can be edited, and elsewhere as a check mark for `true` and nothing
 for `false`, so that a cell doesn't look like it can be changed (with optional text). In a header filter and the title
@@ -17,8 +17,6 @@ of a group it is the text.
 ### Constructor
 
 > **new CheckboxFormatter**(`props`): `CheckboxFormatter`
-
-Defined in: [src/ui/formatters/checkboxformatter.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/checkboxformatter.tsx#L27)
 
 Creates a new CheckboxFormatter.
 
@@ -93,8 +91,6 @@ Text for `true`.
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/checkboxformatter.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/checkboxformatter.tsx#L27)
-
 Formatter options.
 
 #### falseIcon?
@@ -139,15 +135,11 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/checkboxformatter.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/checkboxformatter.tsx#L11)
-
 ## Methods
 
 ### format()
 
 > **format**(`ctx`): `FormatterResult`
-
-Defined in: [src/ui/formatters/checkboxformatter.tsx:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/checkboxformatter.tsx#L46)
 
 Formats the boolean value as a checkbox, a check mark or icon/text markup.
 

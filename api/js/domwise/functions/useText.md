@@ -4,7 +4,7 @@
 
 > **useText**(`initialValue?`): readonly \[`Text`, (`value`) => `void`\]
 
-Defined in: [src/hooks.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/hooks.ts#L161)
+Defined in: [src/hooks.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/hooks.ts)
 
 Creates a `Text` node and a setter to update its content.
 

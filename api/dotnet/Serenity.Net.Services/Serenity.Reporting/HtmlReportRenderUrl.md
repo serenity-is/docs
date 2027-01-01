@@ -28,4 +28,4 @@ public class HtmlReportRenderUrl : IDisposable
 
 ## See Also
 
-* **Source:** *[HtmlReportRenderUrl.cs](https://github.com/serenity-is/Serenity/blob/82ddcbcec15bea4da3ab442efd774b56bd500d7d/src/services/Reporting/HtmlToPdf/HtmlReportRenderUrl.cs)*
+* **Source:** *[HtmlReportRenderUrl.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/HtmlToPdf/HtmlReportRenderUrl.cs)*

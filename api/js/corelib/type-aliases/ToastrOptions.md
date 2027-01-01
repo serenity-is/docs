@@ -4,7 +4,7 @@
 
 > **ToastrOptions** = [`ToastContainerOptions`](ToastContainerOptions.md) & `object`
 
-Defined in: [src/base/toastr2.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L21)
+Defined in: [src/base/toastr2.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx)
 
 Full option set for a toast notification. Extends [ToastContainerOptions](ToastContainerOptions.md)
 with display, timing, styling, and lifecycle callbacks.

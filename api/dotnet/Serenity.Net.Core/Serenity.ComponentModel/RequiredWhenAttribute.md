@@ -26,4 +26,4 @@ A field that is required anyway stays required, and a field that is hidden or re
 ## See Also
 
 * class [PropertyConditionAttribute](./PropertyConditionAttribute.md)
-* **Source:** *[RequiredWhenAttribute.cs](https://github.com/serenity-is/Serenity/blob/1eb5158a5895d86fdddd7c94fd72a6f645432cb5/src/core/ComponentModel/PropertyGrid/RequiredWhenAttribute.cs)*
+* **Source:** *[RequiredWhenAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/RequiredWhenAttribute.cs)*

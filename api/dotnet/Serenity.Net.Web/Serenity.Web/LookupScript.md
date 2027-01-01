@@ -38,4 +38,4 @@ public abstract class LookupScript : DynamicScript, IGetScriptData, INamedDynami
 * class [DynamicScript](../../Serenity.Net.Services/Serenity.Web/DynamicScript.md)
 * interface [IGetScriptData](../../Serenity.Net.Core/Serenity.Web/IGetScriptData.md)
 * interface [INamedDynamicScript](../../Serenity.Net.Core/Serenity.Web/INamedDynamicScript.md)
-* **Source:** *[LookupScript.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/web/DynamicScript/DynamicScriptTypes/LookupScript.cs)*
+* **Source:** *[LookupScript.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/DynamicScriptTypes/LookupScript.cs)*

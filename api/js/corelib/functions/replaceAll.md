@@ -4,7 +4,7 @@
 
 > **replaceAll**(`str`, `find`, `replace`): `string`
 
-Defined in: [src/compat/strings-compat.ts:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L128)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Replaces all occurrences of `find` in `str` with `replace`.
 

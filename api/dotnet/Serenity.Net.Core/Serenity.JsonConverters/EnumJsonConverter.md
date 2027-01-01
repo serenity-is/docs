@@ -18,4 +18,4 @@ public class EnumJsonConverter : JsonConverterFactory
 
 ## See Also
 
-* **Source:** *[EnumJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Json/EnumJsonConverter.cs)*
+* **Source:** *[EnumJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Json/EnumJsonConverter.cs)*

@@ -27,4 +27,4 @@ public abstract class BaseUniqueConstraintSaveBehavior : BaseSaveBehaviorAsync, 
 * interface [ISaveBehaviorSync](./ISaveBehaviorSync.md)
 * interface [IUndeleteBehaviorAsync](./IUndeleteBehaviorAsync.md)
 * interface [IUndeleteBehaviorSync](./IUndeleteBehaviorSync.md)
-* **Source:** *[BaseUniqueConstraintSaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/UniqueConstraints/BaseUniqueConstraintSaveBehavior.cs)*
+* **Source:** *[BaseUniqueConstraintSaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/UniqueConstraints/BaseUniqueConstraintSaveBehavior.cs)*

@@ -15,4 +15,4 @@ public static class ForwardedHeadersServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[ForwardedHeadersServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/common-features/src/extensions/Modules/ForwardedHeaders/ForwardedHeadersServiceCollectionExtensions.cs)*
+* **Source:** *[ForwardedHeadersServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/ForwardedHeaders/ForwardedHeadersServiceCollectionExtensions.cs)*

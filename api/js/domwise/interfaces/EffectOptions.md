@@ -2,7 +2,7 @@
 
 # Interface: EffectOptions
 
-Defined in: [src/signals.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts#L21)
+Defined in: [src/signals.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts)
 
 Options for creating an effect via [effect](../variables/effect.md).
 
@@ -11,7 +11,5 @@ Options for creating an effect via [effect](../variables/effect.md).
 ### name?
 
 > `optional` **name**: `string`
-
-Defined in: [src/signals.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts#L23)
 
 Optional debug name for the effect.

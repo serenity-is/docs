@@ -4,7 +4,7 @@
 
 > **getGlobalObject**(): `any`
 
-Defined in: [src/base/system.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L27)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Gets the global object (`window` in browsers, `global` in Node / workers).
 

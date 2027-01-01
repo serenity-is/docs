@@ -15,4 +15,4 @@ public interface IUserPasswordValidator
 
 ## See Also
 
-* **Source:** *[IUserPasswordValidator.cs](https://github.com/serenity-is/Serenity/blob/863efadd219f60621f4ec24faf3728a6a7a4290c/src/core/Authorization/IUserPasswordValidator.cs)*
+* **Source:** *[IUserPasswordValidator.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/IUserPasswordValidator.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: FormatterFactory\<TItem\>
 
-Defined in: [src/core/formatting.ts:128](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L128)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Factory that can provide formatters for columns, allowing centralized formatter resolution.
 
@@ -19,8 +19,6 @@ Row item type.
 ### getFormat()?
 
 > `optional` **getFormat**(`column`): [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
-
-Defined in: [src/core/formatting.ts:134](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L134)
 
 Returns the modern [ColumnFormat](../type-aliases/ColumnFormat.md) for the given column, if any.
 
@@ -43,8 +41,6 @@ Formatter function or `undefined`.
 ### getFormatter()?
 
 > `optional` **getFormatter**(`column`): [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<`TItem`\>
-
-Defined in: [src/core/formatting.ts:140](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L140)
 
 Returns the legacy [CompatFormatter](../type-aliases/CompatFormatter.md) for the given column, if any.
 

@@ -45,4 +45,4 @@ Creates a new instance of the class.
 
 * interface [IGetScriptData](../../Serenity.Net.Core/Serenity.Web/IGetScriptData.md)
 * interface [INamedDynamicScript](../../Serenity.Net.Core/Serenity.Web/INamedDynamicScript.md)
-* **Source:** *[PropertyItemsScript.cs](https://github.com/serenity-is/Serenity/blob/2fc7635689c95c42a9a1cf9f1ced37dfcffefed5/src/services/DynamicScript/PropertyItemsScript.cs)*
+* **Source:** *[PropertyItemsScript.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/DynamicScript/PropertyItemsScript.cs)*

@@ -4,7 +4,7 @@
 
 > **toolButtonKindClass**(`kind`): `string`
 
-Defined in: [src/ui/widgets/toolbar.tsx:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L112)
+Defined in: [src/ui/widgets/toolbar.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx)
 
 Returns the Bootstrap button classes of the kind of a toolbar button.
 

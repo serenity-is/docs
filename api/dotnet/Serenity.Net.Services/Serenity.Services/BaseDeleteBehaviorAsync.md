@@ -29,4 +29,4 @@ public abstract class BaseDeleteBehaviorAsync : IDeleteBehaviorAsync, IDeleteExc
 
 * interface [IDeleteBehaviorAsync](./IDeleteBehaviorAsync.md)
 * interface [IDeleteExceptionBehavior](./IDeleteExceptionBehavior.md)
-* **Source:** *[BaseDeleteBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/62e26a99abba7fd00c7409a1334581e3c5ccd1f4/src/services/RequestHandlers/Delete/BaseDeleteBehaviorAsync.cs)*
+* **Source:** *[BaseDeleteBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Delete/BaseDeleteBehaviorAsync.cs)*

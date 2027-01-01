@@ -4,7 +4,7 @@
 
 > **isEnum**(`type`): `boolean`
 
-Defined in: [src/base/system.ts:528](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L528)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Check if a type is an enum. A type is considered an enum if it is not a function
 and it's [Symbol.typeInfo].typeKind is "enum".

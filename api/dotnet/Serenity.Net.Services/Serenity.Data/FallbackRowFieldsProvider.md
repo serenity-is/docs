@@ -18,4 +18,4 @@ public class FallbackRowFieldsProvider : IRowFieldsProvider
 ## See Also
 
 * interface [IRowFieldsProvider](./IRowFieldsProvider.md)
-* **Source:** *[FallbackRowFieldsProvider.cs](https://github.com/serenity-is/Serenity/blob/7457b0fc6bd76f88ddccbb0e5ad88cac5e13a95e/src/services/Entity/Row/FallbackRowFieldsProvider.cs)*
+* **Source:** *[FallbackRowFieldsProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Row/FallbackRowFieldsProvider.cs)*

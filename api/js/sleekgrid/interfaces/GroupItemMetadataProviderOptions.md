@@ -2,7 +2,7 @@
 
 # Interface: GroupItemMetadataProviderOptions
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:6](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L6)
+Defined in: [src/data/groupitemmetadataprovider.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx)
 
 Options controlling how [GroupItemMetadataProvider](../classes/GroupItemMetadataProvider.md) renders group and totals rows.
 
@@ -12,8 +12,6 @@ Options controlling how [GroupItemMetadataProvider](../classes/GroupItemMetadata
 
 > `optional` **dataCellCssClass**: `string`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:23](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L23)
-
 CSS class applied to the indented first cell of grouped data rows. Defaults to `"slick-group-data"`.
 
 ***
@@ -21,8 +19,6 @@ CSS class applied to the indented first cell of grouped data rows. Defaults to `
 ### enableExpandCollapse?
 
 > `optional` **enableExpandCollapse**: `boolean`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:8](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L8)
 
 Whether group rows show an expand/collapse toggle and respond to clicks/keys. Defaults to `true`.
 
@@ -32,8 +28,6 @@ Whether group rows show an expand/collapse toggle and respond to clicks/keys. De
 
 > `optional` **groupCellCssClass**: `string`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:10](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L10)
-
 CSS class applied to the group cell (the spanned cell). Defaults to `"slick-group-cell"`.
 
 ***
@@ -41,8 +35,6 @@ CSS class applied to the group cell (the spanned cell). Defaults to `"slick-grou
 ### groupCssClass?
 
 > `optional` **groupCssClass**: `string`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:12](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L12)
 
 CSS class applied to the entire group row. Defaults to `"slick-group"`.
 
@@ -52,8 +44,6 @@ CSS class applied to the entire group row. Defaults to `"slick-group"`.
 
 > `optional` **groupFocusable**: `boolean`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:44](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L44)
-
 Whether group rows can receive focus. Defaults to `true`.
 
 ***
@@ -62,8 +52,6 @@ Whether group rows can receive focus. Defaults to `true`.
 
 > `optional` **groupFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<[`Group`](../classes/Group.md)\<`any`\>\>
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:46](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L46)
-
 Modern formatter for the group title/aggregated content.
 
 ***
@@ -71,8 +59,6 @@ Modern formatter for the group title/aggregated content.
 ### ~~groupFormatter?~~
 
 > `optional` **groupFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<[`Group`](../classes/Group.md)\<`any`\>\>
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L51)
 
 Legacy formatter for group rows.
 
@@ -85,8 +71,6 @@ Use [GroupItemMetadataProviderOptions.groupFormat](#groupformat) instead.
 ### ~~groupIndentation?~~
 
 > `optional` **groupIndentation**: `number`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:42](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L42)
 
 Indentation in pixels per grouping level. Defaults to `15`.
 
@@ -104,8 +88,6 @@ the step. This option is kept for compatibility.
 
 > `optional` **groupLevelPrefix**: `string`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:53](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L53)
-
 CSS class prefix for grouping level (appended with level number). Defaults to `"slick-group-level-"`.
 
 ***
@@ -114,8 +96,6 @@ CSS class prefix for grouping level (appended with level number). Defaults to `"
 
 > `optional` **groupTitleCssClass**: `string`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:55](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L55)
-
 CSS class applied to the title span inside the group cell. Defaults to `"slick-group-title"`.
 
 ***
@@ -123,8 +103,6 @@ CSS class applied to the title span inside the group cell. Defaults to `"slick-g
 ### hasSummaryType()?
 
 > `optional` **hasSummaryType**: (`column`) => `boolean`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:62](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L62)
 
 Predicate determining whether a column has a summary/aggregate.
 Used to locate the spanned group cell position.
@@ -149,8 +127,6 @@ Column to test.
 
 > `optional` **indentDataRows**: `boolean`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:21](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L21)
-
 Whether the first cell of the data rows inside a group is indented according to the grouping
 level, so that they look nested under the group rows. Defaults to `true`.
 
@@ -163,8 +139,6 @@ registered as a plugin of the grid, which also makes the view use the same insta
 ### minGroupCellWidth?
 
 > `optional` **minGroupCellWidth**: `number`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:33](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L33)
 
 Columns that have a fixed width, i.e. the same `minWidth` and `maxWidth`, and that are
 narrower than this many pixels are skipped when finding the group cell column, like the
@@ -180,8 +154,6 @@ Defaults to `40`.
 
 > `optional` **toggleCollapsedCssClass**: `string`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:68](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L68)
-
 CSS class added when the toggle represents a collapsed group. Defaults to `"collapsed"`.
 
 ***
@@ -189,8 +161,6 @@ CSS class added when the toggle represents a collapsed group. Defaults to `"coll
 ### toggleCssClass?
 
 > `optional` **toggleCssClass**: `string`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L64)
 
 CSS class for the expand/collapse toggle element. Defaults to `"slick-group-toggle"`.
 
@@ -200,8 +170,6 @@ CSS class for the expand/collapse toggle element. Defaults to `"slick-group-togg
 
 > `optional` **toggleExpandedCssClass**: `string`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L66)
-
 CSS class added when the toggle represents an expanded group. Defaults to `"expanded"`.
 
 ***
@@ -209,8 +177,6 @@ CSS class added when the toggle represents an expanded group. Defaults to `"expa
 ### totalsCssClass?
 
 > `optional` **totalsCssClass**: `string`
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L70)
 
 CSS class applied to totals rows. Defaults to `"slick-group-totals"`.
 
@@ -220,8 +186,6 @@ CSS class applied to totals rows. Defaults to `"slick-group-totals"`.
 
 > `optional` **totalsFocusable**: `boolean`
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:72](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L72)
-
 Whether totals rows can receive focus. Defaults to `false`.
 
 ***
@@ -230,8 +194,6 @@ Whether totals rows can receive focus. Defaults to `false`.
 
 > `optional` **totalsFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<[`IGroupTotals`](IGroupTotals.md)\<`any`\>\>
 
-Defined in: [src/data/groupitemmetadataprovider.tsx:74](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L74)
-
 Modern formatter for totals rows.
 
 ***
@@ -239,8 +201,6 @@ Modern formatter for totals rows.
 ### ~~totalsFormatter?~~
 
 > `optional` **totalsFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<[`IGroupTotals`](IGroupTotals.md)\<`any`\>\>
-
-Defined in: [src/data/groupitemmetadataprovider.tsx:79](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/data/groupitemmetadataprovider.tsx#L79)
 
 Legacy formatter for totals rows.
 

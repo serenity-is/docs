@@ -20,4 +20,4 @@ public interface IUpdateHandlerAsync<TRow> :
 * class [SaveResponse](./SaveResponse.md)
 * interface [IRow](../Serenity.Data/IRow.md)
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
-* **Source:** *[IUpdateHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/04ac3ea58a41048bed911555c87969edcf6ea031/src/services/RequestHandlers/Save/IUpdateHandlerAsyncT.cs)*
+* **Source:** *[IUpdateHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/IUpdateHandlerAsyncT.cs)*

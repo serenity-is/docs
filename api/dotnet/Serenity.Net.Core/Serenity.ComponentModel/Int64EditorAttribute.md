@@ -21,4 +21,4 @@ public class Int64EditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[Int64EditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/3d68185adc9ca553692b97b9f6c6c7321881b983/src/core/ComponentModel/PropertyGrid/EditorTypes/Int64EditorAttribute.cs)*
+* **Source:** *[Int64EditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/Int64EditorAttribute.cs)*

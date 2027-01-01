@@ -4,7 +4,7 @@
 
 > **textColor**(`color`): `string`
 
-Defined in: [src/base/icons.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L37)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 Returns the text utility class for a [TextColor](../type-aliases/TextColor.md).
 

@@ -53,4 +53,4 @@ public class UploadOptions : IUploadFileConstraints, IUploadFileOptions, IUpload
 * interface [IUploadFileOptions](./IUploadFileOptions.md)
 * interface [IUploadImageConstraints](./IUploadImageConstraints.md)
 * interface [IUploadImageOptions](./IUploadImageOptions.md)
-* **Source:** *[UploadOptions.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/core/ComponentModel/Upload/UploadOptions.cs)*
+* **Source:** *[UploadOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Upload/UploadOptions.cs)*

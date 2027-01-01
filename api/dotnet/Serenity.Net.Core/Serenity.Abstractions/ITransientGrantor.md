@@ -23,4 +23,4 @@ A grant applies to the current request. Without a request, it applies to the cur
 
 ## See Also
 
-* **Source:** *[ITransientGrantor.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Authorization/ITransientGrantor.cs)*
+* **Source:** *[ITransientGrantor.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/ITransientGrantor.cs)*

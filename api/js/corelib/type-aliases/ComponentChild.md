@@ -4,7 +4,7 @@
 
 > **ComponentChild** = `string` \| `number` \| `Iterable`\<`ComponentChild`\> \| `ComponentChild`[] \| \{ `peek`: () => `ComponentChild`; `subscribe`: (`cb`) => `void`; `value`: `ComponentChild`; \} \| [`JSXElement`](JSXElement.md) \| `NodeList` \| `ChildNode` \| `HTMLCollection` \| [`ShadowRootContainer`](ShadowRootContainer.md) \| `DocumentFragment` \| `Text` \| `Comment` \| `Node` \| `boolean` \| `null` \| `undefined`
 
-Defined in: [../domwise/dist/index.d.ts:2570](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2570)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A single child that can be rendered inside a JSX element.
 

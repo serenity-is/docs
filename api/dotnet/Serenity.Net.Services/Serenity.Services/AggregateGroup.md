@@ -27,4 +27,4 @@ public class AggregateGroup
 
 ## See Also
 
-* **Source:** *[AggregateGroup.cs](https://github.com/serenity-is/Serenity/blob/6144b41ef39a82d81dd7e4950b256ff86e79a141/src/services/Models/AggregateGroup.cs)*
+* **Source:** *[AggregateGroup.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/AggregateGroup.cs)*

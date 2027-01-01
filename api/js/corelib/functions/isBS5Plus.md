@@ -4,7 +4,7 @@
 
 > **isBS5Plus**(): `boolean`
 
-Defined in: [src/base/environment.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/environment.ts#L33)
+Defined in: [src/base/environment.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/environment.ts)
 
 Determines whether Bootstrap 5 or later is loaded on the page.
 

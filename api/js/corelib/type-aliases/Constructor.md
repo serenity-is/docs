@@ -4,7 +4,7 @@
 
 > **Constructor**\<`T`\> = (...`args`) => `T`
 
-Defined in: [src/index.ts:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/index.ts#L145)
+Defined in: [src/index.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/index.ts)
 
 ## Type Parameters
 

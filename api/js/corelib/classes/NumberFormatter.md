@@ -2,7 +2,7 @@
 
 # Class: NumberFormatter
 
-Defined in: [src/ui/formatters/numberformatter.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L6)
+Defined in: [src/ui/formatters/numberformatter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts)
 
 Formats numeric values via [formatNumber](../functions/formatNumber.md) (default `"0.##"`).
 
@@ -15,8 +15,6 @@ Formats numeric values via [formatNumber](../functions/formatNumber.md) (default
 ### Constructor
 
 > **new NumberFormatter**(`props`): `NumberFormatter`
-
-Defined in: [src/ui/formatters/numberformatter.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L14)
 
 Creates a new NumberFormatter.
 
@@ -42,8 +40,6 @@ Number format string (default `"0.##"`).
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/numberformatter.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L14)
-
 Formatter options.
 
 #### displayFormat?
@@ -56,8 +52,6 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/numberformatter.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L7)
-
 ## Accessors
 
 ### displayFormat
@@ -65,8 +59,6 @@ Defined in: [src/ui/formatters/numberformatter.ts:7](https://github.com/serenity
 #### Get Signature
 
 > **get** **displayFormat**(): `string`
-
-Defined in: [src/ui/formatters/numberformatter.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L64)
 
 Gets the number display format.
 
@@ -79,8 +71,6 @@ The display format string.
 #### Set Signature
 
 > **set** **displayFormat**(`value`): `void`
-
-Defined in: [src/ui/formatters/numberformatter.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L69)
 
 Sets the number display format.
 
@@ -101,8 +91,6 @@ The display format string.
 ### format()
 
 > **format**(`ctx`): `string`
-
-Defined in: [src/ui/formatters/numberformatter.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L23)
 
 Formats the cell value as a number string.
 
@@ -129,8 +117,6 @@ Formatted number string.
 ### format()
 
 > `static` **format**(`value`, `format?`): `string`
-
-Defined in: [src/ui/formatters/numberformatter.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L33)
 
 Static compat helper to format any numeric-like value with HTML encoding.
 
@@ -159,8 +145,6 @@ Formatted string.
 ### formatValue()
 
 > `static` **formatValue**(`value`, `format?`): `string`
-
-Defined in: [src/ui/formatters/numberformatter.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/numberformatter.ts#L44)
 
 Static helper to format any numeric-like value.
 This does not HTML encode returned value.

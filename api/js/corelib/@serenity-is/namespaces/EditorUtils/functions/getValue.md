@@ -4,7 +4,7 @@
 
 > **getValue**(`editor`): `any`
 
-Defined in: [src/ui/editors/editorutils.tsx:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx#L52)
+Defined in: [src/ui/editors/editorutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx)
 
 Returns the current value of an editor.
 

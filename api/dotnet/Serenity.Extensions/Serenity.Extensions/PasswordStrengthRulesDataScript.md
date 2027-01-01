@@ -23,4 +23,4 @@ public class PasswordStrengthRulesDataScript : DataScript<PasswordStrengthRules>
 
 * class [DataScript&lt;TData&gt;](../../Serenity.Net.Services/Serenity.Web/DataScript-1.md)
 * class [PasswordStrengthRules](./PasswordStrengthRules.md)
-* **Source:** *[PasswordStrengthRulesDataScript.cs](https://github.com/serenity-is/Serenity/blob/996e620854dd44715465a4898d52f11f4fdf110b/common-features/src/extensions/Modules/Membership/PasswordStrength/PasswordStrengthRulesDataScript.cs)*
+* **Source:** *[PasswordStrengthRulesDataScript.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordStrength/PasswordStrengthRulesDataScript.cs)*

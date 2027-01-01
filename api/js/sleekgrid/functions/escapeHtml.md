@@ -4,7 +4,7 @@
 
 > **escapeHtml**(`s`): `string`
 
-Defined in: [src/core/util.tsx:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L40)
+Defined in: [src/core/util.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx)
 
 Escapes a value for safe insertion as HTML when `enableHtmlRendering` is `true`.
 When called as `ctx.escape()` (without arguments) inside a formatter, uses `this.value`.

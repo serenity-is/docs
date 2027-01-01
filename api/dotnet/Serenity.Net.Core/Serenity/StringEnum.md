@@ -47,4 +47,4 @@ public abstract class WidgetCategory : StringEnum
 
 ## See Also
 
-* **Source:** *[StringEnum.cs](https://github.com/serenity-is/Serenity/blob/a75b99310ca194a360f1da1b131f539fd279c957/src/core/StringEnum/StringEnum.cs)*
+* **Source:** *[StringEnum.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/StringEnum/StringEnum.cs)*

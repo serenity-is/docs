@@ -4,7 +4,7 @@
 
 > `const` **executeEverytimeWhenShown**: (`el`, `callback`, `callNowIfVisible`) => `number` = `executeEverytimeWhenVisible`
 
-Defined in: [src/ui/helpers/lazyloadhelper.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/lazyloadhelper.ts#L14)
+Defined in: [src/ui/helpers/lazyloadhelper.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/lazyloadhelper.ts)
 
 Executes the given callback every time the element becomes visible.
 

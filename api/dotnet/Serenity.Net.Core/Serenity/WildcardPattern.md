@@ -22,4 +22,4 @@ public sealed class WildcardPattern
 
 ## See Also
 
-* **Source:** *[WildcardPattern.cs](https://github.com/serenity-is/Serenity/blob/ced4bb66b04b291f55f1b3c0f9bcae353e46de23/src/core/Helpers/WildcardPattern.cs)*
+* **Source:** *[WildcardPattern.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Helpers/WildcardPattern.cs)*

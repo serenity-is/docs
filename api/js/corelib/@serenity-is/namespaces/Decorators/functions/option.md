@@ -4,7 +4,7 @@
 
 > **option**(): (`target`, `propertyKey`) => `void`
 
-Defined in: [src/types/decorators.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L89)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Marks a property/field as a reflective option (adds [OptionAttribute](../../../../classes/OptionAttribute.md)).
 

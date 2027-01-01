@@ -15,4 +15,4 @@ public static class NestedLocalTextRegistration
 
 ## See Also
 
-* **Source:** *[NestedLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/NestedLocalTextRegistration.cs)*
+* **Source:** *[NestedLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/NestedLocalTextRegistration.cs)*

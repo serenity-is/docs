@@ -2,7 +2,7 @@
 
 # Interface: ComponentClass\<P, T\>
 
-Defined in: [../domwise/dist/index.d.ts:2654](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2654)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A class-based JSX component. Extend `Component` or implement this interface
 and override `render` to return a `JSXElement`.
@@ -27,8 +27,6 @@ The type of the DOM node the component renders.
 
 > **new ComponentClass**(`props`): [`ComponentInstance`](ComponentInstance.md)\<`P`, `T`\>
 
-Defined in: [../domwise/dist/index.d.ts:2659](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2659)
-
 Constructs the component with the given props.
 
 #### Parameters
@@ -49,8 +47,6 @@ Props including optional `children`.
 
 > `optional` **defaultProps**: `Partial`\<`P`\>
 
-Defined in: [../domwise/dist/index.d.ts:2661](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2661)
-
 Optional default prop values merged in by the JSX factory before construction.
 
 ***
@@ -58,7 +54,5 @@ Optional default prop values merged in by the JSX factory before construction.
 ### displayName?
 
 > `optional` **displayName**: `string`
-
-Defined in: [../domwise/dist/index.d.ts:2663](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2663)
 
 Optional display name used in devtools / error messages.

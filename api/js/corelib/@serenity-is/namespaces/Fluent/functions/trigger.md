@@ -4,7 +4,7 @@
 
 > **trigger**(`element`, `type`, `args?`): `Event` & `object`
 
-Defined in: [src/base/fluent.ts:647](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L647)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Dispatches a synthetic event on the element.
 

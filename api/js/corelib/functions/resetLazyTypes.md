@@ -4,7 +4,7 @@
 
 > **resetLazyTypes**(): `void`
 
-Defined in: [src/base/config.ts:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/config.ts#L152)
+Defined in: [src/base/config.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/config.ts)
 
 Makes the types that can be lazily loaded read again from the DOM when a type is next requested.
 

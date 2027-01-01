@@ -34,4 +34,4 @@ public static class SelectEditorTexts
 
 ## See Also
 
-* **Source:** *[SelectEditorTexts.cs](https://github.com/serenity-is/Serenity/blob/7135ca39a667d38dd116efe537a76f27c06ff47c/src/web/texts/SelectEditorTexts.cs)*
+* **Source:** *[SelectEditorTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/SelectEditorTexts.cs)*

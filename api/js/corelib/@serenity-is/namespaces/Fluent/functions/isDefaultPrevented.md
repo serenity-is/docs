@@ -4,7 +4,7 @@
 
 > **isDefaultPrevented**(`event`): `boolean`
 
-Defined in: [src/base/fluent.ts:802](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L802)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Tests whether `preventDefault()` was called on the event, supporting both native and jQuery-wrapped events.
 

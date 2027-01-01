@@ -24,4 +24,4 @@ public class DataTranslationsMigration : Migration
 
 ## See Also
 
-* **Source:** *[DataTranslationsMigration.cs](https://github.com/serenity-is/Serenity/blob/bf8589f769b17635df53eef14b3d92c70aa4dc16/common-features/src/extensions/Modules/DataTranslations/DataTranslationsMigration.cs)*
+* **Source:** *[DataTranslationsMigration.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/DataTranslations/DataTranslationsMigration.cs)*

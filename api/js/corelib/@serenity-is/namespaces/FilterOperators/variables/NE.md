@@ -4,6 +4,6 @@
 
 > `const` **NE**: `"ne"` = `'ne'`
 
-Defined in: [src/ui/filtering/filteroperator.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L31)
+Defined in: [src/ui/filtering/filteroperator.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts)
 
 Not equals operator.

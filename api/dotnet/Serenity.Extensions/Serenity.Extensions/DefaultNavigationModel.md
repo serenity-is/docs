@@ -18,4 +18,4 @@ public class DefaultNavigationModel : INavigationModel
 ## See Also
 
 * interface [INavigationModel](../../Serenity.Net.Core/Serenity.Navigation/INavigationModel.md)
-* **Source:** *[DefaultNavigationModel.cs](https://github.com/serenity-is/Serenity/blob/78c3ce92f2c16f828eefb68c92243916a0874d2b/common-features/src/extensions/Modules/Navigation/DefaultNavigationModel.cs)*
+* **Source:** *[DefaultNavigationModel.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Navigation/DefaultNavigationModel.cs)*

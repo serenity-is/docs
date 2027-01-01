@@ -24,4 +24,4 @@ public class AuditChange
 
 ## See Also
 
-* **Source:** *[AuditChange.cs](https://github.com/serenity-is/Serenity/blob/668158679c2aac759f28f92e8f8ec849de3706d0/common-features/src/extensions/Modules/AuditLog/AuditChange.cs)*
+* **Source:** *[AuditChange.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AuditLog/AuditChange.cs)*

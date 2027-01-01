@@ -4,7 +4,7 @@
 
 > **getPropertyValue**(`o`, `property`): `any`
 
-Defined in: [src/ui/widgets/reflectionoptionssetter.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/reflectionoptionssetter.ts#L18)
+Defined in: [src/ui/widgets/reflectionoptionssetter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/reflectionoptionssetter.ts)
 
 Gets a property value via `get_<property>` or direct field access.
 

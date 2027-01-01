@@ -26,4 +26,4 @@ Only the members declared on the type itself are read, like the server typings g
 
 ## See Also
 
-* **Source:** *[StringEnumInfo.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/StringEnum/StringEnumInfo.cs)*
+* **Source:** *[StringEnumInfo.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/StringEnum/StringEnumInfo.cs)*

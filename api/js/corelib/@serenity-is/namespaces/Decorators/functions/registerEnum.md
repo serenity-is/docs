@@ -4,7 +4,7 @@
 
 > **registerEnum**(`target`, `optOrEnumKey?`, `name?`): `void`
 
-Defined in: [src/types/decorators.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L54)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Registers an enum with optional keys.
 

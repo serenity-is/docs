@@ -4,7 +4,7 @@
 
 > **addClass**(`element`, `value`): `void`
 
-Defined in: [src/base/fluent.ts:657](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L657)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Adds one or more classes to the element.
 

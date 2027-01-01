@@ -2,7 +2,7 @@
 
 # Class: AutoTooltips
 
-Defined in: [src/plugins/autotooltips.ts:21](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L21)
+Defined in: [src/plugins/autotooltips.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts)
 
 Grid plugin that automatically sets `title` tooltips for truncated cell content.
 Handles overflow detection via `clientWidth < scrollWidth` and optional truncation.
@@ -16,8 +16,6 @@ Handles overflow detection via `clientWidth < scrollWidth` and optional truncati
 ### Constructor
 
 > **new AutoTooltips**(`options?`): `AutoTooltips`
-
-Defined in: [src/plugins/autotooltips.ts:32](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L32)
 
 Creates the plugin.
 
@@ -39,8 +37,6 @@ Partial options merged with [AutoTooltips.defaults](#defaults).
 
 > **pluginName**: `string` = `"AutoTooltips"`
 
-Defined in: [src/plugins/autotooltips.ts:113](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L113)
-
 Plugin name for lookup via `grid.getPluginByName()`.
 
 #### Implementation of
@@ -53,8 +49,6 @@ Plugin name for lookup via `grid.getPluginByName()`.
 
 > `readonly` `static` **defaults**: [`AutoTooltipsOptions`](../interfaces/AutoTooltipsOptions.md)
 
-Defined in: [src/plugins/autotooltips.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L40)
-
 Default option values.
 
 ## Methods
@@ -62,8 +56,6 @@ Default option values.
 ### destroy()
 
 > **destroy**(): `void`
-
-Defined in: [src/plugins/autotooltips.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L64)
 
 Detaches handlers installed by [AutoTooltips.init](#init).
 
@@ -80,8 +72,6 @@ Detaches handlers installed by [AutoTooltips.init](#init).
 ### init()
 
 > **init**(`grid`): `void`
-
-Defined in: [src/plugins/autotooltips.ts:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/autotooltips.ts#L51)
 
 Attaches overflow-tooltip handlers based on current options.
 

@@ -20,4 +20,4 @@ public enum AggregateType
 
 ## See Also
 
-* **Source:** *[AggregateType.cs](https://github.com/serenity-is/Serenity/blob/b05e6ba57343d309378314e7469e032d43885daf/src/services/Models/AggregateType.cs)*
+* **Source:** *[AggregateType.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/AggregateType.cs)*

@@ -19,4 +19,4 @@ public class GroupBy
 
 ## See Also
 
-* **Source:** *[GroupBy.cs](https://github.com/serenity-is/Serenity/blob/fe315f91b4a5c5394577bb16974537aae1fd90e8/src/services/Models/GroupBy.cs)*
+* **Source:** *[GroupBy.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/GroupBy.cs)*

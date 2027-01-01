@@ -20,4 +20,4 @@ public static class ResetPasswordEmailTexts
 
 ## See Also
 
-* **Source:** *[ResetPasswordEmailTexts.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Modules/Membership/PasswordActions/ResetPasswordEmailTexts.cs)*
+* **Source:** *[ResetPasswordEmailTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordActions/ResetPasswordEmailTexts.cs)*

@@ -22,4 +22,4 @@ public interface ISaveHandlerAsync<TRow> : ICreateHandlerAsync<TRow>,
 * interface [IUpdateHandlerAsync&lt;TRow&gt;](./IUpdateHandlerAsync-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
-* **Source:** *[ISaveHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/04ac3ea58a41048bed911555c87969edcf6ea031/src/services/RequestHandlers/Save/ISaveHandlerAsyncT.cs)*
+* **Source:** *[ISaveHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/ISaveHandlerAsyncT.cs)*

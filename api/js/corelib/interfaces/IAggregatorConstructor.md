@@ -2,7 +2,7 @@
 
 # Interface: IAggregatorConstructor
 
-Defined in: [src/slick/aggregatortyperegistry.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L7)
+Defined in: [src/slick/aggregatortyperegistry.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts)
 
 Constructor interface for aggregator classes.
 
@@ -11,8 +11,6 @@ Constructor interface for aggregator classes.
 ### Constructor
 
 > **new IAggregatorConstructor**(`field`, ...`args`): [`IAggregator`](IAggregator.md)
-
-Defined in: [src/slick/aggregatortyperegistry.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L9)
 
 Creates a new aggregator instance.
 
@@ -38,8 +36,6 @@ The field to aggregate.
 
 > **aggregateKey**: `string`
 
-Defined in: [src/slick/aggregatortyperegistry.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L14)
-
 A unique key for the aggregator (like 'sum', 'avg', etc.). This is also used in the totals object
 as a property key to store the results of this aggregator.
 
@@ -49,8 +45,6 @@ as a property key to store the results of this aggregator.
 
 > `optional` **displayName**: `string`
 
-Defined in: [src/slick/aggregatortyperegistry.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L18)
-
 A user-friendly display name for the aggregator (like "Sum", "Average", etc.)
 
 ***
@@ -58,8 +52,6 @@ A user-friendly display name for the aggregator (like "Sum", "Average", etc.)
 ### summaryType?
 
 > `optional` **summaryType**: [`SummaryType`](../enumerations/SummaryType.md)
-
-Defined in: [src/slick/aggregatortyperegistry.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L23)
 
 Corresponding SummaryType enum value (like SummaryType.Sum, SummaryType.Avg, etc.),
 if any.

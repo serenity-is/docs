@@ -22,4 +22,4 @@ public class RadioButtonEditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[RadioButtonEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/6c2c8b9b58eaaa916c9392f8b0aee328f8552488/src/core/ComponentModel/PropertyGrid/EditorTypes/RadioButtonEditorAttribute.cs)*
+* **Source:** *[RadioButtonEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/RadioButtonEditorAttribute.cs)*

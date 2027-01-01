@@ -2,7 +2,7 @@
 
 # Class: EditorFiltering
 
-Defined in: [src/ui/filtering/editorfiltering.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L11)
+Defined in: [src/ui/filtering/editorfiltering.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts)
 
 A filtering handler that uses an editor type resolved from the editor type registry.
 
@@ -15,8 +15,6 @@ A filtering handler that uses an editor type resolved from the editor type regis
 ### Constructor
 
 > **new EditorFiltering**(`props`): `EditorFiltering`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L18)
 
 Creates an editor filtering handler.
 
@@ -52,8 +50,6 @@ Options including the editor type and operator flags.
 
 > `protected` **editor**: [`Widget`](Widget.md)
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L39)
-
 #### Inherited from
 
 [`BaseEditorFiltering`](BaseEditorFiltering.md).[`editor`](BaseEditorFiltering.md#editor)
@@ -63,8 +59,6 @@ Defined in: [src/ui/filtering/baseeditorfiltering.ts:39](https://github.com/sere
 ### editorTypeRef
 
 > **editorTypeRef**: `any`
-
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L18)
 
 Constructor of the editor widget type.
 
@@ -77,8 +71,6 @@ Constructor of the editor widget type.
 ### props
 
 > `readonly` **props**: `object` = `{}`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L18)
 
 Options including the editor type and operator flags.
 
@@ -100,8 +92,6 @@ Options including the editor type and operator flags.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/filtering/editorfiltering.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L12)
-
 #### Overrides
 
 [`BaseEditorFiltering`](BaseEditorFiltering.md).[`[typeInfo]`](BaseEditorFiltering.md#typeinfo)
@@ -114,8 +104,6 @@ Defined in: [src/ui/filtering/editorfiltering.ts:12](https://github.com/serenity
 
 > **get** **editorType**(): `string`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L24)
-
 The editor type key.
 
 ##### Returns
@@ -125,8 +113,6 @@ The editor type key.
 #### Set Signature
 
 > **set** **editorType**(`value`): `void`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L26)
 
 Sets the editor type key.
 
@@ -148,8 +134,6 @@ Sets the editor type key.
 
 > **get** **useLike**(): `boolean`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L34)
-
 Whether like operators (contains, startsWith) are used.
 
 ##### Returns
@@ -159,8 +143,6 @@ Whether like operators (contains, startsWith) are used.
 #### Set Signature
 
 > **set** **useLike**(`value`): `void`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L36)
 
 Sets whether like operators are used.
 
@@ -182,8 +164,6 @@ Sets whether like operators are used.
 
 > **get** **useRelative**(): `boolean`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L29)
-
 Whether relative comparison operators are used.
 
 ##### Returns
@@ -193,8 +173,6 @@ Whether relative comparison operators are used.
 #### Set Signature
 
 > **set** **useRelative**(`value`): `void`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L31)
 
 Sets whether relative comparison operators are used.
 
@@ -213,8 +191,6 @@ Sets whether relative comparison operators are used.
 ### appendComparisonOperators()
 
 > `protected` **appendComparisonOperators**(`list`): [`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-Defined in: [src/ui/filtering/basefiltering.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L96)
 
 Appends the comparison operators (eq, ne, lt, le, gt, ge).
 
@@ -242,8 +218,6 @@ The operator list.
 
 > `protected` **appendNullableOperators**(`list`): [`FilterOperator`](../interfaces/FilterOperator.md)[]
 
-Defined in: [src/ui/filtering/basefiltering.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L82)
-
 Appends the is-null and is-not-null operators when the field is nullable.
 
 #### Parameters
@@ -270,8 +244,6 @@ The operator list.
 
 > `protected` **argumentNull**(): `Error`
 
-Defined in: [src/ui/filtering/basefiltering.ts:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L301)
-
 Returns the error thrown when a required value is missing.
 
 #### Returns
@@ -290,8 +262,6 @@ The error.
 
 > **createEditor**(): `void`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L98)
-
 Creates the editor for the current operator. If its type has to be loaded, it is created when the
 type is loaded, and until then the state methods work with the state that will be applied to it.
 
@@ -308,8 +278,6 @@ type is loaded, and until then the state methods work with the state that will b
 ### displayText()
 
 > `protected` **displayText**(`op`, `values?`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L168)
 
 Builds the display text for an operator and its values.
 
@@ -343,8 +311,6 @@ The display text.
 
 > **get\_container**(): `HTMLElement`
 
-Defined in: [src/ui/filtering/basefiltering.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L41)
-
 Returns the container element for the editor.
 
 #### Returns
@@ -362,8 +328,6 @@ The container element.
 ### get\_field()
 
 > **get\_field**(): [`PropertyItem`](../interfaces/PropertyItem.md)
-
-Defined in: [src/ui/filtering/basefiltering.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L23)
 
 Returns the field being filtered.
 
@@ -383,8 +347,6 @@ The field.
 
 > **get\_operator**(): [`FilterOperator`](../interfaces/FilterOperator.md)
 
-Defined in: [src/ui/filtering/basefiltering.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L59)
-
 Returns the current operator.
 
 #### Returns
@@ -402,8 +364,6 @@ The operator.
 ### getCriteria()
 
 > **getCriteria**(): `CriteriaWithText`
-
-Defined in: [src/ui/filtering/basefiltering.ts:192](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L192)
 
 Returns the criteria and display text for the current operator.
 
@@ -423,8 +383,6 @@ The criteria with display text.
 
 > **getCriteriaField**(): `string`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L70)
-
 Returns the criteria field name, using the filtering id field when applicable.
 
 #### Returns
@@ -442,8 +400,6 @@ The criteria field name.
 ### getEditorOptions()
 
 > **getEditorOptions**(): `any`
-
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L84)
 
 Returns the options for the editor widget.
 
@@ -463,8 +419,6 @@ The editor options.
 
 > **getEditorText**(): `string`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L182)
-
 Returns the display text of the current editor value, which is the state while the editor is loading.
 
 #### Returns
@@ -482,8 +436,6 @@ The editor text.
 ### getEditorValue()
 
 > **getEditorValue**(): `any`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L167)
 
 Returns the current editor value.
 
@@ -503,8 +455,6 @@ The editor value.
 
 > **getOperators**(): [`FilterOperator`](../interfaces/FilterOperator.md)[]
 
-Defined in: [src/ui/filtering/editorfiltering.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L42)
-
 Returns the operators supported by this filtering handler.
 
 #### Returns
@@ -522,8 +472,6 @@ The operators.
 ### getTitle()
 
 > `protected` **getTitle**(`field`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L158)
 
 Returns the localized title of a field.
 
@@ -551,8 +499,6 @@ The title.
 
 > **initQuickFilter**(`filter`): `void`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L198)
-
 Initializes a quick filter using the editor type.
 
 #### Parameters
@@ -577,8 +523,6 @@ The quick filter to initialize.
 
 > `protected` **isNullable**(): `boolean`
 
-Defined in: [src/ui/filtering/basefiltering.ts:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L110)
-
 Whether the field is nullable.
 
 #### Returns
@@ -596,8 +540,6 @@ True when the field is not required.
 ### loadState()
 
 > **loadState**(`state`): `void`
-
-Defined in: [src/ui/filtering/editorfiltering.ts:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L148)
 
 Loads persisted state into the editor, or keeps it until the editor is created.
 
@@ -622,8 +564,6 @@ The persisted state.
 ### operatorFormat()
 
 > `protected` **operatorFormat**(`op`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L149)
 
 Returns the format string for an operator.
 
@@ -651,8 +591,6 @@ The format string.
 
 > **saveState**(): `any`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L159)
-
 Saves the editor state for persistence.
 
 #### Returns
@@ -670,8 +608,6 @@ The saved state.
 ### set\_container()
 
 > **set\_container**(`value`): `void`
-
-Defined in: [src/ui/filtering/basefiltering.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L49)
 
 Sets the container element for the editor.
 
@@ -697,8 +633,6 @@ The container element.
 
 > **set\_field**(`value`): `void`
 
-Defined in: [src/ui/filtering/basefiltering.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L31)
-
 Sets the field being filtered.
 
 #### Parameters
@@ -722,8 +656,6 @@ The field.
 ### set\_operator()
 
 > **set\_operator**(`value`): `void`
-
-Defined in: [src/ui/filtering/basefiltering.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L67)
 
 Sets the current operator.
 
@@ -749,8 +681,6 @@ The operator.
 
 > `protected` **useEditor**(): `boolean`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L69)
-
 Whether the current operator uses an editor.
 
 #### Returns
@@ -769,8 +699,6 @@ True when an editor is used.
 
 > `protected` **useIdField**(): `boolean`
 
-Defined in: [src/ui/filtering/editorfiltering.ts:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/editorfiltering.ts#L190)
-
 Whether to use the id field for the criteria.
 
 #### Returns
@@ -788,8 +716,6 @@ True when an editor is used.
 ### validateEditorValue()
 
 > **validateEditorValue**(`value`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L310)
 
 Validates the editor value.
 
@@ -816,8 +742,6 @@ The validated value.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/filtering/basefiltering.ts:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L382)
 
 #### Type Parameters
 

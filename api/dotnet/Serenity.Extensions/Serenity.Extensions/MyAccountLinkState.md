@@ -18,4 +18,4 @@ public enum MyAccountLinkState
 
 ## See Also
 
-* **Source:** *[MyAccountLinkState.cs](https://github.com/serenity-is/Serenity/blob/a6cededc9d9df5200b21be39a4da522de04139f1/common-features/src/extensions/Modules/Membership/MyAccount/MyAccountLinkState.cs)*
+* **Source:** *[MyAccountLinkState.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/MyAccount/MyAccountLinkState.cs)*

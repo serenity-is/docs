@@ -2,7 +2,7 @@
 
 # Interface: Signal\<T\>
 
-Defined in: [../domwise/dist/index.d.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L97)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A writable signal whose `value` can be set.
 
@@ -26,8 +26,6 @@ The type of the signal's value.
 
 > **set** **value**(`value`): `void`
 
-Defined in: [../domwise/dist/index.d.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L98)
-
 Current value; reading may track a dependency when inside an effect/computed.
 
 ##### Parameters
@@ -50,8 +48,6 @@ Current value; reading may track a dependency when inside an effect/computed.
 
 > **peek**(): `T`
 
-Defined in: [../domwise/dist/index.d.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L85)
-
 Returns the current value without creating a dependency.
 
 #### Returns
@@ -69,8 +65,6 @@ The current value.
 ### subscribe()
 
 > **subscribe**(`fn`): () => `void`
-
-Defined in: [../domwise/dist/index.d.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L91)
 
 Subscribes to value changes.
 

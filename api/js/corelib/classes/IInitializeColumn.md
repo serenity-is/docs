@@ -2,7 +2,7 @@
 
 # Abstract Class: IInitializeColumn
 
-Defined in: [src/ui/formatters/iinitializecolumn.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/iinitializecolumn.ts#L8)
+Defined in: [src/ui/formatters/iinitializecolumn.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/iinitializecolumn.ts)
 
 Type token for formatters/editors that need to modify their grid column at setup time
 (e.g. to declare `referencedFields`).
@@ -23,15 +23,11 @@ Type token for formatters/editors that need to modify their grid column at setup
 
 > `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/iinitializecolumn.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/iinitializecolumn.ts#L9)
-
 ## Methods
 
 ### initializeColumn()
 
 > **initializeColumn**(`column`): `void`
-
-Defined in: [src/ui/formatters/iinitializecolumn.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/iinitializecolumn.ts#L17)
 
 Called during column construction to allow the formatter to adjust column metadata.
 

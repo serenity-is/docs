@@ -2,7 +2,7 @@
 
 # Interface: UndeleteRequest
 
-Defined in: [src/base/servicetypes.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L75)
+Defined in: [src/base/servicetypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts)
 
 Request DTO for `Undelete` handlers (restores a soft-deleted row).
 
@@ -15,7 +15,5 @@ Request DTO for `Undelete` handlers (restores a soft-deleted row).
 ### EntityId?
 
 > `optional` **EntityId**: `any`
-
-Defined in: [src/base/servicetypes.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L77)
 
 Primary key of the entity to undelete.

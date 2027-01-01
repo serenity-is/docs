@@ -16,4 +16,4 @@ public sealed class NodeScriptRunner : IDisposable
 
 ## See Also
 
-* **Source:** *[NodeScriptRunner.cs](https://github.com/serenity-is/Serenity/blob/d756d9e75347cd4fa1bf94def187cb7c2ec2ab2f/src/web/NodeScriptRunner/NodeScriptRunner.cs)*
+* **Source:** *[NodeScriptRunner.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/NodeScriptRunner/NodeScriptRunner.cs)*

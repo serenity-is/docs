@@ -23,4 +23,4 @@ Both the [`TagPrefix`](./TargetDBAttribute/TagPrefix.md) and a legacy `DatabaseK
 
 ## See Also
 
-* **Source:** *[TargetDBAttribute.cs](https://github.com/serenity-is/Serenity/blob/adf2390792b97eb9cd7cc6be227249ddb2b3b9d6/common-features/src/extensions/Modules/MigrationUtils/TargetDBAttribute.cs)*
+* **Source:** *[TargetDBAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/TargetDBAttribute.cs)*

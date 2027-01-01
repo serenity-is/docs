@@ -4,7 +4,7 @@
 
 > **trigger**(`key`): `void`
 
-Defined in: [src/compat/layouttimer.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L137)
+Defined in: [src/compat/layouttimer.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts)
 
 Manually triggers the handler for a registration if the element is currently visible (positive width and height).
 Re-stores the baseline before and after invoking the handler.

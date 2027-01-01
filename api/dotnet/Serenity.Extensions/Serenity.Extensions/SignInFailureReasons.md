@@ -22,4 +22,4 @@ public static class SignInFailureReasons
 
 ## See Also
 
-* **Source:** *[SignInFailureReasons.cs](https://github.com/serenity-is/Serenity/blob/c18c0dd0db90ee841b1e4f15f5aa36511f20c061/common-features/src/extensions/Modules/AccountEvents/SignInFailureReasons.cs)*
+* **Source:** *[SignInFailureReasons.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountEvents/SignInFailureReasons.cs)*

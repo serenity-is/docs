@@ -19,4 +19,4 @@ The normalized field must be updated whenever the email changes, otherwise the u
 
 ## See Also
 
-* **Source:** *[INormalizedEmailRow.cs](https://github.com/serenity-is/Serenity/blob/c23ad0526a306b9ddfab6f55b122c219de50f57f/common-features/src/extensions/Modules/Authorization/INormalizedEmailRow.cs)*
+* **Source:** *[INormalizedEmailRow.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/INormalizedEmailRow.cs)*

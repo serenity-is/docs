@@ -2,7 +2,7 @@
 
 # Class: Lookup\<TItem\>
 
-Defined in: [src/base/lookup.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L25)
+Defined in: [src/base/lookup.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts)
 
 Concrete implementation of the Lookup interface for client-side use.
 Maintains `items` and a `itemById` index synchronized via [Lookup.update](#update).
@@ -27,8 +27,6 @@ Type of the lookup items.
 ### Constructor
 
 > **new Lookup**\<`TItem`\>(`options`, `items?`): `Lookup`\<`TItem`\>
-
-Defined in: [src/base/lookup.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L77)
 
 Creates a new lookup instance.
 
@@ -56,8 +54,6 @@ Optional initial item array. If provided, [update](#update) is called immediatel
 
 > **cssClassField**: `string`
 
-Defined in: [src/base/lookup.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L41)
-
 Name of the CSS class field (copied from [LookupOptions.cssClassField](../interfaces/LookupOptions.md#cssclassfield)).
 
 ***
@@ -65,8 +61,6 @@ Name of the CSS class field (copied from [LookupOptions.cssClassField](../interf
 ### iconField
 
 > **iconField**: `string`
-
-Defined in: [src/base/lookup.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L37)
 
 Name of the icon field (copied from [LookupOptions.iconField](../interfaces/LookupOptions.md#iconfield)).
 
@@ -76,8 +70,6 @@ Name of the icon field (copied from [LookupOptions.iconField](../interfaces/Look
 
 > **idField**: `string`
 
-Defined in: [src/base/lookup.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L31)
-
 Name of the ID field (copied from [LookupOptions.idField](../interfaces/LookupOptions.md#idfield)).
 
 ***
@@ -85,8 +77,6 @@ Name of the ID field (copied from [LookupOptions.idField](../interfaces/LookupOp
 ### itemById
 
 > **itemById**: `object`
-
-Defined in: [src/base/lookup.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L29)
 
 Dictionary mapping stringified [LookupOptions.idField](../interfaces/LookupOptions.md#idfield) values to their corresponding items.
 
@@ -100,8 +90,6 @@ Dictionary mapping stringified [LookupOptions.idField](../interfaces/LookupOptio
 
 > **items**: `TItem`[]
 
-Defined in: [src/base/lookup.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L27)
-
 Flat array of all lookup items.
 
 ***
@@ -109,8 +97,6 @@ Flat array of all lookup items.
 ### parentIdField
 
 > **parentIdField**: `string`
-
-Defined in: [src/base/lookup.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L33)
 
 Name of the parent-ID field for hierarchical lookups (copied from [LookupOptions.parentIdField](../interfaces/LookupOptions.md#parentidfield)).
 
@@ -120,8 +106,6 @@ Name of the parent-ID field for hierarchical lookups (copied from [LookupOptions
 
 > **textField**: `string`
 
-Defined in: [src/base/lookup.ts:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L35)
-
 Name of the display-text field (copied from [LookupOptions.textField](../interfaces/LookupOptions.md#textfield)).
 
 ***
@@ -130,8 +114,6 @@ Name of the display-text field (copied from [LookupOptions.textField](../interfa
 
 > **textKeyField**: `string`
 
-Defined in: [src/base/lookup.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L39)
-
 Name of the text key field (copied from [LookupOptions.textKeyField](../interfaces/LookupOptions.md#textkeyfield)).
 
 ## Methods
@@ -139,8 +121,6 @@ Name of the text key field (copied from [LookupOptions.textKeyField](../interfac
 ### update()?
 
 > `optional` **update**(`value`): `void`
-
-Defined in: [src/base/lookup.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/lookup.ts#L97)
 
 Replaces the lookup contents and rebuilds the `itemById` index.
 

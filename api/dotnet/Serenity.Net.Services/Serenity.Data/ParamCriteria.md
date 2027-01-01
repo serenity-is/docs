@@ -33,4 +33,4 @@ Initializes a new instance of the [`ParamCriteria`](./ParamCriteria.md) class.
 ## See Also
 
 * class [BaseCriteria](./BaseCriteria.md)
-* **Source:** *[ParamCriteria.cs](https://github.com/serenity-is/Serenity/blob/489f72f785a9733fa81e465e1a3854209296a6c0/src/services/Data/Criteria/ParamCriteria.cs)*
+* **Source:** *[ParamCriteria.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/ParamCriteria.cs)*

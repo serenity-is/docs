@@ -2,7 +2,7 @@
 
 # Class: EditorLock
 
-Defined in: [src/core/editing.ts:210](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L210)
+Defined in: [src/core/editing.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts)
 
 Locking helper that ensures only a single [EditController](../interfaces/EditController.md) is active at a time.
 Prevents concurrent edits and validation races; the grid queries this before
@@ -23,8 +23,6 @@ navigating, sorting, or scrolling while an edit is open.
 ### activate()
 
 > **activate**(`editController`): `void`
-
-Defined in: [src/core/editing.ts:228](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L228)
 
 Acquires the edit lock for the given controller.
 Throws if another controller already holds the lock or if the controller
@@ -48,8 +46,6 @@ Controller acquiring the lock.
 
 > **cancelCurrentEdit**(): `boolean`
 
-Defined in: [src/core/editing.ts:268](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L268)
-
 Attempts to cancel the current edit via the active controller.
 
 #### Returns
@@ -64,8 +60,6 @@ Attempts to cancel the current edit via the active controller.
 
 > **commitCurrentEdit**(): `boolean`
 
-Defined in: [src/core/editing.ts:260](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L260)
-
 Attempts to commit the current edit via the active controller.
 
 #### Returns
@@ -79,8 +73,6 @@ Attempts to commit the current edit via the active controller.
 ### deactivate()
 
 > **deactivate**(`editController`): `void`
-
-Defined in: [src/core/editing.ts:249](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L249)
 
 Releases the edit lock held by the given controller.
 Throws if the controller is not the currently active one.
@@ -102,8 +94,6 @@ Controller releasing the lock.
 ### isActive()
 
 > **isActive**(`editController?`): `boolean`
-
-Defined in: [src/core/editing.ts:218](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L218)
 
 Checks whether an edit controller currently holds the edit lock.
 

@@ -4,7 +4,7 @@
 
 > **setPropertyValue**(`o`, `property`, `value`): `void`
 
-Defined in: [src/ui/widgets/reflectionoptionssetter.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/reflectionoptionssetter.ts#L38)
+Defined in: [src/ui/widgets/reflectionoptionssetter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/reflectionoptionssetter.ts)
 
 Sets a property value via `set_<property>` or direct field assignment.
 

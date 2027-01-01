@@ -4,7 +4,7 @@
 
 > **CheckmarkFormatter**(`ctx`): [`FormatterResult`](../type-aliases/FormatterResult.md)
 
-Defined in: [src/formatters/formatters.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/formatters.ts#L75)
+Defined in: [src/formatters/formatters.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/formatters.ts)
 
 Renders a boolean value as a checkmark icon; nothing when falsy.
 

@@ -15,4 +15,4 @@ public static class EntityServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[EntityServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/5c67dd19edec5cada81dc820cb37970a1c87f35a/src/services/Entity/Extensions/EntityServiceCollectionExtensions.cs)*
+* **Source:** *[EntityServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Extensions/EntityServiceCollectionExtensions.cs)*

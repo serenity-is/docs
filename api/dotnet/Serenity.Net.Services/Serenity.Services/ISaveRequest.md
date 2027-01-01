@@ -18,4 +18,4 @@ public interface ISaveRequest
 
 ## See Also
 
-* **Source:** *[ISaveRequest.cs](https://github.com/serenity-is/Serenity/blob/d947fc2cb1fa45d4549127cb6158b7af08071c3d/src/services/Models/ISaveRequest.cs)*
+* **Source:** *[ISaveRequest.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/ISaveRequest.cs)*

@@ -22,4 +22,4 @@ Use [`PageAuthorizeAttribute`](./PageAuthorizeAttribute.md) for a permission tha
 
 ## See Also
 
-* **Source:** *[HandleAccessDeniedAttribute.cs](https://github.com/serenity-is/Serenity/blob/910bade7bce61811cae25e7a5d5244e71e88249b/src/web/Mvc/Filters/HandleAccessDeniedAttribute.cs)*
+* **Source:** *[HandleAccessDeniedAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Filters/HandleAccessDeniedAttribute.cs)*

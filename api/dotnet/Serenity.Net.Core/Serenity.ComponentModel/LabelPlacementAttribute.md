@@ -21,4 +21,4 @@ public class LabelPlacementAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LabelPlacementAttribute.cs](https://github.com/serenity-is/Serenity/blob/2fc7635689c95c42a9a1cf9f1ced37dfcffefed5/src/core/ComponentModel/PropertyGrid/Layout/LabelPlacementAttribute.cs)*
+* **Source:** *[LabelPlacementAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/Layout/LabelPlacementAttribute.cs)*

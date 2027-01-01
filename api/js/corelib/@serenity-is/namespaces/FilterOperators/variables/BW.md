@@ -4,6 +4,6 @@
 
 > `const` **BW**: `"bw"` = `'bw'`
 
-Defined in: [src/ui/filtering/filteroperator.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L41)
+Defined in: [src/ui/filtering/filteroperator.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts)
 
 Between operator.

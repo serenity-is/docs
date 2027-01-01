@@ -18,4 +18,4 @@ public class ConnectionKeyAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[ConnectionKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/5a4f4fe11b63b33138eef44d2abe2d781823550d/src/core/ComponentModel/Connection/ConnectionKeyAttribute.cs)*
+* **Source:** *[ConnectionKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Connection/ConnectionKeyAttribute.cs)*

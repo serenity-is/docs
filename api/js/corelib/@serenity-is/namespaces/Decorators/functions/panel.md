@@ -4,7 +4,7 @@
 
 > **panel**(`value`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L173)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy decorator that attaches a [PanelAttribute](../../../../classes/PanelAttribute.md) to a dialog class.
 

@@ -4,7 +4,7 @@
 
 > **basicDOMSanitizer**(`dirtyHtml`): `string`
 
-Defined in: [src/core/util.tsx:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L66)
+Defined in: [src/core/util.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx)
 
 Lightweight HTML sanitizer using `DOMParser`. Strips scripts, iframes, SVG animations,
 event handlers and dangerous URL protocols; falls back to [escapeHtml](escapeHtml.md) when `DOMParser` is unavailable.

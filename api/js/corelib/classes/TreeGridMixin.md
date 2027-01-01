@@ -2,7 +2,7 @@
 
 # Class: TreeGridMixin\<TItem\>
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L14)
+Defined in: [src/ui/datagrid/treegridmixin.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts)
 
 Adds tree / hierarchy support to a [DataGrid](DataGrid.md) by handling indentation,
 expand/collapse toggles, and parent-before-child ordering.
@@ -21,8 +21,6 @@ Row type displayed in the grid.
 ### Constructor
 
 > **new TreeGridMixin**\<`TItem`\>(`options`): `TreeGridMixin`\<`TItem`\>
-
-Defined in: [src/ui/datagrid/treegridmixin.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L23)
 
 Creates a tree mixin for the specified grid.
 
@@ -44,8 +42,6 @@ Hierarchy configuration including grid reference and parent id accessor.
 
 > **collapseAll**(): `void`
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L116)
-
 Collapses all rows in the associated grid.
 
 #### Returns
@@ -57,8 +53,6 @@ Collapses all rows in the associated grid.
 ### expandAll()
 
 > **expandAll**(): `void`
-
-Defined in: [src/ui/datagrid/treegridmixin.ts:122](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L122)
 
 Expands all rows in the associated grid.
 
@@ -72,8 +66,6 @@ Expands all rows in the associated grid.
 
 > **toggleAll**(): `void`
 
-Defined in: [src/ui/datagrid/treegridmixin.ts:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L108)
-
 Toggles all rows between collapsed and expanded.
 If every row is collapsed, all rows are expanded and vice versa.
 
@@ -86,8 +78,6 @@ If every row is collapsed, all rows are expanded and vice versa.
 ### applyTreeOrdering()
 
 > `static` **applyTreeOrdering**\<`TItem`\>(`items`, `getId`, `getParentId`, `cutOff?`): `TItem`[]
-
-Defined in: [src/ui/datagrid/treegridmixin.ts:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/treegridmixin.ts#L134)
 
 Reorders a set of items so that parents comes before their children.
 This method is required for proper tree ordering, as it is not so easy to perform with SQL.

@@ -41,4 +41,4 @@ public interface IHtmlToPdfOptions
 
 ## See Also
 
-* **Source:** *[IHtmlToPdfOptions.cs](https://github.com/serenity-is/Serenity/blob/c2b62e38c091d8e2f4fd13be7a6f660d149638b9/src/services/Reporting/HtmlToPdf/IHtmlToPdfOptions.cs)*
+* **Source:** *[IHtmlToPdfOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/HtmlToPdf/IHtmlToPdfOptions.cs)*

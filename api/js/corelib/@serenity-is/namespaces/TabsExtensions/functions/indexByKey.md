@@ -4,7 +4,7 @@
 
 > **indexByKey**(`tabs`): `Record`\<`string`, `number`\>
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:145](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L145)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Returns a mapping of tab keys to their zero-based index.
 

@@ -18,4 +18,4 @@ public static class ServiceHelper
 
 ## See Also
 
-* **Source:** *[ServiceHelper.cs](https://github.com/serenity-is/Serenity/blob/10f59e1fb4e1f1dd1b5ab59e660597423229d5ae/src/services/RequestHandlers/Helpers/ServiceHelper.cs)*
+* **Source:** *[ServiceHelper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Helpers/ServiceHelper.cs)*

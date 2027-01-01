@@ -20,4 +20,4 @@ public class EntityLink
 
 ## See Also
 
-* **Source:** *[EntityLink.cs](https://github.com/serenity-is/Serenity/blob/4c080dceb5b55f86568a30f105a2126d1d63c0c1/common-features/src/extensions/Modules/EntityLinks/EntityLink.cs)*
+* **Source:** *[EntityLink.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EntityLinks/EntityLink.cs)*

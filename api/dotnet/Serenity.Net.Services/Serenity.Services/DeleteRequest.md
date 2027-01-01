@@ -18,4 +18,4 @@ public class DeleteRequest : ServiceRequest
 ## See Also
 
 * class [ServiceRequest](./ServiceRequest.md)
-* **Source:** *[DeleteRequest.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/Models/DeleteRequest.cs)*
+* **Source:** *[DeleteRequest.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/DeleteRequest.cs)*

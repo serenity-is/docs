@@ -4,6 +4,6 @@
 
 > `const` **EditorTypeRegistry**: `EditorTypeRegistryImpl`
 
-Defined in: [src/types/editortyperegistry.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/editortyperegistry.ts#L38)
+Defined in: [src/types/editortyperegistry.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/editortyperegistry.ts)
 
 Singleton registry for editor types (keyed by full name and short name without `Editor` suffix).

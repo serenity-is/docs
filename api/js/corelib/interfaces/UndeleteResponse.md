@@ -2,7 +2,7 @@
 
 # Interface: UndeleteResponse
 
-Defined in: [src/base/servicetypes.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L83)
+Defined in: [src/base/servicetypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts)
 
 Response DTO for `Undelete` handlers. No additional fields beyond [ServiceResponse](ServiceResponse.md).
 
@@ -15,8 +15,6 @@ Response DTO for `Undelete` handlers. No additional fields beyond [ServiceRespon
 ### Error?
 
 > `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Defined in: [src/base/servicetypes.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L27)
 
 Error information when the request failed; `undefined` on success.
 

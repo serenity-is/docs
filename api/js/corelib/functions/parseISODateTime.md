@@ -4,7 +4,7 @@
 
 > **parseISODateTime**(`s`): `Date`
 
-Defined in: [src/base/formatting.ts:906](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L906)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Parses a string that is expected to be in ISO 8601 UTC date/time format.
 

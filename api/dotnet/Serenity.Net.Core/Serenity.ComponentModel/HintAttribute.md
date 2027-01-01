@@ -28,4 +28,4 @@ Initializes a new instance of the [`HintAttribute`](./HintAttribute.md) class.
 ## See Also
 
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[HintAttribute.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/src/core/ComponentModel/PropertyGrid/HintAttribute.cs)*
+* **Source:** *[HintAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/HintAttribute.cs)*

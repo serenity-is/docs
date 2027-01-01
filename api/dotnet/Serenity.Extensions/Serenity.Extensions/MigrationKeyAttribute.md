@@ -17,4 +17,4 @@ public class MigrationKeyAttribute : MigrationAttributeBase
 ## See Also
 
 * class [MigrationAttributeBase](./MigrationAttributeBase.md)
-* **Source:** *[MigrationKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/f681c4775d515f42ae248938da92305df66f5c02/common-features/src/extensions/Modules/MigrationUtils/MigrationKeyAttribute.cs)*
+* **Source:** *[MigrationKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/MigrationKeyAttribute.cs)*

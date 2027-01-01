@@ -19,4 +19,4 @@ public record InterceptListRowsArgs : IEquatable<InterceptOperationArgs>
 ## See Also
 
 * record [InterceptOperationArgs](./InterceptOperationArgs.md)
-* **Source:** *[InterceptListRowsArgs.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Entity/Interceptors/InterceptListRowsArgs.cs)*
+* **Source:** *[InterceptListRowsArgs.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Interceptors/InterceptListRowsArgs.cs)*

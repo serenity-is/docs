@@ -4,7 +4,7 @@
 
 > **addLocalText**(`obj`, `pre?`): `void`
 
-Defined in: [src/base/localtext.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L24)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Adds one or more entries to the global localization table.
 

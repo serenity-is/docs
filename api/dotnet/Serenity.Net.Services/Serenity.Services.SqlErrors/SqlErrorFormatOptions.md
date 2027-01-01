@@ -21,4 +21,4 @@ public class SqlErrorFormatOptions
 
 ## See Also
 
-* **Source:** *[SqlErrorFormatOptions.cs](https://github.com/serenity-is/Serenity/blob/129785379640a01aa65d383053b7eb95a1f6890d/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/SqlErrorFormatOptions.cs)*
+* **Source:** *[SqlErrorFormatOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/SqlErrorFormatOptions.cs)*

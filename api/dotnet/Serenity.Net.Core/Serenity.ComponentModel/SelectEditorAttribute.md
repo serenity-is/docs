@@ -20,4 +20,4 @@ public class SelectEditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[SelectEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/ComponentModel/PropertyGrid/EditorTypes/SelectEditorAttribute.cs)*
+* **Source:** *[SelectEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/SelectEditorAttribute.cs)*

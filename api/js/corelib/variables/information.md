@@ -4,7 +4,7 @@
 
 > `const` **information**: (`message`, `onOk?`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `informationDialog`
 
-Defined in: [src/compat/dialogs-compat.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts#L22)
+Defined in: [src/compat/dialogs-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts)
 
 Legacy `information` alias.
 

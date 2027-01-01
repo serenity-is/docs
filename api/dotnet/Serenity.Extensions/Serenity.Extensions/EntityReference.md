@@ -18,4 +18,4 @@ public record EntityReference
 
 ## See Also
 
-* **Source:** *[EntityReference.cs](https://github.com/serenity-is/Serenity/blob/67bda642101da950a2d4609cb3829d8846ca7625/common-features/src/extensions/Modules/EntityLinks/EntityReference.cs)*
+* **Source:** *[EntityReference.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EntityLinks/EntityReference.cs)*

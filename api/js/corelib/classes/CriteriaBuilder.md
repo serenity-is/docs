@@ -2,7 +2,7 @@
 
 # Class: CriteriaBuilder
 
-Defined in: [src/base/criteria.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L15)
+Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Fluent builder for Serenity criteria expressions with completion support.
 
@@ -38,8 +38,6 @@ Criteria("Status").in([1, 2, 3]); // [["Status"], "in", [[1, 2, 3]]]
 
 > **new CriteriaBuilder**(`arrayLength?`): `CriteriaBuilder`
 
-Defined in: C:/Users/volka/AppData/Local/pnpm/global/v11/5ab8-18e1d5b23fbaa060-0/node\_modules/.pnpm/typescript@5.9.3/node\_modules/typescript/lib/lib.es5.d.ts:1514
-
 #### Parameters
 
 ##### arrayLength?
@@ -59,8 +57,6 @@ Defined in: C:/Users/volka/AppData/Local/pnpm/global/v11/5ab8-18e1d5b23fbaa060-0
 ### bw()
 
 > **bw**(`fromInclusive`, `toInclusive`): `any`[]
-
-Defined in: [src/base/criteria.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L25)
 
 Creates a BETWEEN (inclusive) criteria: `field >= from AND field <= to`.
 
@@ -96,8 +92,6 @@ Criteria("Amount").bw(10, 20);
 
 > **contains**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L42)
-
 Creates a `LIKE '%value%'` (contains) criteria.
 
 The value is treated as literal text: LIKE special characters are
@@ -130,8 +124,6 @@ Criteria("Name").contains("ser"); // [["Name"], "like", "%ser%"]
 ### endsWith()
 
 > **endsWith**(`value`): `any`[]
-
-Defined in: [src/base/criteria.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L59)
 
 Creates a `LIKE '%value'` (ends-with) criteria.
 
@@ -166,8 +158,6 @@ Criteria("Email").endsWith("@example.com");
 
 > **eq**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L71)
-
 Creates an equality (`=`) criteria.
 
 #### Parameters
@@ -196,8 +186,6 @@ Criteria("IsActive").eq(true);
 
 > **ge**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L91)
-
 Creates a greater-than-or-equal (`>=`) criteria.
 
 #### Parameters
@@ -220,8 +208,6 @@ Criteria `[field, ">=", value]`.
 
 > **gt**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L81)
-
 Creates a greater-than (`>`) criteria.
 
 #### Parameters
@@ -243,8 +229,6 @@ Criteria `[field, ">", value]`.
 ### in()
 
 > **in**(`values`): `any`[]
-
-Defined in: [src/base/criteria.ts:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L103)
 
 Creates an `IN` criteria.
 
@@ -274,8 +258,6 @@ Criteria("Status").in([1, 2]); // [["Status"], "in", [[1, 2]]]
 
 > **isNotNull**(): `any`[]
 
-Defined in: [src/base/criteria.ts:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L121)
-
 Creates an `IS NOT NULL` criteria.
 
 #### Returns
@@ -290,8 +272,6 @@ Criteria `["is not null", field]`.
 
 > **isNull**(): `any`[]
 
-Defined in: [src/base/criteria.ts:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L112)
-
 Creates an `IS NULL` criteria.
 
 #### Returns
@@ -305,8 +285,6 @@ Criteria `["is null", field]`.
 ### le()
 
 > **le**(`value`): `any`[]
-
-Defined in: [src/base/criteria.ts:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L131)
 
 Creates a less-than-or-equal (`<=`) criteria.
 
@@ -329,8 +307,6 @@ Criteria `[field, "<=", value]`.
 ### like()
 
 > **like**(`value`): `any`[]
-
-Defined in: [src/base/criteria.ts:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L163)
 
 Creates a `LIKE` criteria with the exact pattern provided.
 
@@ -359,8 +335,6 @@ Criteria("Name").like("A%");
 ### likeEscaped()
 
 > **likeEscaped**(`mask`): `any`[]
-
-Defined in: [src/base/criteria.ts:183](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L183)
 
 Creates a `LIKE ... ESCAPE '!'` criteria with a pre-escaped mask.
 
@@ -398,8 +372,6 @@ Criteria("Name").likeEscaped("%a!%b%"); // [["Name"], "like", "%a!%b%", "!"]
 
 > **lt**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L141)
-
 Creates a less-than (`<`) criteria.
 
 #### Parameters
@@ -421,8 +393,6 @@ Criteria `[field, "<", value]`.
 ### ne()
 
 > **ne**(`value`): `any`[]
-
-Defined in: [src/base/criteria.ts:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L151)
 
 Creates a not-equal (`!=`) criteria.
 
@@ -446,8 +416,6 @@ Criteria `[field, "!=", value]`.
 
 > **notIn**(`values`): `any`[]
 
-Defined in: [src/base/criteria.ts:212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L212)
-
 Creates a `NOT IN` criteria.
 
 #### Parameters
@@ -470,8 +438,6 @@ Criteria `[field, "not in", [values]]`.
 
 > **notLike**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:222](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L222)
-
 Creates a `NOT LIKE` criteria.
 
 #### Parameters
@@ -493,8 +459,6 @@ Criteria `[field, "not like", value]`.
 ### notLikeEscaped()
 
 > **notLikeEscaped**(`mask`): `any`[]
-
-Defined in: [src/base/criteria.ts:238](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L238)
 
 Creates a `NOT LIKE ... ESCAPE '!'` criteria with a pre-escaped mask.
 
@@ -527,8 +491,6 @@ Criteria("Name").notLikeEscaped("%a!%b%"); // [["Name"], "not like", "%a!%b%", "
 ### startsWith()
 
 > **startsWith**(`value`): `any`[]
-
-Defined in: [src/base/criteria.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L202)
 
 Creates a `LIKE 'value%'` (starts-with) criteria.
 

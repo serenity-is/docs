@@ -4,7 +4,7 @@
 
 > **setDefaults**(`columns`, `localTextPrefix?`): `any`
 
-Defined in: [src/ui/helpers/slickhelper.tsx:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slickhelper.tsx#L15)
+Defined in: [src/ui/helpers/slickhelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slickhelper.tsx)
 
 Applies default values to column definitions, such as sortability, id,
 and localized names.

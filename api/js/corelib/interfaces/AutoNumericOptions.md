@@ -2,7 +2,7 @@
 
 # Interface: AutoNumericOptions
 
-Defined in: [src/ui/editors/autonumeric.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L23)
+Defined in: [src/ui/editors/autonumeric.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts)
 
 Options controlling AutoNumeric formatting, parsing and display behavior.
 
@@ -11,8 +11,6 @@ Options controlling AutoNumeric formatting, parsing and display behavior.
 ### aDec?
 
 > `optional` **aDec**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L29)
 
 allowed decimal separator characters
 period "full stop" = '.'
@@ -30,8 +28,6 @@ comma = ','
 
 > `optional` **aForm**: `boolean`
 
-Defined in: [src/ui/editors/autonumeric.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L45)
-
 determine if the default value will be formatted on page ready.
 true = automatically formats the default value on page ready
 false = will not format the default value
@@ -47,8 +43,6 @@ true
 ### altDec?
 
 > `optional` **altDec**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L39)
 
 allow to declare alternative decimal separator which is automatically replaced by aDec
 developed for countries the use a comma ',' as the decimal character
@@ -66,8 +60,6 @@ null
 
 > `optional` **aNum**: `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L50)
-
 allowed numeric values
 please do not modify
 
@@ -82,8 +74,6 @@ please do not modify
 ### aPad?
 
 > `optional` **aPad**: `boolean`
-
-Defined in: [src/ui/editors/autonumeric.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L77)
 
 controls decimal padding
 aPad: true - always Pad decimals with zeros
@@ -102,8 +92,6 @@ true
 ### aSep?
 
 > `optional` **aSep**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L64)
 
 allowed thousand separator characters
 comma = ','
@@ -125,8 +113,6 @@ NOTE: do not use numeric characters
 
 > `optional` **aSign**: `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L69)
-
 allowed currency symbol
 Must be in quotes aSign: '$', a space is allowed aSign: '$ '
 
@@ -141,8 +127,6 @@ Must be in quotes aSign: '$', a space is allowed aSign: '$ '
 ### dGroup?
 
 > `optional` **dGroup**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L84)
 
 digital grouping for the thousand separator used in Format
 dGroup: '2', results in 99,99,99,999 common in India for values less than 1 billion and greater than -1 billion
@@ -161,8 +145,6 @@ dGroup: '4', results in 9999,9999,9999 used in some Asian countries
 
 > `optional` **lZero**: `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L93)
-
 controls leading zero behavior
 lZero: 'allow', - allows leading zeros to be entered. Zeros will be truncated when entering additional digits. On focusout zeros will be deleted.
 lZero: 'deny', - allows only one leading zero on values less than one
@@ -180,8 +162,6 @@ lZero: 'keep', - allows leading zeros to be entered. on fousout zeros will be re
 
 > `optional` **mDec**: `number`
 
-Defined in: [src/ui/editors/autonumeric.ts:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L99)
-
 max number of decimal places = used to override decimal places set by the vMin & vMax values
 value must be enclosed in quotes example mDec: '3',
 This can also set the value via a call back function mDec: 'css:#
@@ -197,8 +177,6 @@ null
 ### mRound?
 
 > `optional` **mRound**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L114)
 
 method used for rounding
 mRound: 'S', Round-Half-Up Symmetric (default)
@@ -223,8 +201,6 @@ mRound: 'F', Round to Floor "Toward Negative Infinity"
 
 > `optional` **nBracket**: `string`
 
-Defined in: [src/ui/editors/autonumeric.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L120)
-
 places brackets on negative value -$ 999.99 to (999.99)
 visible only when the field does NOT have focus the left and right symbols should be enclosed in quotes and separated by a comma
 nBracket: null, nBracket: '(,)', nBracket: '[,]', nBracket: '<,>' or nBracket: '{,}'
@@ -240,8 +216,6 @@ null
 ### pSign?
 
 > `optional` **pSign**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L130)
 
 placement of currency sign
 for prefix pSign: 'p',
@@ -259,8 +233,6 @@ for suffix pSign: 's',
 
 > `optional` **vMax**: `any`
 
-Defined in: [src/ui/editors/autonumeric.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L146)
-
 maximum possible value
 value must be enclosed in quotes and use the period for the decimal point
 value must be larger than vMin
@@ -277,8 +249,6 @@ value must be larger than vMin
 
 > `optional` **vMin**: `any`
 
-Defined in: [src/ui/editors/autonumeric.ts:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L152)
-
 minimum possible value
 value must be enclosed in quotes and use the period for the decimal point
 value must be smaller than vMax
@@ -294,8 +264,6 @@ value must be smaller than vMax
 ### wEmpty?
 
 > `optional` **wEmpty**: `string`
-
-Defined in: [src/ui/editors/autonumeric.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/autonumeric.ts#L159)
 
 Displayed on empty string
 wEmpty: 'empty', - input can be blank

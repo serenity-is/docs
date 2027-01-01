@@ -2,7 +2,7 @@
 
 # Interface: ArgsRowsChanged
 
-Defined in: [src/slick/remoteview.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L47)
+Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
 Arguments for rows changed events.
 
@@ -16,8 +16,6 @@ Arguments for rows changed events.
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)
 
-Defined in: [src/slick/remoteview.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L13)
-
 The data view that raised the event.
 
 #### Inherited from
@@ -29,7 +27,5 @@ The data view that raised the event.
 ### rows
 
 > **rows**: `number`[]
-
-Defined in: [src/slick/remoteview.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L49)
 
 Indices of the rows that changed.

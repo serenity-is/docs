@@ -4,7 +4,7 @@
 
 > **validatePermissionAsync**(`permission`): `Promise`\<`void`\>
 
-Defined in: [src/base/authorization.ts:225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L225)
+Defined in: [src/base/authorization.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts)
 
 Asynchronously validates that the current user has the specified permission.
 

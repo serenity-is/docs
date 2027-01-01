@@ -4,7 +4,7 @@
 
 > **GroupByResult**\<`TItem`\> = `object`
 
-Defined in: [src/compat/arrays-compat.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L73)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Result returned by [groupBy](../functions/groupBy.md).
 
@@ -26,8 +26,6 @@ Element type of the source array.
 
 > **byKey**: `object`
 
-Defined in: [src/compat/arrays-compat.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L75)
-
 Dictionary mapping stringified key to its [GroupByElement](GroupByElement.md).
 
 #### Index Signature
@@ -39,7 +37,5 @@ Dictionary mapping stringified key to its [GroupByElement](GroupByElement.md).
 ### inOrder
 
 > **inOrder**: [`GroupByElement`](GroupByElement.md)\<`TItem`\>[]
-
-Defined in: [src/compat/arrays-compat.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L77)
 
 Groups in order of first encounter in the source array.

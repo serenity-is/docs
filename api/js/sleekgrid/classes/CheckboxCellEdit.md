@@ -2,7 +2,7 @@
 
 # Class: CheckboxCellEdit
 
-Defined in: [src/editors/editors.tsx:341](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L341)
+Defined in: [src/editors/editors.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx)
 
 Checkbox editor backed by `<input type="checkbox">`. Supports `preClick` to
 toggle on the click that activates the editor.
@@ -16,8 +16,6 @@ toggle on the click that activates the editor.
 ### Constructor
 
 > **new CheckboxCellEdit**(`args`): `CheckboxCellEdit`
-
-Defined in: [src/editors/editors.tsx:13](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L13)
 
 #### Parameters
 
@@ -39,8 +37,6 @@ Defined in: [src/editors/editors.tsx:13](https://github.com/serenity-is/Serenity
 
 > `protected` **\_args**: [`EditorOptions`](../interfaces/EditorOptions.md)
 
-Defined in: [src/editors/editors.tsx:11](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L11)
-
 #### Inherited from
 
 `BaseCellEdit._args`
@@ -50,8 +46,6 @@ Defined in: [src/editors/editors.tsx:11](https://github.com/serenity-is/Serenity
 ### \_defaultValue
 
 > `protected` **\_defaultValue**: `any`
-
-Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L10)
 
 #### Inherited from
 
@@ -63,8 +57,6 @@ Defined in: [src/editors/editors.tsx:10](https://github.com/serenity-is/Serenity
 
 > **\_input**: `HTMLInputElement`
 
-Defined in: [src/editors/editors.tsx:343](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L343)
-
 #### Overrides
 
 `BaseCellEdit._input`
@@ -74,8 +66,6 @@ Defined in: [src/editors/editors.tsx:343](https://github.com/serenity-is/Serenit
 ### applyValue()
 
 > **applyValue**(`item`, `state`): `void`
-
-Defined in: [src/editors/editors.tsx:365](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L365)
 
 Writes the serialized value back to the data item's field.
 
@@ -107,8 +97,6 @@ Value returned by [BaseCellEdit.serializeValue](TextCellEdit.md#serializevalue).
 
 > **destroy**(): `void`
 
-Defined in: [src/editors/editors.tsx:22](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L22)
-
 Removes the editor input from the DOM.
 
 #### Returns
@@ -125,8 +113,6 @@ Removes the editor input from the DOM.
 
 > **focus**(): `void`
 
-Defined in: [src/editors/editors.tsx:27](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L27)
-
 Focuses the editor's input element.
 
 #### Returns
@@ -142,8 +128,6 @@ Focuses the editor's input element.
 ### getValue()
 
 > **getValue**(): `string`
-
-Defined in: [src/editors/editors.tsx:35](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L35)
 
 Reads the current input value as a string.
 
@@ -163,8 +147,6 @@ Raw string value from the input.
 
 > **init**(): `void`
 
-Defined in: [src/editors/editors.tsx:345](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L345)
-
 Creates and attaches the editor DOM; called by the constructor.
 
 #### Returns
@@ -180,8 +162,6 @@ Creates and attaches the editor DOM; called by the constructor.
 ### isValueChanged()
 
 > **isValueChanged**(): `boolean`
-
-Defined in: [src/editors/editors.tsx:369](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L369)
 
 Tests whether the editor content differs from the loaded default.
 
@@ -200,8 +180,6 @@ Tests whether the editor content differs from the loaded default.
 ### loadValue()
 
 > **loadValue**(`item`): `void`
-
-Defined in: [src/editors/editors.tsx:352](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L352)
 
 Loads the item's field value into the editor and selects it.
 
@@ -227,8 +205,6 @@ Row data item whose field is being edited.
 
 > **preClick**(): `void`
 
-Defined in: [src/editors/editors.tsx:357](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L357)
-
 #### Returns
 
 `void`
@@ -238,8 +214,6 @@ Defined in: [src/editors/editors.tsx:357](https://github.com/serenity-is/Serenit
 ### serializeValue()
 
 > **serializeValue**(): `any`
-
-Defined in: [src/editors/editors.tsx:361](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L361)
 
 Serializes the current input value for commit.
 
@@ -258,8 +232,6 @@ String content of the input.
 ### setValue()
 
 > **setValue**(`val`): `void`
-
-Defined in: [src/editors/editors.tsx:43](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L43)
 
 Writes a string value into the input.
 
@@ -284,8 +256,6 @@ Value to set; `null`/`undefined` becomes empty string.
 ### validate()
 
 > **validate**(): `object`
-
-Defined in: [src/editors/editors.tsx:373](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/editors.tsx#L373)
 
 Validates the current value using the column's `validator`, if any.
 

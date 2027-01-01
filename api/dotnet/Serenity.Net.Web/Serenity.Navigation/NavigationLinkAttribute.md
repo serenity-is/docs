@@ -19,4 +19,4 @@ public class NavigationLinkAttribute : NavigationItemAttribute
 ## See Also
 
 * class [NavigationItemAttribute](../../Serenity.Net.Core/Serenity.Navigation/NavigationItemAttribute.md)
-* **Source:** *[NavigationLinkAttribute.cs](https://github.com/serenity-is/Serenity/blob/4db8fe304111965329a355af7cf7da9616483d79/src/web/Navigation/NavigationLinkAttribute.cs)*
+* **Source:** *[NavigationLinkAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Navigation/NavigationLinkAttribute.cs)*

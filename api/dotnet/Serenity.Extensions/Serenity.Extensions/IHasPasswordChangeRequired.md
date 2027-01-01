@@ -15,4 +15,4 @@ public interface IHasPasswordChangeRequired
 
 ## See Also
 
-* **Source:** *[IHasPasswordChangeRequired.cs](https://github.com/serenity-is/Serenity/blob/8ad49c747ce6a6ca1e102a2174d789b1205126ed/common-features/src/extensions/Modules/AccountSetup/IHasPasswordChangeRequired.cs)*
+* **Source:** *[IHasPasswordChangeRequired.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSetup/IHasPasswordChangeRequired.cs)*

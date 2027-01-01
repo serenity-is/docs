@@ -4,7 +4,7 @@
 
 > `const` **alert**: (`message`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `alertDialog`
 
-Defined in: [src/compat/dialogs-compat.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts#L8)
+Defined in: [src/compat/dialogs-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts)
 
 Legacy `alert` alias.
 

@@ -4,7 +4,7 @@
 
 > **Checkmark**(`_row`, `_cell`, `value`): [`FormatterResult`](../../../../type-aliases/FormatterResult.md)
 
-Defined in: [src/formatters/index.ts:34](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/index.ts#L34)
+Defined in: [src/formatters/index.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/index.ts)
 
 Legacy adapter for [CheckmarkFormatter](../../../../functions/CheckmarkFormatter.md).
 

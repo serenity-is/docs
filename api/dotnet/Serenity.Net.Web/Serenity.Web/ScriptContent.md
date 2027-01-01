@@ -38,4 +38,4 @@ Initializes a new instance of the [`ScriptContent`](./ScriptContent.md) class.
 ## See Also
 
 * interface [IScriptContent](../../Serenity.Net.Core/Serenity.Web/IScriptContent.md)
-* **Source:** *[ScriptContent.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/web/DynamicScript/DynamicScript/ScriptContent.cs)*
+* **Source:** *[ScriptContent.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/DynamicScript/ScriptContent.cs)*

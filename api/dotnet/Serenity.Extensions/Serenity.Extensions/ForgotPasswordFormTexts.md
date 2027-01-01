@@ -18,4 +18,4 @@ public static class ForgotPasswordFormTexts
 
 ## See Also
 
-* **Source:** *[ForgotPasswordFormTexts.cs](https://github.com/serenity-is/Serenity/blob/a474d2372aabbc22949106a424aafdcf03c2b797/common-features/src/extensions/Modules/Membership/PasswordActions/ForgotPasswordFormTexts.cs)*
+* **Source:** *[ForgotPasswordFormTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordActions/ForgotPasswordFormTexts.cs)*

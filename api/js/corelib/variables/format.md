@@ -4,7 +4,7 @@
 
 > **format**: (`format`, ...`prm`) => `string` = `stringFormat`
 
-Defined in: [src/compat/formatting-compat.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L44)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Legacy alias for [stringFormat](../functions/stringFormat.md) (`format`).
 

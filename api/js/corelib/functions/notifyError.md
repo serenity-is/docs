@@ -4,7 +4,7 @@
 
 > **notifyError**(`message`, `title?`, `options?`): `void`
 
-Defined in: [src/base/notify.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts#L72)
+Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 
 Shows an error toast notification.
 

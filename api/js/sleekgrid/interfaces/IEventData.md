@@ -2,7 +2,7 @@
 
 # Interface: IEventData\<TArgs, TEvent\>
 
-Defined in: [src/core/event.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L7)
+Defined in: [src/core/event.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts)
 
 Core event object passed to every grid event handler. Mirrors W3C/jQuery event
 semantics with propagation and default-prevent controls.
@@ -27,8 +27,6 @@ Native DOM event wrapped by this object.
 
 > **args**: `TArgs`
 
-Defined in: [src/core/event.ts:9](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L9)
-
 Payload supplied by the event emitter (e.g. `{row, cell, grid}`).
 
 ***
@@ -36,8 +34,6 @@ Payload supplied by the event emitter (e.g. `{row, cell, grid}`).
 ### defaultPrevented
 
 > **defaultPrevented**: `boolean`
-
-Defined in: [src/core/event.ts:11](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L11)
 
 Whether [IEventData.preventDefault](#preventdefault) has been called.
 
@@ -47,8 +43,6 @@ Whether [IEventData.preventDefault](#preventdefault) has been called.
 
 > **nativeEvent**: `TEvent`
 
-Defined in: [src/core/event.ts:36](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L36)
-
 The wrapped native DOM event, if any.
 
 ## Methods
@@ -56,8 +50,6 @@ The wrapped native DOM event, if any.
 ### getReturnValue()
 
 > **getReturnValue**(): `any`
-
-Defined in: [src/core/event.ts:32](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L32)
 
 Returns the last non-`undefined` return value from the handlers that have run.
 
@@ -71,8 +63,6 @@ Returns the last non-`undefined` return value from the handlers that have run.
 
 > **getReturnValues**(): `any`[]
 
-Defined in: [src/core/event.ts:34](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L34)
-
 Returns all return values collected from handlers.
 
 #### Returns
@@ -84,8 +74,6 @@ Returns all return values collected from handlers.
 ### isDefaultPrevented()
 
 > **isDefaultPrevented**(): `boolean`
-
-Defined in: [src/core/event.ts:26](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L26)
 
 Returns `true` if [IEventData.preventDefault](#preventdefault) has been called or the native event is default-prevented.
 
@@ -99,8 +87,6 @@ Returns `true` if [IEventData.preventDefault](#preventdefault) has been called o
 
 > **isImmediatePropagationStopped**(): `boolean`
 
-Defined in: [src/core/event.ts:28](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L28)
-
 Returns `true` if [IEventData.stopImmediatePropagation](#stopimmediatepropagation) has been called.
 
 #### Returns
@@ -112,8 +98,6 @@ Returns `true` if [IEventData.stopImmediatePropagation](#stopimmediatepropagatio
 ### isPropagationStopped()
 
 > **isPropagationStopped**(): `boolean`
-
-Defined in: [src/core/event.ts:30](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L30)
 
 Returns `true` if [IEventData.stopPropagation](#stoppropagation) has been called.
 
@@ -127,8 +111,6 @@ Returns `true` if [IEventData.stopPropagation](#stoppropagation) has been called
 
 > **preventDefault**(): `void`
 
-Defined in: [src/core/event.ts:15](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L15)
-
 Prevents the default action associated with the event.
 
 #### Returns
@@ -141,8 +123,6 @@ Prevents the default action associated with the event.
 
 > **stopImmediatePropagation**(): `void`
 
-Defined in: [src/core/event.ts:24](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L24)
-
 Prevents remaining handlers from being executed. Also stops DOM propagation.
 
 #### Returns
@@ -154,8 +134,6 @@ Prevents remaining handlers from being executed. Also stops DOM propagation.
 ### stopPropagation()
 
 > **stopPropagation**(): `void`
-
-Defined in: [src/core/event.ts:20](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L20)
 
 Stops the event from bubbling further, but remaining handlers on the same
 emitter still run. Also calls `stopPropagation` on the native event when present.

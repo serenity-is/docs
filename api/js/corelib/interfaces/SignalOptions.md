@@ -2,7 +2,7 @@
 
 # Interface: SignalOptions\<T\>
 
-Defined in: [../domwise/dist/index.d.ts:3318](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3318)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Options for creating a signal via [signal](../variables/signal.md) / [computed](../variables/computed.md).
 Re-exported from `@preact/signals-core`.
@@ -21,8 +21,6 @@ Type of the signal's value.
 
 > `optional` **name**: `string`
 
-Defined in: [../domwise/dist/index.d.ts:3324](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3324)
-
 Optional debug name for the signal.
 
 ***
@@ -30,8 +28,6 @@ Optional debug name for the signal.
 ### unwatched()?
 
 > `optional` **unwatched**: (`this`) => `void`
-
-Defined in: [../domwise/dist/index.d.ts:3322](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3322)
 
 Called when the signal loses its last subscriber.
 
@@ -50,8 +46,6 @@ Called when the signal loses its last subscriber.
 ### watched()?
 
 > `optional` **watched**: (`this`) => `void`
-
-Defined in: [../domwise/dist/index.d.ts:3320](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3320)
 
 Called when the signal gains its first subscriber.
 

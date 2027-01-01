@@ -20,4 +20,4 @@ public class FileReadAccessAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[FileReadAccessAttribute.cs](https://github.com/serenity-is/Serenity/blob/b323f839ac1c348154ec43c8d1334ce81c1f594f/src/core/ComponentModel/FileAccess/FileReadAccessAttribute.cs)*
+* **Source:** *[FileReadAccessAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/FileAccess/FileReadAccessAttribute.cs)*

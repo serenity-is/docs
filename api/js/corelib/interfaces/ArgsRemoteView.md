@@ -2,7 +2,7 @@
 
 # Interface: ArgsRemoteView
 
-Defined in: [src/slick/remoteview.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L11)
+Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
 Arguments for RemoteView data events.
 
@@ -20,7 +20,5 @@ Arguments for RemoteView data events.
 ### dataView
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)
-
-Defined in: [src/slick/remoteview.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L13)
 
 The data view that raised the event.

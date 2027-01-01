@@ -20,4 +20,4 @@ public class JsonCriteriaConverter : JsonConverter
 
 ## See Also
 
-* **Source:** *[JsonCriteriaConverter.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Criteria/JsonCriteriaConverter.cs)*
+* **Source:** *[JsonCriteriaConverter.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/JsonCriteriaConverter.cs)*

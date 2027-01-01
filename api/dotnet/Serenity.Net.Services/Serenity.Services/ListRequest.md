@@ -37,4 +37,4 @@ public class ListRequest : ServiceRequest, IIncludeExcludeColumns
 
 * class [ServiceRequest](./ServiceRequest.md)
 * interface [IIncludeExcludeColumns](./IIncludeExcludeColumns.md)
-* **Source:** *[ListRequest.cs](https://github.com/serenity-is/Serenity/blob/fe192008ef3eb7ca797fe26e985938f11d067e66/src/services/Models/ListRequest.cs)*
+* **Source:** *[ListRequest.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/ListRequest.cs)*

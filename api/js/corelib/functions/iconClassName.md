@@ -4,7 +4,7 @@
 
 > **iconClassName**(`icon`): `string`
 
-Defined in: [src/base/icons.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L98)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 Normalizes an [IconClassName](../type-aliases/IconClassName.md) to a single space-joined class string, adding a missing `fa` prefix.
 

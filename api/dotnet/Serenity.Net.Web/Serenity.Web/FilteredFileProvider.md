@@ -23,4 +23,4 @@ public sealed class FilteredFileProvider : IFileProvider
 
 ## See Also
 
-* **Source:** *[FilteredFileProvider.cs](https://github.com/serenity-is/Serenity/blob/e47a2cd5941a7d46d224a3a91cacc6f4c372a0ed/src/web/Mvc/StaticAssets/FilteredFileProvider.cs)*
+* **Source:** *[FilteredFileProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/StaticAssets/FilteredFileProvider.cs)*

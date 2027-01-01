@@ -26,4 +26,4 @@ public class ReportColumn
 
 ## See Also
 
-* **Source:** *[ReportColumn.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/src/services/Reporting/DataReport/ReportColumn.cs)*
+* **Source:** *[ReportColumn.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/DataReport/ReportColumn.cs)*

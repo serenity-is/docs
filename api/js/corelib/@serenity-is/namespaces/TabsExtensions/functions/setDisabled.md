@@ -4,7 +4,7 @@
 
 > **setDisabled**(`tabs`, `tabKey`, `isDisabled`): `void`
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L19)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Enables or disables a tab.
 

@@ -4,7 +4,7 @@
 
 > **applyFormatterResultToCellNode**(`ctx`, `fmtResult`, `node`, `opt?`): `void`
 
-Defined in: [src/core/formatting.ts:216](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L216)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Applies a formatter result to a DOM cell node, handling content, CSS classes,
 attributes and tooltips tracked via the formatter context.

@@ -4,7 +4,7 @@
 
 > **convertCompatFormatter**(`compatFormatter`): [`ColumnFormat`](../type-aliases/ColumnFormat.md)
 
-Defined in: [src/core/formatting.ts:193](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L193)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Wraps a legacy [CompatFormatter](../type-aliases/CompatFormatter.md) as a modern [ColumnFormat](../type-aliases/ColumnFormat.md) by adapting
 the argument list and lifting `addClasses`/`toolTip` onto the context.

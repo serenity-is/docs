@@ -4,7 +4,7 @@
 
 > **HeaderRow**(`props`): `JSXElement`
 
-Defined in: [src/layouts/layout-components.tsx:49](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L49)
+Defined in: [src/layouts/layout-components.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx)
 
 Header-row (filter row) shell for a single band.
 

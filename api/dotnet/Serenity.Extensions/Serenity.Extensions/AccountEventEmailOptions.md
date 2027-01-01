@@ -19,4 +19,4 @@ public class AccountEventEmailOptions
 
 ## See Also
 
-* **Source:** *[AccountEventEmailOptions.cs](https://github.com/serenity-is/Serenity/blob/66802318169817c46fc50a57aec92c0dfabd2242/common-features/src/extensions/Modules/AccountEvents/AccountEventEmailOptions.cs)*
+* **Source:** *[AccountEventEmailOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountEvents/AccountEventEmailOptions.cs)*

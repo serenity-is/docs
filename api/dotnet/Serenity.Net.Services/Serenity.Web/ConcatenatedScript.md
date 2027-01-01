@@ -34,4 +34,4 @@ Creates a new instance of the class.
 
 * class [DynamicScript](./DynamicScript.md)
 * interface [ICacheSuffix](../../Serenity.Net.Core/Serenity.Web/ICacheSuffix.md)
-* **Source:** *[ConcatenatedScript.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/services/DynamicScript/ConcatenatedScript.cs)*
+* **Source:** *[ConcatenatedScript.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/DynamicScript/ConcatenatedScript.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: TreeColumnsGrid
 
-Defined in: [src/grid/tree-columns.ts:21](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/tree-columns.ts#L21)
+Defined in: [src/grid/tree-columns.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/tree-columns.ts)
 
 Minimal grid surface consumed by [TreeColumns](../classes/TreeColumns.md) for reordering.
 
@@ -11,8 +11,6 @@ Minimal grid surface consumed by [TreeColumns](../classes/TreeColumns.md) for re
 ### getColumnIndex()
 
 > **getColumnIndex**(`id`): `number`
-
-Defined in: [src/grid/tree-columns.ts:22](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/grid/tree-columns.ts#L22)
 
 #### Parameters
 

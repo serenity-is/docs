@@ -31,7 +31,7 @@ public abstract class Row<TFields> : IEditableRow, IRow<TFields>
 | --- | --- |
 | [Row](Row-1/Row.md)() | Initializes a new instance of the [`Row`](./Row-1.md) class. |
 | [Row](Row-1/Row.md)(…) | Initializes a new instance of the [`Row`](./Row-1.md) class. |
-| readonly [fields](Row-1/fields.md) | The fields |
+| readonly [fields](Row-1/fields-field.md) | The fields |
 | virtual [CloneInto](Row-1/CloneInto.md)(…) |  |
 | virtual [CloneRow](Row-1/CloneRow.md)() | Clones the row. |
 | virtual [CreateNew](Row-1/CreateNew.md)() | Creates the new. |
@@ -42,4 +42,4 @@ public abstract class Row<TFields> : IEditableRow, IRow<TFields>
 * interface [IRow&lt;TFields&gt;](./IRow-1.md)
 * interface [IEditableRow](./IEditableRow.md)
 * class [RowFieldsBase](./RowFieldsBase.md)
-* **Source:** *[Row.cs](https://github.com/serenity-is/Serenity/blob/090f59bd1ba489cacd572f4dfffdb4a12f4c29d9/src/services/Entity/Row/Row.cs)*
+* **Source:** *[Row.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Row/Row.cs)*

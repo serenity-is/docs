@@ -4,7 +4,7 @@
 
 > **addCssClass**(`el`, `cls`): `void`
 
-Defined in: [src/core/util.tsx:8](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L8)
+Defined in: [src/core/util.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx)
 
 Adds one or more CSS classes to an element, supporting space-separated lists.
 

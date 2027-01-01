@@ -4,7 +4,7 @@
 
 > **groupBy**\<`TItem`\>(`items`, `getKey`): [`GroupByResult`](../type-aliases/GroupByResult.md)\<`TItem`\>
 
-Defined in: [src/compat/arrays-compat.ts:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L93)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Groups an array with keys determined by specified getKey() callback.
 Resulting object contains group objects in order and a dictionary to access by key.

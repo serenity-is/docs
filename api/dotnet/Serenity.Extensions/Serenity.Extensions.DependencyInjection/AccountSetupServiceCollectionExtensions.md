@@ -15,4 +15,4 @@ public static class AccountSetupServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[AccountSetupServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/bc55e087b36b831879f7bcdcc119e10a798d0edb/common-features/src/extensions/Modules/AccountSetup/AccountSetupServiceCollectionExtensions.cs)*
+* **Source:** *[AccountSetupServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSetup/AccountSetupServiceCollectionExtensions.cs)*

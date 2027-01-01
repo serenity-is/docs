@@ -27,4 +27,4 @@ Initializes a new instance of the [`ModuleAttribute`](./ModuleAttribute.md) clas
 
 ## See Also
 
-* **Source:** *[ModuleAttribute.cs](https://github.com/serenity-is/Serenity/blob/a4842a60049901fa3af24426a1275a3c6a3ee6c3/src/core/ComponentModel/Common/ModuleAttribute.cs)*
+* **Source:** *[ModuleAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Common/ModuleAttribute.cs)*

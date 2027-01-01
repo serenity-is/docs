@@ -26,4 +26,4 @@ public interface IUploadStorage
 
 ## See Also
 
-* **Source:** *[IUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Upload/IUploadStorage.cs)*
+* **Source:** *[IUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/IUploadStorage.cs)*

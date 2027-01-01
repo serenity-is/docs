@@ -2,7 +2,7 @@
 
 # Class: AdvancedFilteringAttribute
 
-Defined in: [src/types/attributes.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L39)
+Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
 Indicates whether a grid should expose the advanced filter editor.
 When disabled the filter panel and advanced filter dialog are hidden.
@@ -16,8 +16,6 @@ When disabled the filter panel and advanced filter dialog are hidden.
 ### Constructor
 
 > **new AdvancedFilteringAttribute**(`value`): `AdvancedFilteringAttribute`
-
-Defined in: [src/types/attributes.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L46)
 
 Creates a new AdvancedFilteringAttribute.
 
@@ -43,8 +41,6 @@ Whether advanced filtering should be enabled. Defaults to `true`.
 
 > **value**: `boolean` = `true`
 
-Defined in: [src/types/attributes.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L46)
-
 Whether advanced filtering should be enabled. Defaults to `true`.
 
 ***
@@ -52,8 +48,6 @@ Whether advanced filtering should be enabled. Defaults to `true`.
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/types/attributes.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L40)
 
 #### Overrides
 

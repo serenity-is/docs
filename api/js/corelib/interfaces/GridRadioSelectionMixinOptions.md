@@ -2,7 +2,7 @@
 
 # Interface: GridRadioSelectionMixinOptions
 
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L11)
+Defined in: [src/ui/helpers/gridradioselectionmixin.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx)
 
 Options for the [GridRadioSelectionMixin](../classes/GridRadioSelectionMixin.md).
 
@@ -11,8 +11,6 @@ Options for the [GridRadioSelectionMixin](../classes/GridRadioSelectionMixin.md)
 ### selectable()?
 
 > `optional` **selectable**: (`item`) => `boolean`
-
-Defined in: [src/ui/helpers/gridradioselectionmixin.tsx:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridradioselectionmixin.tsx#L15)
 
 A function that determines whether an item can be selected.
 

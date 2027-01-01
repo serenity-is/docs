@@ -20,4 +20,4 @@ public class PropertyItemsBundleScript : DynamicScript, IPermissionCacheSuffix
 
 * class [DynamicScript](./DynamicScript.md)
 * interface [IPermissionCacheSuffix](../../Serenity.Net.Core/Serenity.Web/IPermissionCacheSuffix.md)
-* **Source:** *[PropertyItemsBundleScript.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/services/DynamicScript/PropertyItemsBundleScript.cs)*
+* **Source:** *[PropertyItemsBundleScript.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/DynamicScript/PropertyItemsBundleScript.cs)*

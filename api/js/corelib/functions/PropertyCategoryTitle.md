@@ -4,7 +4,7 @@
 
 > **PropertyCategoryTitle**(`props`): `HTMLElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L243)
+Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx)
 
 Renders a category title with localized text.
 

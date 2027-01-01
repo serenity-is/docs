@@ -38,4 +38,4 @@ Creates a new instance of the [`TransientGrantingPermissionService`](./Transient
 
 * interface [IPermissionService](../Serenity.Abstractions/IPermissionService.md)
 * interface [ITransientGrantor](../Serenity.Abstractions/ITransientGrantor.md)
-* **Source:** *[TransientGrantingPermissionService.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Authorization/TransientGrantingPermissionService.cs)*
+* **Source:** *[TransientGrantingPermissionService.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/TransientGrantingPermissionService.cs)*

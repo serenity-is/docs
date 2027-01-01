@@ -4,4 +4,4 @@
 
 > **GridSortEvent** = [`EventData`](EventData.md)\<[`ArgsSort`](../interfaces/ArgsSort.md)\>
 
-Defined in: [src/core/eventargs.ts:162](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L162)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)

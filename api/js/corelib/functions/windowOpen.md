@@ -4,7 +4,7 @@
 
 > **windowOpen**(`url?`, `target?`, `features?`): `Window`
 
-Defined in: [src/base/services.ts:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L108)
+Defined in: [src/base/services.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts)
 
 Opens an address in a new window or tab.
 

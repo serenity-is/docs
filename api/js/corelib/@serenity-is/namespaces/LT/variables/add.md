@@ -4,7 +4,7 @@
 
 > `const` **add**: (`obj`, `pre?`) => `void` = `addLocalText`
 
-Defined in: [src/base/localtext.ts:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L214)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Alias for [addLocalText](../../../../functions/addLocalText.md).
 

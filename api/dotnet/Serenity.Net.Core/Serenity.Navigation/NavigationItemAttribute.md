@@ -33,4 +33,4 @@ public abstract class NavigationItemAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[NavigationItemAttribute.cs](https://github.com/serenity-is/Serenity/blob/995697c9e73036dd6a495c8ac7211f8829eb67cc/src/core/ComponentModel/Navigation/NavigationItemAttribute.cs)*
+* **Source:** *[NavigationItemAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Navigation/NavigationItemAttribute.cs)*

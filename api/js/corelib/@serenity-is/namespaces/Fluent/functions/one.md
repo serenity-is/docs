@@ -24,7 +24,7 @@ Delegated handler when `handler` is a selector.
 
 > **one**\<`K`\>(`element`, `type`, `listener`): `void`
 
-Defined in: [src/base/fluent.ts:573](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L573)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Adds a one-time event listener that is automatically removed after the first invocation.
 
@@ -64,8 +64,6 @@ Callback to invoke once when the event fires.
 
 > **one**(`element`, `type`, `listener`): `void`
 
-Defined in: [src/base/fluent.ts:581](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L581)
-
 Adds a one-time event listener.
 
 ### Parameters
@@ -97,8 +95,6 @@ Callback to invoke once when the event fires.
 ## Call Signature
 
 > **one**(`element`, `type`, `selector`, `delegationHandler`): `void`
-
-Defined in: [src/base/fluent.ts:590](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L590)
 
 Adds a one-time delegated event listener.
 

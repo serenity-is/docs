@@ -16,4 +16,4 @@ public class RequiresRestartAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[RequiresRestartAttribute.cs](https://github.com/serenity-is/Serenity/blob/a4842a60049901fa3af24426a1275a3c6a3ee6c3/src/core/ComponentModel/Extensibility/RequiresRestartAttribute.cs)*
+* **Source:** *[RequiresRestartAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Extensibility/RequiresRestartAttribute.cs)*

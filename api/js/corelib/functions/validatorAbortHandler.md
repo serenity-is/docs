@@ -4,7 +4,7 @@
 
 > **validatorAbortHandler**(`validator`): `void`
 
-Defined in: [src/compat/validation.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L9)
+Defined in: [src/compat/validation.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts)
 
 Abort handler that disables further validation submission for the given validator.
 Clears `settings.abortHandler` and replaces `settings.submitHandler` with a no-op that returns `false`.

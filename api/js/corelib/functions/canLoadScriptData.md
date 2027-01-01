@@ -4,7 +4,7 @@
 
 > **canLoadScriptData**(`name`): `boolean`
 
-Defined in: [src/compat/scriptdata-compat.ts:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L70)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Checks whether a dynamic script with the given name is available in the cache or is a registered script name.
 Compat shim for the legacy `canLoadScriptData` global; delegates to `peekScriptData` and `getScriptDataHash`.

@@ -4,7 +4,7 @@
 
 > **cloneToolButton**(`opt?`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/dialogs/entitytoolbuttons.tsx:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx#L171)
+Defined in: [src/ui/dialogs/entitytoolbuttons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitytoolbuttons.tsx)
 
 Creates a toolbar button that clones the current entity.
 

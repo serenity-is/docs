@@ -4,7 +4,7 @@
 
 > **toggle**(`element`, `flag?`): `void`
 
-Defined in: [src/base/fluent.ts:728](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L728)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Shows or hides the element, handling `hidden`, `display:none`, and `.hidden` class.
 

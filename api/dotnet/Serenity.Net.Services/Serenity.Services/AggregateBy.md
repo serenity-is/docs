@@ -18,4 +18,4 @@ public class AggregateBy
 
 ## See Also
 
-* **Source:** *[AggregateBy.cs](https://github.com/serenity-is/Serenity/blob/6144b41ef39a82d81dd7e4950b256ff86e79a141/src/services/Models/AggregateBy.cs)*
+* **Source:** *[AggregateBy.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/AggregateBy.cs)*

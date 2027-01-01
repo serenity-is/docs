@@ -19,4 +19,4 @@ In web applications the returned provider is the current request's scoped provid
 
 ## See Also
 
-* **Source:** *[IServiceProviderAccessor.cs](https://github.com/serenity-is/Serenity/blob/df6fb676c90d207452f30ac96d17cc9ba967a264/src/core/Helpers/IServiceProviderAccessor.cs)*
+* **Source:** *[IServiceProviderAccessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Helpers/IServiceProviderAccessor.cs)*

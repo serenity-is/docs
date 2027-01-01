@@ -4,7 +4,7 @@
 
 > **notifyWarning**(`message`, `title?`, `options?`): `void`
 
-Defined in: [src/base/notify.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts#L114)
+Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 
 Shows a warning toast notification.
 

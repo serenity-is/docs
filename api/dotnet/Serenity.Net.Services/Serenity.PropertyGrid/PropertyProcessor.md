@@ -28,4 +28,4 @@ public abstract class PropertyProcessor : IPropertyProcessor
 ## See Also
 
 * interface [IPropertyProcessor](./IPropertyProcessor.md)
-* **Source:** *[PropertyProcessor.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/services/Entity/PropertyGrid/PropertyProcessor.cs)*
+* **Source:** *[PropertyProcessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/PropertyGrid/PropertyProcessor.cs)*

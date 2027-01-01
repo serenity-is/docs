@@ -27,4 +27,4 @@ public interface IDynamicScriptManager
 
 ## See Also
 
-* **Source:** *[IDynamicScriptManager.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/web/DynamicScript/DynamicScript/IDynamicScriptManager.cs)*
+* **Source:** *[IDynamicScriptManager.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/DynamicScript/IDynamicScriptManager.cs)*

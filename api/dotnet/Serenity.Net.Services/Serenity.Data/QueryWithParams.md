@@ -33,11 +33,11 @@ public class QueryWithParams : IQueryWithParams
 | name | description |
 | --- | --- |
 | [cachedToString](QueryWithParams/cachedToString.md) | The cached SQL string and the dialect it was formatted with. |
-| [dialect](QueryWithParams/dialect.md) | The dialect. |
+| [dialect](QueryWithParams/dialect-field.md) | The dialect. |
 | [dialectOverridden](QueryWithParams/dialectOverridden.md) | Is the dialect overridden. |
 | [nextAutoParam](QueryWithParams/nextAutoParam.md) | The next auto param counter. |
 | [parameters](QueryWithParams/parameters.md) | The parameters. |
-| [parent](QueryWithParams/parent.md) | The parent query with param storage. |
+| [parent](QueryWithParams/parent-field.md) | The parent query with param storage. |
 | [BeforeModify](QueryWithParams/BeforeModify.md)() | Invalidates this query's cached SQL and that of its parent query. |
 | [CloneAliasExpressionsTo](QueryWithParams/CloneAliasExpressionsTo.md)(…) | Copies this query's local alias expressions to another query. |
 | [CloneParams](QueryWithParams/CloneParams.md)(…) | Clones the parameters into a target query. |
@@ -52,4 +52,4 @@ public class QueryWithParams : IQueryWithParams
 ## See Also
 
 * interface [IQueryWithParams](./IQueryWithParams.md)
-* **Source:** *[QueryWithParams.cs](https://github.com/serenity-is/Serenity/blob/7da2b3ca61e98817e2b3d128255e9b98fe0fead5/src/services/Data/QueryModel/QueryWithParams.cs)*
+* **Source:** *[QueryWithParams.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryModel/QueryWithParams.cs)*

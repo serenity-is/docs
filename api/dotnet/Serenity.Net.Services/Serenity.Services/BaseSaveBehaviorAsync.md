@@ -30,4 +30,4 @@ public abstract class BaseSaveBehaviorAsync : ISaveBehaviorAsync, ISaveException
 
 * interface [ISaveBehaviorAsync](./ISaveBehaviorAsync.md)
 * interface [ISaveExceptionBehavior](./ISaveExceptionBehavior.md)
-* **Source:** *[BaseSaveBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/62e26a99abba7fd00c7409a1334581e3c5ccd1f4/src/services/RequestHandlers/Save/BaseSaveBehaviorAsync.cs)*
+* **Source:** *[BaseSaveBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/BaseSaveBehaviorAsync.cs)*

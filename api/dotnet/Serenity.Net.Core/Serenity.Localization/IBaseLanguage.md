@@ -17,4 +17,4 @@ public interface IBaseLanguage
 
 ## See Also
 
-* **Source:** *[IBaseLanguage.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/IBaseLanguage.cs)*
+* **Source:** *[IBaseLanguage.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/IBaseLanguage.cs)*

@@ -19,4 +19,4 @@ public class TranslationListRequest : ListRequest
 ## See Also
 
 * class [ListRequest](../../Serenity.Net.Services/Serenity.Services/ListRequest.md)
-* **Source:** *[TranslationListRequest.cs](https://github.com/serenity-is/Serenity/blob/c57ca81fde7147e85fcbe551edeb416689c627c5/common-features/src/extensions/Modules/Translation/TranslationListRequest.cs)*
+* **Source:** *[TranslationListRequest.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Translation/TranslationListRequest.cs)*

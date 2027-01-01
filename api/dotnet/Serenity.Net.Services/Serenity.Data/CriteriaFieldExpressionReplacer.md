@@ -49,4 +49,4 @@ Initializes a new instance of the class.
 ## See Also
 
 * class [SafeCriteriaValidator](./SafeCriteriaValidator.md)
-* **Source:** *[CriteriaFieldExpressionReplacer.cs](https://github.com/serenity-is/Serenity/blob/65f98a384a482081d5ceb3c18fbda0bb830557ad/src/services/RequestHandlers/Helpers/CriteriaFieldExpressionReplacer.cs)*
+* **Source:** *[CriteriaFieldExpressionReplacer.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Helpers/CriteriaFieldExpressionReplacer.cs)*

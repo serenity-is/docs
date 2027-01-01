@@ -2,7 +2,7 @@
 
 # Class: ClassicRouter
 
-Defined in: [src/compat/router.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L120)
+Defined in: [src/compat/router.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts)
 
 Legacy hash-based router that maps dialog stack to `"/+/"` delimited hash segments.
 Compat shim for the old `Router` implementation. Listens to `hashchange`, dialog open/close, and anchor clicks to keep the URL in sync with visible dialogs and to dispatch `handleroute` events.
@@ -18,8 +18,6 @@ Compat shim for the old `Router` implementation. Listens to `hashchange`, dialog
 
 > **new ClassicRouter**(): `ClassicRouter`
 
-Defined in: [src/compat/router.ts:608](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L608)
-
 #### Returns
 
 `ClassicRouter`
@@ -29,8 +27,6 @@ Defined in: [src/compat/router.ts:608](https://github.com/serenity-is/serenity/b
 ### enabled
 
 > **enabled**: `boolean` = `true`
-
-Defined in: [src/compat/router.ts:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L133)
 
 When `false`, all routing operations become no-ops.
 
@@ -44,8 +40,6 @@ When `false`, all routing operations become no-ops.
 
 > **mightBeRouteRegex**: `RegExp`
 
-Defined in: [src/compat/router.ts:389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L389)
-
 Regex used to heuristically detect whether a single hash segment might represent a dialog route (e.g., `new`, `edit/…`, `!…`).
 
 #### Implementation of
@@ -57,8 +51,6 @@ Regex used to heuristically detect whether a single hash segment might represent
 ### destroy()
 
 > **destroy**(): `void`
-
-Defined in: [src/compat/router.ts:627](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L627)
 
 Removes all event listeners registered by the router and releases resources.
 
@@ -75,8 +67,6 @@ Removes all event listeners registered by the router and releases resources.
 ### dialog()
 
 > **dialog**(`owner`, `element`, `dialogHash`): `void`
-
-Defined in: [src/compat/router.ts:374](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L374)
 
 Registers a dialog open for hash tracking. The actual hash mutation is deferred until the dialog is confirmed open.
 
@@ -114,8 +104,6 @@ Factory returning the hash segment for this dialog (e.g., `"!a1"`).
 
 > **ignoreHashChange**(`expiration?`): `void`
 
-Defined in: [src/compat/router.ts:532](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L532)
-
 Temporarily ignores the next `hashchange` event(s).
 
 #### Parameters
@@ -139,8 +127,6 @@ Duration in milliseconds to ignore hash changes. Defaults to `1000`.
 ### navigate()
 
 > **navigate**(`newHash`, `tryBack?`, `silent?`): `void`
-
-Defined in: [src/compat/router.ts:140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L140)
 
 Navigates to a new hash, optionally attempting `history.back()` when the URL matches the previous one.
 
@@ -178,8 +164,6 @@ When `true`, suppresses the subsequent `hashchange` handling via [ignoreHashChan
 
 > **registerPageRoute**(`handler`): () => `void`
 
-Defined in: [src/compat/router.ts:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L224)
-
 Registers a handler of the routes of a page that are not of dialogs, e.g. "view/12". They are kept before the
 routes of the dialogs opened on the page, e.g. "view/12/+/!1", and work besides the `handleroute` event of the
 `.route-handler` element, e.g. of an entity grid.
@@ -212,8 +196,6 @@ A function that unregisters the handler.
 
 > **replace**(`newHash`, `tryBack?`): `void`
 
-Defined in: [src/compat/router.ts:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L173)
-
 Replaces the current hash without adding a history entry (silent navigation).
 
 #### Parameters
@@ -244,8 +226,6 @@ When `true`, prefers `history.back()` if applicable.
 
 > **replaceLast**(`newHash`, `tryBack?`): `void`
 
-Defined in: [src/compat/router.ts:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L245)
-
 Replaces only the last `"/+/"` segment of the current hash.
 
 #### Parameters
@@ -275,8 +255,6 @@ When `true`, prefers `history.back()` if applicable.
 ### resolve()
 
 > **resolve**(`newHash?`): `"disabled"` \| `"skipped"` \| `"shebang"` \| `"missinghandler"` \| `"calledhandler"`
-
-Defined in: [src/compat/router.ts:392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/router.ts#L392)
 
 Resolves the current (or provided) hash by closing/opening dialogs and dispatching `handleroute`.
 

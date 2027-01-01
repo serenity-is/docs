@@ -32,4 +32,4 @@ Initializes a new instance of the class.
 * class [RetrieveResponse&lt;T&gt;](./RetrieveResponse-1.md)
 * interface [IRetrieveHandlerAsync&lt;TRow&gt;](./IRetrieveHandlerAsync-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
-* **Source:** *[RetrieveRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/aa5433b74475d7a249a3550344ee8ccea8e5a8eb/src/services/RequestHandlers/Retrieve/RetrieveRequestHandlerAsyncT.cs)*
+* **Source:** *[RetrieveRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Retrieve/RetrieveRequestHandlerAsyncT.cs)*

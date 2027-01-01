@@ -4,7 +4,7 @@
 
 > **cascadedDialogOffset**(`element`): `any`
 
-Defined in: [src/ui/helpers/subdialoghelper.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts#L96)
+Defined in: [src/ui/helpers/subdialoghelper.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts)
 
 Returns the jQuery dialog position options used to cascade a dialog from
 the given element.

@@ -4,7 +4,7 @@
 
 > **isWritableSignal**\<`T`\>(`obj`): `obj is Signal<T>`
 
-Defined in: [src/signal-util.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts#L28)
+Defined in: [src/signal-util.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts)
 
 A type guard that checks if an object is a writable signal, meaning it passes the `isSignalLike` check
 and the `value` property has a setter or is writable.

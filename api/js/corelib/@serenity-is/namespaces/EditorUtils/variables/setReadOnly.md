@@ -4,7 +4,7 @@
 
 > `const` **setReadOnly**: (`elements`, `value`) => `void` = `setReadonly`
 
-Defined in: [src/ui/editors/editorutils.tsx:218](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx#L218)
+Defined in: [src/ui/editors/editorutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx)
 
 Legacy alias for setReadonly
 

@@ -34,4 +34,4 @@ public class EnumEditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[EnumEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/ac5f71d272fadfb1e7800adb26671b0166a1459f/src/core/ComponentModel/PropertyGrid/EditorTypes/EnumEditorAttribute.cs)*
+* **Source:** *[EnumEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/EnumEditorAttribute.cs)*

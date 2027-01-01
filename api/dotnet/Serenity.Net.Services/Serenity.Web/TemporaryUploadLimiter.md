@@ -23,4 +23,4 @@ public class TemporaryUploadLimiter : ITemporaryUploadLimiter
 ## See Also
 
 * interface [ITemporaryUploadLimiter](./ITemporaryUploadLimiter.md)
-* **Source:** *[TemporaryUploadLimiter.cs](https://github.com/serenity-is/Serenity/blob/d60f0f08addb4bd7854c0058677cacc25089a560/src/services/Upload/TemporaryUploadLimiter.cs)*
+* **Source:** *[TemporaryUploadLimiter.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/TemporaryUploadLimiter.cs)*

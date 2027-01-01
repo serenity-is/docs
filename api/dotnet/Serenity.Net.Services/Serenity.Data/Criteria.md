@@ -26,4 +26,4 @@ public class Criteria : BaseCriteria
 ## See Also
 
 * class [BaseCriteria](./BaseCriteria.md)
-* **Source:** *[Criteria.cs](https://github.com/serenity-is/Serenity/blob/4e74ef07ee730ccce4277f699f3dcbe3d85bb083/src/services/Data/Criteria/Criteria.cs)*
+* **Source:** *[Criteria.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/Criteria.cs)*

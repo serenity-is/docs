@@ -4,7 +4,7 @@
 
 > **addQuickSearchInputCustom**(`container`, `search`, `fields?`): [`QuickSearchInput`](../../../../classes/QuickSearchInput.md)
 
-Defined in: [src/ui/helpers/gridutils.tsx:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L221)
+Defined in: [src/ui/helpers/gridutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx)
 
 ## Parameters
 

@@ -4,7 +4,7 @@
 
 > **IdPrefixType** = `object`
 
-Defined in: [src/ui/widgets/widgetutils.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L143)
+Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
 A helper object that resolves prefix-relative ids, with special handling for
 the `Form`, `Tabs`, `Toolbar` and `PropertyGrid` keys.
@@ -19,15 +19,11 @@ the `Form`, `Tabs`, `Toolbar` and `PropertyGrid` keys.
 
 > **Form**: `string`
 
-Defined in: [src/ui/widgets/widgetutils.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L143)
-
 ***
 
 ### PropertyGrid
 
 > **PropertyGrid**: `string`
-
-Defined in: [src/ui/widgets/widgetutils.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L143)
 
 ***
 
@@ -35,12 +31,9 @@ Defined in: [src/ui/widgets/widgetutils.ts:143](https://github.com/serenity-is/s
 
 > **Tabs**: `string`
 
-Defined in: [src/ui/widgets/widgetutils.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L143)
-
 ***
 
 ### Toolbar
 
 > **Toolbar**: `string`
 
-Defined in: [src/ui/widgets/widgetutils.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L143)

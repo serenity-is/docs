@@ -4,7 +4,7 @@
 
 > **addTab**(`tabs`, `opt`): `HTMLElement`
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L267)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Adds a tab after the others of a tabs control that is initialized, e.g. the tabs in the template of a dialog.
 

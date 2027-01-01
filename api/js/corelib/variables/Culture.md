@@ -4,7 +4,7 @@
 
 > **Culture**: [`Locale`](../interfaces/Locale.md)
 
-Defined in: [src/base/formatting.ts:132](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L132)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Current culture used by all formatting and parsing helpers, analogous to `CultureInfo.CurrentCulture`.
 

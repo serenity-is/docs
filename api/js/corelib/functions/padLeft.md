@@ -4,7 +4,7 @@
 
 > **padLeft**(`s`, `len`, `ch`): `any`
 
-Defined in: [src/compat/strings-compat.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L40)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Pads the string representation of `s` on the left to reach `len` characters.
 

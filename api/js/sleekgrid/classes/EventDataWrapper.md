@@ -2,7 +2,7 @@
 
 # Class: EventDataWrapper\<TArgs, TEvent\>
 
-Defined in: [src/core/event.ts:118](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L118)
+Defined in: [src/core/event.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts)
 
 Wraps a native DOM event and a payload object, exposing propagation controls.
 Property access for common DOM fields (e.g. `clientX`, `key`, `target`) and arg keys
@@ -33,8 +33,6 @@ Wrapped native event type.
 
 > **new EventDataWrapper**\<`TArgs`, `TEvent`\>(`event?`, `args?`): `EventDataWrapper`\<`TArgs`, `TEvent`\>
 
-Defined in: [src/core/event.ts:127](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L127)
-
 #### Parameters
 
 ##### event?
@@ -57,8 +55,6 @@ Defined in: [src/core/event.ts:127](https://github.com/serenity-is/Serenity/blob
 
 > **get** **args**(): `TArgs`
 
-Defined in: [src/core/event.ts:189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L189)
-
 Payload supplied by the event emitter (e.g. `{row, cell, grid}`).
 
 ##### Returns
@@ -78,8 +74,6 @@ Payload supplied by the event emitter (e.g. `{row, cell, grid}`).
 #### Get Signature
 
 > **get** **defaultPrevented**(): `boolean`
-
-Defined in: [src/core/event.ts:137](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L137)
 
 Whether [IEventData.preventDefault](../interfaces/IEventData.md#preventdefault) has been called.
 
@@ -101,8 +95,6 @@ Whether [IEventData.preventDefault](../interfaces/IEventData.md#preventdefault) 
 
 > **get** **nativeEvent**(): `TEvent`
 
-Defined in: [src/core/event.ts:207](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L207)
-
 The wrapped native DOM event, if any.
 
 ##### Returns
@@ -121,8 +113,6 @@ The wrapped native DOM event, if any.
 
 > **addReturnValue**(`value`): `void`
 
-Defined in: [src/core/event.ts:193](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L193)
-
 #### Parameters
 
 ##### value
@@ -138,8 +128,6 @@ Defined in: [src/core/event.ts:193](https://github.com/serenity-is/Serenity/blob
 ### getReturnValue()
 
 > **getReturnValue**(): `any`
-
-Defined in: [src/core/event.ts:203](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L203)
 
 Returns the last non-`undefined` return value from the handlers that have run.
 
@@ -157,8 +145,6 @@ Returns the last non-`undefined` return value from the handlers that have run.
 
 > **getReturnValues**(): `any`[]
 
-Defined in: [src/core/event.ts:199](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L199)
-
 Returns all return values collected from handlers.
 
 #### Returns
@@ -175,8 +161,6 @@ Returns all return values collected from handlers.
 
 > **isDefaultPrevented**(): `boolean`
 
-Defined in: [src/core/event.ts:144](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L144)
-
 Returns `true` if [IEventData.preventDefault](../interfaces/IEventData.md#preventdefault) has been called or the native event is default-prevented.
 
 #### Returns
@@ -192,8 +176,6 @@ Returns `true` if [IEventData.preventDefault](../interfaces/IEventData.md#preven
 ### isImmediatePropagationStopped()
 
 > **isImmediatePropagationStopped**(): `boolean`
-
-Defined in: [src/core/event.ts:185](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L185)
 
 Returns whether [EventDataWrapper.stopImmediatePropagation](#stopimmediatepropagation) was called on this event object.
 
@@ -213,8 +195,6 @@ Returns whether [EventDataWrapper.stopImmediatePropagation](#stopimmediatepropag
 
 > **isPropagationStopped**(): `boolean`
 
-Defined in: [src/core/event.ts:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L169)
-
 Returns whether [EventDataWrapper.stopPropagation](#stoppropagation) was called on this event object.
 
 #### Returns
@@ -233,8 +213,6 @@ Returns whether [EventDataWrapper.stopPropagation](#stoppropagation) was called 
 
 > **preventDefault**(): `void`
 
-Defined in: [src/core/event.ts:139](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L139)
-
 Prevents the default action associated with the event.
 
 #### Returns
@@ -251,8 +229,6 @@ Prevents the default action associated with the event.
 
 > **stopImmediatePropagation**(): `void`
 
-Defined in: [src/core/event.ts:176](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L176)
-
 Prevents remaining handlers from being executed and stops DOM propagation.
 
 #### Returns
@@ -268,8 +244,6 @@ Prevents remaining handlers from being executed and stops DOM propagation.
 ### stopPropagation()
 
 > **stopPropagation**(): `void`
-
-Defined in: [src/core/event.ts:160](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L160)
 
 Stops event from propagating up the DOM tree and marks it as propagation-stopped.
 

@@ -2,7 +2,7 @@
 
 # Interface: ElementAttributes\<T\>
 
-Defined in: [../domwise/dist/index.d.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L161)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Global `Element` + `Node` interface keys, shared by all tags regardless of their namespace:
 
@@ -25,8 +25,6 @@ Global `Element` + `Node` interface keys, shared by all tags regardless of their
 
 > `optional` **aria-activedescendant**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:301](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L301)
-
 Identifies the currently active element when DOM focus is on a composite widget, textbox,
 group, or application.
 
@@ -35,8 +33,6 @@ group, or application.
 ### aria-atomic?
 
 > `optional` **aria-atomic**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
-
-Defined in: [../domwise/dist/index.d.ts:306](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L306)
 
 Indicates whether assistive technologies will present all, or only parts of, the changed
 region based on the change notifications defined by the aria-relevant attribute.
@@ -47,8 +43,6 @@ region based on the change notifications defined by the aria-relevant attribute.
 
 > `optional` **aria-autocomplete**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"none"` \| `"list"` \| `"inline"` \| `"both"`\>
 
-Defined in: [../domwise/dist/index.d.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L333)
-
 Indicates whether inputting text could trigger display of one or more predictions of the
 user's intended value for an input and specifies how predictions would be presented if they
 are made.
@@ -58,8 +52,6 @@ are made.
 ### aria-braillelabel?
 
 > `optional` **aria-braillelabel**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:313](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L313)
 
 Similar to the global aria-label. Defines a string value that labels the current element,
 which is intended to be converted into Braille.
@@ -73,8 +65,6 @@ aria-label.
 ### aria-brailleroledescription?
 
 > `optional` **aria-brailleroledescription**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:327](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L327)
 
 Defines a human-readable, author-localized abbreviated description for the role of an element
 intended to be converted into Braille. Braille is not a one-to-one transliteration of letters
@@ -96,8 +86,6 @@ aria-roledescription.
 
 > `optional` **aria-busy**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:338](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L338)
-
 Indicates an element is being modified and that assistive technologies MAY want to wait until
 the modifications are complete before exposing them to the user.
 
@@ -106,8 +94,6 @@ the modifications are complete before exposing them to the user.
 ### aria-checked?
 
 > `optional` **aria-checked**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean` \| `"mixed"`\>
-
-Defined in: [../domwise/dist/index.d.ts:344](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L344)
 
 Indicates the current "checked" state of checkboxes, radio buttons, and other widgets.
 
@@ -122,8 +108,6 @@ Indicates the current "checked" state of checkboxes, radio buttons, and other wi
 
 > `optional` **aria-colcount**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:350](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L350)
-
 Defines the total number of columns in a table, grid, or treegrid.
 
 #### See
@@ -135,8 +119,6 @@ aria-colindex.
 ### aria-colindex?
 
 > `optional` **aria-colindex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:357](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L357)
 
 Defines an element's column index or position with respect to the total number of columns
 within a table, grid, or treegrid.
@@ -152,8 +134,6 @@ within a table, grid, or treegrid.
 
 > `optional` **aria-colindextext**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L359)
-
 Defines a human-readable text alternative of the numeric aria-colindex.
 
 ***
@@ -161,8 +141,6 @@ Defines a human-readable text alternative of the numeric aria-colindex.
 ### aria-colspan?
 
 > `optional` **aria-colspan**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:366](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L366)
 
 Defines the number of columns spanned by a cell or gridcell within a table, grid, or
 treegrid.
@@ -178,8 +156,6 @@ treegrid.
 
 > `optional` **aria-controls**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:373](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L373)
-
 Identifies the element (or elements) whose contents or presence are controlled by the current
 element.
 
@@ -193,8 +169,6 @@ aria-owns.
 
 > `optional` **aria-current**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"time"` \| `EnumeratedPseudoBoolean` \| `"page"` \| `"date"` \| `"step"` \| `"location"`\>
 
-Defined in: [../domwise/dist/index.d.ts:378](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L378)
-
 Indicates the element that represents the current item within a container or set of related
 elements.
 
@@ -203,8 +177,6 @@ elements.
 ### aria-describedby?
 
 > `optional` **aria-describedby**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:384](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L384)
 
 Identifies the element (or elements) that describes the object.
 
@@ -218,8 +190,6 @@ aria-labelledby
 
 > `optional` **aria-description**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:390](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L390)
-
 Defines a string value that describes or annotates the current element.
 
 #### See
@@ -232,8 +202,6 @@ aria-describedby
 
 > `optional` **aria-details**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:396](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L396)
-
 Identifies the element that provides a detailed, extended description for the object.
 
 #### See
@@ -245,8 +213,6 @@ aria-describedby.
 ### aria-disabled?
 
 > `optional` **aria-disabled**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
-
-Defined in: [../domwise/dist/index.d.ts:403](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L403)
 
 Indicates that the element is perceivable but disabled, so it is not editable or otherwise
 operable.
@@ -262,8 +228,6 @@ operable.
 
 > `optional` **aria-dropeffect**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"link"` \| `"none"` \| `"copy"` \| `"move"` \| `"execute"` \| `"popup"`\>
 
-Defined in: [../domwise/dist/index.d.ts:410](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L410)
-
 Indicates what functions can be performed when a dragged object is released on the drop
 target.
 
@@ -276,8 +240,6 @@ In ARIA 1.1
 ### aria-errormessage?
 
 > `optional` **aria-errormessage**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:416](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L416)
 
 Identifies the element that provides an error message for the object.
 
@@ -292,8 +254,6 @@ Identifies the element that provides an error message for the object.
 
 > `optional` **aria-expanded**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:421](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L421)
-
 Indicates whether the element, or another grouping element it controls, is currently expanded
 or collapsed.
 
@@ -302,8 +262,6 @@ or collapsed.
 ### aria-flowto?
 
 > `optional` **aria-flowto**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:427](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L427)
 
 Identifies the next element (or elements) in an alternate reading order of content which, at
 the user's discretion, allows assistive technology to override the general default of reading
@@ -314,8 +272,6 @@ in document source order.
 ### ~~aria-grabbed?~~
 
 > `optional` **aria-grabbed**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
-
-Defined in: [../domwise/dist/index.d.ts:433](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L433)
 
 Indicates an element's "grabbed" state in a drag-and-drop operation.
 
@@ -329,8 +285,6 @@ In ARIA 1.1
 
 > `optional` **aria-haspopup**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"dialog"` \| `"menu"` \| `"tree"` \| `EnumeratedPseudoBoolean` \| `"grid"` \| `"listbox"`\>
 
-Defined in: [../domwise/dist/index.d.ts:438](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L438)
-
 Indicates the availability and type of interactive popup element, such as menu or dialog,
 that can be triggered by an element.
 
@@ -339,8 +293,6 @@ that can be triggered by an element.
 ### aria-hidden?
 
 > `optional` **aria-hidden**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
-
-Defined in: [../domwise/dist/index.d.ts:444](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L444)
 
 Indicates whether the element is exposed to an accessibility API.
 
@@ -354,8 +306,6 @@ aria-disabled.
 
 > `optional` **aria-invalid**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean` \| `"grammar"` \| `"spelling"`\>
 
-Defined in: [../domwise/dist/index.d.ts:450](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L450)
-
 Indicates the entered value does not conform to the format expected by the application.
 
 #### See
@@ -368,8 +318,6 @@ aria-errormessage.
 
 > `optional` **aria-keyshortcuts**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:455](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L455)
-
 Indicates keyboard shortcuts that an author has implemented to activate or give focus to an
 element.
 
@@ -378,8 +326,6 @@ element.
 ### aria-label?
 
 > `optional` **aria-label**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:461](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L461)
 
 Defines a string value that labels the current element.
 
@@ -393,8 +339,6 @@ aria-labelledby.
 
 > `optional` **aria-labelledby**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:467](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L467)
-
 Identifies the element (or elements) that labels the current element.
 
 #### See
@@ -407,8 +351,6 @@ aria-describedby.
 
 > `optional` **aria-level**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:469](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L469)
-
 Defines the hierarchical level of an element within a structure.
 
 ***
@@ -416,8 +358,6 @@ Defines the hierarchical level of an element within a structure.
 ### aria-live?
 
 > `optional` **aria-live**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"off"` \| `"polite"` \| `"assertive"`\>
-
-Defined in: [../domwise/dist/index.d.ts:474](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L474)
 
 Indicates that an element will be updated, and describes the types of updates the user
 agents, assistive technologies, and user can expect from the live region.
@@ -428,8 +368,6 @@ agents, assistive technologies, and user can expect from the live region.
 
 > `optional` **aria-modal**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:476](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L476)
-
 Indicates whether an element is modal when displayed.
 
 ***
@@ -438,8 +376,6 @@ Indicates whether an element is modal when displayed.
 
 > `optional` **aria-multiline**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:478](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L478)
-
 Indicates whether a text box accepts multiple lines of input or only a single line.
 
 ***
@@ -447,8 +383,6 @@ Indicates whether a text box accepts multiple lines of input or only a single li
 ### aria-multiselectable?
 
 > `optional` **aria-multiselectable**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
-
-Defined in: [../domwise/dist/index.d.ts:483](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L483)
 
 Indicates that the user may select more than one item from the current selectable
 descendants.
@@ -459,8 +393,6 @@ descendants.
 
 > `optional` **aria-orientation**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"horizontal"` \| `"vertical"`\>
 
-Defined in: [../domwise/dist/index.d.ts:485](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L485)
-
 Indicates whether the element's orientation is horizontal, vertical, or unknown/ambiguous.
 
 ***
@@ -468,8 +400,6 @@ Indicates whether the element's orientation is horizontal, vertical, or unknown/
 ### aria-owns?
 
 > `optional` **aria-owns**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:493](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L493)
 
 Identifies an element (or elements) in order to define a visual, functional, or contextual
 parent/child relationship between DOM elements where the DOM hierarchy cannot be used to
@@ -485,8 +415,6 @@ aria-controls.
 
 > `optional` **aria-placeholder**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:499](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L499)
-
 Defines a short hint (a word or short phrase) intended to aid the user with data entry when
 the control has no value. A hint could be a sample value or a brief description of the
 expected format.
@@ -496,8 +424,6 @@ expected format.
 ### aria-posinset?
 
 > `optional` **aria-posinset**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:506](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L506)
 
 Defines an element's number or position in the current set of listitems or treeitems. Not
 required if all elements in the set are present in the DOM.
@@ -512,8 +438,6 @@ aria-setsize.
 
 > `optional` **aria-pressed**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean` \| `"mixed"`\>
 
-Defined in: [../domwise/dist/index.d.ts:512](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L512)
-
 Indicates the current "pressed" state of toggle buttons.
 
 #### See
@@ -527,8 +451,6 @@ Indicates the current "pressed" state of toggle buttons.
 
 > `optional` **aria-readonly**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:518](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L518)
-
 Indicates that the element is not editable, but is otherwise operable.
 
 #### See
@@ -540,8 +462,6 @@ aria-disabled.
 ### aria-relevant?
 
 > `optional` **aria-relevant**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"text"` \| `"all"` \| `"additions"` \| `"additions removals"` \| `"additions text"` \| `"removals"` \| `"removals additions"` \| `"removals text"` \| `"text additions"` \| `"text removals"`\>
-
-Defined in: [../domwise/dist/index.d.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L525)
 
 Indicates what notifications the user agent will trigger when the accessibility tree within a
 live region is modified.
@@ -556,8 +476,6 @@ aria-atomic.
 
 > `optional` **aria-required**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:527](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L527)
-
 Indicates that user input is required on the element before a form may be submitted.
 
 ***
@@ -566,8 +484,6 @@ Indicates that user input is required on the element before a form may be submit
 
 > `optional` **aria-roledescription**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:529](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L529)
-
 Defines a human-readable, author-localized description for the role of an element.
 
 ***
@@ -575,8 +491,6 @@ Defines a human-readable, author-localized description for the role of an elemen
 ### aria-rowcount?
 
 > `optional` **aria-rowcount**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:535](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L535)
 
 Defines the total number of rows in a table, grid, or treegrid.
 
@@ -589,8 +503,6 @@ aria-rowindex.
 ### aria-rowindex?
 
 > `optional` **aria-rowindex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:542](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L542)
 
 Defines an element's row index or position with respect to the total number of rows within a
 table, grid, or treegrid.
@@ -606,8 +518,6 @@ table, grid, or treegrid.
 
 > `optional` **aria-rowindextext**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:544](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L544)
-
 Defines a human-readable text alternative of aria-rowindex.
 
 ***
@@ -615,8 +525,6 @@ Defines a human-readable text alternative of aria-rowindex.
 ### aria-rowspan?
 
 > `optional` **aria-rowspan**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:550](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L550)
 
 Defines the number of rows spanned by a cell or gridcell within a table, grid, or treegrid.
 
@@ -631,8 +539,6 @@ Defines the number of rows spanned by a cell or gridcell within a table, grid, o
 
 > `optional` **aria-selected**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `EnumeratedPseudoBoolean`\>
 
-Defined in: [../domwise/dist/index.d.ts:556](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L556)
-
 Indicates the current "selected" state of various widgets.
 
 #### See
@@ -645,8 +551,6 @@ Indicates the current "selected" state of various widgets.
 ### aria-setsize?
 
 > `optional` **aria-setsize**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:563](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L563)
 
 Defines the number of items in the current set of listitems or treeitems. Not required if all
 elements in the set are present in the DOM.
@@ -661,8 +565,6 @@ aria-posinset.
 
 > `optional` **aria-sort**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"none"` \| `"descending"` \| `"ascending"` \| `"other"`\>
 
-Defined in: [../domwise/dist/index.d.ts:565](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L565)
-
 Indicates if items in a table or grid are sorted in ascending or descending order.
 
 ***
@@ -670,8 +572,6 @@ Indicates if items in a table or grid are sorted in ascending or descending orde
 ### aria-valuemax?
 
 > `optional` **aria-valuemax**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:567](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L567)
 
 Defines the maximum allowed value for a range widget.
 
@@ -681,8 +581,6 @@ Defines the maximum allowed value for a range widget.
 
 > `optional` **aria-valuemin**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:569](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L569)
-
 Defines the minimum allowed value for a range widget.
 
 ***
@@ -690,8 +588,6 @@ Defines the minimum allowed value for a range widget.
 ### aria-valuenow?
 
 > `optional` **aria-valuenow**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:575](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L575)
 
 Defines the current value for a range widget.
 
@@ -705,8 +601,6 @@ aria-valuetext.
 
 > `optional` **aria-valuetext**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:577](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L577)
-
 Defines the human readable text alternative of aria-valuenow for a range widget.
 
 ***
@@ -715,15 +609,11 @@ Defines the human readable text alternative of aria-valuenow for a range widget.
 
 > `optional` **autofocus**: [`PropValue`](../type-aliases/PropValue.md)\<`BooleanAttribute`\>
 
-Defined in: [../domwise/dist/index.d.ts:757](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L757)
-
 ***
 
 ### children?
 
 > `optional` **children**: [`ComponentChildren`](../type-aliases/ComponentChildren.md)
-
-Defined in: [../domwise/dist/index.d.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L146)
 
 Child nodes / JSX children for the element.
 
@@ -737,23 +627,17 @@ Child nodes / JSX children for the element.
 
 > `optional` **class**: [`PropValue`](../type-aliases/PropValue.md)\<[`ClassNames`](../type-aliases/ClassNames.md)\> \| \{\[`key`: `string`\]: [`PropValue`](../type-aliases/PropValue.md)\<`boolean`\>; \}
 
-Defined in: [../domwise/dist/index.d.ts:758](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L758)
-
 ***
 
 ### className?
 
 > `optional` **className**: [`PropValue`](../type-aliases/PropValue.md)\<[`ClassNames`](../type-aliases/ClassNames.md)\> \| \{\[`key`: `string`\]: [`PropValue`](../type-aliases/PropValue.md)\<`boolean`\>; \}
 
-Defined in: [../domwise/dist/index.d.ts:162](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L162)
-
 ***
 
 ### dangerouslySetInnerHTML?
 
 > `optional` **dangerouslySetInnerHTML**: `object`
-
-Defined in: [../domwise/dist/index.d.ts:148](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L148)
 
 Raw HTML to assign via `innerHTML`. Use with caution — content is not escaped.
 
@@ -771,15 +655,11 @@ Raw HTML to assign via `innerHTML`. Use with caution — content is not escaped.
 
 > `optional` **elementtiming**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:759](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L759)
-
 ***
 
 ### id?
 
 > `optional` **id**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:760](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L760)
 
 ***
 
@@ -787,23 +667,17 @@ Defined in: [../domwise/dist/index.d.ts:760](https://github.com/serenity-is/sere
 
 > `optional` **namespaceURI**: `string`
 
-Defined in: [../domwise/dist/index.d.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L164)
-
 ***
 
 ### nonce?
 
 > `optional` **nonce**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:761](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L761)
-
 ***
 
 ### on?
 
 > `optional` **on**: `Record`\<`string`, `Function`\>
-
-Defined in: [../domwise/dist/index.d.ts:153](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L153)
 
 Compatibility event map for `on*` handlers (jsx-dom / React style).
 
@@ -816,8 +690,6 @@ Compatibility event map for `on*` handlers (jsx-dom / React style).
 ### onAbort?
 
 > `optional` **onAbort**: `EventHandler`\<`T`, `UIEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:621](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L621)
 
 ***
 
@@ -835,8 +707,6 @@ Defined in: [../domwise/dist/index.d.ts:621](https://github.com/serenity-is/sere
 
 > `optional` **onAnimationCancel**: `EventHandler`\<`T`, `AnimationEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:622](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L622)
-
 ***
 
 ### onAnimationCancelCapture?
@@ -852,8 +722,6 @@ Defined in: [../domwise/dist/index.d.ts:622](https://github.com/serenity-is/sere
 ### onAnimationEnd?
 
 > `optional` **onAnimationEnd**: `EventHandler`\<`T`, `AnimationEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:623](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L623)
 
 ***
 
@@ -871,8 +739,6 @@ Defined in: [../domwise/dist/index.d.ts:623](https://github.com/serenity-is/sere
 
 > `optional` **onAnimationIteration**: `EventHandler`\<`T`, `AnimationEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:624](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L624)
-
 ***
 
 ### onAnimationIterationCapture?
@@ -888,8 +754,6 @@ Defined in: [../domwise/dist/index.d.ts:624](https://github.com/serenity-is/sere
 ### onAnimationStart?
 
 > `optional` **onAnimationStart**: `EventHandler`\<`T`, `AnimationEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:625](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L625)
 
 ***
 
@@ -907,8 +771,6 @@ Defined in: [../domwise/dist/index.d.ts:625](https://github.com/serenity-is/sere
 
 > `optional` **onAuxClick**: `EventHandler`\<`T`, `PointerEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:626](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L626)
-
 ***
 
 ### onAuxClickCapture?
@@ -924,8 +786,6 @@ Defined in: [../domwise/dist/index.d.ts:626](https://github.com/serenity-is/sere
 ### onBeforeCopy?
 
 > `optional` **onBeforeCopy**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:627](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L627)
 
 ***
 
@@ -943,8 +803,6 @@ Defined in: [../domwise/dist/index.d.ts:627](https://github.com/serenity-is/sere
 
 > `optional` **onBeforeCut**: `EventHandler`\<`T`, `ClipboardEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:628](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L628)
-
 ***
 
 ### onBeforeCutCapture?
@@ -960,8 +818,6 @@ Defined in: [../domwise/dist/index.d.ts:628](https://github.com/serenity-is/sere
 ### onBeforeInput?
 
 > `optional` **onBeforeInput**: `InputEventHandler`\<`T`, `InputEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:629](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L629)
 
 ***
 
@@ -979,8 +835,6 @@ Defined in: [../domwise/dist/index.d.ts:629](https://github.com/serenity-is/sere
 
 > `optional` **onBeforeMatch**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:630](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L630)
-
 ***
 
 ### onBeforeMatchCapture?
@@ -996,8 +850,6 @@ Defined in: [../domwise/dist/index.d.ts:630](https://github.com/serenity-is/sere
 ### onBeforePaste?
 
 > `optional` **onBeforePaste**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:631](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L631)
 
 ***
 
@@ -1015,8 +867,6 @@ Defined in: [../domwise/dist/index.d.ts:631](https://github.com/serenity-is/sere
 
 > `optional` **onBeforeToggle**: `EventHandler`\<`T`, `ToggleEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:632](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L632)
-
 ***
 
 ### onBeforeToggleCapture?
@@ -1032,8 +882,6 @@ Defined in: [../domwise/dist/index.d.ts:632](https://github.com/serenity-is/sere
 ### onBeforeXRSelect?
 
 > `optional` **onBeforeXRSelect**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:633](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L633)
 
 ***
 
@@ -1051,8 +899,6 @@ Defined in: [../domwise/dist/index.d.ts:633](https://github.com/serenity-is/sere
 
 > `optional` **onBlur**: `FocusEventHandler`\<`T`, `FocusEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:634](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L634)
-
 ***
 
 ### onBlurCapture?
@@ -1068,8 +914,6 @@ Defined in: [../domwise/dist/index.d.ts:634](https://github.com/serenity-is/sere
 ### onCancel?
 
 > `optional` **onCancel**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:635](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L635)
 
 ***
 
@@ -1087,8 +931,6 @@ Defined in: [../domwise/dist/index.d.ts:635](https://github.com/serenity-is/sere
 
 > `optional` **onCanPlay**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:636](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L636)
-
 ***
 
 ### onCanPlayCapture?
@@ -1104,8 +946,6 @@ Defined in: [../domwise/dist/index.d.ts:636](https://github.com/serenity-is/sere
 ### onCanPlayThrough?
 
 > `optional` **onCanPlayThrough**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:637](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L637)
 
 ***
 
@@ -1123,8 +963,6 @@ Defined in: [../domwise/dist/index.d.ts:637](https://github.com/serenity-is/sere
 
 > `optional` **onCapture**: `Record`\<`string`, `Function`\>
 
-Defined in: [../domwise/dist/index.d.ts:155](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L155)
-
 Compatibility event map for capture-phase handlers.
 
 #### Inherited from
@@ -1136,8 +974,6 @@ Compatibility event map for capture-phase handlers.
 ### onChange?
 
 > `optional` **onChange**: `ChangeEventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:638](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L638)
 
 ***
 
@@ -1155,15 +991,11 @@ Defined in: [../domwise/dist/index.d.ts:638](https://github.com/serenity-is/sere
 
 > `optional` **onClick**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:639](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L639)
-
 ***
 
 ### onClickCapture?
 
 > `optional` **onClickCapture**: `EventHandler`\<`T`, `MouseEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:165](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L165)
 
 #### Overrides
 
@@ -1174,8 +1006,6 @@ Defined in: [../domwise/dist/index.d.ts:165](https://github.com/serenity-is/sere
 ### onClose?
 
 > `optional` **onClose**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:640](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L640)
 
 ***
 
@@ -1193,8 +1023,6 @@ Defined in: [../domwise/dist/index.d.ts:640](https://github.com/serenity-is/sere
 
 > `optional` **onCommand**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:642](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L642)
-
 ***
 
 ### onCommandCapture?
@@ -1210,8 +1038,6 @@ Defined in: [../domwise/dist/index.d.ts:642](https://github.com/serenity-is/sere
 ### onCompositionEnd?
 
 > `optional` **onCompositionEnd**: `EventHandler`\<`T`, `CompositionEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:643](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L643)
 
 ***
 
@@ -1229,8 +1055,6 @@ Defined in: [../domwise/dist/index.d.ts:643](https://github.com/serenity-is/sere
 
 > `optional` **onCompositionStart**: `EventHandler`\<`T`, `CompositionEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:644](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L644)
-
 ***
 
 ### onCompositionStartCapture?
@@ -1246,8 +1070,6 @@ Defined in: [../domwise/dist/index.d.ts:644](https://github.com/serenity-is/sere
 ### onCompositionUpdate?
 
 > `optional` **onCompositionUpdate**: `EventHandler`\<`T`, `CompositionEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:645](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L645)
 
 ***
 
@@ -1265,8 +1087,6 @@ Defined in: [../domwise/dist/index.d.ts:645](https://github.com/serenity-is/sere
 
 > `optional` **onContentVisibilityAutoStateChange**: `EventHandler`\<`T`, `ContentVisibilityAutoStateChangeEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:646](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L646)
-
 ***
 
 ### onContentVisibilityAutoStateChangeCapture?
@@ -1282,8 +1102,6 @@ Defined in: [../domwise/dist/index.d.ts:646](https://github.com/serenity-is/sere
 ### onContextLost?
 
 > `optional` **onContextLost**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:647](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L647)
 
 ***
 
@@ -1301,8 +1119,6 @@ Defined in: [../domwise/dist/index.d.ts:647](https://github.com/serenity-is/sere
 
 > `optional` **onContextMenu**: `EventHandler`\<`T`, `PointerEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:648](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L648)
-
 ***
 
 ### onContextMenuCapture?
@@ -1318,8 +1134,6 @@ Defined in: [../domwise/dist/index.d.ts:648](https://github.com/serenity-is/sere
 ### onContextRestored?
 
 > `optional` **onContextRestored**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:649](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L649)
 
 ***
 
@@ -1337,8 +1151,6 @@ Defined in: [../domwise/dist/index.d.ts:649](https://github.com/serenity-is/sere
 
 > `optional` **onCopy**: `EventHandler`\<`T`, `ClipboardEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:650](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L650)
-
 ***
 
 ### onCopyCapture?
@@ -1354,8 +1166,6 @@ Defined in: [../domwise/dist/index.d.ts:650](https://github.com/serenity-is/sere
 ### onCueChange?
 
 > `optional` **onCueChange**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:651](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L651)
 
 ***
 
@@ -1373,8 +1183,6 @@ Defined in: [../domwise/dist/index.d.ts:651](https://github.com/serenity-is/sere
 
 > `optional` **onCut**: `EventHandler`\<`T`, `ClipboardEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:652](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L652)
-
 ***
 
 ### onCutCapture?
@@ -1391,15 +1199,11 @@ Defined in: [../domwise/dist/index.d.ts:652](https://github.com/serenity-is/sere
 
 > `optional` **onDblClick**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:653](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L653)
-
 ***
 
 ### onDblClickCapture?
 
 > `optional` **onDblClickCapture**: `EventHandler`\<`T`, `MouseEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:166](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L166)
 
 #### Overrides
 
@@ -1411,23 +1215,17 @@ Defined in: [../domwise/dist/index.d.ts:166](https://github.com/serenity-is/sere
 
 > `optional` **onDoubleClick**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:167](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L167)
-
 ***
 
 ### onDoubleClickCapture?
 
 > `optional` **onDoubleClickCapture**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:168](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L168)
-
 ***
 
 ### onDrag?
 
 > `optional` **onDrag**: `EventHandler`\<`T`, `DragEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:654](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L654)
 
 ***
 
@@ -1445,8 +1243,6 @@ Defined in: [../domwise/dist/index.d.ts:654](https://github.com/serenity-is/sere
 
 > `optional` **onDragEnd**: `EventHandler`\<`T`, `DragEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:655](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L655)
-
 ***
 
 ### onDragEndCapture?
@@ -1462,8 +1258,6 @@ Defined in: [../domwise/dist/index.d.ts:655](https://github.com/serenity-is/sere
 ### onDragEnter?
 
 > `optional` **onDragEnter**: `EventHandler`\<`T`, `DragEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:656](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L656)
 
 ***
 
@@ -1481,8 +1275,6 @@ Defined in: [../domwise/dist/index.d.ts:656](https://github.com/serenity-is/sere
 
 > `optional` **onDragExit**: `EventHandler`\<`T`, `DragEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:657](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L657)
-
 ***
 
 ### onDragExitCapture?
@@ -1498,8 +1290,6 @@ Defined in: [../domwise/dist/index.d.ts:657](https://github.com/serenity-is/sere
 ### onDragLeave?
 
 > `optional` **onDragLeave**: `EventHandler`\<`T`, `DragEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:658](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L658)
 
 ***
 
@@ -1517,8 +1307,6 @@ Defined in: [../domwise/dist/index.d.ts:658](https://github.com/serenity-is/sere
 
 > `optional` **onDragOver**: `EventHandler`\<`T`, `DragEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:659](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L659)
-
 ***
 
 ### onDragOverCapture?
@@ -1534,8 +1322,6 @@ Defined in: [../domwise/dist/index.d.ts:659](https://github.com/serenity-is/sere
 ### onDragStart?
 
 > `optional` **onDragStart**: `EventHandler`\<`T`, `DragEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:660](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L660)
 
 ***
 
@@ -1553,8 +1339,6 @@ Defined in: [../domwise/dist/index.d.ts:660](https://github.com/serenity-is/sere
 
 > `optional` **onDrop**: `EventHandler`\<`T`, `DragEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:661](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L661)
-
 ***
 
 ### onDropCapture?
@@ -1570,8 +1354,6 @@ Defined in: [../domwise/dist/index.d.ts:661](https://github.com/serenity-is/sere
 ### onDurationChange?
 
 > `optional` **onDurationChange**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:662](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L662)
 
 ***
 
@@ -1589,8 +1371,6 @@ Defined in: [../domwise/dist/index.d.ts:662](https://github.com/serenity-is/sere
 
 > `optional` **onEmptied**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:663](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L663)
-
 ***
 
 ### onEmptiedCapture?
@@ -1606,8 +1386,6 @@ Defined in: [../domwise/dist/index.d.ts:663](https://github.com/serenity-is/sere
 ### onEnded?
 
 > `optional` **onEnded**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:664](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L664)
 
 ***
 
@@ -1625,8 +1403,6 @@ Defined in: [../domwise/dist/index.d.ts:664](https://github.com/serenity-is/sere
 
 > `optional` **onError**: `EventHandler`\<`T`, `ErrorEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:665](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L665)
-
 ***
 
 ### onErrorCapture?
@@ -1642,8 +1418,6 @@ Defined in: [../domwise/dist/index.d.ts:665](https://github.com/serenity-is/sere
 ### onFocus?
 
 > `optional` **onFocus**: `FocusEventHandler`\<`T`, `FocusEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:666](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L666)
 
 ***
 
@@ -1661,8 +1435,6 @@ Defined in: [../domwise/dist/index.d.ts:666](https://github.com/serenity-is/sere
 
 > `optional` **onFocusIn**: `FocusEventHandler`\<`T`, `FocusEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:667](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L667)
-
 ***
 
 ### onFocusInCapture?
@@ -1678,8 +1450,6 @@ Defined in: [../domwise/dist/index.d.ts:667](https://github.com/serenity-is/sere
 ### onFocusOut?
 
 > `optional` **onFocusOut**: `FocusEventHandler`\<`T`, `FocusEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:668](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L668)
 
 ***
 
@@ -1697,8 +1467,6 @@ Defined in: [../domwise/dist/index.d.ts:668](https://github.com/serenity-is/sere
 
 > `optional` **onFormData**: `EventHandler`\<`T`, `FormDataEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:669](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L669)
-
 ***
 
 ### onFormDataCapture?
@@ -1714,8 +1482,6 @@ Defined in: [../domwise/dist/index.d.ts:669](https://github.com/serenity-is/sere
 ### onFullscreenChange?
 
 > `optional` **onFullscreenChange**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:670](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L670)
 
 ***
 
@@ -1733,8 +1499,6 @@ Defined in: [../domwise/dist/index.d.ts:670](https://github.com/serenity-is/sere
 
 > `optional` **onFullscreenError**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:671](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L671)
-
 ***
 
 ### onFullscreenErrorCapture?
@@ -1750,8 +1514,6 @@ Defined in: [../domwise/dist/index.d.ts:671](https://github.com/serenity-is/sere
 ### onGotPointerCapture?
 
 > `optional` **onGotPointerCapture**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:672](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L672)
 
 ***
 
@@ -1769,8 +1531,6 @@ Defined in: [../domwise/dist/index.d.ts:672](https://github.com/serenity-is/sere
 
 > `optional` **onInput**: `InputEventHandler`\<`T`, `InputEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:673](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L673)
-
 ***
 
 ### onInputCapture?
@@ -1786,8 +1546,6 @@ Defined in: [../domwise/dist/index.d.ts:673](https://github.com/serenity-is/sere
 ### onInvalid?
 
 > `optional` **onInvalid**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:674](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L674)
 
 ***
 
@@ -1805,8 +1563,6 @@ Defined in: [../domwise/dist/index.d.ts:674](https://github.com/serenity-is/sere
 
 > `optional` **onKeyDown**: `EventHandler`\<`T`, `KeyboardEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:675](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L675)
-
 ***
 
 ### onKeyDownCapture?
@@ -1822,8 +1578,6 @@ Defined in: [../domwise/dist/index.d.ts:675](https://github.com/serenity-is/sere
 ### onKeyPress?
 
 > `optional` **onKeyPress**: `EventHandler`\<`T`, `KeyboardEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:676](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L676)
 
 ***
 
@@ -1841,8 +1595,6 @@ Defined in: [../domwise/dist/index.d.ts:676](https://github.com/serenity-is/sere
 
 > `optional` **onKeyUp**: `EventHandler`\<`T`, `KeyboardEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:677](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L677)
-
 ***
 
 ### onKeyUpCapture?
@@ -1858,8 +1610,6 @@ Defined in: [../domwise/dist/index.d.ts:677](https://github.com/serenity-is/sere
 ### onLoad?
 
 > `optional` **onLoad**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:678](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L678)
 
 ***
 
@@ -1877,8 +1627,6 @@ Defined in: [../domwise/dist/index.d.ts:678](https://github.com/serenity-is/sere
 
 > `optional` **onLoadedData**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:679](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L679)
-
 ***
 
 ### onLoadedDataCapture?
@@ -1894,8 +1642,6 @@ Defined in: [../domwise/dist/index.d.ts:679](https://github.com/serenity-is/sere
 ### onLoadedMetadata?
 
 > `optional` **onLoadedMetadata**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:680](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L680)
 
 ***
 
@@ -1913,8 +1659,6 @@ Defined in: [../domwise/dist/index.d.ts:680](https://github.com/serenity-is/sere
 
 > `optional` **onLoadStart**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:681](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L681)
-
 ***
 
 ### onLoadStartCapture?
@@ -1930,8 +1674,6 @@ Defined in: [../domwise/dist/index.d.ts:681](https://github.com/serenity-is/sere
 ### onLostPointerCapture?
 
 > `optional` **onLostPointerCapture**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:682](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L682)
 
 ***
 
@@ -1949,8 +1691,6 @@ Defined in: [../domwise/dist/index.d.ts:682](https://github.com/serenity-is/sere
 
 > `optional` **onMouseDown**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:683](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L683)
-
 ***
 
 ### onMouseDownCapture?
@@ -1966,8 +1706,6 @@ Defined in: [../domwise/dist/index.d.ts:683](https://github.com/serenity-is/sere
 ### onMouseEnter?
 
 > `optional` **onMouseEnter**: `EventHandler`\<`T`, `MouseEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:684](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L684)
 
 ***
 
@@ -1985,8 +1723,6 @@ Defined in: [../domwise/dist/index.d.ts:684](https://github.com/serenity-is/sere
 
 > `optional` **onMouseLeave**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:685](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L685)
-
 ***
 
 ### onMouseLeaveCapture?
@@ -2002,8 +1738,6 @@ Defined in: [../domwise/dist/index.d.ts:685](https://github.com/serenity-is/sere
 ### onMouseMove?
 
 > `optional` **onMouseMove**: `EventHandler`\<`T`, `MouseEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:686](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L686)
 
 ***
 
@@ -2021,8 +1755,6 @@ Defined in: [../domwise/dist/index.d.ts:686](https://github.com/serenity-is/sere
 
 > `optional` **onMouseOut**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:687](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L687)
-
 ***
 
 ### onMouseOutCapture?
@@ -2038,8 +1770,6 @@ Defined in: [../domwise/dist/index.d.ts:687](https://github.com/serenity-is/sere
 ### onMouseOver?
 
 > `optional` **onMouseOver**: `EventHandler`\<`T`, `MouseEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:688](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L688)
 
 ***
 
@@ -2057,8 +1787,6 @@ Defined in: [../domwise/dist/index.d.ts:688](https://github.com/serenity-is/sere
 
 > `optional` **onMouseUp**: `EventHandler`\<`T`, `MouseEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:689](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L689)
-
 ***
 
 ### onMouseUpCapture?
@@ -2074,8 +1802,6 @@ Defined in: [../domwise/dist/index.d.ts:689](https://github.com/serenity-is/sere
 ### onPaste?
 
 > `optional` **onPaste**: `EventHandler`\<`T`, `ClipboardEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:690](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L690)
 
 ***
 
@@ -2093,8 +1819,6 @@ Defined in: [../domwise/dist/index.d.ts:690](https://github.com/serenity-is/sere
 
 > `optional` **onPause**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:691](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L691)
-
 ***
 
 ### onPauseCapture?
@@ -2110,8 +1834,6 @@ Defined in: [../domwise/dist/index.d.ts:691](https://github.com/serenity-is/sere
 ### onPlay?
 
 > `optional` **onPlay**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:692](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L692)
 
 ***
 
@@ -2129,8 +1851,6 @@ Defined in: [../domwise/dist/index.d.ts:692](https://github.com/serenity-is/sere
 
 > `optional` **onPlaying**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:693](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L693)
-
 ***
 
 ### onPlayingCapture?
@@ -2146,8 +1866,6 @@ Defined in: [../domwise/dist/index.d.ts:693](https://github.com/serenity-is/sere
 ### onPointerCancel?
 
 > `optional` **onPointerCancel**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:694](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L694)
 
 ***
 
@@ -2165,8 +1883,6 @@ Defined in: [../domwise/dist/index.d.ts:694](https://github.com/serenity-is/sere
 
 > `optional` **onPointerDown**: `EventHandler`\<`T`, `PointerEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:695](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L695)
-
 ***
 
 ### onPointerDownCapture?
@@ -2182,8 +1898,6 @@ Defined in: [../domwise/dist/index.d.ts:695](https://github.com/serenity-is/sere
 ### onPointerEnter?
 
 > `optional` **onPointerEnter**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:696](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L696)
 
 ***
 
@@ -2201,8 +1915,6 @@ Defined in: [../domwise/dist/index.d.ts:696](https://github.com/serenity-is/sere
 
 > `optional` **onPointerLeave**: `EventHandler`\<`T`, `PointerEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:697](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L697)
-
 ***
 
 ### onPointerLeaveCapture?
@@ -2218,8 +1930,6 @@ Defined in: [../domwise/dist/index.d.ts:697](https://github.com/serenity-is/sere
 ### onPointerMove?
 
 > `optional` **onPointerMove**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:698](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L698)
 
 ***
 
@@ -2237,8 +1947,6 @@ Defined in: [../domwise/dist/index.d.ts:698](https://github.com/serenity-is/sere
 
 > `optional` **onPointerOut**: `EventHandler`\<`T`, `PointerEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:699](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L699)
-
 ***
 
 ### onPointerOutCapture?
@@ -2254,8 +1962,6 @@ Defined in: [../domwise/dist/index.d.ts:699](https://github.com/serenity-is/sere
 ### onPointerOver?
 
 > `optional` **onPointerOver**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:700](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L700)
 
 ***
 
@@ -2273,8 +1979,6 @@ Defined in: [../domwise/dist/index.d.ts:700](https://github.com/serenity-is/sere
 
 > `optional` **onPointerRawUpdate**: `EventHandler`\<`T`, `PointerEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:701](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L701)
-
 ***
 
 ### onPointerRawUpdateCapture?
@@ -2290,8 +1994,6 @@ Defined in: [../domwise/dist/index.d.ts:701](https://github.com/serenity-is/sere
 ### onPointerUp?
 
 > `optional` **onPointerUp**: `EventHandler`\<`T`, `PointerEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:702](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L702)
 
 ***
 
@@ -2309,8 +2011,6 @@ Defined in: [../domwise/dist/index.d.ts:702](https://github.com/serenity-is/sere
 
 > `optional` **onProgress**: `EventHandler`\<`T`, `ProgressEvent`\<`EventTarget`\>\>
 
-Defined in: [../domwise/dist/index.d.ts:703](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L703)
-
 ***
 
 ### onProgressCapture?
@@ -2326,8 +2026,6 @@ Defined in: [../domwise/dist/index.d.ts:703](https://github.com/serenity-is/sere
 ### onRateChange?
 
 > `optional` **onRateChange**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:704](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L704)
 
 ***
 
@@ -2345,8 +2043,6 @@ Defined in: [../domwise/dist/index.d.ts:704](https://github.com/serenity-is/sere
 
 > `optional` **onReset**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:705](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L705)
-
 ***
 
 ### onResetCapture?
@@ -2362,8 +2058,6 @@ Defined in: [../domwise/dist/index.d.ts:705](https://github.com/serenity-is/sere
 ### onResize?
 
 > `optional` **onResize**: `EventHandler`\<`T`, `UIEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:706](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L706)
 
 ***
 
@@ -2381,8 +2075,6 @@ Defined in: [../domwise/dist/index.d.ts:706](https://github.com/serenity-is/sere
 
 > `optional` **onScroll**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:707](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L707)
-
 ***
 
 ### onScrollCapture?
@@ -2398,8 +2090,6 @@ Defined in: [../domwise/dist/index.d.ts:707](https://github.com/serenity-is/sere
 ### onScrollEnd?
 
 > `optional` **onScrollEnd**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:708](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L708)
 
 ***
 
@@ -2417,8 +2107,6 @@ Defined in: [../domwise/dist/index.d.ts:708](https://github.com/serenity-is/sere
 
 > `optional` **onScrollSnapChange**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:709](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L709)
-
 ***
 
 ### onScrollSnapChangeCapture?
@@ -2434,8 +2122,6 @@ Defined in: [../domwise/dist/index.d.ts:709](https://github.com/serenity-is/sere
 ### onScrollSnapChanging?
 
 > `optional` **onScrollSnapChanging**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:710](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L710)
 
 ***
 
@@ -2453,8 +2139,6 @@ Defined in: [../domwise/dist/index.d.ts:710](https://github.com/serenity-is/sere
 
 > `optional` **onSecurityPolicyViolation**: `EventHandler`\<`T`, `SecurityPolicyViolationEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:711](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L711)
-
 ***
 
 ### onSecurityPolicyViolationCapture?
@@ -2470,8 +2154,6 @@ Defined in: [../domwise/dist/index.d.ts:711](https://github.com/serenity-is/sere
 ### onSeeked?
 
 > `optional` **onSeeked**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:712](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L712)
 
 ***
 
@@ -2489,8 +2171,6 @@ Defined in: [../domwise/dist/index.d.ts:712](https://github.com/serenity-is/sere
 
 > `optional` **onSeeking**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:713](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L713)
-
 ***
 
 ### onSeekingCapture?
@@ -2506,8 +2186,6 @@ Defined in: [../domwise/dist/index.d.ts:713](https://github.com/serenity-is/sere
 ### onSelect?
 
 > `optional` **onSelect**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:714](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L714)
 
 ***
 
@@ -2525,8 +2203,6 @@ Defined in: [../domwise/dist/index.d.ts:714](https://github.com/serenity-is/sere
 
 > `optional` **onSelectionChange**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:715](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L715)
-
 ***
 
 ### onSelectionChangeCapture?
@@ -2542,8 +2218,6 @@ Defined in: [../domwise/dist/index.d.ts:715](https://github.com/serenity-is/sere
 ### onSelectStart?
 
 > `optional` **onSelectStart**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:716](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L716)
 
 ***
 
@@ -2561,8 +2235,6 @@ Defined in: [../domwise/dist/index.d.ts:716](https://github.com/serenity-is/sere
 
 > `optional` **onSlotChange**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:717](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L717)
-
 ***
 
 ### onSlotChangeCapture?
@@ -2578,8 +2250,6 @@ Defined in: [../domwise/dist/index.d.ts:717](https://github.com/serenity-is/sere
 ### onStalled?
 
 > `optional` **onStalled**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:718](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L718)
 
 ***
 
@@ -2597,8 +2267,6 @@ Defined in: [../domwise/dist/index.d.ts:718](https://github.com/serenity-is/sere
 
 > `optional` **onSubmit**: `EventHandler`\<`T`, `SubmitEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:719](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L719)
-
 ***
 
 ### onSubmitCapture?
@@ -2614,8 +2282,6 @@ Defined in: [../domwise/dist/index.d.ts:719](https://github.com/serenity-is/sere
 ### onSuspend?
 
 > `optional` **onSuspend**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:720](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L720)
 
 ***
 
@@ -2633,8 +2299,6 @@ Defined in: [../domwise/dist/index.d.ts:720](https://github.com/serenity-is/sere
 
 > `optional` **onTimeUpdate**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:721](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L721)
-
 ***
 
 ### onTimeUpdateCapture?
@@ -2650,8 +2314,6 @@ Defined in: [../domwise/dist/index.d.ts:721](https://github.com/serenity-is/sere
 ### onToggle?
 
 > `optional` **onToggle**: `EventHandler`\<`T`, `ToggleEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:722](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L722)
 
 ***
 
@@ -2669,8 +2331,6 @@ Defined in: [../domwise/dist/index.d.ts:722](https://github.com/serenity-is/sere
 
 > `optional` **onTouchCancel**: `EventHandler`\<`T`, `TouchEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:723](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L723)
-
 ***
 
 ### onTouchCancelCapture?
@@ -2686,8 +2346,6 @@ Defined in: [../domwise/dist/index.d.ts:723](https://github.com/serenity-is/sere
 ### onTouchEnd?
 
 > `optional` **onTouchEnd**: `EventHandler`\<`T`, `TouchEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:724](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L724)
 
 ***
 
@@ -2705,8 +2363,6 @@ Defined in: [../domwise/dist/index.d.ts:724](https://github.com/serenity-is/sere
 
 > `optional` **onTouchMove**: `EventHandler`\<`T`, `TouchEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:725](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L725)
-
 ***
 
 ### onTouchMoveCapture?
@@ -2722,8 +2378,6 @@ Defined in: [../domwise/dist/index.d.ts:725](https://github.com/serenity-is/sere
 ### onTouchStart?
 
 > `optional` **onTouchStart**: `EventHandler`\<`T`, `TouchEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:726](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L726)
 
 ***
 
@@ -2741,8 +2395,6 @@ Defined in: [../domwise/dist/index.d.ts:726](https://github.com/serenity-is/sere
 
 > `optional` **onTransitionCancel**: `EventHandler`\<`T`, `TransitionEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:727](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L727)
-
 ***
 
 ### onTransitionCancelCapture?
@@ -2758,8 +2410,6 @@ Defined in: [../domwise/dist/index.d.ts:727](https://github.com/serenity-is/sere
 ### onTransitionEnd?
 
 > `optional` **onTransitionEnd**: `EventHandler`\<`T`, `TransitionEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:728](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L728)
 
 ***
 
@@ -2777,8 +2427,6 @@ Defined in: [../domwise/dist/index.d.ts:728](https://github.com/serenity-is/sere
 
 > `optional` **onTransitionRun**: `EventHandler`\<`T`, `TransitionEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:729](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L729)
-
 ***
 
 ### onTransitionRunCapture?
@@ -2794,8 +2442,6 @@ Defined in: [../domwise/dist/index.d.ts:729](https://github.com/serenity-is/sere
 ### onTransitionStart?
 
 > `optional` **onTransitionStart**: `EventHandler`\<`T`, `TransitionEvent`\>
-
-Defined in: [../domwise/dist/index.d.ts:730](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L730)
 
 ***
 
@@ -2813,8 +2459,6 @@ Defined in: [../domwise/dist/index.d.ts:730](https://github.com/serenity-is/sere
 
 > `optional` **onVolumeChange**: `EventHandler`\<`T`, `Event`\>
 
-Defined in: [../domwise/dist/index.d.ts:731](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L731)
-
 ***
 
 ### onVolumeChangeCapture?
@@ -2830,8 +2474,6 @@ Defined in: [../domwise/dist/index.d.ts:731](https://github.com/serenity-is/sere
 ### onWaiting?
 
 > `optional` **onWaiting**: `EventHandler`\<`T`, `Event`\>
-
-Defined in: [../domwise/dist/index.d.ts:732](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L732)
 
 ***
 
@@ -2849,8 +2491,6 @@ Defined in: [../domwise/dist/index.d.ts:732](https://github.com/serenity-is/sere
 
 > `optional` **onWheel**: `EventHandler`\<`T`, `WheelEvent`\>
 
-Defined in: [../domwise/dist/index.d.ts:733](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L733)
-
 ***
 
 ### onWheelCapture?
@@ -2867,15 +2507,11 @@ Defined in: [../domwise/dist/index.d.ts:733](https://github.com/serenity-is/sere
 
 > `optional` **part**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:762](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L762)
-
 ***
 
 ### ref?
 
 > `optional` **ref**: [`Ref`](../type-aliases/Ref.md)\<`T`\>
-
-Defined in: [../domwise/dist/index.d.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L150)
 
 Ref object or callback that receives the created DOM node.
 
@@ -2889,15 +2525,11 @@ Ref object or callback that receives the created DOM node.
 
 > `optional` **role**: [`PropValue`](../type-aliases/PropValue.md)\<`false` \| `"search"` \| `"link"` \| `"dialog"` \| `"article"` \| `"button"` \| `"figure"` \| `"form"` \| `"img"` \| `"main"` \| `"menu"` \| `"meter"` \| `"option"` \| `"table"` \| `"switch"` \| `"math"` \| `"marquee"` \| `"menuitem"` \| `"none"` \| `"heading"` \| `"list"` \| `"tree"` \| `"alert"` \| `"grid"` \| `"radio"` \| `"checkbox"` \| `"document"` \| `"radiogroup"` \| `"alertdialog"` \| `"application"` \| `"banner"` \| `"cell"` \| `"columnheader"` \| `"combobox"` \| `"complementary"` \| `"contentinfo"` \| `"definition"` \| `"directory"` \| `"feed"` \| `"gridcell"` \| `"group"` \| `"listbox"` \| `"listitem"` \| `"log"` \| `"menubar"` \| `"menuitemcheckbox"` \| `"menuitemradio"` \| `"navigation"` \| `"note"` \| `"presentation"` \| `"progressbar"` \| `"region"` \| `"row"` \| `"rowgroup"` \| `"rowheader"` \| `"scrollbar"` \| `"searchbox"` \| `"separator"` \| `"slider"` \| `"spinbutton"` \| `"status"` \| `"tab"` \| `"tablist"` \| `"tabpanel"` \| `"term"` \| `"textbox"` \| `"timer"` \| `"toolbar"` \| `"tooltip"` \| `"treegrid"` \| `"treeitem"`\>
 
-Defined in: [../domwise/dist/index.d.ts:578](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L578)
-
 ***
 
 ### slot?
 
 > `optional` **slot**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:763](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L763)
 
 ***
 
@@ -2905,15 +2537,11 @@ Defined in: [../domwise/dist/index.d.ts:763](https://github.com/serenity-is/sere
 
 > `optional` **style**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `false` \| [`StyleProperties`](../type-aliases/StyleProperties.md) \| [`StyleProperties`](../type-aliases/StyleProperties.md)[]\>
 
-Defined in: [../domwise/dist/index.d.ts:764](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L764)
-
 ***
 
 ### tabindex?
 
 > `optional` **tabindex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
-
-Defined in: [../domwise/dist/index.d.ts:765](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L765)
 
 ***
 
@@ -2921,12 +2549,9 @@ Defined in: [../domwise/dist/index.d.ts:765](https://github.com/serenity-is/sere
 
 > `optional` **tabIndex**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number` \| `false`\>
 
-Defined in: [../domwise/dist/index.d.ts:163](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L163)
-
 ***
 
 ### textContent?
 
 > `optional` **textContent**: [`PropValue`](../type-aliases/PropValue.md)\<`string` \| `number`\>
 
-Defined in: [../domwise/dist/index.d.ts:754](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L754)

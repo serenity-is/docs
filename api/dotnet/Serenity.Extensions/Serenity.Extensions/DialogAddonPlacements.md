@@ -17,4 +17,4 @@ public static class DialogAddonPlacements
 
 ## See Also
 
-* **Source:** *[DialogAddonPlacements.cs](https://github.com/serenity-is/Serenity/blob/8025826e575bf8130aad802ad86062a525cebfd7/common-features/src/extensions/Modules/DialogAddons/DialogAddonPlacements.cs)*
+* **Source:** *[DialogAddonPlacements.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/DialogAddons/DialogAddonPlacements.cs)*

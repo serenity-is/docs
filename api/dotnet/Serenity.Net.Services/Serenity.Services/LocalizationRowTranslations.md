@@ -15,4 +15,4 @@ public static class LocalizationRowTranslations
 
 ## See Also
 
-* **Source:** *[LocalizationRowTranslations.cs](https://github.com/serenity-is/Serenity/blob/bf8589f769b17635df53eef14b3d92c70aa4dc16/src/services/RequestHandlers/IntegratedFeatures/Localization/LocalizationRowTranslations.cs)*
+* **Source:** *[LocalizationRowTranslations.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/Localization/LocalizationRowTranslations.cs)*

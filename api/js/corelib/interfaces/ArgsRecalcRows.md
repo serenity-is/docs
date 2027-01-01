@@ -2,7 +2,7 @@
 
 # Interface: ArgsRecalcRows
 
-Defined in: [src/slick/remoteview.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L71)
+Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
 Arguments for the recalc rows event.
 
@@ -16,8 +16,6 @@ Arguments for the recalc rows event.
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)
 
-Defined in: [src/slick/remoteview.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L13)
-
 The data view that raised the event.
 
 #### Inherited from
@@ -30,8 +28,6 @@ The data view that raised the event.
 
 > **newRows**: `any`[]
 
-Defined in: [src/slick/remoteview.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L75)
-
 Rows after recalculation.
 
 ***
@@ -39,7 +35,5 @@ Rows after recalculation.
 ### oldRows
 
 > **oldRows**: `any`[]
-
-Defined in: [src/slick/remoteview.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L73)
 
 Rows before recalculation.

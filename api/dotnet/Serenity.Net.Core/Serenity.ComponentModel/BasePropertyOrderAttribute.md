@@ -45,4 +45,4 @@ public class OtherOptions : AuditOptions { /* ... */ }                      // A
 
 ## See Also
 
-* **Source:** *[BasePropertyOrderAttribute.cs](https://github.com/serenity-is/Serenity/blob/99f11d8c2de6e1c3f73119b9a1b641e132f84e8d/src/core/ComponentModel/PropertyGrid/BasePropertyOrderAttribute.cs)*
+* **Source:** *[BasePropertyOrderAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/BasePropertyOrderAttribute.cs)*

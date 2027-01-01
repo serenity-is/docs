@@ -38,4 +38,4 @@ Initializes a new instance of the [`QuickFilterAttribute`](./QuickFilterAttribut
 ## See Also
 
 * class [QuickFilterOptionAttribute](./QuickFilterOptionAttribute.md)
-* **Source:** *[QuickFilterAttribute.cs](https://github.com/serenity-is/Serenity/blob/8f92c00496de6527406662b10f8b9d9f0fd69982/src/core/ComponentModel/Columns/Filtering/QuickFilterAttribute.cs)*
+* **Source:** *[QuickFilterAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/Filtering/QuickFilterAttribute.cs)*

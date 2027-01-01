@@ -16,4 +16,4 @@ public interface IPermissionCacheSuffix : ICacheSuffix
 ## See Also
 
 * interface [ICacheSuffix](./ICacheSuffix.md)
-* **Source:** *[IPermissionCacheSuffix.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/core/DynamicScript/IPermissionCacheSuffix.cs)*
+* **Source:** *[IPermissionCacheSuffix.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/DynamicScript/IPermissionCacheSuffix.cs)*

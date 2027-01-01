@@ -27,4 +27,4 @@ public abstract class BaseListBehaviorAsync : IListBehaviorAsync
 ## See Also
 
 * interface [IListBehaviorAsync](./IListBehaviorAsync.md)
-* **Source:** *[BaseListBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/6b0ee5bf7cf3317b3c89e88bd6a74f4e510d83c6/src/services/RequestHandlers/List/BaseListBehaviorAsync.cs)*
+* **Source:** *[BaseListBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/BaseListBehaviorAsync.cs)*

@@ -27,4 +27,4 @@ public class ModulePageLayoutAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[ModulePageLayoutAttribute.cs](https://github.com/serenity-is/Serenity/blob/4d8638095d9d16228cf71f1be97105a4abc9e634/common-features/src/extensions/Modules/ModulePage/ModulePageLayoutAttribute.cs)*
+* **Source:** *[ModulePageLayoutAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/ModulePage/ModulePageLayoutAttribute.cs)*

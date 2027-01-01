@@ -21,4 +21,4 @@ public static class SqlSettings
 
 ## See Also
 
-* **Source:** *[SqlSettings.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Data/SqlHelpers/SqlSettings.cs)*
+* **Source:** *[SqlSettings.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/SqlHelpers/SqlSettings.cs)*

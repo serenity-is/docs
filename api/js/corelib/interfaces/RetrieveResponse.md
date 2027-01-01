@@ -2,7 +2,7 @@
 
 # Interface: RetrieveResponse\<TEntity\>
 
-Defined in: [src/base/servicetypes.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L388)
+Defined in: [src/base/servicetypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts)
 
 Response DTO for `Retrieve` handlers.
 
@@ -24,8 +24,6 @@ Row / entity type.
 
 > `optional` **Entity**: `TEntity`
 
-Defined in: [src/base/servicetypes.ts:390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L390)
-
 The retrieved entity, or `undefined` if not found (depending on handler).
 
 ***
@@ -33,8 +31,6 @@ The retrieved entity, or `undefined` if not found (depending on handler).
 ### Error?
 
 > `optional` **Error**: [`ServiceError`](ServiceError.md)
-
-Defined in: [src/base/servicetypes.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L27)
 
 Error information when the request failed; `undefined` on success.
 
@@ -47,8 +43,6 @@ Error information when the request failed; `undefined` on success.
 ### Localizations?
 
 > `optional` **Localizations**: `object`
-
-Defined in: [src/base/servicetypes.ts:392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L392)
 
 Per-language values for localizable fields, keyed by language ID.
 

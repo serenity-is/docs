@@ -4,7 +4,7 @@
 
 > **bgColor**(`color`): `string`
 
-Defined in: [src/base/icons.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L24)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 Returns the Bootstrap background utility class for a [UtilityColor](../type-aliases/UtilityColor.md).
 

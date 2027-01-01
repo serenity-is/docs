@@ -4,7 +4,7 @@
 
 > **saveValue**(`editor`, `item`, `target`): `void`
 
-Defined in: [src/ui/editors/editorutils.tsx:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx#L64)
+Defined in: [src/ui/editors/editorutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx)
 
 Saves an editor's value into a target object.
 

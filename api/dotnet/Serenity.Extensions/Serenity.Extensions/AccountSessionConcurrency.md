@@ -16,4 +16,4 @@ public enum AccountSessionConcurrency
 
 ## See Also
 
-* **Source:** *[AccountSessionConcurrency.cs](https://github.com/serenity-is/Serenity/blob/a6cededc9d9df5200b21be39a4da522de04139f1/common-features/src/extensions/Modules/AccountSessions/AccountSessionConcurrency.cs)*
+* **Source:** *[AccountSessionConcurrency.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSessions/AccountSessionConcurrency.cs)*

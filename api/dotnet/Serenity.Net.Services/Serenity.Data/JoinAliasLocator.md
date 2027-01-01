@@ -19,4 +19,4 @@ public class JoinAliasLocator
 
 ## See Also
 
-* **Source:** *[JoinAliasLocator.cs](https://github.com/serenity-is/Serenity/blob/046dd4f8d15b5661f5d20ce3c33872e20b554fb8/src/services/Data/Join/JoinAliasLocator.cs)*
+* **Source:** *[JoinAliasLocator.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Join/JoinAliasLocator.cs)*

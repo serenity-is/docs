@@ -18,4 +18,4 @@ public static class ReportDialogTexts
 
 ## See Also
 
-* **Source:** *[ReportDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/common-features/src/extensions/Modules/Reporting/ReportDialogTexts.cs)*
+* **Source:** *[ReportDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/ReportDialogTexts.cs)*

@@ -4,7 +4,7 @@
 
 > **positionToastContainer**(`options?`, `create?`): `void`
 
-Defined in: [src/base/notify.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts#L27)
+Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 
 Positions the toast container relative to the topmost visible dialog, if any.
 When a `.ui-dialog` / `.modal.in` / `.modal.show` element is found, the container is absolutely positioned just below it; otherwise any previous absolute positioning is cleared.

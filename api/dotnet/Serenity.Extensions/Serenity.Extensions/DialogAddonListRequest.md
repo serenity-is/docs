@@ -17,4 +17,4 @@ public class DialogAddonListRequest : ServiceRequest
 ## See Also
 
 * class [ServiceRequest](../../Serenity.Net.Services/Serenity.Services/ServiceRequest.md)
-* **Source:** *[DialogAddonListRequest.cs](https://github.com/serenity-is/Serenity/blob/e46c4273fea3262d6f99ad1ae4ee81e50ff46d17/common-features/src/extensions/Modules/DialogAddons/DialogAddonListRequest.cs)*
+* **Source:** *[DialogAddonListRequest.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/DialogAddons/DialogAddonListRequest.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: ComboboxFilterOptions
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L95)
+Defined in: [src/ui/editors/comboboxeditor.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx)
 
 Options for cascading and filtering combobox editors.
 
@@ -16,8 +16,6 @@ Options for cascading and filtering combobox editors.
 
 > `optional` **cascadeField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L99)
-
 Field used for cascading.
 
 ***
@@ -25,8 +23,6 @@ Field used for cascading.
 ### cascadeFrom?
 
 > `optional` **cascadeFrom**: `string`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L97)
 
 Id of the parent editor to cascade from.
 
@@ -36,8 +32,6 @@ Id of the parent editor to cascade from.
 
 > `optional` **cascadeValue**: `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L101)
-
 Value used for cascading.
 
 ***
@@ -46,8 +40,6 @@ Value used for cascading.
 
 > `optional` **filterField**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L103)
-
 Field used for filtering.
 
 ***
@@ -55,7 +47,5 @@ Field used for filtering.
 ### filterValue?
 
 > `optional` **filterValue**: `any`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L105)
 
 Value used for filtering.

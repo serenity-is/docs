@@ -27,4 +27,4 @@ public sealed class LocalTextLanguageAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LocalTextLanguageAttribute.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/ComponentModel/Extensibility/LocalTextLanguageAttribute.cs)*
+* **Source:** *[LocalTextLanguageAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Extensibility/LocalTextLanguageAttribute.cs)*

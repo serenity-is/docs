@@ -16,4 +16,4 @@ public class CaptureLogConsts
 
 ## See Also
 
-* **Source:** *[CaptureLogConsts.cs](https://github.com/serenity-is/Serenity/blob/b0a5b5bb5553d59ed421adeb96e47c35c2e06051/src/services/RequestHandlers/IntegratedFeatures/CaptureLog/CaptureLogConsts.cs)*
+* **Source:** *[CaptureLogConsts.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/CaptureLog/CaptureLogConsts.cs)*

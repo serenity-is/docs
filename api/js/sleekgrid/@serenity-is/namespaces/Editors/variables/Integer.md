@@ -4,6 +4,6 @@
 
 > `const` **Integer**: *typeof* [`IntegerCellEdit`](../../../../classes/IntegerCellEdit.md) = `IntegerCellEdit`
 
-Defined in: [src/editors/index.ts:13](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/index.ts#L13)
+Defined in: [src/editors/index.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/editors/index.ts)
 
 Legacy alias for [IntegerCellEdit](../../../../classes/IntegerCellEdit.md).

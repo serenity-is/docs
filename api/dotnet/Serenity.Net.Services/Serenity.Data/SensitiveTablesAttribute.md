@@ -21,4 +21,4 @@ public class SensitiveTablesAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[SensitiveTablesAttribute.cs](https://github.com/serenity-is/Serenity/blob/987c04edf75508395a4521759422e52c8c889318/src/services/Data/Mapping/SensitiveTablesAttribute.cs)*
+* **Source:** *[SensitiveTablesAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/SensitiveTablesAttribute.cs)*

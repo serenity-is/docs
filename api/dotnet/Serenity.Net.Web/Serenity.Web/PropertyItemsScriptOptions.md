@@ -19,4 +19,4 @@ public class PropertyItemsScriptOptions
 
 ## See Also
 
-* **Source:** *[PropertyItemsScriptOptions.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/web/DynamicScript/DynamicScript/PropertyItemsScriptOptions.cs)*
+* **Source:** *[PropertyItemsScriptOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/DynamicScript/PropertyItemsScriptOptions.cs)*

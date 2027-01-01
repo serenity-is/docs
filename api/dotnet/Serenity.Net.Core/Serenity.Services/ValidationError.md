@@ -20,4 +20,4 @@ public class ValidationError : Exception, IIsSensitiveMessage
 ## See Also
 
 * interface [IIsSensitiveMessage](./IIsSensitiveMessage.md)
-* **Source:** *[ValidationError.cs](https://github.com/serenity-is/Serenity/blob/a679f1028db82d58ffab223dfa74a87eaf54bfc2/src/core/Interface/ValidationError.cs)*
+* **Source:** *[ValidationError.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Interface/ValidationError.cs)*

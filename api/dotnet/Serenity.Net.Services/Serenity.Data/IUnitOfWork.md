@@ -18,4 +18,4 @@ public interface IUnitOfWork
 
 ## See Also
 
-* **Source:** *[IUnitOfWork.cs](https://github.com/serenity-is/Serenity/blob/2ba061e0b0144552c7ed59342da70ce1d8ca177c/src/services/Data/Connections/IUnitOfWork.cs)*
+* **Source:** *[IUnitOfWork.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Connections/IUnitOfWork.cs)*

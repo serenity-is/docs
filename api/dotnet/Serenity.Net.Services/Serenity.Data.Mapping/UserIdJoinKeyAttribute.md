@@ -17,4 +17,4 @@ public class UserIdJoinKeyAttribute : ForeignKeyAttribute
 ## See Also
 
 * class [ForeignKeyAttribute](./ForeignKeyAttribute.md)
-* **Source:** *[UserIdJoinKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/946b4765d8a337deec82c919259aeeb4b626bd6f/src/services/Data/Mapping/UserIdJoinKeyAttribute.cs)*
+* **Source:** *[UserIdJoinKeyAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/UserIdJoinKeyAttribute.cs)*

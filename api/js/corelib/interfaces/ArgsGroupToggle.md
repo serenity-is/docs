@@ -2,7 +2,7 @@
 
 # Interface: ArgsGroupToggle
 
-Defined in: [src/slick/remoteview.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L19)
+Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
 Arguments for group expand/collapse events.
 
@@ -16,8 +16,6 @@ Arguments for group expand/collapse events.
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)
 
-Defined in: [src/slick/remoteview.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L13)
-
 The data view that raised the event.
 
 #### Inherited from
@@ -30,8 +28,6 @@ The data view that raised the event.
 
 > **groupingKey**: `string`
 
-Defined in: [src/slick/remoteview.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L21)
-
 The grouping key of the toggled group.
 
 ***
@@ -39,7 +35,5 @@ The grouping key of the toggled group.
 ### level
 
 > **level**: `number`
-
-Defined in: [src/slick/remoteview.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L23)
 
 The grouping level of the toggled group (0-based).

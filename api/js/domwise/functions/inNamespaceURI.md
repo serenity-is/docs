@@ -4,7 +4,7 @@
 
 > **inNamespaceURI**(`namespaceURI`, `children`): [`ComponentChildren`](../type-aliases/ComponentChildren.md)
 
-Defined in: [src/in-namespace-uri.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/in-namespace-uri.ts#L45)
+Defined in: [src/in-namespace-uri.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/in-namespace-uri.ts)
 
 Executes a children factory within a scoped namespace URI.
 

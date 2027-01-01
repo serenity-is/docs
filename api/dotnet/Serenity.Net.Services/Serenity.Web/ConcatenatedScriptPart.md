@@ -24,4 +24,4 @@ public class ConcatenatedScriptPart
 
 ## See Also
 
-* **Source:** *[ConcatenatedScriptPart.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/services/DynamicScript/ConcatenatedScriptPart.cs)*
+* **Source:** *[ConcatenatedScriptPart.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/DynamicScript/ConcatenatedScriptPart.cs)*

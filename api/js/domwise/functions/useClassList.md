@@ -4,7 +4,7 @@
 
 > **useClassList**(`initialValue?`): [`BasicClassList`](../interfaces/BasicClassList.md)
 
-Defined in: [src/hooks.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/hooks.ts#L27)
+Defined in: [src/hooks.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/hooks.ts)
 
 Creates a `classList`-like manager that can be used as a JSX prop hook for the `class` attribute.
 

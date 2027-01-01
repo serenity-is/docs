@@ -51,4 +51,4 @@ Error types are determined primarily from language independent error numbers and
 ## See Also
 
 * interface [ISqlErrorExtractor](./ISqlErrorExtractor.md)
-* **Source:** *[DefaultSqlErrorExtractor.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/DefaultSqlErrorExtractor.cs)*
+* **Source:** *[DefaultSqlErrorExtractor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/DefaultSqlErrorExtractor.cs)*

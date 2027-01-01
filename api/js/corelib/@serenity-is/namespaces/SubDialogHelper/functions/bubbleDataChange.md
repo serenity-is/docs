@@ -4,7 +4,7 @@
 
 > **bubbleDataChange**(`dialog`, `owner`, `useTimeout?`): `any`
 
-Defined in: [src/ui/helpers/subdialoghelper.ts:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts#L68)
+Defined in: [src/ui/helpers/subdialoghelper.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts)
 
 Binds a dialog's data change event so it bubbles up to the owner widget.
 

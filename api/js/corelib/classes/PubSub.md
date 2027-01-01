@@ -2,7 +2,7 @@
 
 # Class: PubSub\<TEvent\>
 
-Defined in: [src/base/pubsub.ts:3](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L3)
+Defined in: [src/base/pubsub.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts)
 
 A simple publisher-subscriber implementation.
 
@@ -28,8 +28,6 @@ A simple publisher-subscriber implementation.
 
 > **clear**(): `void`
 
-Defined in: [src/base/pubsub.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L31)
-
 #### Returns
 
 `void`
@@ -39,8 +37,6 @@ Defined in: [src/base/pubsub.ts:31](https://github.com/serenity-is/serenity/blob
 ### notify()
 
 > **notify**(`e`, `opt?`): `void`
-
-Defined in: [src/base/pubsub.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L19)
 
 #### Parameters
 
@@ -64,8 +60,6 @@ Defined in: [src/base/pubsub.ts:19](https://github.com/serenity-is/serenity/blob
 
 > **subscribe**(`fn`): `void`
 
-Defined in: [src/base/pubsub.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L7)
-
 #### Parameters
 
 ##### fn
@@ -81,8 +75,6 @@ Defined in: [src/base/pubsub.ts:7](https://github.com/serenity-is/serenity/blob/
 ### unsubscribe()
 
 > **unsubscribe**(`fn`): `void`
-
-Defined in: [src/base/pubsub.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/pubsub.ts#L11)
 
 #### Parameters
 

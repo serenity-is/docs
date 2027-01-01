@@ -23,4 +23,4 @@ public class FileReadAccessSettings : IOptions<FileReadAccessSettings>
 
 ## See Also
 
-* **Source:** *[FileReadAccessSettings.cs](https://github.com/serenity-is/Serenity/blob/b323f839ac1c348154ec43c8d1334ce81c1f594f/src/core/ComponentModel/FileAccess/FileReadAccessSettings.cs)*
+* **Source:** *[FileReadAccessSettings.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/FileAccess/FileReadAccessSettings.cs)*

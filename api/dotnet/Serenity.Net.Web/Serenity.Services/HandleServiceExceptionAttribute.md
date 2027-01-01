@@ -17,4 +17,4 @@ public class HandleServiceExceptionAttribute : ExceptionFilterAttribute
 
 ## See Also
 
-* **Source:** *[HandleServiceExceptionAttribute.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Filters/HandleServiceExceptionAttribute.cs)*
+* **Source:** *[HandleServiceExceptionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Filters/HandleServiceExceptionAttribute.cs)*

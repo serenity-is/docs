@@ -16,4 +16,4 @@ public interface ISiteAbsoluteUrl
 
 ## See Also
 
-* **Source:** *[ISiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/9f0c34f726e5623019d491437ab8f99df1956496/src/core/Interface/ISiteAbsoluteUrl.cs)*
+* **Source:** *[ISiteAbsoluteUrl.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Interface/ISiteAbsoluteUrl.cs)*

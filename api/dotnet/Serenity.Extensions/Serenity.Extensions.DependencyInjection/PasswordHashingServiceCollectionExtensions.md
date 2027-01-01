@@ -15,4 +15,4 @@ public static class PasswordHashingServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[PasswordHashingServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/9b20ef4da18b914ab19e8d0aa0b92b1381dcdf30/common-features/src/extensions/Modules/Membership/PasswordHashing/PasswordHashingServiceCollectionExtensions.cs)*
+* **Source:** *[PasswordHashingServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordHashing/PasswordHashingServiceCollectionExtensions.cs)*

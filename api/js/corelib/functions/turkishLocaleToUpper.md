@@ -4,7 +4,7 @@
 
 > **turkishLocaleToUpper**(`a`): `string`
 
-Defined in: [src/compat/formatting-compat.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L26)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Uppercases a string with Turkish-specific handling (`i` → `İ`, `ı` → `I`).
 

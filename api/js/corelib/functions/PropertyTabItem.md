@@ -4,7 +4,7 @@
 
 > **PropertyTabItem**(`props`): `HTMLLIElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:304](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L304)
+Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx)
 
 Renders a single tab item in the property tab list.
 

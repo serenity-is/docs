@@ -22,4 +22,4 @@ It decides the turn of a column, while [`MinRatio`](./WidthAttribute/MinRatio.md
 
 ## See Also
 
-* **Source:** *[ColumnFit.cs](https://github.com/serenity-is/Serenity/blob/92b6218abb4bb74b967a112ecbe55392302f30c6/src/core/ComponentModel/Columns/ColumnFit.cs)*
+* **Source:** *[ColumnFit.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/ColumnFit.cs)*

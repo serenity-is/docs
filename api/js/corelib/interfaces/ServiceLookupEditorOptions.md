@@ -2,7 +2,7 @@
 
 # Interface: ServiceLookupEditorOptions
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L10)
+Defined in: [src/ui/editors/servicelookupeditor.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts)
 
 Options for the [ServiceLookupEditor](../classes/ServiceLookupEditor.md).
 
@@ -16,8 +16,6 @@ Options for the [ServiceLookupEditor](../classes/ServiceLookupEditor.md).
 
 > `optional` **allowClear**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L21)
-
 Whether the selection can be cleared.
 
 #### Inherited from
@@ -29,8 +27,6 @@ Whether the selection can be cleared.
 ### autoComplete?
 
 > `optional` **autoComplete**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L23)
 
 Whether arbitrary values are allowed, besides the items.
 
@@ -44,8 +40,6 @@ Whether arbitrary values are allowed, besides the items.
 
 > `optional` **capabilities**: [`ListRequestCapabilities`](../enumerations/ListRequestCapabilities.md)
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L32)
-
 Supported ListRequest capabilities. When omitted, all standard properties are sent.
 
 ***
@@ -53,8 +47,6 @@ Supported ListRequest capabilities. When omitted, all standard properties are se
 ### cascadeField?
 
 > `optional` **cascadeField**: `string`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L99)
 
 Field used for cascading.
 
@@ -68,8 +60,6 @@ Field used for cascading.
 
 > `optional` **cascadeFrom**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L97)
-
 Id of the parent editor to cascade from.
 
 #### Inherited from
@@ -82,8 +72,6 @@ Id of the parent editor to cascade from.
 
 > `optional` **cascadeValue**: `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L101)
-
 Value used for cascading.
 
 #### Inherited from
@@ -95,8 +83,6 @@ Value used for cascading.
 ### checkList?
 
 > `optional` **checkList**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L51)
 
 Shows a multiple editor as a checklist, instead of a combobox with a choice for each selected item: the results
 have check boxes, of which the ones that are selected stay in the list, the first item selects all the results
@@ -113,8 +99,6 @@ single editor.
 
 > `optional` **columnSelection**: [`ColumnSelection`](../enumerations/ColumnSelection.md)
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L24)
-
 Column selection mode.
 
 ***
@@ -122,8 +106,6 @@ Column selection mode.
 ### containsField?
 
 > `optional` **containsField**: `string`
-
-Defined in: [src/ui/editors/servicelookupeditor.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L40)
 
 Field used for contains-text search.
 
@@ -133,8 +115,6 @@ Field used for contains-text search.
 
 > `optional` **criteria**: `any`[]
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L44)
-
 Criteria applied to the request.
 
 ***
@@ -142,8 +122,6 @@ Criteria applied to the request.
 ### cssClassField?
 
 > `optional` **cssClassField**: `string`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L67)
 
 The field of an item, e.g. the column of a lookup, that holds its CSS class, e.g. "text-danger", which the editor
 adds to the item in its results, as a class of the item itself does.
@@ -158,8 +136,6 @@ adds to the item in its results, as a class of the item itself does.
 
 > `optional` **delimited**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L25)
-
 Whether multiple items can be selected.
 
 #### Inherited from
@@ -172,8 +148,6 @@ Whether multiple items can be selected.
 
 > `optional` **dialogType**: `string` \| [`DialogType`](../type-aliases/DialogType.md) \| `PromiseLike`\<[`DialogType`](../type-aliases/DialogType.md)\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L117)
-
 Dialog type used for in-place add.
 
 #### Inherited from
@@ -185,8 +159,6 @@ Dialog type used for in-place add.
 ### dropdownAutoWidth?
 
 > `optional` **dropdownAutoWidth**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L80)
 
 Whether the dropdown is as wide as its widest item, up to a limit that the styles give it, instead of as wide as
 the control, which a narrow control, e.g. a quick filter, needs for the names of its items to fit. Default is
@@ -202,8 +174,6 @@ true for a checklist, see [checkList](ComboboxCommonOptions.md#checklist), and f
 
 > `optional` **equalityFilter**: `any`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L42)
-
 Equality filter applied to the request.
 
 ***
@@ -212,8 +182,6 @@ Equality filter applied to the request.
 
 > `optional` **excludeColumns**: `string`[]
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L28)
-
 Columns to exclude.
 
 ***
@@ -221,8 +189,6 @@ Columns to exclude.
 ### filterField?
 
 > `optional` **filterField**: `string`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L103)
 
 Field used for filtering.
 
@@ -236,8 +202,6 @@ Field used for filtering.
 
 > `optional` **filterValue**: `any`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L105)
-
 Value used for filtering.
 
 #### Inherited from
@@ -249,8 +213,6 @@ Value used for filtering.
 ### iconField?
 
 > `optional` **iconField**: `string`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L44)
 
 Name of the item field containing the icon class.
 
@@ -264,8 +226,6 @@ Name of the item field containing the icon class.
 
 > `optional` **idField**: `string`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L14)
-
 Id field name.
 
 ***
@@ -273,8 +233,6 @@ Id field name.
 ### includeColumns?
 
 > `optional` **includeColumns**: `string`[]
-
-Defined in: [src/ui/editors/servicelookupeditor.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L26)
 
 Columns to include.
 
@@ -284,8 +242,6 @@ Columns to include.
 
 > `optional` **includeDeleted**: `boolean`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L30)
-
 Whether to include deleted rows.
 
 ***
@@ -293,8 +249,6 @@ Whether to include deleted rows.
 ### inplaceAdd?
 
 > `optional` **inplaceAdd**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L113)
 
 Whether in-place add is enabled.
 
@@ -308,8 +262,6 @@ Whether in-place add is enabled.
 
 > `optional` **inplaceAddPermission**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L115)
-
 Permission required for in-place add.
 
 #### Inherited from
@@ -321,8 +273,6 @@ Permission required for in-place add.
 ### keepUnlistedValues?
 
 > `optional` **keepUnlistedValues**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L42)
 
 Whether a value that is not in the list of the editor, e.g. of an item that is not active any more, is kept, and
 shown as it is with an exclamation icon, so that the user sees what is stored, and can clear it or select another.
@@ -341,8 +291,6 @@ effect on an autocomplete editor, which accepts any value. When it is not set, i
 
 > `optional` **maxSummaryItems**: `number`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L89)
-
 How many of the selected items the summary of a checklist, see [checkList](ComboboxCommonOptions.md#checklist), names before it counts the
 rest, e.g. 3 for "A, B, C +2". Zero names none of them, and shows how many are selected, e.g. "4 selected", and
 -1 names them all, and shows how many are selected at the end, e.g. "A, B, C, D (4)", of which the styles cut what
@@ -360,8 +308,6 @@ reserved for summaries to come, which name them all until then. When it is not s
 
 > `optional` **minimumResultsForSearch**: `any`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L20)
-
 Minimum results required to show the search box.
 
 #### Overrides
@@ -373,8 +319,6 @@ Minimum results required to show the search box.
 ### multiple?
 
 > `optional` **multiple**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L33)
 
 Whether multiple items can be selected.
 
@@ -388,8 +332,6 @@ Whether multiple items can be selected.
 
 > `optional` **openDialogAsPanel**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L119)
-
 Whether the in-place add dialog opens as a panel.
 
 #### Inherited from
@@ -402,8 +344,6 @@ Whether the in-place add dialog opens as a panel.
 
 > `optional` **pageSize**: `number`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L18)
-
 Page size for paged searches.
 
 ***
@@ -411,8 +351,6 @@ Page size for paged searches.
 ### placeholderIcon?
 
 > `optional` **placeholderIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L56)
 
 The icon of the placeholder, e.g. the icon of the field or of the filter, which the editor shows when nothing is
 selected.
@@ -427,8 +365,6 @@ selected.
 
 > `optional` **quickSearchFields**: `string`[]
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L38)
-
 Additional fields searched by the client-side ContainsText fallback.
 The editor's itemText output is always searched unless ContainsField is set.
 This fallback cannot reproduce server-side QuickSearch behavior exactly.
@@ -438,8 +374,6 @@ This fallback cannot reproduce server-side QuickSearch behavior exactly.
 ### selectAll?
 
 > `optional` **selectAll**: `boolean`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L74)
 
 Whether a checklist, see [checkList](ComboboxCommonOptions.md#checklist), has an item that selects all the results that are shown, or clears
 them when they are all selected. Its text tells which: "Select all", "Select all matching" when something is
@@ -456,8 +390,6 @@ source, whose results come in pages. Default is true.
 
 > `optional` **service**: `string`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L12)
-
 Service endpoint to load items from.
 
 ***
@@ -465,8 +397,6 @@ Service endpoint to load items from.
 ### sort?
 
 > `optional` **sort**: `string`[]
-
-Defined in: [src/ui/editors/servicelookupeditor.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L22)
 
 Sort order for results.
 
@@ -476,8 +406,6 @@ Sort order for results.
 
 > `optional` **textField**: `string`
 
-Defined in: [src/ui/editors/servicelookupeditor.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/servicelookupeditor.ts#L16)
-
 Text field name.
 
 ***
@@ -485,8 +413,6 @@ Text field name.
 ### textKeyField?
 
 > `optional` **textKeyField**: `string`
-
-Defined in: [src/ui/editors/comboboxeditor.tsx:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L62)
 
 The field of an item, e.g. the column of a lookup, that holds its local text key, which the editor localizes, or
 "text" when the text of an item is its key. When it is not set, the text of an item is shown as it is, which is

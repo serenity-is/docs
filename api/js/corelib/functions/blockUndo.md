@@ -4,7 +4,7 @@
 
 > **blockUndo**(): `void`
 
-Defined in: [src/base/blockui.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/blockui.ts#L80)
+Defined in: [src/base/blockui.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/blockui.ts)
 
 Decrements the block-UI reference count and removes the overlay when it reaches zero.
 

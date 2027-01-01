@@ -2,7 +2,7 @@
 
 # Abstract Class: IGetEditValue
 
-Defined in: [src/interfaces/igeteditvalue.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/igeteditvalue.ts#L6)
+Defined in: [src/interfaces/igeteditvalue.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/igeteditvalue.ts)
 
 Type token for editors that can write their value into a target object.
 
@@ -22,15 +22,11 @@ Type token for editors that can write their value into a target object.
 
 > `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/interfaces/igeteditvalue.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/igeteditvalue.ts#L7)
-
 ## Methods
 
 ### getEditValue()
 
 > **getEditValue**(`property`, `target`): `void`
-
-Defined in: [src/interfaces/igeteditvalue.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/igeteditvalue.ts#L16)
 
 Writes the editor value into the target object.
 

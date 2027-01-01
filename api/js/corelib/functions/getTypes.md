@@ -4,7 +4,7 @@
 
 > **getTypes**(): `any`[]
 
-Defined in: [src/compat/system-compat.ts:194](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L194)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Gets all registered types.
 

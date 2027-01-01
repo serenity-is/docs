@@ -4,7 +4,7 @@
 
 > **parseQueryString**(`s?`): `Record`\<`string`, `string`\>
 
-Defined in: [src/base/html.ts:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L203)
+Defined in: [src/base/html.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts)
 
 Parses a URL query string into a key/value map.
 

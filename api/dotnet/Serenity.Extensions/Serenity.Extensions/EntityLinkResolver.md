@@ -21,4 +21,4 @@ public class EntityLinkResolver : IEntityLinkResolver
 ## See Also
 
 * interface [IEntityLinkResolver](./IEntityLinkResolver.md)
-* **Source:** *[EntityLinkResolver.cs](https://github.com/serenity-is/Serenity/blob/67bda642101da950a2d4609cb3829d8846ca7625/common-features/src/extensions/Modules/EntityLinks/EntityLinkResolver.cs)*
+* **Source:** *[EntityLinkResolver.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EntityLinks/EntityLinkResolver.cs)*

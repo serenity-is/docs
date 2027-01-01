@@ -4,7 +4,7 @@
 
 > **getReturnUrl**(`opt?`): `string`
 
-Defined in: [src/base/html.ts:271](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L271)
+Defined in: [src/base/html.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts)
 
 Retrieves the `returnUrl` from the current query string, falling back to application config. The hash of the address is
 added to one from the query string, unless it has its own, as a redirect to the login page keeps the hash of a link.

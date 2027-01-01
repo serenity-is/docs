@@ -49,4 +49,4 @@ public abstract class BasePermissionService : IPermissionService, ITransientGran
 
 * interface [IPermissionService](../../Serenity.Net.Core/Serenity.Abstractions/IPermissionService.md)
 * interface [ITransientGrantor](../../Serenity.Net.Core/Serenity.Abstractions/ITransientGrantor.md)
-* **Source:** *[BasePermissionService.cs](https://github.com/serenity-is/Serenity/blob/4110a5642cc167a068e5bec7f78999a545ebb241/common-features/src/extensions/Modules/Authorization/BasePermissionService.cs)*
+* **Source:** *[BasePermissionService.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/BasePermissionService.cs)*

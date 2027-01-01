@@ -32,4 +32,4 @@ public class DefaultLocalTextInitializer : ILocalTextInitializer
 ## See Also
 
 * interface [ILocalTextInitializer](../../Serenity.Net.Core/Serenity.Abstractions/ILocalTextInitializer.md)
-* **Source:** *[DefaultLocalTextInitializer.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/web/Common/DefaultLocalTextInitializer.cs)*
+* **Source:** *[DefaultLocalTextInitializer.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Common/DefaultLocalTextInitializer.cs)*

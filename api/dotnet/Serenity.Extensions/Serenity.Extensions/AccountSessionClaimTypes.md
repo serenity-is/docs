@@ -18,4 +18,4 @@ public static class AccountSessionClaimTypes
 
 ## See Also
 
-* **Source:** *[AccountSessionClaimTypes.cs](https://github.com/serenity-is/Serenity/blob/e4a7b6a601ab3f63374eff105c66d8841e7371fa/common-features/src/extensions/Modules/AccountSessions/AccountSessionClaimTypes.cs)*
+* **Source:** *[AccountSessionClaimTypes.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSessions/AccountSessionClaimTypes.cs)*

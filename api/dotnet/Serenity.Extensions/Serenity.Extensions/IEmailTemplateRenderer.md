@@ -15,4 +15,4 @@ public interface IEmailTemplateRenderer
 
 ## See Also
 
-* **Source:** *[IEmailTemplateRenderer.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/EmailSender/IEmailTemplateRenderer.cs)*
+* **Source:** *[IEmailTemplateRenderer.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EmailSender/IEmailTemplateRenderer.cs)*

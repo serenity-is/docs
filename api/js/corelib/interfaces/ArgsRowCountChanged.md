@@ -2,7 +2,7 @@
 
 # Interface: ArgsRowCountChanged
 
-Defined in: [src/slick/remoteview.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L37)
+Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
 Arguments for row count changed events.
 
@@ -16,8 +16,6 @@ Arguments for row count changed events.
 
 > **current**: `number`
 
-Defined in: [src/slick/remoteview.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L41)
-
 Current row count.
 
 ***
@@ -25,8 +23,6 @@ Current row count.
 ### dataView
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)
-
-Defined in: [src/slick/remoteview.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L13)
 
 The data view that raised the event.
 
@@ -39,7 +35,5 @@ The data view that raised the event.
 ### previous
 
 > **previous**: `number`
-
-Defined in: [src/slick/remoteview.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L39)
 
 Previous row count.

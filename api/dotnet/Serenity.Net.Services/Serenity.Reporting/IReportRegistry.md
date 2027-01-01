@@ -18,4 +18,4 @@ public interface IReportRegistry
 
 ## See Also
 
-* **Source:** *[IReportRegistry.cs](https://github.com/serenity-is/Serenity/blob/a4b50d73a1eab57e48ddca5bd05681a1a5bf7774/src/services/Reporting/Registry/IReportRegistry.cs)*
+* **Source:** *[IReportRegistry.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/Registry/IReportRegistry.cs)*

@@ -4,6 +4,6 @@
 
 > `const` **CloseButton**: `string`
 
-Defined in: [src/base/dialogs.tsx:930](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L930)
+Defined in: [src/base/dialogs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx)
 
 Text for the close button in dialogs.

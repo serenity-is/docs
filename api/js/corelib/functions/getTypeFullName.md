@@ -4,7 +4,7 @@
 
 > **getTypeFullName**(`type`): `string`
 
-Defined in: [src/base/system.ts:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L99)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Gets the full name of a type including its namespace if any.
 Prefers the registered `typeInfo.typeName` when available, otherwise falls back to the function's `name` property.

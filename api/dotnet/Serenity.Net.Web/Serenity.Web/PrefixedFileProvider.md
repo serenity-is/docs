@@ -25,4 +25,4 @@ public sealed class PrefixedFileProvider : IFileProvider
 
 ## See Also
 
-* **Source:** *[PrefixedFileProvider.cs](https://github.com/serenity-is/Serenity/blob/ae08987262bfd3bd08860207c9039a51f9f54a17/src/web/Mvc/StaticAssets/PrefixedFileProvider.cs)*
+* **Source:** *[PrefixedFileProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/StaticAssets/PrefixedFileProvider.cs)*

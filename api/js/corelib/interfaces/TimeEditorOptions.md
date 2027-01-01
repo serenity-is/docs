@@ -2,7 +2,7 @@
 
 # Interface: TimeEditorOptions
 
-Defined in: [src/ui/editors/timeeditor.ts:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L175)
+Defined in: [src/ui/editors/timeeditor.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts)
 
 Options for the [TimeEditor](../classes/TimeEditor.md).
 
@@ -16,8 +16,6 @@ Options for the [TimeEditor](../classes/TimeEditor.md).
 
 > `optional` **endHour**: `any`
 
-Defined in: [src/ui/editors/timeeditor.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L16)
-
 Ending hour for the hour select.
 
 #### Inherited from
@@ -29,8 +27,6 @@ Ending hour for the hour select.
 ### intervalMinutes?
 
 > `optional` **intervalMinutes**: `any`
-
-Defined in: [src/ui/editors/timeeditor.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L18)
 
 Interval in minutes between minute options.
 
@@ -44,8 +40,6 @@ Interval in minutes between minute options.
 
 > `optional` **multiplier**: `number`
 
-Defined in: [src/ui/editors/timeeditor.ts:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L177)
-
 Default is 1. Set to 60 to store seconds, 60000 to store ms in an integer field
 
 ***
@@ -53,8 +47,6 @@ Default is 1. Set to 60 to store seconds, 60000 to store ms in an integer field
 ### noEmptyOption?
 
 > `optional` **noEmptyOption**: `boolean`
-
-Defined in: [src/ui/editors/timeeditor.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L12)
 
 Whether to omit the empty option.
 
@@ -67,8 +59,6 @@ Whether to omit the empty option.
 ### startHour?
 
 > `optional` **startHour**: `any`
-
-Defined in: [src/ui/editors/timeeditor.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/timeeditor.ts#L14)
 
 Starting hour for the hour select.
 

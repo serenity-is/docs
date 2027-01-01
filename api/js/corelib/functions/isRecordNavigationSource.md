@@ -4,7 +4,7 @@
 
 > **isRecordNavigationSource**(`obj`): `obj is RecordNavigationSource`
 
-Defined in: [src/ui/helpers/recordnavigationsource.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/recordnavigationsource.ts#L43)
+Defined in: [src/ui/helpers/recordnavigationsource.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/recordnavigationsource.ts)
 
 Whether an object is a [RecordNavigationSource](../interfaces/RecordNavigationSource.md).
 

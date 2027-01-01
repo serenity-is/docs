@@ -26,4 +26,4 @@ A condition only makes a field read only: one that is read only, or not editable
 ## See Also
 
 * class [PropertyConditionAttribute](./PropertyConditionAttribute.md)
-* **Source:** *[ReadOnlyWhenAttribute.cs](https://github.com/serenity-is/Serenity/blob/1eb5158a5895d86fdddd7c94fd72a6f645432cb5/src/core/ComponentModel/PropertyGrid/ReadOnlyWhenAttribute.cs)*
+* **Source:** *[ReadOnlyWhenAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/ReadOnlyWhenAttribute.cs)*

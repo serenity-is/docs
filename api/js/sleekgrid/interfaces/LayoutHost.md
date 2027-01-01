@@ -2,7 +2,7 @@
 
 # Interface: LayoutHost
 
-Defined in: [src/layouts/layout-host.ts:11](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-host.ts#L11)
+Defined in: [src/layouts/layout-host.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-host.ts)
 
 Minimal host surface exposed to [LayoutEngine](LayoutEngine.md) implementations.
 Narrower than [ISleekGrid](ISleekGrid.md); only what layouts need is exposed.
@@ -17,8 +17,6 @@ Narrower than [ISleekGrid](ISleekGrid.md); only what layouts need is exposed.
 
 > `readonly` **onAfterInit**: [`EventEmitter`](../classes/EventEmitter.md)\<[`ArgsGrid`](ArgsGrid.md)\>
 
-Defined in: [src/core/isleekgrid.ts:24](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L24)
-
 Fired once after `init()` completes. [ArgsGrid](ArgsGrid.md) payload.
 
 #### Inherited from
@@ -31,8 +29,6 @@ Fired once after `init()` completes. [ArgsGrid](ArgsGrid.md) payload.
 
 > `readonly` **refs**: [`GridLayoutRefs`](../type-aliases/GridLayoutRefs.md)
 
-Defined in: [src/layouts/layout-host.ts:29](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-host.ts#L29)
-
 Mutable refs tracking per-band DOM nodes and pinning/frozen state.
 
 ## Methods
@@ -40,8 +36,6 @@ Mutable refs tracking per-band DOM nodes and pinning/frozen state.
 ### getAllColumns()
 
 > **getAllColumns**(): [`Column`](Column.md)\<`any`\>[]
-
-Defined in: [src/core/isleekgrid.ts:172](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L172)
 
 Returns all columns in the grid, including hidden ones; order may differ from visible columns due to pinning/reordering.
 
@@ -59,8 +53,6 @@ Returns all columns in the grid, including hidden ones; order may differ from vi
 
 > **getColumns**(): [`Column`](Column.md)\<`any`\>[]
 
-Defined in: [src/core/isleekgrid.ts:256](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L256)
-
 Returns only the visible columns in display order.
 
 #### Returns
@@ -76,8 +68,6 @@ Returns only the visible columns in display order.
 ### getContainerNode()
 
 > **getContainerNode**(): `HTMLElement`
-
-Defined in: [src/core/isleekgrid.ts:258](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L258)
 
 Returns the root container element of the grid.
 
@@ -95,8 +85,6 @@ Returns the root container element of the grid.
 
 > **getDataLength**(): `number`
 
-Defined in: [src/core/isleekgrid.ts:275](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L275)
-
 Returns the number of rows in the grid's data source/view.
 
 #### Returns
@@ -113,8 +101,6 @@ Returns the number of rows in the grid's data source/view.
 
 > **getOptions**(): [`GridOptions`](GridOptions.md)\<`any`\>
 
-Defined in: [src/core/isleekgrid.ts:324](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/isleekgrid.ts#L324)
-
 Returns the current grid options.
 
 #### Returns
@@ -130,8 +116,6 @@ Returns the current grid options.
 ### getPluginByName()
 
 > **getPluginByName**(`name`): [`GridPlugin`](GridPlugin.md)
-
-Defined in: [src/core/grid-plugin.ts:35](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L35)
 
 Retrieves a plugin by its [GridPlugin.pluginName](GridPlugin.md#pluginname).
 
@@ -159,8 +143,6 @@ The plugin instance, or `null`/`undefined` when not found.
 
 > **getSignals**(): [`GridSignals`](GridSignals.md)
 
-Defined in: [src/layouts/layout-host.ts:17](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-host.ts#L17)
-
 Returns the shared reactive signals controlling visibility/pinning.
 
 #### Returns
@@ -175,8 +157,6 @@ Grid signals object.
 
 > **getViewportInfo**(): [`ViewportInfo`](ViewportInfo.md)
 
-Defined in: [src/layouts/layout-host.ts:22](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-host.ts#L22)
-
 Returns computed viewport metrics (dimensions, scroll flags, heights).
 
 #### Returns
@@ -190,8 +170,6 @@ Current [ViewportInfo](ViewportInfo.md).
 ### registerPlugin()
 
 > **registerPlugin**(`plugin`): `void`
-
-Defined in: [src/core/grid-plugin.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L40)
 
 Registers a plugin and calls its [GridPlugin.init](GridPlugin.md#init).
 
@@ -217,8 +195,6 @@ Plugin to register.
 
 > **removeNode**(`node`): `void`
 
-Defined in: [src/layouts/layout-host.ts:27](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-host.ts#L27)
-
 Removes a DOM node via the grid's configured sanitizer/custom remover.
 
 #### Parameters
@@ -238,8 +214,6 @@ Element to remove.
 ### unregisterPlugin()
 
 > **unregisterPlugin**(`plugin`): `void`
-
-Defined in: [src/core/grid-plugin.ts:45](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L45)
 
 Unregisters a plugin, calling [GridPlugin.destroy](GridPlugin.md#destroy) if defined.
 

@@ -28,4 +28,4 @@ Initializes a new instance of the [`FallbackLocalTextSource`](./FallbackLocalTex
 ## See Also
 
 * interface [ILocalTextRegistry](../Serenity.Abstractions/ILocalTextRegistry.md)
-* **Source:** *[FallbackLocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/FallbackLocalTextRegistry.cs)*
+* **Source:** *[FallbackLocalTextRegistry.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/FallbackLocalTextRegistry.cs)*

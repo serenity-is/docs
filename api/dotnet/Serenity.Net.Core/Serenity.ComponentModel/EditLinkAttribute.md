@@ -23,4 +23,4 @@ public sealed class EditLinkAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[EditLinkAttribute.cs](https://github.com/serenity-is/Serenity/blob/a9ed85a575c07e722f1cefa6b320805722bfb8c4/src/core/ComponentModel/Columns/EditLinkAttribute.cs)*
+* **Source:** *[EditLinkAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/EditLinkAttribute.cs)*

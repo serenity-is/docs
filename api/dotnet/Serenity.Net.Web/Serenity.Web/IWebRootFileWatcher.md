@@ -16,4 +16,4 @@ public interface IWebRootFileWatcher
 
 ## See Also
 
-* **Source:** *[IWebRootFileWatcher.cs](https://github.com/serenity-is/Serenity/blob/9a2446d846f519fbbaf51efc2ecb18e288be61be/src/web/Common/IWebRootFileWatcher.cs)*
+* **Source:** *[IWebRootFileWatcher.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Common/IWebRootFileWatcher.cs)*

@@ -23,4 +23,4 @@ public class RequestHandlerSettings : IOptions<RequestHandlerSettings>
 
 ## See Also
 
-* **Source:** *[RequestHandlerSettings.cs](https://github.com/serenity-is/Serenity/blob/61fb9157a52d9008152d2ccd29b1dce41c513259/src/services/RequestHandlers/Handler/RequestHandlerSettings.cs)*
+* **Source:** *[RequestHandlerSettings.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Handler/RequestHandlerSettings.cs)*

@@ -4,7 +4,7 @@
 
 > **onWidthChange**(`element`, `handler`, `opt?`): `number`
 
-Defined in: [src/compat/layouttimer.ts:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts#L188)
+Defined in: [src/compat/layouttimer.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/layouttimer.ts)
 
 Registers a handler invoked only when the width of the element changes.
 Convenience wrapper around [onSizeChange](onSizeChange.md) with `height: false`.

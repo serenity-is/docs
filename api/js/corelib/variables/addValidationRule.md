@@ -4,7 +4,7 @@
 
 > `const` **addValidationRule**: (`element`, `rule`, `uniqueName?`) => `void` = `Validator.addCustomRule`
 
-Defined in: [src/base/validator.tsx:2175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2175)
+Defined in: [src/base/validator.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx)
 
 Alias for [Validator.addCustomRule](../classes/Validator.md#addcustomrule).
 

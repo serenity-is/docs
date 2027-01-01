@@ -4,7 +4,7 @@
 
 > **ServiceErrorRecovery** = (`error`, `options`) => `PromiseLike`\<`boolean`\> \| `undefined`
 
-Defined in: [src/base/services.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts#L16)
+Defined in: [src/base/services.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/services.ts)
 
 Tries to fix the error of a service call, e.g. by asking the user to confirm the password for an action that needs it,
 see [addServiceErrorRecovery](../functions/addServiceErrorRecovery.md).

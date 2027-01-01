@@ -4,7 +4,7 @@
 
 > **ShadowRootContainer** = `object`
 
-Defined in: [../domwise/dist/index.d.ts:2683](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2683)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A virtual descriptor for a `ShadowRoot` created by `ShadowRootNode`.
 Recognized by the JSX factory to create a shadow root on the parent element
@@ -15,8 +15,6 @@ via `attachShadow`. See [ShadowRootNode](../functions/ShadowRootNode.md).
 ### attr
 
 > **attr**: `object`
-
-Defined in: [../domwise/dist/index.d.ts:2687](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2687)
 
 `ShadowRootInit` options forwarded to `attachShadow`.
 
@@ -62,8 +60,6 @@ Slot assignment mode (`"manual"` or `"named"`).
 
 > **children**: [`ComponentChildren`](ComponentChildren.md)
 
-Defined in: [../domwise/dist/index.d.ts:2702](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2702)
-
 Children rendered inside the shadow root.
 
 ***
@@ -71,7 +67,5 @@ Children rendered inside the shadow root.
 ### ref
 
 > **ref**: [`Ref`](Ref.md)\<`ShadowRoot`\>
-
-Defined in: [../domwise/dist/index.d.ts:2685](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2685)
 
 Optional ref that receives the created `ShadowRoot`.

@@ -23,4 +23,4 @@ public class PasswordMyAccountLinkProvider : IMyAccountLinkProvider
 ## See Also
 
 * interface [IMyAccountLinkProvider](./IMyAccountLinkProvider.md)
-* **Source:** *[PasswordMyAccountLinkProvider.cs](https://github.com/serenity-is/Serenity/blob/5bd9577eaf1e456565b5fad3b1cba2999e4445e0/common-features/src/extensions/Modules/Membership/MyAccount/PasswordMyAccountLinkProvider.cs)*
+* **Source:** *[PasswordMyAccountLinkProvider.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/MyAccount/PasswordMyAccountLinkProvider.cs)*

@@ -4,7 +4,7 @@
 
 > **filterById**\<`TItem`\>(`item`, `view`, `getParentId`): `boolean`
 
-Defined in: [src/ui/helpers/slicktreehelper.tsx:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx#L41)
+Defined in: [src/ui/helpers/slicktreehelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx)
 
 Returns whether an item should be visible by resolving its parent chain
 through the view.

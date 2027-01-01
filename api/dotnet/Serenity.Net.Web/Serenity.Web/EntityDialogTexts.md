@@ -39,4 +39,4 @@ public static class EntityDialogTexts
 
 ## See Also
 
-* **Source:** *[EntityDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/b2e9d12e4249e7c873f661c37a11b97da5ce09e8/src/web/texts/EntityDialogTexts.cs)*
+* **Source:** *[EntityDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/EntityDialogTexts.cs)*

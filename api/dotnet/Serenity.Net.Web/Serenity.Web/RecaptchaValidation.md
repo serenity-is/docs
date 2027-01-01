@@ -15,4 +15,4 @@ public static class RecaptchaValidation
 
 ## See Also
 
-* **Source:** *[RecaptchaValidation.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/web/Security/RecaptchaValidation.cs)*
+* **Source:** *[RecaptchaValidation.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Security/RecaptchaValidation.cs)*

@@ -4,7 +4,7 @@
 
 > **proxyTexts**\<`T`\>(`obj`, `pfx`, `tpl`, `mode?`): `Record`\<`string`, `any`\> & `object`
 
-Defined in: [src/base/localtext.ts:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L142)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Creates a typed proxy that resolves nested property access to localized strings.
 The proxy lazily wraps each level of `tpl`; property access concatenates `pfx` with the property name and performs the lookup according to `mode`.

@@ -4,7 +4,7 @@
 
 > **update**(`grid`, `getSelected`): `void`
 
-Defined in: [src/ui/helpers/gridselectallbuttonhelper.tsx:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridselectallbuttonhelper.tsx#L16)
+Defined in: [src/ui/helpers/gridselectallbuttonhelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridselectallbuttonhelper.tsx)
 
 Updates the checked state of the select-all button based on whether all
 items in the grid are selected.

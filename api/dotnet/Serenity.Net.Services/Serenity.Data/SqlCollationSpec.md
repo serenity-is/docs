@@ -26,4 +26,4 @@ public struct SqlCollationSpec : IEquatable<SqlCollationSpec>
 
 ## See Also
 
-* **Source:** *[SqlCollationSpec.cs](https://github.com/serenity-is/Serenity/blob/64f4d46040be54ec435d5a0cabde26e1c69fe085/src/services/Data/Collations/SqlCollationSpec.cs)*
+* **Source:** *[SqlCollationSpec.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Collations/SqlCollationSpec.cs)*

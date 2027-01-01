@@ -4,7 +4,7 @@
 
 > **useUpdatableComputed**(): `object`
 
-Defined in: [src/signals.ts:117](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts#L117)
+Defined in: [src/signals.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts)
 
 Creates a factory for computed signals that can be manually invalidated in batch.
 

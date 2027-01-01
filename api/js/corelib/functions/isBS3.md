@@ -4,7 +4,7 @@
 
 > **isBS3**(): `boolean`
 
-Defined in: [src/base/environment.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/environment.ts#L21)
+Defined in: [src/base/environment.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/environment.ts)
 
 Determines whether Bootstrap 3 is loaded on the page.
 

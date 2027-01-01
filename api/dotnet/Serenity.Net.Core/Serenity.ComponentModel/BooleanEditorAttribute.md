@@ -20,4 +20,4 @@ public class BooleanEditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[BooleanEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/7ac12bb701b31e5439c80f4b299914ced1084178/src/core/ComponentModel/PropertyGrid/EditorTypes/BooleanEditorAttribute.cs)*
+* **Source:** *[BooleanEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/BooleanEditorAttribute.cs)*

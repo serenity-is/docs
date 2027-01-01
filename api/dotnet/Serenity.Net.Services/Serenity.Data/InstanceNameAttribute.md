@@ -27,4 +27,4 @@ Initializes a new instance of the [`InstanceNameAttribute`](./InstanceNameAttrib
 ## See Also
 
 * interface [IHasTextKey](../../Serenity.Net.Core/Serenity.Services/IHasTextKey.md)
-* **Source:** *[InstanceNameAttribute.cs](https://github.com/serenity-is/Serenity/blob/0c34357a17d56458ca5b7a3be25f42666b9eb050/src/services/Data/Mapping/InstanceNameAttribute.cs)*
+* **Source:** *[InstanceNameAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/InstanceNameAttribute.cs)*

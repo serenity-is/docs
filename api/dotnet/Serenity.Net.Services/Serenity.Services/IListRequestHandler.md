@@ -28,4 +28,4 @@ public interface IListRequestHandler : IRequestHandler
 ## See Also
 
 * interface [IRequestHandler](../../Serenity.Net.Core/Serenity.Services/IRequestHandler.md)
-* **Source:** *[IListRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/665746d73c3f7533399945a1f5c51dd64b04d99f/src/services/RequestHandlers/List/IListRequestHandler.cs)*
+* **Source:** *[IListRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/IListRequestHandler.cs)*

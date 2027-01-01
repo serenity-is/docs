@@ -4,4 +4,4 @@
 
 > `const` **QuickSearchTexts**: *typeof* `QuickSearch` = `textsProxy.Controls.QuickSearch`
 
-Defined in: [src/base/texts/webtexts.ts:349](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L349)
+Defined in: [src/base/texts/webtexts.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts)

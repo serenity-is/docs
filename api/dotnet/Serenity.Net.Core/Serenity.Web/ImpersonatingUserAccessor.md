@@ -29,4 +29,4 @@ Initializes a new instance of the [`ImpersonatingUserAccessor`](./ImpersonatingU
 
 * interface [IImpersonator](../Serenity.Abstractions/IImpersonator.md)
 * interface [IUserAccessor](../Serenity.Abstractions/IUserAccessor.md)
-* **Source:** *[ImpersonatingUserAccessor.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Authorization/ImpersonatingUserAccessor.cs)*
+* **Source:** *[ImpersonatingUserAccessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/ImpersonatingUserAccessor.cs)*

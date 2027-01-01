@@ -4,7 +4,7 @@
 
 > **registerValidationRule**(`name`, `check`, `options?`): `void`
 
-Defined in: [src/ui/helpers/validationrules.ts:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts#L57)
+Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
 Registers a validation rule by a function, for the fields whose properties have a validation attribute of the same rule
 name on the server. A rule class deriving from [ValidationRule](../classes/ValidationRule.md) is usually better, as it is found by its type key,

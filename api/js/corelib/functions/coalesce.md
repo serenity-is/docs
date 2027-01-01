@@ -4,7 +4,7 @@
 
 > **coalesce**(`a`, `b`): `any`
 
-Defined in: [src/compat/system-compat.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L17)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Returns the first argument if it is not `null`/`undefined`, otherwise the second argument.
 

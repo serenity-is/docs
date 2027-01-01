@@ -2,7 +2,7 @@
 
 # Interface: NumberFormat
 
-Defined in: [src/base/formatting.ts:5](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L5)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Locale settings for number formatting, mirroring .NET `NumberFormatInfo`.
 
@@ -20,8 +20,6 @@ Used by [formatNumber](../functions/formatNumber.md), [parseDecimal](../function
 
 > `optional` **currencySymbol**: `string`
 
-Defined in: [src/base/formatting.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L21)
-
 Symbol appended for currency (`"c"`) formatting.
 
 #### Default Value
@@ -33,8 +31,6 @@ Symbol appended for currency (`"c"`) formatting.
 ### decimalDigits?
 
 > `optional` **decimalDigits**: `number`
-
-Defined in: [src/base/formatting.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L11)
 
 Default number of fractional digits for `"f"` / `"n"` / `"c"` / `"p"` formats.
 
@@ -48,8 +44,6 @@ Default number of fractional digits for `"f"` / `"n"` / `"c"` / `"p"` formats.
 
 > **decimalSeparator**: `string`
 
-Defined in: [src/base/formatting.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L7)
-
 Character used as the decimal separator (e.g. `"."` or `","`).
 
 ***
@@ -57,8 +51,6 @@ Character used as the decimal separator (e.g. `"."` or `","`).
 ### groupSeparator?
 
 > `optional` **groupSeparator**: `string`
-
-Defined in: [src/base/formatting.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L9)
 
 Character used to group thousands (e.g. `","` or `"."`).
 
@@ -68,8 +60,6 @@ Character used to group thousands (e.g. `","` or `"."`).
 
 > `optional` **nanSymbol**: `string`
 
-Defined in: [src/base/formatting.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L17)
-
 String rendered for `NaN` values.
 
 ***
@@ -77,8 +67,6 @@ String rendered for `NaN` values.
 ### negativeSign?
 
 > `optional` **negativeSign**: `string`
-
-Defined in: [src/base/formatting.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L15)
 
 Symbol for negative numbers.
 
@@ -92,8 +80,6 @@ Symbol for negative numbers.
 
 > `optional` **percentSymbol**: `string`
 
-Defined in: [src/base/formatting.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L19)
-
 Symbol appended for percent (`"p"`) formatting.
 
 #### Default Value
@@ -105,8 +91,6 @@ Symbol appended for percent (`"p"`) formatting.
 ### positiveSign?
 
 > `optional` **positiveSign**: `string`
-
-Defined in: [src/base/formatting.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L13)
 
 Symbol for positive numbers (rarely displayed).
 

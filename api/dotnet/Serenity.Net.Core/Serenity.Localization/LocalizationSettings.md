@@ -18,4 +18,4 @@ public class LocalizationSettings
 
 ## See Also
 
-* **Source:** *[LocalizationSettings.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/LocalizationSettings.cs)*
+* **Source:** *[LocalizationSettings.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/LocalizationSettings.cs)*

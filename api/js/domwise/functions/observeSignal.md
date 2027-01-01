@@ -4,7 +4,7 @@
 
 > **observeSignal**\<`T`\>(`signal`, `callback`, `opt?`): [`EffectDisposer`](../type-aliases/EffectDisposer.md) \| `undefined`
 
-Defined in: [src/signal-util.ts:214](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts#L214)
+Defined in: [src/signal-util.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts)
 
 Subscribes to a signal and invokes `callback` immediately and on every subsequent change.
 

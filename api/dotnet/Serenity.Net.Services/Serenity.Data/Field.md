@@ -86,7 +86,7 @@ public abstract class Field : IFieldWithJoinInfo
 | name | description |
 | --- | --- |
 | [Field](Field/Field.md)(…) | Initializes a new instance of the [`Field`](./Field.md) class. |
-| [comparer](Field/comparer.md) | The comparer used by [`IndexCompare`](./Field/IndexCompare.md) by default. |
+| [comparer](Field/comparer-field.md) | The comparer used by [`IndexCompare`](./Field/IndexCompare.md) by default. |
 | virtual [OnRowInitialization](Field/OnRowInitialization.md)() | Called when the row is initialized. |
 | static [JsonUnexpectedToken](Field/JsonUnexpectedToken.md)(…) | Throws an exception for an unexpected JSON token when deserializing a row. |
 | static [UnexpectedJsonToken](Field/UnexpectedJsonToken.md)(…) | Throws an exception for an unexpected JSON token when deserializing a row. |
@@ -94,4 +94,4 @@ public abstract class Field : IFieldWithJoinInfo
 ## See Also
 
 * interface [IFieldWithJoinInfo](./IFieldWithJoinInfo.md)
-* **Source:** *[Field.CriteriaOperators.cs](https://github.com/serenity-is/Serenity/blob/489f72f785a9733fa81e465e1a3854209296a6c0/src/services/Entity/FieldTypes/Field.CriteriaOperators.cs)*
+* **Source:** *[Field.CriteriaOperators.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/Field.CriteriaOperators.cs)*

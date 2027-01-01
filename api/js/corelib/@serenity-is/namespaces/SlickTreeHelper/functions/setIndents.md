@@ -4,7 +4,7 @@
 
 > **setIndents**\<`TItem`\>(`items`, `getId`, `getParentId`, `setCollapsed?`): `void`
 
-Defined in: [src/ui/helpers/slicktreehelper.tsx:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx#L84)
+Defined in: [src/ui/helpers/slicktreehelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx)
 
 Computes and sets the indent level of each item based on its parent chain.
 

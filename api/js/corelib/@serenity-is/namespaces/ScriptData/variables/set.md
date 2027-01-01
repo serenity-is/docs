@@ -4,7 +4,7 @@
 
 > `const` **set**: (`name`, `value`) => `void` = `setScriptData`
 
-Defined in: [src/compat/scriptdata-compat.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L19)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Alias for [setScriptData](../../../../functions/setScriptData.md).
 

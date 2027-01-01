@@ -21,4 +21,4 @@ public class AuditLabelAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[AuditLabelAttribute.cs](https://github.com/serenity-is/Serenity/blob/3ca9fd62e0726b8e983f91e409b878dff6abcaa2/src/services/Data/Mapping/AuditLabelAttribute.cs)*
+* **Source:** *[AuditLabelAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/AuditLabelAttribute.cs)*

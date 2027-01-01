@@ -19,4 +19,4 @@ public class BigIntFormatterAttribute : CustomFormatterAttribute
 ## See Also
 
 * class [CustomFormatterAttribute](./CustomFormatterAttribute.md)
-* **Source:** *[BigIntFormatterAttribute.cs](https://github.com/serenity-is/Serenity/blob/3d68185adc9ca553692b97b9f6c6c7321881b983/src/core/ComponentModel/Columns/Formatting/BasicFormatterTypes/BigIntFormatterAttribute.cs)*
+* **Source:** *[BigIntFormatterAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/Formatting/BasicFormatterTypes/BigIntFormatterAttribute.cs)*

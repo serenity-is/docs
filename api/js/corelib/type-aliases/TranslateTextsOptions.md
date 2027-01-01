@@ -4,7 +4,7 @@
 
 > **TranslateTextsOptions** = `object`
 
-Defined in: [src/base/localtext.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L159)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Options passed to [TranslationConfig.translateTexts](../variables/TranslationConfig.md#translatetexts) to request machine/human translations.
 
@@ -13,8 +13,6 @@ Options passed to [TranslationConfig.translateTexts](../variables/TranslationCon
 ### Inputs
 
 > **Inputs**: `object`[]
-
-Defined in: [src/base/localtext.ts:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L163)
 
 An array of inputs for translation
 
@@ -41,7 +39,5 @@ The text key to be translated
 ### SourceLanguageID?
 
 > `optional` **SourceLanguageID**: `string`
-
-Defined in: [src/base/localtext.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L161)
 
 The source language ID

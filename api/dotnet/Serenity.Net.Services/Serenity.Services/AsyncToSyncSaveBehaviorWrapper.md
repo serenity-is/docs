@@ -43,4 +43,4 @@ Initializes a new instance of the class.
 
 * interface [ISaveBehaviorSync](./ISaveBehaviorSync.md)
 * interface [IWrappedBehavior](./IWrappedBehavior.md)
-* **Source:** *[AsyncToSyncSaveBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/44900868017cc7651dfdf50e177002884d4c35e1/src/services/RequestHandlers/Save/AsyncToSyncSaveBehaviorWrapper.cs)*
+* **Source:** *[AsyncToSyncSaveBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/AsyncToSyncSaveBehaviorWrapper.cs)*

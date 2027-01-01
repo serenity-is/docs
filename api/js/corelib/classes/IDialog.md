@@ -2,7 +2,7 @@
 
 # Abstract Class: IDialog
 
-Defined in: [src/interfaces/idialog.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/idialog.ts#L6)
+Defined in: [src/interfaces/idialog.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/idialog.ts)
 
 Type token for dialog widgets. Implemented by dialogs that can be opened as modal or panel.
 
@@ -22,15 +22,11 @@ Type token for dialog widgets. Implemented by dialogs that can be opened as moda
 
 > `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/interfaces/idialog.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/idialog.ts#L7)
-
 ## Methods
 
 ### dialogOpen()
 
 > **dialogOpen**(`asPanel?`): `void`
-
-Defined in: [src/interfaces/idialog.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/idialog.ts#L15)
 
 Opens the dialog.
 

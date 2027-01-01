@@ -4,7 +4,7 @@
 
 > **initGlobalMappings**(`options`): `void`
 
-Defined in: [src/compat/init-global-mappings.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts#L63)
+Defined in: [src/compat/init-global-mappings.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts)
 
 Installs legacy global namespace mappings (`Serenity`, `Slick`, `Q`, and vendor globals) for
 compatibility with feature packages that consume globals via `tsbuild`'s `importAsGlobals`.

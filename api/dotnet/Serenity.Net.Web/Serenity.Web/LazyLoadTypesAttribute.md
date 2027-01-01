@@ -29,4 +29,4 @@ public class LazyLoadTypesAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LazyLoadTypesAttribute.cs](https://github.com/serenity-is/Serenity/blob/3ee4ed336eca3c73bc3d291124715a793a825afd/src/web/Mvc/Bundling/LazyLoadTypesAttribute.cs)*
+* **Source:** *[LazyLoadTypesAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/LazyLoadTypesAttribute.cs)*

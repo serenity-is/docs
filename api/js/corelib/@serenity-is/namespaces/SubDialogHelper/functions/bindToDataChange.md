@@ -4,7 +4,7 @@
 
 > **bindToDataChange**(`dialog`, `owner`, `dataChange`, `useTimeout?`): `any`
 
-Defined in: [src/ui/helpers/subdialoghelper.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts#L20)
+Defined in: [src/ui/helpers/subdialoghelper.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/subdialoghelper.ts)
 
 Binds a data change handler to a dialog so it is invoked when the dialog
 raises a data change event.

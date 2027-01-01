@@ -18,4 +18,4 @@ public class PreCompressedFileProviderOptions
 
 ## See Also
 
-* **Source:** *[PreCompressedFileProviderOptions.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/StaticAssets/PreCompressedFileProviderOptions.cs)*
+* **Source:** *[PreCompressedFileProviderOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/StaticAssets/PreCompressedFileProviderOptions.cs)*

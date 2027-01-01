@@ -2,7 +2,7 @@
 
 # Interface: UploaderSuccessData
 
-Defined in: [src/base/uploader.ts:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L78)
+Defined in: [src/base/uploader.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts)
 
 Data passed to [UploaderOptions.batchSuccess](UploaderOptions.md#batchsuccess) after a successful upload.
 
@@ -12,8 +12,6 @@ Data passed to [UploaderOptions.batchSuccess](UploaderOptions.md#batchsuccess) a
 
 > **batch**: [`UploaderBatch`](UploaderBatch.md)
 
-Defined in: [src/base/uploader.ts:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L80)
-
 The batch that was uploaded.
 
 ***
@@ -21,8 +19,6 @@ The batch that was uploaded.
 ### event
 
 > **event**: `ProgressEvent`
-
-Defined in: [src/base/uploader.ts:84](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L84)
 
 XHR load event.
 
@@ -32,8 +28,6 @@ XHR load event.
 
 > **request**: [`UploaderRequest`](UploaderRequest.md)
 
-Defined in: [src/base/uploader.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L82)
-
 Request configuration used for the upload.
 
 ***
@@ -42,8 +36,6 @@ Request configuration used for the upload.
 
 > **response**: `any`
 
-Defined in: [src/base/uploader.ts:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L88)
-
 Parsed response body (JSON or text depending on [UploaderRequest.responseType](UploaderRequest.md#responsetype)).
 
 ***
@@ -51,7 +43,5 @@ Parsed response body (JSON or text depending on [UploaderRequest.responseType](U
 ### xhr
 
 > **xhr**: `XMLHttpRequest`
-
-Defined in: [src/base/uploader.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L86)
 
 The underlying `XMLHttpRequest`.

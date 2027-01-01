@@ -4,7 +4,7 @@
 
 > **isReadonlySignal**\<`T`\>(`obj`): `obj is Computed<T>`
 
-Defined in: [src/signal-util.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts#L54)
+Defined in: [src/signal-util.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts)
 
 A type guard that checks if an object is a readonly (computed) signal, meaning it passes the `isSignalLike` check
 but the `value` property is not writable.

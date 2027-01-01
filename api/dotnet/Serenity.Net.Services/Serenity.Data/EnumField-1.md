@@ -22,4 +22,4 @@ public class EnumField<TEnum> : Int32Field
 ## See Also
 
 * class [Int32Field](./Int32Field.md)
-* **Source:** *[EnumField.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Entity/FieldTypes/EnumField.cs)*
+* **Source:** *[EnumField.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/EnumField.cs)*

@@ -4,7 +4,7 @@
 
 > **EventCallback**\<`TArgs`, `TEvent`\> = (`e`, `args?`) => `void`
 
-Defined in: [src/core/event.ts:54](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L54)
+Defined in: [src/core/event.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts)
 
 Handler signature for SleekGrid events.
 

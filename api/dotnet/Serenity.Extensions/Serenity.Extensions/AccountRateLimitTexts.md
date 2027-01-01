@@ -15,4 +15,4 @@ public static class AccountRateLimitTexts
 
 ## See Also
 
-* **Source:** *[AccountRateLimitTexts.cs](https://github.com/serenity-is/Serenity/blob/5617fc9b23de45d251e2a49ef9c55f8751f28d66/common-features/src/extensions/Modules/RateLimiting/AccountRateLimitTexts.cs)*
+* **Source:** *[AccountRateLimitTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/RateLimiting/AccountRateLimitTexts.cs)*

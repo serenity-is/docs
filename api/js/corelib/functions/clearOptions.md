@@ -4,7 +4,7 @@
 
 > **clearOptions**(`select`): `void`
 
-Defined in: [src/compat/html-compat.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L40)
+Defined in: [src/compat/html-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts)
 
 Removes all child options/content from a `<select>` element.
 

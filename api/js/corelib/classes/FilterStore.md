@@ -2,7 +2,7 @@
 
 # Class: FilterStore
 
-Defined in: [src/ui/filtering/filterstore.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L7)
+Defined in: [src/ui/filtering/filterstore.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts)
 
 Stores filter lines for a grid and builds criteria and display text from them.
 
@@ -11,8 +11,6 @@ Stores filter lines for a grid and builds criteria and display text from them.
 ### Constructor
 
 > **new FilterStore**(`fields`): `FilterStore`
-
-Defined in: [src/ui/filtering/filterstore.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L14)
 
 Creates a filter store.
 
@@ -34,15 +32,11 @@ The filterable fields.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/filtering/filterstore.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L8)
-
 ## Methods
 
 ### add\_changed()
 
 > **add\_changed**(`listener`): `void`
-
-Defined in: [src/ui/filtering/filterstore.ts:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L173)
 
 Subscribes a listener to store changes.
 
@@ -64,8 +58,6 @@ The listener.
 
 > **get\_activeCriteria**(): `any`[]
 
-Defined in: [src/ui/filtering/filterstore.ts:189](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L189)
-
 Returns the active criteria for the current filter lines.
 
 #### Returns
@@ -79,8 +71,6 @@ The criteria expression.
 ### get\_displayText()
 
 > **get\_displayText**(): `string`
-
-Defined in: [src/ui/filtering/filterstore.ts:197](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L197)
 
 Returns the display text for the current filter lines.
 
@@ -96,8 +86,6 @@ The display text.
 
 > **get\_fieldByName**(): `object`
 
-Defined in: [src/ui/filtering/filterstore.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L149)
-
 Returns the fields by name.
 
 #### Returns
@@ -111,8 +99,6 @@ The field map.
 ### get\_fields()
 
 > **get\_fields**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
-
-Defined in: [src/ui/filtering/filterstore.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L141)
 
 Returns the filterable fields.
 
@@ -128,8 +114,6 @@ The fields.
 
 > **get\_items**(): [`FilterLine`](../interfaces/FilterLine.md)[]
 
-Defined in: [src/ui/filtering/filterstore.ts:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L157)
-
 Returns the filter lines.
 
 #### Returns
@@ -144,8 +128,6 @@ The filter lines.
 
 > **raiseChanged**(): `void`
 
-Defined in: [src/ui/filtering/filterstore.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L164)
-
 Notifies listeners that the store changed.
 
 #### Returns
@@ -157,8 +139,6 @@ Notifies listeners that the store changed.
 ### remove\_changed()
 
 > **remove\_changed**(`listener`): `void`
-
-Defined in: [src/ui/filtering/filterstore.ts:181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L181)
 
 Unsubscribes a listener from store changes.
 
@@ -179,8 +159,6 @@ The listener.
 ### getCriteriaFor()
 
 > `static` **getCriteriaFor**(`items`): `any`[]
-
-Defined in: [src/ui/filtering/filterstore.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L53)
 
 Builds a criteria expression from a list of filter lines.
 
@@ -203,8 +181,6 @@ The criteria expression.
 ### getDisplayTextFor()
 
 > `static` **getDisplayTextFor**(`items`): `string`
-
-Defined in: [src/ui/filtering/filterstore.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filterstore.ts#L96)
 
 Builds the display text for a list of filter lines.
 

@@ -31,4 +31,4 @@ public class AccountEvent
 
 ## See Also
 
-* **Source:** *[AccountEvent.cs](https://github.com/serenity-is/Serenity/blob/c18c0dd0db90ee841b1e4f15f5aa36511f20c061/common-features/src/extensions/Modules/AccountEvents/AccountEvent.cs)*
+* **Source:** *[AccountEvent.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountEvents/AccountEvent.cs)*

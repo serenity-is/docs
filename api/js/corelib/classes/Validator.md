@@ -2,7 +2,7 @@
 
 # Class: Validator
 
-Defined in: [src/base/validator.tsx:344](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L344)
+Defined in: [src/base/validator.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx)
 
 Form validation engine inspired by jQuery Validation and ASP.NET client validation.
 Manages rules, messages, error display, and async pending state for a single form.
@@ -12,8 +12,6 @@ Manages rules, messages, error display, and async pending state for a single for
 ### Constructor
 
 > **new Validator**(`form`, `options`): `Validator`
-
-Defined in: [src/base/validator.tsx:701](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L701)
 
 Creates a validator for a form and wires up submit / focus / key handlers.
 
@@ -40,8 +38,6 @@ Validator options merged over [Validator.defaults](#defaults).
 ### dependTypes
 
 > **dependTypes**: `object`
-
-Defined in: [src/base/validator.tsx:1733](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1733)
 
 Handlers for depend-type checks used by [Validator.depend](#depend).
 
@@ -101,8 +97,6 @@ Handlers for depend-type checks used by [Validator.depend](#depend).
 
 > **lastActive**: [`ValidatableElement`](../interfaces/ValidatableElement.md)
 
-Defined in: [src/base/validator.tsx:680](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L680)
-
 Last element that received focus, used by [Validator.focusInvalid](#focusinvalid).
 
 ***
@@ -110,8 +104,6 @@ Last element that received focus, used by [Validator.focusInvalid](#focusinvalid
 ### settings
 
 > `readonly` **settings**: [`ValidatorOptions`](../interfaces/ValidatorOptions.md)
-
-Defined in: [src/base/validator.tsx:678](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L678)
 
 Effective settings for this validator instance (merged defaults + constructor options).
 
@@ -121,8 +113,6 @@ Effective settings for this validator instance (merged defaults + constructor op
 
 > `static` **autoCreateRanges**: `boolean` = `false`
 
-Defined in: [src/base/validator.tsx:386](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L386)
-
 When `true` automatically combines `min`+`max` into `range` and `minlength`+`maxlength` into `rangelength` during rule normalization.
 
 ***
@@ -130,8 +120,6 @@ When `true` automatically combines `min`+`max` into `range` and `minlength`+`max
 ### classRuleSettings
 
 > `static` **classRuleSettings**: `Record`\<`string`, [`ValidationRules`](../type-aliases/ValidationRules.md)\>
-
-Defined in: [src/base/validator.tsx:1843](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1843)
 
 CSS-class to rule mapping (e.g. `"required"` → `{ required: true }`).
 
@@ -141,8 +129,6 @@ CSS-class to rule mapping (e.g. `"required"` → `{ required: true }`).
 
 > `static` **defaults**: [`ValidatorOptions`](../interfaces/ValidatorOptions.md)
 
-Defined in: [src/base/validator.tsx:389](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L389)
-
 Default options applied to every new validator instance.
 
 ***
@@ -150,8 +136,6 @@ Default options applied to every new validator instance.
 ### excludedModifierKeys
 
 > `readonly` `static` **excludedModifierKeys**: `Set`\<`string`\>
-
-Defined in: [src/base/validator.tsx:2166](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2166)
 
 Modifier / navigation keys that should not trigger `onkeyup` re-validation.
 
@@ -161,8 +145,6 @@ Modifier / navigation keys that should not trigger `onkeyup` re-validation.
 
 > `readonly` `static` **messages**: `Record`\<`string`, `string` \| `Function`\>
 
-Defined in: [src/base/validator.tsx:482](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L482)
-
 Default messages keyed by validation method name. Values may be translation keys or functions.
 
 ***
@@ -171,8 +153,6 @@ Default messages keyed by validation method name. Values may be translation keys
 
 > `readonly` `static` **methods**: `Record`\<`string`, [`ValidationProvider`](../type-aliases/ValidationProvider.md)\>
 
-Defined in: [src/base/validator.tsx:507](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L507)
-
 Built-in validation methods keyed by rule name. Extend via [Validator.addMethod](#addmethod).
 
 ## Methods
@@ -180,8 +160,6 @@ Built-in validation methods keyed by rule name. Extend via [Validator.addMethod]
 ### abortRequest()
 
 > **abortRequest**(`element`): `void`
-
-Defined in: [src/base/validator.tsx:1800](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1800)
 
 Aborts a pending async request for an element, if any.
 
@@ -202,8 +180,6 @@ Element whose pending request should be aborted.
 ### check()
 
 > **check**(`element`): `boolean`
-
-Defined in: [src/base/validator.tsx:1379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1379)
 
 Runs all applicable validation rules for an element.
 
@@ -227,8 +203,6 @@ Element to check.
 
 > **checkForm**(): `boolean`
 
-Defined in: [src/base/validator.tsx:1089](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1089)
-
 Validates all elements in the form without updating the display.
 
 #### Returns
@@ -242,8 +216,6 @@ Validates all elements in the form without updating the display.
 ### customDataMessage()
 
 > **customDataMessage**(`element`, `method`): `string`
-
-Defined in: [src/base/validator.tsx:1469](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1469)
 
 Gets a custom message from HTML5 `data-msg*` attributes for an element/method.
 
@@ -273,8 +245,6 @@ The data message, if present.
 
 > **customMessage**(`name`, `method`): `any`
 
-Defined in: [src/base/validator.tsx:1480](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1480)
-
 Gets a custom message from `settings.messages` for a field/method.
 
 #### Parameters
@@ -302,8 +272,6 @@ The configured message, if present.
 ### defaultMessage()
 
 > **defaultMessage**(`element`, `rule`): `any`
-
-Defined in: [src/base/validator.tsx:1506](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1506)
 
 Resolves the default error message for a rule, checking custom messages, data attributes, and [Validator.messages](#messages).
 
@@ -339,8 +307,6 @@ The resolved message string.
 
 > **defaultShowErrors**(): `void`
 
-Defined in: [src/base/validator.tsx:1547](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1547)
-
 Default error display: highlights invalid elements, shows labels, and hides stale errors.
 
 #### Returns
@@ -352,8 +318,6 @@ Default error display: highlights invalid elements, shows labels, and hides stal
 ### depend()
 
 > **depend**(`param`, `element`): `any`
-
-Defined in: [src/base/validator.tsx:1751](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1751)
 
 Evaluates whether a dependency condition is met.
 
@@ -383,8 +347,6 @@ Context element.
 
 > **destroy**(): `void`
 
-Defined in: [src/base/validator.tsx:1835](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1835)
-
 Cleans up event handlers and removes the validator instance from the form.
 
 #### Returns
@@ -396,8 +358,6 @@ Cleans up event handlers and removes the validator instance from the form.
 ### element()
 
 > **element**(`element`): `boolean`
-
-Defined in: [src/base/validator.tsx:1102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1102)
 
 Validates a single element and updates error display.
 
@@ -421,8 +381,6 @@ Element to validate.
 
 > **elements**(): [`ValidatableElement`](../interfaces/ValidatableElement.md)[]
 
-Defined in: [src/base/validator.tsx:1283](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1283)
-
 Gets all validatable elements in the form that have rules and are not ignored.
 
 #### Returns
@@ -437,8 +395,6 @@ Array of elements to validate.
 
 > **errors**(): `HTMLElement`[]
 
-Defined in: [src/base/validator.tsx:1334](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1334)
-
 Gets existing error label elements in the form.
 
 #### Returns
@@ -452,8 +408,6 @@ Array of error label elements.
 ### errorsFor()
 
 > **errorsFor**(`element`): `HTMLElement`[]
-
-Defined in: [src/base/validator.tsx:1681](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1681)
 
 Gets error labels associated with an element via `for` attribute or `aria-describedby`.
 
@@ -477,8 +431,6 @@ Matching error label elements.
 
 > **findByName**(`name`): [`ValidatableElement`](../interfaces/ValidatableElement.md)[]
 
-Defined in: [src/base/validator.tsx:1728](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1728)
-
 Finds all elements in the form with the given name.
 
 #### Parameters
@@ -500,8 +452,6 @@ Matching elements.
 ### findDefined()
 
 > **findDefined**(...`args`): `any`
-
-Defined in: [src/base/validator.tsx:1491](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1491)
 
 Returns the first defined argument, allowing empty strings.
 
@@ -525,8 +475,6 @@ The first non-`undefined` value.
 
 > **findLastActive**(): [`ValidatableElement`](../interfaces/ValidatableElement.md)
 
-Defined in: [src/base/validator.tsx:1274](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1274)
-
 Finds the last active element among current errors, if it is still invalid.
 
 #### Returns
@@ -541,8 +489,6 @@ The last active invalid element, or falsy if none.
 
 > **focusInvalid**(): `void`
 
-Defined in: [src/base/validator.tsx:1252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1252)
-
 Focuses the last active invalid element or the first invalid element.
 Honors `abortHandler` and `focusInvalid` settings.
 
@@ -555,8 +501,6 @@ Honors `abortHandler` and `focusInvalid` settings.
 ### form()
 
 > **form**(): `boolean`
-
-Defined in: [src/base/validator.tsx:1074](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1074)
 
 Validates the entire form, updates error state, and shows errors.
 
@@ -571,8 +515,6 @@ Validates the entire form, updates error state, and shows errors.
 ### formatAndAdd()
 
 > **formatAndAdd**(`element`, `rule`): `void`
-
-Defined in: [src/base/validator.tsx:1533](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1533)
 
 Formats the error message for a failed rule and records it in the error map/list.
 
@@ -606,8 +548,6 @@ Rule that failed.
 
 > **hideErrors**(): `void`
 
-Defined in: [src/base/validator.tsx:1217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1217)
-
 Hides currently tracked error labels.
 
 #### Returns
@@ -619,8 +559,6 @@ Hides currently tracked error labels.
 ### hideThese()
 
 > **hideThese**(`errors`): `void`
-
-Defined in: [src/base/validator.tsx:1225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1225)
 
 Hides a set of error labels.
 
@@ -641,8 +579,6 @@ Error label elements to hide.
 ### idOrName()
 
 > **idOrName**(`element`): `string`
-
-Defined in: [src/base/validator.tsx:1702](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1702)
 
 Gets the identifier used for error label association (`name` for radio/checkbox, otherwise `id` or `name`).
 
@@ -666,8 +602,6 @@ The identifier string.
 
 > **invalidElements**(): [`ValidatableElement`](../interfaces/ValidatableElement.md)[]
 
-Defined in: [src/base/validator.tsx:1589](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1589)
-
 Gets elements that are currently invalid.
 
 #### Returns
@@ -682,8 +616,6 @@ Invalid elements.
 
 > **numberOfInvalids**(): `number`
 
-Defined in: [src/base/validator.tsx:1198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1198)
-
 Gets the count of currently invalid fields.
 
 #### Returns
@@ -697,8 +629,6 @@ Number of invalid entries.
 ### prepareElement()
 
 > **prepareElement**(`element`): `void`
-
-Defined in: [src/base/validator.tsx:1369](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1369)
 
 Prepares state for validating a single element.
 
@@ -720,8 +650,6 @@ Element to prepare for.
 
 > **prepareForm**(): `void`
 
-Defined in: [src/base/validator.tsx:1360](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1360)
-
 Prepares state for a full form validation pass.
 
 #### Returns
@@ -733,8 +661,6 @@ Prepares state for a full form validation pass.
 ### previousValue()
 
 > **previousValue**(`element`, `method`): `any`
-
-Defined in: [src/base/validator.tsx:1821](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1821)
 
 Gets or creates the cached previous value for a remote validation method.
 
@@ -764,8 +690,6 @@ The cached previous value object.
 
 > **reset**(): `void`
 
-Defined in: [src/base/validator.tsx:1349](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1349)
-
 Resets internal state and clears the current element list.
 
 #### Returns
@@ -778,8 +702,6 @@ Resets internal state and clears the current element list.
 
 > **resetAll**(): `void`
 
-Defined in: [src/base/validator.tsx:1355](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1355)
-
 Resets all validation state including displayed errors.
 
 #### Returns
@@ -791,8 +713,6 @@ Resets all validation state including displayed errors.
 ### resetElements()
 
 > **resetElements**(`elements`): `void`
-
-Defined in: [src/base/validator.tsx:1178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1178)
 
 Resets visual validation state for a set of elements.
 
@@ -814,8 +734,6 @@ Elements to reset.
 
 > **resetForm**(): `void`
 
-Defined in: [src/base/validator.tsx:1160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1160)
-
 Resets form validation state, hides errors, and clears `aria-invalid` attributes.
 
 #### Returns
@@ -828,8 +746,6 @@ Resets form validation state, hides errors, and clears `aria-invalid` attributes
 
 > **resetInternals**(): `void`
 
-Defined in: [src/base/validator.tsx:1340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1340)
-
 Resets internal error tracking without touching the DOM.
 
 #### Returns
@@ -841,8 +757,6 @@ Resets internal error tracking without touching the DOM.
 ### showErrors()
 
 > **showErrors**(`errors?`): `void`
-
-Defined in: [src/base/validator.tsx:1136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1136)
 
 Displays validation errors, merging optional additional errors into the current state.
 
@@ -863,8 +777,6 @@ Optional additional error map to merge before display.
 ### showLabel()
 
 > **showLabel**(`element`, `message?`): `void`
-
-Defined in: [src/base/validator.tsx:1598](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1598)
 
 Creates or updates the error label for an element.
 
@@ -892,8 +804,6 @@ Error message; when omitted shows the success state if configured.
 
 > **size**(): `number`
 
-Defined in: [src/base/validator.tsx:1244](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1244)
-
 Gets the number of current validation errors.
 
 #### Returns
@@ -907,8 +817,6 @@ Error count.
 ### startRequest()
 
 > **startRequest**(`element`): `void`
-
-Defined in: [src/base/validator.tsx:1759](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1759)
 
 Marks an async validation request as pending for an element.
 
@@ -929,8 +837,6 @@ Element with a pending remote check.
 ### stopRequest()
 
 > **stopRequest**(`element`, `valid`): `void`
-
-Defined in: [src/base/validator.tsx:1772](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1772)
 
 Clears a pending async request and triggers form submit / invalid-form handling as needed.
 
@@ -958,8 +864,6 @@ Whether the async result was valid.
 
 > **valid**(): `boolean`
 
-Defined in: [src/base/validator.tsx:1236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1236)
-
 Whether there are currently no validation errors.
 
 #### Returns
@@ -973,8 +877,6 @@ Whether there are currently no validation errors.
 ### validationTargetFor()
 
 > **validationTargetFor**(`element`): [`ValidatableElement`](../interfaces/ValidatableElement.md)
-
-Defined in: [src/base/validator.tsx:1711](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1711)
 
 Resolves the actual element to validate (first member of a radio/checkbox group, filtered by `ignore`).
 
@@ -998,8 +900,6 @@ The validation target, or `undefined` if filtered out.
 
 > **validElements**(): [`ValidatableElement`](../interfaces/ValidatableElement.md)[]
 
-Defined in: [src/base/validator.tsx:1580](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1580)
-
 Gets elements among Validator.currentElements that are currently valid.
 
 #### Returns
@@ -1013,8 +913,6 @@ Valid elements.
 ### addClassRules()
 
 > `static` **addClassRules**(`className`, `rules`): `void`
-
-Defined in: [src/base/validator.tsx:1857](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1857)
 
 Adds validation rules associated with a CSS class.
 
@@ -1041,8 +939,6 @@ Rules to associate when `className` is a string.
 ### addCustomRule()
 
 > `static` **addCustomRule**(`element`, `rule`, `uniqueName?`): `void`
-
-Defined in: [src/base/validator.tsx:2124](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2124)
 
 Adds a custom validation callback for an element. Multiple callbacks can be registered under distinct `uniqueName` keys.
 
@@ -1076,8 +972,6 @@ Optional key to allow independent removal; defaults to `""`.
 
 > `static` **addMethod**(`name`, `method`, `message?`): `void`
 
-Defined in: [src/base/validator.tsx:2094](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2094)
-
 Registers a new validation method.
 
 #### Parameters
@@ -1110,8 +1004,6 @@ Optional default error message for the method.
 
 > `static` **attributeRules**(`element`): [`ValidationRules`](../type-aliases/ValidationRules.md)
 
-Defined in: [src/base/validator.tsx:1933](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1933)
-
 Gets rules derived from HTML attributes (e.g. `required`, `minlength`, `type`).
 
 #### Parameters
@@ -1134,8 +1026,6 @@ Attribute-derived rules.
 
 > `static` **classRules**(`element`): [`ValidationRules`](../type-aliases/ValidationRules.md)
 
-Defined in: [src/base/validator.tsx:1870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1870)
-
 Gets rules derived from the element's CSS classes.
 
 #### Parameters
@@ -1157,8 +1047,6 @@ Rules inferred from classes.
 ### compareBound()
 
 > `static` **compareBound**(`value`, `param`): `number`
-
-Defined in: [src/base/validator.tsx:366](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L366)
 
 Compares a form value against a min/max/range bound. When the bound is a `bigint`
 (used for 64-bit integer bounds beyond the safe integer range), the value is compared
@@ -1190,8 +1078,6 @@ Negative if value &lt; bound, positive if value &gt; bound, `0` if equal, or `Na
 
 > `static` **dataRules**(`element`): `any`
 
-Defined in: [src/base/validator.tsx:1975](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1975)
-
 Gets rules derived from `data-rule-*` attributes.
 
 #### Parameters
@@ -1213,8 +1099,6 @@ Data-attribute rules.
 ### elementValue()
 
 > `static` **elementValue**(`element`): `any`
-
-Defined in: [src/base/validator.tsx:900](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L900)
 
 Extracts the current value from a form element, normalizing special cases
 (radio / checkbox groups, number inputs, file inputs, contenteditable).
@@ -1239,8 +1123,6 @@ The extracted value (`string`, `number`, `string[]`, or `null`).
 
 > `static` **getHighlightTarget**(`el`): `HTMLElement`
 
-Defined in: [src/base/validator.tsx:2108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2108)
-
 Gets the element that should be highlighted for validation feedback.
 Checks `data-vx-highlight`, hidden `textarea` editors, and `select2-offscreen`.
 
@@ -1264,8 +1146,6 @@ The highlight target element, or `undefined` if none.
 
 > `static` **getInstance**(`element`): `Validator`
 
-Defined in: [src/base/validator.tsx:806](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L806)
-
 Gets the validator instance associated with a form or an element inside a form.
 
 #### Parameters
@@ -1287,8 +1167,6 @@ The validator instance, or `null` if not found.
 ### getLength()
 
 > `static` **getLength**(`value`, `element`): `number`
-
-Defined in: [src/base/validator.tsx:871](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L871)
 
 Gets the logical length of a value for `minlength` / `maxlength` checks.
 Handles selects, checkbox groups, and plain strings.
@@ -1319,8 +1197,6 @@ Length of the value.
 
 > `static` **isCheckOrRadio**(`element`): `element is HTMLInputElement`
 
-Defined in: [src/base/validator.tsx:860](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L860)
-
 Whether the element is a checkbox or radio input.
 
 #### Parameters
@@ -1342,8 +1218,6 @@ Element to test.
 ### isContentEditable()
 
 > `static` **isContentEditable**(`element`): `boolean`
-
-Defined in: [src/base/validator.tsx:889](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L889)
 
 Whether the element is content-editable.
 
@@ -1367,8 +1241,6 @@ Element to test.
 
 > `static` **isValidatableElement**(`element`): `element is ValidatableElement`
 
-Defined in: [src/base/validator.tsx:851](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L851)
-
 Checks if `element` is validatable (`input`, `select`, `textarea`).
 
 #### Parameters
@@ -1390,8 +1262,6 @@ The element to check.
 ### normalizeAttributeRule()
 
 > `static` **normalizeAttributeRule**(`rules`, `type`, `method`, `value`): `void`
-
-Defined in: [src/base/validator.tsx:1891](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1891)
 
 Normalizes a single attribute rule value (e.g. coercing `min`/`max`/`step` to numbers).
 
@@ -1431,8 +1301,6 @@ Raw attribute value.
 
 > `static` **normalizeRules**(`rules`, `element`): [`ValidationRules`](../type-aliases/ValidationRules.md)
 
-Defined in: [src/base/validator.tsx:2015](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2015)
-
 Normalizes a merged rules object: handles `depends`, coerces numeric params, and optionally auto-creates ranges.
 
 #### Parameters
@@ -1460,8 +1328,6 @@ Normalized rules.
 ### optional()
 
 > `static` **optional**(`element`, `value?`): `""` \| `"dependency-mismatch"`
-
-Defined in: [src/base/validator.tsx:352](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L352)
 
 Checks whether a field is optional (not required and empty).
 
@@ -1491,8 +1357,6 @@ Truthy optional marker or falsy when required / non-empty; `"dependency-mismatch
 
 > `static` **removeCustomRule**(`element`, `uniqueName`): `void`
 
-Defined in: [src/base/validator.tsx:2149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L2149)
-
 Removes a custom validation callback previously added with [Validator.addCustomRule](#addcustomrule).
 
 #### Parameters
@@ -1518,8 +1382,6 @@ Key under which the rule was registered.
 ### rules()
 
 > `static` **rules**(`element`, `command?`, `argument?`): [`ValidationRules`](../type-aliases/ValidationRules.md)
-
-Defined in: [src/base/validator.tsx:994](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L994)
 
 Gets or mutates the validation rules for an element.
 
@@ -1555,8 +1417,6 @@ The aggregated rules (or removed rules when `command` is `"remove"`).
 
 > `static` **staticRules**(`element`): [`ValidationRules`](../type-aliases/ValidationRules.md)
 
-Defined in: [src/base/validator.tsx:1998](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L1998)
-
 Gets rules from the validator's static `settings.rules` for the element's name.
 
 #### Parameters
@@ -1578,8 +1438,6 @@ Static rules object.
 ### valid()
 
 > `static` **valid**(`element`): `boolean`
-
-Defined in: [src/base/validator.tsx:972](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L972)
 
 Validates a form or a single element using its associated validator.
 

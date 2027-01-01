@@ -4,7 +4,7 @@
 
 > **Dictionary**\<`TItem`\> = `object`
 
-Defined in: [src/compat/system-compat.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L8)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 A plain-object dictionary mapping string keys to values of type `TItem`.
 

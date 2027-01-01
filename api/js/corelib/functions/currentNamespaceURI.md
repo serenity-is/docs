@@ -4,7 +4,7 @@
 
 > **currentNamespaceURI**(`value?`): `string`
 
-Defined in: [../domwise/dist/index.d.ts:3025](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3025)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Gets or sets the ambient JSX namespace URI used for `createElement`/`jsx`.
 

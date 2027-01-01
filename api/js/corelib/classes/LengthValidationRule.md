@@ -2,7 +2,7 @@
 
 # Class: LengthValidationRule
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L38)
+Defined in: [src/ui/helpers/builtinvalidationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts)
 
 Requires the length of a text, or of a list, to be between a minimum and a maximum, the parameters being `[min, max]`.
 
@@ -30,8 +30,6 @@ Requires the length of a text, or of a list, to be between a minimum and a maxim
 
 > **defaultText**: `string` = `"Please enter no more than {0} characters."`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L41)
-
 The text of the message for when its key has no text, e.g. the English one.
 
 #### Overrides
@@ -43,8 +41,6 @@ The text of the message for when its key has no text, e.g. the English one.
 ### textKey
 
 > **textKey**: `string` = `"Validation.MaxLength"`
-
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L40)
 
 The local text key of the message of the rule, which can have the parameters of the rule as `{0}`, `{1}`, used when
 the attribute gives no message of its own.
@@ -59,8 +55,6 @@ the attribute gives no message of its own.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L39)
-
 #### Overrides
 
 [`ValidationRule`](ValidationRule.md).[`[typeInfo]`](ValidationRule.md#typeinfo)
@@ -70,8 +64,6 @@ Defined in: [src/ui/helpers/builtinvalidationrules.ts:39](https://github.com/ser
 ### check()
 
 > **check**(`value`, `params`): `boolean`
-
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L43)
 
 Checks a value by the rule. It is not called for an empty value, i.e. null, an empty string or an empty list, as
 being required is a rule of its own.
@@ -106,8 +98,6 @@ Whether the value is valid.
 
 > **getDefaultText**(`params`): `string`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L52)
-
 Gets the text of the message for when its key has no text, by default [defaultText](ValidationRule.md#defaulttext).
 
 #### Parameters
@@ -131,8 +121,6 @@ The parameters of the rule.
 ### getMessageArgs()
 
 > **getMessageArgs**(`params`): `any`[]
-
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L57)
 
 Gets what the message has as `{0}`, `{1}` and so on, by default the parameters of the rule.
 
@@ -158,8 +146,6 @@ The parameters of the rule.
 
 > **getTextKey**(`params`): `string`
 
-Defined in: [src/ui/helpers/builtinvalidationrules.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/builtinvalidationrules.ts#L48)
-
 Gets the local text key of the message, by default [textKey](ValidationRule.md#textkey), which a rule can choose by its parameters, e.g.
 a length rule by whether it has a minimum.
 
@@ -184,8 +170,6 @@ The parameters of the rule.
 ### registerRule()
 
 > `protected` `static` **registerRule**\<`TypeName`\>(`typeName`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/base/validationrule.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validationrule.ts#L75)
 
 Registers a rule class by its type key, e.g. `this.registerRule("MyApp.")` for `MyApp.EvenValidationRule`.
 

@@ -20,4 +20,4 @@ public static class TwoLevelCacheExtensions
 
 ## See Also
 
-* **Source:** *[TwoLevelCacheExtensions.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/src/core/Caching/TwoLevelCacheExtensions.cs)*
+* **Source:** *[TwoLevelCacheExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Caching/TwoLevelCacheExtensions.cs)*

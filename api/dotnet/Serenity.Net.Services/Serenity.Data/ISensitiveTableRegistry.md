@@ -16,4 +16,4 @@ public interface ISensitiveTableRegistry
 
 ## See Also
 
-* **Source:** *[ISensitiveTableRegistry.cs](https://github.com/serenity-is/Serenity/blob/5c67dd19edec5cada81dc820cb37970a1c87f35a/src/services/Data/Sensitive/ISensitiveTableRegistry.cs)*
+* **Source:** *[ISensitiveTableRegistry.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Sensitive/ISensitiveTableRegistry.cs)*

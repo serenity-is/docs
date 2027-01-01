@@ -63,4 +63,4 @@ Initializes a new instance of the class.
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
 * class [DeleteRequest](./DeleteRequest.md)
 * class [DeleteResponse](./DeleteResponse.md)
-* **Source:** *[DeleteRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/Delete/DeleteRequestHandlerBase.cs)*
+* **Source:** *[DeleteRequestHandlerBase.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Delete/DeleteRequestHandlerBase.cs)*

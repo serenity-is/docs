@@ -2,7 +2,7 @@
 
 # Interface: TypeMember
 
-Defined in: [src/compat/system-compat.ts:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L105)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Describes a single type member collected via the legacy [addTypeMember](../functions/addTypeMember.md) / option-decorator mechanism.
 Preserved for backward compatibility; prefer Symbol.metadata / `Symbol.typeInfo` where possible.
@@ -13,8 +13,6 @@ Preserved for backward compatibility; prefer Symbol.metadata / `Symbol.typeInfo`
 
 > `optional` **attr**: `any`[]
 
-Defined in: [src/compat/system-compat.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L111)
-
 Optional attribute/metadata objects attached to the member.
 
 ***
@@ -22,8 +20,6 @@ Optional attribute/metadata objects attached to the member.
 ### getter?
 
 > `optional` **getter**: `string`
-
-Defined in: [src/compat/system-compat.ts:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L113)
 
 Optional getter method name for property members.
 
@@ -33,8 +29,6 @@ Optional getter method name for property members.
 
 > **kind**: [`TypeMemberKind`](../enumerations/TypeMemberKind.md)
 
-Defined in: [src/compat/system-compat.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L109)
-
 Bitmask indicating the member kind (field vs. property).
 
 ***
@@ -43,8 +37,6 @@ Bitmask indicating the member kind (field vs. property).
 
 > **name**: `string`
 
-Defined in: [src/compat/system-compat.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L107)
-
 Member name (field or property name).
 
 ***
@@ -52,7 +44,5 @@ Member name (field or property name).
 ### setter?
 
 > `optional` **setter**: `string`
-
-Defined in: [src/compat/system-compat.ts:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L115)
 
 Optional setter method name for property members.

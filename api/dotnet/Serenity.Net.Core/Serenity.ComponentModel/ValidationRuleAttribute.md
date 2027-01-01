@@ -53,4 +53,4 @@ public class ValidateEvenAttribute() : ValidationRuleAttribute(Key)
 * interface [IAsyncValidationRule](./IAsyncValidationRule.md)
 * interface [IClientValidationRule](./IClientValidationRule.md)
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ValidationRuleAttribute.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ValidationRuleAttribute.cs)*
+* **Source:** *[ValidationRuleAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Validation/ValidationRuleAttribute.cs)*

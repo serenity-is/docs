@@ -34,4 +34,4 @@ public class AccountEventPublisher : IAccountEventPublisher
 ## See Also
 
 * interface [IAccountEventPublisher](./IAccountEventPublisher.md)
-* **Source:** *[AccountEventPublisher.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/AccountEvents/AccountEventPublisher.cs)*
+* **Source:** *[AccountEventPublisher.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountEvents/AccountEventPublisher.cs)*

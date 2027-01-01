@@ -6,7 +6,7 @@
 
 > **jsx**\<`THtmlTag`, `TElement`\>(`type`, `props?`): `TElement`
 
-Defined in: [../domwise/dist/index.d.ts:3084](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3084)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Creates a JSX element. This is the automatic JSX factory used by the
 compiler (imported as `jsx` and `jsxs`). Handles HTML/SVG/MathML elements
@@ -56,8 +56,6 @@ The created DOM node (or component render result).
 
 > **jsx**\<`TSVGTag`, `TElement`\>(`type`, `props?`): `TElement`
 
-Defined in: [../domwise/dist/index.d.ts:3085](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3085)
-
 Creates a JSX element. This is the automatic JSX factory used by the
 compiler (imported as `jsx` and `jsxs`). Handles HTML/SVG/MathML elements
 and custom function or class components.
@@ -106,8 +104,6 @@ The created DOM node (or component render result).
 
 > **jsx**(`type`, `props?`): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [../domwise/dist/index.d.ts:3086](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3086)
-
 Creates a JSX element. This is the automatic JSX factory used by the
 compiler (imported as `jsx` and `jsxs`). Handles HTML/SVG/MathML elements
 and custom function or class components.
@@ -145,8 +141,6 @@ The created DOM node (or component render result).
 ## Call Signature
 
 > **jsx**\<`P`, `TElement`\>(`type`, `props?`): `TElement`
-
-Defined in: [../domwise/dist/index.d.ts:3087](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3087)
 
 Creates a JSX element. This is the automatic JSX factory used by the
 compiler (imported as `jsx` and `jsxs`). Handles HTML/SVG/MathML elements

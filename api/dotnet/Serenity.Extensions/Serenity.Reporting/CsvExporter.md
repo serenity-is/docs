@@ -20,4 +20,4 @@ public class CsvExporter : ICsvExporter
 ## See Also
 
 * interface [ICsvExporter](./ICsvExporter.md)
-* **Source:** *[CsvExporter.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Reporting/DataReport/CsvExporter.cs)*
+* **Source:** *[CsvExporter.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/DataReport/CsvExporter.cs)*

@@ -15,4 +15,4 @@ public interface IReloadTexts
 
 ## See Also
 
-* **Source:** *[IReloadTexts.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Localization/IReloadTexts.cs)*
+* **Source:** *[IReloadTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/IReloadTexts.cs)*

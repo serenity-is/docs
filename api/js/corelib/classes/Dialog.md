@@ -2,7 +2,7 @@
 
 # Class: Dialog
 
-Defined in: [src/base/dialogs.tsx:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L146)
+Defined in: [src/base/dialogs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx)
 
 Unified wrapper over jQuery UI dialogs, Bootstrap modals, and Serenity inline panels.
 
@@ -30,8 +30,6 @@ dlg.onClose(result => console.log(result));
 
 > **new Dialog**(`opt?`): `Dialog`
 
-Defined in: [src/base/dialogs.tsx:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L161)
-
 Creates a new dialog.
 
 #### Parameters
@@ -57,8 +55,6 @@ and `preferPanel` / `preferBSModal` flags.
 
 > `static` **defaults**: [`DialogOptions`](../interfaces/DialogOptions.md)
 
-Defined in: [src/base/dialogs.tsx:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L214)
-
 Default options applied to every Dialog before caller-supplied `opt` is merged.
 
 ***
@@ -66,8 +62,6 @@ Default options applied to every Dialog before caller-supplied `opt` is merged.
 ### messageDefaults
 
 > `static` **messageDefaults**: [`MessageDialogOptions`](../interfaces/MessageDialogOptions.md)
-
-Defined in: [src/base/dialogs.tsx:228](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L228)
 
 Default options applied to helper message dialogs (`alertDialog`, `confirmDialog`, etc.).
 
@@ -78,8 +72,6 @@ Default options applied to helper message dialogs (`alertDialog`, `confirmDialog
 #### Get Signature
 
 > **get** **result**(): `string`
-
-Defined in: [src/base/dialogs.tsx:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L261)
 
 Result code of the last button that closed the dialog.
 
@@ -101,8 +93,6 @@ The result string (e.g. `"ok"`, `"yes"`, `"cancel"`) or `null`/`undefined` when 
 
 > **get** **type**(): [`DialogProviderType`](../type-aliases/DialogProviderType.md)
 
-Defined in: [src/base/dialogs.tsx:507](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L507)
-
 Identifies the backing provider for this instance.
 
 ##### Returns
@@ -119,8 +109,6 @@ Identifies the backing provider for this instance.
 
 > **close**(): `this`
 
-Defined in: [src/base/dialogs.tsx:266](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L266)
-
 Closes the dialog and reports a `null` result.
 
 ##### Returns
@@ -132,8 +120,6 @@ The dialog instance for chaining.
 #### Call Signature
 
 > **close**(`result`): `this`
-
-Defined in: [src/base/dialogs.tsx:272](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L272)
 
 Closes the dialog with an explicit result code.
 
@@ -157,8 +143,6 @@ The dialog instance for chaining.
 
 > **dispose**(): `void`
 
-Defined in: [src/base/dialogs.tsx:740](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L740)
-
 Disposes the dialog, removing it from the DOM and unbinding event handlers.
 
 #### Returns
@@ -175,8 +159,6 @@ Handles all three providers: destroys a jQuery UI dialog, disposes a Bootstrap m
 
 > **getContentNode**(): `HTMLElement`
 
-Defined in: [src/base/dialogs.tsx:524](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L524)
-
 Gets the body / content node of the dialog (`.modal-body`, `.panel-body`, or `.ui-dialog-content`).
 
 #### Returns
@@ -190,8 +172,6 @@ The content element, or the raw `el` supplied at construction.
 ### getDialogNode()
 
 > **getDialogNode**(): `HTMLElement`
-
-Defined in: [src/base/dialogs.tsx:532](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L532)
 
 Gets the root dialog element (`.modal`, `.ui-dialog`, or `.s-Panel`).
 
@@ -207,8 +187,6 @@ The root element, or `null` when not found.
 
 > **getEventsNode**(): `HTMLElement`
 
-Defined in: [src/base/dialogs.tsx:540](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L540)
-
 Gets the node that receives open/close lifecycle events (`.modal`, `.panel-body`, or `.ui-dialog-content`).
 
 #### Returns
@@ -222,8 +200,6 @@ The events node, or a fallback lookup via the root element.
 ### getFooterNode()
 
 > **getFooterNode**(): `HTMLElement`
-
-Defined in: [src/base/dialogs.tsx:548](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L548)
 
 Gets the footer element (`.modal-footer`, `.panel-footer`, or `.ui-dialog-footer`), if present.
 
@@ -239,8 +215,6 @@ The footer element or `null` when there is none.
 
 > **getHeaderNode**(): `HTMLElement`
 
-Defined in: [src/base/dialogs.tsx:556](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L556)
-
 Gets the header element (`.modal-header`, `.panel-titlebar`, or `.ui-dialog-titlebar`), if present.
 
 #### Returns
@@ -254,8 +228,6 @@ The header element or `null` when there is none.
 ### onClose()
 
 > **onClose**(`handler`, `opt?`): `this`
-
-Defined in: [src/base/dialogs.tsx:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L319)
 
 Subscribes to the dialog close event.
 
@@ -295,8 +267,6 @@ The dialog instance for chaining.
 
 > **onOpen**(`handler`, `opt?`): `this`
 
-Defined in: [src/base/dialogs.tsx:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L375)
-
 Subscribes to the dialog open event.
 
 #### Parameters
@@ -335,8 +305,6 @@ The dialog instance for chaining.
 
 > **open**(): `Dialog`
 
-Defined in: [src/base/dialogs.tsx:427](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L427)
-
 Opens the dialog.
 
 #### Returns
@@ -354,8 +322,6 @@ Dispatches the provider-specific show command (`openPanel`, `jQuery.dialog("open
 ### subtitle()
 
 > **subtitle**(`value`): `this`
-
-Defined in: [src/base/dialogs.tsx:485](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L485)
 
 Sets a short subtitle under the title of the dialog, e.g. whose record it is. It is a `div.subtitle-text` in
 the header, after its other contents, which the themes show on a line of its own under the title.
@@ -382,8 +348,6 @@ The dialog instance for chaining.
 
 > **title**(): `string`
 
-Defined in: [src/base/dialogs.tsx:457](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L457)
-
 Gets the current title text of the dialog.
 
 ##### Returns
@@ -395,8 +359,6 @@ The header title text, or `undefined` when the dialog has no header.
 #### Call Signature
 
 > **title**(`value`): `this`
-
-Defined in: [src/base/dialogs.tsx:463](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L463)
 
 Sets the title text of the dialog.
 
@@ -420,8 +382,6 @@ The dialog instance for chaining.
 
 > `static` **getInstance**(`el`): `Dialog`
 
-Defined in: [src/base/dialogs.tsx:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L249)
-
 Gets the dialog instance for the specified element.
 
 #### Parameters
@@ -443,8 +403,6 @@ The dialog instance, or null if the element is not a dialog.
 ### onClose()
 
 > `static` **onClose**(`el`, `handler`, `opt?`): `void`
-
-Defined in: [src/base/dialogs.tsx:343](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L343)
 
 Static helper that subscribes to the close event for a dialog element that may not yet be instantiated.
 
@@ -487,8 +445,6 @@ Auto-remove after first invocation. Defaults to `true` unless `before` is `true`
 ### onOpen()
 
 > `static` **onOpen**(`el`, `handler`, `opt?`): `void`
-
-Defined in: [src/base/dialogs.tsx:398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L398)
 
 Static helper that subscribes to the open event for a dialog element that may not yet be instantiated.
 

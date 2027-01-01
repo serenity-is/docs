@@ -4,7 +4,7 @@
 
 > `const` **htmlEditorIcons**: `object`
 
-Defined in: [src/base/icons.ts:418](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L418)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 The CSS classes of the icons of the toolbar of the HTML content editor (`HtmlContentEditor` with Tiptap), which
 are read when a toolbar is rendered, so an application can replace them in its script initialization.

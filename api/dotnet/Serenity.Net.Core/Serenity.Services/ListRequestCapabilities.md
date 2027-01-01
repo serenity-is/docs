@@ -45,4 +45,4 @@ public enum ListRequestCapabilities
 
 ## See Also
 
-* **Source:** *[ListRequestCapabilities.cs](https://github.com/serenity-is/Serenity/blob/fe192008ef3eb7ca797fe26e985938f11d067e66/src/core/ComponentModel/Services/ListRequestCapabilities.cs)*
+* **Source:** *[ListRequestCapabilities.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Services/ListRequestCapabilities.cs)*

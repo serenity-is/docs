@@ -4,7 +4,7 @@
 
 > **toSingleLine**(`str`): `string`
 
-Defined in: [src/compat/strings-compat.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L65)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Collapses a string to a single line by replacing CR/LF and LF with spaces and trimming the result.
 

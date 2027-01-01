@@ -4,7 +4,7 @@
 
 > **turkishLocaleCompare**: (`a`, `b`) => `number` = `Culture.stringCompare`
 
-Defined in: [src/compat/formatting-compat.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L37)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Legacy alias for [Culture.stringCompare](../interfaces/Locale.md#stringcompare).
 

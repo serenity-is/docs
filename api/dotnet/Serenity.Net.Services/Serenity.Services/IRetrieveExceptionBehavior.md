@@ -19,4 +19,4 @@ All behaviors implementing this interface are called in order when a retrieve fa
 
 ## See Also
 
-* **Source:** *[IRetrieveExceptionBehavior.cs](https://github.com/serenity-is/Serenity/blob/82aa994c6b620f5437843f746972a159894edd63/src/services/RequestHandlers/Retrieve/IRetrieveExceptionBehavior.cs)*
+* **Source:** *[IRetrieveExceptionBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Retrieve/IRetrieveExceptionBehavior.cs)*

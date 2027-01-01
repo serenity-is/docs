@@ -4,7 +4,7 @@
 
 > **invokeDisposingListeners**(`node`, `opt?`): `void`
 
-Defined in: [src/disposing-listener.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts#L55)
+Defined in: [src/disposing-listener.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts)
 
 Synchronously invokes all disposing listeners registered for `node` and
 removes the internal `disposing` DOM listener from the target.

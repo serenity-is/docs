@@ -4,4 +4,4 @@
 
 > `const` **PagerTexts**: *typeof* `Pager` = `textsProxy.Controls.Pager`
 
-Defined in: [src/base/texts/webtexts.ts:346](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L346)
+Defined in: [src/base/texts/webtexts.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts)

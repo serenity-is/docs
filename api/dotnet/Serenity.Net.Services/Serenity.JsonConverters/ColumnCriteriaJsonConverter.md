@@ -21,4 +21,4 @@ The names of the fields are not checked here, so use it only for a request whose
 ## See Also
 
 * class [CriteriaJsonConverter](./CriteriaJsonConverter.md)
-* **Source:** *[ColumnCriteriaJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/4afbcf70fd221c23f466a52f1ee9e16cd1c4245c/src/services/Data/Criteria/ColumnCriteriaJsonConverter.cs)*
+* **Source:** *[ColumnCriteriaJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/ColumnCriteriaJsonConverter.cs)*

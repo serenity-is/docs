@@ -24,4 +24,4 @@ public class SmtpSettings
 
 ## See Also
 
-* **Source:** *[SmtpSettings.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/common-features/src/extensions/Modules/EmailSender/SmtpSettings.cs)*
+* **Source:** *[SmtpSettings.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EmailSender/SmtpSettings.cs)*

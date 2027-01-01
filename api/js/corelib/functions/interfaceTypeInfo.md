@@ -4,7 +4,7 @@
 
 > **interfaceTypeInfo**\<`TypeName`\>(`typeName`, `intf?`): [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/base/system.ts:836](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L836)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Creates [InterfaceTypeInfo](../type-aliases/InterfaceTypeInfo.md) for an interface.
 

@@ -20,4 +20,4 @@ public class ComparerAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[ComparerAttribute.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Data/Mapping/ComparerAttribute.cs)*
+* **Source:** *[ComparerAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/ComparerAttribute.cs)*

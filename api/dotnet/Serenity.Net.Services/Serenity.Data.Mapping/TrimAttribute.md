@@ -31,4 +31,4 @@ public class TrimAttribute : BaseExpressionAttribute
 ## See Also
 
 * class [BaseExpressionAttribute](./BaseExpressionAttribute.md)
-* **Source:** *[TrimAttribute.cs](https://github.com/serenity-is/Serenity/blob/eaaebc4b685161ea47e51b8979fe43bce614b5aa/src/services/Data/Mapping/TrimAttribute.cs)*
+* **Source:** *[TrimAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/TrimAttribute.cs)*

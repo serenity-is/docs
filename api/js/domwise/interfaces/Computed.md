@@ -2,7 +2,7 @@
 
 # Interface: Computed\<T\>
 
-Defined in: [types/basic-types.d.ts:112](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L112)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A read-only (computed) signal.
 
@@ -26,8 +26,6 @@ The type of the computed value.
 
 > **get** **value**(): `T`
 
-Defined in: [types/basic-types.d.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L86)
-
 Current value; reading may track a dependency when inside an effect/computed.
 
 ##### Returns
@@ -43,8 +41,6 @@ Current value; reading may track a dependency when inside an effect/computed.
 ### peek()
 
 > **peek**(): `T`
-
-Defined in: [types/basic-types.d.ts:91](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L91)
 
 Returns the current value without creating a dependency.
 
@@ -63,8 +59,6 @@ The current value.
 ### subscribe()
 
 > **subscribe**(`fn`): [`EffectDisposer`](../type-aliases/EffectDisposer.md)
-
-Defined in: [types/basic-types.d.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L97)
 
 Subscribes to value changes.
 

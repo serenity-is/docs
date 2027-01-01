@@ -4,7 +4,7 @@
 
 > **initialize**(`tabs`, `activeChange`): [`Fluent`](../../../../interfaces/Fluent.md)\<`HTMLElement`\>
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L200)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Initializes a tabs control, using jQuery UI tabs if available, otherwise
 emulating them with Bootstrap.

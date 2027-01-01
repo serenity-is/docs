@@ -4,7 +4,7 @@
 
 > **parseInteger**(`s`): `number`
 
-Defined in: [src/base/formatting.ts:590](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L590)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Parses a string as an integer using [Culture](../variables/Culture.md) grouping rules.
 

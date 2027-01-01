@@ -20,4 +20,4 @@ public static class ColumnPickerDialogTexts
 
 ## See Also
 
-* **Source:** *[ColumnPickerDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/a3b102a9a9d615e3c626ca1c7278b4cabae35dcf/src/web/texts/ColumnPickerDialogTexts.cs)*
+* **Source:** *[ColumnPickerDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/ColumnPickerDialogTexts.cs)*

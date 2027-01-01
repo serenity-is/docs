@@ -4,7 +4,7 @@
 
 > **notifySuccess**(`message`, `title?`, `options?`): `void`
 
-Defined in: [src/base/notify.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts#L100)
+Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 
 Shows a success toast notification.
 

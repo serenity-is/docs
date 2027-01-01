@@ -4,7 +4,7 @@
 
 > `const` **batch**: \<`T`\>(`fn`) => `T` = `signals.batch`
 
-Defined in: [src/signals.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts#L72)
+Defined in: [src/signals.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signals.ts)
 
 Batches multiple signal updates into a single notification.
 Re-exported from `@preact/signals-core`.

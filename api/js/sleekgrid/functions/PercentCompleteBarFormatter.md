@@ -4,7 +4,7 @@
 
 > **PercentCompleteBarFormatter**(`ctx`): [`FormatterResult`](../type-aliases/FormatterResult.md)
 
-Defined in: [src/formatters/formatters.ts:28](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/formatters.ts#L28)
+Defined in: [src/formatters/formatters.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/formatters.ts)
 
 Renders a numeric percent value as a horizontal bar whose color varies by
 threshold (red < 30, silver < 70, green otherwise).

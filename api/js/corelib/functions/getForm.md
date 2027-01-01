@@ -4,7 +4,7 @@
 
 > **getForm**(`key`): [`PropertyItem`](../interfaces/PropertyItem.md)[]
 
-Defined in: [src/compat/scriptdata-compat.ts:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L139)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Synchronously retrieves form metadata for a key.
 Compat shim for `getForm`; delegates to `getFormData(key).items`.

@@ -15,4 +15,4 @@ public static class TreeOrdering
 
 ## See Also
 
-* **Source:** *[TreeOrdering.cs](https://github.com/serenity-is/Serenity/blob/972801dabcdb25b576c5adc37acf9cc29e198721/src/services/RequestHandlers/Helpers/TreeOrdering.cs)*
+* **Source:** *[TreeOrdering.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Helpers/TreeOrdering.cs)*

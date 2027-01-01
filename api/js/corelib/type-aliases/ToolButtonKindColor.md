@@ -4,6 +4,6 @@
 
 > **ToolButtonKindColor** = `Exclude`\<[`UtilityColor`](UtilityColor.md), `"muted"` \| `"white"`\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L105)
+Defined in: [src/ui/widgets/toolbar.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx)
 
 The theme colors of [ToolButtonKind](ToolButtonKind.md).

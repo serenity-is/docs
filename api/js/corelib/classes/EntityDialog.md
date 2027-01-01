@@ -2,7 +2,7 @@
 
 # Class: EntityDialog\<TItem, P\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L119)
+Defined in: [src/ui/dialogs/entitydialog.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx)
 
 Base dialog for editing entities, integrating property grids, save/delete
 operations, localization, and toolbar buttons.
@@ -36,8 +36,6 @@ Widget props type.
 
 > **new EntityDialog**\<`TItem`, `P`\>(`props?`): `EntityDialog`\<`TItem`, `P`\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:413](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L413)
-
 Creates an entity dialog and loads property items.
 
 #### Parameters
@@ -62,15 +60,11 @@ Widget props forwarded to the base dialog.
 
 > `protected` **applyChangesButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:380](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L380)
-
 ***
 
 ### autoDisposeWindow
 
 > `protected` **autoDisposeWindow**: `boolean`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L35)
 
 Whether the options of the dialog ask for its window to be disposed when it is closed.
 
@@ -84,23 +78,17 @@ Whether the options of the dialog ask for its window to be disposed when it is c
 
 > `protected` **cloneButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:395](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L395)
-
 ***
 
 ### deleteButton
 
 > `protected` **deleteButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:393](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L393)
-
 ***
 
 ### dialog
 
 > `protected` **dialog**: [`Dialog`](Dialog.md)
-
-Defined in: [src/ui/dialogs/basedialog.tsx:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L27)
 
 #### Inherited from
 
@@ -111,8 +99,6 @@ Defined in: [src/ui/dialogs/basedialog.tsx:27](https://github.com/serenity-is/se
 ### domNode
 
 > `readonly` **domNode**: `HTMLElement`
-
-Defined in: [src/ui/widgets/widget.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L98)
 
 The DOM node this widget is bound to.
 
@@ -126,23 +112,17 @@ The DOM node this widget is bound to.
 
 > `protected` **editButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:396](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L396)
-
 ***
 
 ### editClicked
 
 > `protected` **editClicked**: `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2202)
-
 ***
 
 ### footerTools
 
 > `protected` **footerTools**: `HTMLElement`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:307](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L307)
 
 The buttons of the toolbar whose `placement` is `footer`, which go into the footer of the dialog.
 
@@ -156,8 +136,6 @@ The buttons of the toolbar whose `placement` is `footer`, which go into the foot
 
 > `readonly` **idPrefix**: `string`
 
-Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
-
 The id prefix used for this widget's child element ids.
 
 #### Inherited from
@@ -170,23 +148,17 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **localizer**: [`EntityLocalizer`](EntityLocalizer.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L398)
-
 ***
 
 ### localizerButton
 
 > `protected` **localizerButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:399](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L399)
-
 ***
 
 ### onAfterInit
 
 > `readonly` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DialogEvent`](../interfaces/DialogEvent.md)\>
-
-Defined in: [src/ui/dialogs/basedialog.tsx:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L38)
 
 Raised after this dialog is initialized.
 
@@ -200,8 +172,6 @@ Raised after this dialog is initialized.
 
 > `readonly` **onAfterLoadEntity**: [`PubSub`](PubSub.md)\<[`EntityDialogEvent`](../interfaces/EntityDialogEvent.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:407](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L407)
-
 Raised after this dialog loads an entity.
 
 ***
@@ -209,8 +179,6 @@ Raised after this dialog loads an entity.
 ### options
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
 
 The widget's options/props.
 
@@ -224,15 +192,11 @@ The widget's options/props.
 
 > `protected` **propertyGrid**: [`PropertyGrid`](PropertyGrid.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L126)
-
 ***
 
 ### propertyItemsData
 
 > `protected` **propertyItemsData**: [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L125)
 
 ***
 
@@ -240,15 +204,11 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:125](https://github.com/serenity-is
 
 > `protected` **saveAndCloseButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:379](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L379)
-
 ***
 
 ### saveAndNewButton
 
 > `protected` **saveAndNewButton**: [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L381)
 
 ***
 
@@ -256,15 +216,11 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:381](https://github.com/serenity-is
 
 > `protected` **saveAndNextButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L382)
-
 ***
 
 ### sidePane
 
 > `protected` **sidePane**: `HTMLElement`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L381)
 
 The pane beside the form, `aside.s-dialog-side-pane`, if [getSidePane](#getsidepane) returned one.
 
@@ -278,8 +234,6 @@ The pane beside the form, `aside.s-dialog-side-pane`, if [getSidePane](#getsidep
 
 > `protected` **tabs**: [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
 
-Defined in: [src/ui/dialogs/basedialog.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L24)
-
 #### Inherited from
 
 [`BaseDialog`](BaseDialog.md).[`tabs`](BaseDialog.md#tabs)
@@ -289,8 +243,6 @@ Defined in: [src/ui/dialogs/basedialog.tsx:24](https://github.com/serenity-is/se
 ### toolbar
 
 > `protected` **toolbar**: [`Toolbar`](Toolbar.md)
-
-Defined in: [src/ui/dialogs/basedialog.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L25)
 
 #### Inherited from
 
@@ -302,15 +254,11 @@ Defined in: [src/ui/dialogs/basedialog.tsx:25](https://github.com/serenity-is/se
 
 > `protected` **undeleteButton**: [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:394](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L394)
-
 ***
 
 ### uniqueName
 
 > `readonly` **uniqueName**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
 
 A unique name for this widget instance, used for event namespacing.
 
@@ -324,8 +272,6 @@ A unique name for this widget instance, used for event namespacing.
 
 > `protected` **validator**: `any`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L26)
-
 #### Inherited from
 
 [`BaseDialog`](BaseDialog.md).[`validator`](BaseDialog.md#validator)
@@ -335,8 +281,6 @@ Defined in: [src/ui/dialogs/basedialog.tsx:26](https://github.com/serenity-is/se
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L120)
 
 #### Implementation of
 
@@ -352,8 +296,6 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:120](https://github.com/serenity-is
 
 > `static` **defaultDeferInit**: `boolean` = `false`
 
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
-
 Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
 [deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
 default. An application whose widgets are written for deferred
@@ -368,8 +310,6 @@ initialization turns it on in its script init, before any widget is created.
 ### defaultOptions
 
 > `readonly` `static` **defaultOptions**: `object`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L133)
 
 Settings for all entity dialogs, which an application sets in its script initialization. They are not merged
 into the options of a dialog: each dialog reads them when it needs them. A dialog changes one for itself by
@@ -465,8 +405,6 @@ it on with a handler that can leave some dialogs out.
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
-
 #### Inherited from
 
 [`BaseDialog`](BaseDialog.md).[`isComponent`](BaseDialog.md#iscomponent)
@@ -476,8 +414,6 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 ### onAfterInit
 
 > `readonly` `static` **onAfterInit**: [`PubSub`](PubSub.md)\<[`DialogEvent`](../interfaces/DialogEvent.md)\>
-
-Defined in: [src/ui/dialogs/basedialog.tsx:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L33)
 
 Static event raised after any dialog is initialized, e.g. when the form, the tabs and the toolbar of an entity
 dialog are there, for a feature that adds a tab or a button to some dialogs, e.g. a help or an assistant.
@@ -492,8 +428,6 @@ dialog are there, for a feature that adds a tab or a button to some dialogs, e.g
 
 > `readonly` `static` **onAfterLoadEntity**: [`PubSub`](PubSub.md)\<[`EntityDialogEvent`](../interfaces/EntityDialogEvent.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:405](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L405)
-
 Static event raised after any entity dialog loads an entity, a new one or one by its id, once the dialog has
 updated its interface for it.
 
@@ -504,8 +438,6 @@ updated its interface for it.
 #### Get Signature
 
 > **get** **dialogTitle**(): `string`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:480](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L480)
 
 Returns the current dialog title.
 
@@ -518,8 +450,6 @@ The dialog title.
 #### Set Signature
 
 > **set** **dialogTitle**(`value`): `void`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:488](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L488)
 
 Sets the dialog title: a text, or an element or fragment, e.g. a text with a badge after it, whose text is
 what the getter returns.
@@ -546,8 +476,6 @@ what the getter returns.
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
-
 Returns a Fluent(this.domNode) object
 
 ##### Returns
@@ -566,8 +494,6 @@ Returns a Fluent(this.domNode) object
 
 > **get** **entity**(): `TItem`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:542](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L542)
-
 Returns the current entity.
 
 ##### Returns
@@ -579,8 +505,6 @@ The entity.
 #### Set Signature
 
 > **set** **entity**(`value`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:547](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L547)
 
 Sets the current entity.
 
@@ -602,8 +526,6 @@ Sets the current entity.
 
 > **get** **entityId**(): `any`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:560](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L560)
-
 Returns the current entity id.
 
 ##### Returns
@@ -615,8 +537,6 @@ The entity id.
 #### Set Signature
 
 > **set** **entityId**(`value`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:565](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L565)
 
 Sets the current entity id.
 
@@ -638,8 +558,6 @@ Sets the current entity id.
 
 > **get** **entityType**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:456](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L456)
-
 The entity type of the dialog, e.g. "Northwind.Order", which is the class name of the dialog without its root
 namespace and "Dialog" suffix, unless the dialog gives another one.
 
@@ -654,8 +572,6 @@ namespace and "Dialog" suffix, unless the dialog gives another one.
 #### Get Signature
 
 > **get** `protected` **initialized**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
 
 Whether the widget is initialized: always for one that initializes in its constructor, and for one that
 defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
@@ -676,8 +592,6 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **navigationSource**(): [`RecordNavigationSource`](../interfaces/RecordNavigationSource.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L233)
-
 The list of records the dialog steps through with its previous and next record buttons, e.g. the grid or the
 view it was opened from. An entity grid sets itself for the dialogs it opens, unless one is set already; null
 for a dialog without these buttons. See also `useRecordNavigation`.
@@ -689,8 +603,6 @@ for a dialog without these buttons. See also `useRecordNavigation`.
 #### Set Signature
 
 > **set** **navigationSource**(`value`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:237](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L237)
 
 ##### Parameters
 
@@ -710,8 +622,6 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:237](https://github.com/serenity-is
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
-
 Returns the widget's props/options.
 
 ##### Returns
@@ -730,8 +640,6 @@ Returns the widget's props/options.
 
 > **get** **readOnly**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2093](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2093)
-
 Whether the dialog is in read-only mode.
 
 ##### Returns
@@ -741,8 +649,6 @@ Whether the dialog is in read-only mode.
 #### Set Signature
 
 > **set** **readOnly**(`value`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2098](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2098)
 
 Sets whether the dialog is in read-only mode.
 
@@ -764,8 +670,6 @@ Sets whether the dialog is in read-only mode.
 
 > **get** `protected` **usesDeferredInit**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
-
 Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
 
 ##### Returns
@@ -784,8 +688,6 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** `static` **defaultLanguageList**(): `string`[][]
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2244](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2244)
-
 Returns the default language list for localization.
 
 ##### Returns
@@ -797,8 +699,6 @@ The default language list.
 #### Set Signature
 
 > **set** `static` **defaultLanguageList**(`value`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2249)
 
 Sets the default language list for localization.
 
@@ -818,8 +718,6 @@ Sets the default language list for localization.
 
 > `protected` **addCssClass**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L127)
-
 Hook for subclasses to add CSS classes; the class goes to the dialog/modal/panel element.
 
 #### Returns
@@ -835,8 +733,6 @@ Hook for subclasses to add CSS classes; the class goes to the dialog/modal/panel
 ### addUnsavedChangesCheck()
 
 > **addUnsavedChangesCheck**(`check`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1039](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1039)
 
 Adds a check of something that is edited in the dialog outside its form and saved on its own, e.g. a note that
 is being written in a tab: while it returns true, the dialog has unsaved changes, see `hasUnsavedChanges`, also
@@ -862,8 +758,6 @@ Returns whether there is something that would be lost.
 #### Call Signature
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -894,8 +788,6 @@ A unique name for the rule, or the rule function when
 #### Call Signature
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -929,8 +821,6 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:478](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L478)
-
 Hook invoked after the dialog is initialized, which may be async in a dialog that defers its initialization, see
 [Widget.isDeferredInit](Widget.md#isdeferredinit).
 
@@ -944,8 +834,6 @@ Hook invoked after the dialog is initialized, which may be async in a dialog tha
 
 > `protected` **afterLoadEntity**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1219)
-
 Hook invoked after loading an entity; updates the interface and title.
 
 #### Returns
@@ -957,8 +845,6 @@ Hook invoked after loading an entity; updates the interface and title.
 ### afterRender()
 
 > `protected` **afterRender**(`callback`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
 
 Queues a callback to run after the widget's contents are rendered.
 
@@ -984,8 +870,6 @@ The callback to run after rendering.
 
 > **arrange**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:437](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L437)
-
 Triggers layout on all elements that require it.
 
 #### Returns
@@ -1001,8 +885,6 @@ Triggers layout on all elements that require it.
 ### beforeLoadEntity()
 
 > `protected` **beforeLoadEntity**(`entity`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1212)
 
 Hook invoked before loading an entity; clears localization state.
 
@@ -1023,8 +905,6 @@ The entity being loaded.
 ### byId()
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -1058,8 +938,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > `protected` **canSaveAndNew**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1681](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1681)
-
 Whether the dialog offers "Save & New" for a new record, in the split save button. Override to return false
 for a dialog whose new records can't be started by the dialog alone, e.g. one that is opened with values
 that change from one record to the next.
@@ -1074,8 +952,6 @@ that change from one record to the next.
 
 > `protected` **canSaveAndNext**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1799](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1799)
-
 Whether the dialog offers "Save & Next" in the split save button, which saves its record and loads the next
 one of its `navigationSource`: while it edits a record that has one after it there. Override to return false
 for a dialog that should not have it.
@@ -1089,8 +965,6 @@ for a dialog that should not have it.
 ### change()
 
 > **change**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
 
 Registers a `change` handler on the widget's DOM node.
 
@@ -1115,8 +989,6 @@ The change event handler.
 ### changeSelect2()
 
 > **changeSelect2**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -1143,8 +1015,6 @@ The change event handler.
 
 > `protected` **commitEdits**(): `Promise`\<`boolean`\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1473](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1473)
-
 Commits pending edits in the property grid.
 
 #### Returns
@@ -1158,8 +1028,6 @@ True when the commit succeeds.
 ### deferredInit()
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:425](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L425)
 
 Initializes a dialog that defers its initialization (see [Widget.isDeferredInit](Widget.md#isdeferredinit)): its form and localizer, with the
 property items it loads asynchronously, and then [afterInit](#afterinit), either of which may be async.
@@ -1177,8 +1045,6 @@ property items it loads asynchronously, and then [afterInit](#afterinit), either
 ### deleteHandler()
 
 > `protected` **deleteHandler**(`options`, `callback`): `PromiseLike`\<[`DeleteResponse`](../interfaces/DeleteResponse.md)\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L697)
 
 Executes the delete service call.
 
@@ -1208,8 +1074,6 @@ A promise resolving to the delete response.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:518](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L518)
-
 Cleans up the property grid, localizer, and toolbar buttons.
 
 #### Returns
@@ -1225,8 +1089,6 @@ Cleans up the property grid, localizer, and toolbar buttons.
 ### dialogClose()
 
 > **dialogClose**(`result?`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1140)
 
 Closes the dialog with the given result.
 
@@ -1252,8 +1114,6 @@ The close result.
 
 > **dialogOpen**(`asPanel?`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L223)
-
 Opens the dialog, optionally as a panel.
 
 #### Parameters
@@ -1278,8 +1138,6 @@ When true, opens as a panel instead of a modal dialog.
 
 > `protected` **doDelete**(`callback`): `PromiseLike`\<[`DeleteResponse`](../interfaces/DeleteResponse.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:714](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L714)
-
 Deletes the current entity.
 
 #### Parameters
@@ -1301,8 +1159,6 @@ A promise resolving to the delete response.
 ### findById()
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -1336,8 +1192,6 @@ The matching element, or null if not found.
 
 > `protected` **get\_entityId**(): `any`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:552](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L552)
-
 #### Returns
 
 `any`
@@ -1351,8 +1205,6 @@ use entityId
 ### get\_readOnly()
 
 > **get\_readOnly**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2106)
 
 Returns whether the dialog is in read-only mode.
 
@@ -1372,8 +1224,6 @@ True when read-only.
 
 > `protected` **getApplyChangesPlacement**(): `"toolbar"` \| `"hint"`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1672](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1672)
-
 Where the dialog has its apply changes button when it places its buttons in its footer and title bar, see
 `EntityDialog.defaultOptions.applyChangesPlacement`, which a dialog can override for itself.
 
@@ -1386,8 +1236,6 @@ Where the dialog has its apply changes button when it places its buttons in its 
 ### getCloningEntity()
 
 > `protected` **getCloningEntity**(): `TItem`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1986](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1986)
 
 Returns a clone of the current entity with identity and state fields removed. The fields of the upload editors
 are left out, too, as their files belong to the current entity, and only new uploads are accepted for another one.
@@ -1404,8 +1252,6 @@ The cloning entity.
 
 > `protected` **getConcurrencyVersionProperty**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L870)
-
 Returns the concurrency version property for the entity, if any.
 
 #### Returns
@@ -1420,8 +1266,6 @@ The concurrency version property name.
 
 > `protected` **getCreateServiceMethod**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1493](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1493)
-
 Returns the create service method name.
 
 #### Returns
@@ -1435,8 +1279,6 @@ The service method.
 ### getCssClass()
 
 > `protected` **getCssClass**(): `string`
-
-Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
 
 Returns the CSS class(es) applied to the widget's DOM node.
 
@@ -1455,8 +1297,6 @@ The space-separated CSS class string.
 ### getCustomAttribute()
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -1496,8 +1336,6 @@ The matching attribute, or null.
 
 > `protected` **getDeleteOptions**(`callback`): [`ServiceOptions`](../interfaces/ServiceOptions.md)\<[`DeleteResponse`](../interfaces/DeleteResponse.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:672](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L672)
-
 Returns the options for the delete service call.
 
 #### Parameters
@@ -1520,8 +1358,6 @@ Service options.
 
 > `protected` **getDeletePermission**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2146)
-
 Returns the delete permission for the entity.
 
 #### Returns
@@ -1535,8 +1371,6 @@ The delete permission, or undefined.
 ### getDeleteRequest()
 
 > `protected` **getDeleteRequest**(): [`DeleteRequest`](../interfaces/DeleteRequest.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:661](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L661)
 
 Returns the delete request for the current entity.
 
@@ -1552,8 +1386,6 @@ The delete request.
 
 > `protected` **getDeleteServiceMethod**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:705](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L705)
-
 Returns the delete service method name.
 
 #### Returns
@@ -1567,8 +1399,6 @@ The service method.
 ### getDialogButtons()
 
 > `protected` **getDialogButtons**(): [`DialogButton`](../interfaces/DialogButton.md)[]
-
-Defined in: [src/ui/dialogs/basedialog.tsx:464](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L464)
 
 Returns the dialog buttons for this dialog.
 
@@ -1588,8 +1418,6 @@ Dialog button definitions.
 
 > `protected` **getDialogOptions**(): [`DialogOptions`](../interfaces/DialogOptions.md)
 
-Defined in: [src/ui/dialogs/basedialog.tsx:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L160)
-
 Returns the options used to create the underlying dialog.
 
 #### Returns
@@ -1608,8 +1436,6 @@ Dialog options.
 
 > `protected` **getEntityNameFieldValue**(): `any`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:573](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L573)
-
 Returns the value of the entity name field.
 
 #### Returns
@@ -1623,8 +1449,6 @@ The name field value.
 ### getEntitySingular()
 
 > `protected` **getEntitySingular**(): `string`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:807](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L807)
 
 Returns the localized singular name for the entity.
 
@@ -1640,8 +1464,6 @@ The entity singular name.
 
 > `protected` **getEntitySubtitle**(): [`RenderableContent`](../type-aliases/RenderableContent.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:602](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L602)
-
 Returns the subtitle shown under the title of the dialog, e.g. whose record it is. None by default.
 
 #### Returns
@@ -1655,8 +1477,6 @@ The subtitle, or null for none.
 ### getEntityTitle()
 
 > `protected` **getEntityTitle**(): [`RenderableContent`](../type-aliases/RenderableContent.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:581](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L581)
 
 Returns the title for the dialog based on the current mode.
 
@@ -1672,8 +1492,6 @@ The dialog title.
 
 > `protected` **getEntityType**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:740](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L740)
-
 Returns the entity type name derived from the dialog class name.
 
 #### Returns
@@ -1688,8 +1506,6 @@ The entity type.
 
 > `protected` **getFormKey**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:765](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L765)
-
 Returns the form key used to load property items.
 
 #### Returns
@@ -1703,8 +1519,6 @@ The form key.
 ### getGridField()
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
 
 Returns the closest `.field` element containing the widget's DOM node.
 
@@ -1724,8 +1538,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getIdProperty**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:837](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L837)
-
 Returns the id property for the entity.
 
 #### Returns
@@ -1739,8 +1551,6 @@ The id property name.
 ### getInitialDialogTitle()
 
 > `protected` **getInitialDialogTitle**(): `string`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:135](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L135)
 
 Returns the initial dialog title.
 
@@ -1760,8 +1570,6 @@ The initial title text.
 
 > `protected` **getInsertPermission**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2130)
-
 Returns the insert permission for the entity.
 
 #### Returns
@@ -1775,8 +1583,6 @@ The insert permission, or undefined.
 ### getIsActiveProperty()
 
 > `protected` **getIsActiveProperty**(): `string`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:854](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L854)
 
 Returns the is-active property for the entity.
 
@@ -1792,8 +1598,6 @@ The is-active property name.
 
 > `protected` **getIsDeletedProperty**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:862](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L862)
-
 #### Returns
 
 `string`
@@ -1803,8 +1607,6 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:862](https://github.com/serenity-is
 ### getLanguages()
 
 > `protected` **getLanguages**(): [`LanguageList`](../type-aliases/LanguageList.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1378](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1378)
 
 Returns the list of languages for localization.
 
@@ -1819,8 +1621,6 @@ The language list.
 ### getLoadByIdOptions()
 
 > `protected` **getLoadByIdOptions**(`id`, `callback`): [`ServiceOptions`](../interfaces/ServiceOptions.md)\<[`RetrieveResponse`](../interfaces/RetrieveResponse.md)\<`TItem`\>\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1260](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1260)
 
 Returns the options for the retrieve service call.
 
@@ -1850,8 +1650,6 @@ Service options.
 
 > `protected` **getLoadByIdRequest**(`id`): [`RetrieveRequest`](../interfaces/RetrieveRequest.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1278](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1278)
-
 Returns the retrieve request for an entity id.
 
 #### Parameters
@@ -1874,8 +1672,6 @@ The retrieve request.
 
 > `protected` **getLocalizerOptions**(): [`EntityLocalizerOptions`](../interfaces/EntityLocalizerOptions.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1346](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1346)
-
 Returns the options for the entity localizer.
 
 #### Returns
@@ -1889,8 +1685,6 @@ Localizer options.
 ### getLocalTextDbPrefix()
 
 > `protected` **getLocalTextDbPrefix**(): `string`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:778](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L778)
 
 Returns the local text database prefix for this dialog.
 
@@ -1906,8 +1700,6 @@ The local text db prefix.
 
 > `protected` **getLocalTextPrefix**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:794](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L794)
-
 Returns the local text prefix for this dialog.
 
 #### Returns
@@ -1922,8 +1714,6 @@ The local text prefix.
 
 > `protected` **getNameProperty**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:820](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L820)
-
 Returns the name property for the entity.
 
 #### Returns
@@ -1937,8 +1727,6 @@ The name property name.
 ### getPreferPanel()
 
 > `protected` **getPreferPanel**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:491](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L491)
 
 Whether the dialog opens as a panel when the one that opens it doesn't tell. A small form opens as a modal dialog,
 unless the class asks for a panel itself, see `EntityDialog.defaultOptions.smallFormFields`.
@@ -1957,8 +1745,6 @@ unless the class asks for a panel itself, see `EntityDialog.defaultOptions.small
 
 > `protected` **getPropertyGridOptions**(): [`PropertyGridOptions`](../interfaces/PropertyGridOptions.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1456](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1456)
-
 Returns the options for the property grid.
 
 #### Returns
@@ -1972,8 +1758,6 @@ Property grid options.
 ### getPropertyItems()
 
 > `protected` **getPropertyItems**(): [`PropertyItem`](../interfaces/PropertyItem.md)[]
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1409](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1409)
 
 Returns the property items for this dialog.
 
@@ -1989,8 +1773,6 @@ The property items.
 
 > `protected` **getPropertyItemsData**(): [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1417](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1417)
-
 Loads the property items data, either from script data or local items.
 
 #### Returns
@@ -2004,8 +1786,6 @@ The property items data.
 ### getPropertyItemsDataAsync()
 
 > `protected` **getPropertyItemsDataAsync**(): `Promise`\<[`PropertyItemsData`](../interfaces/PropertyItemsData.md)\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1438](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1438)
 
 Asynchronously loads the property items data, which a dialog that defers its initialization uses. A subclass that
 gives its items by overriding only the sync [getPropertyItemsData](#getpropertyitemsdata), or [getPropertyItems](#getpropertyitems) without a
@@ -2023,8 +1803,6 @@ A promise resolving to the property items data.
 
 > `protected` **getRecordNavigationButton**(): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:341](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L341)
-
 Returns the button with the previous and next record buttons of the dialog, a `stepper` with where its record
 is in its `navigationSource` between them, e.g. "3 of 120". It is shown while the record is in a list of more
 than one. Like the other buttons of a dialog with its toolbar in its title bar, it is in the actions menu in a
@@ -2040,8 +1818,6 @@ narrow one; a dialog can return it with `inActionsMenu: false` to keep it there,
 
 > `protected` **getRecordPosition**(): [`RecordPosition`](../interfaces/RecordPosition.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L262)
-
 Returns where the record of the dialog is in its `navigationSource`; null when it has none, does not use it,
 or has no record that is in it, e.g. a new one. A record that was in it and is not any more, e.g. as it does not
 match the filters of the grid after a save, has an index of -1, and can still be stepped from.
@@ -2055,8 +1831,6 @@ match the filters of the grid after a save, has an index of -1, and can still be
 ### getRetrieveServiceMethod()
 
 > `protected` **getRetrieveServiceMethod**(): `string`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1295)
 
 Returns the retrieve service method name.
 
@@ -2072,8 +1846,6 @@ The service method.
 
 > `protected` **getRowDefinition**(): [`IRowDefinition`](../interfaces/IRowDefinition.md)
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:730](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L730)
-
 Returns the row definition for this dialog.
 
 #### Returns
@@ -2088,8 +1860,6 @@ The row definition, or null.
 
 > `protected` **getSaveAndNewEntity**(): `TItem`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1689](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1689)
-
 Returns the entity "Save & New" loads after saving: a copy of what the dialog was opened with for its new
 record, e.g. the ID of its master record, so the next one starts the same way.
 
@@ -2102,8 +1872,6 @@ record, e.g. the ID of its master record, so the next one starts the same way.
 ### getSaveEntity()
 
 > `protected` **getSaveEntity**(): `TItem`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1535](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1535)
 
 Returns the entity populated from the property grid.
 
@@ -2118,8 +1886,6 @@ The saved entity.
 ### getSaveHotkeyHint()
 
 > `protected` **getSaveHotkeyHint**(`hotkey`, `keepsOpen?`): [`RenderableContent`](../type-aliases/RenderableContent.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1813](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1813)
 
 Returns the hint that tells the hotkey that saves beside the buttons in the footer, e.g. "Ctrl S
 to save", for a dialog that has its save button there, see `useButtonPlacement`. It is asked when the
@@ -2152,8 +1918,6 @@ Whether the hotkey keeps the dialog open now, which it does not when only the sa
 
 > `protected` **getSaveOptions**(`callback`, `initiator?`): [`ServiceOptions`](../interfaces/ServiceOptions.md)\<[`SaveResponse`](../interfaces/SaveResponse.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1511](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1511)
-
 Returns the options for the save service call.
 
 #### Parameters
@@ -2182,8 +1946,6 @@ Service options.
 
 > `protected` **getSaveRequest**(): [`SaveRequest`](../interfaces/SaveRequest.md)\<`TItem`\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1562](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1562)
-
 Returns the save request for the current entity.
 
 #### Returns
@@ -2198,8 +1960,6 @@ The save request.
 
 > `protected` **getService**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:876](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L876)
-
 #### Returns
 
 `string`
@@ -2209,8 +1969,6 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:876](https://github.com/serenity-is
 ### getSidePane()
 
 > `protected` **getSidePane**(): `HTMLElement` \| `DocumentFragment` \| `SVGElement` \| `MathMLElement`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:376](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L376)
 
 Returns the content of a pane that is shown beside the form of the dialog, e.g. a summary of the record that
 stays in view while its tabs are switched; null, the default, for a dialog without one. It is called once, when
@@ -2230,8 +1988,6 @@ the dialog is created, so a pane whose content changes returns an element and up
 
 > `protected` **getToolbarButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1697)
-
 Returns the toolbar buttons for the entity dialog.
 
 #### Returns
@@ -2249,8 +2005,6 @@ Tool button definitions.
 ### getUndeleteOptions()
 
 > `protected` **getUndeleteOptions**(`callback?`): [`ServiceOptions`](../interfaces/ServiceOptions.md)\<[`UndeleteResponse`](../interfaces/UndeleteResponse.md)\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2045](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2045)
 
 Returns the options for the undelete service call.
 
@@ -2274,8 +2028,6 @@ Service options.
 
 > `protected` **getUndeletePermission**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2163)
-
 Returns the permission key required to undelete a row.
 
 #### Returns
@@ -2289,8 +2041,6 @@ Undelete permission or undefined.
 ### getUndeleteRequest()
 
 > `protected` **getUndeleteRequest**(): [`UndeleteRequest`](../interfaces/UndeleteRequest.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2036](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2036)
 
 Returns the undelete request for the current entity.
 
@@ -2306,8 +2056,6 @@ The undelete request.
 
 > `protected` **getUndeleteServiceMethod**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2076](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2076)
-
 Returns the undelete service method name.
 
 #### Returns
@@ -2322,8 +2070,6 @@ The service method.
 
 > `protected` **getUnsavedChangesState**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1000](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1000)
-
 Returns what tells the unsaved changes of the dialog: what it would save, as a string, which is compared with
 the one taken when the record was loaded. Override to add what is edited outside the form.
 
@@ -2336,8 +2082,6 @@ the one taken when the record was loaded. Override to add what is edited outside
 ### getUpdatePermission()
 
 > `protected` **getUpdatePermission**(): `string`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2138)
 
 Returns the update permission for the entity.
 
@@ -2353,8 +2097,6 @@ The update permission, or undefined.
 
 > `protected` **getUpdateServiceMethod**(): `string`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1501](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1501)
-
 Returns the update service method name.
 
 #### Returns
@@ -2368,8 +2110,6 @@ The service method.
 ### getValidatorOptions()
 
 > `protected` **getValidatorOptions**(): `any`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:404](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L404)
 
 Returns the validator options for the form.
 
@@ -2389,8 +2129,6 @@ Validator options.
 
 > `protected` **handleResponsive**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:520](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L520)
-
 Handles responsive layout for the dialog.
 
 #### Returns
@@ -2407,8 +2145,6 @@ Handles responsive layout for the dialog.
 
 > `protected` **hasDeletePermission**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2154)
-
 Whether the current user has delete permission.
 
 #### Returns
@@ -2422,8 +2158,6 @@ True when permitted.
 ### hasInsertPermission()
 
 > `protected` **hasInsertPermission**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2180)
 
 Whether the current user has insert permission.
 
@@ -2439,8 +2173,6 @@ True when permitted.
 
 > `protected` **hasSavePermission**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2198)
-
 Whether the current user has save permission (insert or update).
 
 #### Returns
@@ -2454,8 +2186,6 @@ True when permitted.
 ### hasUndeletePermission()
 
 > `protected` **hasUndeletePermission**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2171)
 
 Checks whether the current user may undelete rows.
 
@@ -2471,8 +2201,6 @@ True when undeletion is allowed.
 
 > **hasUnsavedChanges**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1023](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1023)
-
 Whether the dialog has changes that are not saved. It is false for a dialog without the guard, see
 `useUnsavedChangesGuard`, and after a save or a delete until a record is loaded again.
 
@@ -2485,8 +2213,6 @@ Whether the dialog has changes that are not saved. It is false for a dialog with
 ### hasUpdatePermission()
 
 > `protected` **hasUpdatePermission**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2189](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2189)
 
 Whether the current user has update permission.
 
@@ -2502,8 +2228,6 @@ True when permitted.
 
 > `protected` **hideUnsavedChangesGuard**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1146)
-
 Hides the guard of the unsaved changes, as "Keep editing" does.
 
 #### Returns
@@ -2515,8 +2239,6 @@ Hides the guard of the unsaved changes, as "Keep editing" does.
 ### init()
 
 > **init**(): `this`
-
-Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
 
 Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
 later, see [initAsync](#initasync); others are initialized by their constructors already.
@@ -2536,8 +2258,6 @@ This widget instance.
 ### initAsync()
 
 > **initAsync**(): `Promise`\<`EntityDialog`\<`TItem`, `P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -2559,8 +2279,6 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initDialog**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1156)
-
 Initializes the underlying dialog element.
 
 #### Returns
@@ -2577,8 +2295,6 @@ Initializes the underlying dialog element.
 
 > `protected` **initLocalizer**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1369](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1369)
-
 Initializes the entity localizer.
 
 #### Returns
@@ -2590,8 +2306,6 @@ Initializes the entity localizer.
 ### initNow()
 
 > `protected` **initNow**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
 
 Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
 initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
@@ -2611,8 +2325,6 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > `protected` **initPropertyGrid**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1397](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1397)
-
 Initializes the property grid from the PropertyGrid element.
 
 #### Returns
@@ -2624,8 +2336,6 @@ Initializes the property grid from the PropertyGrid element.
 ### initTabs()
 
 > `protected` **initTabs**(): `void`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:510](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L510)
 
 Initializes the tabs from the Tabs element.
 
@@ -2643,8 +2353,6 @@ Initializes the tabs from the Tabs element.
 
 > `protected` **initToolbar**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:312](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L312)
-
 Initializes the toolbar from the Toolbar element.
 
 #### Returns
@@ -2660,8 +2368,6 @@ Initializes the toolbar from the Toolbar element.
 ### initUIDialog()
 
 > `protected` **initUIDialog**(): `void`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:205](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L205)
 
 Initializes jQuery UI dialog-specific behavior.
 
@@ -2679,8 +2385,6 @@ Initializes jQuery UI dialog-specific behavior.
 
 > `protected` **initValidator**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:411](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L411)
-
 Initializes the form validator.
 
 #### Returns
@@ -2696,8 +2400,6 @@ Initializes the form validator.
 ### internalRenderContents()
 
 > **internalRenderContents**(): `void`
-
-Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
 
 Renders the widget's contents and runs any queued after-render callbacks.
 
@@ -2715,8 +2417,6 @@ Renders the widget's contents and runs any queued after-render callbacks.
 
 > `protected` **isCloneMode**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:610](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L610)
-
 Whether the dialog is in clone mode.
 
 #### Returns
@@ -2730,8 +2430,6 @@ True when cloning.
 ### isDeleted()
 
 > `protected` **isDeleted**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:626](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L626)
 
 Whether the current entity is soft-deleted.
 
@@ -2747,8 +2445,6 @@ True when deleted.
 
 > `protected` **isEditMode**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:618](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L618)
-
 Whether the dialog is editing an existing entity.
 
 #### Returns
@@ -2762,8 +2458,6 @@ True when editing.
 ### isNew()
 
 > `protected` **isNew**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:645](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L645)
 
 Whether the dialog is creating a new entity.
 
@@ -2779,8 +2473,6 @@ True when new.
 
 > `protected` **isNewOrDeleted**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:653](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L653)
-
 Whether the entity is new or soft-deleted.
 
 #### Returns
@@ -2795,8 +2487,6 @@ True when new or deleted.
 
 > `protected` **isSmallForm**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L503)
-
 Whether the form is small enough to open as a modal dialog: no tabs, and at most
 `EntityDialog.defaultOptions.smallFormFields` visible fields.
 
@@ -2809,8 +2499,6 @@ Whether the form is small enough to open as a modal dialog: no tabs, and at most
 ### isStaticPanel()
 
 > `protected` **isStaticPanel**(): `boolean`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L143)
 
 Whether the dialog renders as a static panel.
 
@@ -2830,8 +2518,6 @@ True when static.
 
 > `protected` **isViewMode**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2209)
-
 Whether the dialog is in view mode (read-only display of an existing entity).
 
 #### Returns
@@ -2845,8 +2531,6 @@ True when in view mode.
 ### leaveGuarded()
 
 > **leaveGuarded**(`leave?`, `result?`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1064](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1064)
 
 Runs an action that leaves the record of the dialog, e.g. one that loads another record into it: at once when
 there are no unsaved changes, and otherwise when "Discard changes" of the guard is clicked.
@@ -2875,8 +2559,6 @@ The result the dialog is closed with when there is no action.
 
 > `protected` **legacyTemplateRender**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
-
 Renders the widget from a legacy `getTemplate` string, if defined.
 
 #### Returns
@@ -2894,8 +2576,6 @@ True if a legacy template was rendered.
 ### load()
 
 > **load**(`entityOrId`, `done`, `fail?`): `PromiseLike`\<[`RetrieveResponse`](../interfaces/RetrieveResponse.md)\<`TItem`\>\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:890](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L890)
 
 Loads an entity or id into the dialog.
 
@@ -2935,8 +2615,6 @@ A promise resolving to the retrieve response.
 
 > **loadById**(`id`, `callback?`, `fail?`): `PromiseLike`\<[`RetrieveResponse`](../interfaces/RetrieveResponse.md)\<`TItem`\>\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1306](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1306)
-
 Loads an entity by id.
 
 #### Parameters
@@ -2970,8 +2648,6 @@ A promise resolving to the retrieve response.
 ### loadByIdAndOpenDialog()
 
 > **loadByIdAndOpenDialog**(`entityId`, `asPanel?`, `callback?`, `fail?`): `PromiseLike`\<[`RetrieveResponse`](../interfaces/RetrieveResponse.md)\<`TItem`\>\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1232)
 
 Loads an entity by id and opens the dialog.
 
@@ -3013,8 +2689,6 @@ A promise resolving to the retrieve response.
 
 > `protected` **loadByIdHandler**(`options`, `callback`, `fail`): `PromiseLike`\<[`RetrieveResponse`](../interfaces/RetrieveResponse.md)\<`TItem`\>\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1317](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1317)
-
 Executes the retrieve service call.
 
 #### Parameters
@@ -3049,8 +2723,6 @@ A promise resolving to the retrieve response.
 
 > `protected` **loadEntity**(`entity`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1196)
-
 Loads an entity into the property grid.
 
 #### Parameters
@@ -3070,8 +2742,6 @@ The entity to load.
 ### loadEntityAndOpenDialog()
 
 > **loadEntityAndOpenDialog**(`entity`, `asPanel?`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:944](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L944)
 
 Loads an entity and opens the dialog.
 
@@ -3099,8 +2769,6 @@ When true, opens as a panel.
 
 > **loadNewAndOpenDialog**(`asPanel?`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:934](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L934)
-
 Loads a new empty entity and opens the dialog.
 
 #### Parameters
@@ -3121,8 +2789,6 @@ When true, opens as a panel.
 
 > `protected` **loadResponse**(`data`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:953](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L953)
-
 Loads a retrieve response into the dialog.
 
 #### Parameters
@@ -3142,8 +2808,6 @@ The retrieve response data.
 ### mapSourceItem()
 
 > `protected` **mapSourceItem**(`item`): [`PropertyItem`](../interfaces/PropertyItem.md)
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1390](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1390)
 
 Maps a property item to the item used in the localization grid. The default returns
 the item as is (return null for the same effect). Override to clear or modify
@@ -3170,8 +2834,6 @@ The item to use, or null to use the item as is.
 
 > **navigateRecord**(`direction`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L280)
-
 Loads the record before or after the one of the dialog in its `navigationSource`, after its unsaved changes
 are discarded, if it has any, see `leaveGuarded`.
 
@@ -3192,8 +2854,6 @@ are discarded, if it has any, see `leaveGuarded`.
 ### onClose()
 
 > **onClose**(`handler`, `opt?`): `void`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:280](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L280)
 
 Attaches a dialog/modal/panel close event handler. See Dialog.close for more info.
 
@@ -3227,8 +2887,6 @@ Attaches a dialog/modal/panel close event handler. See Dialog.close for more inf
 
 > `protected` **onDeleteSuccess**(`response`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:723](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L723)
-
 Hook invoked after a successful delete.
 
 #### Parameters
@@ -3248,8 +2906,6 @@ The delete response.
 ### onDialogClose()
 
 > `protected` **onDialogClose**(`result?`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1129)
 
 Hook invoked when the dialog closes; destroys the dialog and removes its element.
 
@@ -3275,8 +2931,6 @@ The close result.
 
 > `protected` **onDialogOpen**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:272](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L272)
-
 Hook invoked when the dialog opens; focuses the first input and arranges layout.
 
 #### Returns
@@ -3292,8 +2946,6 @@ Hook invoked when the dialog opens; focuses the first input and arranges layout.
 ### onLoadingData()
 
 > `protected` **onLoadingData**(`data`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1251)
 
 Hook invoked when data starts loading.
 
@@ -3314,8 +2966,6 @@ The retrieve response data.
 ### onOpen()
 
 > **onOpen**(`handler`, `opt?`): `void`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L285)
 
 Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
 
@@ -3349,8 +2999,6 @@ Attaches a dialog/modal/panel open event handler. See Dialog.open for more info.
 
 > `protected` **onSaveSuccess**(`response`, `initiator?`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1578)
-
 Hook invoked after a successful save.
 
 #### Parameters
@@ -3377,8 +3025,6 @@ How the save was initiated.
 
 > `protected` **placeButtons**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:348](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L348)
-
 Puts the buttons whose `placement` is `footer` into the footer of the dialog, and the toolbar into its title
 bar if [useButtonPlacement](#usebuttonplacement) tells so. It is called once, when the dialog is created, as a modal or a panel.
 
@@ -3396,8 +3042,6 @@ bar if [useButtonPlacement](#usebuttonplacement) tells so. It is called once, wh
 
 > `protected` **placeSidePane**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:387](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L387)
-
 Puts the pane [getSidePane](#getsidepane) returns into the body of the dialog, after its form, and marks the body with
 `s-has-side-pane`. Its content is in `div.s-dialog-side-pane-content`. The themes lay them out side by side.
 
@@ -3414,8 +3058,6 @@ Puts the pane [getSidePane](#getsidepane) returns into the body of the dialog, a
 ### propertyItemsReady()
 
 > `protected` **propertyItemsReady**(`itemsData`): `void` \| `PromiseLike`\<`void`\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:464](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L464)
 
 Called once property items are available; initializes the property grid and localizer.
 
@@ -3437,8 +3079,6 @@ Property items data.
 
 > `protected` **raiseAfterInit**(): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:254](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L254)
-
 Raises [onAfterInit](BaseDialog.md#onafterinit-1) of the class and of the dialog, once. A dialog that raises it itself, e.g. PropertyDialog, calls
 it when its initialization ends; others may call it at the end of their constructor, else it is called when the
 dialog is opened first.
@@ -3457,8 +3097,6 @@ dialog is opened first.
 
 > `protected` **reloadById**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1287](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1287)
-
 Reloads the current entity by id.
 
 #### Returns
@@ -3470,8 +3108,6 @@ Reloads the current entity by id.
 ### render()
 
 > **render**(): `any`
-
-Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
 
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
@@ -3491,8 +3127,6 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2225)
-
 Renders the dialog contents with toolbar, form, and property grid.
 
 #### Returns
@@ -3511,8 +3145,6 @@ The rendered content.
 
 > `protected` **resetUnsavedChanges**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1014](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1014)
-
 Takes what the dialog would save now as its saved state, so it has no unsaved changes until it is edited
 again. It is called when a record is loaded; call it after changing the form in code, e.g. after a value is
 saved by a service of its own and put into the form.
@@ -3526,8 +3158,6 @@ saved by a service of its own and put into the form.
 ### resetValidation()
 
 > `protected` **resetValidation**(): `void`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:422](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L422)
 
 Resets all validation state.
 
@@ -3545,8 +3175,6 @@ Resets all validation state.
 
 > `protected` **retrieveLocalizations**(): `Promise`\<`Record`\<`string`, `Partial`\<`TItem`\>\>\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1327](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1327)
-
 Retrieves existing localizations for the current entity.
 
 #### Returns
@@ -3560,8 +3188,6 @@ A promise resolving to the localizations keyed by language.
 ### save()
 
 > `protected` **save**(`callback?`, `initiator?`): `false` \| `PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1606](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1606)
 
 Validates and saves the entity.
 
@@ -3591,8 +3217,6 @@ A promise resolving to the save response, or false when validation fails.
 
 > `protected` **save\_submitHandler**(`callback`, `initiator`): `PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1588](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1588)
-
 Submits the save after validation.
 
 #### Parameters
@@ -3620,8 +3244,6 @@ A promise resolving to the save response.
 ### saveHandler()
 
 > `protected` **saveHandler**(`options`, `callback`, `initiator`): `PromiseLike`\<[`SaveResponse`](../interfaces/SaveResponse.md)\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1619](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1619)
 
 Executes the save service call. The button that saves is busy until the call ends, and the save buttons do nothing.
 
@@ -3657,8 +3279,6 @@ A promise resolving to the save response.
 
 > **set\_readOnly**(`value`): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2114)
-
 Sets whether the dialog is in read-only mode and updates the interface.
 
 #### Parameters
@@ -3683,8 +3303,6 @@ True to enable read-only mode.
 
 > **setSubtitle**(`value`): `void`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:502](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L502)
-
 Sets a short subtitle under the title of the dialog, e.g. whose record it is, see `Dialog.subtitle`.
 
 #### Parameters
@@ -3708,8 +3326,6 @@ The subtitle, or null or an empty string to remove it.
 ### showSaveSuccessMessage()
 
 > `protected` **showSaveSuccessMessage**(`response`, `initiator?`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1648](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1648)
 
 Shows a success message after saving.
 
@@ -3736,8 +3352,6 @@ How the save was initiated.
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -3782,8 +3396,6 @@ The continuation invoked with the result.
 
 > `protected` **undelete**(`callback?`): `void` \| `PromiseLike`\<[`UndeleteResponse`](../interfaces/UndeleteResponse.md)\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2085](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2085)
-
 Undeletes the current entity.
 
 #### Parameters
@@ -3805,8 +3417,6 @@ Void or a promise resolving to the undelete response.
 ### undeleteHandler()
 
 > `protected` **undeleteHandler**(`options`, `callback?`): `PromiseLike`\<[`UndeleteResponse`](../interfaces/UndeleteResponse.md)\>
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2068](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2068)
 
 Executes the undelete service call.
 
@@ -3836,8 +3446,6 @@ A promise resolving to the undelete response.
 
 > `protected` **updateInterface**(): `void`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:2021](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2021)
-
 Updates the interface to reflect the current mode and permissions.
 
 #### Returns
@@ -3849,8 +3457,6 @@ Updates the interface to reflect the current mode and permissions.
 ### updateTitle()
 
 > `protected` **updateTitle**(): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:593](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L593)
 
 Updates the dialog title from the entity.
 
@@ -3864,8 +3470,6 @@ Updates the dialog title from the entity.
 
 > `protected` **useAsync**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:511](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L511)
-
 #### Returns
 
 `boolean`
@@ -3875,8 +3479,6 @@ Defined in: [src/ui/dialogs/entitydialog.tsx:511](https://github.com/serenity-is
 ### useButtonPlacement()
 
 > `protected` **useButtonPlacement**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1664](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1664)
 
 Whether the dialog places its buttons in its footer and title bar, see
 `EntityDialog.defaultOptions.buttonPlacement`, which a dialog can override for itself.
@@ -3894,8 +3496,6 @@ Whether the dialog places its buttons in its footer and title bar, see
 ### useIdPrefix()
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
 
 Returns an id prefix helper for resolving child element ids.
 
@@ -3915,8 +3515,6 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **useRecordNavigation**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L253)
-
 Whether the dialog has previous and next record buttons while it has a `navigationSource`, which is by
 `EntityDialog.defaultOptions.recordNavigation`, true by default; a dialog can override it for itself.
 
@@ -3929,8 +3527,6 @@ Whether the dialog has previous and next record buttons while it has a `navigati
 ### useSaveSplitButton()
 
 > `protected` **useSaveSplitButton**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:1656](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1656)
 
 Whether the save and apply changes buttons are one split button, see
 `EntityDialog.defaultOptions.saveSplitButton`, which a dialog can override for itself.
@@ -3945,8 +3541,6 @@ Whether the save and apply changes buttons are one split button, see
 
 > `protected` **useUnsavedChangesGuard**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:986](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L986)
-
 Whether the dialog keeps its record from being left with unsaved changes, see
 `EntityDialog.defaultOptions.unsavedChangesGuard`, which a dialog can override for itself.
 
@@ -3959,8 +3553,6 @@ Whether the dialog keeps its record from being left with unsaved changes, see
 ### useViewMode()
 
 > `protected` **useViewMode**(): `boolean`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:2217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L2217)
 
 Whether view mode is enabled for this dialog.
 
@@ -3976,8 +3568,6 @@ True when view mode is used.
 
 > `protected` **validateBeforeSave**(): `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:1485](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L1485)
-
 Validates the form before saving.
 
 #### Returns
@@ -3991,8 +3581,6 @@ True when the form is valid.
 ### validateForm()
 
 > `protected` **validateForm**(): `boolean`
-
-Defined in: [src/ui/dialogs/basedialog.tsx:430](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L430)
 
 Validates the form.
 
@@ -4011,8 +3599,6 @@ True when the form is valid.
 ### create()
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -4051,8 +3637,6 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLDivElement`
 
-Defined in: [src/ui/dialogs/basedialog.tsx:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/basedialog.tsx#L22)
-
 Creates the default DOM element for a widget.
 
 #### Returns
@@ -4070,8 +3654,6 @@ A new `div` element.
 ### enableUnsavedChangesGuard()
 
 > `static` **enableUnsavedChangesGuard**(`handler?`): `void`
-
-Defined in: [src/ui/dialogs/entitydialog.tsx:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L200)
 
 Turns the guard of the unsaved changes on for the entity dialogs, see
 `EntityDialog.defaultOptions.unsavedChangesGuard`. A handler can leave a dialog out by setting `cancel`, e.g.
@@ -4094,8 +3676,6 @@ Called once for each dialog that is created.
 ### getWidgetName()
 
 > `static` **getWidgetName**(`type`): `string`
-
-Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -4122,8 +3702,6 @@ The widget name.
 ### isDeferredInit()
 
 > `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
 
 Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
 [initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
@@ -4159,8 +3737,6 @@ only for a class whose own attribute says `"optional"`.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -4199,8 +3775,6 @@ The class type info.
 ### registerEditor()
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
 
 Registers this type as an editor with the given type name.
 

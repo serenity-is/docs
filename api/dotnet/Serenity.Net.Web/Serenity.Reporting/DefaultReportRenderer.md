@@ -50,4 +50,4 @@ Initializes a new instance of the [`DefaultReportRenderer`](./DefaultReportRende
 ## See Also
 
 * interface [IReportRenderer](../../Serenity.Net.Services/Serenity.Reporting/IReportRenderer.md)
-* **Source:** *[DefaultReportRenderer.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/src/web/Reporting/DefaultReportRenderer.cs)*
+* **Source:** *[DefaultReportRenderer.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Reporting/DefaultReportRenderer.cs)*

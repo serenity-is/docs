@@ -4,7 +4,7 @@
 
 > **registerEnum**(`enumType`, `name`, `optOrEnumKey?`): `void`
 
-Defined in: [src/base/system.ts:278](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L278)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Register an enum with the type system.
 

@@ -17,4 +17,4 @@ public static class UserTextsFile
 
 ## See Also
 
-* **Source:** *[UserTextsFile.cs](https://github.com/serenity-is/Serenity/blob/f6e8fbd471acf749bf428fea3e2e6e4ed5117595/common-features/src/extensions/Modules/Localization/UserTextsFile.cs)*
+* **Source:** *[UserTextsFile.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Localization/UserTextsFile.cs)*

@@ -4,7 +4,7 @@
 
 > **runtimeErrorHandler**(`messageOrEvent`, `filename?`, `lineno?`, `colno?`, `error?`): `void`
 
-Defined in: [src/base/errorhandling.tsx:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx#L71)
+Defined in: [src/base/errorhandling.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/errorhandling.tsx)
 
 Global runtime error handler suitable for `window.onerror`.
 

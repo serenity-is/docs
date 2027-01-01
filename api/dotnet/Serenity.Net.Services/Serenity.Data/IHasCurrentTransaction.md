@@ -15,4 +15,4 @@ public interface IHasCurrentTransaction
 
 ## See Also
 
-* **Source:** *[IHasCurrentTransaction.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Data/Connections/IHasCurrentTransaction.cs)*
+* **Source:** *[IHasCurrentTransaction.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Connections/IHasCurrentTransaction.cs)*

@@ -25,4 +25,4 @@ public class SiteUrlStartupCheck : IHostedService
 
 ## See Also
 
-* **Source:** *[SiteUrlStartupCheck.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/common-features/src/extensions/Modules/Options/SiteUrlStartupCheck.cs)*
+* **Source:** *[SiteUrlStartupCheck.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Options/SiteUrlStartupCheck.cs)*

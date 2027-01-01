@@ -4,7 +4,7 @@
 
 > **setColumnBaseWidth**(`column`, `width`, `opt?`): `void`
 
-Defined in: [src/core/column-fit.ts:32](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts#L32)
+Defined in: [src/core/column-fit.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts)
 
 Sets the width of a column so that fitting with `forceFitLimits` starts from it, also when the column had just that
 width from the last fitting. A `fitWidth` that was measured before is dropped. Call `columnsResized` of the grid after setting the widths.

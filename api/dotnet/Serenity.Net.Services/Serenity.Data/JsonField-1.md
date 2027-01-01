@@ -44,4 +44,4 @@ Initializes a new instance of the [`JsonField`](./JsonField-1.md) class.
 ## See Also
 
 * class [GenericClassField&lt;TValue&gt;](./GenericClassField-1.md)
-* **Source:** *[JsonField.cs](https://github.com/serenity-is/Serenity/blob/f828b609b385564332aeeec6f0d6a031cde4142f/src/services/Entity/FieldTypes/JsonField.cs)*
+* **Source:** *[JsonField.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/JsonField.cs)*

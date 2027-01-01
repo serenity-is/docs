@@ -15,4 +15,4 @@ public static class PasswordStrengthServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[PasswordStrengthServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/92150d6b764ad8f79a8ec5babb40d53390a52457/common-features/src/extensions/Modules/Membership/PasswordStrength/PasswordStrengthServiceCollectionExtensions.cs)*
+* **Source:** *[PasswordStrengthServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordStrength/PasswordStrengthServiceCollectionExtensions.cs)*

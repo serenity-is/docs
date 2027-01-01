@@ -15,4 +15,4 @@ public interface ICsvExporter
 
 ## See Also
 
-* **Source:** *[ICsvExporter.cs](https://github.com/serenity-is/Serenity/blob/1c565a8faeb060a2feb360f782a26353101f66c3/common-features/src/extensions/Modules/Reporting/DataReport/ICsvExporter.cs)*
+* **Source:** *[ICsvExporter.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/DataReport/ICsvExporter.cs)*

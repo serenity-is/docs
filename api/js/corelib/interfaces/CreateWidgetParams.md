@@ -2,7 +2,7 @@
 
 # Interface: CreateWidgetParams\<TWidget, P\>
 
-Defined in: [src/ui/widgets/widget.ts:576](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L576)
+Defined in: [src/ui/widgets/widget.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts)
 
 Parameters for [Widget.create](../classes/Widget.md#create).
 
@@ -26,8 +26,6 @@ The widget's options type.
 
 > `optional` **container**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-Defined in: [src/ui/widgets/widget.ts:582](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L582)
-
 The container to append the widget's element to.
 
 ***
@@ -35,8 +33,6 @@ The container to append the widget's element to.
 ### element()?
 
 > `optional` **element**: (`e`) => `void`
-
-Defined in: [src/ui/widgets/widget.ts:584](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L584)
 
 Callback invoked with the created element.
 
@@ -56,8 +52,6 @@ Callback invoked with the created element.
 
 > `optional` **init**: (`w`) => `void`
 
-Defined in: [src/ui/widgets/widget.ts:586](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L586)
-
 Callback invoked after the widget is initialized.
 
 #### Parameters
@@ -75,8 +69,6 @@ Callback invoked after the widget is initialized.
 ### options?
 
 > `optional` **options**: `P` & `object`
-
-Defined in: [src/ui/widgets/widget.ts:580](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L580)
 
 The options to pass to the widget.
 
@@ -114,8 +106,6 @@ Optional id for the widget's DOM node.
 ### type?
 
 > `optional` **type**: \{(`options?`): `TWidget`; `prototype`: `TWidget`; \}
-
-Defined in: [src/ui/widgets/widget.ts:578](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L578)
 
 The widget type to instantiate.
 

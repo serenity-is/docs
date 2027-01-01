@@ -4,7 +4,7 @@
 
 > **CellNavigationDirection** = `"up"` \| `"down"` \| `"left"` \| `"right"` \| `"next"` \| `"prev"` \| `"home"` \| `"end"`
 
-Defined in: [src/core/cellnavigation.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts#L7)
+Defined in: [src/core/cellnavigation.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellnavigation.ts)
 
 Discrete directions that the active cell can be moved programmatically.
 Values map to arrow keys and special keys: `home`/`end` for row boundaries,

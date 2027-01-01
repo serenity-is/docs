@@ -2,7 +2,7 @@
 
 # Interface: ArgsGrid
 
-Defined in: [src/core/eventargs.ts:5](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L5)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)
 
 Base payload for all grid events; carries the originating grid reference.
 
@@ -23,7 +23,5 @@ Base payload for all grid events; carries the originating grid reference.
 ### grid
 
 > **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Defined in: [src/core/eventargs.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L7)
 
 Grid instance that emitted the event.

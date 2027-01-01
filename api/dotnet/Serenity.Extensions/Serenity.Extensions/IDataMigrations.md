@@ -19,4 +19,4 @@ Lives next to [`MigrationUtils`](./MigrationUtils.md) so that a host can offer t
 
 ## See Also
 
-* **Source:** *[IDataMigrations.cs](https://github.com/serenity-is/Serenity/blob/88446beca303039b3d0ead2e38f6c3b940c9df86/common-features/src/extensions/Modules/MigrationUtils/IDataMigrations.cs)*
+* **Source:** *[IDataMigrations.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/IDataMigrations.cs)*

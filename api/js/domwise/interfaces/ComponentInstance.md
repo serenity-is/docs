@@ -2,7 +2,7 @@
 
 # Interface: ComponentInstance\<P, T\>
 
-Defined in: [types/components.d.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts#L9)
+Defined in: [types/components.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts)
 
 An instance of a class-based JSX component created by the JSX factory.
 
@@ -26,8 +26,6 @@ The type of the DOM node the component renders.
 
 > `optional` **defaultProps**: `Partial`\<`P`\>
 
-Defined in: [types/components.d.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts#L16)
-
 Optional default prop values merged in by the JSX factory before construction.
 
 ***
@@ -36,8 +34,6 @@ Optional default prop values merged in by the JSX factory before construction.
 
 > `optional` **displayName**: `string`
 
-Defined in: [types/components.d.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts#L20)
-
 Optional display name used in devtools / error messages.
 
 ***
@@ -45,8 +41,6 @@ Optional display name used in devtools / error messages.
 ### props?
 
 > `readonly` `optional` **props**: `P` & `object`
-
-Defined in: [types/components.d.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts#L18)
 
 Props passed to the instance, including optional `children`.
 
@@ -61,8 +55,6 @@ Props passed to the instance, including optional `children`.
 ### render()
 
 > **render**(): [`JSXElement`](../type-aliases/JSXElement.md) \| `null`
-
-Defined in: [types/components.d.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts#L14)
 
 Renders the component.
 

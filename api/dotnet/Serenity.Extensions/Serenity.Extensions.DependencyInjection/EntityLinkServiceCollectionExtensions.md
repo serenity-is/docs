@@ -15,4 +15,4 @@ public static class EntityLinkServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[EntityLinkServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/67bda642101da950a2d4609cb3829d8846ca7625/common-features/src/extensions/Modules/EntityLinks/EntityLinkServiceCollectionExtensions.cs)*
+* **Source:** *[EntityLinkServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EntityLinks/EntityLinkServiceCollectionExtensions.cs)*

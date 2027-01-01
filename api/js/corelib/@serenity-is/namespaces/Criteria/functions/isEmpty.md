@@ -4,7 +4,7 @@
 
 > **isEmpty**(`c`): `boolean`
 
-Defined in: [src/base/criteria.ts:1103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1103)
+Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Returns `true` if the criteria is empty / falsy.
 

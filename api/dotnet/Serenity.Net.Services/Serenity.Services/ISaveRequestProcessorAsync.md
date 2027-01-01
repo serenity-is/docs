@@ -16,4 +16,4 @@ public interface ISaveRequestProcessorAsync : ISaveRequestHandler
 ## See Also
 
 * interface [ISaveRequestHandler](./ISaveRequestHandler.md)
-* **Source:** *[ISaveRequestProcessorAsync.cs](https://github.com/serenity-is/Serenity/blob/04ac3ea58a41048bed911555c87969edcf6ea031/src/services/RequestHandlers/Save/ISaveRequestProcessorAsync.cs)*
+* **Source:** *[ISaveRequestProcessorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/ISaveRequestProcessorAsync.cs)*

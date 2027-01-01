@@ -18,4 +18,4 @@ public static class Views
 
 ## See Also
 
-* **Source:** *[MVC.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Imports/MVC/MVC.cs)*
+* **Source:** *[MVC.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Imports/MVC/MVC.cs)*

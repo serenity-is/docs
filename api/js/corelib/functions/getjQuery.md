@@ -4,7 +4,7 @@
 
 > **getjQuery**(): `any`
 
-Defined in: [src/base/environment.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/environment.ts#L9)
+Defined in: [src/base/environment.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/environment.ts)
 
 Gets the globally available jQuery instance, if any.
 

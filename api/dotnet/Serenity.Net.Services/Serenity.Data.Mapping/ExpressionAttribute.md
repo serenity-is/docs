@@ -29,4 +29,4 @@ Specifies SQL expression this property corresponds to. Multiple attributes are a
 ## See Also
 
 * class [BaseExpressionAttribute](./BaseExpressionAttribute.md)
-* **Source:** *[ExpressionAttribute.cs](https://github.com/serenity-is/Serenity/blob/8a3cd8708f6a88765518ce8c4a2afe7ed0ce54f3/src/services/Data/Mapping/ExpressionAttribute.cs)*
+* **Source:** *[ExpressionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/ExpressionAttribute.cs)*

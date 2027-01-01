@@ -4,7 +4,7 @@
 
 > **or**(`c1`, `c2`, ...`rest`): `any`[]
 
-Defined in: [src/base/criteria.ts:1164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1164)
+Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Combines two or more criteria with `or`, skipping empty entries.
 

@@ -25,4 +25,4 @@ Initializes a new instance of the [`IconClassAttribute`](./IconClassAttribute.md
 
 ## See Also
 
-* **Source:** *[IconClassAttribute.cs](https://github.com/serenity-is/Serenity/blob/cc033297dfdebf01ae710b2b484c9334546e5611/src/core/ComponentModel/Common/IconClassAttribute.cs)*
+* **Source:** *[IconClassAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Common/IconClassAttribute.cs)*

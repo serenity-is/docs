@@ -16,4 +16,4 @@ public static class HostMigrationExtensions
 
 ## See Also
 
-* **Source:** *[HostMigrationExtensions.cs](https://github.com/serenity-is/Serenity/blob/88446beca303039b3d0ead2e38f6c3b940c9df86/common-features/src/extensions/Modules/MigrationUtils/HostMigrationExtensions.cs)*
+* **Source:** *[HostMigrationExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/HostMigrationExtensions.cs)*

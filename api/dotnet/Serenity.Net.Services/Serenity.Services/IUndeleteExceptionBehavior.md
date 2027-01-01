@@ -19,4 +19,4 @@ All behaviors implementing this interface are called in order when an undelete f
 
 ## See Also
 
-* **Source:** *[IUndeleteExceptionBehavior.cs](https://github.com/serenity-is/Serenity/blob/82aa994c6b620f5437843f746972a159894edd63/src/services/RequestHandlers/Undelete/IUndeleteExceptionBehavior.cs)*
+* **Source:** *[IUndeleteExceptionBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Undelete/IUndeleteExceptionBehavior.cs)*

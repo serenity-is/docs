@@ -4,7 +4,7 @@
 
 > **trimToEmpty**(`s`): `string`
 
-Defined in: [src/compat/strings-compat.ts:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L104)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Trims leading and trailing whitespace, coercing `null`/`undefined` to an empty string.
 

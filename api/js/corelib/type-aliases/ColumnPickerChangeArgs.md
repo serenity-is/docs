@@ -4,7 +4,7 @@
 
 > **ColumnPickerChangeArgs** = `object`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L19)
+Defined in: [src/ui/datagrid/columnpickerdialog.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx)
 
 Arguments passed to the column picker change callback when columns are
 toggled, reordered, or restored to defaults.
@@ -15,8 +15,6 @@ toggled, reordered, or restored to defaults.
 
 > **reorderedColumns**: `boolean`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L23)
-
 Whether columns were reordered.
 
 ***
@@ -25,8 +23,6 @@ Whether columns were reordered.
 
 > **restoredDefaults**: `boolean`
 
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L25)
-
 Whether the default column order/visibility was restored.
 
 ***
@@ -34,7 +30,5 @@ Whether the default column order/visibility was restored.
 ### toggledColumns
 
 > **toggledColumns**: `Column`[]
-
-Defined in: [src/ui/datagrid/columnpickerdialog.tsx:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/columnpickerdialog.tsx#L21)
 
 Columns whose visibility was toggled.

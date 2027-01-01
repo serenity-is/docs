@@ -21,4 +21,4 @@ public static class ServiceAuthorizationExtensions
 
 ## See Also
 
-* **Source:** *[ServiceAuthorizationExtensions.cs](https://github.com/serenity-is/Serenity/blob/2293509409817b7e5d7de05a4ce7e392d77c1c31/src/services/ServiceAuthorizationExtensions.cs)*
+* **Source:** *[ServiceAuthorizationExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/ServiceAuthorizationExtensions.cs)*

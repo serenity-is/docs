@@ -15,4 +15,4 @@ public interface IListQueryCaptureAsync
 
 ## See Also
 
-* **Source:** *[IListQueryCaptureAsync.cs](https://github.com/serenity-is/Serenity/blob/b3c765b20f614dece5c03fda762d4326d17823d2/src/services/RequestHandlers/List/IListQueryCaptureAsync.cs)*
+* **Source:** *[IListQueryCaptureAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/IListQueryCaptureAsync.cs)*

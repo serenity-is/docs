@@ -2,7 +2,7 @@
 
 # Class: BooleanFormatter
 
-Defined in: [src/ui/formatters/booleanformatter.tsx:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L9)
+Defined in: [src/ui/formatters/booleanformatter.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx)
 
 Renders a boolean value as localized text and/or an icon.
 Falls back to `DialogTexts.YesButton` / `NoButton` when no explicit texts are provided.
@@ -16,8 +16,6 @@ Falls back to `DialogTexts.YesButton` / `NoButton` when no explicit texts are pr
 ### Constructor
 
 > **new BooleanFormatter**(`props`): `BooleanFormatter`
-
-Defined in: [src/ui/formatters/booleanformatter.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L24)
 
 Creates a new BooleanFormatter.
 
@@ -85,8 +83,6 @@ Text for `true` values.
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/booleanformatter.tsx:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L24)
-
 Formatter options.
 
 #### falseIcon?
@@ -127,8 +123,6 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/booleanformatter.tsx:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L10)
-
 ## Accessors
 
 ### falseText
@@ -136,8 +130,6 @@ Defined in: [src/ui/formatters/booleanformatter.tsx:10](https://github.com/seren
 #### Get Signature
 
 > **get** **falseText**(): `string`
-
-Defined in: [src/ui/formatters/booleanformatter.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L70)
 
 Gets the text for `false` values.
 
@@ -150,8 +142,6 @@ The false text.
 #### Set Signature
 
 > **set** **falseText**(`value`): `void`
-
-Defined in: [src/ui/formatters/booleanformatter.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L75)
 
 Sets the text for `false` values.
 
@@ -175,8 +165,6 @@ The false text.
 
 > **get** **trueText**(): `string`
 
-Defined in: [src/ui/formatters/booleanformatter.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L78)
-
 Gets the text for `true` values.
 
 ##### Returns
@@ -188,8 +176,6 @@ The true text.
 #### Set Signature
 
 > **set** **trueText**(`value`): `void`
-
-Defined in: [src/ui/formatters/booleanformatter.tsx:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L83)
 
 Sets the text for `true` values.
 
@@ -210,8 +196,6 @@ The true text.
 ### format()
 
 > **format**(`ctx`): `FormatterResult`
-
-Defined in: [src/ui/formatters/booleanformatter.tsx:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/booleanformatter.tsx#L42)
 
 Formats the boolean value for display.
 

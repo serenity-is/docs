@@ -17,4 +17,4 @@ public interface ILayoutCssFileProvider
 
 ## See Also
 
-* **Source:** *[LayoutCssFileProvider.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Bundling/LayoutCssFiles/LayoutCssFileProvider.cs)*
+* **Source:** *[LayoutCssFileProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/LayoutCssFiles/LayoutCssFileProvider.cs)*

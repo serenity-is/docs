@@ -4,7 +4,7 @@
 
 > **EditorProps**\<`T`\> = [`WidgetProps`](WidgetProps.md)\<`T`\> & `object`
 
-Defined in: [src/ui/editors/editorwidget.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L8)
+Defined in: [src/ui/editors/editorwidget.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts)
 
 Props for editor widgets, extending widget props with editor-specific options.
 

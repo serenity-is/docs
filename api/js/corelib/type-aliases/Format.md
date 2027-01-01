@@ -4,7 +4,7 @@
 
 > **Format**\<`TItem`\> = (`ctx`) => `FormatterResult`
 
-Defined in: [src/slick/slicktypes.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L7)
+Defined in: [src/slick/slicktypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts)
 
 Formatter function type that maps a formatter context to a result.
 

@@ -4,7 +4,7 @@
 
 > **notifyInfo**(`message`, `title?`, `options?`): `void`
 
-Defined in: [src/base/notify.ts:86](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts#L86)
+Defined in: [src/base/notify.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/notify.ts)
 
 Shows an informational toast notification.
 

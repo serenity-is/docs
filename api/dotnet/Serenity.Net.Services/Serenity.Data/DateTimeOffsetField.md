@@ -35,4 +35,4 @@ Initializes a new instance of the [`DateTimeOffsetField`](./DateTimeOffsetField.
 ## See Also
 
 * class [GenericValueField&lt;TValue&gt;](./GenericValueField-1.md)
-* **Source:** *[DateTimeOffsetField.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/FieldTypes/DateTimeOffsetField.cs)*
+* **Source:** *[DateTimeOffsetField.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/DateTimeOffsetField.cs)*

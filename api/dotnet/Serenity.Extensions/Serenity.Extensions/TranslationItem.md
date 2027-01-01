@@ -21,4 +21,4 @@ public class TranslationItem
 
 ## See Also
 
-* **Source:** *[TranslationItem.cs](https://github.com/serenity-is/Serenity/blob/864757a86731647d0663bdd1903006d778b3f118/common-features/src/extensions/Modules/Translation/TranslationItem.cs)*
+* **Source:** *[TranslationItem.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Translation/TranslationItem.cs)*

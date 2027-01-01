@@ -4,7 +4,7 @@
 
 > **DialogAddonFactory** = (`host`, `context`) => [`DialogAddonComponent`](../interfaces/DialogAddonComponent.md) \| `void`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L102)
+Defined in: [src/ui/dialogs/dialogaddons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx)
 
 Creates a component in its host element, e.g. the pane of a tab.
 

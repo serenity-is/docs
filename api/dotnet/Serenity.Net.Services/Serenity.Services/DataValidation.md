@@ -40,4 +40,4 @@ public static class DataValidation
 
 ## See Also
 
-* **Source:** *[DataValidation.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/services/RequestHandlers/IntegratedFeatures/Validation/DataValidation.cs)*
+* **Source:** *[DataValidation.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/Validation/DataValidation.cs)*

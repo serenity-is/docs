@@ -15,4 +15,4 @@ public static class DateGroupIntervalExtensions
 
 ## See Also
 
-* **Source:** *[DateGroupIntervalExtensions.cs](https://github.com/serenity-is/Serenity/blob/fe315f91b4a5c5394577bb16974537aae1fd90e8/src/services/Models/DateGroupIntervalExtensions.cs)*
+* **Source:** *[DateGroupIntervalExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/DateGroupIntervalExtensions.cs)*

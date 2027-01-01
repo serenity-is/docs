@@ -34,4 +34,4 @@ public abstract class BaseUserRetrieveService<TRow> : BaseUserRetrieveService
 * interface [IRow](../../Serenity.Net.Services/Serenity.Data/IRow.md)
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [INameRow](../../Serenity.Net.Services/Serenity.Data/INameRow.md)
-* **Source:** *[BaseUserRetrieveServiceT.cs](https://github.com/serenity-is/Serenity/blob/5fa63609d43de9e3a32b79700904bb63402a1bad/common-features/src/extensions/Modules/Authorization/BaseUserRetrieveServiceT.cs)*
+* **Source:** *[BaseUserRetrieveServiceT.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/BaseUserRetrieveServiceT.cs)*

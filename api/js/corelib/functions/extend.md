@@ -4,7 +4,7 @@
 
 > **extend**\<`T`\>(`a`, `b`): `T`
 
-Defined in: [src/compat/system-compat.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L39)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Shallow-copies properties from `b` onto `a`, mutating `a` — equivalent to `Object.assign(a, b)`.
 

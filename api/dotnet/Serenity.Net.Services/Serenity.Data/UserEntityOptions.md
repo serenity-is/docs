@@ -27,4 +27,4 @@ Configure the identifier type before running the initial database migrations. Ch
 
 ## See Also
 
-* **Source:** *[UserEntityOptions.cs](https://github.com/serenity-is/Serenity/blob/dfc36d281396433b9fb533e17d3860d79b2b4732/src/services/Data/Mapping/UserEntityOptions.cs)*
+* **Source:** *[UserEntityOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/UserEntityOptions.cs)*

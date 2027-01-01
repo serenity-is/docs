@@ -28,4 +28,4 @@ A behavior instance is always cached and reused across requests, so make sure yo
 
 * interface [IUndeleteBehaviorAsync](./IUndeleteBehaviorAsync.md)
 * interface [IWrappedBehavior](./IWrappedBehavior.md)
-* **Source:** *[SyncToAsyncUndeleteBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/574b0f91eebdcc8cdd7f9af77f617c5cf3fc4aec/src/services/RequestHandlers/Undelete/SyncToAsyncUndeleteBehaviorWrapper.cs)*
+* **Source:** *[SyncToAsyncUndeleteBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Undelete/SyncToAsyncUndeleteBehaviorWrapper.cs)*

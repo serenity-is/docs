@@ -15,4 +15,4 @@ public interface INormalizedUsernameRow
 
 ## See Also
 
-* **Source:** *[INormalizedUsernameRow.cs](https://github.com/serenity-is/Serenity/blob/1efb5a449115952404f809bb6c70b5af38a30191/common-features/src/extensions/Modules/Authorization/INormalizedUsernameRow.cs)*
+* **Source:** *[INormalizedUsernameRow.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/INormalizedUsernameRow.cs)*

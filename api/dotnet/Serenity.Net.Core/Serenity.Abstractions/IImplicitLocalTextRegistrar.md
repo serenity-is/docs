@@ -15,4 +15,4 @@ public interface IImplicitLocalTextRegistrar
 
 ## See Also
 
-* **Source:** *[IImplicitLocalTextRegistrar.cs](https://github.com/serenity-is/Serenity/blob/3a58f573e72b80328379377bcf4a9880efa4c00e/src/core/Localization/IImplicitLocalTextRegistrar.cs)*
+* **Source:** *[IImplicitLocalTextRegistrar.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/IImplicitLocalTextRegistrar.cs)*

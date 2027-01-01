@@ -4,7 +4,7 @@
 
 > **currentLifecycleRoot**(...`args`): `Element` \| `null`
 
-Defined in: [src/disposing-listener.ts:218](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts#L218)
+Defined in: [src/disposing-listener.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts)
 
 Gets or sets the current lifecycle root element used to scope signal subscriptions.
 

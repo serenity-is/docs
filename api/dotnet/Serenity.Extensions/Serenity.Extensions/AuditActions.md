@@ -22,4 +22,4 @@ public static class AuditActions
 
 ## See Also
 
-* **Source:** *[AuditActions.cs](https://github.com/serenity-is/Serenity/blob/2293509409817b7e5d7de05a4ce7e392d77c1c31/common-features/src/extensions/Modules/AuditLog/AuditActions.cs)*
+* **Source:** *[AuditActions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AuditLog/AuditActions.cs)*

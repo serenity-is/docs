@@ -30,4 +30,4 @@ public static class EntitySqlQueryExtensions
 
 ## See Also
 
-* **Source:** *[EntitySqlQueryExtensions.cs](https://github.com/serenity-is/Serenity/blob/fbbe440219f57c98be5d47eb2493661729d600dd/src/services/Entity/Extensions/EntitySqlQueryExtensions.cs)*
+* **Source:** *[EntitySqlQueryExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Extensions/EntitySqlQueryExtensions.cs)*

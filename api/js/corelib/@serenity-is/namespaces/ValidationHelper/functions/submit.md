@@ -4,7 +4,7 @@
 
 > **submit**(`form`, `validateBeforeSave`, `submitHandler`): `boolean`
 
-Defined in: [src/compat/validation.ts:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L134)
+Defined in: [src/compat/validation.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts)
 
 Synchronously validates the form and, if valid, invokes `submitHandler` directly.
 Unlike [ValidationHelper.asyncSubmit](asyncSubmit.md), this path calls `validator.form()` inline

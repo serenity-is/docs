@@ -2,7 +2,7 @@
 
 # Class: DateFormatter
 
-Defined in: [src/ui/formatters/dateformatter.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L6)
+Defined in: [src/ui/formatters/dateformatter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts)
 
 Formats date values using [formatDate](../functions/formatDate.md) / [Culture.dateFormat](../interfaces/DateFormat.md#dateformat).
 
@@ -19,8 +19,6 @@ Formats date values using [formatDate](../functions/formatDate.md) / [Culture.da
 ### Constructor
 
 > **new DateFormatter**(`props`): `DateFormatter`
-
-Defined in: [src/ui/formatters/dateformatter.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L14)
 
 Creates a new DateFormatter.
 
@@ -46,8 +44,6 @@ Date format string (default `Culture.dateFormat`).
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/dateformatter.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L14)
-
 Formatter options.
 
 #### displayFormat?
@@ -60,8 +56,6 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/dateformatter.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L7)
-
 ## Accessors
 
 ### displayFormat
@@ -69,8 +63,6 @@ Defined in: [src/ui/formatters/dateformatter.ts:7](https://github.com/serenity-i
 #### Get Signature
 
 > **get** **displayFormat**(): `string`
-
-Defined in: [src/ui/formatters/dateformatter.ts:54](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L54)
 
 Gets the date display format.
 
@@ -83,8 +75,6 @@ The display format string.
 #### Set Signature
 
 > **set** **displayFormat**(`value`): `void`
-
-Defined in: [src/ui/formatters/dateformatter.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L59)
 
 Sets the date display format.
 
@@ -105,8 +95,6 @@ The display format string.
 ### format()
 
 > **format**(`ctx`): `string`
-
-Defined in: [src/ui/formatters/dateformatter.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L66)
 
 Formats the cell value as a date string.
 
@@ -133,8 +121,6 @@ HTML-encoded formatted date string.
 ### format()
 
 > `static` **format**(`value`, `format?`): `string`
-
-Defined in: [src/ui/formatters/dateformatter.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/dateformatter.ts#L25)
 
 Static helper to format any date-like value.
 

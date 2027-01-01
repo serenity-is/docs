@@ -15,4 +15,4 @@ public interface ISqlDialectMapper
 
 ## See Also
 
-* **Source:** *[ISqlDialectMapper.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Data/Dialects/ISqlDialectMapper.cs)*
+* **Source:** *[ISqlDialectMapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Dialects/ISqlDialectMapper.cs)*

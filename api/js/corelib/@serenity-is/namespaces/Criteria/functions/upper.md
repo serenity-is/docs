@@ -4,7 +4,7 @@
 
 > **upper**(`value`): `any`[]
 
-Defined in: [src/base/criteria.ts:1196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts#L1196)
+Defined in: [src/base/criteria.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/criteria.ts)
 
 Creates an `UPPER(value)` function-call criteria.
 

@@ -2,7 +2,7 @@
 
 # Interface: BasicClassList()
 
-Defined in: [types/basic-types.d.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L16)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A class list manager created by `useClassList`. It wraps a `DOMTokenList`
 and provides a subset of the native `classList` API (`add`, `remove`,
@@ -14,8 +14,6 @@ hook to reactively bind the `class` attribute; see [useClassList](../functions/u
 - [`PropHook`](PropHook.md)\<`Element`\>
 
 > **BasicClassList**(): `DOMTokenList`
-
-Defined in: [types/basic-types.d.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L18)
 
 Returns the underlying `DOMTokenList` (detached before binding, live after).
 
@@ -29,8 +27,6 @@ Returns the underlying `DOMTokenList` (detached before binding, live after).
 
 > `readonly` **size**: `number`
 
-Defined in: [types/basic-types.d.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L20)
-
 Number of tokens in the list.
 
 ***
@@ -39,8 +35,6 @@ Number of tokens in the list.
 
 > `readonly` **value**: `string`
 
-Defined in: [types/basic-types.d.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L22)
-
 Space-separated string of all tokens (mirrors `DOMTokenList.value`).
 
 ## Methods
@@ -48,8 +42,6 @@ Space-separated string of all tokens (mirrors `DOMTokenList.value`).
 ### \[initPropHookSymbol\]()
 
 > **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-Defined in: [src/prop-hook.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/prop-hook.ts#L14)
 
 #### Parameters
 
@@ -75,8 +67,6 @@ Defined in: [src/prop-hook.ts:14](https://github.com/serenity-is/serenity/blob/m
 
 > **add**(...`tokens`): `void`
 
-Defined in: [types/basic-types.d.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L27)
-
 Adds one or more tokens to the list. Duplicate tokens are ignored.
 
 #### Parameters
@@ -96,8 +86,6 @@ Class names to add.
 ### contains()
 
 > **contains**(`token`): `boolean`
-
-Defined in: [types/basic-types.d.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L45)
 
 Checks whether the list contains the given token.
 
@@ -121,8 +109,6 @@ Class name to test.
 
 > **remove**(...`tokens`): `void`
 
-Defined in: [types/basic-types.d.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L32)
-
 Removes one or more tokens from the list.
 
 #### Parameters
@@ -142,8 +128,6 @@ Class names to remove.
 ### toggle()
 
 > **toggle**(`token`, `force?`): `boolean`
-
-Defined in: [types/basic-types.d.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L39)
 
 Toggles a token, optionally forcing the presence or absence.
 

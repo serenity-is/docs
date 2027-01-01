@@ -2,7 +2,7 @@
 
 # Interface: UploaderOptions
 
-Defined in: [src/base/uploader.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L12)
+Defined in: [src/base/uploader.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts)
 
 Options controlling file selection, drag-and-drop, batching, and event callbacks for [Uploader](../classes/Uploader.md).
 
@@ -12,8 +12,6 @@ Options controlling file selection, drag-and-drop, batching, and event callbacks
 
 > `optional` **accept**: `string`
 
-Defined in: [src/base/uploader.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L14)
-
 MIME / extension filter (e.g. `"image/*,.pdf"`). Falls back to the `accept` attribute of [UploaderOptions.input](#input) when omitted.
 
 ***
@@ -21,8 +19,6 @@ MIME / extension filter (e.g. `"image/*,.pdf"`). Falls back to the `accept` attr
 ### allStart()?
 
 > `optional` **allStart**: () => `void`
-
-Defined in: [src/base/uploader.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L22)
 
 Called once before the first batch starts uploading.
 
@@ -36,8 +32,6 @@ Called once before the first batch starts uploading.
 
 > `optional` **allStop**: () => `void`
 
-Defined in: [src/base/uploader.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L24)
-
 Called once after the last batch completes or fails.
 
 #### Returns
@@ -50,8 +44,6 @@ Called once after the last batch completes or fails.
 
 > `optional` **autoClear**: `boolean`
 
-Defined in: [src/base/uploader.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L16)
-
 When `true` (default) clears the input value after handling the change event so re-selecting the same file re-triggers the handler.
 
 ***
@@ -59,8 +51,6 @@ When `true` (default) clears the input value after handling the change event so 
 ### batchHandler()?
 
 > `optional` **batchHandler**: (`batch`, `uploader`) => `void` \| `Promise`\<`void`\>
-
-Defined in: [src/base/uploader.ts:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L34)
 
 Custom handler for uploading a batch. When omitted [Uploader.uploadBatch](../classes/Uploader.md#uploadbatch) is used.
 
@@ -83,8 +73,6 @@ Custom handler for uploading a batch. When omitted [Uploader.uploadBatch](../cla
 ### batchProgress()?
 
 > `optional` **batchProgress**: (`data`) => `void`
-
-Defined in: [src/base/uploader.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L32)
 
 Called periodically with upload progress for the current batch.
 
@@ -114,8 +102,6 @@ Called periodically with upload progress for the current batch.
 
 > `optional` **batchSize**: `number`
 
-Defined in: [src/base/uploader.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L18)
-
 Number of files per batch when `multiple` is enabled. Defaults to `1`. Larger values upload files in groups.
 
 ***
@@ -123,8 +109,6 @@ Number of files per batch when `multiple` is enabled. Defaults to `1`. Larger va
 ### batchStart()?
 
 > `optional` **batchStart**: (`data`) => `void`
-
-Defined in: [src/base/uploader.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L26)
 
 Called when an individual batch is about to be uploaded.
 
@@ -146,8 +130,6 @@ Called when an individual batch is about to be uploaded.
 
 > `optional` **batchStop**: (`data`) => `void`
 
-Defined in: [src/base/uploader.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L28)
-
 Called when an individual batch finishes uploading or fails.
 
 #### Parameters
@@ -168,8 +150,6 @@ Called when an individual batch finishes uploading or fails.
 
 > `optional` **batchSuccess**: (`data`) => `void`
 
-Defined in: [src/base/uploader.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L30)
-
 Called after a batch uploads successfully.
 
 #### Parameters
@@ -187,8 +167,6 @@ Called after a batch uploads successfully.
 ### changeCallback()?
 
 > `optional` **changeCallback**: (`e`) => `void`
-
-Defined in: [src/base/uploader.ts:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L36)
 
 Called when a change / drop / paste event occurs but no files could be resolved.
 
@@ -208,8 +186,6 @@ Called when a change / drop / paste event occurs but no files could be resolved.
 
 > `optional` **dropZone**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\>
 
-Defined in: [src/base/uploader.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L20)
-
 One or more elements that act as drag-and-drop targets.
 
 ***
@@ -217,8 +193,6 @@ One or more elements that act as drag-and-drop targets.
 ### errorHandler()?
 
 > `optional` **errorHandler**: (`data`) => `void`
-
-Defined in: [src/base/uploader.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L38)
 
 Error handler for upload failures. Defaults to [Uploader.errorHandler](../classes/Uploader.md#errorhandler).
 
@@ -238,8 +212,6 @@ Error handler for upload failures. Defaults to [Uploader.errorHandler](../classe
 
 > `optional` **ignoreType**: `boolean`
 
-Defined in: [src/base/uploader.ts:40](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L40)
-
 When `true` disables MIME-type filtering against `accept`.
 
 ***
@@ -247,8 +219,6 @@ When `true` disables MIME-type filtering against `accept`.
 ### input?
 
 > `optional` **input**: `HTMLInputElement`
-
-Defined in: [src/base/uploader.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L42)
 
 File input that triggers selection. When `null`, [UploaderOptions.dropZone](#dropzone) must be provided.
 
@@ -258,8 +228,6 @@ File input that triggers selection. When `null`, [UploaderOptions.dropZone](#dro
 
 > `optional` **multiple**: `boolean`
 
-Defined in: [src/base/uploader.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L44)
-
 Allows multiple file selection. Falls back to the `multiple` attribute of [UploaderOptions.input](#input) when omitted.
 
 ***
@@ -267,7 +235,5 @@ Allows multiple file selection. Falls back to the `multiple` attribute of [Uploa
 ### name?
 
 > `optional` **name**: `string`
-
-Defined in: [src/base/uploader.ts:46](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/uploader.ts#L46)
 
 Form field name used when appending files to `FormData`. Defaults to `"files[]"`.

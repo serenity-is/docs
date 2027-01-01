@@ -18,4 +18,4 @@ public class IgnoreUIFieldAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[IgnoreUIFieldAttribute.cs](https://github.com/serenity-is/Serenity/blob/a75b99310ca194a360f1da1b131f539fd279c957/src/core/ComponentModel/PropertyGrid/IgnoreUIFieldAttribute.cs)*
+* **Source:** *[IgnoreUIFieldAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/IgnoreUIFieldAttribute.cs)*

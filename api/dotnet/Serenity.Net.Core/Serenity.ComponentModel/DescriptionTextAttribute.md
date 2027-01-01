@@ -23,4 +23,4 @@ public class DescriptionTextAttribute : DescriptionAttribute, IHasTextKey
 ## See Also
 
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[DescriptionTextAttribute.cs](https://github.com/serenity-is/Serenity/blob/61d36dd6c3326b1bdc2aca4af56939e754b4b6b0/src/core/ComponentModel/Common/DescriptionTextAttribute.cs)*
+* **Source:** *[DescriptionTextAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Common/DescriptionTextAttribute.cs)*

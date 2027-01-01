@@ -4,7 +4,7 @@
 
 > **jQueryPatch**(): `boolean`
 
-Defined in: [src/compat/jquery-compat.ts:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/jquery-compat.ts#L128)
+Defined in: [src/compat/jquery-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/jquery-compat.ts)
 
 Applies legacy jQuery compatibility patches to the globally registered jQuery instance.
 

@@ -4,7 +4,7 @@
 
 > **createAggregateValueNode**(`column`, `value`, `ctx?`): `HTMLElement`
 
-Defined in: [src/slick/aggregateformatting.tsx:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregateformatting.tsx#L72)
+Defined in: [src/slick/aggregateformatting.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregateformatting.tsx)
 
 Creates an element that shows the value of an aggregate, formatted as the cells of a totals row show
 it, e.g. to put it in the content a pager shows next to its controls. Use [formatAggregateValue](formatAggregateValue.md)

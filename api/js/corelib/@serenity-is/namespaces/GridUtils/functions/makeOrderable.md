@@ -4,7 +4,7 @@
 
 > **makeOrderable**(`grid`, `handleMove`): `void`
 
-Defined in: [src/ui/helpers/gridutils.tsx:237](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L237)
+Defined in: [src/ui/helpers/gridutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx)
 
 Makes the rows of a grid reorderable by dragging.
 

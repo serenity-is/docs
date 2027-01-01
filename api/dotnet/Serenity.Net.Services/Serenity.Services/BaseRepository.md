@@ -39,4 +39,4 @@ Initializes a new instance of the class.
 
 ## See Also
 
-* **Source:** *[BaseRepository.cs](https://github.com/serenity-is/Serenity/blob/3aa135fe051f157a6b64566c603b06755fac757b/src/services/RequestHandlers/Repository/BaseRepository.cs)*
+* **Source:** *[BaseRepository.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Repository/BaseRepository.cs)*

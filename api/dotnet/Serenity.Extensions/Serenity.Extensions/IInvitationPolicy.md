@@ -15,4 +15,4 @@ public interface IInvitationPolicy
 
 ## See Also
 
-* **Source:** *[IInvitationPolicy.cs](https://github.com/serenity-is/Serenity/blob/20aac52833ee92b7577d4bf2242ec652cccc0243/common-features/src/extensions/Modules/Invitations/IInvitationPolicy.cs)*
+* **Source:** *[IInvitationPolicy.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Invitations/IInvitationPolicy.cs)*

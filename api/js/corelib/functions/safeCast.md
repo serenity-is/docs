@@ -4,7 +4,7 @@
 
 > **safeCast**(`instance`, `type`): `any`
 
-Defined in: [src/compat/system-compat.ts:246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L246)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Attempts to cast `instance` to `type`, returning `null` on failure instead of throwing.
 

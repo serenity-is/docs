@@ -21,4 +21,4 @@ public sealed class AIAssistantDataAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[AIAssistantDataAttribute.cs](https://github.com/serenity-is/Serenity/blob/181c5f7cffabd29ee6e99c9079a31c2585ccb162/src/services/Data/Mapping/AIAssistantDataAttribute.cs)*
+* **Source:** *[AIAssistantDataAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/AIAssistantDataAttribute.cs)*

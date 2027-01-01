@@ -15,4 +15,4 @@ public interface IChangeNotifier
 
 ## See Also
 
-* **Source:** *[IChangeNotifier.cs](https://github.com/serenity-is/Serenity/blob/3d49a4525ab0022015db75294315ec4aa3d0283d/src/core/ComponentModel/Extensibility/IChangeNotifier.cs)*
+* **Source:** *[IChangeNotifier.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Extensibility/IChangeNotifier.cs)*

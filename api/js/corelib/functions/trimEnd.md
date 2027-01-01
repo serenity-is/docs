@@ -4,7 +4,7 @@
 
 > **trimEnd**(`s`): `any`
 
-Defined in: [src/compat/strings-compat.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L75)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Removes trailing whitespace from a string.
 

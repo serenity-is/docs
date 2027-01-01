@@ -28,4 +28,4 @@ public static class CoreServiceCollectionExtensions
 
 ## See Also
 
-* **Source:** *[CoreServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/882461e9795b4808b6c6068fb00cfed131e6a69d/src/core/Helpers/CoreServiceCollectionExtensions.cs)*
+* **Source:** *[CoreServiceCollectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Helpers/CoreServiceCollectionExtensions.cs)*

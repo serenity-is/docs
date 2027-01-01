@@ -18,4 +18,4 @@ public static class LocalTextLanguages
 
 ## See Also
 
-* **Source:** *[LocalTextLanguages.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/LocalTextLanguages.cs)*
+* **Source:** *[LocalTextLanguages.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/LocalTextLanguages.cs)*

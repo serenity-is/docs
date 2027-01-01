@@ -20,4 +20,4 @@ public static class EndpointExtensions
 
 ## See Also
 
-* **Source:** *[EndpointExtensions.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/ServiceEndpoints/EndpointExtensions.cs)*
+* **Source:** *[EndpointExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/ServiceEndpoints/EndpointExtensions.cs)*

@@ -4,7 +4,7 @@
 
 > **bindToChange**(`name`, `onChange`): `void` \| () => `void`
 
-Defined in: [src/compat/scriptdata-compat.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L27)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Binds a callback to the `scriptdatachange.<name>` document event.
 

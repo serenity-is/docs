@@ -23,4 +23,4 @@ public static class RowExtensions
 
 ## See Also
 
-* **Source:** *[RowExtensions.cs](https://github.com/serenity-is/Serenity/blob/65f98a384a482081d5ceb3c18fbda0bb830557ad/src/services/Entity/Extensions/RowExtensions.cs)*
+* **Source:** *[RowExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Extensions/RowExtensions.cs)*

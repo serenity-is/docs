@@ -4,7 +4,7 @@
 
 > **registerClass**(`nameOrIntf?`, `intf2?`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L23)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Registers a class with an optional full name and interfaces.
 

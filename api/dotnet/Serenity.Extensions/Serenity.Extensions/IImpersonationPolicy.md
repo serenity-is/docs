@@ -15,4 +15,4 @@ public interface IImpersonationPolicy
 
 ## See Also
 
-* **Source:** *[IImpersonationPolicy.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Impersonation/IImpersonationPolicy.cs)*
+* **Source:** *[IImpersonationPolicy.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Impersonation/IImpersonationPolicy.cs)*

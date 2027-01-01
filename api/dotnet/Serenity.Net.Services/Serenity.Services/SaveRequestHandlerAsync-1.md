@@ -32,4 +32,4 @@ Initializes a new instance of the class.
 * interface [ISaveHandlerAsync&lt;TRow&gt;](./ISaveHandlerAsync-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
-* **Source:** *[SaveRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/04ac3ea58a41048bed911555c87969edcf6ea031/src/services/RequestHandlers/Save/SaveRequestHandlerAsyncT.cs)*
+* **Source:** *[SaveRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/SaveRequestHandlerAsyncT.cs)*

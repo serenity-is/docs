@@ -33,4 +33,4 @@ Initializes a new instance of the [`WebRootFileWatcher`](./WebRootFileWatcher.md
 ## See Also
 
 * interface [IWebRootFileWatcher](./IWebRootFileWatcher.md)
-* **Source:** *[WebRootFileWatcher.cs](https://github.com/serenity-is/Serenity/blob/9a2446d846f519fbbaf51efc2ecb18e288be61be/src/web/Common/WebRootFileWatcher.cs)*
+* **Source:** *[WebRootFileWatcher.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Common/WebRootFileWatcher.cs)*

@@ -16,4 +16,4 @@ public sealed class AllowDuringAccountSetupAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[AllowDuringAccountSetupAttribute.cs](https://github.com/serenity-is/Serenity/blob/8ad49c747ce6a6ca1e102a2174d789b1205126ed/common-features/src/extensions/Modules/AccountSetup/AllowDuringAccountSetupAttribute.cs)*
+* **Source:** *[AllowDuringAccountSetupAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSetup/AllowDuringAccountSetupAttribute.cs)*

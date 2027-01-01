@@ -45,4 +45,4 @@ Initializes a new instance of the [`CustomClassField`](./CustomClassField-1.md) 
 ## See Also
 
 * class [GenericClassField&lt;TValue&gt;](./GenericClassField-1.md)
-* **Source:** *[CustomClassField.cs](https://github.com/serenity-is/Serenity/blob/f176c0cf84c55a4507461aa4b3a16402af1f994d/src/services/Entity/FieldTypes/CustomClassField.cs)*
+* **Source:** *[CustomClassField.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/CustomClassField.cs)*

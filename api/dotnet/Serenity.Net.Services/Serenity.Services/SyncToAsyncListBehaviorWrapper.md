@@ -28,4 +28,4 @@ A behavior instance is always cached and reused across requests, so make sure yo
 
 * interface [IListBehaviorAsync](./IListBehaviorAsync.md)
 * interface [IWrappedBehavior](./IWrappedBehavior.md)
-* **Source:** *[SyncToAsyncListBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/6b0ee5bf7cf3317b3c89e88bd6a74f4e510d83c6/src/services/RequestHandlers/List/SyncToAsyncListBehaviorWrapper.cs)*
+* **Source:** *[SyncToAsyncListBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/SyncToAsyncListBehaviorWrapper.cs)*

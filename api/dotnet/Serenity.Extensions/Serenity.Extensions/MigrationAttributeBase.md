@@ -16,4 +16,4 @@ public abstract class MigrationAttributeBase : MigrationAttribute
 
 ## See Also
 
-* **Source:** *[MigrationAttributeBase.cs](https://github.com/serenity-is/Serenity/blob/f681c4775d515f42ae248938da92305df66f5c02/common-features/src/extensions/Modules/MigrationUtils/MigrationAttributeBase.cs)*
+* **Source:** *[MigrationAttributeBase.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/MigrationAttributeBase.cs)*

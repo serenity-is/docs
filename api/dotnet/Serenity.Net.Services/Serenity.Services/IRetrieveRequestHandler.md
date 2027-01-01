@@ -23,4 +23,4 @@ public interface IRetrieveRequestHandler : IRequestHandler
 ## See Also
 
 * interface [IRequestHandler](../../Serenity.Net.Core/Serenity.Services/IRequestHandler.md)
-* **Source:** *[IRetrieveRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/RequestHandlers/Retrieve/IRetrieveRequestHandler.cs)*
+* **Source:** *[IRetrieveRequestHandler.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Retrieve/IRetrieveRequestHandler.cs)*

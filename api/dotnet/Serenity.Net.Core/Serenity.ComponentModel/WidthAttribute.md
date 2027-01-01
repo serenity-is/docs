@@ -30,4 +30,4 @@ Initializes a new instance of the [`WidthAttribute`](./WidthAttribute.md) class.
 
 ## See Also
 
-* **Source:** *[WidthAttribute.cs](https://github.com/serenity-is/Serenity/blob/a4a79257bd213fa966f4d093e98e1eac684499f6/src/core/ComponentModel/Columns/WidthAttribute.cs)*
+* **Source:** *[WidthAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/WidthAttribute.cs)*

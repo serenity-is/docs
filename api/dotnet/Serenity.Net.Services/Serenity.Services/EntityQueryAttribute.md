@@ -21,4 +21,4 @@ public sealed class EntityQueryAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[EntityQueryAttribute.cs](https://github.com/serenity-is/Serenity/blob/c9de1423e8c163e87ed25856ef3b74517aea2c6c/src/services/RequestHandlers/List/EntityQueryAttribute.cs)*
+* **Source:** *[EntityQueryAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/EntityQueryAttribute.cs)*

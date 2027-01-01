@@ -4,7 +4,7 @@
 
 > **getLookup**\<`TItem`\>(`key`): [`Lookup`](../classes/Lookup.md)\<`TItem`\>
 
-Defined in: [src/compat/scriptdata-compat.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L81)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Synchronously retrieves a lookup by key.
 Compat shim for `getLookup`; delegates to `ScriptData.ensure('Lookup.' + key)`.

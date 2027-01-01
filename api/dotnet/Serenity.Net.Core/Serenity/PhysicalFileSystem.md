@@ -33,4 +33,4 @@ public class PhysicalFileSystem : IFileSystem
 ## See Also
 
 * interface [IFileSystem](./IFileSystem.md)
-* **Source:** *[PhysicalFileSystem.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/IO/PhysicalFileSystem.cs)*
+* **Source:** *[PhysicalFileSystem.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/IO/PhysicalFileSystem.cs)*

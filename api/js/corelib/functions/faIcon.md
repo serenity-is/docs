@@ -4,7 +4,7 @@
 
 > **faIcon**(`key`, `color?`): `string`
 
-Defined in: [src/base/icons.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L52)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 Builds the CSS class string for a Font Awesome (solid/regular) icon.
 

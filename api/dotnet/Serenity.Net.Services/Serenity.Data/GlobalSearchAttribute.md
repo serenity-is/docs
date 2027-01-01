@@ -21,4 +21,4 @@ public class GlobalSearchAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[GlobalSearchAttribute.cs](https://github.com/serenity-is/Serenity/blob/e49dec18615db16434ca7bc1622ca0e5f6836fa8/src/services/Data/Mapping/GlobalSearchAttribute.cs)*
+* **Source:** *[GlobalSearchAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/GlobalSearchAttribute.cs)*

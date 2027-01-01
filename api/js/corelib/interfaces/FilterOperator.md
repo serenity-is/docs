@@ -2,7 +2,7 @@
 
 # Interface: FilterOperator
 
-Defined in: [src/ui/filtering/filteroperator.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L6)
+Defined in: [src/ui/filtering/filteroperator.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts)
 
 Describes a filter operator (e.g. equals, contains, is null).
 
@@ -12,8 +12,6 @@ Describes a filter operator (e.g. equals, contains, is null).
 
 > `optional` **format**: `string`
 
-Defined in: [src/ui/filtering/filteroperator.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L12)
-
 Format string used to build the display text.
 
 ***
@@ -22,8 +20,6 @@ Format string used to build the display text.
 
 > `optional` **key**: `string`
 
-Defined in: [src/ui/filtering/filteroperator.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L8)
-
 Operator key.
 
 ***
@@ -31,7 +27,5 @@ Operator key.
 ### title?
 
 > `optional` **title**: `string`
-
-Defined in: [src/ui/filtering/filteroperator.ts:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L10)
 
 Display title.

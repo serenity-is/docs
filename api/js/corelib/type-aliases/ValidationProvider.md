@@ -4,7 +4,7 @@
 
 > **ValidationProvider** = (`value`, `element`, `params?`) => `boolean` \| `string`
 
-Defined in: [src/base/validator.tsx:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx#L45)
+Defined in: [src/base/validator.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/validator.tsx)
 
 Validation rule implementation.
 - `boolean` return: `true` passes, `false` fails using the default message.

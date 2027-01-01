@@ -2,7 +2,7 @@
 
 # Interface: GridPluginHost
 
-Defined in: [src/core/grid-plugin.ts:29](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L29)
+Defined in: [src/core/grid-plugin.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts)
 
 Host surface implemented by the grid for managing [GridPlugin](GridPlugin.md) lifetimes.
 
@@ -16,8 +16,6 @@ Host surface implemented by the grid for managing [GridPlugin](GridPlugin.md) li
 ### getPluginByName()
 
 > **getPluginByName**(`name`): [`GridPlugin`](GridPlugin.md)
-
-Defined in: [src/core/grid-plugin.ts:35](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L35)
 
 Retrieves a plugin by its [GridPlugin.pluginName](GridPlugin.md#pluginname).
 
@@ -41,8 +39,6 @@ The plugin instance, or `null`/`undefined` when not found.
 
 > **registerPlugin**(`plugin`): `void`
 
-Defined in: [src/core/grid-plugin.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L40)
-
 Registers a plugin and calls its [GridPlugin.init](GridPlugin.md#init).
 
 #### Parameters
@@ -62,8 +58,6 @@ Plugin to register.
 ### unregisterPlugin()
 
 > **unregisterPlugin**(`plugin`): `void`
-
-Defined in: [src/core/grid-plugin.ts:45](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/grid-plugin.ts#L45)
 
 Unregisters a plugin, calling [GridPlugin.destroy](GridPlugin.md#destroy) if defined.
 

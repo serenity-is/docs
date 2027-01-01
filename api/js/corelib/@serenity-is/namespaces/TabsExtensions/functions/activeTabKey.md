@@ -4,7 +4,7 @@
 
 > **activeTabKey**(`tabs`): `string`
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L109)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Returns the key of the currently active tab.
 

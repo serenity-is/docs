@@ -15,4 +15,4 @@ public static class ColumnGroupLocalTextRegistration
 
 ## See Also
 
-* **Source:** *[ColumnGroupLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/core/Localization/ColumnGroupLocalTextRegistration.cs)*
+* **Source:** *[ColumnGroupLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/ColumnGroupLocalTextRegistration.cs)*

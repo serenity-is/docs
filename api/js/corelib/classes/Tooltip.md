@@ -2,7 +2,7 @@
 
 # Class: Tooltip
 
-Defined in: [src/base/tooltip.ts:19](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L19)
+Defined in: [src/base/tooltip.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts)
 
 Thin wrapper around Bootstrap / jQuery tooltip plugins with a fallback to the native
 `title` attribute. Handles instance reuse, cleanup, and title updates.
@@ -12,8 +12,6 @@ Thin wrapper around Bootstrap / jQuery tooltip plugins with a fallback to the na
 ### Constructor
 
 > **new Tooltip**(`el`, `opt?`): `Tooltip`
-
-Defined in: [src/base/tooltip.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L29)
 
 Creates or wraps a tooltip for an element.
 
@@ -43,8 +41,6 @@ A `Tooltip` wrapper instance.
 
 > `static` **defaults**: [`TooltipOptions`](../interfaces/TooltipOptions.md)
 
-Defined in: [src/base/tooltip.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L60)
-
 Default options applied when none are supplied.
 
 ## Accessors
@@ -54,8 +50,6 @@ Default options applied when none are supplied.
 #### Get Signature
 
 > **get** `static` **isAvailable**(): `boolean`
-
-Defined in: [src/base/tooltip.ts:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L128)
 
 Whether a tooltip implementation (Bootstrap or jQuery) is available in the current environment.
 
@@ -70,8 +64,6 @@ Whether a tooltip implementation (Bootstrap or jQuery) is available in the curre
 ### delayedDispose()
 
 > **delayedDispose**(`delay`): `void`
-
-Defined in: [src/base/tooltip.ts:81](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L81)
 
 Disposes the tooltip after a delay.
 
@@ -93,8 +85,6 @@ Delay in milliseconds before disposing. Defaults to `5000`.
 
 > **delayedHide**(`delay`): `void`
 
-Defined in: [src/base/tooltip.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L94)
-
 Hides the tooltip after a delay.
 
 #### Parameters
@@ -115,8 +105,6 @@ Delay in milliseconds before hiding. Defaults to `5000`.
 
 > **dispose**(): `void`
 
-Defined in: [src/base/tooltip.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L67)
-
 Disposes the underlying tooltip instance and clears internal Bootstrap state.
 
 #### Returns
@@ -128,8 +116,6 @@ Disposes the underlying tooltip instance and clears internal Bootstrap state.
 ### hide()
 
 > **hide**(): `Tooltip`
-
-Defined in: [src/base/tooltip.ts:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L177)
 
 Hides the tooltip.
 
@@ -144,8 +130,6 @@ This instance for chaining.
 ### setTitle()
 
 > **setTitle**(`value`): `Tooltip`
-
-Defined in: [src/base/tooltip.ts:138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L138)
 
 Updates the tooltip title text and synchronizes it with the underlying implementation.
 
@@ -169,8 +153,6 @@ This instance for chaining.
 
 > **show**(): `Tooltip`
 
-Defined in: [src/base/tooltip.ts:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L185)
-
 Shows the tooltip.
 
 #### Returns
@@ -184,8 +166,6 @@ This instance for chaining.
 ### toggle()
 
 > **toggle**(`show`): `Tooltip`
-
-Defined in: [src/base/tooltip.ts:161](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L161)
 
 Shows or hides the tooltip.
 
@@ -208,8 +188,6 @@ This instance for chaining.
 ### getInstance()
 
 > `static` **getInstance**(`el`): `Tooltip`
-
-Defined in: [src/base/tooltip.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/tooltip.ts#L116)
 
 Gets the existing tooltip wrapper for an element, if any.
 

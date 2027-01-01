@@ -40,4 +40,4 @@ Initializes a new instance of the class.
 * interface [ISaveExceptionBehavior](../Serenity.Services/ISaveExceptionBehavior.md)
 * interface [IUndeleteBehaviorSync](../Serenity.Services/IUndeleteBehaviorSync.md)
 * interface [IUndeleteExceptionBehavior](../Serenity.Services/IUndeleteExceptionBehavior.md)
-* **Source:** *[HumanizeSqlExceptionBehavior.cs](https://github.com/serenity-is/Serenity/blob/a679f1028db82d58ffab223dfa74a87eaf54bfc2/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/HumanizeSqlExceptionBehavior.cs)*
+* **Source:** *[HumanizeSqlExceptionBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/SqlErrors/HumanizeSqlExceptionBehavior.cs)*

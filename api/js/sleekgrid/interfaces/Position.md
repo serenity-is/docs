@@ -2,7 +2,7 @@
 
 # Interface: Position
 
-Defined in: [src/core/editing.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L7)
+Defined in: [src/core/editing.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts)
 
 Pixel bounds for positioning an editor or other overlay relative to the grid viewport.
 
@@ -12,8 +12,6 @@ Pixel bounds for positioning an editor or other overlay relative to the grid vie
 
 > `optional` **bottom**: `number`
 
-Defined in: [src/core/editing.ts:9](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L9)
-
 Bottom offset in pixels.
 
 ***
@@ -21,8 +19,6 @@ Bottom offset in pixels.
 ### height?
 
 > `optional` **height**: `number`
-
-Defined in: [src/core/editing.ts:11](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L11)
 
 Height in pixels.
 
@@ -32,8 +28,6 @@ Height in pixels.
 
 > `optional` **left**: `number`
 
-Defined in: [src/core/editing.ts:13](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L13)
-
 Left offset in pixels.
 
 ***
@@ -41,8 +35,6 @@ Left offset in pixels.
 ### right?
 
 > `optional` **right**: `number`
-
-Defined in: [src/core/editing.ts:15](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L15)
 
 Right offset in pixels.
 
@@ -52,8 +44,6 @@ Right offset in pixels.
 
 > `optional` **top**: `number`
 
-Defined in: [src/core/editing.ts:17](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L17)
-
 Top offset in pixels.
 
 ***
@@ -62,8 +52,6 @@ Top offset in pixels.
 
 > `optional` **visible**: `boolean`
 
-Defined in: [src/core/editing.ts:19](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L19)
-
 Whether the positioned element is currently visible.
 
 ***
@@ -71,7 +59,5 @@ Whether the positioned element is currently visible.
 ### width?
 
 > `optional` **width**: `number`
-
-Defined in: [src/core/editing.ts:21](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L21)
 
 Width in pixels.

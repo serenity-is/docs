@@ -4,7 +4,7 @@
 
 > `const` **canLoad**: (`name`) => `boolean` = `canLoadScriptData`
 
-Defined in: [src/compat/scriptdata-compat.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L15)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Alias for [canLoadScriptData](../../../../functions/canLoadScriptData.md).
 

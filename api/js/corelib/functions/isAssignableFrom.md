@@ -4,7 +4,7 @@
 
 > **isAssignableFrom**(`target`, `fromType`): `any`
 
-Defined in: [src/base/system.ts:143](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L143)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Check if a type is assignable from another type. A type is
 assignable from another type if they are the same or if the other type

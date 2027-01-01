@@ -4,7 +4,7 @@
 
 > **isValidationRuleRegistered**(`name`): `boolean`
 
-Defined in: [src/ui/helpers/validationrules.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts#L90)
+Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
 Gets whether a validation rule can be checked now, i.e. it is registered by a function, or its class is loaded.
 

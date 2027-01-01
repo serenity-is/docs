@@ -30,4 +30,4 @@ public class DefaultEntityLinkProvider : IEntityLinkProvider
 ## See Also
 
 * interface [IEntityLinkProvider](./IEntityLinkProvider.md)
-* **Source:** *[DefaultEntityLinkProvider.cs](https://github.com/serenity-is/Serenity/blob/f21597cbea0d2ca484910aa57bf6a30fb687ca7c/common-features/src/extensions/Modules/EntityLinks/DefaultEntityLinkProvider.cs)*
+* **Source:** *[DefaultEntityLinkProvider.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EntityLinks/DefaultEntityLinkProvider.cs)*

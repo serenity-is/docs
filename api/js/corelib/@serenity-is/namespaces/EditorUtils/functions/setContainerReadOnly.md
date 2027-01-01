@@ -4,7 +4,7 @@
 
 > **setContainerReadOnly**(`container`, `readOnly`): `void`
 
-Defined in: [src/ui/editors/editorutils.tsx:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx#L250)
+Defined in: [src/ui/editors/editorutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx)
 
 Sets all editors within a container to read-only.
 

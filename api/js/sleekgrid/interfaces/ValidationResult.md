@@ -2,7 +2,7 @@
 
 # Interface: ValidationResult
 
-Defined in: [src/core/editing.ts:27](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L27)
+Defined in: [src/core/editing.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts)
 
 Result of validating an editor value before commit.
 
@@ -12,8 +12,6 @@ Result of validating an editor value before commit.
 
 > `optional` **msg**: `string`
 
-Defined in: [src/core/editing.ts:31](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L31)
-
 Human-readable error message when `valid` is `false`.
 
 ***
@@ -21,7 +19,5 @@ Human-readable error message when `valid` is `false`.
 ### valid
 
 > **valid**: `boolean`
-
-Defined in: [src/core/editing.ts:29](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L29)
 
 Whether the value is valid.

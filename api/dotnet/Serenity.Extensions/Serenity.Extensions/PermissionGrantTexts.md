@@ -20,4 +20,4 @@ public static class PermissionGrantTexts
 
 ## See Also
 
-* **Source:** *[PermissionGrantTexts.cs](https://github.com/serenity-is/Serenity/blob/90b4e7a13cbf1f3df2539d0c761c44d5b9457814/common-features/src/extensions/Modules/Authorization/PermissionGrantTexts.cs)*
+* **Source:** *[PermissionGrantTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/PermissionGrantTexts.cs)*

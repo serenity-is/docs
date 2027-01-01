@@ -4,7 +4,7 @@
 
 > **indexOf**\<`TItem`\>(`array`, `predicate`): `number`
 
-Defined in: [src/compat/arrays-compat.ts:130](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L130)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Returns the index of the first element satisfying the predicate.
 

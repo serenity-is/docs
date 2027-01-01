@@ -16,4 +16,4 @@ public class ServiceEndpointActionModelConvention : IActionModelConvention
 
 ## See Also
 
-* **Source:** *[ServiceEndpointActionModelConvention.cs](https://github.com/serenity-is/Serenity/blob/b25593854f2e2d2560030f357d1bb7a1cbd85e65/src/web/Mvc/ServiceEndpoints/ServiceEndpointActionModelConvention.cs)*
+* **Source:** *[ServiceEndpointActionModelConvention.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/ServiceEndpoints/ServiceEndpointActionModelConvention.cs)*

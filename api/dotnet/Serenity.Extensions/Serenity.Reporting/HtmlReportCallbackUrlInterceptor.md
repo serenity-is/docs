@@ -18,4 +18,4 @@ public class HtmlReportCallbackUrlInterceptor : IReportCallbackInterceptor
 ## See Also
 
 * interface [IReportCallbackInterceptor](../../Serenity.Net.Services/Serenity.Reporting/IReportCallbackInterceptor.md)
-* **Source:** *[HtmlReportCallbackUrlInterceptor.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportCallbackUrlInterceptor.cs)*
+* **Source:** *[HtmlReportCallbackUrlInterceptor.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportCallbackUrlInterceptor.cs)*

@@ -32,4 +32,4 @@ Initializes a new instance of the [`DefaultUploadFileResponder`](./DefaultUpload
 ## See Also
 
 * interface [IUploadFileResponder](./IUploadFileResponder.md)
-* **Source:** *[DefaultUploadFileResponder.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/src/web/Upload/DefaultUploadFileResponder.cs)*
+* **Source:** *[DefaultUploadFileResponder.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Upload/DefaultUploadFileResponder.cs)*

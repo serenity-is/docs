@@ -4,7 +4,7 @@
 
 > **registerEnumType**(`target`, `name?`, `enumKey?`): `void`
 
-Defined in: [src/types/decorators.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L67)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy wrapper for [registerEnum](registerEnum.md) kept for backward compatibility.
 

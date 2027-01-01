@@ -2,7 +2,7 @@
 
 # Interface: EditorHost
 
-Defined in: [src/core/editing.ts:47](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L47)
+Defined in: [src/core/editing.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts)
 
 Minimal grid/host surface required by cell editors to navigate and resolve editors.
 
@@ -16,8 +16,6 @@ Minimal grid/host surface required by cell editors to navigate and resolve edito
 
 > **onCompositeEditorChange**: [`EventEmitter`](../classes/EventEmitter.md)\<`any`\>
 
-Defined in: [src/core/editing.ts:55](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L55)
-
 Emits when a composite-editor field value changes; editors forward changes through this.
 
 ## Methods
@@ -25,8 +23,6 @@ Emits when a composite-editor field value changes; editors forward changes throu
 ### getActiveCell()
 
 > **getActiveCell**(): [`RowCell`](RowCell.md)
-
-Defined in: [src/core/editing.ts:49](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L49)
 
 Returns the currently active cell, or `null` when no cell is active.
 
@@ -40,8 +36,6 @@ Returns the currently active cell, or `null` when no cell is active.
 
 > **getEditorFactory**(): [`EditorFactory`](EditorFactory.md)
 
-Defined in: [src/core/editing.ts:57](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L57)
-
 Resolves the editor factory for a given column/row.
 
 #### Returns
@@ -53,8 +47,6 @@ Resolves the editor factory for a given column/row.
 ### navigateNext()
 
 > **navigateNext**(): `boolean`
-
-Defined in: [src/core/editing.ts:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L51)
 
 Moves focus to the next focusable cell.
 
@@ -69,8 +61,6 @@ Moves focus to the next focusable cell.
 ### navigatePrev()
 
 > **navigatePrev**(): `boolean`
-
-Defined in: [src/core/editing.ts:53](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/editing.ts#L53)
 
 Moves focus to the previous focusable cell.
 

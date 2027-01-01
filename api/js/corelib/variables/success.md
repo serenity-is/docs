@@ -4,7 +4,7 @@
 
 > `const` **success**: (`message`, `onOk?`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `successDialog`
 
-Defined in: [src/compat/dialogs-compat.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts#L29)
+Defined in: [src/compat/dialogs-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts)
 
 Legacy `success` alias.
 

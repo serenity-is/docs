@@ -20,4 +20,4 @@ public class ListExportInfoResponse : ServiceResponse
 ## See Also
 
 * class [ServiceResponse](../../Serenity.Net.Services/Serenity.Services/ServiceResponse.md)
-* **Source:** *[ListExportInfoResponse.cs](https://github.com/serenity-is/Serenity/blob/1c565a8faeb060a2feb360f782a26353101f66c3/common-features/src/extensions/Modules/Reporting/ListExport/ListExportInfoResponse.cs)*
+* **Source:** *[ListExportInfoResponse.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/ListExport/ListExportInfoResponse.cs)*

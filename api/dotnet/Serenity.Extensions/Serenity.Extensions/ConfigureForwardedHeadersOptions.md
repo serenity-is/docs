@@ -20,4 +20,4 @@ public class ConfigureForwardedHeadersOptions : IConfigureOptions<ForwardedHeade
 
 ## See Also
 
-* **Source:** *[ConfigureForwardedHeadersOptions.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/common-features/src/extensions/Modules/ForwardedHeaders/ConfigureForwardedHeadersOptions.cs)*
+* **Source:** *[ConfigureForwardedHeadersOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/ForwardedHeaders/ConfigureForwardedHeadersOptions.cs)*

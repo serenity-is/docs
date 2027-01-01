@@ -40,4 +40,4 @@ public class HtmlReportPdfRenderer : IHtmlReportPdfRenderer
 ## See Also
 
 * interface [IHtmlReportPdfRenderer](../../Serenity.Net.Services/Serenity.Reporting/IHtmlReportPdfRenderer.md)
-* **Source:** *[HtmlReportPdfRenderer.cs](https://github.com/serenity-is/Serenity/blob/ff4b802503cf350299f29b56a74802988460fe16/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportPdfRenderer.cs)*
+* **Source:** *[HtmlReportPdfRenderer.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportPdfRenderer.cs)*

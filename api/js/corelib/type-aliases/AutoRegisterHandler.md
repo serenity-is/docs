@@ -4,7 +4,7 @@
 
 > **AutoRegisterHandler**\<`P`, `T`\> = (`args`) => `void`
 
-Defined in: [src/ui/datagrid/datagrid-autoregisterargs.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-autoregisterargs.tsx#L23)
+Defined in: [src/ui/datagrid/datagrid-autoregisterargs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-autoregisterargs.tsx)
 
 ## Type Parameters
 

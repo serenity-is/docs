@@ -15,4 +15,4 @@ public interface IHasHandlerSettings
 
 ## See Also
 
-* **Source:** *[IHasHandlerSettings.cs](https://github.com/serenity-is/Serenity/blob/28b68737bc8f157a094a9d003f9d247685b04b60/src/services/RequestHandlers/Handler/IHasHandlerSettings.cs)*
+* **Source:** *[IHasHandlerSettings.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Handler/IHasHandlerSettings.cs)*

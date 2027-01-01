@@ -4,7 +4,7 @@
 
 > **createRef**\<`T`\>(): [`RefObject`](../type-aliases/RefObject.md)\<`T`\>
 
-Defined in: [../domwise/dist/index.d.ts:2941](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2941)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Creates a new sealed `RefObject` whose `current` is initially `null`.
 

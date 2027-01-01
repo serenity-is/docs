@@ -2,7 +2,7 @@
 
 # Interface: Select2AjaxOptions
 
-Defined in: [src/ui/editors/select2.tsx:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L92)
+Defined in: [src/ui/editors/select2.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx)
 
 Options for ajax-based Select2 queries.
 
@@ -15,8 +15,6 @@ Options for ajax-based Select2 queries.
 ### data()?
 
 > `optional` **data**: (`term`, `page`, `context`) => `any`
-
-Defined in: [src/ui/editors/select2.tsx:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L100)
 
 Callback that builds the request data.
 
@@ -44,8 +42,6 @@ Callback that builds the request data.
 
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [src/ui/editors/select2.tsx:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L94)
-
 Request headers.
 
 #### Overrides
@@ -58,8 +54,6 @@ Request headers.
 
 > `optional` **params**: `any`
 
-Defined in: [src/ui/editors/select2.tsx:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L104)
-
 Additional request parameters.
 
 ***
@@ -68,8 +62,6 @@ Additional request parameters.
 
 > `optional` **quietMillis**: `number`
 
-Defined in: [src/ui/editors/select2.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L98)
-
 Delay in milliseconds before the ajax request.
 
 ***
@@ -77,8 +69,6 @@ Delay in milliseconds before the ajax request.
 ### results()?
 
 > `optional` **results**: (`response`, `page`, `query`) => [`Select2Result`](Select2Result.md)
-
-Defined in: [src/ui/editors/select2.tsx:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L102)
 
 Callback that processes the response.
 
@@ -106,8 +96,6 @@ Callback that processes the response.
 
 > `optional` **url**: `string` \| (`term`, `page`, `context`) => `string`
 
-Defined in: [src/ui/editors/select2.tsx:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L96)
-
 The URL or a function returning it.
 
 ## Methods
@@ -115,8 +103,6 @@ The URL or a function returning it.
 ### onError()?
 
 > `optional` **onError**(`response`, `info?`): `boolean` \| `void`
-
-Defined in: [src/ui/editors/select2.tsx:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L108)
 
 Callback invoked when the ajax request fails.
 
@@ -143,8 +129,6 @@ Additional error info.
 ### onSuccess()?
 
 > `optional` **onSuccess**(`response`): `void`
-
-Defined in: [src/ui/editors/select2.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L111)
 
 Callback invoked when the ajax request succeeds.
 

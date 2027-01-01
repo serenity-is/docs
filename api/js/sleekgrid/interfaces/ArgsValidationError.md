@@ -2,7 +2,7 @@
 
 # Interface: ArgsValidationError
 
-Defined in: [src/core/eventargs.ts:139](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L139)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)
 
 Payload for `onValidationError`.
 
@@ -16,8 +16,6 @@ Payload for `onValidationError`.
 
 > **cell**: `number`
 
-Defined in: [src/core/eventargs.ts:111](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L111)
-
 Cell/column index of the event cell.
 
 #### Inherited from
@@ -30,8 +28,6 @@ Cell/column index of the event cell.
 
 > **cellNode**: `HTMLElement`
 
-Defined in: [src/core/eventargs.ts:145](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L145)
-
 DOM node of the failing cell.
 
 ***
@@ -39,8 +35,6 @@ DOM node of the failing cell.
 ### column
 
 > **column**: [`Column`](Column.md)
-
-Defined in: [src/core/eventargs.ts:143](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L143)
 
 Column being validated.
 
@@ -50,8 +44,6 @@ Column being validated.
 
 > **editor**: [`Editor`](Editor.md)
 
-Defined in: [src/core/eventargs.ts:141](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L141)
-
 Editor that failed validation.
 
 ***
@@ -59,8 +51,6 @@ Editor that failed validation.
 ### grid
 
 > **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Defined in: [src/core/eventargs.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L7)
 
 Grid instance that emitted the event.
 
@@ -74,8 +64,6 @@ Grid instance that emitted the event.
 
 > **row**: `number`
 
-Defined in: [src/core/eventargs.ts:109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L109)
-
 Row index of the event cell.
 
 #### Inherited from
@@ -87,7 +75,5 @@ Row index of the event cell.
 ### validationResults
 
 > **validationResults**: [`ValidationResult`](ValidationResult.md)
-
-Defined in: [src/core/eventargs.ts:147](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L147)
 
 Validation result containing `valid` flag and message.

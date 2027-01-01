@@ -2,7 +2,7 @@
 
 # Class: EnumFormatter
 
-Defined in: [src/ui/formatters/enumformatter.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L7)
+Defined in: [src/ui/formatters/enumformatter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts)
 
 Renders enum values as localized text via `Enums.<EnumKey>.<Name>`.
 
@@ -15,8 +15,6 @@ Renders enum values as localized text via `Enums.<EnumKey>.<Name>`.
 ### Constructor
 
 > **new EnumFormatter**(`props`): `EnumFormatter`
-
-Defined in: [src/ui/formatters/enumformatter.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L15)
 
 Creates a new EnumFormatter.
 
@@ -42,8 +40,6 @@ Full enum key (e.g. `"MyProject.MyEnum"`). Resolved via [EnumTypeRegistry](../va
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/enumformatter.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L15)
-
 Formatter options.
 
 #### enumKey?
@@ -56,8 +52,6 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/enumformatter.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L8)
-
 ## Accessors
 
 ### enumKey
@@ -65,8 +59,6 @@ Defined in: [src/ui/formatters/enumformatter.ts:8](https://github.com/serenity-i
 #### Get Signature
 
 > **get** **enumKey**(): `string`
-
-Defined in: [src/ui/formatters/enumformatter.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L39)
 
 Gets the enum key used to resolve the enum type.
 
@@ -79,8 +71,6 @@ The enum key.
 #### Set Signature
 
 > **set** **enumKey**(`value`): `void`
-
-Defined in: [src/ui/formatters/enumformatter.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L44)
 
 Sets the enum key used to resolve the enum type.
 
@@ -101,8 +91,6 @@ The enum key.
 ### format()
 
 > **format**(`ctx`): `FormatterResult`
-
-Defined in: [src/ui/formatters/enumformatter.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L24)
 
 Formats the enum value as localized text.
 
@@ -129,8 +117,6 @@ Localized enum text or a placeholder element when the enum type loads asynchrono
 ### format()
 
 > `static` **format**(`enumType`, `value`): `string`
-
-Defined in: [src/ui/formatters/enumformatter.ts:52](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L52)
 
 Formats an enum value given an enum type.
 
@@ -160,8 +146,6 @@ Localized display text.
 
 > `static` **getName**(`enumType`, `value`): `string`
 
-Defined in: [src/ui/formatters/enumformatter.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L95)
-
 Gets the member name for a value.
 
 #### Parameters
@@ -190,8 +174,6 @@ Enum member name or empty string.
 
 > `static` **getText**(`enumKey`, `name`): `string`
 
-Defined in: [src/ui/formatters/enumformatter.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L82)
-
 Gets localized text for an enum name.
 
 #### Parameters
@@ -219,8 +201,6 @@ Localized string (falls back to name).
 ### toText()
 
 > `static` **toText**(`enumType`, `value`): `string`
-
-Defined in: [src/ui/formatters/enumformatter.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/enumformatter.ts#L63)
 
 Returns the localized text of an enum value as plain text, e.g. for the content of an element, unlike
 [format](#format-2), which encodes it to be a part of HTML.

@@ -25,4 +25,4 @@ Initializes a new instance of the [`FilterableAttribute`](./FilterableAttribute.
 
 ## See Also
 
-* **Source:** *[FilterableAttribute.cs](https://github.com/serenity-is/Serenity/blob/d25d8234d5d47750c7fc36779de766d0541b2868/src/core/ComponentModel/Columns/Filtering/FilterableAttribute.cs)*
+* **Source:** *[FilterableAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/Filtering/FilterableAttribute.cs)*

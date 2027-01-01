@@ -2,7 +2,7 @@
 
 # Class: StaticPanelAttribute
 
-Defined in: [src/types/attributes.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L141)
+Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
 Indicates that the widget should render as a static panel (plain div embedded
 in the page without title bar / modal behavior).
@@ -17,8 +17,6 @@ Useful for embedding widgets directly in page layout.
 ### Constructor
 
 > **new StaticPanelAttribute**(`value`): `StaticPanelAttribute`
-
-Defined in: [src/types/attributes.ts:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L148)
 
 Creates a new StaticPanelAttribute.
 
@@ -44,8 +42,6 @@ Whether the widget should render as a static panel. Defaults to `true`.
 
 > **value**: `boolean` = `true`
 
-Defined in: [src/types/attributes.ts:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L148)
-
 Whether the widget should render as a static panel. Defaults to `true`.
 
 ***
@@ -53,8 +49,6 @@ Whether the widget should render as a static panel. Defaults to `true`.
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/types/attributes.ts:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L142)
 
 #### Overrides
 

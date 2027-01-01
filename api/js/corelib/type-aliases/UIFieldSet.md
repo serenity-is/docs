@@ -4,7 +4,7 @@
 
 > **UIFieldSet** = [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
 
-Defined in: [src/base/propertyitem.ts:299](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L299)
+Defined in: [src/base/propertyitem.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts)
 
 Alias for [PropertyItemsData](../interfaces/PropertyItemsData.md).
 Prefer UIFieldSet for new code; `PropertyItemsData` is kept for compatibility.

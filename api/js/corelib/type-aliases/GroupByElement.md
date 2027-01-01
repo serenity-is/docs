@@ -4,7 +4,7 @@
 
 > **GroupByElement**\<`TItem`\> = `object`
 
-Defined in: [src/compat/arrays-compat.ts:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L57)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Single group produced by [groupBy](../functions/groupBy.md).
 
@@ -29,8 +29,6 @@ Element type of the source array.
 
 > **items**: `TItem`[]
 
-Defined in: [src/compat/arrays-compat.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L63)
-
 Elements belonging to this group, in original encounter order.
 
 ***
@@ -38,8 +36,6 @@ Elements belonging to this group, in original encounter order.
 ### key
 
 > **key**: `string`
-
-Defined in: [src/compat/arrays-compat.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L61)
 
 Group key as returned by the `getKey` callback (normalized to string).
 
@@ -49,8 +45,6 @@ Group key as returned by the `getKey` callback (normalized to string).
 
 > **order**: `number`
 
-Defined in: [src/compat/arrays-compat.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L59)
-
 Zero-based position of this group in the [GroupByResult.inOrder](GroupByResult.md#inorder) array.
 
 ***
@@ -58,7 +52,5 @@ Zero-based position of this group in the [GroupByResult.inOrder](GroupByResult.m
 ### start
 
 > **start**: `number`
-
-Defined in: [src/compat/arrays-compat.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L65)
 
 Index of the first element of this group in the original source array.

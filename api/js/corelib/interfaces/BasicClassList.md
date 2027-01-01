@@ -2,7 +2,7 @@
 
 # Interface: BasicClassList()
 
-Defined in: [../domwise/dist/index.d.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L14)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A class list manager created by `useClassList`. It wraps a `DOMTokenList`
 and provides a subset of the native `classList` API (`add`, `remove`,
@@ -14,8 +14,6 @@ hook to reactively bind the `class` attribute; see [useClassList](../functions/u
 - [`PropHook`](PropHook.md)\<`Element`\>
 
 > **BasicClassList**(): `DOMTokenList`
-
-Defined in: [../domwise/dist/index.d.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L16)
 
 Returns the underlying `DOMTokenList` (detached before binding, live after).
 
@@ -29,8 +27,6 @@ Returns the underlying `DOMTokenList` (detached before binding, live after).
 
 > `readonly` **size**: `number`
 
-Defined in: [../domwise/dist/index.d.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L18)
-
 Number of tokens in the list.
 
 ***
@@ -39,8 +35,6 @@ Number of tokens in the list.
 
 > `readonly` **value**: `string`
 
-Defined in: [../domwise/dist/index.d.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L20)
-
 Space-separated string of all tokens (mirrors `DOMTokenList.value`).
 
 ## Methods
@@ -48,8 +42,6 @@ Space-separated string of all tokens (mirrors `DOMTokenList.value`).
 ### \[initPropHookSymbol\]()
 
 > **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-Defined in: [../domwise/dist/index.d.ts:3104](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3104)
 
 #### Parameters
 
@@ -75,8 +67,6 @@ Defined in: [../domwise/dist/index.d.ts:3104](https://github.com/serenity-is/ser
 
 > **add**(...`tokens`): `void`
 
-Defined in: [../domwise/dist/index.d.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L25)
-
 Adds one or more tokens to the list. Duplicate tokens are ignored.
 
 #### Parameters
@@ -96,8 +86,6 @@ Class names to add.
 ### contains()
 
 > **contains**(`token`): `boolean`
-
-Defined in: [../domwise/dist/index.d.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L43)
 
 Checks whether the list contains the given token.
 
@@ -121,8 +109,6 @@ Class name to test.
 
 > **remove**(...`tokens`): `void`
 
-Defined in: [../domwise/dist/index.d.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L30)
-
 Removes one or more tokens from the list.
 
 #### Parameters
@@ -142,8 +128,6 @@ Class names to remove.
 ### toggle()
 
 > **toggle**(`token`, `force?`): `boolean`
-
-Defined in: [../domwise/dist/index.d.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L37)
 
 Toggles a token, optionally forcing the presence or absence.
 

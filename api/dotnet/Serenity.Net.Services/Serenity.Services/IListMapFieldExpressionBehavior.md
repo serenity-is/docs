@@ -15,4 +15,4 @@ public interface IListMapFieldExpressionBehavior
 
 ## See Also
 
-* **Source:** *[IListMapFieldExpressionBehavior.cs](https://github.com/serenity-is/Serenity/blob/863efadd219f60621f4ec24faf3728a6a7a4290c/src/services/RequestHandlers/List/IListMapFieldExpressionBehavior.cs)*
+* **Source:** *[IListMapFieldExpressionBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/IListMapFieldExpressionBehavior.cs)*

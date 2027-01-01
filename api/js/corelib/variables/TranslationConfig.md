@@ -4,7 +4,7 @@
 
 > `const` **TranslationConfig**: `object`
 
-Defined in: [src/base/localtext.ts:192](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L192)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Global configuration hooks for the optional translation service integration.
 Assign these before invoking translation features in the UI.

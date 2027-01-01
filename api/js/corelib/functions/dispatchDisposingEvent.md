@@ -4,7 +4,7 @@
 
 > **dispatchDisposingEvent**(`target`, `opt?`): `void`
 
-Defined in: [../domwise/dist/index.d.ts:2828](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2828)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Dispatches a `disposing` event on the target element, causing any
 listeners registered via [addDisposingListener](addDisposingListener.md) to be invoked.

@@ -23,4 +23,4 @@ public class ReportRetrieveResponse : ServiceResponse
 ## See Also
 
 * class [ServiceResponse](../Serenity.Services/ServiceResponse.md)
-* **Source:** *[ReportRetrieveResponse.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/src/services/Reporting/Retrieve/ReportRetrieveResponse.cs)*
+* **Source:** *[ReportRetrieveResponse.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/Retrieve/ReportRetrieveResponse.cs)*

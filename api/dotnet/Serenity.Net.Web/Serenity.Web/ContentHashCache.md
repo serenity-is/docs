@@ -21,4 +21,4 @@ public class ContentHashCache : IContentHashCache, IDisposable
 ## See Also
 
 * interface [IContentHashCache](./IContentHashCache.md)
-* **Source:** *[ContentHashCache.cs](https://github.com/serenity-is/Serenity/blob/b25593854f2e2d2560030f357d1bb7a1cbd85e65/src/web/Mvc/Bundling/ContentHashCache/ContentHashCache.cs)*
+* **Source:** *[ContentHashCache.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/ContentHashCache/ContentHashCache.cs)*

@@ -2,7 +2,7 @@
 
 # Class: DateTimeFiltering
 
-Defined in: [src/ui/filtering/datetimefiltering.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts#L11)
+Defined in: [src/ui/filtering/datetimefiltering.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts)
 
 Filtering handler for date-time fields using a date-time editor.
 
@@ -15,8 +15,6 @@ Filtering handler for date-time fields using a date-time editor.
 ### Constructor
 
 > **new DateTimeFiltering**(): `DateTimeFiltering`
-
-Defined in: [src/ui/filtering/datetimefiltering.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts#L17)
 
 Creates a date-time filtering handler.
 
@@ -34,8 +32,6 @@ Creates a date-time filtering handler.
 
 > `protected` **editor**: [`DateEditor`](DateEditor.md)
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L39)
-
 #### Inherited from
 
 [`BaseEditorFiltering`](BaseEditorFiltering.md).[`editor`](BaseEditorFiltering.md#editor)
@@ -45,8 +41,6 @@ Defined in: [src/ui/filtering/baseeditorfiltering.ts:39](https://github.com/sere
 ### editorTypeRef
 
 > **editorTypeRef**: `any`
-
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L18)
 
 Constructor of the editor widget type.
 
@@ -60,8 +54,6 @@ Constructor of the editor widget type.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/filtering/datetimefiltering.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts#L12)
-
 #### Overrides
 
 [`BaseEditorFiltering`](BaseEditorFiltering.md).[`[typeInfo]`](BaseEditorFiltering.md#typeinfo)
@@ -71,8 +63,6 @@ Defined in: [src/ui/filtering/datetimefiltering.ts:12](https://github.com/sereni
 ### appendComparisonOperators()
 
 > `protected` **appendComparisonOperators**(`list`): [`FilterOperator`](../interfaces/FilterOperator.md)[]
-
-Defined in: [src/ui/filtering/basefiltering.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L96)
 
 Appends the comparison operators (eq, ne, lt, le, gt, ge).
 
@@ -100,8 +90,6 @@ The operator list.
 
 > `protected` **appendNullableOperators**(`list`): [`FilterOperator`](../interfaces/FilterOperator.md)[]
 
-Defined in: [src/ui/filtering/basefiltering.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L82)
-
 Appends the is-null and is-not-null operators when the field is nullable.
 
 #### Parameters
@@ -128,8 +116,6 @@ The operator list.
 
 > `protected` **argumentNull**(): `Error`
 
-Defined in: [src/ui/filtering/basefiltering.ts:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L301)
-
 Returns the error thrown when a required value is missing.
 
 #### Returns
@@ -148,8 +134,6 @@ The error.
 
 > **createEditor**(): `void`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L44)
-
 Creates the editor for the current operator.
 
 #### Returns
@@ -165,8 +149,6 @@ Creates the editor for the current operator.
 ### displayText()
 
 > `protected` **displayText**(`op`, `values?`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L168)
 
 Builds the display text for an operator and its values.
 
@@ -200,8 +182,6 @@ The display text.
 
 > **get\_container**(): `HTMLElement`
 
-Defined in: [src/ui/filtering/basefiltering.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L41)
-
 Returns the container element for the editor.
 
 #### Returns
@@ -219,8 +199,6 @@ The container element.
 ### get\_field()
 
 > **get\_field**(): [`PropertyItem`](../interfaces/PropertyItem.md)
-
-Defined in: [src/ui/filtering/basefiltering.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L23)
 
 Returns the field being filtered.
 
@@ -240,8 +218,6 @@ The field.
 
 > **get\_operator**(): [`FilterOperator`](../interfaces/FilterOperator.md)
 
-Defined in: [src/ui/filtering/basefiltering.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L59)
-
 Returns the current operator.
 
 #### Returns
@@ -259,8 +235,6 @@ The operator.
 ### getCriteria()
 
 > **getCriteria**(): `CriteriaWithText`
-
-Defined in: [src/ui/filtering/datetimefiltering.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts#L39)
 
 Returns the criteria for the current operator, handling day-boundary comparisons.
 
@@ -280,8 +254,6 @@ The criteria with display text.
 
 > **getCriteriaField**(): `string`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L70)
-
 Returns the criteria field name, using the filtering id field when applicable.
 
 #### Returns
@@ -300,8 +272,6 @@ The criteria field name.
 
 > **getEditorOptions**(): `any`
 
-Defined in: [src/ui/filtering/datetimefiltering.ts:22](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts#L22)
-
 The calendar starts with 00:00, which is the whole day, instead of 12:00.
 
 #### Returns
@@ -317,8 +287,6 @@ The calendar starts with 00:00, which is the whole day, instead of 12:00.
 ### getEditorText()
 
 > **getEditorText**(): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:347](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L347)
 
 Returns the display text of the current editor value.
 
@@ -338,8 +306,6 @@ The editor text.
 
 > **getEditorValue**(): `any`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L126)
-
 Returns the current editor value.
 
 #### Returns
@@ -358,8 +324,6 @@ The editor value.
 
 > **getOperators**(): [`FilterOperator`](../interfaces/FilterOperator.md)[]
 
-Defined in: [src/ui/filtering/datetimefiltering.ts:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/datetimefiltering.ts#L30)
-
 Returns the operators supported by this filtering handler.
 
 #### Returns
@@ -377,8 +341,6 @@ The operators.
 ### getTitle()
 
 > `protected` **getTitle**(`field`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L158)
 
 Returns the localized title of a field.
 
@@ -406,8 +368,6 @@ The title.
 
 > **initQuickFilter**(`filter`): `void`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:147](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L147)
-
 Initializes a quick filter using the editor type.
 
 #### Parameters
@@ -432,8 +392,6 @@ The quick filter to initialize.
 
 > `protected` **isNullable**(): `boolean`
 
-Defined in: [src/ui/filtering/basefiltering.ts:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L110)
-
 Whether the field is nullable.
 
 #### Returns
@@ -451,8 +409,6 @@ True when the field is not required.
 ### loadState()
 
 > **loadState**(`state`): `void`
-
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L97)
 
 Loads persisted state into the editor.
 
@@ -477,8 +433,6 @@ The persisted state.
 ### operatorFormat()
 
 > `protected` **operatorFormat**(`op`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:149](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L149)
 
 Returns the format string for an operator.
 
@@ -506,8 +460,6 @@ The format string.
 
 > **saveState**(): `any`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L114)
-
 Saves the editor state for persistence.
 
 #### Returns
@@ -525,8 +477,6 @@ The saved state.
 ### set\_container()
 
 > **set\_container**(`value`): `void`
-
-Defined in: [src/ui/filtering/basefiltering.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L49)
 
 Sets the container element for the editor.
 
@@ -552,8 +502,6 @@ The container element.
 
 > **set\_field**(`value`): `void`
 
-Defined in: [src/ui/filtering/basefiltering.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L31)
-
 Sets the field being filtered.
 
 #### Parameters
@@ -577,8 +525,6 @@ The field.
 ### set\_operator()
 
 > **set\_operator**(`value`): `void`
-
-Defined in: [src/ui/filtering/basefiltering.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L67)
 
 Sets the current operator.
 
@@ -604,8 +550,6 @@ The operator.
 
 > `protected` **useEditor**(): `boolean`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L26)
-
 Whether the current operator uses an editor.
 
 #### Returns
@@ -624,8 +568,6 @@ True when an editor is used.
 
 > `protected` **useIdField**(): `boolean`
 
-Defined in: [src/ui/filtering/baseeditorfiltering.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/baseeditorfiltering.ts#L62)
-
 Whether to use the id field for the criteria.
 
 #### Returns
@@ -643,8 +585,6 @@ True when the id field is used.
 ### validateEditorValue()
 
 > **validateEditorValue**(`value`): `string`
-
-Defined in: [src/ui/filtering/basefiltering.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L310)
 
 Validates the editor value.
 
@@ -671,8 +611,6 @@ The validated value.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/filtering/basefiltering.ts:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/basefiltering.ts#L382)
 
 #### Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **ColumnFormat**\<`TItem`\> = (`ctx`) => [`FormatterResult`](FormatterResult.md)
 
-Defined in: [src/core/formatting.ts:97](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L97)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Modern formatter signature; receives a [FormatterContext](../interfaces/FormatterContext.md) and returns a [FormatterResult](FormatterResult.md).
 

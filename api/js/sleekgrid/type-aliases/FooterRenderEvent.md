@@ -4,4 +4,4 @@
 
 > **FooterRenderEvent** = [`HeaderRenderEvent`](HeaderRenderEvent.md)
 
-Defined in: [src/core/eventargs.ts:158](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L158)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)

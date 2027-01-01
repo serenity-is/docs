@@ -2,7 +2,7 @@
 
 # Class: Component\<T\>
 
-Defined in: [src/component.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/component.ts#L21)
+Defined in: [src/component.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/component.ts)
 
 Base class for class-based JSX components.
 
@@ -34,8 +34,6 @@ The type of the component's props (excluding `children` and `ref` which are adde
 
 > **new Component**\<`T`\>(`props`): `Component`\<`T`\>
 
-Defined in: [src/component.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/component.ts#L32)
-
 Creates a component instance.
 
 #### Parameters
@@ -56,8 +54,6 @@ Props passed to the component, including optional `children` and `ref`.
 
 > `readonly` **props**: `T` & `object`
 
-Defined in: [src/component.ts:37](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/component.ts#L37)
-
 Props passed to this component instance, including optional `children` and `ref`.
 
 #### Type Declaration
@@ -76,8 +72,6 @@ Props passed to this component instance, including optional `children` and `ref`
 
 > `static` **isComponent**: `boolean` = `true`
 
-Defined in: [src/component.ts:26](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/component.ts#L26)
-
 Marker used by the JSX factory to distinguish class components from function components.
 Do not modify.
 
@@ -86,8 +80,6 @@ Do not modify.
 ### render()
 
 > **render**(): [`JSXElement`](../type-aliases/JSXElement.md) \| `null`
-
-Defined in: [src/component.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/component.ts#L44)
 
 Renders the component's output.
 Override in subclasses to return a DOM node, fragment, or `null`.

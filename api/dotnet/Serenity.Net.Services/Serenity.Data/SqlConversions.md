@@ -19,4 +19,4 @@ public static class SqlConversions
 
 ## See Also
 
-* **Source:** *[SqlConversions.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/SqlHelpers/SqlConversions.cs)*
+* **Source:** *[SqlConversions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/SqlHelpers/SqlConversions.cs)*

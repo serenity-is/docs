@@ -18,4 +18,4 @@ public static class ImpersonationExtensions
 
 ## See Also
 
-* **Source:** *[ImpersonationExtensions.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/Impersonation/ImpersonationExtensions.cs)*
+* **Source:** *[ImpersonationExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Impersonation/ImpersonationExtensions.cs)*

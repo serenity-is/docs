@@ -15,4 +15,4 @@ public interface IRoleListService
 
 ## See Also
 
-* **Source:** *[IRoleListService.cs](https://github.com/serenity-is/Serenity/blob/882461e9795b4808b6c6068fb00cfed131e6a69d/src/core/Authorization/IRoleListService.cs)*
+* **Source:** *[IRoleListService.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/IRoleListService.cs)*

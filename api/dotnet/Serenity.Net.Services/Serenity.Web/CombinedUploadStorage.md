@@ -35,4 +35,4 @@ public class CombinedUploadStorage : IUploadStorage
 ## See Also
 
 * interface [IUploadStorage](./IUploadStorage.md)
-* **Source:** *[CombinedUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/7d4534fc93adbd2968e8fbf317070a0cb6f67b1e/src/services/Upload/CombinedUploadStorage.cs)*
+* **Source:** *[CombinedUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/CombinedUploadStorage.cs)*

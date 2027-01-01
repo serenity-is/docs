@@ -19,4 +19,4 @@ public class PasswordAttemptThrottler
 
 ## See Also
 
-* **Source:** *[PasswordAttemptThrottler.cs](https://github.com/serenity-is/Serenity/blob/edef8e372564c6578d4835aa10246cb6a466e947/common-features/src/extensions/Modules/RateLimiting/PasswordAttemptThrottler.cs)*
+* **Source:** *[PasswordAttemptThrottler.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/RateLimiting/PasswordAttemptThrottler.cs)*

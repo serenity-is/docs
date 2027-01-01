@@ -33,4 +33,4 @@ Creates a new instance of the class
 ## See Also
 
 * interface [IReportRetrieveHandler](../../Serenity.Net.Services/Serenity.Reporting/IReportRetrieveHandler.md)
-* **Source:** *[DefaultReportRetrieveHandler.cs](https://github.com/serenity-is/Serenity/blob/a866a39f743ce5ea53af93438356f4c55337001b/common-features/src/extensions/Modules/Reporting/Tree/DefaultReportRetrieveHandler.cs)*
+* **Source:** *[DefaultReportRetrieveHandler.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/Tree/DefaultReportRetrieveHandler.cs)*

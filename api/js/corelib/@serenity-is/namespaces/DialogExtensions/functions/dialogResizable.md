@@ -4,7 +4,7 @@
 
 > **dialogResizable**(`dialog`, `w?`, `h?`, `mw?`, `mh?`): `void`
 
-Defined in: [src/ui/dialogs/dialogextensions.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts#L17)
+Defined in: [src/ui/dialogs/dialogextensions.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts)
 
 Makes a jQuery UI dialog resizable and applies optional size constraints.
 

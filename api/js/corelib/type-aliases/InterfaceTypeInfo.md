@@ -4,7 +4,7 @@
 
 > **InterfaceTypeInfo**\<`TypeName`\> = [`TypeInfo`](TypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/base/system.ts:754](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L754)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 TypeInfo for an interface. Used with `static [Symbol.typeInfo] = interfaceTypeInfo("...")`.
 This is one of the helper types that are used to make the type name available in declaration files, unlike decorators that does not show in .d.ts files.

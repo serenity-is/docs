@@ -21,4 +21,4 @@ public class RetrieveRequest : ServiceRequest, IIncludeExcludeColumns
 
 * class [ServiceRequest](./ServiceRequest.md)
 * interface [IIncludeExcludeColumns](./IIncludeExcludeColumns.md)
-* **Source:** *[RetrieveRequest.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Models/RetrieveRequest.cs)*
+* **Source:** *[RetrieveRequest.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/RetrieveRequest.cs)*

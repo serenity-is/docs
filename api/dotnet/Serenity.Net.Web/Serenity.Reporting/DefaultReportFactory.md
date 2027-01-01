@@ -34,4 +34,4 @@ Initializes a new instance of the [`DefaultReportFactory`](./DefaultReportFactor
 ## See Also
 
 * interface [IReportFactory](../../Serenity.Net.Services/Serenity.Reporting/IReportFactory.md)
-* **Source:** *[DefaultReportFactory.cs](https://github.com/serenity-is/Serenity/blob/eef6be1d7741640aed4ce405c3b44984620b84be/src/web/Reporting/DefaultReportFactory.cs)*
+* **Source:** *[DefaultReportFactory.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Reporting/DefaultReportFactory.cs)*

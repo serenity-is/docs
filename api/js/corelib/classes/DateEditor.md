@@ -2,7 +2,7 @@
 
 # Class: DateEditor\<P\>
 
-Defined in: [src/ui/editors/dateeditor.tsx:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L25)
+Defined in: [src/ui/editors/dateeditor.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx)
 
 An editor that renders a date input with a date picker.
 
@@ -29,8 +29,6 @@ Widget props type.
 
 > **new DateEditor**\<`P`\>(`props`): `DateEditor`\<`P`\>
 
-Defined in: [src/ui/editors/dateeditor.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L39)
-
 Creates a date editor.
 
 #### Parameters
@@ -55,8 +53,6 @@ Widget props.
 
 > `readonly` **domNode**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/dateeditor.tsx:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L32)
-
 The text input element that backs the editor.
 
 #### Overrides
@@ -68,8 +64,6 @@ The text input element that backs the editor.
 ### idPrefix
 
 > `readonly` **idPrefix**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
 
 The id prefix used for this widget's child element ids.
 
@@ -83,8 +77,6 @@ The id prefix used for this widget's child element ids.
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<[`EditorProps`](../type-aliases/EditorProps.md)\<`P`\>\>
 
-Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
-
 The widget's options/props.
 
 #### Inherited from
@@ -97,8 +89,6 @@ The widget's options/props.
 
 > `readonly` **uniqueName**: `string`
 
-Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
-
 A unique name for this widget instance, used for event namespacing.
 
 #### Inherited from
@@ -110,8 +100,6 @@ A unique name for this widget instance, used for event namespacing.
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/ui/editors/dateeditor.tsx:26](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L26)
 
 #### Implementation of
 
@@ -126,8 +114,6 @@ Defined in: [src/ui/editors/dateeditor.tsx:26](https://github.com/serenity-is/se
 ### dateInputChange()
 
 > `static` **dateInputChange**: (`e`) => `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:321](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L321)
 
 Handles date input change events.
 
@@ -147,8 +133,6 @@ Handles date input change events.
 
 > `static` **defaultDeferInit**: `boolean` = `false`
 
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
-
 Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
 [deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
 default. An application whose widgets are written for deferred
@@ -164,8 +148,6 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
-
 #### Inherited from
 
 [`EditorWidget`](EditorWidget.md).[`isComponent`](EditorWidget.md#iscomponent)
@@ -176,8 +158,6 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 
 > `static` **useFlatpickr**: `boolean`
 
-Defined in: [src/ui/editors/dateeditor.tsx:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L333)
-
 Whether to prefer flatpickr over jQuery UI datepicker.
 
 ## Accessors
@@ -187,8 +167,6 @@ Whether to prefer flatpickr over jQuery UI datepicker.
 #### Get Signature
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
 
 Returns a Fluent(this.domNode) object
 
@@ -207,8 +185,6 @@ Returns a Fluent(this.domNode) object
 #### Get Signature
 
 > **get** `protected` **initialized**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
 
 Whether the widget is initialized: always for one that initializes in its constructor, and for one that
 defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
@@ -229,8 +205,6 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
-
 Returns the widget's props/options.
 
 ##### Returns
@@ -249,8 +223,6 @@ Returns the widget's props/options.
 
 > **get** **readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/editorwidget.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L42)
-
 Returns whether the editor is read-only.
 
 ##### Returns
@@ -262,8 +234,6 @@ True when read-only.
 #### Set Signature
 
 > **set** **readOnly**(`value`): `void`
-
-Defined in: [src/ui/editors/editorwidget.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L48)
 
 Sets whether the editor is read-only.
 
@@ -289,8 +259,6 @@ Sets whether the editor is read-only.
 
 > **get** `protected` **usesDeferredInit**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
-
 Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
 
 ##### Returns
@@ -309,8 +277,6 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): `string`
 
-Defined in: [src/ui/editors/dateeditor.tsx:155](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L155)
-
 Returns the current date value.
 
 ##### Returns
@@ -322,8 +288,6 @@ The date value.
 #### Set Signature
 
 > **set** **value**(`v`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L178)
 
 Sets the date value.
 
@@ -347,8 +311,6 @@ The date value to set.
 
 > **get** **valueAsDate**(): `Date`
 
-Defined in: [src/ui/editors/dateeditor.tsx:193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L193)
-
 Returns the current date value as a Date.
 
 ##### Returns
@@ -360,8 +322,6 @@ The date value.
 #### Set Signature
 
 > **set** **valueAsDate**(`v`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L208)
 
 Sets the date value as a Date.
 
@@ -383,8 +343,6 @@ The date value to set.
 
 > `protected` **addCssClass**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L223)
-
 Adds the widget's CSS class to its DOM node.
 
 #### Returns
@@ -402,8 +360,6 @@ Adds the widget's CSS class to its DOM node.
 #### Call Signature
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -434,8 +390,6 @@ A unique name for the rule, or the rule function when
 #### Call Signature
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -469,8 +423,6 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterRender**(`callback`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
-
 Queues a callback to run after the widget's contents are rendered.
 
 #### Parameters
@@ -494,8 +446,6 @@ The callback to run after rendering.
 ### byId()
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -529,8 +479,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > **change**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
-
 Registers a `change` handler on the widget's DOM node.
 
 #### Parameters
@@ -554,8 +502,6 @@ The change event handler.
 ### changeSelect2()
 
 > **changeSelect2**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -582,8 +528,6 @@ The change event handler.
 
 > **createFlatPickrTrigger**(): `HTMLElement`
 
-Defined in: [src/ui/editors/dateeditor.tsx:373](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L373)
-
 Creates the flatpickr trigger button next to the input.
 
 #### Returns
@@ -597,8 +541,6 @@ The trigger element.
 ### deferredInit()
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
-
-Defined in: [src/ui/widgets/widget.ts:440](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L440)
 
 Does the initialization of a widget that defers it (see [isDeferredInit](Widget.md#isdeferredinit)), once, when [init](#init) or
 [initAsync](#initasync) is called after all its constructors are done. The base classes initialize what their
@@ -620,8 +562,6 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L129)
-
 Cleans up the date picker instance.
 
 #### Returns
@@ -637,8 +577,6 @@ Cleans up the date picker instance.
 ### findById()
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -672,8 +610,6 @@ The matching element, or null if not found.
 
 > **get\_maxDate**(): `Date`
 
-Defined in: [src/ui/editors/dateeditor.tsx:285](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L285)
-
 Returns the maximum allowed date as a Date.
 
 #### Returns
@@ -687,8 +623,6 @@ The maximum date.
 ### get\_maxValue()
 
 > **get\_maxValue**(): `string`
-
-Defined in: [src/ui/editors/dateeditor.tsx:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L253)
 
 Returns the maximum allowed date value.
 
@@ -704,8 +638,6 @@ The maximum value.
 
 > **get\_minDate**(): `Date`
 
-Defined in: [src/ui/editors/dateeditor.tsx:269](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L269)
-
 Returns the minimum allowed date as a Date.
 
 #### Returns
@@ -720,8 +652,6 @@ The minimum date.
 
 > **get\_minValue**(): `string`
 
-Defined in: [src/ui/editors/dateeditor.tsx:237](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L237)
-
 Returns the minimum allowed date value.
 
 #### Returns
@@ -735,8 +665,6 @@ The minimum value.
 ### get\_readOnly()
 
 > **get\_readOnly**(): `boolean`
-
-Defined in: [src/ui/editors/dateeditor.tsx:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L216)
 
 Returns whether the editor is read-only.
 
@@ -756,8 +684,6 @@ True when read-only.
 
 > **get\_sqlMinMax**(): `boolean`
 
-Defined in: [src/ui/editors/dateeditor.tsx:301](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L301)
-
 Whether SQL min/max date bounds are applied.
 
 #### Returns
@@ -771,8 +697,6 @@ True when SQL bounds are set.
 ### get\_value()
 
 > **get\_value**(): `string`
-
-Defined in: [src/ui/editors/dateeditor.tsx:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L142)
 
 Returns the current date value in "yyyy-MM-dd" format.
 
@@ -792,8 +716,6 @@ The date value, or null when empty.
 
 > `protected` **getCssClass**(): `string`
 
-Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
-
 Returns the CSS class(es) applied to the widget's DOM node.
 
 #### Returns
@@ -811,8 +733,6 @@ The space-separated CSS class string.
 ### getCustomAttribute()
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -852,8 +772,6 @@ The matching attribute, or null.
 
 > **getFlatpickrOptions**(`input`): `any`
 
-Defined in: [src/ui/editors/dateeditor.tsx:340](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L340)
-
 Returns the flatpickr options for the given input.
 
 #### Parameters
@@ -876,8 +794,6 @@ Flatpickr options.
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
-
 Returns the closest `.field` element containing the widget's DOM node.
 
 #### Returns
@@ -895,8 +811,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 ### init()
 
 > **init**(): `this`
-
-Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
 
 Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
 later, see [initAsync](#initasync); others are initialized by their constructors already.
@@ -916,8 +830,6 @@ This widget instance.
 ### initAsync()
 
 > **initAsync**(): `Promise`\<`DateEditor`\<`P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -939,8 +851,6 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initNow**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
-
 Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
 initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
 [initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
@@ -959,8 +869,6 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > **internalRenderContents**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
-
 Renders the widget's contents and runs any queued after-render callbacks.
 
 #### Returns
@@ -976,8 +884,6 @@ Renders the widget's contents and runs any queued after-render callbacks.
 ### legacyTemplateRender()
 
 > `protected` **legacyTemplateRender**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
 
 Renders the widget from a legacy `getTemplate` string, if defined.
 
@@ -997,8 +903,6 @@ True if a legacy template was rendered.
 
 > **render**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
-
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
 this method should not be overridden. Override renderContents() instead.
@@ -1017,8 +921,6 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L477)
-
 Renders the widget's contents. Override this to provide custom content.
 
 #### Returns
@@ -1036,8 +938,6 @@ The rendered contents.
 ### set\_maxDate()
 
 > **set\_maxDate**(`value`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:293](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L293)
 
 Sets the maximum allowed date as a Date.
 
@@ -1059,8 +959,6 @@ The maximum date.
 
 > **set\_maxValue**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L261)
-
 Sets the maximum allowed date value.
 
 #### Parameters
@@ -1080,8 +978,6 @@ The maximum value.
 ### set\_minDate()
 
 > **set\_minDate**(`value`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:277](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L277)
 
 Sets the minimum allowed date as a Date.
 
@@ -1103,8 +999,6 @@ The minimum date.
 
 > **set\_minValue**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L245)
-
 Sets the minimum allowed date value.
 
 #### Parameters
@@ -1124,8 +1018,6 @@ The minimum value.
 ### set\_readOnly()
 
 > **set\_readOnly**(`value`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:224](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L224)
 
 Sets whether the editor is read-only.
 
@@ -1151,8 +1043,6 @@ True to enable read-only mode.
 
 > **set\_sqlMinMax**(`value`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:309](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L309)
-
 Sets whether SQL min/max date bounds are applied.
 
 #### Parameters
@@ -1172,8 +1062,6 @@ True to apply SQL bounds.
 ### set\_value()
 
 > **set\_value**(`value`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:163](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L163)
 
 Sets the date value.
 
@@ -1199,8 +1087,6 @@ The date value to set.
 
 > **setToToday**(`triggerChange?`): `void`
 
-Defined in: [src/ui/editors/dateeditor.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L121)
-
 Sets the value to today's date.
 
 #### Parameters
@@ -1220,8 +1106,6 @@ When true, triggers a change event.
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -1266,8 +1150,6 @@ The continuation invoked with the result.
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
 
-Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
-
 Returns an id prefix helper for resolving child element ids.
 
 #### Returns
@@ -1285,8 +1167,6 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 ### create()
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -1325,8 +1205,6 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLInputElement`
 
-Defined in: [src/ui/editors/dateeditor.tsx:30](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L30)
-
 Creates the default text input element for the date editor.
 
 #### Returns
@@ -1344,8 +1222,6 @@ The input element.
 ### dateInputKeyup()
 
 > `static` **dateInputKeyup**(`e`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:328](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L328)
 
 Handles keyup on date inputs to normalize typed dates.
 
@@ -1366,8 +1242,6 @@ Keyboard event.
 ### getWidgetName()
 
 > `static` **getWidgetName**(`type`): `string`
-
-Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -1394,8 +1268,6 @@ The widget name.
 ### isDeferredInit()
 
 > `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
 
 Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
 [initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
@@ -1431,8 +1303,6 @@ only for a class whose own attribute says `"optional"`.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -1472,8 +1342,6 @@ The class type info.
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
 
-Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
-
 Registers this type as an editor with the given type name.
 
 #### Type Parameters
@@ -1511,8 +1379,6 @@ The editor type info.
 ### uiPickerZIndexWorkaround()
 
 > `static` **uiPickerZIndexWorkaround**(`el`): `void`
-
-Defined in: [src/ui/editors/dateeditor.tsx:382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/dateeditor.tsx#L382)
 
 Applies a z-index workaround for the jQuery UI datepicker popup.
 

@@ -26,4 +26,4 @@ public class UnitOfWork : IAsyncDisposable, IDisposable, IUnitOfWork
 ## See Also
 
 * interface [IUnitOfWork](./IUnitOfWork.md)
-* **Source:** *[UnitOfWork.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Data/Connections/UnitOfWork.cs)*
+* **Source:** *[UnitOfWork.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Connections/UnitOfWork.cs)*

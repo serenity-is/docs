@@ -40,4 +40,4 @@ The ID of a record is in the column of its kind ([`EntityIdInt`](./DataTranslati
 
 ## See Also
 
-* **Source:** *[DataTranslationTable.cs](https://github.com/serenity-is/Serenity/blob/bf8589f769b17635df53eef14b3d92c70aa4dc16/src/services/RequestHandlers/IntegratedFeatures/Localization/DataTranslationTable.cs)*
+* **Source:** *[DataTranslationTable.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/IntegratedFeatures/Localization/DataTranslationTable.cs)*

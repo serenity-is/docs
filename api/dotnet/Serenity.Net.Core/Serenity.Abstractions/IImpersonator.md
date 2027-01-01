@@ -20,4 +20,4 @@ It applies to the current request. Without a request, it applies to the current 
 
 ## See Also
 
-* **Source:** *[IImpersonator.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Authorization/IImpersonator.cs)*
+* **Source:** *[IImpersonator.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/IImpersonator.cs)*

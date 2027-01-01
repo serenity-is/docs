@@ -4,7 +4,7 @@
 
 > **Show**\<`TWhen`\>(`props`): [`JSXElement`](../type-aliases/JSXElement.md)
 
-Defined in: [src/show.ts:109](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/show.ts#L109)
+Defined in: [src/show.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/show.ts)
 
 Conditional rendering helper similar to Solid's `<Show>`.
 

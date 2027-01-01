@@ -32,4 +32,4 @@ Initializes a new instance.
 ## See Also
 
 * interface [IServiceResolver&lt;TService&gt;](../Serenity/IServiceResolver-1.md)
-* **Source:** *[ServiceResolver.cs](https://github.com/serenity-is/Serenity/blob/df6fb676c90d207452f30ac96d17cc9ba967a264/src/core/Helpers/ServiceResolver.cs)*
+* **Source:** *[ServiceResolver.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Helpers/ServiceResolver.cs)*

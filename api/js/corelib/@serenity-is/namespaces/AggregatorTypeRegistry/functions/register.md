@@ -4,7 +4,7 @@
 
 > **register**(`cls`): `void`
 
-Defined in: [src/slick/aggregatortyperegistry.ts:34](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts#L34)
+Defined in: [src/slick/aggregatortyperegistry.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/aggregatortyperegistry.ts)
 
 Registers a new aggregator class.
 

@@ -4,7 +4,7 @@
 
 > `const` **isArray**: (`arg`) => `arg is any[]` = `Array.isArray`
 
-Defined in: [src/compat/arrays-compat.ts:166](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L166)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Tests whether a value is an array.
 

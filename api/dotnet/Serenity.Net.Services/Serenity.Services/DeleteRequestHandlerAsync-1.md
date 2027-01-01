@@ -32,4 +32,4 @@ Initializes a new instance of the class.
 * interface [IDeleteHandlerAsync&lt;TRow&gt;](./IDeleteHandlerAsync-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
 * interface [IIdRow](../Serenity.Data/IIdRow.md)
-* **Source:** *[DeleteRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/d867db7e483c51f5b1e62c31118c3b729fc6b78f/src/services/RequestHandlers/Delete/DeleteRequestHandlerAsyncT.cs)*
+* **Source:** *[DeleteRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Delete/DeleteRequestHandlerAsyncT.cs)*

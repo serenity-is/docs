@@ -4,7 +4,7 @@
 
 > **toggleClick**\<`TItem`\>(`e`, `row`, `cell`, `view`, `getId`): `void`
 
-Defined in: [src/ui/helpers/slicktreehelper.tsx:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx#L125)
+Defined in: [src/ui/helpers/slicktreehelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx)
 
 Handles a click on a tree toggle, expanding or collapsing the item and its
 descendants when the shift key is held.

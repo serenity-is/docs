@@ -18,4 +18,4 @@ public class GenerateInterfaceAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[GenerateInterfaceAttribute.cs](https://github.com/serenity-is/Serenity/blob/e768fb1a49dd2e1bb1b07b731a35b980f050888b/src/core/ComponentModel/Extensibility/GenerateInterfaceAttribute.cs)*
+* **Source:** *[GenerateInterfaceAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Extensibility/GenerateInterfaceAttribute.cs)*

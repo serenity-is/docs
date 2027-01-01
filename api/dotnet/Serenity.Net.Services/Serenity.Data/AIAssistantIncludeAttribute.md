@@ -17,4 +17,4 @@ public sealed class AIAssistantIncludeAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[AIAssistantIncludeAttribute.cs](https://github.com/serenity-is/Serenity/blob/181c5f7cffabd29ee6e99c9079a31c2585ccb162/src/services/Data/Mapping/AIAssistantIncludeAttribute.cs)*
+* **Source:** *[AIAssistantIncludeAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/AIAssistantIncludeAttribute.cs)*

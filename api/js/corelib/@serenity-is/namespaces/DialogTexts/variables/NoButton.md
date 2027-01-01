@@ -4,6 +4,6 @@
 
 > `const` **NoButton**: `string`
 
-Defined in: [src/base/dialogs.tsx:950](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L950)
+Defined in: [src/base/dialogs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx)
 
 Text for the "No" button in dialogs.

@@ -17,4 +17,4 @@ public enum CheckLabelPosition
 
 ## See Also
 
-* **Source:** *[CheckLabelPosition.cs](https://github.com/serenity-is/Serenity/blob/f1c09a9541fdeef86e31acb26c6974ab1d8c8936/src/core/ComponentModel/PropertyGrid/EditorTypes/CheckLabelPosition.cs)*
+* **Source:** *[CheckLabelPosition.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/CheckLabelPosition.cs)*

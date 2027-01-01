@@ -32,4 +32,4 @@ Initializes a new instance of the [`Parameter`](./Parameter.md) struct.
 
 ## See Also
 
-* **Source:** *[Parameter.cs](https://github.com/serenity-is/Serenity/blob/693241c83ea72bbdcad767653dcd87c6afd5bb8b/src/services/Data/QueryModel/Parameter.cs)*
+* **Source:** *[Parameter.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryModel/Parameter.cs)*

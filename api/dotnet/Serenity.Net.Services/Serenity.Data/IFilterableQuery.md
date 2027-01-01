@@ -18,4 +18,4 @@ public interface IFilterableQuery : IQueryWithParams
 ## See Also
 
 * interface [IQueryWithParams](./IQueryWithParams.md)
-* **Source:** *[IFilterableQuery.cs](https://github.com/serenity-is/Serenity/blob/de0a044eefe64e0284eb9b4ee9ae4d70a32f1359/src/services/Data/QueryModel/IFilterableQuery.cs)*
+* **Source:** *[IFilterableQuery.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryModel/IFilterableQuery.cs)*

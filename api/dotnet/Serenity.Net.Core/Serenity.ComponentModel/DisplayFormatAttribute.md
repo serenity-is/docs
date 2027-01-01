@@ -33,4 +33,4 @@ Initializes a new instance of the [`DisplayFormatAttribute`](./DisplayFormatAttr
 
 ## See Also
 
-* **Source:** *[DisplayFormatAttribute.cs](https://github.com/serenity-is/Serenity/blob/57fcdff93bb631e41a5563937cceee16300565d9/src/core/ComponentModel/Columns/Formatting/DisplayFormatAttribute.cs)*
+* **Source:** *[DisplayFormatAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/Formatting/DisplayFormatAttribute.cs)*

@@ -4,7 +4,7 @@
 
 > **useImperativeHandle**\<`T`\>(`ref`, `init`): `void`
 
-Defined in: [../domwise/dist/index.d.ts:2775](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2775)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Compatibility helper similar to React's `useImperativeHandle`.
 

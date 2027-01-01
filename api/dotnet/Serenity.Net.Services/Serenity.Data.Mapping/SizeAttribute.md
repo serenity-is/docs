@@ -17,4 +17,4 @@ public class SizeAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[SizeAttribute.cs](https://github.com/serenity-is/Serenity/blob/58a96041936e2723b36180dfb2dcaa910540d074/src/services/Data/Mapping/SizeAttribute.cs)*
+* **Source:** *[SizeAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/SizeAttribute.cs)*

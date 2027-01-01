@@ -2,7 +2,7 @@
 
 # Class: EventSubscriber
 
-Defined in: [src/core/event.ts:279](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L279)
+Defined in: [src/core/event.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts)
 
 Aggregates subscriptions across multiple emitters and allows bulk unsubscribe.
 Useful for plugins/components that subscribe to many grid events and need
@@ -23,8 +23,6 @@ a single `unsubscribeAll()` on destroy.
 ### subscribe()
 
 > **subscribe**\<`TArgs`, `TEvent`\>(`event`, `handler`): `this`
-
-Defined in: [src/core/event.ts:288](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L288)
 
 Subscribes `handler` to `event` and tracks the pair for later bulk cleanup.
 
@@ -64,8 +62,6 @@ Handler to register.
 
 > **unsubscribe**\<`TArgs`, `TEvent`\>(`event`, `handler`): `this`
 
-Defined in: [src/core/event.ts:304](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L304)
-
 Unsubscribes a previously tracked handler.
 
 #### Type Parameters
@@ -103,8 +99,6 @@ Handler to remove.
 ### unsubscribeAll()
 
 > **unsubscribeAll**(): `EventSubscriber`
-
-Defined in: [src/core/event.ts:322](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L322)
 
 Unsubscribes all tracked handlers.
 

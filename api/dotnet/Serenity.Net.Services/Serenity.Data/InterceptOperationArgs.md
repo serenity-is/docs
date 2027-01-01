@@ -22,4 +22,4 @@ public abstract record InterceptOperationArgs
 
 ## See Also
 
-* **Source:** *[InterceptOperationArgs.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Data/Interceptors/InterceptOperationArgs.cs)*
+* **Source:** *[InterceptOperationArgs.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Interceptors/InterceptOperationArgs.cs)*

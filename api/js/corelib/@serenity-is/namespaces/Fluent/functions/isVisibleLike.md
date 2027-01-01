@@ -4,7 +4,7 @@
 
 > **isVisibleLike**(`element`): `boolean`
 
-Defined in: [src/base/fluent.ts:688](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L688)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Tests whether the element is considered visible (jQuery `:visible` semantics).
 

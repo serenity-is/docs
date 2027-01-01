@@ -27,4 +27,4 @@ Only list addresses that you trust, as anyone else can send these headers too.
 
 ## See Also
 
-* **Source:** *[ForwardedHeadersSettings.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/common-features/src/extensions/Modules/ForwardedHeaders/ForwardedHeadersSettings.cs)*
+* **Source:** *[ForwardedHeadersSettings.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/ForwardedHeaders/ForwardedHeadersSettings.cs)*

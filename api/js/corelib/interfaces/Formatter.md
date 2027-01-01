@@ -2,7 +2,7 @@
 
 # Interface: Formatter
 
-Defined in: [src/slick/slicktypes.ts:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L23)
+Defined in: [src/slick/slicktypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts)
 
 Legacy formatter contract. Prefer [Format](../type-aliases/Format.md).
 
@@ -11,8 +11,6 @@ Legacy formatter contract. Prefer [Format](../type-aliases/Format.md).
 ### format()
 
 > **format**(`ctx`): `FormatterResult`
-
-Defined in: [src/slick/slicktypes.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L25)
 
 Formats a cell value.
 

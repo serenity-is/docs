@@ -23,4 +23,4 @@ public static class JSON
 
 ## See Also
 
-* **Source:** *[Json.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Json/Json.cs)*
+* **Source:** *[Json.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Json/Json.cs)*

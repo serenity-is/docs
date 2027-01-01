@@ -33,4 +33,4 @@ Initializes a new instance of the [`OuterApplyAttribute`](./OuterApplyAttribute.
 ## See Also
 
 * interface [ISqlJoin](./ISqlJoin.md)
-* **Source:** *[OuterApplyAttribute.cs](https://github.com/serenity-is/Serenity/blob/9bdd88fd415201195fde6c80a27910d26410d8c6/src/services/Data/Mapping/OuterApplyAttribute.cs)*
+* **Source:** *[OuterApplyAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/OuterApplyAttribute.cs)*

@@ -4,7 +4,7 @@
 
 > **registerType**(): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L12)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy decorator that registers a type via `registerType`.
 

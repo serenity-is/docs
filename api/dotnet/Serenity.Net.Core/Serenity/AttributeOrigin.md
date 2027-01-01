@@ -22,4 +22,4 @@ public enum AttributeOrigin
 
 ## See Also
 
-* **Source:** *[AttributeOrigin.cs](https://github.com/serenity-is/Serenity/blob/dfc36d281396433b9fb533e17d3860d79b2b4732/src/core/Reflection/AttributeOrigin.cs)*
+* **Source:** *[AttributeOrigin.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Reflection/AttributeOrigin.cs)*

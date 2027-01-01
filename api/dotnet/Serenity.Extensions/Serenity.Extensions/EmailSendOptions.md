@@ -27,4 +27,4 @@ public class EmailSendOptions
 
 ## See Also
 
-* **Source:** *[EmailSendOptions.cs](https://github.com/serenity-is/Serenity/blob/63784500d99f0bc00d433fdb3379f279dd1d30cf/common-features/src/extensions/Modules/EmailSender/EmailSendOptions.cs)*
+* **Source:** *[EmailSendOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EmailSender/EmailSendOptions.cs)*

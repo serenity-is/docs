@@ -27,4 +27,4 @@ A condition only hides: a field hidden by [`VisibleAttribute`](./VisibleAttribut
 ## See Also
 
 * class [PropertyConditionAttribute](./PropertyConditionAttribute.md)
-* **Source:** *[VisibleWhenAttribute.cs](https://github.com/serenity-is/Serenity/blob/1eb5158a5895d86fdddd7c94fd72a6f645432cb5/src/core/ComponentModel/PropertyGrid/VisibleWhenAttribute.cs)*
+* **Source:** *[VisibleWhenAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/VisibleWhenAttribute.cs)*

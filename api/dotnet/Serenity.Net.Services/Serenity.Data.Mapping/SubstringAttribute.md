@@ -33,4 +33,4 @@ public class SubstringAttribute : BaseExpressionAttribute
 ## See Also
 
 * class [BaseExpressionAttribute](./BaseExpressionAttribute.md)
-* **Source:** *[SubstringAttribute.cs](https://github.com/serenity-is/Serenity/blob/b3dd582d5e3c463e59a4dcee62b7c96f3610b91d/src/services/Data/Mapping/SubstringAttribute.cs)*
+* **Source:** *[SubstringAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/SubstringAttribute.cs)*

@@ -21,4 +21,4 @@ public class ExcelExportOptions
 
 ## See Also
 
-* **Source:** *[ExcelExportOptions.cs](https://github.com/serenity-is/Serenity/blob/98862443b15dacfb48f23e7b2ed95b2e0ab404a3/common-features/src/extensions/Modules/Reporting/DataReport/ExcelExportOptions.cs)*
+* **Source:** *[ExcelExportOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/DataReport/ExcelExportOptions.cs)*

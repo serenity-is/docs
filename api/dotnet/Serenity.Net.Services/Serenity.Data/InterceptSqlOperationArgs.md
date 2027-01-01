@@ -23,4 +23,4 @@ public abstract record InterceptSqlOperationArgs : IEquatable<InterceptOperation
 ## See Also
 
 * record [InterceptOperationArgs](./InterceptOperationArgs.md)
-* **Source:** *[InterceptSqlOperationArgs.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Data/Interceptors/InterceptSqlOperationArgs.cs)*
+* **Source:** *[InterceptSqlOperationArgs.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Interceptors/InterceptSqlOperationArgs.cs)*

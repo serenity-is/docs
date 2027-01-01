@@ -27,4 +27,4 @@ Initializes a new instance of the [`ValueCriteria`](./ValueCriteria.md) class.
 ## See Also
 
 * class [BaseCriteria](./BaseCriteria.md)
-* **Source:** *[ValueCriteria.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/Criteria/ValueCriteria.cs)*
+* **Source:** *[ValueCriteria.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/ValueCriteria.cs)*

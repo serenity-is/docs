@@ -4,7 +4,7 @@
 
 > **parsePx**(`str`): `number`
 
-Defined in: [src/core/util.tsx:198](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx#L198)
+Defined in: [src/core/util.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/util.tsx)
 
 Parses a CSS pixel string (e.g. `"20px"`) into a number, returning `0` for non-numeric input.
 

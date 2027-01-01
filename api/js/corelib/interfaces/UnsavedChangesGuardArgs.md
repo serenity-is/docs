@@ -2,7 +2,7 @@
 
 # Interface: UnsavedChangesGuardArgs
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:97](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L97)
+Defined in: [src/ui/dialogs/entitydialog.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx)
 
 The arguments of the handler of `EntityDialog.enableUnsavedChangesGuard`.
 
@@ -12,8 +12,6 @@ The arguments of the handler of `EntityDialog.enableUnsavedChangesGuard`.
 
 > **cancel**: `boolean`
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L100)
-
 Set to true to leave the dialog without the guard.
 
 ***
@@ -22,4 +20,3 @@ Set to true to leave the dialog without the guard.
 
 > **dialog**: [`EntityDialog`](../classes/EntityDialog.md)\<`any`, `any`\>
 
-Defined in: [src/ui/dialogs/entitydialog.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/entitydialog.tsx#L98)

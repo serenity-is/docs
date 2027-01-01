@@ -16,4 +16,4 @@ public interface IHtmlReportPdfRenderer
 
 ## See Also
 
-* **Source:** *[IHtmlReportPdfRenderer.cs](https://github.com/serenity-is/Serenity/blob/9e240c8d9fe831dcec01c8307a092b8c6b962165/src/services/Reporting/HtmlToPdf/IHtmlReportPdfRenderer.cs)*
+* **Source:** *[IHtmlReportPdfRenderer.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/HtmlToPdf/IHtmlReportPdfRenderer.cs)*

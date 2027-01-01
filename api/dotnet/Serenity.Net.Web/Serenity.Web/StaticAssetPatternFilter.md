@@ -16,4 +16,4 @@ public sealed class StaticAssetPatternFilter
 
 ## See Also
 
-* **Source:** *[StaticAssetPatternFilter.cs](https://github.com/serenity-is/Serenity/blob/4454657c2d936efdadbb406a7a7e589bd4371521/src/web/Mvc/StaticAssets/StaticAssetPatternFilter.cs)*
+* **Source:** *[StaticAssetPatternFilter.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/StaticAssets/StaticAssetPatternFilter.cs)*

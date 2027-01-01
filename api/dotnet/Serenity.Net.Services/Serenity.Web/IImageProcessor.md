@@ -18,4 +18,4 @@ public interface IImageProcessor
 
 ## See Also
 
-* **Source:** *[IImageProcessor.cs](https://github.com/serenity-is/Serenity/blob/0099d63a602a52c07d9e3e148b7308f9e615cf57/src/services/Upload/IImageProcessor.cs)*
+* **Source:** *[IImageProcessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/IImageProcessor.cs)*

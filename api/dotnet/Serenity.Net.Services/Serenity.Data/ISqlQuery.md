@@ -30,4 +30,4 @@ public interface ISqlQuery : IQueryWithParams
 ## See Also
 
 * interface [IQueryWithParams](./IQueryWithParams.md)
-* **Source:** *[ISqlQuery.cs](https://github.com/serenity-is/Serenity/blob/6e521bfc632b686bd33cfa0fa27cc54852a56835/src/services/Data/QueryModel/ISqlQuery.cs)*
+* **Source:** *[ISqlQuery.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryModel/ISqlQuery.cs)*

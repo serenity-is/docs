@@ -17,4 +17,4 @@ public class EmailButtonModel
 
 ## See Also
 
-* **Source:** *[EmailButtonModel.cs](https://github.com/serenity-is/Serenity/blob/95da51d246831b809a139ae4a17f0dbb007db073/common-features/src/extensions/Modules/EmailSender/EmailButtonModel.cs)*
+* **Source:** *[EmailButtonModel.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EmailSender/EmailButtonModel.cs)*

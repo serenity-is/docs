@@ -24,7 +24,7 @@ Delegated handler to remove.
 
 > **off**\<`K`\>(`element`, `type`, `listener?`): `void`
 
-Defined in: [src/base/fluent.ts:610](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L610)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Removes an event listener (or all listeners for a namespaced type).
 
@@ -64,8 +64,6 @@ Specific callback to remove. When omitted, all listeners for `type` are removed.
 
 > **off**(`element`, `type`, `listener?`): `void`
 
-Defined in: [src/base/fluent.ts:618](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L618)
-
 Removes an event listener.
 
 ### Parameters
@@ -97,8 +95,6 @@ Specific callback to remove. When omitted, all listeners for `type` are removed.
 ## Call Signature
 
 > **off**(`element`, `type`, `selector?`, `delegationHandler?`): `void`
-
-Defined in: [src/base/fluent.ts:627](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L627)
 
 Removes a delegated event listener.
 

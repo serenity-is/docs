@@ -24,4 +24,4 @@ public class FormWidthAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[FormWidthAttribute.cs](https://github.com/serenity-is/Serenity/blob/f6e8fbd471acf749bf428fea3e2e6e4ed5117595/src/core/ComponentModel/PropertyGrid/Layout/FormWidthAttribute.cs)*
+* **Source:** *[FormWidthAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/Layout/FormWidthAttribute.cs)*

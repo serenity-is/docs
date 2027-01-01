@@ -20,4 +20,4 @@ This type is part of a legacy plugin system design. It is generally not required
 
 ## See Also
 
-* **Source:** *[PrecompiledViewsAttribute.cs](https://github.com/serenity-is/Serenity/blob/42921a2cabf9c9256331037e2f6cd60672b97071/src/core/Plugins/PrecompiledViewsAttribute.cs)*
+* **Source:** *[PrecompiledViewsAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Plugins/PrecompiledViewsAttribute.cs)*

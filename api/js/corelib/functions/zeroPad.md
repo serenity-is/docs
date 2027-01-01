@@ -4,7 +4,7 @@
 
 > **zeroPad**(`n`, `len`): `string`
 
-Defined in: [src/compat/strings-compat.ts:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L139)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Left-pads the decimal representation of `n` with `"0"` to reach `len` characters.
 

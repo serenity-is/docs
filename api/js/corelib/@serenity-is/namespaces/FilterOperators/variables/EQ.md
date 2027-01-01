@@ -4,6 +4,6 @@
 
 > `const` **EQ**: `"eq"` = `'eq'`
 
-Defined in: [src/ui/filtering/filteroperator.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L29)
+Defined in: [src/ui/filtering/filteroperator.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts)
 
 Equals operator.

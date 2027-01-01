@@ -4,7 +4,7 @@
 
 > **startsWith**(`s`, `prefix`): `boolean`
 
-Defined in: [src/compat/strings-compat.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L56)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Determines whether a string starts with the specified prefix.
 

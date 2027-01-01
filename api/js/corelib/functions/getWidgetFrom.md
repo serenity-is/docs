@@ -4,7 +4,7 @@
 
 > **getWidgetFrom**\<`TWidget`\>(`element`, `type?`, `context?`): `TWidget`
 
-Defined in: [src/ui/widgets/widgetutils.ts:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L108)
+Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
 Finds a widget associated with an element, throwing an error if none is
 found.

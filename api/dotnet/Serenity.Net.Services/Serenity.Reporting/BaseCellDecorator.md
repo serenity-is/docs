@@ -28,4 +28,4 @@ public abstract class BaseCellDecorator : ICellDecorator
 ## See Also
 
 * interface [ICellDecorator](./ICellDecorator.md)
-* **Source:** *[BaseCellDecorator.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Reporting/Decorators/BaseCellDecorator.cs)*
+* **Source:** *[BaseCellDecorator.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/Decorators/BaseCellDecorator.cs)*

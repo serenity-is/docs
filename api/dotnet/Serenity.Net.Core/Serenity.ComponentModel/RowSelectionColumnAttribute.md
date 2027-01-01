@@ -19,4 +19,4 @@ public class RowSelectionColumnAttribute : Attribute, IIntrinsicPropertyAttribut
 ## See Also
 
 * interface [IIntrinsicPropertyAttributeProvider](../Serenity.Reflection/IIntrinsicPropertyAttributeProvider.md)
-* **Source:** *[RowSelectionColumnAttribute.cs](https://github.com/serenity-is/Serenity/blob/8725e499bc8d65426649c09c4b213c4b71cfc1d4/src/core/ComponentModel/Columns/RowSelectionColumnAttribute.cs)*
+* **Source:** *[RowSelectionColumnAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/RowSelectionColumnAttribute.cs)*

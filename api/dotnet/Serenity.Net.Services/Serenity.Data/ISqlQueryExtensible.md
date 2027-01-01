@@ -22,4 +22,4 @@ public interface ISqlQueryExtensible
 
 ## See Also
 
-* **Source:** *[ISqlQueryExtensible.cs](https://github.com/serenity-is/Serenity/blob/0aaa1da3453671b5b3a27163a81252705e826f6f/src/services/Data/QueryModel/ISqlQueryExtensible.cs)*
+* **Source:** *[ISqlQueryExtensible.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryModel/ISqlQueryExtensible.cs)*

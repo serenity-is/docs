@@ -21,4 +21,4 @@ public interface IListHandlerAsync<TRow, TListRequest> :
 * class [ListResponse&lt;T&gt;](./ListResponse-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
 * class [ListRequest](./ListRequest.md)
-* **Source:** *[IListHandlerAsyncT2.cs](https://github.com/serenity-is/Serenity/blob/6b0ee5bf7cf3317b3c89e88bd6a74f4e510d83c6/src/services/RequestHandlers/List/IListHandlerAsyncT2.cs)*
+* **Source:** *[IListHandlerAsyncT2.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/IListHandlerAsyncT2.cs)*

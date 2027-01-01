@@ -42,4 +42,4 @@ Initializes a new instance of the [`LocalTextScript`](./LocalTextScript.md) clas
 * class [DynamicScript](../../Serenity.Net.Services/Serenity.Web/DynamicScript.md)
 * interface [ICacheSuffix](../../Serenity.Net.Core/Serenity.Web/ICacheSuffix.md)
 * interface [INamedDynamicScript](../../Serenity.Net.Core/Serenity.Web/INamedDynamicScript.md)
-* **Source:** *[LocalTextScript.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/DynamicScript/DynamicScriptTypes/LocalTextScript.cs)*
+* **Source:** *[LocalTextScript.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/DynamicScriptTypes/LocalTextScript.cs)*

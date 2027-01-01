@@ -4,7 +4,7 @@
 
 > **useIdPrefix**(`prefix`): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
 
-Defined in: [src/ui/widgets/widgetutils.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L150)
+Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
 Creates an id prefix helper for resolving child element ids.
 

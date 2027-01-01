@@ -4,7 +4,7 @@
 
 > **CheckBoxFormatter**(`ctx`): [`FormatterResult`](../type-aliases/FormatterResult.md)
 
-Defined in: [src/formatters/formatters.ts:64](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/formatters.ts#L64)
+Defined in: [src/formatters/formatters.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/formatters.ts)
 
 Renders a boolean value as a styled checkbox icon (`<i>` with
 `slick-checkbox` / `checked` classes).

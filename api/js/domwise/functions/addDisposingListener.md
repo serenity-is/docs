@@ -4,7 +4,7 @@
 
 > **addDisposingListener**\<`T`\>(`target`, `handler`, `regKey?`): `T` \| `null` \| `undefined`
 
-Defined in: [src/disposing-listener.ts:130](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts#L130)
+Defined in: [src/disposing-listener.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts)
 
 Registers a disposing listener for an element.
 

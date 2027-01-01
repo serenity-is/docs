@@ -2,7 +2,7 @@
 
 # Interface: ArgsColumn
 
-Defined in: [src/core/eventargs.ts:11](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L11)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)
 
 Payload for events associated with a specific column.
 
@@ -21,8 +21,6 @@ Payload for events associated with a specific column.
 
 > **column**: [`Column`](Column.md)
 
-Defined in: [src/core/eventargs.ts:13](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L13)
-
 Column related to the event.
 
 ***
@@ -30,8 +28,6 @@ Column related to the event.
 ### grid
 
 > **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Defined in: [src/core/eventargs.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L7)
 
 Grid instance that emitted the event.
 

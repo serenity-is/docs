@@ -2,7 +2,7 @@
 
 # Class: BasePanel\<P\>
 
-Defined in: [src/ui/widgets/basepanel.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L14)
+Defined in: [src/ui/widgets/basepanel.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts)
 
 Base class for panel-style widgets that manage a form, tabs and a toolbar.
 It wires up validation, tab initialization and toolbar buttons from the
@@ -30,8 +30,6 @@ Widget props type.
 
 > **new BasePanel**\<`P`\>(`props`): `BasePanel`\<`P`\>
 
-Defined in: [src/ui/widgets/basepanel.ts:21](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L21)
-
 Creates a panel, initializing the validator, tabs and toolbar.
 
 #### Parameters
@@ -56,8 +54,6 @@ Widget props forwarded to [Widget](Widget.md).
 
 > `readonly` **domNode**: `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L98)
-
 The DOM node this widget is bound to.
 
 #### Inherited from
@@ -69,8 +65,6 @@ The DOM node this widget is bound to.
 ### idPrefix
 
 > `readonly` **idPrefix**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
 
 The id prefix used for this widget's child element ids.
 
@@ -84,8 +78,6 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **isPanel**: `boolean`
 
-Defined in: [src/ui/widgets/basepanel.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L75)
-
 Whether this panel is rendered as a panel.
 
 ***
@@ -93,8 +85,6 @@ Whether this panel is rendered as a panel.
 ### options
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
 
 The widget's options/props.
 
@@ -108,8 +98,6 @@ The widget's options/props.
 
 > `protected` **responsive**: `boolean`
 
-Defined in: [src/ui/widgets/basepanel.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L77)
-
 Whether this panel is responsive.
 
 ***
@@ -117,8 +105,6 @@ Whether this panel is responsive.
 ### tabs
 
 > `protected` **tabs**: [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/basepanel.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L69)
 
 The initialized tabs element, if the panel has a `Tabs` div.
 
@@ -128,8 +114,6 @@ The initialized tabs element, if the panel has a `Tabs` div.
 
 > `protected` **toolbar**: [`Toolbar`](Toolbar.md)
 
-Defined in: [src/ui/widgets/basepanel.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L71)
-
 The initialized toolbar, if the panel has a `Toolbar` div.
 
 ***
@@ -137,8 +121,6 @@ The initialized toolbar, if the panel has a `Toolbar` div.
 ### uniqueName
 
 > `readonly` **uniqueName**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
 
 A unique name for this widget instance, used for event namespacing.
 
@@ -152,8 +134,6 @@ A unique name for this widget instance, used for event namespacing.
 
 > `protected` **validator**: [`Validator`](Validator.md)
 
-Defined in: [src/ui/widgets/basepanel.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L73)
-
 The form validator, if the panel has a `Form` element.
 
 ***
@@ -161,8 +141,6 @@ The form validator, if the panel has a `Form` element.
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/ui/widgets/basepanel.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L15)
 
 #### Overrides
 
@@ -173,8 +151,6 @@ Defined in: [src/ui/widgets/basepanel.ts:15](https://github.com/serenity-is/sere
 ### defaultDeferInit
 
 > `static` **defaultDeferInit**: `boolean` = `false`
-
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
 
 Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
 [deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
@@ -191,8 +167,6 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
-
 #### Inherited from
 
 [`Widget`](Widget.md).[`isComponent`](Widget.md#iscomponent)
@@ -204,8 +178,6 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 #### Get Signature
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
 
 Returns a Fluent(this.domNode) object
 
@@ -224,8 +196,6 @@ Returns a Fluent(this.domNode) object
 #### Get Signature
 
 > **get** `protected` **initialized**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
 
 Whether the widget is initialized: always for one that initializes in its constructor, and for one that
 defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
@@ -246,8 +216,6 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
-
 Returns the widget's props/options.
 
 ##### Returns
@@ -266,8 +234,6 @@ Returns the widget's props/options.
 
 > **get** `protected` **usesDeferredInit**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
-
 Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
 
 ##### Returns
@@ -283,8 +249,6 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 ### addCssClass()
 
 > `protected` **addCssClass**(): `void`
-
-Defined in: [src/ui/widgets/widget.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L223)
 
 Adds the widget's CSS class to its DOM node.
 
@@ -303,8 +267,6 @@ Adds the widget's CSS class to its DOM node.
 #### Call Signature
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -335,8 +297,6 @@ A unique name for the rule, or the rule function when
 #### Call Signature
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -370,8 +330,6 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterRender**(`callback`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
-
 Queues a callback to run after the widget's contents are rendered.
 
 #### Parameters
@@ -396,8 +354,6 @@ The callback to run after rendering.
 
 > **arrange**(): `void`
 
-Defined in: [src/ui/widgets/basepanel.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L82)
-
 Triggers a `layout` event on all visible `.require-layout` elements.
 
 #### Returns
@@ -409,8 +365,6 @@ Triggers a `layout` event on all visible `.require-layout` elements.
 ### byId()
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -444,8 +398,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > **change**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
-
 Registers a `change` handler on the widget's DOM node.
 
 #### Parameters
@@ -469,8 +421,6 @@ The change event handler.
 ### changeSelect2()
 
 > **changeSelect2**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -497,8 +447,6 @@ The change event handler.
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/widgets/basepanel.ts:32](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L32)
-
 Initializes a panel that defers its initialization (see Widget.isDeferredInit): its contents, and then what the
 constructor does for the others.
 
@@ -516,8 +464,6 @@ constructor does for the others.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/basepanel.ts:50](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L50)
-
 Destroys the tabs, toolbar and validator, then delegates to the base destroy.
 
 #### Returns
@@ -533,8 +479,6 @@ Destroys the tabs, toolbar and validator, then delegates to the base destroy.
 ### findById()
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -568,8 +512,6 @@ The matching element, or null if not found.
 
 > `protected` **getCssClass**(): `string`
 
-Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
-
 Returns the CSS class(es) applied to the widget's DOM node.
 
 #### Returns
@@ -587,8 +529,6 @@ The space-separated CSS class string.
 ### getCustomAttribute()
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -628,8 +568,6 @@ The matching attribute, or null.
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
-
 Returns the closest `.field` element containing the widget's DOM node.
 
 #### Returns
@@ -648,8 +586,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 
 > `protected` **getToolbarButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
 
-Defined in: [src/ui/widgets/basepanel.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L92)
-
 Returns the buttons to show in the panel toolbar.
 
 #### Returns
@@ -664,8 +600,6 @@ Toolbar button definitions.
 
 > `protected` **getValidatorOptions**(): `any`
 
-Defined in: [src/ui/widgets/basepanel.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L100)
-
 Returns the options used to configure the form validator.
 
 #### Returns
@@ -679,8 +613,6 @@ Validator options object.
 ### init()
 
 > **init**(): `this`
-
-Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
 
 Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
 later, see [initAsync](#initasync); others are initialized by their constructors already.
@@ -700,8 +632,6 @@ This widget instance.
 ### initAsync()
 
 > **initAsync**(): `Promise`\<`BasePanel`\<`P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -723,8 +653,6 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initNow**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
-
 Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
 initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
 [initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
@@ -743,8 +671,6 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > `protected` **initTabs**(): `void`
 
-Defined in: [src/ui/widgets/basepanel.ts:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L107)
-
 Initializes the tabs from the `Tabs` div, if present.
 
 #### Returns
@@ -756,8 +682,6 @@ Initializes the tabs from the `Tabs` div, if present.
 ### initToolbar()
 
 > `protected` **initToolbar**(): `void`
-
-Defined in: [src/ui/widgets/basepanel.ts:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L117)
 
 Initializes the toolbar from the `Toolbar` div, if present.
 
@@ -771,8 +695,6 @@ Initializes the toolbar from the `Toolbar` div, if present.
 
 > `protected` **initValidator**(): `void`
 
-Defined in: [src/ui/widgets/basepanel.ts:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L127)
-
 Initializes the form validator from the `Form` element, if present.
 
 #### Returns
@@ -784,8 +706,6 @@ Initializes the form validator from the `Form` element, if present.
 ### internalRenderContents()
 
 > **internalRenderContents**(): `void`
-
-Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
 
 Renders the widget's contents and runs any queued after-render callbacks.
 
@@ -802,8 +722,6 @@ Renders the widget's contents and runs any queued after-render callbacks.
 ### legacyTemplateRender()
 
 > `protected` **legacyTemplateRender**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
 
 Renders the widget from a legacy `getTemplate` string, if defined.
 
@@ -823,8 +741,6 @@ True if a legacy template was rendered.
 
 > **render**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
-
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
 this method should not be overridden. Override renderContents() instead.
@@ -842,8 +758,6 @@ this method should not be overridden. Override renderContents() instead.
 ### renderContents()
 
 > `protected` **renderContents**(): `any`
-
-Defined in: [src/ui/widgets/widget.ts:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L477)
 
 Renders the widget's contents. Override this to provide custom content.
 
@@ -863,8 +777,6 @@ The rendered contents.
 
 > `protected` **resetValidation**(): `void`
 
-Defined in: [src/ui/widgets/basepanel.ts:138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L138)
-
 Resets all validation state on the form validator, if present.
 
 #### Returns
@@ -876,8 +788,6 @@ Resets all validation state on the form validator, if present.
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -922,8 +832,6 @@ The continuation invoked with the result.
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
 
-Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
-
 Returns an id prefix helper for resolving child element ids.
 
 #### Returns
@@ -942,8 +850,6 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 
 > `protected` **validateForm**(): `boolean`
 
-Defined in: [src/ui/widgets/basepanel.ts:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/basepanel.ts#L148)
-
 Validates the form, returning whether it is valid.
 
 #### Returns
@@ -957,8 +863,6 @@ True if there is no validator or the form is valid.
 ### create()
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -997,8 +901,6 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L209)
-
 Creates the default DOM element for a widget.
 
 #### Returns
@@ -1016,8 +918,6 @@ A new `div` element.
 ### getWidgetName()
 
 > `static` **getWidgetName**(`type`): `string`
-
-Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -1044,8 +944,6 @@ The widget name.
 ### isDeferredInit()
 
 > `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
 
 Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
 [initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
@@ -1081,8 +979,6 @@ only for a class whose own attribute says `"optional"`.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -1121,8 +1017,6 @@ The class type info.
 ### registerEditor()
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
 
 Registers this type as an editor with the given type name.
 

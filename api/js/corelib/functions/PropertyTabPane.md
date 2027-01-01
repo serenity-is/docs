@@ -4,7 +4,7 @@
 
 > **PropertyTabPane**(`props`): `HTMLElement`
 
-Defined in: [src/ui/widgets/propertygrid.tsx:323](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx#L323)
+Defined in: [src/ui/widgets/propertygrid.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/propertygrid.tsx)
 
 Renders a single tab pane that hosts the fields of a tab.
 

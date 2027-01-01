@@ -2,7 +2,7 @@
 
 # Interface: PropBinding()\<T, TElement\>
 
-Defined in: [../domwise/dist/index.d.ts:119](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L119)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A two-way prop binding hook created by `usePropBinding`. It acts as a
 getter when called with no arguments and a setter when called with a value;
@@ -31,8 +31,6 @@ The type of the element the binding is attached to.
 
 > **PropBinding**(): `T`
 
-Defined in: [../domwise/dist/index.d.ts:124](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L124)
-
 Gets the current bound value.
 
 ### Returns
@@ -44,8 +42,6 @@ The current value.
 ## Call Signature
 
 > **PropBinding**(`value`): `T`
-
-Defined in: [../domwise/dist/index.d.ts:130](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L130)
 
 Sets the bound value and synchronizes it to the attached element (if any).
 
@@ -68,8 +64,6 @@ The value that was set.
 ### \[initPropHookSymbol\]()
 
 > **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-Defined in: [../domwise/dist/index.d.ts:3104](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3104)
 
 #### Parameters
 

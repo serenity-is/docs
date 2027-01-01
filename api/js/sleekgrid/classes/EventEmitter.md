@@ -2,7 +2,7 @@
 
 # Class: EventEmitter\<TArgs, TEvent\>
 
-Defined in: [src/core/event.ts:217](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L217)
+Defined in: [src/core/event.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts)
 
 Lightweight publish–subscribe implementation used for all SleekGrid events.
 
@@ -36,8 +36,6 @@ Wrapped native event type.
 
 > **clear**(): `void`
 
-Defined in: [src/core/event.ts:264](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L264)
-
 Removes all registered handlers.
 
 #### Returns
@@ -49,8 +47,6 @@ Removes all registered handlers.
 ### notify()
 
 > **notify**(`args?`, `e?`, `scope?`): [`EventData`](../type-aliases/EventData.md)\<`TArgs`, `TEvent`\>
-
-Defined in: [src/core/event.ts:247](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L247)
 
 Fires the event, invoking all subscribers in order until propagation is stopped.
 
@@ -86,8 +82,6 @@ The [EventData](../type-aliases/EventData.md) object created for this notificati
 
 > **subscribe**(`fn`): `void`
 
-Defined in: [src/core/event.ts:226](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L226)
-
 Registers an event handler to be invoked when the event is fired.
 Handlers receive `(eventData, args)` and run in insertion order.
 
@@ -108,8 +102,6 @@ Handler to register.
 ### unsubscribe()
 
 > **unsubscribe**(`fn`): `void`
-
-Defined in: [src/core/event.ts:234](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/event.ts#L234)
 
 Removes a previously registered handler.
 

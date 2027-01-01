@@ -22,4 +22,4 @@ public sealed class ListRequestCapabilitiesAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[ListRequestCapabilitiesAttribute.cs](https://github.com/serenity-is/Serenity/blob/f19d8098527e3131b61db7edf5c8ad1271a00941/src/core/ComponentModel/Services/ListRequestCapabilitiesAttribute.cs)*
+* **Source:** *[ListRequestCapabilitiesAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Services/ListRequestCapabilitiesAttribute.cs)*

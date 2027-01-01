@@ -35,4 +35,4 @@ To determine updated field values, Set(field, value) should be called several ti
 * class [QueryWithParams](./QueryWithParams.md)
 * interface [IFilterableQuery](./IFilterableQuery.md)
 * interface [ISetFieldByStatement](./ISetFieldByStatement.md)
-* **Source:** *[SqlUpdate.cs](https://github.com/serenity-is/Serenity/blob/a0f0aa1b6b32d98f970367c7994967eafc23839d/src/services/Data/FluentSql/SqlUpdate.cs)*
+* **Source:** *[SqlUpdate.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/FluentSql/SqlUpdate.cs)*

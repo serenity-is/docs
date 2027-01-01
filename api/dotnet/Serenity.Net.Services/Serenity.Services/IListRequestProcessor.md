@@ -16,4 +16,4 @@ public interface IListRequestProcessor : IListRequestHandler
 ## See Also
 
 * interface [IListRequestHandler](./IListRequestHandler.md)
-* **Source:** *[IListRequestProcessor.cs](https://github.com/serenity-is/Serenity/blob/b3c765b20f614dece5c03fda762d4326d17823d2/src/services/RequestHandlers/List/IListRequestProcessor.cs)*
+* **Source:** *[IListRequestProcessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/IListRequestProcessor.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: ConfirmDialogOptions
 
-Defined in: [src/base/dialogs.tsx:1414](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1414)
+Defined in: [src/base/dialogs.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx)
 
 Additional options for [confirmDialog](../functions/confirmDialog.md).
 
@@ -20,8 +20,6 @@ Extends [MessageDialogOptions](MessageDialogOptions.md) with callbacks for the s
 
 > `optional` **autoDispose**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L66)
-
 When `true`, [Dialog.dispose](../classes/Dialog.md#dispose) is called automatically on close.
 
 #### Default Value
@@ -37,8 +35,6 @@ When `true`, [Dialog.dispose](../classes/Dialog.md#dispose) is called automatica
 ### autoOpen?
 
 > `optional` **autoOpen**: `boolean`
-
-Defined in: [src/base/dialogs.tsx:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L68)
 
 When `true`, the dialog opens immediately after construction.
 
@@ -56,8 +52,6 @@ When `true`, the dialog opens immediately after construction.
 
 > `optional` **backdrop**: `boolean` \| `"static"`
 
-Defined in: [src/base/dialogs.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L70)
-
 Backdrop behavior for Bootstrap modals; `"static"` prevents closing on outside click.
 
 #### Default Value
@@ -74,8 +68,6 @@ Backdrop behavior for Bootstrap modals; `"static"` prevents closing on outside c
 
 > `optional` **buttons**: [`DialogButton`](DialogButton.md)[]
 
-Defined in: [src/base/dialogs.tsx:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L72)
-
 Buttons rendered in the dialog footer.
 
 #### Inherited from
@@ -88,8 +80,6 @@ Buttons rendered in the dialog footer.
 
 > `optional` **cancelButton**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1416](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1416)
-
 When `true`, an extra Cancel button (`result` `"cancel"`) is rendered alongside Yes/No.
 
 ***
@@ -97,8 +87,6 @@ When `true`, an extra Cancel button (`result` `"cancel"`) is rendered alongside 
 ### centered?
 
 > `optional` **centered**: `boolean`
-
-Defined in: [src/base/dialogs.tsx:78](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L78)
 
 Vertically centers a Bootstrap modal via `modal-dialog-centered`. When `false`, the modal is anchored at the
 `--s-modal-top` theme token, so it grows downwards instead of moving as its content changes; combine with
@@ -118,8 +106,6 @@ Vertically centers a Bootstrap modal via `modal-dialog-centered`. When `false`, 
 
 > `optional` **closeButton**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:80](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L80)
-
 Whether to render the header close (`×` / `btn-close`) button.
 
 #### Default Value
@@ -135,8 +121,6 @@ Whether to render the header close (`×` / `btn-close`) button.
 ### closeOnEscape?
 
 > `optional` **closeOnEscape**: `boolean`
-
-Defined in: [src/base/dialogs.tsx:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L85)
 
 Whether pressing <kbd>Escape</kbd> closes the dialog, for a panel too. It does not while something else uses the key,
 e.g. an open list, calendar or menu, or a cell that is edited.
@@ -155,8 +139,6 @@ e.g. an open list, calendar or menu, or a cell that is edited.
 
 > `optional` **defaultButton**: `"cancel"` \| `"yes"` \| `"no"`
 
-Defined in: [src/base/dialogs.tsx:1426](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1426)
-
 The button that has the focus when the dialog opens, so that Enter or Space presses it: `"yes"` by default.
 Pass `"no"`, or `"cancel"` with `cancelButton`, for a confirmation of something that can't be undone, e.g. a
 delete, so that a key pressed by habit does not do it.
@@ -166,8 +148,6 @@ delete, so that a key pressed by habit does not do it.
 ### dialogClass?
 
 > `optional` **dialogClass**: `string`
-
-Defined in: [src/base/dialogs.tsx:87](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L87)
 
 Extra CSS class(es) added to the root dialog element (`.modal`, `.ui-dialog`, or `.s-Panel`).
 
@@ -181,8 +161,6 @@ Extra CSS class(es) added to the root dialog element (`.modal`, `.ui-dialog`, or
 
 > `optional` **element**: `HTMLElement` \| `ArrayLike`\<`HTMLElement`\> \| (`element`) => `void`
 
-Defined in: [src/base/dialogs.tsx:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L89)
-
 Body element or a callback that populates the freshly created body element. Array-like values are treated as the content node.
 
 #### Inherited from
@@ -194,8 +172,6 @@ Body element or a callback that populates the freshly created body element. Arra
 ### fade?
 
 > `optional` **fade**: `boolean`
-
-Defined in: [src/base/dialogs.tsx:91](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L91)
 
 Enables fade animation for Bootstrap modals.
 
@@ -213,8 +189,6 @@ Enables fade animation for Bootstrap modals.
 
 > `optional` **fullScreen**: `boolean` \| `"sm-down"` \| `"md-down"` \| `"lg-down"` \| `"xl-down"` \| `"xxl-down"`
 
-Defined in: [src/base/dialogs.tsx:101](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L101)
-
 Applies a `modal-fullscreen[-{breakpoint}-down]` class. Only effective for Bootstrap modals.
 
 #### Inherited from
@@ -226,8 +200,6 @@ Applies a `modal-fullscreen[-{breakpoint}-down]` class. Only effective for Boots
 ### height?
 
 > `optional` **height**: `"auto"` \| `"md"` \| `"lg"` \| `"xl"` \| `"full"`
-
-Defined in: [src/base/dialogs.tsx:99](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L99)
 
 Fixed height of a Bootstrap modal: `"md"`, `"lg"` and `"xl"` take the `--s-modal-height-md`,
 `--s-modal-height-lg` and `--s-modal-height-xl` theme tokens, `"full"` the height of the viewport. A modal with a fixed height keeps its size and position
@@ -249,8 +221,6 @@ Bootstrap modals.
 
 > `optional` **htmlEncode**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:1262](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1262)
-
 Whether to HTML-encode string messages.
 
 #### Default Value
@@ -271,8 +241,6 @@ Prefer passing a `RenderableContent` node or pre-sanitized HTML. When `false`, t
 
 > `optional` **modal**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L103)
-
 jQuery UI `modal` flag. Retained for backward compatibility; does not affect Bootstrap modals.
 
 #### Inherited from
@@ -285,8 +253,6 @@ jQuery UI `modal` flag. Retained for backward compatibility; does not affect Boo
 
 > `optional` **onCancel**: () => `void`
 
-Defined in: [src/base/dialogs.tsx:1418](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1418)
-
 Callback invoked when the Cancel button is clicked (only when `cancelButton` is `true`).
 
 #### Returns
@@ -298,8 +264,6 @@ Callback invoked when the Cancel button is clicked (only when `cancelButton` is 
 ### onClose()?
 
 > `optional` **onClose**: (`result`, `e?`) => `void`
-
-Defined in: [src/base/dialogs.tsx:107](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L107)
 
 Callback invoked after the dialog is closed, receiving the result code.
 
@@ -327,8 +291,6 @@ Callback invoked after the dialog is closed, receiving the result code.
 
 > `optional` **onNo**: () => `void`
 
-Defined in: [src/base/dialogs.tsx:1420](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1420)
-
 Callback invoked when the No button is clicked.
 
 #### Returns
@@ -340,8 +302,6 @@ Callback invoked when the No button is clicked.
 ### onOpen()?
 
 > `optional` **onOpen**: (`e?`) => `void`
-
-Defined in: [src/base/dialogs.tsx:105](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L105)
 
 Callback invoked after the dialog is opened.
 
@@ -365,8 +325,6 @@ Callback invoked after the dialog is opened.
 
 > `optional` **preferBSModal**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:109](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L109)
-
 When both providers are available, prefer Bootstrap modal over jQuery UI dialog.
 
 #### Default Value
@@ -383,8 +341,6 @@ When both providers are available, prefer Bootstrap modal over jQuery UI dialog.
 
 > `optional` **preferPanel**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L111)
-
 Force inline panel mode even when modal / jQuery UI providers are available.
 
 #### Inherited from
@@ -396,8 +352,6 @@ Force inline panel mode even when modal / jQuery UI providers are available.
 ### preWrap?
 
 > `optional` **preWrap**: `boolean`
-
-Defined in: [src/base/dialogs.tsx:1267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1267)
 
 Whether to preserve line breaks via `white-space: pre-wrap` on the message container.
 
@@ -418,8 +372,6 @@ Only applied when the message is a string; element messages manage their own sty
 ### providerOptions()?
 
 > `optional` **providerOptions**: (`type`, `opt`) => `any`
-
-Defined in: [src/base/dialogs.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L113)
 
 Returns provider-specific options merged into the underlying call (Bootstrap modal options or jQuery UI dialog options).
 
@@ -453,8 +405,6 @@ Provider-specific options object.
 
 > `optional` **scrollable**: `boolean`
 
-Defined in: [src/base/dialogs.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L115)
-
 Makes the Bootstrap modal body scrollable via `modal-dialog-scrollable`.
 
 #### Inherited from
@@ -466,8 +416,6 @@ Makes the Bootstrap modal body scrollable via `modal-dialog-scrollable`.
 ### size?
 
 > `optional` **size**: `"md"` \| `"lg"` \| `"xl"` \| `"sm"`
-
-Defined in: [src/base/dialogs.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L117)
 
 Bootstrap modal size.
 
@@ -485,8 +433,6 @@ Bootstrap modal size.
 
 > `optional` **subtitle**: [`RenderableContent`](../type-aliases/RenderableContent.md)
 
-Defined in: [src/base/dialogs.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L121)
-
 A short subtitle shown under the title, see `Dialog.subtitle`.
 
 #### Inherited from
@@ -499,8 +445,6 @@ A short subtitle shown under the title, see `Dialog.subtitle`.
 
 > `optional` **title**: [`RenderableContent`](../type-aliases/RenderableContent.md)
 
-Defined in: [src/base/dialogs.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L119)
-
 Title shown in the dialog header: a text, or an element, e.g. a text with a badge after it.
 
 #### Inherited from
@@ -512,8 +456,6 @@ Title shown in the dialog header: a text, or an element, e.g. a text with a badg
 ### width?
 
 > `optional` **width**: `number`
-
-Defined in: [src/base/dialogs.tsx:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L123)
 
 Initial width in pixels; only used by the jQuery UI dialog provider.
 

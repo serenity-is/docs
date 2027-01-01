@@ -4,7 +4,7 @@
 
 > **deferInit**(`value`): [`DeferInitAttribute`](../../../../classes/DeferInitAttribute.md)
 
-Defined in: [src/types/attributes.ts:164](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L164)
+Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
 Creates a [DeferInitAttribute](../../../../classes/DeferInitAttribute.md).
 

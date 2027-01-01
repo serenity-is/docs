@@ -2,7 +2,7 @@
 
 # Class: CellRange
 
-Defined in: [src/core/cellrange.ts:6](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L6)
+Defined in: [src/core/cellrange.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts)
 
 Represents a rectangular range of cells in the grid.
 Coordinates are inclusive and automatically normalized so that `from*` is always
@@ -13,8 +13,6 @@ the top-left corner and `to*` is the bottom-right corner.
 ### Constructor
 
 > **new CellRange**(`fromRow`, `fromCell`, `toRow?`, `toCell?`): `CellRange`
-
-Defined in: [src/core/cellrange.ts:36](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L36)
 
 Creates a new cell range. When `toRow` / `toCell` are omitted the range
 represents a single cell at `fromRow` / `fromCell`.
@@ -55,8 +53,6 @@ Ending cell index; defaults to `fromCell`.
 
 > **fromCell**: `number`
 
-Defined in: [src/core/cellrange.ts:16](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L16)
-
 Left-most cell/column index of the range (inclusive).
 
 ***
@@ -64,8 +60,6 @@ Left-most cell/column index of the range (inclusive).
 ### fromRow
 
 > **fromRow**: `number`
-
-Defined in: [src/core/cellrange.ts:11](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L11)
 
 Top-most row index of the range (inclusive).
 
@@ -75,8 +69,6 @@ Top-most row index of the range (inclusive).
 
 > **toCell**: `number`
 
-Defined in: [src/core/cellrange.ts:26](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L26)
-
 Right-most cell/column index of the range (inclusive).
 
 ***
@@ -85,8 +77,6 @@ Right-most cell/column index of the range (inclusive).
 
 > **toRow**: `number`
 
-Defined in: [src/core/cellrange.ts:21](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L21)
-
 Bottom-most row index of the range (inclusive).
 
 ## Methods
@@ -94,8 +84,6 @@ Bottom-most row index of the range (inclusive).
 ### contains()
 
 > **contains**(`row`, `cell`): `boolean`
-
-Defined in: [src/core/cellrange.ts:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L70)
 
 Tests whether the range contains the given cell.
 
@@ -125,8 +113,6 @@ Cell/column index to test.
 
 > **isSingleCell**(): `boolean`
 
-Defined in: [src/core/cellrange.ts:60](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L60)
-
 Returns `true` when the range covers exactly one cell.
 
 #### Returns
@@ -141,8 +127,6 @@ Whether the range is a single cell.
 
 > **isSingleRow**(): `boolean`
 
-Defined in: [src/core/cellrange.ts:52](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L52)
-
 Returns `true` when the range spans exactly one row.
 
 #### Returns
@@ -156,8 +140,6 @@ Whether the range covers a single row.
 ### toString()
 
 > **toString**(): `string`
-
-Defined in: [src/core/cellrange.ts:80](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/cellrange.ts#L80)
 
 Returns a human-readable representation, e.g. `"(2:3)"` for a single cell
 or `"(0:0 - 4:5)"` for a multi-cell range.

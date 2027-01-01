@@ -4,7 +4,7 @@
 
 > **includeDeletedToggleButton**(`view`, `opt?`): [`ToolButton`](../../../../interfaces/ToolButton.md)
 
-Defined in: [src/ui/helpers/gridutils.tsx:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx#L82)
+Defined in: [src/ui/helpers/gridutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridutils.tsx)
 
 Creates the "include deleted" toggle of a grid as a toolbar button, which sets the IncludeDeleted parameter
 on the submit requests of the view, and loads the first page again when it is toggled. It has the

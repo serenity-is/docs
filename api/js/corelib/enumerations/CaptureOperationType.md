@@ -2,7 +2,7 @@
 
 # Enumeration: CaptureOperationType
 
-Defined in: [src/types/captureoperationtype.ts:8](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/captureoperationtype.ts#L8)
+Defined in: [src/types/captureoperationtype.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/captureoperationtype.ts)
 
 Operation type for data change capture (used by history / audit features).
 
@@ -12,8 +12,6 @@ Operation type for data change capture (used by history / audit features).
 
 > **Before**: `0`
 
-Defined in: [src/types/captureoperationtype.ts:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/captureoperationtype.ts#L10)
-
 Fired before the operation; allows cancellation or modification.
 
 ***
@@ -21,8 +19,6 @@ Fired before the operation; allows cancellation or modification.
 ### Delete
 
 > **Delete**: `1`
-
-Defined in: [src/types/captureoperationtype.ts:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/captureoperationtype.ts#L12)
 
 Entity deletion.
 
@@ -32,8 +28,6 @@ Entity deletion.
 
 > **Insert**: `2`
 
-Defined in: [src/types/captureoperationtype.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/captureoperationtype.ts#L14)
-
 Entity insertion.
 
 ***
@@ -41,7 +35,5 @@ Entity insertion.
 ### Update
 
 > **Update**: `3`
-
-Defined in: [src/types/captureoperationtype.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/captureoperationtype.ts#L16)
 
 Entity update.

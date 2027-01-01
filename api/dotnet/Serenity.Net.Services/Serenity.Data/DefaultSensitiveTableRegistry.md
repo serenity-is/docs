@@ -25,4 +25,4 @@ public class DefaultSensitiveTableRegistry : ISensitiveTableRegistry
 ## See Also
 
 * interface [ISensitiveTableRegistry](./ISensitiveTableRegistry.md)
-* **Source:** *[DefaultSensitiveTableRegistry.cs](https://github.com/serenity-is/Serenity/blob/987c04edf75508395a4521759422e52c8c889318/src/services/Data/Sensitive/DefaultSensitiveTableRegistry.cs)*
+* **Source:** *[DefaultSensitiveTableRegistry.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Sensitive/DefaultSensitiveTableRegistry.cs)*

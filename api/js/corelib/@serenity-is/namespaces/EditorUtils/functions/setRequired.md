@@ -4,7 +4,7 @@
 
 > **setRequired**(`widget`, `isRequired`): `void`
 
-Defined in: [src/ui/editors/editorutils.tsx:225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx#L225)
+Defined in: [src/ui/editors/editorutils.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorutils.tsx)
 
 Sets the required state of an editor.
 

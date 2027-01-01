@@ -4,7 +4,7 @@
 
 > **parseHourAndMin**(`value`): `number`
 
-Defined in: [src/compat/formatting-compat.ts:90](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L90)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Parses a `"hh:mm"` time string into total minutes.
 

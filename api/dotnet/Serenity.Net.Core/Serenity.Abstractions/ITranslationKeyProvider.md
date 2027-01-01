@@ -15,4 +15,4 @@ public interface ITranslationKeyProvider
 
 ## See Also
 
-* **Source:** *[ITranslationKeyProvider.cs](https://github.com/serenity-is/Serenity/blob/688a7cb009c05104411aafd01ab1b06d31fa5466/src/core/Localization/ITranslationKeyProvider.cs)*
+* **Source:** *[ITranslationKeyProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/ITranslationKeyProvider.cs)*

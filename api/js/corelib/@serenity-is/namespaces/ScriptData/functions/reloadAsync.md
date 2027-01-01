@@ -4,7 +4,7 @@
 
 > **reloadAsync**\<`TData`\>(`name`): `Promise`\<`TData`\>
 
-Defined in: [src/compat/scriptdata-compat.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L58)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Asynchronously reloads a dynamic script, bypassing the cache.
 

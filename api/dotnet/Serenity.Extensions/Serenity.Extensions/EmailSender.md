@@ -18,4 +18,4 @@ public class EmailSender : IEmailSender
 ## See Also
 
 * interface [IEmailSender](./IEmailSender.md)
-* **Source:** *[EmailSender.cs](https://github.com/serenity-is/Serenity/blob/63784500d99f0bc00d433fdb3379f279dd1d30cf/common-features/src/extensions/Modules/EmailSender/EmailSender.cs)*
+* **Source:** *[EmailSender.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EmailSender/EmailSender.cs)*

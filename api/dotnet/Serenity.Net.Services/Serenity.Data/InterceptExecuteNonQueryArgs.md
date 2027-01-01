@@ -21,4 +21,4 @@ public record InterceptExecuteNonQueryArgs : IEquatable<InterceptOperationArgs>,
 
 * record [InterceptOperationArgs](./InterceptOperationArgs.md)
 * record [InterceptSqlOperationArgs](./InterceptSqlOperationArgs.md)
-* **Source:** *[InterceptExecuteNonQueryArgs.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Data/Interceptors/InterceptExecuteNonQueryArgs.cs)*
+* **Source:** *[InterceptExecuteNonQueryArgs.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Interceptors/InterceptExecuteNonQueryArgs.cs)*

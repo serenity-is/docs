@@ -31,4 +31,4 @@ Feature names are matched case insensitively, like the configuration keys. A fea
 ## See Also
 
 * interface [IFeatureToggles](../Serenity.Abstractions/IFeatureToggles.md)
-* **Source:** *[ConfigurationFeatureToggles.cs](https://github.com/serenity-is/Serenity/blob/189d74ef8b4435303b33b9c8727ebb0103fedb38/src/core/ComponentModel/FeatureToggles/ConfigurationFeatureToggles.cs)*
+* **Source:** *[ConfigurationFeatureToggles.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/FeatureToggles/ConfigurationFeatureToggles.cs)*

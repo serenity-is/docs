@@ -22,4 +22,4 @@ public interface IStartedProcess
 
 ## See Also
 
-* **Source:** *[IStartedProcess.cs](https://github.com/serenity-is/Serenity/blob/401a8738b9bbcc8a73ab6d1df38c8572bbe252c4/src/web/NodeScriptRunner/IStartedProcess.cs)*
+* **Source:** *[IStartedProcess.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/NodeScriptRunner/IStartedProcess.cs)*

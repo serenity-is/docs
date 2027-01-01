@@ -17,4 +17,4 @@ public sealed class LookupIncludeAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[LookupIncludeAttribute.cs](https://github.com/serenity-is/Serenity/blob/b3adc253a58e7810c19fc0c4f537b09d0b0730c8/src/services/Data/Mapping/LookupIncludeAttribute.cs)*
+* **Source:** *[LookupIncludeAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/LookupIncludeAttribute.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: ArgsHeaderGroupNode
 
-Defined in: [src/core/eventargs.ts:45](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L45)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)
 
 Payload for the header cell of a group of columns.
 
@@ -16,8 +16,6 @@ Payload for the header cell of a group of columns.
 
 > **columns**: [`Column`](Column.md)\<`any`\>[]
 
-Defined in: [src/core/eventargs.ts:51](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L51)
-
 The columns under the header.
 
 ***
@@ -25,8 +23,6 @@ The columns under the header.
 ### grid
 
 > **grid**: [`ISleekGrid`](ISleekGrid.md)
-
-Defined in: [src/core/eventargs.ts:7](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L7)
 
 Grid instance that emitted the event.
 
@@ -40,8 +36,6 @@ Grid instance that emitted the event.
 
 > **group**: [`ColumnGroup`](ColumnGroup.md)
 
-Defined in: [src/core/eventargs.ts:47](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L47)
-
 The group.
 
 ***
@@ -50,8 +44,6 @@ The group.
 
 > **level**: `number`
 
-Defined in: [src/core/eventargs.ts:49](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L49)
-
 The level of the header, 0 for the top one.
 
 ***
@@ -59,7 +51,5 @@ The level of the header, 0 for the top one.
 ### node
 
 > **node**: `HTMLElement`
-
-Defined in: [src/core/eventargs.ts:53](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L53)
 
 The header cell of the group.

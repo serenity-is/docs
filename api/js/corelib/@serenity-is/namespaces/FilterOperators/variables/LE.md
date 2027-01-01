@@ -4,6 +4,6 @@
 
 > `const` **LE**: `"le"` = `'le'`
 
-Defined in: [src/ui/filtering/filteroperator.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts#L39)
+Defined in: [src/ui/filtering/filteroperator.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/filtering/filteroperator.ts)
 
 Less than or equal operator.

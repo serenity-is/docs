@@ -4,7 +4,7 @@
 
 > **WidgetProps**\<`P`\> = `object` & [`SNoInfer`](SNoInfer.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widgetutils.ts:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L171)
+Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
 Props accepted by all widgets, including the target element and common
 element attributes.

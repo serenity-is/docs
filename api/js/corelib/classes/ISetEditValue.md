@@ -2,7 +2,7 @@
 
 # Abstract Class: ISetEditValue
 
-Defined in: [src/interfaces/iseteditvalue.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/iseteditvalue.ts#L6)
+Defined in: [src/interfaces/iseteditvalue.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/iseteditvalue.ts)
 
 Type token for editors that can be populated from a source object.
 
@@ -22,15 +22,11 @@ Type token for editors that can be populated from a source object.
 
 > `static` **\[typeInfo\]**: [`InterfaceTypeInfo`](../type-aliases/InterfaceTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/interfaces/iseteditvalue.ts:7](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/iseteditvalue.ts#L7)
-
 ## Methods
 
 ### setEditValue()
 
 > **setEditValue**(`source`, `property`): `void`
-
-Defined in: [src/interfaces/iseteditvalue.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/interfaces/iseteditvalue.ts#L16)
 
 Populates the editor from a source object.
 

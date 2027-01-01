@@ -15,4 +15,4 @@ public interface IPasswordChangeRequiredRow
 
 ## See Also
 
-* **Source:** *[IPasswordChangeRequiredRow.cs](https://github.com/serenity-is/Serenity/blob/8ad49c747ce6a6ca1e102a2174d789b1205126ed/common-features/src/extensions/Modules/AccountSetup/IPasswordChangeRequiredRow.cs)*
+* **Source:** *[IPasswordChangeRequiredRow.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSetup/IPasswordChangeRequiredRow.cs)*

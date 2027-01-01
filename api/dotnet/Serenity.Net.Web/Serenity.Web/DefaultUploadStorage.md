@@ -28,4 +28,4 @@ public class DefaultUploadStorage : IUploadStorage
 ## See Also
 
 * interface [IUploadStorage](../../Serenity.Net.Services/Serenity.Web/IUploadStorage.md)
-* **Source:** *[DefaultUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/web/Upload/DefaultUploadStorage.cs)*
+* **Source:** *[DefaultUploadStorage.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Upload/DefaultUploadStorage.cs)*

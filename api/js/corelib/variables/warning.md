@@ -4,7 +4,7 @@
 
 > `const` **warning**: (`message`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `warningDialog`
 
-Defined in: [src/compat/dialogs-compat.ts:36](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts#L36)
+Defined in: [src/compat/dialogs-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts)
 
 Legacy `warning` alias.
 

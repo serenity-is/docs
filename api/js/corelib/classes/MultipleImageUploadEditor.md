@@ -2,7 +2,7 @@
 
 # Class: MultipleImageUploadEditor\<P\>
 
-Defined in: [src/ui/editors/uploadeditors.tsx:926](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L926)
+Defined in: [src/ui/editors/uploadeditors.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx)
 
 An editor that uploads and displays multiple images.
 
@@ -23,8 +23,6 @@ Widget props type.
 ### Constructor
 
 > **new MultipleImageUploadEditor**\<`P`\>(`props`): `MultipleImageUploadEditor`\<`P`\>
-
-Defined in: [src/ui/editors/uploadeditors.tsx:933](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L933)
 
 Creates a multiple image upload editor.
 
@@ -50,8 +48,6 @@ Widget props.
 
 > `readonly` **domNode**: `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L98)
-
 The DOM node this widget is bound to.
 
 #### Inherited from
@@ -64,8 +60,6 @@ The DOM node this widget is bound to.
 
 > `protected` **dropHint**: `HTMLButtonElement`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L530)
-
 #### Inherited from
 
 [`MultipleFileUploadEditor`](MultipleFileUploadEditor.md).[`dropHint`](MultipleFileUploadEditor.md#drophint)
@@ -76,8 +70,6 @@ Defined in: [src/ui/editors/uploadeditors.tsx:530](https://github.com/serenity-i
 
 > `protected` **hiddenInput**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:529](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L529)
-
 #### Inherited from
 
 [`MultipleFileUploadEditor`](MultipleFileUploadEditor.md).[`hiddenInput`](MultipleFileUploadEditor.md#hiddeninput)
@@ -87,8 +79,6 @@ Defined in: [src/ui/editors/uploadeditors.tsx:529](https://github.com/serenity-i
 ### idPrefix
 
 > `readonly` **idPrefix**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
 
 The id prefix used for this widget's child element ids.
 
@@ -102,8 +92,6 @@ The id prefix used for this widget's child element ids.
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<[`EditorProps`](../type-aliases/EditorProps.md)\<`P`\>\>
 
-Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
-
 The widget's options/props.
 
 #### Inherited from
@@ -116,8 +104,6 @@ The widget's options/props.
 
 > `protected` **progress**: `HTMLElement`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:528](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L528)
-
 #### Inherited from
 
 [`MultipleFileUploadEditor`](MultipleFileUploadEditor.md).[`progress`](MultipleFileUploadEditor.md#progress)
@@ -127,8 +113,6 @@ Defined in: [src/ui/editors/uploadeditors.tsx:528](https://github.com/serenity-i
 ### uniqueName
 
 > `readonly` **uniqueName**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
 
 A unique name for this widget instance, used for event namespacing.
 
@@ -142,8 +126,6 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/editors/uploadeditors.tsx:927](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L927)
-
 #### Overrides
 
 [`MultipleFileUploadEditor`](MultipleFileUploadEditor.md).[`[typeInfo]`](MultipleFileUploadEditor.md#typeinfo)
@@ -153,8 +135,6 @@ Defined in: [src/ui/editors/uploadeditors.tsx:927](https://github.com/serenity-i
 ### defaultDeferInit
 
 > `static` **defaultDeferInit**: `boolean` = `false`
-
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
 
 Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
 [deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
@@ -171,8 +151,6 @@ initialization turns it on in its script init, before any widget is created.
 
 > `static` **defaults**: `Pick`\<[`MultipleFileUploadEditorOptions`](../interfaces/MultipleFileUploadEditorOptions.md), `"toolbar"`\> = `{}`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:539](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L539)
-
 The defaults of the options of the multiple file and image upload editors, e.g. `toolbar`, which an option of an
 editor overrides.
 
@@ -186,8 +164,6 @@ editor overrides.
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
-
 #### Inherited from
 
 [`MultipleFileUploadEditor`](MultipleFileUploadEditor.md).[`isComponent`](MultipleFileUploadEditor.md#iscomponent)
@@ -199,8 +175,6 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 #### Get Signature
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
 
 Returns a Fluent(this.domNode) object
 
@@ -219,8 +193,6 @@ Returns a Fluent(this.domNode) object
 #### Get Signature
 
 > **get** `protected` **initialized**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
 
 Whether the widget is initialized: always for one that initializes in its constructor, and for one that
 defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
@@ -241,8 +213,6 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **jsonEncodeValue**(): `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:908](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L908)
-
 Whether the value is JSON-encoded.
 
 ##### Returns
@@ -254,8 +224,6 @@ True when JSON-encoded.
 #### Set Signature
 
 > **set** **jsonEncodeValue**(`value`): `void`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:911](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L911)
 
 Sets whether the value is JSON-encoded.
 
@@ -283,8 +251,6 @@ True to JSON-encode the value.
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
-
 Returns the widget's props/options.
 
 ##### Returns
@@ -303,8 +269,6 @@ Returns the widget's props/options.
 
 > **get** **readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/editorwidget.ts:42](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L42)
-
 Returns whether the editor is read-only.
 
 ##### Returns
@@ -316,8 +280,6 @@ True when read-only.
 #### Set Signature
 
 > **set** **readOnly**(`value`): `void`
-
-Defined in: [src/ui/editors/editorwidget.ts:48](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/editorwidget.ts#L48)
 
 Sets whether the editor is read-only.
 
@@ -343,8 +305,6 @@ Sets whether the editor is read-only.
 
 > **get** `protected` **usesDeferredInit**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
-
 Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
 
 ##### Returns
@@ -363,8 +323,6 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 
 > **get** **value**(): [`UploadedFile`](../interfaces/UploadedFile.md)[]
 
-Defined in: [src/ui/editors/uploadeditors.tsx:841](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L841)
-
 Returns the current uploaded files.
 
 ##### Returns
@@ -376,8 +334,6 @@ The uploaded files.
 #### Set Signature
 
 > **set** **value**(`v`): `void`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:859](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L859)
 
 Sets the uploaded files.
 
@@ -403,8 +359,6 @@ The uploaded files to set.
 
 > `protected` **addCssClass**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L223)
-
 Adds the widget's CSS class to its DOM node.
 
 #### Returns
@@ -420,8 +374,6 @@ Adds the widget's CSS class to its DOM node.
 ### addFileButtonText()
 
 > `protected` **addFileButtonText**(): `string`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:681](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L681)
 
 Returns the text for the add-file button.
 
@@ -442,8 +394,6 @@ The button text.
 #### Call Signature
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -474,8 +424,6 @@ A unique name for the rule, or the rule function when
 #### Call Signature
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -509,8 +457,6 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterRender**(`callback`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
-
 Queues a callback to run after the widget's contents are rendered.
 
 #### Parameters
@@ -534,8 +480,6 @@ The callback to run after rendering.
 ### byId()
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -569,8 +513,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > **change**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
-
 Registers a `change` handler on the widget's DOM node.
 
 #### Parameters
@@ -594,8 +536,6 @@ The change event handler.
 ### changeSelect2()
 
 > **changeSelect2**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -622,8 +562,6 @@ The change event handler.
 
 > `protected` **chooseFile**(): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:704](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L704)
-
 Opens the file chooser, as the add file button does.
 
 #### Returns
@@ -639,8 +577,6 @@ Opens the file chooser, as the add file button does.
 ### deferredInit()
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
-
-Defined in: [src/ui/widgets/widget.ts:440](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L440)
 
 Does the initialization of a widget that defers it (see [isDeferredInit](Widget.md#isdeferredinit)), once, when [init](#init) or
 [initAsync](#initasync) is called after all its constructors are done. The base classes initialize what their
@@ -662,8 +598,6 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:195](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L195)
-
 Destroys the widget, removing its association with the DOM node, its CSS
 classes and its event handlers.
 
@@ -680,8 +614,6 @@ classes and its event handlers.
 ### dropHintDetail()
 
 > `protected` **dropHintDetail**(): `string`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L697)
 
 Returns the line under the text of the drop box, if any.
 
@@ -701,8 +633,6 @@ The detail of the drop hint, from the dropHintDetail option.
 
 > `protected` **dropHintText**(): `string`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:689](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L689)
-
 Returns the text that the editor shows while it has no files.
 
 #### Returns
@@ -720,8 +650,6 @@ The text of the drop hint.
 ### findById()
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -755,8 +683,6 @@ The matching element, or null if not found.
 
 > **get\_readOnly**(): `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:781](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L781)
-
 Returns whether the editor is read-only.
 
 #### Returns
@@ -774,8 +700,6 @@ True when read-only.
 ### get\_required()
 
 > **get\_required**(): `boolean`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:815](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L815)
 
 Returns whether the field is required.
 
@@ -795,8 +719,6 @@ True when required.
 
 > **get\_value**(): [`UploadedFile`](../interfaces/UploadedFile.md)[]
 
-Defined in: [src/ui/editors/uploadeditors.tsx:831](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L831)
-
 Returns the current uploaded files.
 
 #### Returns
@@ -815,8 +737,6 @@ The uploaded files.
 
 > `protected` **getCssClass**(): `string`
 
-Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
-
 Returns the CSS class(es) applied to the widget's DOM node.
 
 #### Returns
@@ -834,8 +754,6 @@ The space-separated CSS class string.
 ### getCustomAttribute()
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -875,8 +793,6 @@ The matching attribute, or null.
 
 > `protected` **getDefaultAllowNonImage**(): `boolean`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:946](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L946)
-
 Whether non-image files are allowed.
 
 #### Returns
@@ -894,8 +810,6 @@ False for multiple image editors.
 ### getEditValue()
 
 > **getEditValue**(`property`, `target`): `void`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:868](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L868)
 
 Gets the edit value into a target object.
 
@@ -927,8 +841,6 @@ The target object.
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
-
 Returns the closest `.field` element containing the widget's DOM node.
 
 #### Returns
@@ -946,8 +858,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 ### getToolButtons()
 
 > `protected` **getToolButtons**(): [`ToolButton`](../interfaces/ToolButton.md)[]
-
-Defined in: [src/ui/editors/uploadeditors.tsx:713](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L713)
 
 Returns the toolbar buttons for the editor.
 
@@ -967,8 +877,6 @@ Tool button definitions.
 
 > `protected` **getUploadInputOptions**(): [`UploadInputOptions`](../interfaces/UploadInputOptions.md)
 
-Defined in: [src/ui/editors/uploadeditors.tsx:594](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L594)
-
 Returns the upload input options.
 
 #### Returns
@@ -986,8 +894,6 @@ Upload input options.
 ### init()
 
 > **init**(): `this`
-
-Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
 
 Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
 later, see [initAsync](#initasync); others are initialized by their constructors already.
@@ -1007,8 +913,6 @@ This widget instance.
 ### initAsync()
 
 > **initAsync**(): `Promise`\<`MultipleImageUploadEditor`\<`P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -1030,8 +934,6 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initNow**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
-
 Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
 initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
 [initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
@@ -1050,8 +952,6 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > **internalRenderContents**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
-
 Renders the widget's contents and runs any queued after-render callbacks.
 
 #### Returns
@@ -1067,8 +967,6 @@ Renders the widget's contents and runs any queued after-render callbacks.
 ### legacyTemplateRender()
 
 > `protected` **legacyTemplateRender**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
 
 Renders the widget from a legacy `getTemplate` string, if defined.
 
@@ -1088,8 +986,6 @@ True if a legacy template was rendered.
 
 > `protected` **populate**(): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:726](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L726)
-
 Populates the file symbols from the current entities.
 
 #### Returns
@@ -1105,8 +1001,6 @@ Populates the file symbols from the current entities.
 ### removeFile()
 
 > `protected` **removeFile**(`index`): `void`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:636](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L636)
 
 Removes a file, as its delete link and its menu do.
 
@@ -1132,8 +1026,6 @@ The index of the file.
 
 > **render**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
-
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
 this method should not be overridden. Override renderContents() instead.
@@ -1152,8 +1044,6 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/widget.ts:477](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L477)
-
 Renders the widget's contents. Override this to provide custom content.
 
 #### Returns
@@ -1171,8 +1061,6 @@ The rendered contents.
 ### renderFileMenu()
 
 > `protected` **renderFileMenu**(`index`): `HTMLElement`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:762](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L762)
 
 Renders the menu on the corner of a file, when the editor has no toolbar, which replaces and removes it.
 
@@ -1200,8 +1088,6 @@ The menu.
 
 > `protected` **replaceFile**(`index`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:645](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L645)
-
 Opens the file chooser for a file that takes the place of another one, as its menu does.
 
 #### Parameters
@@ -1225,8 +1111,6 @@ The index of the file to replace.
 ### set\_readOnly()
 
 > **set\_readOnly**(`value`): `void`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:789](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L789)
 
 Sets whether the editor is read-only.
 
@@ -1252,8 +1136,6 @@ True to enable read-only mode.
 
 > **set\_required**(`value`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:823](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L823)
-
 Sets whether the field is required.
 
 #### Parameters
@@ -1278,8 +1160,6 @@ True when required.
 
 > **set\_value**(`value`): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:849](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L849)
-
 Sets the uploaded files.
 
 #### Parameters
@@ -1303,8 +1183,6 @@ The uploaded files to set.
 ### setEditValue()
 
 > **setEditValue**(`source`, `property`): `void`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:882](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L882)
 
 Sets the edit value from a source object.
 
@@ -1335,8 +1213,6 @@ The property item.
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -1381,8 +1257,6 @@ The continuation invoked with the result.
 
 > `protected` **updateInterface**(): `void`
 
-Defined in: [src/ui/editors/uploadeditors.tsx:769](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L769)
-
 Updates the interface to reflect the current state.
 
 #### Returns
@@ -1398,8 +1272,6 @@ Updates the interface to reflect the current state.
 ### useIdPrefix()
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
-
-Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
 
 Returns an id prefix helper for resolving child element ids.
 
@@ -1418,8 +1290,6 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 ### useToolbar()
 
 > `protected` **useToolbar**(`buttons`): `boolean`
-
-Defined in: [src/ui/editors/uploadeditors.tsx:586](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/uploadeditors.tsx#L586)
 
 Returns whether the editor shows its toolbar instead of the drop box, the menus of the files and the tile that adds
 more, see [FileUploadEditorOptions.toolbar](../interfaces/FileUploadEditorOptions.md#toolbar).
@@ -1447,8 +1317,6 @@ True to show the toolbar.
 ### create()
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -1487,8 +1355,6 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L209)
-
 Creates the default DOM element for a widget.
 
 #### Returns
@@ -1506,8 +1372,6 @@ A new `div` element.
 ### getWidgetName()
 
 > `static` **getWidgetName**(`type`): `string`
-
-Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -1534,8 +1398,6 @@ The widget name.
 ### isDeferredInit()
 
 > `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
 
 Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
 [initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
@@ -1571,8 +1433,6 @@ only for a class whose own attribute says `"optional"`.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -1611,8 +1471,6 @@ The class type info.
 ### registerEditor()
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
 
 Registers this type as an editor with the given type name.
 

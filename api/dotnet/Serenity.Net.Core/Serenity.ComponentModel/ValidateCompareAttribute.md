@@ -33,4 +33,4 @@ public class ValidateCompareAttribute : CompareAttribute, IClientValidationRule,
 
 * interface [IClientValidationRule](./IClientValidationRule.md)
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ValidateCompareAttribute.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ValidateCompareAttribute.cs)*
+* **Source:** *[ValidateCompareAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Validation/ValidateCompareAttribute.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: DebouncedFunction()\<T\>
 
-Defined in: [src/base/debounce.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts#L13)
+Defined in: [src/base/debounce.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts)
 
 A debounced wrapper around a function `T` with helper methods.
 
@@ -29,8 +29,6 @@ The original function type being debounced.
 
 > **DebouncedFunction**(...`args`): `ReturnType`\<`T`\>
 
-Defined in: [src/base/debounce.ts:20](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts#L20)
-
 Invokes the debounced function, applying debounce timing rules.
 
 ## Parameters
@@ -53,8 +51,6 @@ Return value of the last immediate invocation, or `undefined` if the call was de
 
 > **clear**(): `void`
 
-Defined in: [src/base/debounce.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts#L29)
-
 Cancels any pending (not yet fired) invocation.
 
 #### Returns
@@ -73,8 +69,6 @@ fn(); fn.clear(); // save will not run
 ### flush()
 
 > **flush**(): `ReturnType`\<`T`\>
-
-Defined in: [src/base/debounce.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/debounce.ts#L39)
 
 Immediately invokes the pending debounced call (if any) and returns its result.
 

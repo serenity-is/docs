@@ -24,4 +24,4 @@ public static class PagerTexts
 
 ## See Also
 
-* **Source:** *[PagerTexts.cs](https://github.com/serenity-is/Serenity/blob/36bda26605866f3bc47ab0cf10907c1b16ecee4b/src/web/texts/PagerTexts.cs)*
+* **Source:** *[PagerTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/PagerTexts.cs)*

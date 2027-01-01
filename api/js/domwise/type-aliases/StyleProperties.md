@@ -4,7 +4,7 @@
 
 > **StyleProperties** = \{ \[K in StylePropertyKeys\]?: SignalOrValue\<string \| number \| undefined\> \} & `object`
 
-Defined in: [types/style-attributes.d.ts:28](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/style-attributes.d.ts#L28)
+Defined in: [types/style-attributes.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/style-attributes.d.ts)
 
 Style properties for the `style` JSX attribute, where each CSS property may
 be a string (e.g. `"14px"`), a number (raw value, or `px` for non-unitless

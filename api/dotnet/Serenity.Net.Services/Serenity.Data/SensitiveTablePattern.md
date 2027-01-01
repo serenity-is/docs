@@ -18,4 +18,4 @@ public record SensitiveTablePattern
 
 ## See Also
 
-* **Source:** *[SensitiveTablePattern.cs](https://github.com/serenity-is/Serenity/blob/987c04edf75508395a4521759422e52c8c889318/src/services/Data/Sensitive/SensitiveTablePattern.cs)*
+* **Source:** *[SensitiveTablePattern.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Sensitive/SensitiveTablePattern.cs)*

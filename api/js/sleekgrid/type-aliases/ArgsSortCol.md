@@ -4,7 +4,7 @@
 
 > **ArgsSortCol** = `object`
 
-Defined in: [src/core/eventargs.ts:57](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L57)
+Defined in: [src/core/eventargs.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts)
 
 Single entry within a multi-column sort description.
 
@@ -14,8 +14,6 @@ Single entry within a multi-column sort description.
 
 > **sortAsc**: `boolean`
 
-Defined in: [src/core/eventargs.ts:61](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L61)
-
 Sort direction; `true` for ascending.
 
 ***
@@ -23,7 +21,5 @@ Sort direction; `true` for ascending.
 ### sortCol
 
 > **sortCol**: [`Column`](../interfaces/Column.md)
-
-Defined in: [src/core/eventargs.ts:59](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/eventargs.ts#L59)
 
 Column being sorted.

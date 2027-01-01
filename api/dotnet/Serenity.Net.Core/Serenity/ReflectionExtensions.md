@@ -16,4 +16,4 @@ public static class ReflectionExtensions
 
 ## See Also
 
-* **Source:** *[ReflectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/Reflection/ReflectionExtensions.cs)*
+* **Source:** *[ReflectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Reflection/ReflectionExtensions.cs)*

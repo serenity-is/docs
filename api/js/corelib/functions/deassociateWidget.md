@@ -4,7 +4,7 @@
 
 > **deassociateWidget**(`widget`): `void`
 
-Defined in: [src/ui/widgets/widgetutils.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L43)
+Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
 Removes the association between a widget and its DOM node.
 

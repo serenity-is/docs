@@ -4,7 +4,7 @@
 
 > **omitUndefined**(`x`): `any`
 
-Defined in: [src/base/system.ts:38](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L38)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Omit undefined properties from an object. Does not modify the original object.
 This is useful when using Object.assign to avoid overwriting existing values with undefined

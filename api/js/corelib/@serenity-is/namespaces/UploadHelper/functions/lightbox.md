@@ -4,7 +4,7 @@
 
 > **lightbox**(`link`): `void`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L209)
+Defined in: [src/ui/helpers/uploadhelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx)
 
 Creates a lightbox for a single upload thumbnail anchor element.
 It uses one of glightbox, simplelightbox or colorbox if available.

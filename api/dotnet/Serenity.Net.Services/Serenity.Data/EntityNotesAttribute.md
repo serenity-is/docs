@@ -21,4 +21,4 @@ public class EntityNotesAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[EntityNotesAttribute.cs](https://github.com/serenity-is/Serenity/blob/fef9f29d2b3f31120660d32672b09fc1e4c81f9e/src/services/Data/Mapping/EntityNotesAttribute.cs)*
+* **Source:** *[EntityNotesAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/EntityNotesAttribute.cs)*

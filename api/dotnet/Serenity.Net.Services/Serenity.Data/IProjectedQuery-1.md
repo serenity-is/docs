@@ -22,4 +22,4 @@ public interface IProjectedQuery<TResult>
 
 ## See Also
 
-* **Source:** *[IProjectedQuery.cs](https://github.com/serenity-is/Serenity/blob/2a803ec2ea06e7ccde726327384096507a8532d0/src/services/Entity/Extensions/IProjectedQuery.cs)*
+* **Source:** *[IProjectedQuery.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Extensions/IProjectedQuery.cs)*

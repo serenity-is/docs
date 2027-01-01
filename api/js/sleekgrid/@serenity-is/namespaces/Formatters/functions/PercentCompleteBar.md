@@ -4,7 +4,7 @@
 
 > **PercentCompleteBar**(`_row`, `_cell`, `value`): [`FormatterResult`](../../../../type-aliases/FormatterResult.md)
 
-Defined in: [src/formatters/index.ts:19](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/index.ts#L19)
+Defined in: [src/formatters/index.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/formatters/index.ts)
 
 Legacy adapter for [PercentCompleteBarFormatter](../../../../functions/PercentCompleteBarFormatter.md).
 

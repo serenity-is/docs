@@ -4,6 +4,6 @@
 
 > **EffectDisposer** = () => `void` \| `null`
 
-Defined in: [types/basic-types.d.ts:76](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L76)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A function that disposes an effect or subscription.

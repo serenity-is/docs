@@ -41,4 +41,4 @@ public class PermissionGrantOptions
 
 ## See Also
 
-* **Source:** *[PermissionGrantOptions.cs](https://github.com/serenity-is/Serenity/blob/3987f0dc838122f776da5102c3da363f79935802/common-features/src/extensions/Modules/Authorization/PermissionGrantOptions.cs)*
+* **Source:** *[PermissionGrantOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/PermissionGrantOptions.cs)*

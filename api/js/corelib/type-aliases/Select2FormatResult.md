@@ -4,6 +4,6 @@
 
 > **Select2FormatResult** = `string` \| `Element` \| `DocumentFragment`
 
-Defined in: [src/ui/editors/select2.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L11)
+Defined in: [src/ui/editors/select2.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx)
 
 Result of a Select2 formatter.

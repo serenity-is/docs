@@ -18,4 +18,4 @@ public record EmailAssociation
 
 ## See Also
 
-* **Source:** *[EmailAssociation.cs](https://github.com/serenity-is/Serenity/blob/fa9bd80925bdce1a68ed9dbfef8f7c1b538f1d2c/common-features/src/extensions/Modules/EmailSender/EmailAssociation.cs)*
+* **Source:** *[EmailAssociation.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/EmailSender/EmailAssociation.cs)*

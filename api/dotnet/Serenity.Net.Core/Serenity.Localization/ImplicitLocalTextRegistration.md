@@ -15,4 +15,4 @@ public static class ImplicitLocalTextRegistration
 
 ## See Also
 
-* **Source:** *[ImplicitLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/c8a492e7ad46c05dbf617811972eb13279e91644/src/core/Localization/ImplicitLocalTextRegistration.cs)*
+* **Source:** *[ImplicitLocalTextRegistration.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/ImplicitLocalTextRegistration.cs)*

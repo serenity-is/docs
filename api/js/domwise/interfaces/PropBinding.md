@@ -2,7 +2,7 @@
 
 # Interface: PropBinding()\<T, TElement\>
 
-Defined in: [types/basic-types.d.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L129)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A two-way prop binding hook created by `usePropBinding`. It acts as a
 getter when called with no arguments and a setter when called with a value;
@@ -31,8 +31,6 @@ The type of the element the binding is attached to.
 
 > **PropBinding**(): `T`
 
-Defined in: [types/basic-types.d.ts:134](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L134)
-
 Gets the current bound value.
 
 ### Returns
@@ -44,8 +42,6 @@ The current value.
 ## Call Signature
 
 > **PropBinding**(`value`): `T`
-
-Defined in: [types/basic-types.d.ts:140](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L140)
 
 Sets the bound value and synchronizes it to the attached element (if any).
 
@@ -68,8 +64,6 @@ The value that was set.
 ### \[initPropHookSymbol\]()
 
 > **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-Defined in: [src/prop-hook.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/prop-hook.ts#L14)
 
 #### Parameters
 

@@ -4,7 +4,7 @@
 
 > **FunctionComponent**\<`P`, `T`\> = (`props`) => `T` \| `null`
 
-Defined in: [types/components.d.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts#L47)
+Defined in: [types/components.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/components.d.ts)
 
 A function-based JSX component that receives props (including `children`)
 and returns a `JSXElement` or `null`.

@@ -20,4 +20,4 @@ public class ThrowingImageProcessor : IImageProcessor
 ## See Also
 
 * interface [IImageProcessor](./IImageProcessor.md)
-* **Source:** *[ThrowingImageProcessor.cs](https://github.com/serenity-is/Serenity/blob/0099d63a602a52c07d9e3e148b7308f9e615cf57/src/services/Upload/ThrowingImageProcessor.cs)*
+* **Source:** *[ThrowingImageProcessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/ThrowingImageProcessor.cs)*

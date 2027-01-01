@@ -20,4 +20,4 @@ public class EsmManifest
 
 ## See Also
 
-* **Source:** *[EsmManifest.cs](https://github.com/serenity-is/Serenity/blob/58a4ac92bb07648887fd898e518e8e0e5c846ac3/src/web/Mvc/EsmAccess/EsmManifest.cs)*
+* **Source:** *[EsmManifest.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/EsmAccess/EsmManifest.cs)*

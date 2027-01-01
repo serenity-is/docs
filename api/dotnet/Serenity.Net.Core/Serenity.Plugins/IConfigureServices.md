@@ -19,4 +19,4 @@ This type is part of a legacy plugin system design and is no longer used by the 
 
 ## See Also
 
-* **Source:** *[IConfigureServices.cs](https://github.com/serenity-is/Serenity/blob/42921a2cabf9c9256331037e2f6cd60672b97071/src/core/Plugins/IConfigureServices.cs)*
+* **Source:** *[IConfigureServices.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Plugins/IConfigureServices.cs)*

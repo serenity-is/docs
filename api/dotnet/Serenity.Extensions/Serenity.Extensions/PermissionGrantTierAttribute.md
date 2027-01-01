@@ -29,4 +29,4 @@ public sealed class PermissionGrantTierAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[PermissionGrantTierAttribute.cs](https://github.com/serenity-is/Serenity/blob/477edfa8094d780d2ea63ad7a6d97dd960eb6218/common-features/src/extensions/Modules/Authorization/PermissionGrantTierAttribute.cs)*
+* **Source:** *[PermissionGrantTierAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/PermissionGrantTierAttribute.cs)*

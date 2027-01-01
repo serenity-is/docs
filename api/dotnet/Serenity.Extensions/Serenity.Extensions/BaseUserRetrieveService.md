@@ -45,4 +45,4 @@ public abstract class BaseUserRetrieveService : IRemoveAll, IRemoveCachedUser, I
 * interface [IRemoveAll](../../Serenity.Net.Core/Serenity.Abstractions/IRemoveAll.md)
 * interface [IRemoveCachedUser](../../Serenity.Net.Core/Serenity.Abstractions/IRemoveCachedUser.md)
 * interface [IUserRetrieveService](../../Serenity.Net.Core/Serenity.Abstractions/IUserRetrieveService.md)
-* **Source:** *[BaseUserRetrieveService.cs](https://github.com/serenity-is/Serenity/blob/5fa63609d43de9e3a32b79700904bb63402a1bad/common-features/src/extensions/Modules/Authorization/BaseUserRetrieveService.cs)*
+* **Source:** *[BaseUserRetrieveService.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/BaseUserRetrieveService.cs)*

@@ -20,4 +20,4 @@ public record InterceptFindRowArgs : IEquatable<InterceptOperationArgs>
 ## See Also
 
 * record [InterceptOperationArgs](./InterceptOperationArgs.md)
-* **Source:** *[InterceptFindRowArgs.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Entity/Interceptors/InterceptFindRowArgs.cs)*
+* **Source:** *[InterceptFindRowArgs.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Interceptors/InterceptFindRowArgs.cs)*

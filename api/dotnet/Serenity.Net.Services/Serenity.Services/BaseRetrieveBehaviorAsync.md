@@ -26,4 +26,4 @@ public abstract class BaseRetrieveBehaviorAsync : IRetrieveBehaviorAsync
 ## See Also
 
 * interface [IRetrieveBehaviorAsync](./IRetrieveBehaviorAsync.md)
-* **Source:** *[BaseRetrieveBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/aa5433b74475d7a249a3550344ee8ccea8e5a8eb/src/services/RequestHandlers/Retrieve/BaseRetrieveBehaviorAsync.cs)*
+* **Source:** *[BaseRetrieveBehaviorAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Retrieve/BaseRetrieveBehaviorAsync.cs)*

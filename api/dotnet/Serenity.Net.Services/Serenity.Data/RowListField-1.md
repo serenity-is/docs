@@ -40,4 +40,4 @@ Initializes a new instance of the [`RowListField`](./RowListField-1.md) class.
 
 * class [CustomClassField&lt;TValue&gt;](./CustomClassField-1.md)
 * interface [IRow](./IRow.md)
-* **Source:** *[RowListField.cs](https://github.com/serenity-is/Serenity/blob/f176c0cf84c55a4507461aa4b3a16402af1f994d/src/services/Entity/FieldTypes/RowListField.cs)*
+* **Source:** *[RowListField.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/RowListField.cs)*

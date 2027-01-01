@@ -19,4 +19,4 @@ public class TemporaryFileInfo
 
 ## See Also
 
-* **Source:** *[TemporaryFileInfo.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/core/IO/TemporaryFileInfo.cs)*
+* **Source:** *[TemporaryFileInfo.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/IO/TemporaryFileInfo.cs)*

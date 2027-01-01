@@ -4,7 +4,7 @@
 
 > **iconWithColor**(`icon`, `color`): `string`
 
-Defined in: [src/base/icons.ts:410](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts#L410)
+Defined in: [src/base/icons.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/icons.ts)
 
 Adds a text color to an icon, unless the icon has a text color class (`text-*`) of its own. It is how the widgets
 color the icons of [commonIcons](../variables/commonIcons.md), so that an icon set there with a color keeps it.

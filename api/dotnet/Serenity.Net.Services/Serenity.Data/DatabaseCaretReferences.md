@@ -18,4 +18,4 @@ public class DatabaseCaretReferences
 
 ## See Also
 
-* **Source:** *[DatabaseCaretReferences.cs](https://github.com/serenity-is/Serenity/blob/0df4275dcecb79a5241dd825b4699c08af99c4ce/src/services/Data/Join/DatabaseCaretReferences.cs)*
+* **Source:** *[DatabaseCaretReferences.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Join/DatabaseCaretReferences.cs)*

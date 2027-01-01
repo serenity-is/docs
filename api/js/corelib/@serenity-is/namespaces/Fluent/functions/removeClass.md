@@ -4,7 +4,7 @@
 
 > **removeClass**(`element`, `value`): `void`
 
-Defined in: [src/base/fluent.ts:718](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L718)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Removes one or more classes from the element.
 

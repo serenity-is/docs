@@ -17,4 +17,4 @@ public class DefaultSqlDialectMapper : ISqlDialectMapper
 ## See Also
 
 * interface [ISqlDialectMapper](./ISqlDialectMapper.md)
-* **Source:** *[DefaultSqlDialectMapper.cs](https://github.com/serenity-is/Serenity/blob/090f59bd1ba489cacd572f4dfffdb4a12f4c29d9/src/services/Data/Dialects/DefaultSqlDialectMapper.cs)*
+* **Source:** *[DefaultSqlDialectMapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Dialects/DefaultSqlDialectMapper.cs)*

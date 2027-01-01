@@ -17,4 +17,4 @@ public enum DeltaOptions
 
 ## See Also
 
-* **Source:** *[DeltaOptions.cs](https://github.com/serenity-is/Serenity/blob/d748714b860f1252c29163a50bf91db03aa25ea2/src/services/Data/Utility/DeltaOptions.cs)*
+* **Source:** *[DeltaOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Utility/DeltaOptions.cs)*

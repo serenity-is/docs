@@ -28,4 +28,4 @@ Initializes a new instance of the attribute.
 
 ## See Also
 
-* **Source:** *[ReportAttribute.cs](https://github.com/serenity-is/Serenity/blob/ba13548a7c431b698d59706b48b60feeb1caea72/src/services/Reporting/ReportAttribute.cs)*
+* **Source:** *[ReportAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/ReportAttribute.cs)*

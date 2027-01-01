@@ -20,4 +20,4 @@ public interface IListResponse
 
 ## See Also
 
-* **Source:** *[IListResponse.cs](https://github.com/serenity-is/Serenity/blob/2b2dc408169894d8cc7befbe94a14eef08d49400/src/services/Models/IListResponse.cs)*
+* **Source:** *[IListResponse.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/IListResponse.cs)*

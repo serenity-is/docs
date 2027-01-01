@@ -4,7 +4,7 @@
 
 > **filterCustom**\<`TItem`\>(`item`, `getParent`): `boolean`
 
-Defined in: [src/ui/helpers/slicktreehelper.tsx:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx#L16)
+Defined in: [src/ui/helpers/slicktreehelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx)
 
 Returns whether an item should be visible given the collapsed state of its
 ancestors.

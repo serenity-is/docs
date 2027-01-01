@@ -4,7 +4,7 @@
 
 > **isPermissionInSet**(`permissionSet`, `permission`, `isLoggedIn`): `boolean`
 
-Defined in: [src/base/authorization.ts:181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L181)
+Defined in: [src/base/authorization.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts)
 
 Tests whether a permission hash-set contains the specified permission or expression.
 

@@ -4,7 +4,7 @@
 
 > **registerClass**(`type`, `name`, `intfAndAttr?`): `void`
 
-Defined in: [src/base/system.ts:239](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L239)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Register a class with the type system.
 

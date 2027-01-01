@@ -2,7 +2,7 @@
 
 # Class: RowSelectionModel
 
-Defined in: [src/plugins/rowselectionmodel.ts:40](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L40)
+Defined in: [src/plugins/rowselectionmodel.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts)
 
 Selection model that treats selection as whole rows (full-width ranges).
 Supports ActiveCell-driven selection, Shift+Up/Down range extension and
@@ -18,8 +18,6 @@ Ctrl/Meta/Shift-click row toggling. Implements [SelectionModel](../interfaces/Se
 ### Constructor
 
 > **new RowSelectionModel**(`options?`): `RowSelectionModel`
-
-Defined in: [src/plugins/rowselectionmodel.ts:61](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L61)
 
 Creates the selection model.
 
@@ -41,8 +39,6 @@ Partial options merged with [RowSelectionModel.defaults](#defaults).
 
 > **onSelectedRangesChanged**: [`EventEmitter`](EventEmitter.md)\<[`CellRange`](CellRange.md)[]\>
 
-Defined in: [src/plugins/rowselectionmodel.ts:55](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L55)
-
 Emits when selected ranges change; used by the grid to update UI state.
 
 #### Implementation of
@@ -55,8 +51,6 @@ Emits when selected ranges change; used by the grid to update UI state.
 
 > `readonly` `static` **defaults**: [`RowSelectionModelOptions`](../interfaces/RowSelectionModelOptions.md)
 
-Defined in: [src/plugins/rowselectionmodel.ts:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L66)
-
 Default option values.
 
 ## Methods
@@ -64,8 +58,6 @@ Default option values.
 ### destroy()
 
 > **destroy**(): `void`
-
-Defined in: [src/plugins/rowselectionmodel.ts:84](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L84)
 
 Unsubscribes handlers installed by [RowSelectionModel.init](#init).
 
@@ -83,8 +75,6 @@ Unsubscribes handlers installed by [RowSelectionModel.init](#init).
 
 > **getSelectedRanges**(): [`CellRange`](CellRange.md)[]
 
-Defined in: [src/plugins/rowselectionmodel.ts:145](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L145)
-
 Returns the current selection as full-width [CellRange](CellRange.md) objects.
 
 #### Returns
@@ -99,8 +89,6 @@ Current selected ranges.
 
 > **getSelectedRows**(): `number`[]
 
-Defined in: [src/plugins/rowselectionmodel.ts:116](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L116)
-
 Returns selected view row indices derived from the internal ranges.
 
 #### Returns
@@ -114,8 +102,6 @@ Array of selected row indices.
 ### init()
 
 > **init**(`grid`): `void`
-
-Defined in: [src/plugins/rowselectionmodel.ts:74](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L74)
 
 Attaches to `onActiveCellChanged`, `onKeyDown` and `onClick` on `grid`.
 
@@ -141,8 +127,6 @@ Host grid instance.
 
 > **setSelectedRanges**(`ranges`): `void`
 
-Defined in: [src/plugins/rowselectionmodel.ts:133](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L133)
-
 Sets selection from explicit ranges (each range should span the full row width).
 
 #### Parameters
@@ -166,8 +150,6 @@ Cell ranges representing row selection.
 ### setSelectedRows()
 
 > **setSelectedRows**(`rows`): `void`
-
-Defined in: [src/plugins/rowselectionmodel.ts:124](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowselectionmodel.ts#L124)
 
 Sets selection from a list of row indices.
 

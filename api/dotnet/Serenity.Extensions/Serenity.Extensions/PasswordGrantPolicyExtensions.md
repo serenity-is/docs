@@ -15,4 +15,4 @@ public static class PasswordGrantPolicyExtensions
 
 ## See Also
 
-* **Source:** *[PasswordGrantPolicyExtensions.cs](https://github.com/serenity-is/Serenity/blob/bc55e087b36b831879f7bcdcc119e10a798d0edb/common-features/src/extensions/Modules/Membership/PasswordSignIn/PasswordGrantPolicyExtensions.cs)*
+* **Source:** *[PasswordGrantPolicyExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordSignIn/PasswordGrantPolicyExtensions.cs)*

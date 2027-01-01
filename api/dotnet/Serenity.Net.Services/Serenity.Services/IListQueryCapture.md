@@ -15,4 +15,4 @@ public interface IListQueryCapture
 
 ## See Also
 
-* **Source:** *[IListQueryCapture.cs](https://github.com/serenity-is/Serenity/blob/b3c765b20f614dece5c03fda762d4326d17823d2/src/services/RequestHandlers/List/IListQueryCapture.cs)*
+* **Source:** *[IListQueryCapture.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/IListQueryCapture.cs)*

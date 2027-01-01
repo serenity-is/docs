@@ -2,7 +2,7 @@
 
 # Interface: DragPosition
 
-Defined in: [src/core/draggable.ts:6](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L6)
+Defined in: [src/core/draggable.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts)
 
 Starting scroll-adjusted position and logical range for a drag interaction.
 
@@ -16,8 +16,6 @@ Starting scroll-adjusted position and logical range for a drag interaction.
 
 > **range**: [`DragRange`](DragRange.md)
 
-Defined in: [src/core/draggable.ts:12](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L12)
-
 Logical grid range derived from pointer movement, if applicable.
 
 ***
@@ -26,8 +24,6 @@ Logical grid range derived from pointer movement, if applicable.
 
 > **startX**: `number`
 
-Defined in: [src/core/draggable.ts:8](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L8)
-
 Scroll-adjusted X coordinate where the drag started.
 
 ***
@@ -35,7 +31,5 @@ Scroll-adjusted X coordinate where the drag started.
 ### startY
 
 > **startY**: `number`
-
-Defined in: [src/core/draggable.ts:10](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/draggable.ts#L10)
 
 Scroll-adjusted Y coordinate where the drag started.

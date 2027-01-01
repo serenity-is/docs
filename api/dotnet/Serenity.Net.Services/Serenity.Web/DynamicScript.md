@@ -26,4 +26,4 @@ public abstract class DynamicScript : IDynamicScript
 ## See Also
 
 * interface [IDynamicScript](../../Serenity.Net.Core/Serenity.Web/IDynamicScript.md)
-* **Source:** *[DynamicScript.cs](https://github.com/serenity-is/Serenity/blob/bbc37dd0921ed941646baa8f467277d37bfe09a8/src/services/DynamicScript/DynamicScript.cs)*
+* **Source:** *[DynamicScript.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/DynamicScript/DynamicScript.cs)*

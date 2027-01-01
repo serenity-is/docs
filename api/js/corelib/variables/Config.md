@@ -4,7 +4,7 @@
 
 > `const` **Config**: `object`
 
-Defined in: [src/base/config.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/config.ts#L13)
+Defined in: [src/base/config.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/config.ts)
 
 Global runtime configuration for the Serenity client framework.
 

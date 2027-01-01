@@ -4,7 +4,7 @@
 
 > **isEmptyOrNull**(`s`): `boolean`
 
-Defined in: [src/compat/strings-compat.ts:18](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L18)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Determines whether a string is `null`, `undefined`, or empty (`""`).
 

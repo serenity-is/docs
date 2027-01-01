@@ -35,4 +35,4 @@ Initializes a new instance of the class.
 ## See Also
 
 * interface [IUploadValidator](./IUploadValidator.md)
-* **Source:** *[DefaultUploadValidator.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Upload/DefaultUploadValidator.cs)*
+* **Source:** *[DefaultUploadValidator.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/DefaultUploadValidator.cs)*

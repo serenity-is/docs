@@ -4,7 +4,7 @@
 
 > **initColumnProps**(`columns`, `defaults`): `void`
 
-Defined in: [src/core/column.ts:264](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts#L264)
+Defined in: [src/core/column.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column.ts)
 
 Normalizes column definitions: applies defaults, clamps widths and ensures unique ids/names.
 Mutates the `columns` array in place.

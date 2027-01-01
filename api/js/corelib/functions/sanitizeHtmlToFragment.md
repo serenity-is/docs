@@ -4,7 +4,7 @@
 
 > **sanitizeHtmlToFragment**(`dirtyHtml`): `DocumentFragment`
 
-Defined in: [src/base/html-fragment.ts:68](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html-fragment.ts#L68)
+Defined in: [src/base/html-fragment.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html-fragment.ts)
 
 Sanitizes an HTML string with [sanitizeHtml](sanitizeHtml.md), and returns its content as a fragment that can be appended to the
 page, returned from a formatter, or used as a child in JSX. Use it to show HTML written by users, e.g. with an HTML editor.

@@ -4,7 +4,7 @@
 
 > **toggle**(`tabs`, `tabKey`, `visible`): `void`
 
-Defined in: [src/ui/helpers/tabsextensions.tsx:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx#L65)
+Defined in: [src/ui/helpers/tabsextensions.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/tabsextensions.tsx)
 
 Shows or hides a tab.
 

@@ -4,7 +4,7 @@
 
 > **registerFormatter**(`nameOrIntf`, `intf2`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L72)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Registers a formatter class.
 

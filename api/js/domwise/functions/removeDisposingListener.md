@@ -4,7 +4,7 @@
 
 > **removeDisposingListener**\<`T`\>(`target`, `handler`, `regKey?`): `T` \| `null` \| `undefined`
 
-Defined in: [src/disposing-listener.ts:176](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts#L176)
+Defined in: [src/disposing-listener.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts)
 
 Removes a previously registered disposing listener from an element.
 

@@ -29,4 +29,4 @@ Initializes a new instance of the [`QuickSearchAttribute`](./QuickSearchAttribut
 
 ## See Also
 
-* **Source:** *[QuickSearchAttribute.cs](https://github.com/serenity-is/Serenity/blob/bedb6a70bac903698f40ad3f295572877b3c0af9/src/services/Data/Mapping/QuickSearchAttribute.cs)*
+* **Source:** *[QuickSearchAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/QuickSearchAttribute.cs)*

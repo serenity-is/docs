@@ -4,7 +4,7 @@
 
 > `const` **initPropHookSymbol**: unique `symbol`
 
-Defined in: [src/prop-hook.ts:10](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/prop-hook.ts#L10)
+Defined in: [src/prop-hook.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/prop-hook.ts)
 
 Well-known symbol (`Symbol.for("Serenity.initPropHook")`) that marks a value
 as a JSX prop hook.

@@ -24,7 +24,7 @@ Delegated handler when `handler` is a selector.
 
 > **on**\<`K`\>(`element`, `type`, `listener`): `void`
 
-Defined in: [src/base/fluent.ts:536](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L536)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Adds an event listener, with optional delegation and namespace support.
 
@@ -64,8 +64,6 @@ Callback to invoke when the event fires.
 
 > **on**(`element`, `type`, `listener`): `void`
 
-Defined in: [src/base/fluent.ts:544](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L544)
-
 Adds an event listener.
 
 ### Parameters
@@ -97,8 +95,6 @@ Callback to invoke when the event fires.
 ## Call Signature
 
 > **on**(`element`, `type`, `selector`, `delegationHandler`): `void`
-
-Defined in: [src/base/fluent.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L553)
 
 Adds a delegated event listener.
 

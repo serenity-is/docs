@@ -2,7 +2,7 @@
 
 # Interface: UIDialogMaximizerProps
 
-Defined in: [src/ui/dialogs/dialogextensions.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts#L55)
+Defined in: [src/ui/dialogs/dialogextensions.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts)
 
 Options for the [UIDialogMaximizer](../classes/UIDialogMaximizer.md) widget.
 
@@ -12,8 +12,6 @@ Options for the [UIDialogMaximizer](../classes/UIDialogMaximizer.md) widget.
 
 > `optional` **dblclick**: `boolean`
 
-Defined in: [src/ui/dialogs/dialogextensions.ts:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts#L57)
-
 Whether double-clicking the title bar toggles maximize.
 
 ***
@@ -21,7 +19,5 @@ Whether double-clicking the title bar toggles maximize.
 ### showButton?
 
 > `optional` **showButton**: `boolean`
-
-Defined in: [src/ui/dialogs/dialogextensions.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogextensions.ts#L59)
 
 Whether to show the maximize/restore buttons.

@@ -2,7 +2,7 @@
 
 # Class: RowMoveManager
 
-Defined in: [src/plugins/rowmovemanager.ts:37](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L37)
+Defined in: [src/plugins/rowmovemanager.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts)
 
 Drag-and-drop plugin that lets users reorder rows via a proxy and guide.
 Works only when the target column `behavior` is `"move"` or `"selectAndMove"`.
@@ -17,8 +17,6 @@ Emits [RowMoveManager.onBeforeMoveRows](#onbeforemoverows) (cancelable) and [Row
 ### Constructor
 
 > **new RowMoveManager**(`options?`): `RowMoveManager`
-
-Defined in: [src/plugins/rowmovemanager.ts:56](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L56)
 
 Creates the manager.
 
@@ -40,8 +38,6 @@ Partial options merged with [RowMoveManager.defaults](#defaults).
 
 > **onBeforeMoveRows**: [`EventEmitter`](EventEmitter.md)\<[`ArgsMoveRows`](../interfaces/ArgsMoveRows.md)\>
 
-Defined in: [src/plugins/rowmovemanager.ts:48](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L48)
-
 Fired before the drop position is accepted; handlers may return `false` to reject the insertion point.
 
 ***
@@ -49,8 +45,6 @@ Fired before the drop position is accepted; handlers may return `false` to rejec
 ### onMoveRows
 
 > **onMoveRows**: [`EventEmitter`](EventEmitter.md)\<[`ArgsMoveRows`](../interfaces/ArgsMoveRows.md)\>
-
-Defined in: [src/plugins/rowmovemanager.ts:50](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L50)
 
 Fired on successful drop; subscribers should reorder data accordingly.
 
@@ -60,8 +54,6 @@ Fired on successful drop; subscribers should reorder data accordingly.
 
 > `readonly` `static` **defaults**: [`RowMoveManagerOptions`](../interfaces/RowMoveManagerOptions.md)
 
-Defined in: [src/plugins/rowmovemanager.ts:61](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L61)
-
 Default option values.
 
 ## Methods
@@ -69,8 +61,6 @@ Default option values.
 ### destroy()
 
 > **destroy**(): `void`
-
-Defined in: [src/plugins/rowmovemanager.ts:81](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L81)
 
 Unsubscribes all grid drag handlers.
 
@@ -87,8 +77,6 @@ Unsubscribes all grid drag handlers.
 ### init()
 
 > **init**(`grid`): `void`
-
-Defined in: [src/plugins/rowmovemanager.ts:69](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/plugins/rowmovemanager.ts#L69)
 
 Subscribes to the grid's drag lifecycle to implement row moving.
 

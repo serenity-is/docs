@@ -17,4 +17,4 @@ public class ExternalElevationProvider
 
 ## See Also
 
-* **Source:** *[ExternalElevationProvider.cs](https://github.com/serenity-is/Serenity/blob/87eb1eb1c76587c435972d3ac9d5447ea494a054/common-features/src/extensions/Modules/Elevation/ExternalElevationProvider.cs)*
+* **Source:** *[ExternalElevationProvider.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Elevation/ExternalElevationProvider.cs)*

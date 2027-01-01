@@ -2,7 +2,7 @@
 
 # Interface: Fluent\<TElement\>
 
-Defined in: [src/base/fluent.ts:491](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L491)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Represents a Fluent object, which is similar to jQuery but works for only one element.
 It implements the `ArrayLike` interface and can have 0 (null) or 1 element.
@@ -29,8 +29,6 @@ Gets the element at the specified index.
 
 > **\[iterator\]**: `TElement`[]
 
-Defined in: [src/base/fluent.ts:236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L236)
-
 Gets an iterator for the elements in the Fluent object.
 
 #### Returns
@@ -43,8 +41,6 @@ An iterator for the elements in the Fluent object.
 
 > `readonly` **length**: `number`
 
-Defined in: [src/base/fluent.ts:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L249)
-
 Gets the number of elements in the Fluent object. Can only be 1 or 0.
 
 #### Overrides
@@ -56,8 +52,6 @@ Gets the number of elements in the Fluent object. Can only be 1 or 0.
 ### addClass()
 
 > **addClass**(`value`): `this`
-
-Defined in: [src/base/fluent.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L17)
 
 Adds one or more classes to the element. Any falsy value is ignored.
 
@@ -81,8 +75,6 @@ The Fluent object itself.
 
 > **after**(`content`): `this`
 
-Defined in: [src/base/fluent.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L33)
-
 Inserts content after the element.
 
 #### Parameters
@@ -105,8 +97,6 @@ The Fluent object itself.
 
 > **append**(`child`): `this`
 
-Defined in: [src/base/fluent.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L25)
-
 Appends content to the element.
 
 #### Parameters
@@ -128,8 +118,6 @@ The Fluent object itself.
 ### appendTo()
 
 > **appendTo**(`parent`): `this`
-
-Defined in: [src/base/fluent.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L41)
 
 Appends the element to the specified parent element.
 
@@ -155,8 +143,6 @@ The Fluent object itself.
 
 > **attr**(`name`): `string`
 
-Defined in: [src/base/fluent.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L49)
-
 Gets the value of the specified attribute.
 
 ##### Parameters
@@ -176,8 +162,6 @@ The value of the attribute.
 #### Call Signature
 
 > **attr**(`name`, `value`): `this`
-
-Defined in: [src/base/fluent.ts:58](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L58)
 
 Sets the value of the specified attribute.
 
@@ -207,8 +191,6 @@ The Fluent object itself if a value is provided.
 
 > **before**(`content`): `this`
 
-Defined in: [src/base/fluent.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L66)
-
 Inserts content before the element.
 
 #### Parameters
@@ -230,8 +212,6 @@ The Fluent object itself.
 ### children()
 
 > **children**\<`TElement`\>(`selector?`): `TElement`[]
-
-Defined in: [src/base/fluent.ts:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L74)
 
 Gets the children of the element as an array (not Fluent)
 
@@ -261,8 +241,6 @@ An array of HTMLElement objects representing the children.
 
 > **class**(`value`): `this`
 
-Defined in: [src/base/fluent.ts:82](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L82)
-
 Sets (overrides) the class attribute of the element. Any falsy value is ignored.
 
 #### Parameters
@@ -287,8 +265,6 @@ The Fluent object itself.
 
 > **click**(): `this`
 
-Defined in: [src/base/fluent.ts:89](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L89)
-
 Triggers a click event on the element.
 
 ##### Returns
@@ -300,8 +276,6 @@ The Fluent object itself.
 #### Call Signature
 
 > **click**(`listener`): `this`
-
-Defined in: [src/base/fluent.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L96)
 
 Adds a click event listener on the element.
 
@@ -324,8 +298,6 @@ The Fluent object itself.
 ### closest()
 
 > **closest**\<`TElement`\>(`selector`): `Fluent`\<`TElement`\>
-
-Defined in: [src/base/fluent.ts:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L104)
 
 Gets the closest ancestor of the element that matches the specified selector.
 
@@ -357,8 +329,6 @@ A Fluent object representing the closest ancestor element.
 
 > **data**(`name`): `string`
 
-Defined in: [src/base/fluent.ts:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L112)
-
 Gets the value of the specified `data-*` attribute.
 
 ##### Parameters
@@ -378,8 +348,6 @@ The attribute value, or `null`/`undefined` when not present.
 #### Call Signature
 
 > **data**(`name`, `value`): `this`
-
-Defined in: [src/base/fluent.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L120)
 
 Sets the value of the specified `data-*` attribute.
 
@@ -409,8 +377,6 @@ The Fluent object itself.
 
 > **each**(`callback`): `this`
 
-Defined in: [src/base/fluent.ts:128](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L128)
-
 Executes a callback function for the element in the Fluent object if it is not null.
 
 #### Parameters
@@ -433,8 +399,6 @@ The Fluent object itself.
 
 > **empty**(): `this`
 
-Defined in: [src/base/fluent.ts:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L142)
-
 Removes all child nodes from the element. It also clears event handlers attached via Fluent, and disposes any attached widgets.
 
 #### Returns
@@ -448,8 +412,6 @@ The Fluent object itself.
 ### findAll()
 
 > **findAll**\<`TElement`\>(`selector`): `TElement`[]
-
-Defined in: [src/base/fluent.ts:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L150)
 
 Finds all elements that match the specified selector within the element.
 
@@ -478,8 +440,6 @@ An array of elements that match the selector.
 ### findEach()
 
 > **findEach**\<`TElement`\>(`selector`, `callback`): `this`
-
-Defined in: [src/base/fluent.ts:159](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L159)
 
 Finds each element that matches the specified selector within the element and executes a callback function for each found element as a Fluent object.
 
@@ -515,8 +475,6 @@ The Fluent object itself.
 
 > **findFirst**\<`TElement`\>(`selector`): `Fluent`\<`TElement`\>
 
-Defined in: [src/base/fluent.ts:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L167)
-
 Finds the first element that matches the specified selector within the element.
 
 #### Type Parameters
@@ -545,8 +503,6 @@ A Fluent object representing the first element that matches the selector.
 
 > **focus**(): `this`
 
-Defined in: [src/base/fluent.ts:174](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L174)
-
 Sets focus on the element.
 
 #### Returns
@@ -561,8 +517,6 @@ The Fluent object itself.
 
 > **getNode**(): `TElement`
 
-Defined in: [src/base/fluent.ts:135](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L135)
-
 Gets the underlying HTML element.
 
 #### Returns
@@ -576,8 +530,6 @@ The underlying HTML element.
 ### getWidget()
 
 > **getWidget**\<`TWidget`\>(`type?`): `TWidget`
-
-Defined in: [src/base/fluent.ts:213](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L213)
 
 Gets the widget associated with the element.
 
@@ -607,8 +559,6 @@ The widget associated with the element.
 
 > **hasClass**(`klass`): `boolean`
 
-Defined in: [src/base/fluent.ts:182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L182)
-
 Checks if the element has the specified class.
 
 #### Parameters
@@ -633,8 +583,6 @@ The class to check for.
 
 > **hidden**(`name`): `boolean`
 
-Defined in: [src/base/fluent.ts:190](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L190)
-
 Gets whether the element is hidden (`hidden` property).
 
 ##### Parameters
@@ -654,8 +602,6 @@ Reserved attribute name parameter for compatibility; not used for the `hidden` p
 #### Call Signature
 
 > **hidden**(`value`): `this`
-
-Defined in: [src/base/fluent.ts:198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L198)
 
 Sets whether the element is hidden.
 
@@ -679,8 +625,6 @@ The Fluent object itself.
 
 > **hide**(): `this`
 
-Defined in: [src/base/fluent.ts:205](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L205)
-
 Hides the element by setting its hidden property to true.
 
 #### Returns
@@ -694,8 +638,6 @@ The Fluent object itself.
 ### insertAfter()
 
 > **insertAfter**(`referenceNode`): `this`
-
-Defined in: [src/base/fluent.ts:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L221)
 
 Inserts the element after the specified reference element.
 
@@ -719,8 +661,6 @@ The Fluent object itself.
 
 > **insertBefore**(`referenceNode`): `this`
 
-Defined in: [src/base/fluent.ts:229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L229)
-
 Inserts the element before the specified reference element.
 
 #### Parameters
@@ -743,8 +683,6 @@ The Fluent object itself.
 
 > **matches**(`selector`): `boolean`
 
-Defined in: [src/base/fluent.ts:342](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L342)
-
 Checks if the element matches the specified selector.
 
 #### Parameters
@@ -766,8 +704,6 @@ A CSS selector to match against.
 ### nextSibling()
 
 > **nextSibling**(`selector?`): `Fluent`\<`any`\>
-
-Defined in: [src/base/fluent.ts:350](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L350)
 
 Gets the next sibling element that matches the specified selector, or the first sibling if no selector is provided..
 
@@ -792,8 +728,6 @@ A Fluent object representing the next sibling element.
 #### Call Signature
 
 > **off**\<`K`\>(`type`, `listener`): `this`
-
-Defined in: [src/base/fluent.ts:258](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L258)
 
 Removes an event listener from the element.
 
@@ -827,8 +761,6 @@ The Fluent object itself.
 
 > **off**(`type`): `this`
 
-Defined in: [src/base/fluent.ts:265](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L265)
-
 Removes event listener(s) for the given type / namespace.
 
 ##### Parameters
@@ -848,8 +780,6 @@ The Fluent object itself.
 #### Call Signature
 
 > **off**(`type`, `listener`): `this`
-
-Defined in: [src/base/fluent.ts:273](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L273)
 
 Removes an event listener from the element.
 
@@ -876,8 +806,6 @@ The Fluent object itself.
 #### Call Signature
 
 > **off**(`type`, `selector`, `delegationHandler`): `this`
-
-Defined in: [src/base/fluent.ts:282](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L282)
 
 Removes a delegated event listener.
 
@@ -915,8 +843,6 @@ The Fluent object itself.
 
 > **on**\<`K`\>(`type`, `listener`): `this`
 
-Defined in: [src/base/fluent.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L291)
-
 Adds an event listener to the element. Supports namespaced and delegated events via the shared `fluent-events` module.
 
 ##### Type Parameters
@@ -949,8 +875,6 @@ The Fluent object itself.
 
 > **on**(`type`, `listener`): `this`
 
-Defined in: [src/base/fluent.ts:299](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L299)
-
 Adds an event listener to the element.
 
 ##### Parameters
@@ -976,8 +900,6 @@ The Fluent object itself.
 #### Call Signature
 
 > **on**(`type`, `selector`, `delegationHandler`): `this`
-
-Defined in: [src/base/fluent.ts:308](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L308)
 
 Adds a delegated event listener to the element.
 
@@ -1015,8 +937,6 @@ The Fluent object itself.
 
 > **one**\<`K`\>(`type`, `listener`): `this`
 
-Defined in: [src/base/fluent.ts:317](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L317)
-
 Adds a one-time event listener that is automatically removed after the first invocation.
 
 ##### Type Parameters
@@ -1049,8 +969,6 @@ The Fluent object itself.
 
 > **one**(`type`, `listener`): `this`
 
-Defined in: [src/base/fluent.ts:325](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L325)
-
 Adds a one-time event listener to the element.
 
 ##### Parameters
@@ -1076,8 +994,6 @@ The Fluent object itself.
 #### Call Signature
 
 > **one**(`type`, `selector`, `delegationHandler`): `this`
-
-Defined in: [src/base/fluent.ts:334](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L334)
 
 Adds a one-time delegated event listener to the element.
 
@@ -1113,8 +1029,6 @@ The Fluent object itself.
 
 > **parent**\<`TElement`\>(): `Fluent`\<`TElement`\>
 
-Defined in: [src/base/fluent.ts:357](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L357)
-
 Gets the parent element of the element.
 
 #### Type Parameters
@@ -1134,8 +1048,6 @@ A Fluent object representing the parent element.
 ### prepend()
 
 > **prepend**(`child`): `this`
-
-Defined in: [src/base/fluent.ts:365](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L365)
 
 Prepends content to the element.
 
@@ -1159,8 +1071,6 @@ The Fluent object itself.
 
 > **prependTo**(`parent`): `this`
 
-Defined in: [src/base/fluent.ts:373](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L373)
-
 Prepends the element to the specified parent element.
 
 #### Parameters
@@ -1182,8 +1092,6 @@ The Fluent object itself.
 ### prevSibling()
 
 > **prevSibling**(`selector?`): `Fluent`\<`any`\>
-
-Defined in: [src/base/fluent.ts:381](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L381)
 
 Gets the previous sibling element that matches the specified selector, or the first sibling if no selector is provided.
 
@@ -1207,8 +1115,6 @@ A Fluent object representing the previous sibling element.
 
 > **remove**(): `this`
 
-Defined in: [src/base/fluent.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L388)
-
 Removes the element from the DOM. It also removes event handlers and disposes widgets by calling "disposing" event handlers.
 
 #### Returns
@@ -1222,8 +1128,6 @@ The Fluent object itself.
 ### removeAttr()
 
 > **removeAttr**(`name`): `this`
-
-Defined in: [src/base/fluent.ts:396](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L396)
 
 Removes the specified attribute from the element.
 
@@ -1247,8 +1151,6 @@ The Fluent object itself.
 
 > **removeClass**(`value`): `this`
 
-Defined in: [src/base/fluent.ts:404](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L404)
-
 Removes one or more classes from the element. Any falsy value is ignored.
 
 #### Parameters
@@ -1271,8 +1173,6 @@ The Fluent object itself.
 
 > **show**(): `this`
 
-Defined in: [src/base/fluent.ts:411](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L411)
-
 Shows the element by setting its hidden property to false.
 
 #### Returns
@@ -1286,8 +1186,6 @@ The Fluent object itself.
 ### style()
 
 > **style**(`callback`): `this`
-
-Defined in: [src/base/fluent.ts:419](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L419)
 
 Executes a callback function to modify the inline style of the element.
 
@@ -1313,8 +1211,6 @@ The Fluent object itself.
 
 > **text**(): `string`
 
-Defined in: [src/base/fluent.ts:426](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L426)
-
 Gets the text content of the element.
 
 ##### Returns
@@ -1326,8 +1222,6 @@ The current `textContent` of the element.
 #### Call Signature
 
 > **text**(`value`): `this`
-
-Defined in: [src/base/fluent.ts:433](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L433)
 
 Sets the text content of the element.
 
@@ -1351,8 +1245,6 @@ The Fluent object itself.
 
 > **toggle**(`flag?`): `this`
 
-Defined in: [src/base/fluent.ts:441](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L441)
-
 Toggles the visibility of the element.
 
 #### Parameters
@@ -1374,8 +1266,6 @@ The Fluent object itself.
 ### toggleClass()
 
 > **toggleClass**(`value`, `add?`): `this`
-
-Defined in: [src/base/fluent.ts:450](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L450)
 
 Toggles one or more classes on the element. If the class exists, it is removed; otherwise, it is added.
 
@@ -1405,8 +1295,6 @@ The Fluent object itself.
 
 > **trigger**(`type`, `args?`): `this`
 
-Defined in: [src/base/fluent.ts:459](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L459)
-
 Triggers a specified event on the element.
 
 #### Parameters
@@ -1434,8 +1322,6 @@ The Fluent object itself.
 ### tryGetWidget()
 
 > **tryGetWidget**\<`TWidget`\>(`type?`): `TWidget`
-
-Defined in: [src/base/fluent.ts:467](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L467)
 
 Tries to get the widget associated with the element.
 
@@ -1467,8 +1353,6 @@ The widget associated with the element, or `null` if no widget is found.
 
 > **val**(`value`): `this`
 
-Defined in: [src/base/fluent.ts:475](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L475)
-
 Sets the value of the element (input / select / textarea).
 
 ##### Parameters
@@ -1488,8 +1372,6 @@ The Fluent object itself.
 #### Call Signature
 
 > **val**(): `string`
-
-Defined in: [src/base/fluent.ts:481](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L481)
 
 Gets the value of the element (input / select / textarea).
 

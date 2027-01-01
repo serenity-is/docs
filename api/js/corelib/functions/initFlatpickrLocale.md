@@ -4,7 +4,7 @@
 
 > **initFlatpickrLocale**(`flatpickr`): `void`
 
-Defined in: [src/compat/init-global-mappings.ts:182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts#L182)
+Defined in: [src/compat/init-global-mappings.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/init-global-mappings.ts)
 
 Localizes a flatpickr instance to the document language.
 

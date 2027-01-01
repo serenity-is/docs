@@ -22,4 +22,4 @@ public static class EntityFieldExtensions
 
 ## See Also
 
-* **Source:** *[EntityFieldExtensions.cs](https://github.com/serenity-is/Serenity/blob/d25d8234d5d47750c7fc36779de766d0541b2868/src/services/Entity/Extensions/EntityFieldExtensions.cs)*
+* **Source:** *[EntityFieldExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Extensions/EntityFieldExtensions.cs)*

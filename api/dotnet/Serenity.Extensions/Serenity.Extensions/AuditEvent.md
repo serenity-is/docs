@@ -31,4 +31,4 @@ public class AuditEvent
 
 ## See Also
 
-* **Source:** *[AuditEvent.cs](https://github.com/serenity-is/Serenity/blob/2293509409817b7e5d7de05a4ce7e392d77c1c31/common-features/src/extensions/Modules/AuditLog/AuditEvent.cs)*
+* **Source:** *[AuditEvent.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AuditLog/AuditEvent.cs)*

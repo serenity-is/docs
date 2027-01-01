@@ -28,4 +28,4 @@ public static class PasswordStrengthIndicatorTexts
 
 ## See Also
 
-* **Source:** *[PasswordStrengthIndicatorTexts.cs](https://github.com/serenity-is/Serenity/blob/ff59627c2ccb684c7fccd1e29320b62bcc5ba3bb/common-features/src/extensions/Modules/Membership/PasswordStrength/PasswordStrengthIndicatorTexts.cs)*
+* **Source:** *[PasswordStrengthIndicatorTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordStrength/PasswordStrengthIndicatorTexts.cs)*

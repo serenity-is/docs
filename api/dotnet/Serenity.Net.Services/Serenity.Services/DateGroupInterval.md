@@ -20,4 +20,4 @@ public enum DateGroupInterval
 
 ## See Also
 
-* **Source:** *[DateGroupInterval.cs](https://github.com/serenity-is/Serenity/blob/fe315f91b4a5c5394577bb16974537aae1fd90e8/src/services/Models/DateGroupInterval.cs)*
+* **Source:** *[DateGroupInterval.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/DateGroupInterval.cs)*

@@ -23,4 +23,4 @@ Client side, the value must be sent back with the entity even though there is no
 
 ## See Also
 
-* **Source:** *[IConcurrencyVersionRow.cs](https://github.com/serenity-is/Serenity/blob/d947fc2cb1fa45d4549127cb6158b7af08071c3d/src/services/Entity/Contracts/IConcurrencyVersionRow.cs)*
+* **Source:** *[IConcurrencyVersionRow.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/Contracts/IConcurrencyVersionRow.cs)*

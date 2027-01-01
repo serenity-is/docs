@@ -26,4 +26,4 @@ public class LocalTextPermissionFilter : ILocalTextPermissionFilter
 ## See Also
 
 * interface [ILocalTextPermissionFilter](./ILocalTextPermissionFilter.md)
-* **Source:** *[LocalTextPermissionFilter.cs](https://github.com/serenity-is/Serenity/blob/9cc251ffac6efcdd52562f63af91fb0f9fa79f43/src/web/DynamicScript/LocalTextPermissions/LocalTextPermissionFilter.cs)*
+* **Source:** *[LocalTextPermissionFilter.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/LocalTextPermissions/LocalTextPermissionFilter.cs)*

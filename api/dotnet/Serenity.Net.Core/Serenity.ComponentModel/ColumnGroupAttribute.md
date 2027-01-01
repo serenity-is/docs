@@ -49,4 +49,4 @@ public string ShipCountry { get; set; }
 ## See Also
 
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ColumnGroupAttribute.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/core/ComponentModel/Columns/ColumnGroupAttribute.cs)*
+* **Source:** *[ColumnGroupAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/ColumnGroupAttribute.cs)*

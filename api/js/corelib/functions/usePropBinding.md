@@ -4,7 +4,7 @@
 
 > **usePropBinding**\<`T`\>(`initialValue?`): [`PropBinding`](../interfaces/PropBinding.md)\<`T`\>
 
-Defined in: [../domwise/dist/index.d.ts:2995](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2995)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Creates a two-way prop binding hook that synchronizes a value to a single element attribute.
 

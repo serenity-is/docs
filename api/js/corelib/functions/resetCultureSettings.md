@@ -4,7 +4,7 @@
 
 > **resetCultureSettings**(): `void`
 
-Defined in: [src/base/formatting.ts:141](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L141)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Resets [Culture](../variables/Culture.md) to its default values derived from [Invariant](../variables/Invariant.md).
 

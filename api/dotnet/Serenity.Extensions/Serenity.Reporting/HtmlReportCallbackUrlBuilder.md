@@ -30,4 +30,4 @@ public class HtmlReportCallbackUrlBuilder : IHtmlReportCallbackUrlBuilder
 ## See Also
 
 * interface [IHtmlReportCallbackUrlBuilder](../../Serenity.Net.Services/Serenity.Reporting/IHtmlReportCallbackUrlBuilder.md)
-* **Source:** *[HtmlReportCallbackUrlBuilder.cs](https://github.com/serenity-is/Serenity/blob/a4a79257bd213fa966f4d093e98e1eac684499f6/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportCallbackUrlBuilder.cs)*
+* **Source:** *[HtmlReportCallbackUrlBuilder.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportCallbackUrlBuilder.cs)*

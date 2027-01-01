@@ -2,7 +2,7 @@
 
 # Interface: PagingOptions
 
-Defined in: [src/slick/slicktypes.ts:116](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L116)
+Defined in: [src/slick/slicktypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts)
 
 Paging state for a remote/slick data view.
 
@@ -12,8 +12,6 @@ Paging state for a remote/slick data view.
 
 > `optional` **page**: `number`
 
-Defined in: [src/slick/slicktypes.ts:120](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L120)
-
 Current page (1-based).
 
 ***
@@ -21,7 +19,5 @@ Current page (1-based).
 ### rowsPerPage?
 
 > `optional` **rowsPerPage**: `number`
-
-Defined in: [src/slick/slicktypes.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/slicktypes.ts#L118)
 
 Rows per page.

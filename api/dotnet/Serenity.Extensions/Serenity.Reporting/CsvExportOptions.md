@@ -19,4 +19,4 @@ public class CsvExportOptions
 
 ## See Also
 
-* **Source:** *[CsvExportOptions.cs](https://github.com/serenity-is/Serenity/blob/1c565a8faeb060a2feb360f782a26353101f66c3/common-features/src/extensions/Modules/Reporting/DataReport/CsvExportOptions.cs)*
+* **Source:** *[CsvExportOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Reporting/DataReport/CsvExportOptions.cs)*

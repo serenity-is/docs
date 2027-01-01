@@ -4,7 +4,7 @@
 
 > **Header**(`props`): `JSXElement`
 
-Defined in: [src/layouts/layout-components.tsx:30](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx#L30)
+Defined in: [src/layouts/layout-components.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-components.tsx)
 
 Header shell component for a single band. Hosts the column-header container
 and hides automatically when the band is empty or the header is hidden.

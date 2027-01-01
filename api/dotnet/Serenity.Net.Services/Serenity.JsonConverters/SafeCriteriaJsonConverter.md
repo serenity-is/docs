@@ -17,4 +17,4 @@ public class SafeCriteriaJsonConverter : CriteriaJsonConverter
 ## See Also
 
 * class [CriteriaJsonConverter](./CriteriaJsonConverter.md)
-* **Source:** *[SafeCriteriaJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Data/Criteria/SafeCriteriaJsonConverter.cs)*
+* **Source:** *[SafeCriteriaJsonConverter.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/SafeCriteriaJsonConverter.cs)*

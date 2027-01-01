@@ -17,4 +17,4 @@ public static class LayoutFilePermissions
 
 ## See Also
 
-* **Source:** *[LayoutFilePermissions.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/src/web/Mvc/Bundling/LayoutFilePermissions.cs)*
+* **Source:** *[LayoutFilePermissions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/LayoutFilePermissions.cs)*

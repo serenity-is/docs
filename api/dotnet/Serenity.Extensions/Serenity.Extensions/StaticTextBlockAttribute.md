@@ -22,4 +22,4 @@ public class StaticTextBlockAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](../../Serenity.Net.Core/Serenity.ComponentModel/CustomEditorAttribute.md)
-* **Source:** *[Extensions.StaticTextBlockAttribute.cs](https://github.com/serenity-is/Serenity/blob/2628abed3096f4ef947f5a72a8004e20a06da358/common-features/src/extensions/Imports/ClientTypes/Extensions.StaticTextBlockAttribute.cs)*
+* **Source:** *[Extensions.StaticTextBlockAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Imports/ClientTypes/Extensions.StaticTextBlockAttribute.cs)*

@@ -2,7 +2,7 @@
 
 # Class: BigIntFormatter
 
-Defined in: [src/ui/formatters/bigintformatter.ts:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L16)
+Defined in: [src/ui/formatters/bigintformatter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts)
 
 Formats big integer values, including values outside the JavaScript safe integer range
 (2^53) that arrive as strings, without losing precision.
@@ -22,8 +22,6 @@ formatted from their `bigint` representation, so no digits are lost.
 ### Constructor
 
 > **new BigIntFormatter**(`props`): `BigIntFormatter`
-
-Defined in: [src/ui/formatters/bigintformatter.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L24)
 
 Creates a BigIntFormatter.
 
@@ -49,8 +47,6 @@ Number format string (default `"0"`).
 
 > `readonly` **props**: `object` = `{}`
 
-Defined in: [src/ui/formatters/bigintformatter.ts:24](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L24)
-
 Formatter options.
 
 #### displayFormat?
@@ -63,8 +59,6 @@ Formatter options.
 
 > `static` **\[typeInfo\]**: [`FormatterTypeInfo`](../type-aliases/FormatterTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/formatters/bigintformatter.ts:17](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L17)
-
 ## Accessors
 
 ### displayFormat
@@ -72,8 +66,6 @@ Defined in: [src/ui/formatters/bigintformatter.ts:17](https://github.com/serenit
 #### Get Signature
 
 > **get** **displayFormat**(): `string`
-
-Defined in: [src/ui/formatters/bigintformatter.ts:180](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L180)
 
 Gets the number display format.
 
@@ -86,8 +78,6 @@ The display format string.
 #### Set Signature
 
 > **set** **displayFormat**(`value`): `void`
-
-Defined in: [src/ui/formatters/bigintformatter.ts:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L185)
 
 Sets the number display format.
 
@@ -108,8 +98,6 @@ The display format string.
 ### format()
 
 > **format**(`ctx`): `string`
-
-Defined in: [src/ui/formatters/bigintformatter.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L33)
 
 Formats the cell value as an integer string.
 
@@ -136,8 +124,6 @@ Formatted integer string.
 ### formatBigInt()
 
 > `static` **formatBigInt**(`value`, `format?`): `string`
-
-Defined in: [src/ui/formatters/bigintformatter.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L106)
 
 Formats a bigint using .NET-style integer format strings and [Culture](../variables/Culture.md) settings.
 
@@ -167,8 +153,6 @@ The formatted integer string.
 
 > `static` **formatValue**(`value`, `format?`): `string`
 
-Defined in: [src/ui/formatters/bigintformatter.ts:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L44)
-
 Static helper to format any big integer value (number, numeric string or bigint).
 This does not HTML encode the return value.
 
@@ -197,8 +181,6 @@ Formatted string.
 ### getAsBigIntIfUnsafe()
 
 > `static` **getAsBigIntIfUnsafe**(`value`): `bigint`
-
-Defined in: [src/ui/formatters/bigintformatter.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/formatters/bigintformatter.ts#L71)
 
 Returns the value as a bigint only when it is an integer outside the safe JavaScript
 integer range (where a number would lose precision); otherwise `null`, so the caller

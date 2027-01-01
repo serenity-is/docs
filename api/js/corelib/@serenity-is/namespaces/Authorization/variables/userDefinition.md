@@ -4,7 +4,7 @@
 
 > **userDefinition**: [`UserDefinition`](../../../../interfaces/UserDefinition.md)
 
-Defined in: [src/base/authorization.ts:294](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts#L294)
+Defined in: [src/base/authorization.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/authorization.ts)
 
 User definition for the currently logged-in user (synchronous).
 

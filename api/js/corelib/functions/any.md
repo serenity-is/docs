@@ -4,7 +4,7 @@
 
 > **any**\<`TItem`\>(`array`, `predicate`): `boolean`
 
-Defined in: [src/compat/arrays-compat.ts:10](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts#L10)
+Defined in: [src/compat/arrays-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/arrays-compat.ts)
 
 Tests whether any element in the array satisfies the predicate.
 

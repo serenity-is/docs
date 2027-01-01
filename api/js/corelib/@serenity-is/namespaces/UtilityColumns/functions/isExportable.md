@@ -4,7 +4,7 @@
 
 > **isExportable**(`column`): `boolean`
 
-Defined in: [src/ui/helpers/utilitycolumns.tsx:44](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/utilitycolumns.tsx#L44)
+Defined in: [src/ui/helpers/utilitycolumns.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/utilitycolumns.tsx)
 
 Checks if a column can be included in an export, which only data columns can.
 

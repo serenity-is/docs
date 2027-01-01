@@ -2,7 +2,7 @@
 
 # Interface: ArgsPagingInfo
 
-Defined in: [src/slick/remoteview.ts:29](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L29)
+Defined in: [src/slick/remoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts)
 
 Arguments for paging info changed events.
 
@@ -16,8 +16,6 @@ Arguments for paging info changed events.
 
 > **dataView**: [`IRemoteView`](IRemoteView.md)
 
-Defined in: [src/slick/remoteview.ts:13](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L13)
-
 The data view that raised the event.
 
 #### Inherited from
@@ -29,7 +27,5 @@ The data view that raised the event.
 ### pagingInfo
 
 > **pagingInfo**: [`PagingInfo`](PagingInfo.md)
-
-Defined in: [src/slick/remoteview.ts:31](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/remoteview.ts#L31)
 
 The current paging information.

@@ -2,7 +2,7 @@
 
 # Class: MaximizableAttribute
 
-Defined in: [src/types/attributes.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L56)
+Defined in: [src/types/attributes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts)
 
 Indicates that a dialog should be maximizable.
 
@@ -19,8 +19,6 @@ Requires jQuery UI and `jquery.dialogextend.js`; not applicable to Bootstrap mod
 ### Constructor
 
 > **new MaximizableAttribute**(`value`): `MaximizableAttribute`
-
-Defined in: [src/types/attributes.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L63)
 
 Creates a new MaximizableAttribute.
 
@@ -46,8 +44,6 @@ Whether the dialog may be maximized. Defaults to `true`.
 
 > **value**: `boolean` = `true`
 
-Defined in: [src/types/attributes.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L63)
-
 Whether the dialog may be maximized. Defaults to `true`.
 
 ***
@@ -55,8 +51,6 @@ Whether the dialog may be maximized. Defaults to `true`.
 ### \[typeInfo\]
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
-
-Defined in: [src/types/attributes.ts:57](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/attributes.ts#L57)
 
 #### Overrides
 

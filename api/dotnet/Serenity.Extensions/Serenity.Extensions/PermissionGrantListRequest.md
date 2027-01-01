@@ -17,4 +17,4 @@ public class PermissionGrantListRequest : ServiceRequest
 ## See Also
 
 * class [ServiceRequest](../../Serenity.Net.Services/Serenity.Services/ServiceRequest.md)
-* **Source:** *[PermissionGrantListRequest.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/PermissionGrantListRequest.cs)*
+* **Source:** *[PermissionGrantListRequest.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/PermissionGrantListRequest.cs)*

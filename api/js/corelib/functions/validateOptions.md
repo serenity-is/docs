@@ -4,7 +4,7 @@
 
 > **validateOptions**(`options?`): [`ValidatorOptions`](../interfaces/ValidatorOptions.md)
 
-Defined in: [src/compat/validation.ts:25](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts#L25)
+Defined in: [src/compat/validation.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/validation.ts)
 
 Merges caller-supplied [ValidatorOptions](../interfaces/ValidatorOptions.md) with Serenity's default validation behaviour.
 Default handlers include: generic `errorPlacement` that targets `data-vx-id` / `.field` containers,

@@ -15,4 +15,4 @@ public interface IDialogAddonProvider
 
 ## See Also
 
-* **Source:** *[IDialogAddonProvider.cs](https://github.com/serenity-is/Serenity/blob/e46c4273fea3262d6f99ad1ae4ee81e50ff46d17/common-features/src/extensions/Modules/DialogAddons/IDialogAddonProvider.cs)*
+* **Source:** *[IDialogAddonProvider.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/DialogAddons/IDialogAddonProvider.cs)*

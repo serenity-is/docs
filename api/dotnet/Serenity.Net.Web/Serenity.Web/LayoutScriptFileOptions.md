@@ -16,4 +16,4 @@ public class LayoutScriptFileOptions
 
 ## See Also
 
-* **Source:** *[LayoutScriptFileOptions.cs](https://github.com/serenity-is/Serenity/blob/9a2446d846f519fbbaf51efc2ecb18e288be61be/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileOptions.cs)*
+* **Source:** *[LayoutScriptFileOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/LayoutScriptFiles/LayoutScriptFileOptions.cs)*

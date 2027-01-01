@@ -15,4 +15,4 @@ public static class ArgumentChecks
 
 ## See Also
 
-* **Source:** *[ArgumentChecks.cs](https://github.com/serenity-is/Serenity/blob/863efadd219f60621f4ec24faf3728a6a7a4290c/src/services/Common/ArgumentChecks.cs)*
+* **Source:** *[ArgumentChecks.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Common/ArgumentChecks.cs)*

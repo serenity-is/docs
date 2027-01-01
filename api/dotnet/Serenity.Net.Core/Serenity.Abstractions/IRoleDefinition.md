@@ -17,4 +17,4 @@ public interface IRoleDefinition
 
 ## See Also
 
-* **Source:** *[IRoleDefinition.cs](https://github.com/serenity-is/Serenity/blob/882461e9795b4808b6c6068fb00cfed131e6a69d/src/core/Authorization/IRoleDefinition.cs)*
+* **Source:** *[IRoleDefinition.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/IRoleDefinition.cs)*

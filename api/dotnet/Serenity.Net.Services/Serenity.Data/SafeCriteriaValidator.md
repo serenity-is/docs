@@ -31,4 +31,4 @@ This validator is intended for criteria supplied by clients, such as criteria de
 ## See Also
 
 * class [BaseCriteriaVisitor](./BaseCriteriaVisitor.md)
-* **Source:** *[SafeCriteriaValidator.cs](https://github.com/serenity-is/Serenity/blob/4afbcf70fd221c23f466a52f1ee9e16cd1c4245c/src/services/Data/Criteria/SafeCriteriaValidator.cs)*
+* **Source:** *[SafeCriteriaValidator.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/SafeCriteriaValidator.cs)*

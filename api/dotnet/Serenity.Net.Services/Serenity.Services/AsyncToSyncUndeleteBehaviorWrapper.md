@@ -30,4 +30,4 @@ This is a bridging adapter that blocks on the wrapped asynchronous behavior (syn
 
 * interface [IUndeleteBehaviorSync](./IUndeleteBehaviorSync.md)
 * interface [IWrappedBehavior](./IWrappedBehavior.md)
-* **Source:** *[AsyncToSyncUndeleteBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/44900868017cc7651dfdf50e177002884d4c35e1/src/services/RequestHandlers/Undelete/AsyncToSyncUndeleteBehaviorWrapper.cs)*
+* **Source:** *[AsyncToSyncUndeleteBehaviorWrapper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Undelete/AsyncToSyncUndeleteBehaviorWrapper.cs)*

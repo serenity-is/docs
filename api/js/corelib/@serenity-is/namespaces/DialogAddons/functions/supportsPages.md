@@ -4,7 +4,7 @@
 
 > **supportsPages**(`addon`): `boolean`
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:501](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L501)
+Defined in: [src/ui/dialogs/dialogaddons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx)
 
 Whether the component that an addon shows is registered for pages too, see [DialogAddonComponentOptions.pages](../../../../interfaces/DialogAddonComponentOptions.md#pages).
 

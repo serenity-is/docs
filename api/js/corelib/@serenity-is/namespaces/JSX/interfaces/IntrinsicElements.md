@@ -2,7 +2,7 @@
 
 # Interface: IntrinsicElements
 
-Defined in: [../domwise/dist/index.d.ts:2628](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2628)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Augment to declare custom HTML element tag/type mappings.
 
@@ -16,8 +16,6 @@ Augment to declare custom HTML element tag/type mappings.
 
 > **a**: `AnchorHTMLAttributes`\<`HTMLAnchorElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2338](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2338)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.a`
@@ -27,8 +25,6 @@ Defined in: [../domwise/dist/index.d.ts:2338](https://github.com/serenity-is/ser
 ### abbr
 
 > **abbr**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2339](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2339)
 
 #### Inherited from
 
@@ -40,8 +36,6 @@ Defined in: [../domwise/dist/index.d.ts:2339](https://github.com/serenity-is/ser
 
 > **address**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2340](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2340)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.address`
@@ -51,8 +45,6 @@ Defined in: [../domwise/dist/index.d.ts:2340](https://github.com/serenity-is/ser
 ### animate
 
 > **animate**: `AnimateSVGAttributes`\<`SVGAnimateElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2455](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2455)
 
 #### Inherited from
 
@@ -64,8 +56,6 @@ Defined in: [../domwise/dist/index.d.ts:2455](https://github.com/serenity-is/ser
 
 > **animateMotion**: `AnimateMotionSVGAttributes`\<`SVGAnimateMotionElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2456](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2456)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.animateMotion`
@@ -75,8 +65,6 @@ Defined in: [../domwise/dist/index.d.ts:2456](https://github.com/serenity-is/ser
 ### animateTransform
 
 > **animateTransform**: `AnimateTransformSVGAttributes`\<`SVGAnimateTransformElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2457](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2457)
 
 #### Inherited from
 
@@ -88,8 +76,6 @@ Defined in: [../domwise/dist/index.d.ts:2457](https://github.com/serenity-is/ser
 
 > **annotation**: `MathMLAnnotationElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2516](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2516)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.annotation`
@@ -99,8 +85,6 @@ Defined in: [../domwise/dist/index.d.ts:2516](https://github.com/serenity-is/ser
 ### annotation-xml
 
 > **annotation-xml**: `MathMLAnnotationXmlElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2517](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2517)
 
 #### Inherited from
 
@@ -112,8 +96,6 @@ Defined in: [../domwise/dist/index.d.ts:2517](https://github.com/serenity-is/ser
 
 > **area**: `AreaHTMLAttributes`\<`HTMLAreaElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2341](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2341)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.area`
@@ -123,8 +105,6 @@ Defined in: [../domwise/dist/index.d.ts:2341](https://github.com/serenity-is/ser
 ### article
 
 > **article**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2342](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2342)
 
 #### Inherited from
 
@@ -136,8 +116,6 @@ Defined in: [../domwise/dist/index.d.ts:2342](https://github.com/serenity-is/ser
 
 > **aside**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2343](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2343)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.aside`
@@ -147,8 +125,6 @@ Defined in: [../domwise/dist/index.d.ts:2343](https://github.com/serenity-is/ser
 ### audio
 
 > **audio**: `AudioHTMLAttributes`\<`HTMLAudioElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2344](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2344)
 
 #### Inherited from
 
@@ -160,8 +136,6 @@ Defined in: [../domwise/dist/index.d.ts:2344](https://github.com/serenity-is/ser
 
 > **b**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2345](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2345)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.b`
@@ -171,8 +145,6 @@ Defined in: [../domwise/dist/index.d.ts:2345](https://github.com/serenity-is/ser
 ### base
 
 > **base**: `BaseHTMLAttributes`\<`HTMLBaseElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2346](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2346)
 
 #### Inherited from
 
@@ -184,8 +156,6 @@ Defined in: [../domwise/dist/index.d.ts:2346](https://github.com/serenity-is/ser
 
 > **bdi**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2347](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2347)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.bdi`
@@ -195,8 +165,6 @@ Defined in: [../domwise/dist/index.d.ts:2347](https://github.com/serenity-is/ser
 ### bdo
 
 > **bdo**: `BdoHTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2348](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2348)
 
 #### Inherited from
 
@@ -208,8 +176,6 @@ Defined in: [../domwise/dist/index.d.ts:2348](https://github.com/serenity-is/ser
 
 > **blockquote**: `BlockquoteHTMLAttributes`\<`HTMLQuoteElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2349](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2349)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.blockquote`
@@ -219,8 +185,6 @@ Defined in: [../domwise/dist/index.d.ts:2349](https://github.com/serenity-is/ser
 ### body
 
 > **body**: `BodyHTMLAttributes`\<`HTMLBodyElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2350](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2350)
 
 #### Inherited from
 
@@ -232,8 +196,6 @@ Defined in: [../domwise/dist/index.d.ts:2350](https://github.com/serenity-is/ser
 
 > **br**: `HTMLAttributes`\<`HTMLBRElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2351](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2351)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.br`
@@ -243,8 +205,6 @@ Defined in: [../domwise/dist/index.d.ts:2351](https://github.com/serenity-is/ser
 ### button
 
 > **button**: `ButtonHTMLAttributes`\<`HTMLButtonElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2352](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2352)
 
 #### Inherited from
 
@@ -256,8 +216,6 @@ Defined in: [../domwise/dist/index.d.ts:2352](https://github.com/serenity-is/ser
 
 > **canvas**: `CanvasHTMLAttributes`\<`HTMLCanvasElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2353](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2353)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.canvas`
@@ -267,8 +225,6 @@ Defined in: [../domwise/dist/index.d.ts:2353](https://github.com/serenity-is/ser
 ### caption
 
 > **caption**: `CaptionHTMLAttributes`\<`HTMLTableCaptionElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2354](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2354)
 
 #### Inherited from
 
@@ -280,8 +236,6 @@ Defined in: [../domwise/dist/index.d.ts:2354](https://github.com/serenity-is/ser
 
 > **circle**: `CircleSVGAttributes`\<`SVGCircleElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2458](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2458)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.circle`
@@ -291,8 +245,6 @@ Defined in: [../domwise/dist/index.d.ts:2458](https://github.com/serenity-is/ser
 ### cite
 
 > **cite**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2355](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2355)
 
 #### Inherited from
 
@@ -304,8 +256,6 @@ Defined in: [../domwise/dist/index.d.ts:2355](https://github.com/serenity-is/ser
 
 > **clipPath**: `ClipPathSVGAttributes`\<`SVGClipPathElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2459](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2459)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.clipPath`
@@ -315,8 +265,6 @@ Defined in: [../domwise/dist/index.d.ts:2459](https://github.com/serenity-is/ser
 ### code
 
 > **code**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2356](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2356)
 
 #### Inherited from
 
@@ -328,8 +276,6 @@ Defined in: [../domwise/dist/index.d.ts:2356](https://github.com/serenity-is/ser
 
 > **col**: `ColHTMLAttributes`\<`HTMLTableColElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2357](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2357)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.col`
@@ -339,8 +285,6 @@ Defined in: [../domwise/dist/index.d.ts:2357](https://github.com/serenity-is/ser
 ### colgroup
 
 > **colgroup**: `ColgroupHTMLAttributes`\<`HTMLTableColElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2358](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2358)
 
 #### Inherited from
 
@@ -352,8 +296,6 @@ Defined in: [../domwise/dist/index.d.ts:2358](https://github.com/serenity-is/ser
 
 > **data**: `DataHTMLAttributes`\<`HTMLDataElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2359](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2359)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.data`
@@ -363,8 +305,6 @@ Defined in: [../domwise/dist/index.d.ts:2359](https://github.com/serenity-is/ser
 ### datalist
 
 > **datalist**: `HTMLAttributes`\<`HTMLDataListElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2360](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2360)
 
 #### Inherited from
 
@@ -376,8 +316,6 @@ Defined in: [../domwise/dist/index.d.ts:2360](https://github.com/serenity-is/ser
 
 > **dd**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2361](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2361)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.dd`
@@ -387,8 +325,6 @@ Defined in: [../domwise/dist/index.d.ts:2361](https://github.com/serenity-is/ser
 ### defs
 
 > **defs**: `DefsSVGAttributes`\<`SVGDefsElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2460](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2460)
 
 #### Inherited from
 
@@ -400,8 +336,6 @@ Defined in: [../domwise/dist/index.d.ts:2460](https://github.com/serenity-is/ser
 
 > **del**: `ModHTMLAttributes`\<`HTMLModElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2362](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2362)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.del`
@@ -411,8 +345,6 @@ Defined in: [../domwise/dist/index.d.ts:2362](https://github.com/serenity-is/ser
 ### desc
 
 > **desc**: `DescSVGAttributes`\<`SVGDescElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2461](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2461)
 
 #### Inherited from
 
@@ -424,8 +356,6 @@ Defined in: [../domwise/dist/index.d.ts:2461](https://github.com/serenity-is/ser
 
 > **details**: `DetailsHtmlAttributes`\<`HTMLDetailsElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2363](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2363)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.details`
@@ -435,8 +365,6 @@ Defined in: [../domwise/dist/index.d.ts:2363](https://github.com/serenity-is/ser
 ### dfn
 
 > **dfn**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2364](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2364)
 
 #### Inherited from
 
@@ -448,8 +376,6 @@ Defined in: [../domwise/dist/index.d.ts:2364](https://github.com/serenity-is/ser
 
 > **dialog**: `DialogHtmlAttributes`\<`HTMLDialogElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2365](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2365)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.dialog`
@@ -459,8 +385,6 @@ Defined in: [../domwise/dist/index.d.ts:2365](https://github.com/serenity-is/ser
 ### div
 
 > **div**: `HTMLAttributes`\<`HTMLDivElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2366](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2366)
 
 #### Inherited from
 
@@ -472,8 +396,6 @@ Defined in: [../domwise/dist/index.d.ts:2366](https://github.com/serenity-is/ser
 
 > **dl**: `HTMLAttributes`\<`HTMLDListElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2367](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2367)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.dl`
@@ -483,8 +405,6 @@ Defined in: [../domwise/dist/index.d.ts:2367](https://github.com/serenity-is/ser
 ### dt
 
 > **dt**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2368](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2368)
 
 #### Inherited from
 
@@ -496,8 +416,6 @@ Defined in: [../domwise/dist/index.d.ts:2368](https://github.com/serenity-is/ser
 
 > **ellipse**: `EllipseSVGAttributes`\<`SVGEllipseElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2462](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2462)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ellipse`
@@ -507,8 +425,6 @@ Defined in: [../domwise/dist/index.d.ts:2462](https://github.com/serenity-is/ser
 ### em
 
 > **em**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2369](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2369)
 
 #### Inherited from
 
@@ -520,8 +436,6 @@ Defined in: [../domwise/dist/index.d.ts:2369](https://github.com/serenity-is/ser
 
 > **embed**: `EmbedHTMLAttributes`\<`HTMLEmbedElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2370](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2370)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.embed`
@@ -531,8 +445,6 @@ Defined in: [../domwise/dist/index.d.ts:2370](https://github.com/serenity-is/ser
 ### feBlend
 
 > **feBlend**: `FeBlendSVGAttributes`\<`SVGFEBlendElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2463](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2463)
 
 #### Inherited from
 
@@ -544,8 +456,6 @@ Defined in: [../domwise/dist/index.d.ts:2463](https://github.com/serenity-is/ser
 
 > **feColorMatrix**: `FeColorMatrixSVGAttributes`\<`SVGFEColorMatrixElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2464](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2464)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feColorMatrix`
@@ -555,8 +465,6 @@ Defined in: [../domwise/dist/index.d.ts:2464](https://github.com/serenity-is/ser
 ### feComponentTransfer
 
 > **feComponentTransfer**: `FeComponentTransferSVGAttributes`\<`SVGFEComponentTransferElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2465](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2465)
 
 #### Inherited from
 
@@ -568,8 +476,6 @@ Defined in: [../domwise/dist/index.d.ts:2465](https://github.com/serenity-is/ser
 
 > **feComposite**: `FeCompositeSVGAttributes`\<`SVGFECompositeElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2466](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2466)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feComposite`
@@ -579,8 +485,6 @@ Defined in: [../domwise/dist/index.d.ts:2466](https://github.com/serenity-is/ser
 ### feConvolveMatrix
 
 > **feConvolveMatrix**: `FeConvolveMatrixSVGAttributes`\<`SVGFEConvolveMatrixElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2467](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2467)
 
 #### Inherited from
 
@@ -592,8 +496,6 @@ Defined in: [../domwise/dist/index.d.ts:2467](https://github.com/serenity-is/ser
 
 > **feDiffuseLighting**: `FeDiffuseLightingSVGAttributes`\<`SVGFEDiffuseLightingElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2468](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2468)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feDiffuseLighting`
@@ -603,8 +505,6 @@ Defined in: [../domwise/dist/index.d.ts:2468](https://github.com/serenity-is/ser
 ### feDisplacementMap
 
 > **feDisplacementMap**: `FeDisplacementMapSVGAttributes`\<`SVGFEDisplacementMapElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2469](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2469)
 
 #### Inherited from
 
@@ -616,8 +516,6 @@ Defined in: [../domwise/dist/index.d.ts:2469](https://github.com/serenity-is/ser
 
 > **feDistantLight**: `FeDistantLightSVGAttributes`\<`SVGFEDistantLightElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2470](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2470)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feDistantLight`
@@ -627,8 +525,6 @@ Defined in: [../domwise/dist/index.d.ts:2470](https://github.com/serenity-is/ser
 ### feDropShadow
 
 > **feDropShadow**: `FeDropShadowSVGAttributes`\<`SVGFEDropShadowElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2471](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2471)
 
 #### Inherited from
 
@@ -640,8 +536,6 @@ Defined in: [../domwise/dist/index.d.ts:2471](https://github.com/serenity-is/ser
 
 > **feFlood**: `FeFloodSVGAttributes`\<`SVGFEFloodElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2472](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2472)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feFlood`
@@ -651,8 +545,6 @@ Defined in: [../domwise/dist/index.d.ts:2472](https://github.com/serenity-is/ser
 ### feFuncA
 
 > **feFuncA**: `FeFuncSVGAttributes`\<`SVGFEFuncAElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2473](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2473)
 
 #### Inherited from
 
@@ -664,8 +556,6 @@ Defined in: [../domwise/dist/index.d.ts:2473](https://github.com/serenity-is/ser
 
 > **feFuncB**: `FeFuncSVGAttributes`\<`SVGFEFuncBElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2474](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2474)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feFuncB`
@@ -675,8 +565,6 @@ Defined in: [../domwise/dist/index.d.ts:2474](https://github.com/serenity-is/ser
 ### feFuncG
 
 > **feFuncG**: `FeFuncSVGAttributes`\<`SVGFEFuncGElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2475](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2475)
 
 #### Inherited from
 
@@ -688,8 +576,6 @@ Defined in: [../domwise/dist/index.d.ts:2475](https://github.com/serenity-is/ser
 
 > **feFuncR**: `FeFuncSVGAttributes`\<`SVGFEFuncRElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2476](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2476)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feFuncR`
@@ -699,8 +585,6 @@ Defined in: [../domwise/dist/index.d.ts:2476](https://github.com/serenity-is/ser
 ### feGaussianBlur
 
 > **feGaussianBlur**: `FeGaussianBlurSVGAttributes`\<`SVGFEGaussianBlurElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2477](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2477)
 
 #### Inherited from
 
@@ -712,8 +596,6 @@ Defined in: [../domwise/dist/index.d.ts:2477](https://github.com/serenity-is/ser
 
 > **feImage**: `FeImageSVGAttributes`\<`SVGFEImageElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2478](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2478)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feImage`
@@ -723,8 +605,6 @@ Defined in: [../domwise/dist/index.d.ts:2478](https://github.com/serenity-is/ser
 ### feMerge
 
 > **feMerge**: `FeMergeSVGAttributes`\<`SVGFEMergeElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2479](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2479)
 
 #### Inherited from
 
@@ -736,8 +616,6 @@ Defined in: [../domwise/dist/index.d.ts:2479](https://github.com/serenity-is/ser
 
 > **feMergeNode**: `FeMergeNodeSVGAttributes`\<`SVGFEMergeNodeElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2480](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2480)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feMergeNode`
@@ -747,8 +625,6 @@ Defined in: [../domwise/dist/index.d.ts:2480](https://github.com/serenity-is/ser
 ### feMorphology
 
 > **feMorphology**: `FeMorphologySVGAttributes`\<`SVGFEMorphologyElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2481](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2481)
 
 #### Inherited from
 
@@ -760,8 +636,6 @@ Defined in: [../domwise/dist/index.d.ts:2481](https://github.com/serenity-is/ser
 
 > **feOffset**: `FeOffsetSVGAttributes`\<`SVGFEOffsetElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2482](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2482)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feOffset`
@@ -771,8 +645,6 @@ Defined in: [../domwise/dist/index.d.ts:2482](https://github.com/serenity-is/ser
 ### fePointLight
 
 > **fePointLight**: `FePointLightSVGAttributes`\<`SVGFEPointLightElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2483](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2483)
 
 #### Inherited from
 
@@ -784,8 +656,6 @@ Defined in: [../domwise/dist/index.d.ts:2483](https://github.com/serenity-is/ser
 
 > **feSpecularLighting**: `FeSpecularLightingSVGAttributes`\<`SVGFESpecularLightingElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2484](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2484)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feSpecularLighting`
@@ -795,8 +665,6 @@ Defined in: [../domwise/dist/index.d.ts:2484](https://github.com/serenity-is/ser
 ### feSpotLight
 
 > **feSpotLight**: `FeSpotLightSVGAttributes`\<`SVGFESpotLightElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2485](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2485)
 
 #### Inherited from
 
@@ -808,8 +676,6 @@ Defined in: [../domwise/dist/index.d.ts:2485](https://github.com/serenity-is/ser
 
 > **feTile**: `FeTileSVGAttributes`\<`SVGFETileElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2486](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2486)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.feTile`
@@ -819,8 +685,6 @@ Defined in: [../domwise/dist/index.d.ts:2486](https://github.com/serenity-is/ser
 ### feTurbulence
 
 > **feTurbulence**: `FeTurbulanceSVGAttributes`\<`SVGFETurbulenceElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2487](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2487)
 
 #### Inherited from
 
@@ -832,8 +696,6 @@ Defined in: [../domwise/dist/index.d.ts:2487](https://github.com/serenity-is/ser
 
 > **fieldset**: `FieldsetHTMLAttributes`\<`HTMLFieldSetElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2371](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2371)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.fieldset`
@@ -843,8 +705,6 @@ Defined in: [../domwise/dist/index.d.ts:2371](https://github.com/serenity-is/ser
 ### figcaption
 
 > **figcaption**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2372](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2372)
 
 #### Inherited from
 
@@ -856,8 +716,6 @@ Defined in: [../domwise/dist/index.d.ts:2372](https://github.com/serenity-is/ser
 
 > **figure**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2373](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2373)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.figure`
@@ -867,8 +725,6 @@ Defined in: [../domwise/dist/index.d.ts:2373](https://github.com/serenity-is/ser
 ### filter
 
 > **filter**: `FilterSVGAttributes`\<`SVGFilterElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2488](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2488)
 
 #### Inherited from
 
@@ -880,8 +736,6 @@ Defined in: [../domwise/dist/index.d.ts:2488](https://github.com/serenity-is/ser
 
 > **footer**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2374](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2374)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.footer`
@@ -891,8 +745,6 @@ Defined in: [../domwise/dist/index.d.ts:2374](https://github.com/serenity-is/ser
 ### foreignObject
 
 > **foreignObject**: `ForeignObjectSVGAttributes`\<`SVGForeignObjectElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2489](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2489)
 
 #### Inherited from
 
@@ -904,8 +756,6 @@ Defined in: [../domwise/dist/index.d.ts:2489](https://github.com/serenity-is/ser
 
 > **form**: `FormHTMLAttributes`\<`HTMLFormElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2375](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2375)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.form`
@@ -915,8 +765,6 @@ Defined in: [../domwise/dist/index.d.ts:2375](https://github.com/serenity-is/ser
 ### g
 
 > **g**: `GSVGAttributes`\<`SVGGElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2490](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2490)
 
 #### Inherited from
 
@@ -928,8 +776,6 @@ Defined in: [../domwise/dist/index.d.ts:2490](https://github.com/serenity-is/ser
 
 > **h1**: `HTMLAttributes`\<`HTMLHeadingElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2376](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2376)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.h1`
@@ -939,8 +785,6 @@ Defined in: [../domwise/dist/index.d.ts:2376](https://github.com/serenity-is/ser
 ### h2
 
 > **h2**: `HTMLAttributes`\<`HTMLHeadingElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2377](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2377)
 
 #### Inherited from
 
@@ -952,8 +796,6 @@ Defined in: [../domwise/dist/index.d.ts:2377](https://github.com/serenity-is/ser
 
 > **h3**: `HTMLAttributes`\<`HTMLHeadingElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2378](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2378)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.h3`
@@ -963,8 +805,6 @@ Defined in: [../domwise/dist/index.d.ts:2378](https://github.com/serenity-is/ser
 ### h4
 
 > **h4**: `HTMLAttributes`\<`HTMLHeadingElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2379](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2379)
 
 #### Inherited from
 
@@ -976,8 +816,6 @@ Defined in: [../domwise/dist/index.d.ts:2379](https://github.com/serenity-is/ser
 
 > **h5**: `HTMLAttributes`\<`HTMLHeadingElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2380](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2380)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.h5`
@@ -987,8 +825,6 @@ Defined in: [../domwise/dist/index.d.ts:2380](https://github.com/serenity-is/ser
 ### h6
 
 > **h6**: `HTMLAttributes`\<`HTMLHeadingElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2381](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2381)
 
 #### Inherited from
 
@@ -1000,8 +836,6 @@ Defined in: [../domwise/dist/index.d.ts:2381](https://github.com/serenity-is/ser
 
 > **head**: `HTMLAttributes`\<`HTMLHeadElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2382](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2382)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.head`
@@ -1011,8 +845,6 @@ Defined in: [../domwise/dist/index.d.ts:2382](https://github.com/serenity-is/ser
 ### header
 
 > **header**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2383](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2383)
 
 #### Inherited from
 
@@ -1024,8 +856,6 @@ Defined in: [../domwise/dist/index.d.ts:2383](https://github.com/serenity-is/ser
 
 > **hgroup**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2384](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2384)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.hgroup`
@@ -1035,8 +865,6 @@ Defined in: [../domwise/dist/index.d.ts:2384](https://github.com/serenity-is/ser
 ### hr
 
 > **hr**: `HTMLAttributes`\<`HTMLHRElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2385](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2385)
 
 #### Inherited from
 
@@ -1048,8 +876,6 @@ Defined in: [../domwise/dist/index.d.ts:2385](https://github.com/serenity-is/ser
 
 > **html**: `HTMLAttributes`\<`HTMLHtmlElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2386](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2386)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.html`
@@ -1059,8 +885,6 @@ Defined in: [../domwise/dist/index.d.ts:2386](https://github.com/serenity-is/ser
 ### i
 
 > **i**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2387](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2387)
 
 #### Inherited from
 
@@ -1072,8 +896,6 @@ Defined in: [../domwise/dist/index.d.ts:2387](https://github.com/serenity-is/ser
 
 > **iframe**: `IframeHTMLAttributes`\<`HTMLIFrameElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2388](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2388)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.iframe`
@@ -1083,8 +905,6 @@ Defined in: [../domwise/dist/index.d.ts:2388](https://github.com/serenity-is/ser
 ### image
 
 > **image**: `ImageSVGAttributes`\<`SVGImageElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2491](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2491)
 
 #### Inherited from
 
@@ -1096,8 +916,6 @@ Defined in: [../domwise/dist/index.d.ts:2491](https://github.com/serenity-is/ser
 
 > **img**: `ImgHTMLAttributes`\<`HTMLImageElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2389](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2389)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.img`
@@ -1107,8 +925,6 @@ Defined in: [../domwise/dist/index.d.ts:2389](https://github.com/serenity-is/ser
 ### input
 
 > **input**: `InputHTMLAttributes`\<`HTMLInputElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2390](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2390)
 
 #### Inherited from
 
@@ -1120,8 +936,6 @@ Defined in: [../domwise/dist/index.d.ts:2390](https://github.com/serenity-is/ser
 
 > **ins**: `ModHTMLAttributes`\<`HTMLModElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2391](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2391)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ins`
@@ -1131,8 +945,6 @@ Defined in: [../domwise/dist/index.d.ts:2391](https://github.com/serenity-is/ser
 ### kbd
 
 > **kbd**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2392](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2392)
 
 #### Inherited from
 
@@ -1144,8 +956,6 @@ Defined in: [../domwise/dist/index.d.ts:2392](https://github.com/serenity-is/ser
 
 > **label**: `LabelHTMLAttributes`\<`HTMLLabelElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2393](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2393)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.label`
@@ -1155,8 +965,6 @@ Defined in: [../domwise/dist/index.d.ts:2393](https://github.com/serenity-is/ser
 ### legend
 
 > **legend**: `HTMLAttributes`\<`HTMLLegendElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2394](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2394)
 
 #### Inherited from
 
@@ -1168,8 +976,6 @@ Defined in: [../domwise/dist/index.d.ts:2394](https://github.com/serenity-is/ser
 
 > **li**: `LiHTMLAttributes`\<`HTMLLIElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2395](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2395)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.li`
@@ -1179,8 +985,6 @@ Defined in: [../domwise/dist/index.d.ts:2395](https://github.com/serenity-is/ser
 ### line
 
 > **line**: `LineSVGAttributes`\<`SVGLineElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2492](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2492)
 
 #### Inherited from
 
@@ -1192,8 +996,6 @@ Defined in: [../domwise/dist/index.d.ts:2492](https://github.com/serenity-is/ser
 
 > **linearGradient**: `LinearGradientSVGAttributes`\<`SVGLinearGradientElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2493](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2493)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.linearGradient`
@@ -1204,8 +1006,6 @@ Defined in: [../domwise/dist/index.d.ts:2493](https://github.com/serenity-is/ser
 
 > **link**: `LinkHTMLAttributes`\<`HTMLLinkElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2396](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2396)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.link`
@@ -1215,8 +1015,6 @@ Defined in: [../domwise/dist/index.d.ts:2396](https://github.com/serenity-is/ser
 ### ~~maction~~
 
 > **maction**: `MathMLMactionElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2548](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2548)
 
 #### Deprecated
 
@@ -1230,8 +1028,6 @@ Defined in: [../domwise/dist/index.d.ts:2548](https://github.com/serenity-is/ser
 
 > **main**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2397](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2397)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.main`
@@ -1241,8 +1037,6 @@ Defined in: [../domwise/dist/index.d.ts:2397](https://github.com/serenity-is/ser
 ### map
 
 > **map**: `MapHTMLAttributes`\<`HTMLMapElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2398](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2398)
 
 #### Inherited from
 
@@ -1254,8 +1048,6 @@ Defined in: [../domwise/dist/index.d.ts:2398](https://github.com/serenity-is/ser
 
 > **mark**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2399](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2399)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mark`
@@ -1265,8 +1057,6 @@ Defined in: [../domwise/dist/index.d.ts:2399](https://github.com/serenity-is/ser
 ### marker
 
 > **marker**: `MarkerSVGAttributes`\<`SVGMarkerElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2494](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2494)
 
 #### Inherited from
 
@@ -1278,8 +1068,6 @@ Defined in: [../domwise/dist/index.d.ts:2494](https://github.com/serenity-is/ser
 
 > **mask**: `MaskSVGAttributes`\<`SVGMaskElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2495](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2495)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mask`
@@ -1290,8 +1078,6 @@ Defined in: [../domwise/dist/index.d.ts:2495](https://github.com/serenity-is/ser
 
 > **math**: `MathMLMathElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2518](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2518)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.math`
@@ -1301,8 +1087,6 @@ Defined in: [../domwise/dist/index.d.ts:2518](https://github.com/serenity-is/ser
 ### menclose
 
 > **menclose**: `MathMLMencloseElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2546](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2546)
 
 #### Non-standard
 
@@ -1316,8 +1100,6 @@ Defined in: [../domwise/dist/index.d.ts:2546](https://github.com/serenity-is/ser
 
 > **menu**: `MenuHTMLAttributes`\<`HTMLMenuElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2400](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2400)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.menu`
@@ -1327,8 +1109,6 @@ Defined in: [../domwise/dist/index.d.ts:2400](https://github.com/serenity-is/ser
 ### merror
 
 > **merror**: `MathMLMerrorElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2519](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2519)
 
 #### Inherited from
 
@@ -1340,8 +1120,6 @@ Defined in: [../domwise/dist/index.d.ts:2519](https://github.com/serenity-is/ser
 
 > **meta**: `MetaHTMLAttributes`\<`HTMLMetaElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2401](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2401)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.meta`
@@ -1351,8 +1129,6 @@ Defined in: [../domwise/dist/index.d.ts:2401](https://github.com/serenity-is/ser
 ### metadata
 
 > **metadata**: `MetadataSVGAttributes`\<`SVGMetadataElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2496](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2496)
 
 #### Inherited from
 
@@ -1364,8 +1140,6 @@ Defined in: [../domwise/dist/index.d.ts:2496](https://github.com/serenity-is/ser
 
 > **meter**: `MeterHTMLAttributes`\<`HTMLMeterElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2402](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2402)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.meter`
@@ -1375,8 +1149,6 @@ Defined in: [../domwise/dist/index.d.ts:2402](https://github.com/serenity-is/ser
 ### ~~mfenced~~
 
 > **mfenced**: `MathMLMfencedElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2550](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2550)
 
 #### Deprecated
 
@@ -1392,8 +1164,6 @@ Defined in: [../domwise/dist/index.d.ts:2550](https://github.com/serenity-is/ser
 
 > **mfrac**: `MathMLMfracElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2520](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2520)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mfrac`
@@ -1403,8 +1173,6 @@ Defined in: [../domwise/dist/index.d.ts:2520](https://github.com/serenity-is/ser
 ### mi
 
 > **mi**: `MathMLMiElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2521](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2521)
 
 #### Inherited from
 
@@ -1416,8 +1184,6 @@ Defined in: [../domwise/dist/index.d.ts:2521](https://github.com/serenity-is/ser
 
 > **mmultiscripts**: `MathMLMmultiscriptsElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2522](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2522)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mmultiscripts`
@@ -1427,8 +1193,6 @@ Defined in: [../domwise/dist/index.d.ts:2522](https://github.com/serenity-is/ser
 ### mn
 
 > **mn**: `MathMLMnElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2523](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2523)
 
 #### Inherited from
 
@@ -1440,8 +1204,6 @@ Defined in: [../domwise/dist/index.d.ts:2523](https://github.com/serenity-is/ser
 
 > **mo**: `MathMLMoElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2524](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2524)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mo`
@@ -1451,8 +1213,6 @@ Defined in: [../domwise/dist/index.d.ts:2524](https://github.com/serenity-is/ser
 ### mover
 
 > **mover**: `MathMLMoverElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2525](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2525)
 
 #### Inherited from
 
@@ -1464,8 +1224,6 @@ Defined in: [../domwise/dist/index.d.ts:2525](https://github.com/serenity-is/ser
 
 > **mpadded**: `MathMLMpaddedElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2526](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2526)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mpadded`
@@ -1475,8 +1233,6 @@ Defined in: [../domwise/dist/index.d.ts:2526](https://github.com/serenity-is/ser
 ### mpath
 
 > **mpath**: `MPathSVGAttributes`\<`SVGMPathElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2497](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2497)
 
 #### Inherited from
 
@@ -1488,8 +1244,6 @@ Defined in: [../domwise/dist/index.d.ts:2497](https://github.com/serenity-is/ser
 
 > **mphantom**: `MathMLMphantomElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2527](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2527)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mphantom`
@@ -1499,8 +1253,6 @@ Defined in: [../domwise/dist/index.d.ts:2527](https://github.com/serenity-is/ser
 ### mprescripts
 
 > **mprescripts**: `MathMLMprescriptsElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2528](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2528)
 
 #### Inherited from
 
@@ -1512,8 +1264,6 @@ Defined in: [../domwise/dist/index.d.ts:2528](https://github.com/serenity-is/ser
 
 > **mroot**: `MathMLMrootElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2529](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2529)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mroot`
@@ -1523,8 +1273,6 @@ Defined in: [../domwise/dist/index.d.ts:2529](https://github.com/serenity-is/ser
 ### mrow
 
 > **mrow**: `MathMLMrowElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2530](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2530)
 
 #### Inherited from
 
@@ -1536,8 +1284,6 @@ Defined in: [../domwise/dist/index.d.ts:2530](https://github.com/serenity-is/ser
 
 > **ms**: `MathMLMsElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2531](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2531)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ms`
@@ -1547,8 +1293,6 @@ Defined in: [../domwise/dist/index.d.ts:2531](https://github.com/serenity-is/ser
 ### mspace
 
 > **mspace**: `MathMLMspaceElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2532](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2532)
 
 #### Inherited from
 
@@ -1560,8 +1304,6 @@ Defined in: [../domwise/dist/index.d.ts:2532](https://github.com/serenity-is/ser
 
 > **msqrt**: `MathMLMsqrtElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2533](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2533)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.msqrt`
@@ -1571,8 +1313,6 @@ Defined in: [../domwise/dist/index.d.ts:2533](https://github.com/serenity-is/ser
 ### mstyle
 
 > **mstyle**: `MathMLMstyleElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2534](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2534)
 
 #### Inherited from
 
@@ -1584,8 +1324,6 @@ Defined in: [../domwise/dist/index.d.ts:2534](https://github.com/serenity-is/ser
 
 > **msub**: `MathMLMsubElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2535](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2535)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.msub`
@@ -1595,8 +1333,6 @@ Defined in: [../domwise/dist/index.d.ts:2535](https://github.com/serenity-is/ser
 ### msubsup
 
 > **msubsup**: `MathMLMsubsupElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2536](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2536)
 
 #### Inherited from
 
@@ -1608,8 +1344,6 @@ Defined in: [../domwise/dist/index.d.ts:2536](https://github.com/serenity-is/ser
 
 > **msup**: `MathMLMsupElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2537](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2537)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.msup`
@@ -1619,8 +1353,6 @@ Defined in: [../domwise/dist/index.d.ts:2537](https://github.com/serenity-is/ser
 ### mtable
 
 > **mtable**: `MathMLMtableElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2538](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2538)
 
 #### Inherited from
 
@@ -1632,8 +1364,6 @@ Defined in: [../domwise/dist/index.d.ts:2538](https://github.com/serenity-is/ser
 
 > **mtd**: `MathMLMtdElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2539](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2539)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mtd`
@@ -1643,8 +1373,6 @@ Defined in: [../domwise/dist/index.d.ts:2539](https://github.com/serenity-is/ser
 ### mtext
 
 > **mtext**: `MathMLMtextElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2540](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2540)
 
 #### Inherited from
 
@@ -1656,8 +1384,6 @@ Defined in: [../domwise/dist/index.d.ts:2540](https://github.com/serenity-is/ser
 
 > **mtr**: `MathMLMtrElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2541](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2541)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.mtr`
@@ -1667,8 +1393,6 @@ Defined in: [../domwise/dist/index.d.ts:2541](https://github.com/serenity-is/ser
 ### munder
 
 > **munder**: `MathMLMunderElementAttributes`\<`MathMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2542](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2542)
 
 #### Inherited from
 
@@ -1680,8 +1404,6 @@ Defined in: [../domwise/dist/index.d.ts:2542](https://github.com/serenity-is/ser
 
 > **munderover**: `MathMLMunderoverElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2543](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2543)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.munderover`
@@ -1691,8 +1413,6 @@ Defined in: [../domwise/dist/index.d.ts:2543](https://github.com/serenity-is/ser
 ### nav
 
 > **nav**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2403](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2403)
 
 #### Inherited from
 
@@ -1704,8 +1424,6 @@ Defined in: [../domwise/dist/index.d.ts:2403](https://github.com/serenity-is/ser
 
 > **noscript**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2404](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2404)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.noscript`
@@ -1715,8 +1433,6 @@ Defined in: [../domwise/dist/index.d.ts:2404](https://github.com/serenity-is/ser
 ### object
 
 > **object**: `ObjectHTMLAttributes`\<`HTMLObjectElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2405](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2405)
 
 #### Inherited from
 
@@ -1728,8 +1444,6 @@ Defined in: [../domwise/dist/index.d.ts:2405](https://github.com/serenity-is/ser
 
 > **ol**: `OlHTMLAttributes`\<`HTMLOListElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2406](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2406)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.ol`
@@ -1739,8 +1453,6 @@ Defined in: [../domwise/dist/index.d.ts:2406](https://github.com/serenity-is/ser
 ### optgroup
 
 > **optgroup**: `OptgroupHTMLAttributes`\<`HTMLOptGroupElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2407](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2407)
 
 #### Inherited from
 
@@ -1752,8 +1464,6 @@ Defined in: [../domwise/dist/index.d.ts:2407](https://github.com/serenity-is/ser
 
 > **option**: `OptionHTMLAttributes`\<`HTMLOptionElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2408](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2408)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.option`
@@ -1763,8 +1473,6 @@ Defined in: [../domwise/dist/index.d.ts:2408](https://github.com/serenity-is/ser
 ### output
 
 > **output**: `OutputHTMLAttributes`\<`HTMLOutputElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2409](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2409)
 
 #### Inherited from
 
@@ -1776,8 +1484,6 @@ Defined in: [../domwise/dist/index.d.ts:2409](https://github.com/serenity-is/ser
 
 > **p**: `HTMLAttributes`\<`HTMLParagraphElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2410](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2410)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.p`
@@ -1787,8 +1493,6 @@ Defined in: [../domwise/dist/index.d.ts:2410](https://github.com/serenity-is/ser
 ### path
 
 > **path**: `PathSVGAttributes`\<`SVGPathElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2498](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2498)
 
 #### Inherited from
 
@@ -1800,8 +1504,6 @@ Defined in: [../domwise/dist/index.d.ts:2498](https://github.com/serenity-is/ser
 
 > **pattern**: `PatternSVGAttributes`\<`SVGPatternElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2499](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2499)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.pattern`
@@ -1811,8 +1513,6 @@ Defined in: [../domwise/dist/index.d.ts:2499](https://github.com/serenity-is/ser
 ### picture
 
 > **picture**: `HTMLAttributes`\<`HTMLPictureElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2411](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2411)
 
 #### Inherited from
 
@@ -1824,8 +1524,6 @@ Defined in: [../domwise/dist/index.d.ts:2411](https://github.com/serenity-is/ser
 
 > **polygon**: `PolygonSVGAttributes`\<`SVGPolygonElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2500](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2500)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.polygon`
@@ -1835,8 +1533,6 @@ Defined in: [../domwise/dist/index.d.ts:2500](https://github.com/serenity-is/ser
 ### polyline
 
 > **polyline**: `PolylineSVGAttributes`\<`SVGPolylineElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2501](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2501)
 
 #### Inherited from
 
@@ -1848,8 +1544,6 @@ Defined in: [../domwise/dist/index.d.ts:2501](https://github.com/serenity-is/ser
 
 > **pre**: `HTMLAttributes`\<`HTMLPreElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2412](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2412)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.pre`
@@ -1859,8 +1553,6 @@ Defined in: [../domwise/dist/index.d.ts:2412](https://github.com/serenity-is/ser
 ### progress
 
 > **progress**: `ProgressHTMLAttributes`\<`HTMLProgressElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2413](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2413)
 
 #### Inherited from
 
@@ -1872,8 +1564,6 @@ Defined in: [../domwise/dist/index.d.ts:2413](https://github.com/serenity-is/ser
 
 > **q**: `QuoteHTMLAttributes`\<`HTMLQuoteElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2414](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2414)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.q`
@@ -1883,8 +1573,6 @@ Defined in: [../domwise/dist/index.d.ts:2414](https://github.com/serenity-is/ser
 ### radialGradient
 
 > **radialGradient**: `RadialGradientSVGAttributes`\<`SVGRadialGradientElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2502](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2502)
 
 #### Inherited from
 
@@ -1896,8 +1584,6 @@ Defined in: [../domwise/dist/index.d.ts:2502](https://github.com/serenity-is/ser
 
 > **rect**: `RectSVGAttributes`\<`SVGRectElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2503](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2503)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.rect`
@@ -1907,8 +1593,6 @@ Defined in: [../domwise/dist/index.d.ts:2503](https://github.com/serenity-is/ser
 ### rp
 
 > **rp**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2415](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2415)
 
 #### Inherited from
 
@@ -1920,8 +1604,6 @@ Defined in: [../domwise/dist/index.d.ts:2415](https://github.com/serenity-is/ser
 
 > **rt**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2416](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2416)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.rt`
@@ -1931,8 +1613,6 @@ Defined in: [../domwise/dist/index.d.ts:2416](https://github.com/serenity-is/ser
 ### ruby
 
 > **ruby**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2417](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2417)
 
 #### Inherited from
 
@@ -1944,8 +1624,6 @@ Defined in: [../domwise/dist/index.d.ts:2417](https://github.com/serenity-is/ser
 
 > **s**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2418](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2418)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.s`
@@ -1955,8 +1633,6 @@ Defined in: [../domwise/dist/index.d.ts:2418](https://github.com/serenity-is/ser
 ### samp
 
 > **samp**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2419](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2419)
 
 #### Inherited from
 
@@ -1968,8 +1644,6 @@ Defined in: [../domwise/dist/index.d.ts:2419](https://github.com/serenity-is/ser
 
 > **script**: `ScriptHTMLAttributes`\<`HTMLScriptElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2420](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2420)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.script`
@@ -1979,8 +1653,6 @@ Defined in: [../domwise/dist/index.d.ts:2420](https://github.com/serenity-is/ser
 ### search
 
 > **search**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2421](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2421)
 
 #### Inherited from
 
@@ -1992,8 +1664,6 @@ Defined in: [../domwise/dist/index.d.ts:2421](https://github.com/serenity-is/ser
 
 > **section**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2422](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2422)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.section`
@@ -2003,8 +1673,6 @@ Defined in: [../domwise/dist/index.d.ts:2422](https://github.com/serenity-is/ser
 ### select
 
 > **select**: `SelectHTMLAttributes`\<`HTMLSelectElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2423](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2423)
 
 #### Inherited from
 
@@ -2016,8 +1684,6 @@ Defined in: [../domwise/dist/index.d.ts:2423](https://github.com/serenity-is/ser
 
 > **semantics**: `MathMLSemanticsElementAttributes`\<`MathMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2544](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2544)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.semantics`
@@ -2027,8 +1693,6 @@ Defined in: [../domwise/dist/index.d.ts:2544](https://github.com/serenity-is/ser
 ### set
 
 > **set**: `SetSVGAttributes`\<`SVGSetElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2504](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2504)
 
 #### Inherited from
 
@@ -2040,8 +1704,6 @@ Defined in: [../domwise/dist/index.d.ts:2504](https://github.com/serenity-is/ser
 
 > **slot**: `HTMLSlotElementAttributes`\<`HTMLSlotElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2424](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2424)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.slot`
@@ -2051,8 +1713,6 @@ Defined in: [../domwise/dist/index.d.ts:2424](https://github.com/serenity-is/ser
 ### small
 
 > **small**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2425](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2425)
 
 #### Inherited from
 
@@ -2064,8 +1724,6 @@ Defined in: [../domwise/dist/index.d.ts:2425](https://github.com/serenity-is/ser
 
 > **source**: `SourceHTMLAttributes`\<`HTMLSourceElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2426](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2426)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.source`
@@ -2075,8 +1733,6 @@ Defined in: [../domwise/dist/index.d.ts:2426](https://github.com/serenity-is/ser
 ### span
 
 > **span**: `HTMLAttributes`\<`HTMLSpanElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2427](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2427)
 
 #### Inherited from
 
@@ -2088,8 +1744,6 @@ Defined in: [../domwise/dist/index.d.ts:2427](https://github.com/serenity-is/ser
 
 > **stop**: `StopSVGAttributes`\<`SVGStopElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2505](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2505)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.stop`
@@ -2099,8 +1753,6 @@ Defined in: [../domwise/dist/index.d.ts:2505](https://github.com/serenity-is/ser
 ### strong
 
 > **strong**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2428](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2428)
 
 #### Inherited from
 
@@ -2112,8 +1764,6 @@ Defined in: [../domwise/dist/index.d.ts:2428](https://github.com/serenity-is/ser
 
 > **style**: `StyleHTMLAttributes`\<`HTMLStyleElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2429](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2429)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.style`
@@ -2123,8 +1773,6 @@ Defined in: [../domwise/dist/index.d.ts:2429](https://github.com/serenity-is/ser
 ### sub
 
 > **sub**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2430](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2430)
 
 #### Inherited from
 
@@ -2136,8 +1784,6 @@ Defined in: [../domwise/dist/index.d.ts:2430](https://github.com/serenity-is/ser
 
 > **summary**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2431](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2431)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.summary`
@@ -2147,8 +1793,6 @@ Defined in: [../domwise/dist/index.d.ts:2431](https://github.com/serenity-is/ser
 ### sup
 
 > **sup**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2432](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2432)
 
 #### Inherited from
 
@@ -2160,8 +1804,6 @@ Defined in: [../domwise/dist/index.d.ts:2432](https://github.com/serenity-is/ser
 
 > **svg**: `SvgSVGAttributes`\<`SVGSVGElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2506](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2506)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.svg`
@@ -2171,8 +1813,6 @@ Defined in: [../domwise/dist/index.d.ts:2506](https://github.com/serenity-is/ser
 ### switch
 
 > **switch**: `SwitchSVGAttributes`\<`SVGSwitchElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2507](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2507)
 
 #### Inherited from
 
@@ -2184,8 +1824,6 @@ Defined in: [../domwise/dist/index.d.ts:2507](https://github.com/serenity-is/ser
 
 > **symbol**: `SymbolSVGAttributes`\<`SVGSymbolElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2508](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2508)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.symbol`
@@ -2195,8 +1833,6 @@ Defined in: [../domwise/dist/index.d.ts:2508](https://github.com/serenity-is/ser
 ### table
 
 > **table**: `HTMLAttributes`\<`HTMLTableElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2433](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2433)
 
 #### Inherited from
 
@@ -2208,8 +1844,6 @@ Defined in: [../domwise/dist/index.d.ts:2433](https://github.com/serenity-is/ser
 
 > **tbody**: `HTMLAttributes`\<`HTMLTableSectionElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2434](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2434)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.tbody`
@@ -2219,8 +1853,6 @@ Defined in: [../domwise/dist/index.d.ts:2434](https://github.com/serenity-is/ser
 ### td
 
 > **td**: `TdHTMLAttributes`\<`HTMLTableCellElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2435](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2435)
 
 #### Inherited from
 
@@ -2232,8 +1864,6 @@ Defined in: [../domwise/dist/index.d.ts:2435](https://github.com/serenity-is/ser
 
 > **template**: `TemplateHTMLAttributes`\<`HTMLTemplateElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2436](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2436)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.template`
@@ -2243,8 +1873,6 @@ Defined in: [../domwise/dist/index.d.ts:2436](https://github.com/serenity-is/ser
 ### text
 
 > **text**: `TextSVGAttributes`\<`SVGTextElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2509](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2509)
 
 #### Inherited from
 
@@ -2256,8 +1884,6 @@ Defined in: [../domwise/dist/index.d.ts:2509](https://github.com/serenity-is/ser
 
 > **textarea**: `TextareaHTMLAttributes`\<`HTMLTextAreaElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2437](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2437)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.textarea`
@@ -2267,8 +1893,6 @@ Defined in: [../domwise/dist/index.d.ts:2437](https://github.com/serenity-is/ser
 ### textPath
 
 > **textPath**: `TextPathSVGAttributes`\<`SVGTextPathElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2510](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2510)
 
 #### Inherited from
 
@@ -2280,8 +1904,6 @@ Defined in: [../domwise/dist/index.d.ts:2510](https://github.com/serenity-is/ser
 
 > **tfoot**: `HTMLAttributes`\<`HTMLTableSectionElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2438](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2438)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.tfoot`
@@ -2291,8 +1913,6 @@ Defined in: [../domwise/dist/index.d.ts:2438](https://github.com/serenity-is/ser
 ### th
 
 > **th**: `ThHTMLAttributes`\<`HTMLTableCellElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2439](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2439)
 
 #### Inherited from
 
@@ -2304,8 +1924,6 @@ Defined in: [../domwise/dist/index.d.ts:2439](https://github.com/serenity-is/ser
 
 > **thead**: `HTMLAttributes`\<`HTMLTableSectionElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2440](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2440)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.thead`
@@ -2315,8 +1933,6 @@ Defined in: [../domwise/dist/index.d.ts:2440](https://github.com/serenity-is/ser
 ### time
 
 > **time**: `TimeHTMLAttributes`\<`HTMLTimeElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2441](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2441)
 
 #### Inherited from
 
@@ -2328,8 +1944,6 @@ Defined in: [../domwise/dist/index.d.ts:2441](https://github.com/serenity-is/ser
 
 > **title**: `HTMLAttributes`\<`HTMLTitleElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2442](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2442)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.title`
@@ -2339,8 +1953,6 @@ Defined in: [../domwise/dist/index.d.ts:2442](https://github.com/serenity-is/ser
 ### tr
 
 > **tr**: `HTMLAttributes`\<`HTMLTableRowElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2443](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2443)
 
 #### Inherited from
 
@@ -2352,8 +1964,6 @@ Defined in: [../domwise/dist/index.d.ts:2443](https://github.com/serenity-is/ser
 
 > **track**: `TrackHTMLAttributes`\<`HTMLTrackElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2444](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2444)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.track`
@@ -2363,8 +1973,6 @@ Defined in: [../domwise/dist/index.d.ts:2444](https://github.com/serenity-is/ser
 ### tspan
 
 > **tspan**: `TSpanSVGAttributes`\<`SVGTSpanElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2511](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2511)
 
 #### Inherited from
 
@@ -2376,8 +1984,6 @@ Defined in: [../domwise/dist/index.d.ts:2511](https://github.com/serenity-is/ser
 
 > **u**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2445](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2445)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.u`
@@ -2387,8 +1993,6 @@ Defined in: [../domwise/dist/index.d.ts:2445](https://github.com/serenity-is/ser
 ### ul
 
 > **ul**: `HTMLAttributes`\<`HTMLUListElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2446](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2446)
 
 #### Inherited from
 
@@ -2400,8 +2004,6 @@ Defined in: [../domwise/dist/index.d.ts:2446](https://github.com/serenity-is/ser
 
 > **use**: `UseSVGAttributes`\<`SVGUseElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2512](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2512)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.use`
@@ -2411,8 +2013,6 @@ Defined in: [../domwise/dist/index.d.ts:2512](https://github.com/serenity-is/ser
 ### var
 
 > **var**: `HTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2447](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2447)
 
 #### Inherited from
 
@@ -2424,8 +2024,6 @@ Defined in: [../domwise/dist/index.d.ts:2447](https://github.com/serenity-is/ser
 
 > **video**: `VideoHTMLAttributes`\<`HTMLVideoElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2448](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2448)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.video`
@@ -2435,8 +2033,6 @@ Defined in: [../domwise/dist/index.d.ts:2448](https://github.com/serenity-is/ser
 ### view
 
 > **view**: `ViewSVGAttributes`\<`SVGViewElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2513](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2513)
 
 #### Inherited from
 
@@ -2448,8 +2044,6 @@ Defined in: [../domwise/dist/index.d.ts:2513](https://github.com/serenity-is/ser
 
 > **wbr**: `HTMLAttributes`\<`HTMLElement`\>
 
-Defined in: [../domwise/dist/index.d.ts:2449](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2449)
-
 #### Inherited from
 
 `IntrinsicElementsCombined.wbr`
@@ -2459,8 +2053,6 @@ Defined in: [../domwise/dist/index.d.ts:2449](https://github.com/serenity-is/ser
 ### webview
 
 > **webview**: `WebViewHTMLAttributes`\<`HTMLElement`\>
-
-Defined in: [../domwise/dist/index.d.ts:2451](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2451)
 
 #### Url
 

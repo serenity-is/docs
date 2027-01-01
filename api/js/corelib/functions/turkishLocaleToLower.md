@@ -4,7 +4,7 @@
 
 > **turkishLocaleToLower**(`a`): `string`
 
-Defined in: [src/compat/formatting-compat.ts:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L11)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Lowercases a string with Turkish-specific handling (`İ` → `i`, `I` → `ı`).
 

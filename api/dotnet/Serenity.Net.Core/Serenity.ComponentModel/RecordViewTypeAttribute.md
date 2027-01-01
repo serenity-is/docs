@@ -35,4 +35,4 @@ public class RecordViewTypeAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[RecordViewTypeAttribute.cs](https://github.com/serenity-is/Serenity/blob/1df3e55e0c8252cd6dd9266ce96dd3cb4d3befc8/src/core/ComponentModel/RecordViews/RecordViewTypeAttribute.cs)*
+* **Source:** *[RecordViewTypeAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/RecordViews/RecordViewTypeAttribute.cs)*

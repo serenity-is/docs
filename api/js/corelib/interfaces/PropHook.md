@@ -2,7 +2,7 @@
 
 # Interface: PropHook\<TNode\>
 
-Defined in: [../domwise/dist/index.d.ts:6](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L6)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Base interface for JSX prop hooks. A prop hook is a callable object that can
 be assigned as a value to a JSX attribute to reactively bind to an element.
@@ -25,8 +25,6 @@ The type of the DOM node the hook binds to.
 ### \[initPropHookSymbol\]()
 
 > **\[initPropHookSymbol\]**(`node`, `propName`): `void`
-
-Defined in: [../domwise/dist/index.d.ts:3104](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L3104)
 
 #### Parameters
 

@@ -22,4 +22,4 @@ public class MySqlSchemaProvider : ISchemaProvider
 ## See Also
 
 * interface [ISchemaProvider](./ISchemaProvider.md)
-* **Source:** *[MySqlSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/2158f84e294560545373c7cc29e3aa278c88393b/src/services/Data/Schema/Providers/MySqlSchemaProvider.cs)*
+* **Source:** *[MySqlSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Schema/Providers/MySqlSchemaProvider.cs)*

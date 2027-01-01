@@ -35,4 +35,4 @@ Patterns are semicolon separated globs (`*`, `**`, `?`), case-insensitive, relat
 
 ## See Also
 
-* **Source:** *[EsmAccessControlOptions.cs](https://github.com/serenity-is/Serenity/blob/4ea74892cec9f10e8958960922d2145792261713/src/web/Mvc/EsmAccess/EsmAccessControlOptions.cs)*
+* **Source:** *[EsmAccessControlOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/EsmAccess/EsmAccessControlOptions.cs)*

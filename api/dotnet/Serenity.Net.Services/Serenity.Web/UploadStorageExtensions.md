@@ -24,4 +24,4 @@ public static class UploadStorageExtensions
 
 ## See Also
 
-* **Source:** *[UploadStorageExtensions.cs](https://github.com/serenity-is/Serenity/blob/d05eb83cd9af39c0511fdccf6f13ed4455e53cb1/src/services/Upload/UploadStorageExtensions.cs)*
+* **Source:** *[UploadStorageExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/UploadStorageExtensions.cs)*

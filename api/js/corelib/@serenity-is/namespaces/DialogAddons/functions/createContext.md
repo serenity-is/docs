@@ -4,7 +4,7 @@
 
 > **createContext**(`addon`, `record`, `setCount?`): [`DialogAddonContext`](../../../../interfaces/DialogAddonContext.md)
 
-Defined in: [src/ui/dialogs/dialogaddons.tsx:478](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx#L478)
+Defined in: [src/ui/dialogs/dialogaddons.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/dialogs/dialogaddons.tsx)
 
 Creates the context of an addon for a record, which [createComponent](createComponent.md), [getCount](getCount.md) and [open](open.md) take.
 

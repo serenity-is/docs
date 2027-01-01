@@ -15,4 +15,4 @@ public static class NavigationCaching
 
 ## See Also
 
-* **Source:** *[NavigationCaching.cs](https://github.com/serenity-is/Serenity/blob/56991f31ee4d57ba97b6838d28dbc96c25d113f7/src/core/ComponentModel/Navigation/NavigationCaching.cs)*
+* **Source:** *[NavigationCaching.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Navigation/NavigationCaching.cs)*

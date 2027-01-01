@@ -47,4 +47,4 @@ If you need scoped implementations of any of these dependencies, register your o
 * interface [IHasHandlerSettings](./IHasHandlerSettings.md)
 * interface [IRequestContext](./IRequestContext.md)
 * interface [IServiceProviderAccessor](../../Serenity.Net.Core/Serenity/IServiceProviderAccessor.md)
-* **Source:** *[DefaultRequestContext.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/services/RequestHandlers/Repository/DefaultRequestContext.cs)*
+* **Source:** *[DefaultRequestContext.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Repository/DefaultRequestContext.cs)*

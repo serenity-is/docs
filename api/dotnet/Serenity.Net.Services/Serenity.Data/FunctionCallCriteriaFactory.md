@@ -17,4 +17,4 @@ public static class FunctionCallCriteriaFactory
 
 ## See Also
 
-* **Source:** *[FunctionCallCriteriaFactory.cs](https://github.com/serenity-is/Serenity/blob/f3eca49ad489958e462afe254d2a02ea3b61aa6e/src/services/Data/Criteria/FunctionCallCriteriaFactory.cs)*
+* **Source:** *[FunctionCallCriteriaFactory.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/FunctionCallCriteriaFactory.cs)*

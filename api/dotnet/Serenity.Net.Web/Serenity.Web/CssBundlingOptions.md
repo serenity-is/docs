@@ -25,4 +25,4 @@ public class CssBundlingOptions : IOptions<CssBundlingOptions>
 
 ## See Also
 
-* **Source:** *[CssBundlingOptions.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Bundling/CssBundling/CssBundlingOptions.cs)*
+* **Source:** *[CssBundlingOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/CssBundling/CssBundlingOptions.cs)*

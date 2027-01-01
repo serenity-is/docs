@@ -4,7 +4,7 @@
 
 > **isInputLike**(`element`): element is HTMLButtonElement \| HTMLInputElement \| HTMLSelectElement \| HTMLTextAreaElement
 
-Defined in: [src/base/fluent.ts:781](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L781)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Tests whether the element is an input-like control (`input`, `select`, `textarea`, or `button`).
 

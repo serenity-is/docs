@@ -4,7 +4,7 @@
 
 > **set**(`target`, `options`): `void`
 
-Defined in: [src/ui/widgets/reflectionoptionssetter.ts:95](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/reflectionoptionssetter.ts#L95)
+Defined in: [src/ui/widgets/reflectionoptionssetter.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/reflectionoptionssetter.ts)
 
 Applies an options bag to a widget instance by setting members
 decorated with [OptionAttribute](../../../../classes/OptionAttribute.md).

@@ -19,4 +19,4 @@ The initializer is a singleton, so the sources must be too. A source that reads 
 
 ## See Also
 
-* **Source:** *[IDynamicLocalTextSource.cs](https://github.com/serenity-is/Serenity/blob/c408b2557b683a0fb5b290cccdc6b5788b69e144/src/core/Localization/IDynamicLocalTextSource.cs)*
+* **Source:** *[IDynamicLocalTextSource.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Localization/IDynamicLocalTextSource.cs)*

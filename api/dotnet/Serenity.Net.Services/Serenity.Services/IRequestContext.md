@@ -19,4 +19,4 @@ public interface IRequestContext
 
 ## See Also
 
-* **Source:** *[IRequestContext.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/RequestHandlers/Repository/IRequestContext.cs)*
+* **Source:** *[IRequestContext.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Repository/IRequestContext.cs)*

@@ -22,4 +22,4 @@ public static class ConnectionExtensions
 
 ## See Also
 
-* **Source:** *[ConnectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/117ea2135bf21cc9fd7c8ff1ca580787e1fddf9b/src/services/Data/Connections/ConnectionExtensions.cs)*
+* **Source:** *[ConnectionExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Connections/ConnectionExtensions.cs)*

@@ -2,7 +2,7 @@
 
 # Interface: Select2Options
 
-Defined in: [src/ui/editors/select2.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L117)
+Defined in: [src/ui/editors/select2.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx)
 
 Options for the [Select2](../classes/Select2.md) widget.
 
@@ -11,8 +11,6 @@ Options for the [Select2](../classes/Select2.md) widget.
 ### adaptContainerCssClass()?
 
 > `optional` **adaptContainerCssClass**: (`cls`) => `string`
-
-Defined in: [src/ui/editors/select2.tsx:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L245)
 
 Callback that adapts the container CSS class.
 
@@ -32,8 +30,6 @@ Callback that adapts the container CSS class.
 
 > `optional` **adaptDropdownCssClass**: (`cls`) => `string`
 
-Defined in: [src/ui/editors/select2.tsx:247](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L247)
-
 Callback that adapts the dropdown CSS class.
 
 #### Parameters
@@ -52,8 +48,6 @@ Callback that adapts the dropdown CSS class.
 
 > `optional` **ajax**: [`Select2AjaxOptions`](Select2AjaxOptions.md)
 
-Defined in: [src/ui/editors/select2.tsx:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L223)
-
 Ajax options.
 
 ***
@@ -61,8 +55,6 @@ Ajax options.
 ### allowClear?
 
 > `optional` **allowClear**: `boolean`
-
-Defined in: [src/ui/editors/select2.tsx:142](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L142)
 
 Whether the selection can be cleared.
 
@@ -72,8 +64,6 @@ Whether the selection can be cleared.
 
 > `optional` **blurOnChange**: `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:255](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L255)
-
 Whether to blur on change.
 
 ***
@@ -81,8 +71,6 @@ Whether to blur on change.
 ### checkList?
 
 > `optional` **checkList**: `boolean`
-
-Defined in: [src/ui/editors/select2.tsx:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L203)
 
 Makes a multiple select a checklist: the results that are selected stay in the list, marked as selected, see
 the `aria-selected` attribute of the results, e.g. for a check box that the styles or [formatResult](#formatresult) draw,
@@ -95,8 +83,6 @@ and a click on one of them unselects it, instead of selecting it again. It is us
 
 > `optional` **closeOnSelect**: `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L146)
-
 Whether to close the dropdown on select.
 
 ***
@@ -104,8 +90,6 @@ Whether to close the dropdown on select.
 ### containerCss?
 
 > `optional` **containerCss**: `Record`\<`string`, `string`\> \| () => `Record`\<`string`, `string`\>
-
-Defined in: [src/ui/editors/select2.tsx:229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L229)
 
 Container CSS.
 
@@ -115,8 +99,6 @@ Container CSS.
 
 > `optional` **containerCssClass**: `string` \| () => `string`
 
-Defined in: [src/ui/editors/select2.tsx:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L231)
-
 Container CSS class.
 
 ***
@@ -124,8 +106,6 @@ Container CSS class.
 ### createSearchChoice()?
 
 > `optional` **createSearchChoice**: (`term`) => [`Select2Item`](Select2Item.md)
-
-Defined in: [src/ui/editors/select2.tsx:185](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L185)
 
 Callback that creates a search choice.
 
@@ -145,8 +125,6 @@ Callback that creates a search choice.
 
 > `optional` **createSearchChoicePosition**: `string` \| (`list`, `item`) => `void`
 
-Defined in: [src/ui/editors/select2.tsx:213](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L213)
-
 Position of the create-search-choice item.
 
 ***
@@ -155,8 +133,6 @@ Position of the create-search-choice item.
 
 > `optional` **data**: `any`
 
-Defined in: [src/ui/editors/select2.tsx:225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L225)
-
 Static data.
 
 ***
@@ -164,8 +140,6 @@ Static data.
 ### dropdownAutoWidth?
 
 > `optional` **dropdownAutoWidth**: `boolean`
-
-Defined in: [src/ui/editors/select2.tsx:241](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L241)
 
 Whether the dropdown is as wide as its widest result, instead of as wide as the control, though never narrower
 than the control, nor wider than the `max-width` that the styles give the `select2-drop-auto-width` class. It
@@ -177,8 +151,6 @@ keeps the widest width it took while it is open, so that it does not shrink as w
 
 > `optional` **dropdownCss**: `Record`\<`string`, `string`\> \| () => `Record`\<`string`, `string`\>
 
-Defined in: [src/ui/editors/select2.tsx:233](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L233)
-
 Dropdown CSS.
 
 ***
@@ -187,8 +159,6 @@ Dropdown CSS.
 
 > `optional` **dropdownCssClass**: `string` \| () => `string`
 
-Defined in: [src/ui/editors/select2.tsx:235](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L235)
-
 Dropdown CSS class.
 
 ***
@@ -196,8 +166,6 @@ Dropdown CSS class.
 ### dropdownParent()?
 
 > `optional` **dropdownParent**: (`input`) => `HTMLElement`
-
-Defined in: [src/ui/editors/select2.tsx:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L243)
 
 Callback that returns the dropdown parent.
 
@@ -217,8 +185,6 @@ Callback that returns the dropdown parent.
 
 > `optional` **element**: [`Select2Element`](../type-aliases/Select2Element.md)
 
-Defined in: [src/ui/editors/select2.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L119)
-
 The element to attach Select2 to.
 
 ***
@@ -226,8 +192,6 @@ The element to attach Select2 to.
 ### escapeMarkup()?
 
 > `optional` **escapeMarkup**: (`markup`) => `string`
-
-Defined in: [src/ui/editors/select2.tsx:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L249)
 
 Callback that escapes markup.
 
@@ -246,8 +210,6 @@ Callback that escapes markup.
 ### formatAjaxError()?
 
 > `optional` **formatAjaxError**: (`data`, `info?`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
-
-Defined in: [src/ui/editors/select2.tsx:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L156)
 
 Formatter for ajax errors.
 
@@ -271,8 +233,6 @@ Formatter for ajax errors.
 
 > `optional` **formatInputTooLong**: (`input`, `max`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:179](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L179)
-
 Formatter for input-too-long text.
 
 #### Parameters
@@ -294,8 +254,6 @@ Formatter for input-too-long text.
 ### formatInputTooShort()?
 
 > `optional` **formatInputTooShort**: (`input`, `min`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
-
-Defined in: [src/ui/editors/select2.tsx:181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L181)
 
 Formatter for input-too-short text.
 
@@ -319,8 +277,6 @@ Formatter for input-too-short text.
 
 > `optional` **formatLoadMore**: (`pageNumber`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:175](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L175)
-
 Formatter for load-more text.
 
 #### Parameters
@@ -338,8 +294,6 @@ Formatter for load-more text.
 ### formatMatches()?
 
 > `optional` **formatMatches**: (`matches`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
-
-Defined in: [src/ui/editors/select2.tsx:158](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L158)
 
 Formatter for the matches count.
 
@@ -359,8 +313,6 @@ Formatter for the matches count.
 
 > `optional` **formatNoMatches**: (`input`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:173](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L173)
-
 Formatter for no-matches text.
 
 #### Parameters
@@ -378,8 +330,6 @@ Formatter for no-matches text.
 ### formatResult()?
 
 > `optional` **formatResult**: (`result`, `container`, `query`, `escapeMarkup`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
-
-Defined in: [src/ui/editors/select2.tsx:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L162)
 
 Formatter for result items.
 
@@ -411,8 +361,6 @@ Formatter for result items.
 
 > `optional` **formatResultCssClass**: (`data`) => `string`
 
-Defined in: [src/ui/editors/select2.tsx:169](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L169)
-
 Formatter for result CSS classes.
 
 #### Parameters
@@ -431,8 +379,6 @@ Formatter for result CSS classes.
 
 > `optional` **formatSearching**: () => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:177](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L177)
-
 Formatter for searching text.
 
 #### Returns
@@ -444,8 +390,6 @@ Formatter for searching text.
 ### formatSelectAll()?
 
 > `optional` **formatSelectAll**: (`item`, `container`, `query`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
-
-Defined in: [src/ui/editors/select2.tsx:167](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L167)
 
 Formatter for the item that selects all the results of a checklist, or clears them when they are all selected,
 see [selectAll](#selectall). It defaults to [formatResult](#formatresult).
@@ -474,8 +418,6 @@ see [selectAll](#selectall). It defaults to [formatResult](#formatresult).
 
 > `optional` **formatSelection**: (`data`, `container`, `escapeMarkup`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:160](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L160)
-
 Formatter for selected items.
 
 #### Parameters
@@ -502,8 +444,6 @@ Formatter for selected items.
 
 > `optional` **formatSelectionCssClass**: (`item`, `container`) => `string`
 
-Defined in: [src/ui/editors/select2.tsx:171](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L171)
-
 Formatter for selection CSS classes.
 
 #### Parameters
@@ -526,8 +466,6 @@ Formatter for selection CSS classes.
 
 > `optional` **formatSelectionTooBig**: (`limit`) => [`Select2FormatResult`](../type-aliases/Select2FormatResult.md)
 
-Defined in: [src/ui/editors/select2.tsx:183](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L183)
-
 Formatter for selection-too-big text.
 
 #### Parameters
@@ -546,8 +484,6 @@ Formatter for selection-too-big text.
 
 > `optional` **id**: (`item`) => `string`
 
-Defined in: [src/ui/editors/select2.tsx:150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L150)
-
 Callback that returns the id of an item.
 
 #### Parameters
@@ -565,8 +501,6 @@ Callback that returns the id of an item.
 ### initSelection()?
 
 > `optional` **initSelection**: (`element`, `callback`) => `void`
-
-Defined in: [src/ui/editors/select2.tsx:215](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L215)
 
 Callback that initializes the selection.
 
@@ -590,8 +524,6 @@ Callback that initializes the selection.
 
 > `optional` **loadMorePadding**: `number`
 
-Defined in: [src/ui/editors/select2.tsx:257](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L257)
-
 Padding for load-more.
 
 ***
@@ -599,8 +531,6 @@ Padding for load-more.
 ### matcher()?
 
 > `optional` **matcher**: (`term`, `text`, `data?`) => `boolean`
-
-Defined in: [src/ui/editors/select2.tsx:152](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L152)
 
 Custom matcher function.
 
@@ -628,8 +558,6 @@ Custom matcher function.
 
 > `optional` **maximumInputLength**: `number`
 
-Defined in: [src/ui/editors/select2.tsx:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L125)
-
 Maximum input length.
 
 ***
@@ -637,8 +565,6 @@ Maximum input length.
 ### maximumSelectionSize?
 
 > `optional` **maximumSelectionSize**: `number` \| () => `number`
-
-Defined in: [src/ui/editors/select2.tsx:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L129)
 
 Maximum number of selectable items.
 
@@ -648,8 +574,6 @@ Maximum number of selectable items.
 
 > `optional` **minimumInputLength**: `number`
 
-Defined in: [src/ui/editors/select2.tsx:123](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L123)
-
 Minimum input length before searching.
 
 ***
@@ -657,8 +581,6 @@ Minimum input length before searching.
 ### minimumResultsForSearch?
 
 > `optional` **minimumResultsForSearch**: `number`
-
-Defined in: [src/ui/editors/select2.tsx:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L127)
 
 Minimum results required to show the search box.
 
@@ -668,8 +590,6 @@ Minimum results required to show the search box.
 
 > `optional` **multiple**: `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:144](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L144)
-
 Whether multiple items can be selected.
 
 ***
@@ -677,8 +597,6 @@ Whether multiple items can be selected.
 ### nextSearchTerm()?
 
 > `optional` **nextSearchTerm**: (`selectedObject`, `currentSearchTerm`) => `string`
-
-Defined in: [src/ui/editors/select2.tsx:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L259)
 
 Callback that returns the next search term.
 
@@ -702,8 +620,6 @@ Callback that returns the next search term.
 
 > `optional` **openOnEnter**: `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:148](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L148)
-
 Whether to open the dropdown on enter.
 
 ***
@@ -712,8 +628,6 @@ Whether to open the dropdown on enter.
 
 > `optional` **placeholder**: `string`
 
-Defined in: [src/ui/editors/select2.tsx:131](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L131)
-
 Placeholder text.
 
 ***
@@ -721,8 +635,6 @@ Placeholder text.
 ### placeholderIcon?
 
 > `optional` **placeholderIcon**: [`IconClassName`](../type-aliases/IconClassName.md)
-
-Defined in: [src/ui/editors/select2.tsx:136](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L136)
 
 Icon of the placeholder, e.g. the icon of the field or of the filter of an editor, which the control shows before
 the placeholder text when nothing is selected.
@@ -733,8 +645,6 @@ the placeholder text when nothing is selected.
 
 > `optional` **placeholderOption**: `"first"` \| (`select`) => `HTMLOptionElement`
 
-Defined in: [src/ui/editors/select2.tsx:138](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L138)
-
 Placeholder option.
 
 ***
@@ -742,8 +652,6 @@ Placeholder option.
 ### populateResults()?
 
 > `optional` **populateResults**: (`container`, `results`, `query`) => `void`
-
-Defined in: [src/ui/editors/select2.tsx:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L261)
 
 Callback that populates results.
 
@@ -771,8 +679,6 @@ Callback that populates results.
 
 > `optional` **query**: (`query`) => `void`
 
-Defined in: [src/ui/editors/select2.tsx:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L221)
-
 Query callback.
 
 #### Parameters
@@ -791,8 +697,6 @@ Query callback.
 
 > `optional` **searchInputPlaceholder**: `string`
 
-Defined in: [src/ui/editors/select2.tsx:251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L251)
-
 Placeholder for the search input.
 
 ***
@@ -800,8 +704,6 @@ Placeholder for the search input.
 ### selectAll?
 
 > `optional` **selectAll**: `boolean` \| [`SelectAllOptions`](SelectAllOptions.md)
-
-Defined in: [src/ui/editors/select2.tsx:196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L196)
 
 Adds an item at the top of the results of a multiple select, which selects them all, or clears the ones it shows
 when they are all selected. The select adds the item itself, to the first page of results, when there is a result
@@ -817,8 +719,6 @@ are not selected. The texts default to the ones of `SelectEditorTexts`.
 ### selectionSummary()?
 
 > `optional` **selectionSummary**: (`items`, `container`) => `void`
-
-Defined in: [src/ui/editors/select2.tsx:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L211)
 
 Renders the selection of a multiple select as one element, e.g. a summary of the selected items, instead of a
 choice for each item, which keeps the search field of the control after it. The items are kept for
@@ -848,8 +748,6 @@ The element to render the selection in.
 
 > `optional` **selectOnBlur**: `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L253)
-
 Whether to select on blur.
 
 ***
@@ -858,8 +756,6 @@ Whether to select on blur.
 
 > `optional` **separator**: `string`
 
-Defined in: [src/ui/editors/select2.tsx:140](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L140)
-
 Separator for multiple values.
 
 ***
@@ -867,8 +763,6 @@ Separator for multiple values.
 ### shouldFocusInput()?
 
 > `optional` **shouldFocusInput**: (`instance`) => `boolean`
-
-Defined in: [src/ui/editors/select2.tsx:265](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L265)
 
 Callback that determines whether to focus the input. Defaults to not focusing the input
 on touch devices, so that the virtual keyboard does not cover the dropdown. Hardware
@@ -889,8 +783,6 @@ keyboard input is still routed to the widget.
 ### sortResults()?
 
 > `optional` **sortResults**: (`results`, `container`, `query`) => [`Select2Item`](Select2Item.md)[]
-
-Defined in: [src/ui/editors/select2.tsx:154](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L154)
 
 Callback that sorts results.
 
@@ -918,8 +810,6 @@ Callback that sorts results.
 
 > `optional` **tags**: (`string` \| [`Select2Item`](Select2Item.md))[] \| () => (`string` \| [`Select2Item`](Select2Item.md))[]
 
-Defined in: [src/ui/editors/select2.tsx:227](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L227)
-
 Tags for tag mode.
 
 ***
@@ -927,8 +817,6 @@ Tags for tag mode.
 ### tokenizer()?
 
 > `optional` **tokenizer**: (`input`, `selection`, `selectCallback`, `opts`) => `string`
-
-Defined in: [src/ui/editors/select2.tsx:217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L217)
 
 Tokenizer function.
 
@@ -960,8 +848,6 @@ Tokenizer function.
 
 > `optional` **tokenSeparators**: `string`[]
 
-Defined in: [src/ui/editors/select2.tsx:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L219)
-
 Token separators.
 
 ***
@@ -969,7 +855,5 @@ Token separators.
 ### width?
 
 > `optional` **width**: `string` \| () => `string`
-
-Defined in: [src/ui/editors/select2.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L121)
 
 Width of the widget.

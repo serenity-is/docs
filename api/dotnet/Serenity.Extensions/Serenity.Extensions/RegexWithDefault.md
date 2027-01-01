@@ -15,4 +15,4 @@ public static class RegexWithDefault
 
 ## See Also
 
-* **Source:** *[RegexWithDefault.cs](https://github.com/serenity-is/Serenity/blob/0c4087286691f6a7cd552356b999272391bcf9de/common-features/src/extensions/Modules/Options/RegexWithDefault.cs)*
+* **Source:** *[RegexWithDefault.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Options/RegexWithDefault.cs)*

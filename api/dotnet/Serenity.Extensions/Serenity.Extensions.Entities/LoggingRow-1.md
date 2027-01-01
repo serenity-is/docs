@@ -29,4 +29,4 @@ public abstract class LoggingRow<TFields> : Row<TFields>, ILoggingRow
 * class [Row&lt;TFields&gt;](../../Serenity.Net.Services/Serenity.Data/Row-1.md)
 * interface [ILoggingRow](../../Serenity.Net.Services/Serenity.Data/ILoggingRow.md)
 * class [LoggingRowFields](./LoggingRowFields.md)
-* **Source:** *[LoggingRow.cs](https://github.com/serenity-is/Serenity/blob/eeea0b185191cf23305f1316b40f972e2119308c/common-features/src/extensions/Modules/BaseEntities/LoggingRow.cs)*
+* **Source:** *[LoggingRow.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/BaseEntities/LoggingRow.cs)*

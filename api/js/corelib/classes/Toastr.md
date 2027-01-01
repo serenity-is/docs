@@ -2,7 +2,7 @@
 
 # Class: Toastr
 
-Defined in: [src/base/toastr2.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L113)
+Defined in: [src/base/toastr2.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx)
 
 Toast notification manager. Provides `success` / `info` / `warning` / `error`
 helpers, container management, and duplicate suppression. A singleton instance
@@ -14,8 +14,6 @@ overriding [ToastrOptions](../type-aliases/ToastrOptions.md).
 ### Constructor
 
 > **new Toastr**(`options?`): `Toastr`
-
-Defined in: [src/base/toastr2.tsx:127](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L127)
 
 Creates a new Toastr instance.
 
@@ -37,8 +35,6 @@ Options merged over the global defaults / parent instance options.
 
 > **options**: [`ToastrOptions`](../type-aliases/ToastrOptions.md)
 
-Defined in: [src/base/toastr2.tsx:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L121)
-
 Effective options for this instance (merged from defaults and constructor overrides).
 
 ## Methods
@@ -46,8 +42,6 @@ Effective options for this instance (merged from defaults and constructor overri
 ### clear()
 
 > **clear**(`options?`): `void`
-
-Defined in: [src/base/toastr2.tsx:265](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L265)
 
 Clears all toasts from the container.
 
@@ -68,8 +62,6 @@ Optional container options to resolve which container to clear.
 ### error()
 
 > **error**(`message?`, `title?`, `opt?`): `HTMLElement`
-
-Defined in: [src/base/toastr2.tsx:156](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L156)
 
 Shows an error toast.
 
@@ -105,8 +97,6 @@ The created toast element, or `null` if suppressed as a duplicate.
 
 > **getContainer**(`options?`, `create?`): `HTMLElement`
 
-Defined in: [src/base/toastr2.tsx:139](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L139)
-
 Gets the toast container element, optionally creating it.
 
 #### Parameters
@@ -134,8 +124,6 @@ The container element, or `null` if not found and `create` is `false`.
 ### info()
 
 > **info**(`message?`, `title?`, `opt?`): `HTMLElement`
-
-Defined in: [src/base/toastr2.tsx:204](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L204)
 
 Shows an info toast.
 
@@ -171,8 +159,6 @@ The created toast element, or `null` if suppressed as a duplicate.
 
 > **publish**(`args`): `void`
 
-Defined in: [src/base/toastr2.tsx:229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L229)
-
 Publishes a toast lifecycle event to the subscriber.
 
 #### Parameters
@@ -192,8 +178,6 @@ Toast state payload.
 ### removeToast()
 
 > **removeToast**(`toastElement`, `options?`): `void`
-
-Defined in: [src/base/toastr2.tsx:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L250)
 
 Removes a single toast element from the DOM and cleans up the container if empty.
 
@@ -221,8 +205,6 @@ Optional container options used to locate the container for cleanup.
 
 > **subscribe**(`callback`): `void`
 
-Defined in: [src/base/toastr2.tsx:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L221)
-
 Subscribes to toast lifecycle events.
 
 #### Parameters
@@ -242,8 +224,6 @@ Function invoked with toast state on show / hide.
 ### success()
 
 > **success**(`message?`, `title?`, `opt?`): `HTMLElement`
-
-Defined in: [src/base/toastr2.tsx:188](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L188)
 
 Shows a success toast.
 
@@ -278,8 +258,6 @@ The created toast element, or `null` if suppressed as a duplicate.
 ### warning()
 
 > **warning**(`message?`, `title?`, `opt?`): `HTMLElement`
-
-Defined in: [src/base/toastr2.tsx:172](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/toastr2.tsx#L172)
 
 Shows a warning toast.
 

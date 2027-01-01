@@ -16,4 +16,4 @@ public enum RecordViewPlacement
 
 ## See Also
 
-* **Source:** *[RecordViewPlacement.cs](https://github.com/serenity-is/Serenity/blob/fcc820fc59fe694cb25c00cd6fbcd0baa78dd9aa/src/core/ComponentModel/RecordViews/RecordViewPlacement.cs)*
+* **Source:** *[RecordViewPlacement.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/RecordViews/RecordViewPlacement.cs)*

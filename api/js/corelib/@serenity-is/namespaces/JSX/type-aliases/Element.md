@@ -4,4 +4,4 @@
 
 > **Element** = [`JSXElement`](../../../../type-aliases/JSXElement.md)
 
-Defined in: [../domwise/dist/index.d.ts:2607](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2607)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)

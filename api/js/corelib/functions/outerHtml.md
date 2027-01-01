@@ -4,7 +4,7 @@
 
 > **outerHtml**(`element`): `string`
 
-Defined in: [src/compat/html-compat.ts:112](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L112)
+Defined in: [src/compat/html-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts)
 
 Returns the outer HTML markup of an element (including the element itself).
 

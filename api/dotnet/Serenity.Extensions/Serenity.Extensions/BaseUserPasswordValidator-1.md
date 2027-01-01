@@ -59,4 +59,4 @@ The IUserRetrieveService must return users that implement [`IPasswordUserDefinit
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [INameRow](../../Serenity.Net.Services/Serenity.Data/INameRow.md)
 * interface [IPasswordRow](../../Serenity.Net.Services/Serenity.Data/IPasswordRow.md)
-* **Source:** *[BaseUserPasswordValidator.cs](https://github.com/serenity-is/Serenity/blob/78c3ce92f2c16f828eefb68c92243916a0874d2b/common-features/src/extensions/Modules/Membership/PasswordValidation/BaseUserPasswordValidator.cs)*
+* **Source:** *[BaseUserPasswordValidator.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Membership/PasswordValidation/BaseUserPasswordValidator.cs)*

@@ -34,4 +34,4 @@ A value stored earlier that is no longer a member, e.g. a retired one, is reject
 * class [StringField](./StringField.md)
 * interface [IEnumTypeField](./IEnumTypeField.md)
 * class [StringEnum](../../Serenity.Net.Core/Serenity/StringEnum.md)
-* **Source:** *[StringEnumField.cs](https://github.com/serenity-is/Serenity/blob/2dea051d74da64325a0cde1e9bd05bca3bc03280/src/services/Entity/FieldTypes/StringEnumField.cs)*
+* **Source:** *[StringEnumField.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/FieldTypes/StringEnumField.cs)*

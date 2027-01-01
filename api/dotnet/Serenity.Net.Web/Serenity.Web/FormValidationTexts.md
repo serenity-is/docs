@@ -41,4 +41,4 @@ public static class FormValidationTexts
 
 ## See Also
 
-* **Source:** *[FormValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/6aa12753504b1cbc57474c71ef65a9efb0e3e552/src/web/texts/FormValidationTexts.cs)*
+* **Source:** *[FormValidationTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/FormValidationTexts.cs)*

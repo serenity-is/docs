@@ -4,7 +4,7 @@
 
 > **ValidationRuleCheck** = (`value`, `params`, `context`) => `boolean`
 
-Defined in: [src/ui/helpers/validationrules.ts:14](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts#L14)
+Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
 Checks a value by a validation rule registered with [registerValidationRule](../functions/registerValidationRule.md). It is not called for an empty value,
 i.e. null, an empty string or an empty list, as being required is a rule of its own.

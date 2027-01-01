@@ -24,4 +24,4 @@ public class JsonRequestAttribute : ActionFilterAttribute
 
 ## See Also
 
-* **Source:** *[JsonRequestAttribute.cs](https://github.com/serenity-is/Serenity/blob/30a925db3b6e7312f835f3444007138f40d1b062/src/web/Mvc/Filters/JsonRequestAttribute.cs)*
+* **Source:** *[JsonRequestAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Filters/JsonRequestAttribute.cs)*

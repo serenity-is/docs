@@ -17,4 +17,4 @@ public static class SqlTypeNames
 
 ## See Also
 
-* **Source:** *[SqlTypeNames.cs](https://github.com/serenity-is/Serenity/blob/4afbcf70fd221c23f466a52f1ee9e16cd1c4245c/src/services/Data/Schema/SqlTypeNames.cs)*
+* **Source:** *[SqlTypeNames.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Schema/SqlTypeNames.cs)*

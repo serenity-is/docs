@@ -4,7 +4,7 @@
 
 > `const` **confirm**: (`message`, `onYes`, `options?`) => `Partial`\<[`Dialog`](../classes/Dialog.md)\> = `confirmDialog`
 
-Defined in: [src/compat/dialogs-compat.ts:15](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts#L15)
+Defined in: [src/compat/dialogs-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/dialogs-compat.ts)
 
 Legacy `confirm` alias.
 

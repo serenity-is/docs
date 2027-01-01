@@ -4,7 +4,7 @@
 
 > **addEmptyOption**(`select`): `void`
 
-Defined in: [src/compat/html-compat.ts:9](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L9)
+Defined in: [src/compat/html-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts)
 
 Appends an empty (placeholder) option to a `<select>` element.
 

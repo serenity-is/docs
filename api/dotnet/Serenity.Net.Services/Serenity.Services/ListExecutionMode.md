@@ -16,4 +16,4 @@ public enum ListExecutionMode
 
 ## See Also
 
-* **Source:** *[ListExecutionMode.cs](https://github.com/serenity-is/Serenity/blob/4e590d6757037c1f1c7364d5531af4759c4e7606/src/services/RequestHandlers/List/ListExecutionMode.cs)*
+* **Source:** *[ListExecutionMode.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/ListExecutionMode.cs)*

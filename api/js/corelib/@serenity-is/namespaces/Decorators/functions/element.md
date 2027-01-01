@@ -4,7 +4,7 @@
 
 > **element**(`value`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:134](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L134)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy decorator that attaches an [ElementAttribute](../../../../classes/ElementAttribute.md) specifying the root element tag.
 

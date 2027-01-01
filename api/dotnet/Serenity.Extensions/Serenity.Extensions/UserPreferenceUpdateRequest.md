@@ -19,4 +19,4 @@ public class UserPreferenceUpdateRequest : ServiceRequest
 ## See Also
 
 * class [ServiceRequest](../../Serenity.Net.Services/Serenity.Services/ServiceRequest.md)
-* **Source:** *[UserPreferenceModels.cs](https://github.com/serenity-is/Serenity/blob/f681c4775d515f42ae248938da92305df66f5c02/common-features/src/extensions/Modules/UserPreference/UserPreferenceModels.cs)*
+* **Source:** *[UserPreferenceModels.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/UserPreference/UserPreferenceModels.cs)*

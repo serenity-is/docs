@@ -4,7 +4,7 @@
 
 > **derivedSignal**\<`TDerived`, `TInput`\>(`input`, `fn`): `DerivedSignalLike`\<`TDerived`\>
 
-Defined in: [src/signal-util.ts:288](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts#L288)
+Defined in: [src/signal-util.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/signal-util.ts)
 
 Creates a derived (computed) signal from a source signal and a transform.
 

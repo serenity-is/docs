@@ -34,4 +34,4 @@ public abstract class FilePageBase : Controller
 
 ## See Also
 
-* **Source:** *[FilePageBase.cs](https://github.com/serenity-is/Serenity/blob/78c3ce92f2c16f828eefb68c92243916a0874d2b/common-features/src/extensions/Modules/Upload/FilePageBase.cs)*
+* **Source:** *[FilePageBase.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Upload/FilePageBase.cs)*

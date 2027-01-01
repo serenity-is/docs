@@ -26,4 +26,4 @@ public abstract class Join : Alias
 ## See Also
 
 * class [Alias](./Alias.md)
-* **Source:** *[Join.cs](https://github.com/serenity-is/Serenity/blob/c53b8611c9842f9b209d94885438e10f9ede98f1/src/services/Data/Join/Join.cs)*
+* **Source:** *[Join.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Join/Join.cs)*

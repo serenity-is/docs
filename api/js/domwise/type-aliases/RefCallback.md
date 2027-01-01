@@ -4,7 +4,7 @@
 
 > **RefCallback**\<`T`\> = (`instance`) => `void`
 
-Defined in: [types/basic-types.d.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L65)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A callback invoked with the referenced instance.
 

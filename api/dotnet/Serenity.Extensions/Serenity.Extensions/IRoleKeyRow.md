@@ -15,4 +15,4 @@ public interface IRoleKeyRow
 
 ## See Also
 
-* **Source:** *[IRoleKeyRow.cs](https://github.com/serenity-is/Serenity/blob/882461e9795b4808b6c6068fb00cfed131e6a69d/common-features/src/extensions/Modules/Authorization/IRoleKeyRow.cs)*
+* **Source:** *[IRoleKeyRow.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/IRoleKeyRow.cs)*

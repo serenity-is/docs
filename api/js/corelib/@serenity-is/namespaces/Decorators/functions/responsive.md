@@ -4,7 +4,7 @@
 
 > **responsive**(`value`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L196)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy responsive decorator retained for backward compatibility.
 

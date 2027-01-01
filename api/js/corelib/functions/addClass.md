@@ -4,7 +4,7 @@
 
 > **addClass**(`el`, `cls`): `void`
 
-Defined in: [src/base/html.ts:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L72)
+Defined in: [src/base/html.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts)
 
 Adds one or more CSS classes to an element.
 

@@ -4,7 +4,7 @@
 
 > **define**(`getGrid`, `getId`, `getSelected`, `setSelected`, `text?`, `onClick?`, `canSelect?`): [`ToolButton`](../../../../interfaces/ToolButton.md)
 
-Defined in: [src/ui/helpers/gridselectallbuttonhelper.tsx:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridselectallbuttonhelper.tsx#L39)
+Defined in: [src/ui/helpers/gridselectallbuttonhelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridselectallbuttonhelper.tsx)
 
 Defines a select-all toolbar button that selects or deselects all items.
 

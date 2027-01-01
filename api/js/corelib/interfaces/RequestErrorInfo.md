@@ -2,7 +2,7 @@
 
 # Interface: RequestErrorInfo
 
-Defined in: [src/base/servicetypes.ts:398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L398)
+Defined in: [src/base/servicetypes.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts)
 
 HTTP-level error details supplied to [ServiceOptions.onError](ServiceOptions.md#onerror) alongside the service error payload.
 
@@ -12,8 +12,6 @@ HTTP-level error details supplied to [ServiceOptions.onError](ServiceOptions.md#
 
 > `optional` **responseText**: `string`
 
-Defined in: [src/base/servicetypes.ts:404](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L404)
-
 Raw response body text when the response could not be parsed as JSON.
 
 ***
@@ -22,8 +20,6 @@ Raw response body text when the response could not be parsed as JSON.
 
 > `optional` **status**: `number`
 
-Defined in: [src/base/servicetypes.ts:400](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L400)
-
 HTTP status code (e.g. `403`, `500`).
 
 ***
@@ -31,7 +27,5 @@ HTTP status code (e.g. `403`, `500`).
 ### statusText?
 
 > `optional` **statusText**: `string`
-
-Defined in: [src/base/servicetypes.ts:402](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/servicetypes.ts#L402)
 
 HTTP status text (e.g. `"Forbidden"`).

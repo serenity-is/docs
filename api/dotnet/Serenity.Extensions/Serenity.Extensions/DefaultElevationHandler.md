@@ -31,4 +31,4 @@ public class DefaultElevationHandler : BaseRequestHandler, IElevationHandler
 
 * class [BaseRequestHandler](../../Serenity.Net.Services/Serenity.Services/BaseRequestHandler.md)
 * interface [IElevationHandler](../Serenity.Abstractions/IElevationHandler.md)
-* **Source:** *[DefaultElevationHandler.cs](https://github.com/serenity-is/Serenity/blob/84daa5b01968b657fa77edf0ab1aa21ae5ddd65d/common-features/src/extensions/Modules/Elevation/DefaultElevationHandler.cs)*
+* **Source:** *[DefaultElevationHandler.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Elevation/DefaultElevationHandler.cs)*

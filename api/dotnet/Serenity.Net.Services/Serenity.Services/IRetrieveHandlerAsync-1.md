@@ -19,4 +19,4 @@ public interface IRetrieveHandlerAsync<TRow> :
 * class [RetrieveRequest](./RetrieveRequest.md)
 * class [RetrieveResponse&lt;T&gt;](./RetrieveResponse-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
-* **Source:** *[IRetrieveHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/aa5433b74475d7a249a3550344ee8ccea8e5a8eb/src/services/RequestHandlers/Retrieve/IRetrieveHandlerAsync.cs)*
+* **Source:** *[IRetrieveHandlerAsync.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Retrieve/IRetrieveHandlerAsync.cs)*

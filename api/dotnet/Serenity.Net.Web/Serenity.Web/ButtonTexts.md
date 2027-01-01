@@ -27,4 +27,4 @@ public static class ButtonTexts
 
 ## See Also
 
-* **Source:** *[ButtonTexts.cs](https://github.com/serenity-is/Serenity/blob/ef842ca3726941a6c7b4737acb158b301272d8c7/src/web/texts/ButtonTexts.cs)*
+* **Source:** *[ButtonTexts.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/texts/ButtonTexts.cs)*

@@ -21,4 +21,4 @@ public sealed class ForeignRowAttribute : Attribute
 
 ## See Also
 
-* **Source:** *[ForeignRowAttribute.cs](https://github.com/serenity-is/Serenity/blob/ce95b00ba531cafa96a528778e70b472de44bf68/src/services/Data/Mapping/ForeignRowAttribute.cs)*
+* **Source:** *[ForeignRowAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/ForeignRowAttribute.cs)*

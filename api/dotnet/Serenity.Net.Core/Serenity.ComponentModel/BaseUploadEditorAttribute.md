@@ -71,4 +71,4 @@ Initializes a new instance of the [`BaseUploadEditorAttribute`](./BaseUploadEdit
 * interface [IUploadFileOptions](./IUploadFileOptions.md)
 * interface [IUploadImageConstraints](./IUploadImageConstraints.md)
 * interface [IUploadImageOptions](./IUploadImageOptions.md)
-* **Source:** *[BaseUploadEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/244265eb1bcb5ff3eb6cdf3fba1eb84bff50c9b1/src/core/ComponentModel/Upload/BaseUploadEditorAttribute.cs)*
+* **Source:** *[BaseUploadEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Upload/BaseUploadEditorAttribute.cs)*

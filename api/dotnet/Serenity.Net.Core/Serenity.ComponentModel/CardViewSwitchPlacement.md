@@ -18,4 +18,4 @@ public enum CardViewSwitchPlacement
 
 ## See Also
 
-* **Source:** *[CardViewSwitchPlacement.cs](https://github.com/serenity-is/Serenity/blob/fc7c88e0c4d4149f1c8c735360745a64cfbf6526/src/core/ComponentModel/RecordViews/CardViewSwitchPlacement.cs)*
+* **Source:** *[CardViewSwitchPlacement.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/RecordViews/CardViewSwitchPlacement.cs)*

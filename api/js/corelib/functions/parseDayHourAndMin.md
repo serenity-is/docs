@@ -4,7 +4,7 @@
 
 > **parseDayHourAndMin**(`s`): `number`
 
-Defined in: [src/compat/formatting-compat.ts:121](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts#L121)
+Defined in: [src/compat/formatting-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/formatting-compat.ts)
 
 Parses a `"d.hh:mm"` duration string into total minutes (also accepts plain `"hh:mm"` or day count).
 

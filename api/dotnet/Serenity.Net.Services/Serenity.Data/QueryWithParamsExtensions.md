@@ -18,4 +18,4 @@ public static class QueryWithParamsExtensions
 
 ## See Also
 
-* **Source:** *[QueryWithParamsExtensions.cs](https://github.com/serenity-is/Serenity/blob/028603594e120da335eefb6e5088403e8fb06a32/src/services/Data/QueryExtensions/QueryWithParamsExtensions.cs)*
+* **Source:** *[QueryWithParamsExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryExtensions/QueryWithParamsExtensions.cs)*

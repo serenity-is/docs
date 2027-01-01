@@ -17,4 +17,4 @@ public sealed class ListRequestPagingState
 
 ## See Also
 
-* **Source:** *[ListRequestPagingState.cs](https://github.com/serenity-is/Serenity/blob/cab28e9506312283bcd9c44fae98b33b198f595a/src/services/Models/ListRequestPagingState.cs)*
+* **Source:** *[ListRequestPagingState.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/ListRequestPagingState.cs)*

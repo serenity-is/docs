@@ -21,4 +21,4 @@ public class CssBundleManager : ICssBundleManager
 ## See Also
 
 * interface [ICssBundleManager](./ICssBundleManager.md)
-* **Source:** *[CssBundleManager.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/Bundling/CssBundling/CssBundleManager.cs)*
+* **Source:** *[CssBundleManager.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/Bundling/CssBundling/CssBundleManager.cs)*

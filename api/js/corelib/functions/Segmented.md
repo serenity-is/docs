@@ -4,7 +4,7 @@
 
 > **Segmented**(`props`): `HTMLElement`
 
-Defined in: [src/ui/widgets/segmented.tsx:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/segmented.tsx#L96)
+Defined in: [src/ui/widgets/segmented.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/segmented.tsx)
 
 A segmented control: a row of joined buttons one of which is on, e.g. the switch of the views of a page, or the
 filter of a list by a status, with the number of the records of each. They are radio buttons, so the arrow keys

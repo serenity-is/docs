@@ -24,4 +24,4 @@ public abstract class BaseReport : IReport, IReportWithAdditionalData
 
 * interface [IReport](./IReport.md)
 * interface [IReportWithAdditionalData](./IReportWithAdditionalData.md)
-* **Source:** *[BaseReport.cs](https://github.com/serenity-is/Serenity/blob/03d9544633af3a843d9921adc3e91fceec981ad4/src/services/Reporting/BaseReport.cs)*
+* **Source:** *[BaseReport.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Reporting/BaseReport.cs)*

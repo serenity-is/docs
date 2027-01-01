@@ -55,4 +55,4 @@ Initializes a new instance of the class.
 ## See Also
 
 * interface [IUploadProcessor](./IUploadProcessor.md)
-* **Source:** *[DefaultUploadProcessor.cs](https://github.com/serenity-is/Serenity/blob/d60f0f08addb4bd7854c0058677cacc25089a560/src/services/Upload/DefaultUploadProcessor.cs)*
+* **Source:** *[DefaultUploadProcessor.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/DefaultUploadProcessor.cs)*

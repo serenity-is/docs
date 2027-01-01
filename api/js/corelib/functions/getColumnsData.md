@@ -4,7 +4,7 @@
 
 > **getColumnsData**(`key`): [`PropertyItemsData`](../interfaces/PropertyItemsData.md)
 
-Defined in: [src/compat/scriptdata-compat.ts:125](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L125)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Synchronously retrieves the full columns data object for a key.
 Compat shim for `getColumnsData`; delegates to `ScriptData.ensure('Columns.' + key)`.

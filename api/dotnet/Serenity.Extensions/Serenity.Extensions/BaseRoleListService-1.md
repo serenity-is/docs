@@ -33,4 +33,4 @@ public abstract class BaseRoleListService<TRow> : IRoleListService
 * interface [IRow](../../Serenity.Net.Services/Serenity.Data/IRow.md)
 * interface [IIdRow](../../Serenity.Net.Services/Serenity.Data/IIdRow.md)
 * interface [INameRow](../../Serenity.Net.Services/Serenity.Data/INameRow.md)
-* **Source:** *[BaseRoleListService.cs](https://github.com/serenity-is/Serenity/blob/882461e9795b4808b6c6068fb00cfed131e6a69d/common-features/src/extensions/Modules/Authorization/BaseRoleListService.cs)*
+* **Source:** *[BaseRoleListService.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/BaseRoleListService.cs)*

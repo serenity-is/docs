@@ -4,7 +4,7 @@
 
 > **currentLifecycleRoot**(...`args`): `Element`
 
-Defined in: [../domwise/dist/index.d.ts:2899](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2899)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Gets or sets the current lifecycle root element used to scope signal subscriptions.
 

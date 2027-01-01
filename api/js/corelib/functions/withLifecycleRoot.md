@@ -4,7 +4,7 @@
 
 > **withLifecycleRoot**\<`T`\>(`root`, `fn`): `T`
 
-Defined in: [../domwise/dist/index.d.ts:2912](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2912)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 Runs `fn` with the lifecycle root temporarily set to `root`, restoring the
 previous root afterwards even if `fn` throws.

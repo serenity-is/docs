@@ -4,7 +4,7 @@
 
 > **clearKeys**(`d`): `void`
 
-Defined in: [src/compat/system-compat.ts:208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L208)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Removes all own enumerable properties from the given object.
 

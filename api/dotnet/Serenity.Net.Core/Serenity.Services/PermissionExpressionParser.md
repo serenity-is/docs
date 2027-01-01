@@ -21,4 +21,4 @@ public static class PermissionExpressionParser
 
 ## See Also
 
-* **Source:** *[PermissionExpressionParser.cs](https://github.com/serenity-is/Serenity/blob/d60f0f08addb4bd7854c0058677cacc25089a560/src/core/Authorization/PermissionExpressionParser.cs)*
+* **Source:** *[PermissionExpressionParser.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/Authorization/PermissionExpressionParser.cs)*

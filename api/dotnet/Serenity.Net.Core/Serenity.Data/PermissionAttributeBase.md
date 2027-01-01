@@ -21,4 +21,4 @@ Permissions defined by these attributes are checked per row type, not per record
 
 ## See Also
 
-* **Source:** *[PermissionAttributeBase.cs](https://github.com/serenity-is/Serenity/blob/5d57a31a12f284644fefd8952ba4744a7f5c0592/src/core/ComponentModel/Permission/PermissionAttributeBase.cs)*
+* **Source:** *[PermissionAttributeBase.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Permission/PermissionAttributeBase.cs)*

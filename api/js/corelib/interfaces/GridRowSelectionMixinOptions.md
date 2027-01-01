@@ -2,7 +2,7 @@
 
 # Interface: GridRowSelectionMixinOptions
 
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:12](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L12)
+Defined in: [src/ui/helpers/gridrowselectionmixin.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx)
 
 Options for the [GridRowSelectionMixin](../classes/GridRowSelectionMixin.md).
 
@@ -11,8 +11,6 @@ Options for the [GridRowSelectionMixin](../classes/GridRowSelectionMixin.md).
 ### selectable()?
 
 > `optional` **selectable**: (`item`) => `boolean`
-
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:16](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L16)
 
 A function that determines whether an item can be selected.
 
@@ -31,8 +29,6 @@ A function that determines whether an item can be selected.
 ### selectGroups?
 
 > `optional` **selectGroups**: `boolean`
-
-Defined in: [src/ui/helpers/gridrowselectionmixin.tsx:23](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/gridrowselectionmixin.tsx#L23)
 
 Whether the checkbox of a group row selects all the rows of the group, and deselects them when
 they are all selected. Defaults to `true`. Set it to `false` for the views that don't have the

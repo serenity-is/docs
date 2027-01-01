@@ -4,7 +4,7 @@
 
 > **setEquality**(`request`, `field`, `value`): `void`
 
-Defined in: [src/compat/services-compat.tsx:11](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/services-compat.tsx#L11)
+Defined in: [src/compat/services-compat.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/services-compat.tsx)
 
 Sets an equality filter value on a list request.
 Compat shim for the legacy `setEquality` helper. Lazily initializes `request.EqualityFilter` if needed.

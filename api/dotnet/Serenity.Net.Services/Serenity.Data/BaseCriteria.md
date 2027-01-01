@@ -56,4 +56,4 @@ public abstract class BaseCriteria : ICriteria
 ## See Also
 
 * interface [ICriteria](../Serenity/ICriteria.md)
-* **Source:** *[BaseCriteria.cs](https://github.com/serenity-is/Serenity/blob/6f50497be6b2dd18ec3f93659d3d9b0ae6d3c062/src/services/Data/Criteria/BaseCriteria.cs)*
+* **Source:** *[BaseCriteria.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Criteria/BaseCriteria.cs)*

@@ -4,7 +4,7 @@
 
 > **isValue**(`a`): `boolean`
 
-Defined in: [src/compat/system-compat.ts:27](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts#L27)
+Defined in: [src/compat/system-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/system-compat.ts)
 
 Determines whether a value is neither `null` nor `undefined`.
 

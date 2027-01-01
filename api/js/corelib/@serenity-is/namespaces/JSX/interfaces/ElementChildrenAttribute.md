@@ -2,7 +2,7 @@
 
 # Interface: ElementChildrenAttribute
 
-Defined in: [../domwise/dist/index.d.ts:2613](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2613)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 ## Properties
 
@@ -10,4 +10,3 @@ Defined in: [../domwise/dist/index.d.ts:2613](https://github.com/serenity-is/ser
 
 > **children**: `object`
 
-Defined in: [../domwise/dist/index.d.ts:2614](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2614)

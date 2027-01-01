@@ -26,4 +26,4 @@ public static class UploadPathHelper
 
 ## See Also
 
-* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/c30130f61691d0f8b31d91c3b0e78db90e47bea9/src/services/Upload/UploadPathHelper.cs)*
+* **Source:** *[UploadPathHelper.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/UploadPathHelper.cs)*

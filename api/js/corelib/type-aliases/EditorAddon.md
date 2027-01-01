@@ -4,7 +4,7 @@
 
 > **EditorAddon** = (`props`) => `void`
 
-Defined in: [src/base/propertyitem.ts:33](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L33)
+Defined in: [src/base/propertyitem.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts)
 
 Callback that augments an editor with additional UI alongside the editor element.
 Used via [PropertyItem.editorAddons](../interfaces/PropertyItem.md#editoraddons) to inject buttons or custom fragments.

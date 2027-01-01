@@ -4,7 +4,7 @@
 
 > **RemoteViewFilter**\<`TItem`\> = (`item`, `view`) => `boolean`
 
-Defined in: [src/slick/iremoteview.ts:384](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts#L384)
+Defined in: [src/slick/iremoteview.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/slick/iremoteview.ts)
 
 Filter function for items in the view
 

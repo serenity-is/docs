@@ -2,7 +2,7 @@
 
 # Abstract Class: CustomAttribute
 
-Defined in: [src/base/system.ts:251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L251)
+Defined in: [src/base/system.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts)
 
 Base class for all Serenity custom attributes (metadata attached to types).
 Attributes are stored on `typeInfo.customAttributes` and queried via
@@ -38,4 +38,3 @@ Attributes are stored on `typeInfo.customAttributes` and queried via
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/base/system.ts:252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/system.ts#L252)

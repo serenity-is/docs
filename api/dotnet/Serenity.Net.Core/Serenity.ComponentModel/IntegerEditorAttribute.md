@@ -23,4 +23,4 @@ public class IntegerEditorAttribute : CustomEditorAttribute
 ## See Also
 
 * class [CustomEditorAttribute](./CustomEditorAttribute.md)
-* **Source:** *[IntegerEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/2c895c355fe09b3459b5091b6d2e792ced719b68/src/core/ComponentModel/PropertyGrid/EditorTypes/IntegerEditorAttribute.cs)*
+* **Source:** *[IntegerEditorAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/EditorTypes/IntegerEditorAttribute.cs)*

@@ -4,7 +4,7 @@
 
 > **formatISODateTimeUTC**(`d`): `string`
 
-Defined in: [src/base/formatting.ts:876](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L876)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Formats a date as an ISO 8601 UTC timestamp (`yyyy-MM-ddTHH:mm:ss.sssZ`).
 

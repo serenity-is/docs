@@ -25,4 +25,4 @@ public interface IQueryWithParams
 
 ## See Also
 
-* **Source:** *[IQueryWithParams.cs](https://github.com/serenity-is/Serenity/blob/6e521bfc632b686bd33cfa0fa27cc54852a56835/src/services/Data/QueryModel/IQueryWithParams.cs)*
+* **Source:** *[IQueryWithParams.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/QueryModel/IQueryWithParams.cs)*

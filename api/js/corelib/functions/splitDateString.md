@@ -4,7 +4,7 @@
 
 > **splitDateString**(`s`): `string`[]
 
-Defined in: [src/base/formatting.ts:1027](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts#L1027)
+Defined in: [src/base/formatting.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/formatting.ts)
 
 Splits a date string into its numeric parts using the first detected separator. The spaces around the parts, and a dot
 at the end, are left out, as in "2025. 02. 22.", which is how some languages write a date.

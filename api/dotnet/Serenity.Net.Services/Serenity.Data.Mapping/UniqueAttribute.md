@@ -27,4 +27,4 @@ Set [`CheckBeforeSave`](./UniqueAttribute/CheckBeforeSave.md) to `false` to skip
 ## See Also
 
 * class [SetFieldFlagsAttribute](./SetFieldFlagsAttribute.md)
-* **Source:** *[UniqueAttribute.cs](https://github.com/serenity-is/Serenity/blob/129785379640a01aa65d383053b7eb95a1f6890d/src/services/Data/Mapping/UniqueAttribute.cs)*
+* **Source:** *[UniqueAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Mapping/UniqueAttribute.cs)*

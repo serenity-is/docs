@@ -51,4 +51,4 @@ public interface ISqlDialect
 
 ## See Also
 
-* **Source:** *[ISqlDialect.cs](https://github.com/serenity-is/Serenity/blob/f4a2bc8c20b99136910777758c3b2363d6484f08/src/services/Data/Dialects/ISqlDialect.cs)*
+* **Source:** *[ISqlDialect.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Dialects/ISqlDialect.cs)*

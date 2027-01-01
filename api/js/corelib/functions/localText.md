@@ -4,7 +4,7 @@
 
 > **localText**(`key`, `defaultText?`): `string`
 
-Defined in: [src/base/localtext.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts#L60)
+Defined in: [src/base/localtext.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/localtext.ts)
 
 Retrieves a localized string for a key, falling back gracefully.
 

@@ -4,7 +4,7 @@
 
 > **staticPanel**(`value`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:207](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L207)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy decorator that attaches a [StaticPanelAttribute](../../../../classes/StaticPanelAttribute.md) to a widget class.
 

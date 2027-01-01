@@ -2,7 +2,7 @@
 
 # Interface: QuickFilterBarDefaults
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:70](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L70)
+Defined in: [src/ui/datagrid/quickfilterbar.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx)
 
 The defaults of the quick filter bars, which an application can set once, see [QuickFilterBar.defaults](../classes/QuickFilterBar.md#defaults).
 
@@ -12,8 +12,6 @@ The defaults of the quick filter bars, which an application can set once, see [Q
 
 > **clearButton**: `boolean`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L72)
-
 The default of [QuickFilterBarOptions.clearButton](QuickFilterBarOptions.md#clearbutton). Default is true.
 
 ***
@@ -21,8 +19,6 @@ The default of [QuickFilterBarOptions.clearButton](QuickFilterBarOptions.md#clea
 ### collapseWidth
 
 > **collapseWidth**: `number`
-
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L79)
 
 The width, in pixels, that a bar is collapsed below, see [QuickFilterBarOptions.collapsible](QuickFilterBarOptions.md#collapsible). Default is 768,
 the width below which the filters with the hidden-xs class were hidden, which are collapsed instead while it is.
@@ -33,8 +29,6 @@ the width below which the filters with the hidden-xs class were hidden, which ar
 
 > **collapsible**: `boolean`
 
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:74](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L74)
-
 The default of [QuickFilterBarOptions.collapsible](QuickFilterBarOptions.md#collapsible). Default is true.
 
 ***
@@ -42,8 +36,6 @@ The default of [QuickFilterBarOptions.collapsible](QuickFilterBarOptions.md#coll
 ### created()?
 
 > `optional` **created**: (`bar`) => `void`
-
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:93](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L93)
 
 Called when a bar is created, before its filters are added, e.g. to give it a class that changes how its filters
 look. Not set by default.
@@ -63,8 +55,6 @@ look. Not set by default.
 ### dateRangeFilter()?
 
 > `optional` **dateRangeFilter**: (`field`, `title?`, `quickFilterParams?`) => [`QuickFilter`](QuickFilter.md)\<[`Widget`](../classes/Widget.md)\<`any`\>, `any`\>
-
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:88](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L88)
 
 Creates the quick filter of a date field that a grid makes from its columns, instead of
 [QuickFilterBar.dateRange](../classes/QuickFilterBar.md#daterange), which has two date editors, e.g. one that edits the range in one input along with
@@ -96,8 +86,6 @@ value, instead of a range, see [QuickFilterBar.dateEqual](../classes/QuickFilter
 ### filterAdded()?
 
 > `optional` **filterAdded**: (`args`) => `void`
-
-Defined in: [src/ui/datagrid/quickfilterbar.tsx:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/quickfilterbar.tsx#L98)
 
 Called when a filter is added to a bar, once its widget is created, which is when its type is loaded for a type
 that is loaded later, e.g. to change how the filter looks. Not set by default.

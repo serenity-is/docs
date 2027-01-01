@@ -4,6 +4,6 @@
 
 > **BandKey** = `"start"` \| `"main"` \| `"end"`
 
-Defined in: [src/layouts/layout-refs.tsx:5](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx#L5)
+Defined in: [src/layouts/layout-refs.tsx](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/layouts/layout-refs.tsx)
 
 Logical horizontal band key. `start`/`end` are pinned side bands.

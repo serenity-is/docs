@@ -4,4 +4,4 @@
 
 > `const` **HtmlContentEditorTexts**: *typeof* `HtmlContentEditor` = `textsProxy.Controls.HtmlContentEditor`
 
-Defined in: [src/base/texts/webtexts.ts:345](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L345)
+Defined in: [src/base/texts/webtexts.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts)

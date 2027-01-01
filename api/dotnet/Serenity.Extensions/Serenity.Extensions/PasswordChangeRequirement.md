@@ -25,4 +25,4 @@ public class PasswordChangeRequirement : IAccountSetupRequirement
 ## See Also
 
 * interface [IAccountSetupRequirement](./IAccountSetupRequirement.md)
-* **Source:** *[PasswordChangeRequirement.cs](https://github.com/serenity-is/Serenity/blob/5bd9577eaf1e456565b5fad3b1cba2999e4445e0/common-features/src/extensions/Modules/AccountSetup/PasswordChangeRequirement.cs)*
+* **Source:** *[PasswordChangeRequirement.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSetup/PasswordChangeRequirement.cs)*

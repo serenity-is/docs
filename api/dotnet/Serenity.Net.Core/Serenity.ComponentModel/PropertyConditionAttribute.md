@@ -34,4 +34,4 @@ They are for forms only, and are not a security boundary: a request can still ha
 
 ## See Also
 
-* **Source:** *[PropertyConditionAttribute.cs](https://github.com/serenity-is/Serenity/blob/1eb5158a5895d86fdddd7c94fd72a6f645432cb5/src/core/ComponentModel/PropertyGrid/PropertyConditionAttribute.cs)*
+* **Source:** *[PropertyConditionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/PropertyConditionAttribute.cs)*

@@ -4,7 +4,7 @@
 
 > **setCollapsedFlag**\<`TItem`\>(`item`, `collapsed`): `void`
 
-Defined in: [src/ui/helpers/slicktreehelper.tsx:72](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx#L72)
+Defined in: [src/ui/helpers/slicktreehelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/slicktreehelper.tsx)
 
 Sets the collapsed state of a single item.
 

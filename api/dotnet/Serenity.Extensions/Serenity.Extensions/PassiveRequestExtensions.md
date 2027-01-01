@@ -16,4 +16,4 @@ public static class PassiveRequestExtensions
 
 ## See Also
 
-* **Source:** *[PassiveRequestExtensions.cs](https://github.com/serenity-is/Serenity/blob/8025826e575bf8130aad802ad86062a525cebfd7/common-features/src/extensions/Modules/PassiveRequests/PassiveRequestExtensions.cs)*
+* **Source:** *[PassiveRequestExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/PassiveRequests/PassiveRequestExtensions.cs)*

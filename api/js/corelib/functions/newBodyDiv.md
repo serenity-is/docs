@@ -4,7 +4,7 @@
 
 > **newBodyDiv**(): `HTMLDivElement`
 
-Defined in: [src/compat/html-compat.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts#L100)
+Defined in: [src/compat/html-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/html-compat.ts)
 
 Creates a new `<div>` and appends it to `document.body`.
 

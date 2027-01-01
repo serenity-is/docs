@@ -4,7 +4,7 @@
 
 > **resolveForceFitLimits**(`value`): [`ForceFitLimits`](../interfaces/ForceFitLimits.md)
 
-Defined in: [src/core/column-fit.ts:43](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts#L43)
+Defined in: [src/core/column-fit.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/column-fit.ts)
 
 Returns the limits of fitting the columns that a `forceFitLimits` option gives, or `null` for none, when it is
 `"none"` or empty, which fits the columns the classic way.

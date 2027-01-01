@@ -4,7 +4,7 @@
 
 > **withLifecycleRoot**\<`T`\>(`root`, `fn`): `T`
 
-Defined in: [src/disposing-listener.ts:239](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts#L239)
+Defined in: [src/disposing-listener.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/src/disposing-listener.ts)
 
 Runs `fn` with the lifecycle root temporarily set to `root`, restoring the
 previous root afterwards even if `fn` throws.

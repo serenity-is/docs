@@ -19,4 +19,4 @@ public class PermissionServiceOptions
 
 ## See Also
 
-* **Source:** *[PermissionServiceOptions.cs](https://github.com/serenity-is/Serenity/blob/174354431e3bb90c931c91f661b8613433e4fbf2/common-features/src/extensions/Modules/Authorization/PermissionServiceOptions.cs)*
+* **Source:** *[PermissionServiceOptions.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Authorization/PermissionServiceOptions.cs)*

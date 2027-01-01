@@ -4,7 +4,7 @@
 
 > **RefObject**\<`T`\> = `object`
 
-Defined in: [../domwise/dist/index.d.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L56)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 A mutable reference container with a `current` property.
 
@@ -22,4 +22,3 @@ The type of the referenced value.
 
 > **current**: `T` \| `null`
 
-Defined in: [../domwise/dist/index.d.ts:56](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L56)

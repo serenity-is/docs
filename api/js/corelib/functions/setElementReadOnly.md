@@ -4,7 +4,7 @@
 
 > **setElementReadOnly**(`elements`, `value`): `void`
 
-Defined in: [src/base/html.ts:179](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts#L179)
+Defined in: [src/base/html.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/html.ts)
 
 Sets the read-only appearance and attribute on one or more elements without touching attached widgets.
 Toggles the `readonly` CSS class and sets `disabled` (for `select`/`radio`/`checkbox`) or `readonly` (for other elements).

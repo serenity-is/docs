@@ -20,4 +20,4 @@ public sealed class ListRequestPagingParams
 
 ## See Also
 
-* **Source:** *[ListRequestPagingParams.cs](https://github.com/serenity-is/Serenity/blob/cab28e9506312283bcd9c44fae98b33b198f595a/src/services/Models/ListRequestPagingParams.cs)*
+* **Source:** *[ListRequestPagingParams.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/ListRequestPagingParams.cs)*

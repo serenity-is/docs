@@ -28,4 +28,4 @@ public class ListResponse<T> : ServiceResponse, IListResponse
 
 * class [ServiceResponse](./ServiceResponse.md)
 * interface [IListResponse](./IListResponse.md)
-* **Source:** *[ListResponse.cs](https://github.com/serenity-is/Serenity/blob/2b2dc408169894d8cc7befbe94a14eef08d49400/src/services/Models/ListResponse.cs)*
+* **Source:** *[ListResponse.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Models/ListResponse.cs)*

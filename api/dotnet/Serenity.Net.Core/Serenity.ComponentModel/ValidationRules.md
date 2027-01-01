@@ -22,4 +22,4 @@ public static class ValidationRules
 
 ## See Also
 
-* **Source:** *[ValidationRules.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ValidationRules.cs)*
+* **Source:** *[ValidationRules.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Validation/ValidationRules.cs)*

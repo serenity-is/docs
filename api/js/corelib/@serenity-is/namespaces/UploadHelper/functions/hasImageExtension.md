@@ -4,7 +4,7 @@
 
 > **hasImageExtension**(`filename`): `boolean`
 
-Defined in: [src/ui/helpers/uploadhelper.tsx:168](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx#L168)
+Defined in: [src/ui/helpers/uploadhelper.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/uploadhelper.tsx)
 
 Returns whether the given filename has a common image extension.
 

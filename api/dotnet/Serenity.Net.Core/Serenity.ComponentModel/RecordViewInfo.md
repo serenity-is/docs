@@ -20,4 +20,4 @@ public class RecordViewInfo
 
 ## See Also
 
-* **Source:** *[RecordViewInfo.cs](https://github.com/serenity-is/Serenity/blob/fcc820fc59fe694cb25c00cd6fbcd0baa78dd9aa/src/core/ComponentModel/PropertyGrid/RecordViewInfo.cs)*
+* **Source:** *[RecordViewInfo.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/RecordViewInfo.cs)*

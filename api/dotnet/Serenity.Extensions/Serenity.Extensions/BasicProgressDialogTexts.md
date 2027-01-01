@@ -16,4 +16,4 @@ public static class BasicProgressDialogTexts
 
 ## See Also
 
-* **Source:** *[BasicProgressDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/a474d2372aabbc22949106a424aafdcf03c2b797/common-features/src/extensions/Modules/BulkActions/BasicProgressDialogTexts.cs)*
+* **Source:** *[BasicProgressDialogTexts.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/BulkActions/BasicProgressDialogTexts.cs)*

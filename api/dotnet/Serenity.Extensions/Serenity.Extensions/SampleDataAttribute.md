@@ -22,4 +22,4 @@ public class SampleDataAttribute : TagsAttribute
 
 ## See Also
 
-* **Source:** *[SampleDataAttribute.cs](https://github.com/serenity-is/Serenity/blob/aab75cea931a5cb4bf3e3be49c31543373944904/common-features/src/extensions/Modules/MigrationUtils/SampleDataAttribute.cs)*
+* **Source:** *[SampleDataAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/MigrationUtils/SampleDataAttribute.cs)*

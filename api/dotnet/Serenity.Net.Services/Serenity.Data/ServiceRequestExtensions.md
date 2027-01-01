@@ -15,4 +15,4 @@ public static class ServiceRequestExtensions
 
 ## See Also
 
-* **Source:** *[ServiceRequestExtensions.cs](https://github.com/serenity-is/Serenity/blob/842eeed9c1017bb2110e654fdf17bd169a31f7a0/src/services/ServiceRequestExtensions.cs)*
+* **Source:** *[ServiceRequestExtensions.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/ServiceRequestExtensions.cs)*

@@ -22,4 +22,4 @@ public interface IInvitationManager
 
 ## See Also
 
-* **Source:** *[IInvitationManager.cs](https://github.com/serenity-is/Serenity/blob/7272a468eeaf84003dd3eb668a037431bbfc1ac0/common-features/src/extensions/Modules/Invitations/IInvitationManager.cs)*
+* **Source:** *[IInvitationManager.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Invitations/IInvitationManager.cs)*

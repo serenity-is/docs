@@ -17,4 +17,4 @@ public interface IAuditLog
 
 ## See Also
 
-* **Source:** *[IAuditLog.cs](https://github.com/serenity-is/Serenity/blob/db6097f4508182f32ca00f9935b23aee0786c264/common-features/src/extensions/Modules/AuditLog/IAuditLog.cs)*
+* **Source:** *[IAuditLog.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AuditLog/IAuditLog.cs)*

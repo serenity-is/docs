@@ -34,4 +34,4 @@ public abstract class ServiceEndpoint : ControllerBase, IActionFilter, IAsyncAct
 
 ## See Also
 
-* **Source:** *[ServiceEndpoint.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/web/Mvc/ServiceEndpoints/ServiceEndpoint.cs)*
+* **Source:** *[ServiceEndpoint.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/ServiceEndpoints/ServiceEndpoint.cs)*

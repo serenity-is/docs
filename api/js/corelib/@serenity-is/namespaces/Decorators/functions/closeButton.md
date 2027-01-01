@@ -4,7 +4,7 @@
 
 > **closeButton**(`value`): (`target`, `_context?`) => `void`
 
-Defined in: [src/types/decorators.ts:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts#L111)
+Defined in: [src/types/decorators.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/types/decorators.ts)
 
 Legacy decorator that attaches a [CloseButtonAttribute](../../../../classes/CloseButtonAttribute.md) to a dialog class.
 

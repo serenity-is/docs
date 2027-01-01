@@ -4,7 +4,7 @@
 
 > **tryGetWidget**\<`TWidget`\>(`element`, `type?`): `TWidget`
 
-Defined in: [src/ui/widgets/widgetutils.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts#L64)
+Defined in: [src/ui/widgets/widgetutils.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widgetutils.ts)
 
 Tries to find a widget associated with an element, optionally filtering by
 type.

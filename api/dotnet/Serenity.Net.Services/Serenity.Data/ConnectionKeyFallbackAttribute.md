@@ -22,4 +22,4 @@ This attribute can be applied at the assembly level, e.g. `[assembly: Connection
 
 ## See Also
 
-* **Source:** *[ConnectionKeyFallbackAttribute.cs](https://github.com/serenity-is/Serenity/blob/d7ef4960ed2723e5081d907f7610b7cabba6cf08/src/services/Data/Connections/ConnectionKeyFallbackAttribute.cs)*
+* **Source:** *[ConnectionKeyFallbackAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Connections/ConnectionKeyFallbackAttribute.cs)*

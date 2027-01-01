@@ -4,7 +4,7 @@
 
 > **loadValidationRules**(`validationRules`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/ui/helpers/validationrules.ts:100](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts#L100)
+Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
 Loads the classes of the validation rules that are not loaded yet, which implement LazyLoadInclude, so they can be checked
 by the time the form is submitted. A form calls it once it is created.

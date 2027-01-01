@@ -17,4 +17,4 @@ public interface IElevationHandler
 
 ## See Also
 
-* **Source:** *[IElevationHandler.cs](https://github.com/serenity-is/Serenity/blob/bb0064f552b586c1549668ffee8248a7ac86b3c4/common-features/src/extensions/Modules/Elevation/IElevationHandler.cs)*
+* **Source:** *[IElevationHandler.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/Elevation/IElevationHandler.cs)*

@@ -4,7 +4,7 @@
 
 > **checkValidationRules**(`validationRules`, `value`, `context?`): `string`
 
-Defined in: [src/ui/helpers/validationrules.ts:151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts#L151)
+Defined in: [src/ui/helpers/validationrules.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/helpers/validationrules.ts)
 
 Checks a value by validation rules, in their order, stopping at the first one it is not valid by. An empty value is
 valid. A rule that is neither registered by a function nor a loaded class is skipped, as the server still checks it,

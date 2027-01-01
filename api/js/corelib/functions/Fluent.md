@@ -12,7 +12,7 @@ Tag name to create, or an element / `EventTarget` to wrap.
 
 > **Fluent**\<`K`\>(`tag`): [`Fluent`](../interfaces/Fluent.md)\<`HTMLElementTagNameMap`\[`K`\]\>
 
-Defined in: [src/base/fluent.ts:491](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L491)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Creates a Fluent wrapper from a tag name or an existing element.
 
@@ -40,8 +40,6 @@ A Fluent wrapping the newly created element.
 
 > **Fluent**\<`TElement`\>(`element`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
 
-Defined in: [src/base/fluent.ts:497](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L497)
-
 Wraps an existing element in a Fluent instance.
 
 ### Type Parameters
@@ -67,8 +65,6 @@ A Fluent wrapping `element`.
 ## Call Signature
 
 > **Fluent**(`element`): [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
-
-Defined in: [src/base/fluent.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L503)
 
 Wraps an `EventTarget` (typically an `HTMLElement`) in a Fluent instance.
 

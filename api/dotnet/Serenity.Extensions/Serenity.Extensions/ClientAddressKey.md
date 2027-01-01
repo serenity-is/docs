@@ -15,4 +15,4 @@ public static class ClientAddressKey
 
 ## See Also
 
-* **Source:** *[ClientAddressKey.cs](https://github.com/serenity-is/Serenity/blob/3987f0dc838122f776da5102c3da363f79935802/common-features/src/extensions/Modules/RateLimiting/ClientAddressKey.cs)*
+* **Source:** *[ClientAddressKey.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/RateLimiting/ClientAddressKey.cs)*

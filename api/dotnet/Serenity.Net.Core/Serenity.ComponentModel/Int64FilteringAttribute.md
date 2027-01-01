@@ -18,4 +18,4 @@ public class Int64FilteringAttribute : CustomFilteringAttribute
 ## See Also
 
 * class [CustomFilteringAttribute](./CustomFilteringAttribute.md)
-* **Source:** *[Int64FilteringAttribute.cs](https://github.com/serenity-is/Serenity/blob/3d68185adc9ca553692b97b9f6c6c7321881b983/src/core/ComponentModel/Columns/Filtering/BasicFilteringTypes/Int64FilteringAttribute.cs)*
+* **Source:** *[Int64FilteringAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Columns/Filtering/BasicFilteringTypes/Int64FilteringAttribute.cs)*

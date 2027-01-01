@@ -22,4 +22,4 @@ public class OracleSchemaProvider : ISchemaProvider
 ## See Also
 
 * interface [ISchemaProvider](./ISchemaProvider.md)
-* **Source:** *[OracleSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/63784500d99f0bc00d433fdb3379f279dd1d30cf/src/services/Data/Schema/Providers/OracleSchemaProvider.cs)*
+* **Source:** *[OracleSchemaProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Schema/Providers/OracleSchemaProvider.cs)*

@@ -31,4 +31,4 @@ Initializes a new instance of the class.
 * class [ListResponse&lt;T&gt;](./ListResponse-1.md)
 * interface [IListHandlerAsync&lt;TRow&gt;](./IListHandlerAsync-1.md)
 * interface [IRow](../Serenity.Data/IRow.md)
-* **Source:** *[ListRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/6b0ee5bf7cf3317b3c89e88bd6a74f4e510d83c6/src/services/RequestHandlers/List/ListRequestHandlerAsyncT.cs)*
+* **Source:** *[ListRequestHandlerAsyncT.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/List/ListRequestHandlerAsyncT.cs)*

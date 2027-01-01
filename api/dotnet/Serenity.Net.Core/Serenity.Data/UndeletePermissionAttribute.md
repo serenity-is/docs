@@ -17,4 +17,4 @@ public class UndeletePermissionAttribute : PermissionAttributeBase
 ## See Also
 
 * class [PermissionAttributeBase](./PermissionAttributeBase.md)
-* **Source:** *[UndeletePermissionAttribute.cs](https://github.com/serenity-is/Serenity/blob/de1002603cfc02d59089fb21bce26554dfc55916/src/core/ComponentModel/Permission/UndeletePermissionAttribute.cs)*
+* **Source:** *[UndeletePermissionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Permission/UndeletePermissionAttribute.cs)*

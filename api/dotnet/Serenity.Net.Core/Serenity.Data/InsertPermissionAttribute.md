@@ -17,4 +17,4 @@ public class InsertPermissionAttribute : PermissionAttributeBase
 ## See Also
 
 * class [PermissionAttributeBase](./PermissionAttributeBase.md)
-* **Source:** *[InsertPermissionAttribute.cs](https://github.com/serenity-is/Serenity/blob/4cfa7659540c99c1194637a0649d2f0212ff9419/src/core/ComponentModel/Permission/InsertPermissionAttribute.cs)*
+* **Source:** *[InsertPermissionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Permission/InsertPermissionAttribute.cs)*

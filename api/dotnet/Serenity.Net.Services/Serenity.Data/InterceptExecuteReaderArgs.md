@@ -19,4 +19,4 @@ public record InterceptExecuteReaderArgs : IEquatable<InterceptOperationArgs>,
 
 * record [InterceptOperationArgs](./InterceptOperationArgs.md)
 * record [InterceptSqlOperationArgs](./InterceptSqlOperationArgs.md)
-* **Source:** *[InterceptExecuteReaderArgs.cs](https://github.com/serenity-is/Serenity/blob/1547fabf1541054fe943b6a29c0d181fd84080e0/src/services/Data/Interceptors/InterceptExecuteReaderArgs.cs)*
+* **Source:** *[InterceptExecuteReaderArgs.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Data/Interceptors/InterceptExecuteReaderArgs.cs)*

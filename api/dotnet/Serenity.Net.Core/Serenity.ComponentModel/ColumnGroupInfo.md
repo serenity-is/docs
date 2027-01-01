@@ -19,4 +19,4 @@ public class ColumnGroupInfo
 
 ## See Also
 
-* **Source:** *[ColumnGroupInfo.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/core/ComponentModel/PropertyGrid/ColumnGroupInfo.cs)*
+* **Source:** *[ColumnGroupInfo.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/ColumnGroupInfo.cs)*

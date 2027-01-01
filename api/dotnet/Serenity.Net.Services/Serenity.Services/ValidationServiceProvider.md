@@ -21,4 +21,4 @@ public class ValidationServiceProvider : IServiceProvider
 
 ## See Also
 
-* **Source:** *[ValidationServiceProvider.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/services/RequestHandlers/Save/ValidationServiceProvider.cs)*
+* **Source:** *[ValidationServiceProvider.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/ValidationServiceProvider.cs)*

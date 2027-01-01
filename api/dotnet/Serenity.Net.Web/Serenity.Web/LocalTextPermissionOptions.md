@@ -21,4 +21,4 @@ public class LocalTextPermissionOptions
 
 ## See Also
 
-* **Source:** *[LocalTextPermissionOptions.cs](https://github.com/serenity-is/Serenity/blob/8b1deef9d2e9bd4dbbb9edcc592c19b9e565953f/src/web/DynamicScript/LocalTextPermissions/LocalTextPermissionOptions.cs)*
+* **Source:** *[LocalTextPermissionOptions.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/DynamicScript/LocalTextPermissions/LocalTextPermissionOptions.cs)*

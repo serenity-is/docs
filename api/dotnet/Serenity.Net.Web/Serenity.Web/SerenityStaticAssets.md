@@ -21,4 +21,4 @@ public static class SerenityStaticAssets
 
 ## See Also
 
-* **Source:** *[SerenityStaticAssets.cs](https://github.com/serenity-is/Serenity/blob/4454657c2d936efdadbb406a7a7e589bd4371521/src/web/Mvc/StaticAssets/SerenityStaticAssets.cs)*
+* **Source:** *[SerenityStaticAssets.cs](https://github.com/serenity-is/Serenity/blob/master/src/web/Mvc/StaticAssets/SerenityStaticAssets.cs)*

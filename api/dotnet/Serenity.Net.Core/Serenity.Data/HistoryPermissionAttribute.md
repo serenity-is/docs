@@ -17,4 +17,4 @@ public class HistoryPermissionAttribute : PermissionAttributeBase
 ## See Also
 
 * class [PermissionAttributeBase](./PermissionAttributeBase.md)
-* **Source:** *[HistoryPermissionAttribute.cs](https://github.com/serenity-is/Serenity/blob/2293509409817b7e5d7de05a4ce7e392d77c1c31/src/core/ComponentModel/Permission/HistoryPermissionAttribute.cs)*
+* **Source:** *[HistoryPermissionAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Permission/HistoryPermissionAttribute.cs)*

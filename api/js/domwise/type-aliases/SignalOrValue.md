@@ -4,7 +4,7 @@
 
 > **SignalOrValue**\<`T`\> = `T` \| [`SignalLike`](../interfaces/SignalLike.md)\<`T`\>
 
-Defined in: [types/basic-types.d.ts:119](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts#L119)
+Defined in: [types/basic-types.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/types/basic-types.d.ts)
 
 A value or a signal-like value that can be used interchangeably.
 

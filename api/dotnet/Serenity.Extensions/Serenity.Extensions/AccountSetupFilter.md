@@ -22,4 +22,4 @@ public class AccountSetupFilter : IAuthorizationFilter
 
 ## See Also
 
-* **Source:** *[AccountSetupFilter.cs](https://github.com/serenity-is/Serenity/blob/8ad49c747ce6a6ca1e102a2174d789b1205126ed/common-features/src/extensions/Modules/AccountSetup/AccountSetupFilter.cs)*
+* **Source:** *[AccountSetupFilter.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSetup/AccountSetupFilter.cs)*

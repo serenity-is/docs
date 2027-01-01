@@ -13,4 +13,4 @@ All save behaviors should implement either [`ISaveBehaviorSync`](./ISaveBehavior
 
 ## See Also
 
-* **Source:** *[ISaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/04ac3ea58a41048bed911555c87969edcf6ea031/src/services/RequestHandlers/Save/ISaveBehavior.cs)*
+* **Source:** *[ISaveBehavior.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/RequestHandlers/Save/ISaveBehavior.cs)*

@@ -4,7 +4,7 @@
 
 > **SegmentedOption**(`name`, `item`, `checked?`, `onChange?`): \[`HTMLInputElement`, `HTMLLabelElement`\]
 
-Defined in: [src/ui/widgets/segmented.tsx:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/segmented.tsx#L75)
+Defined in: [src/ui/widgets/segmented.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/segmented.tsx)
 
 Creates one item of a [Segmented](Segmented.md) control: a radio button that is not seen, and its label, which looks like a
 button. It is for the ones that build the group themselves, like the RadioButtonEditor.

@@ -4,6 +4,6 @@
 
 > **ComponentChildren** = [`ComponentChild`](ComponentChild.md)[] \| [`ComponentChild`](ComponentChild.md)
 
-Defined in: [../domwise/dist/index.d.ts:2592](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts#L2592)
+Defined in: [../domwise/dist/index.d.ts](https://github.com/serenity-is/serenity/blob/master/packages/domwise/dist/index.d.ts)
 
 The children of a JSX element: a single child or an array of children.

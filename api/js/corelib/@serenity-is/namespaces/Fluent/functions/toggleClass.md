@@ -4,7 +4,7 @@
 
 > **toggleClass**(`element`, `value`, `add?`): `void`
 
-Defined in: [src/base/fluent.ts:757](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts#L757)
+Defined in: [src/base/fluent.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/fluent.ts)
 
 Toggles one or more classes on the element.
 

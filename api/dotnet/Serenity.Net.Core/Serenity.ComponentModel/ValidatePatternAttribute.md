@@ -35,4 +35,4 @@ public class ValidatePatternAttribute : RegularExpressionAttribute, IClientValid
 
 * interface [IClientValidationRule](./IClientValidationRule.md)
 * interface [IHasTextKey](../Serenity.Services/IHasTextKey.md)
-* **Source:** *[ValidatePatternAttribute.cs](https://github.com/serenity-is/Serenity/blob/b1dab073ad31646cd015787ead45f6004717e72a/src/core/ComponentModel/Validation/ValidatePatternAttribute.cs)*
+* **Source:** *[ValidatePatternAttribute.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/Validation/ValidatePatternAttribute.cs)*

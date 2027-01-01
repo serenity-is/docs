@@ -22,4 +22,4 @@ public enum AccountSessionEndReason
 
 ## See Also
 
-* **Source:** *[AccountSessionEndReason.cs](https://github.com/serenity-is/Serenity/blob/7c0f582cf36afe8ab94e273aec530b82444aa3c6/common-features/src/extensions/Modules/AccountSessions/AccountSessionEndReason.cs)*
+* **Source:** *[AccountSessionEndReason.cs](https://github.com/serenity-is/Serenity/blob/master/common-features/src/extensions/Modules/AccountSessions/AccountSessionEndReason.cs)*

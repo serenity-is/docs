@@ -21,4 +21,4 @@ public class PhysicalDiskUploadFileSystem : PhysicalFileSystem, IDiskUploadFileS
 
 * class [PhysicalFileSystem](../../Serenity.Net.Core/Serenity/PhysicalFileSystem.md)
 * interface [IDiskUploadFileSystem](./IDiskUploadFileSystem.md)
-* **Source:** *[PhysicalDiskUploadFileSystem.cs](https://github.com/serenity-is/Serenity/blob/1dcac6a61d3cbfdc540603aad856485e83013e86/src/services/Upload/PhysicalDiskUploadFileSystem.cs)*
+* **Source:** *[PhysicalDiskUploadFileSystem.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Upload/PhysicalDiskUploadFileSystem.cs)*

@@ -26,4 +26,4 @@ public class PropertyInfoSource : IPropertySource
 ## See Also
 
 * interface [IPropertySource](./IPropertySource.md)
-* **Source:** *[PropertyInfoSource.cs](https://github.com/serenity-is/Serenity/blob/a75b99310ca194a360f1da1b131f539fd279c957/src/services/Entity/PropertyGrid/PropertyInfoSource.cs)*
+* **Source:** *[PropertyInfoSource.cs](https://github.com/serenity-is/Serenity/blob/master/src/services/Entity/PropertyGrid/PropertyInfoSource.cs)*

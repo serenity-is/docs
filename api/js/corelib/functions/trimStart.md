@@ -4,7 +4,7 @@
 
 > **trimStart**(`s`): `any`
 
-Defined in: [src/compat/strings-compat.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts#L85)
+Defined in: [src/compat/strings-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/strings-compat.ts)
 
 Removes leading whitespace from a string.
 

@@ -18,4 +18,4 @@ public enum BasePropertyPosition
 ## See Also
 
 * class [BasePropertyOrderAttribute](./BasePropertyOrderAttribute.md)
-* **Source:** *[BasePropertyPosition.cs](https://github.com/serenity-is/Serenity/blob/99f11d8c2de6e1c3f73119b9a1b641e132f84e8d/src/core/ComponentModel/PropertyGrid/BasePropertyPosition.cs)*
+* **Source:** *[BasePropertyPosition.cs](https://github.com/serenity-is/Serenity/blob/master/src/core/ComponentModel/PropertyGrid/BasePropertyPosition.cs)*

@@ -2,7 +2,7 @@
 
 # Class: Toolbar\<P\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:830](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L830)
+Defined in: [src/ui/widgets/toolbar.tsx](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx)
 
 A widget that renders a horizontal toolbar of buttons, supporting separators,
 hotkeys and dynamic visibility/disabled state.
@@ -24,8 +24,6 @@ Widget props type, constrained to [ToolbarOptions](../interfaces/ToolbarOptions.
 ### Constructor
 
 > **new Toolbar**\<`P`\>(`props`): `Toolbar`\<`P`\>
-
-Defined in: [src/ui/widgets/widget.ts:157](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L157)
 
 Creates a widget bound to the given props, resolving the DOM node,
 associating the widget with it and rendering its contents.
@@ -52,8 +50,6 @@ The widget props, including the target element.
 
 > `readonly` **domNode**: `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:98](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L98)
-
 The DOM node this widget is bound to.
 
 #### Inherited from
@@ -65,8 +61,6 @@ The DOM node this widget is bound to.
 ### idPrefix
 
 > `readonly` **idPrefix**: `string`
-
-Defined in: [src/ui/widgets/widget.ts:96](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L96)
 
 The id prefix used for this widget's child element ids.
 
@@ -80,8 +74,6 @@ The id prefix used for this widget's child element ids.
 
 > `protected` **mouseTrap**: `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:972](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L972)
-
 The Mousetrap instance used for hotkey bindings, if any.
 
 ***
@@ -90,8 +82,6 @@ The Mousetrap instance used for hotkey bindings, if any.
 
 > `protected` **movedButtons**: `HTMLElement`[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:875](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L875)
-
 The buttons the buttonElement callback placed outside the toolbar.
 
 ***
@@ -99,8 +89,6 @@ The buttons the buttonElement callback placed outside the toolbar.
 ### options
 
 > `protected` `readonly` **options**: [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
-
-Defined in: [src/ui/widgets/widget.ts:92](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L92)
 
 The widget's options/props.
 
@@ -114,8 +102,6 @@ The widget's options/props.
 
 > `readonly` **uniqueName**: `string`
 
-Defined in: [src/ui/widgets/widget.ts:94](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L94)
-
 A unique name for this widget instance, used for event namespacing.
 
 #### Inherited from
@@ -128,8 +114,6 @@ A unique name for this widget instance, used for event namespacing.
 
 > `static` **\[typeInfo\]**: [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`"Serenity."`\>
 
-Defined in: [src/ui/widgets/toolbar.tsx:833](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L833)
-
 #### Overrides
 
 [`Widget`](Widget.md).[`[typeInfo]`](Widget.md#typeinfo)
@@ -139,8 +123,6 @@ Defined in: [src/ui/widgets/toolbar.tsx:833](https://github.com/serenity-is/sere
 ### defaultDeferInit
 
 > `static` **defaultDeferInit**: `boolean` = `false`
-
-Defined in: [src/ui/widgets/widget.ts:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L106)
 
 Whether the classes that neither have a DeferInitAttribute (see Attributes.deferInit) nor override
 [deferredInit](#deferredinit), nor have a base class that says `true` or `false`, defer their initialization; false by
@@ -157,8 +139,6 @@ initialization turns it on in its script init, before any widget is created.
 
 > `readonly` `static` **isComponent**: `true` = `true`
 
-Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L530)
-
 #### Inherited from
 
 [`Widget`](Widget.md).[`isComponent`](Widget.md#iscomponent)
@@ -170,8 +150,6 @@ Defined in: [src/ui/widgets/widget.ts:530](https://github.com/serenity-is/sereni
 #### Get Signature
 
 > **get** **element**(): [`Fluent`](../interfaces/Fluent.md)
-
-Defined in: [src/ui/widgets/widget.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L216)
 
 Returns a Fluent(this.domNode) object
 
@@ -190,8 +168,6 @@ Returns a Fluent(this.domNode) object
 #### Get Signature
 
 > **get** `protected` **initialized**(): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:137](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L137)
 
 Whether the widget is initialized: always for one that initializes in its constructor, and for one that
 defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once its [deferredInit](#deferredinit) is done.
@@ -212,8 +188,6 @@ defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)), once
 
 > **get** **props**(): [`WidgetProps`](../type-aliases/WidgetProps.md)\<`P`\>
 
-Defined in: [src/ui/widgets/widget.ts:503](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L503)
-
 Returns the widget's props/options.
 
 ##### Returns
@@ -232,8 +206,6 @@ Returns the widget's props/options.
 
 > **get** `protected` **usesDeferredInit**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:129](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L129)
-
 Whether this widget defers its initialization, see [isDeferredInit](Widget.md#isdeferredinit).
 
 ##### Returns
@@ -249,8 +221,6 @@ Whether this widget defers its initialization, see [isDeferredInit](Widget.md#is
 ### addCssClass()
 
 > `protected` **addCssClass**(): `void`
-
-Defined in: [src/ui/widgets/widget.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L223)
 
 Adds the widget's CSS class to its DOM node.
 
@@ -269,8 +239,6 @@ Adds the widget's CSS class to its DOM node.
 #### Call Signature
 
 > **addValidationRule**(`rule`, `uniqueName?`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:267](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L267)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -301,8 +269,6 @@ A unique name for the rule, or the rule function when
 #### Call Signature
 
 > **addValidationRule**(`uniqueName`, `rule`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:268](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L268)
 
 Adds a validation rule to the widget's DOM node.
 
@@ -336,8 +302,6 @@ The validation rule function, or a unique name when the
 
 > `protected` **afterRender**(`callback`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:359](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L359)
-
 Queues a callback to run after the widget's contents are rendered.
 
 #### Parameters
@@ -361,8 +325,6 @@ The callback to run after rendering.
 ### byId()
 
 > `protected` **byId**\<`TElement`\>(`id`): [`Fluent`](../interfaces/Fluent.md)\<`TElement`\>
-
-Defined in: [src/ui/widgets/widget.ts:279](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L279)
 
 Finds a child element by its prefix-relative id.
 
@@ -396,8 +358,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching element.
 
 > **change**(`handler`): `void`
 
-Defined in: [src/ui/widgets/widget.ts:310](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L310)
-
 Registers a `change` handler on the widget's DOM node.
 
 #### Parameters
@@ -421,8 +381,6 @@ The change event handler.
 ### changeSelect2()
 
 > **changeSelect2**(`handler`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:319](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L319)
 
 Registers a `change` handler that ignores changes originating from
 combobox setting values.
@@ -449,8 +407,6 @@ The change event handler.
 
 > **clickHotkeyButton**(`key`): [`ToolButton`](../interfaces/ToolButton.md)
 
-Defined in: [src/ui/widgets/toolbar.tsx:1283](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1283)
-
 Clicks the button that a hotkey is for, as when the key is pressed, see [getHotkeyButton](#gethotkeybutton).
 
 #### Parameters
@@ -472,8 +428,6 @@ The button that is clicked, or null when there is none.
 ### createButton()
 
 > **createButton**(`container`, `tb`): `HTMLElement`
-
-Defined in: [src/ui/widgets/toolbar.tsx:981](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L981)
 
 Creates a button in the given container, handling separators and hotkeys. The buttonElement callback of the
 options may place the button somewhere else.
@@ -504,8 +458,6 @@ The created button element.
 
 > `protected` **deferredInit**(): `void` \| `PromiseLike`\<`void`\>
 
-Defined in: [src/ui/widgets/widget.ts:440](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L440)
-
 Does the initialization of a widget that defers it (see [isDeferredInit](Widget.md#isdeferredinit)), once, when [init](#init) or
 [initAsync](#initasync) is called after all its constructors are done. The base classes initialize what their
 constructors would, e.g. the contents, the form or the columns, and a subclass does the work its constructor
@@ -526,8 +478,6 @@ so a widget that is made and inited has its contents.
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:915](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L915)
-
 Destroys the toolbar, removing click handlers and hotkey bindings, and the buttons placed outside it.
 
 #### Returns
@@ -543,8 +493,6 @@ Destroys the toolbar, removing click handlers and hotkey bindings, and the butto
 ### findButton()
 
 > **findButton**(`className`): [`Fluent`](../interfaces/Fluent.md)\<`HTMLElement`\>
-
-Defined in: [src/ui/widgets/toolbar.tsx:1322](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1322)
 
 Finds a button by its CSS class name.
 
@@ -567,8 +515,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the matching button element.
 ### findById()
 
 > `protected` **findById**\<`TElement`\>(`id`): `TElement`
-
-Defined in: [src/ui/widgets/widget.ts:291](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L291)
 
 Finds a child element by its prefix-relative id.
 
@@ -602,8 +548,6 @@ The matching element, or null if not found.
 
 > `protected` **getActionElements**(): `HTMLElement`[]
 
-Defined in: [src/ui/widgets/toolbar.tsx:897](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L897)
-
 Returns the buttons of the toolbar and the items of their menus, which are the elements that are hidden,
 disabled and updated by their actions.
 
@@ -616,8 +560,6 @@ disabled and updated by their actions.
 ### getActionValue()
 
 > **getActionValue**(`action`): `string`
-
-Defined in: [src/ui/widgets/toolbar.tsx:1427](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1427)
 
 Returns the value of the segment that is on in the `segmented` control with the given action.
 
@@ -639,8 +581,6 @@ The action of the control.
 
 > `protected` **getAvailableWidth**(): `number`
 
-Defined in: [src/ui/widgets/toolbar.tsx:1170](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1170)
-
 The width the buttons that are `inActionsMenu` below a width are compared with, which is the one of the toolbar.
 
 #### Returns
@@ -652,8 +592,6 @@ The width the buttons that are `inActionsMenu` below a width are compared with, 
 ### getButtonElements()
 
 > `protected` **getButtonElements**(`selector`): `HTMLElement`[]
-
-Defined in: [src/ui/widgets/toolbar.tsx:906](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L906)
 
 Returns the buttons of the toolbar, including the ones placed outside it by the buttonElement callback.
 
@@ -673,8 +611,6 @@ Returns the buttons of the toolbar, including the ones placed outside it by the 
 
 > `protected` **getCssClass**(): `string`
 
-Defined in: [src/ui/widgets/widget.ts:231](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L231)
-
 Returns the CSS class(es) applied to the widget's DOM node.
 
 #### Returns
@@ -692,8 +628,6 @@ The space-separated CSS class string.
 ### getCustomAttribute()
 
 > `protected` **getCustomAttribute**\<`TAttr`\>(`attrType`, `inherit`): `TAttr`
-
-Defined in: [src/ui/widgets/widget.ts:351](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L351)
 
 Returns a custom attribute applied to the widget's type.
 
@@ -733,8 +667,6 @@ The matching attribute, or null.
 
 > **getGridField**(): [`Fluent`](../interfaces/Fluent.md)
 
-Defined in: [src/ui/widgets/widget.ts:302](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L302)
-
 Returns the closest `.field` element containing the widget's DOM node.
 
 #### Returns
@@ -752,8 +684,6 @@ A [Fluent](../functions/Fluent.md) wrapper for the grid field.
 ### getHotkeyButton()
 
 > **getHotkeyButton**(`key`): [`ToolButton`](../interfaces/ToolButton.md)
-
-Defined in: [src/ui/widgets/toolbar.tsx:1295](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1295)
 
 Returns the button that a hotkey is for now: of the buttons that have it, the first one that is shown, itself or as
 an item of a menu.
@@ -778,8 +708,6 @@ The button, or null when there is none.
 
 > **init**(): `this`
 
-Defined in: [src/ui/widgets/widget.ts:375](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L375)
-
 Initializes the widget: one that defers its initialization (see [isDeferredInit](Widget.md#isdeferredinit)) starts it, and it may end
 later, see [initAsync](#initasync); others are initialized by their constructors already.
 
@@ -798,8 +726,6 @@ This widget instance.
 ### initAsync()
 
 > **initAsync**(): `Promise`\<`Toolbar`\<`P`\>\>
-
-Defined in: [src/ui/widgets/widget.ts:388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L388)
 
 Initializes the widget once and waits until it is initialized: one that defers its initialization (see
 [isDeferredInit](Widget.md#isdeferredinit)) runs its [deferredInit](#deferredinit), the first time it is called; others are initialized by their
@@ -821,8 +747,6 @@ A promise of this widget, which is rejected when its initialization fails.
 
 > `protected` **initNow**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:146](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L146)
-
 Starts the initialization of a widget that defers it, if it hasn't started, and tells whether it is
 initialized now, e.g. as it had nothing to wait for. A method that needs the widget initialized waits for
 [initAsync](#initasync) when it is not, e.g. `if (!this.initNow()) return void this.initAsync().then(...)`.
@@ -841,8 +765,6 @@ initialized now, e.g. as it had nothing to wait for. A method that needs the wid
 
 > **internalRenderContents**(): `void`
 
-Defined in: [src/ui/widgets/widget.ts:462](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L462)
-
 Renders the widget's contents and runs any queued after-render callbacks.
 
 #### Returns
@@ -858,8 +780,6 @@ Renders the widget's contents and runs any queued after-render callbacks.
 ### isActionDisabled()
 
 > **isActionDisabled**(`action`, `reason?`): `boolean`
-
-Defined in: [src/ui/widgets/toolbar.tsx:1398](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1398)
 
 Whether the action is disabled by [setActionDisabled](#setactiondisabled), for any reason or without one. It does not
 tell whether a button with the action is enabled, as its own `disabled` may disable it too.
@@ -888,8 +808,6 @@ If passed, whether it is disabled for this reason.
 
 > **isActionHidden**(`action`, `reason?`): `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:1388](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1388)
-
 Whether the action is hidden by [setActionHidden](#setactionhidden), for any reason or without one. It does not tell
 whether a button with the action is shown, as its own `visible` may hide it too.
 
@@ -917,8 +835,6 @@ If passed, whether it is hidden for this reason.
 
 > **isActionPressed**(`action`): `boolean`
 
-Defined in: [src/ui/widgets/toolbar.tsx:1406](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1406)
-
 Whether the toggle button with the given action is pressed, or the switch with it is on.
 
 #### Parameters
@@ -939,8 +855,6 @@ The action of the button.
 
 > `protected` **legacyTemplateRender**(): `boolean`
 
-Defined in: [src/ui/widgets/widget.ts:487](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L487)
-
 Renders the widget from a legacy `getTemplate` string, if defined.
 
 #### Returns
@@ -958,8 +872,6 @@ True if a legacy template was rendered.
 ### render()
 
 > **render**(): `any`
-
-Defined in: [src/ui/widgets/widget.ts:449](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L449)
 
 Returns the main element for this widget or the document fragment.
 As widgets may get their elements from props unlike regular JSX widgets, 
@@ -979,8 +891,6 @@ this method should not be overridden. Override renderContents() instead.
 
 > `protected` **renderContents**(): `any`
 
-Defined in: [src/ui/widgets/toolbar.tsx:839](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L839)
-
 Renders the toolbar contents, creating button groups and buttons.
 
 #### Returns
@@ -998,8 +908,6 @@ The rendered tool group element.
 ### setActionDisabled()
 
 > **setActionDisabled**(`action`, `disabled`, `reason?`): `void`
-
-Defined in: [src/ui/widgets/toolbar.tsx:1378](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1378)
 
 Disables or enables the buttons with the given action, see `ToolButton.action`, instead of toggling their
 `disabled` class. Without a reason, it replaces the `disabled` of the buttons: true disables them, false
@@ -1035,8 +943,6 @@ What disables them, so that it can be undone on its own while the others still a
 ### setActionHidden()
 
 > **setActionHidden**(`action`, `hidden`, `reason?`): `void`
-
-Defined in: [src/ui/widgets/toolbar.tsx:1365](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1365)
 
 Hides or shows the buttons with the given action, see `ToolButton.action`, instead of toggling the buttons
 themselves, so that the ones that do it don't undo each other: the `updateInterface` of a grid or dialog, the
@@ -1081,8 +987,6 @@ What hides them, so that it can be undone on its own while the others still appl
 
 > **setActionPressed**(`action`, `pressed`): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:1418](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1418)
-
 Presses or releases the toggle button with the given action, or turns the switch with it on or off, without
 calling its `onToggle`. It is for a button that keeps its state itself; one whose `pressed` or `checked` is a
 function shows what the function returns again.
@@ -1111,8 +1015,6 @@ Whether it is pressed, or on.
 
 > **setActionValue**(`action`, `value`): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:1438](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1438)
-
 Chooses a segment of the `segmented` control with the given action, without calling its `onChange`. It is for a
 control that keeps what is chosen itself; one whose `value` is a function shows what the function returns again.
 
@@ -1140,8 +1042,6 @@ The value of the segment.
 
 > **setHotkeyContext**(`context`): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:959](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L959)
-
 Changes the element that the hotkeys of the buttons work in, see `ToolbarOptions.hotkeyContext`, e.g. to the modal
 or the panel of a dialog, which is created after its toolbar.
 
@@ -1162,8 +1062,6 @@ The element.
 ### syncOrAsyncThen()
 
 > `protected` **syncOrAsyncThen**\<`T`\>(`syncMethod`, `asyncMethod`, `then`): `void`
-
-Defined in: [src/ui/widgets/widget.ts:514](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L514)
 
 Runs a method synchronously or asynchronously depending on the widget's
 `useAsync` flag, then invokes a continuation.
@@ -1208,8 +1106,6 @@ The continuation invoked with the result.
 
 > **updateActionsMenu**(): `void`
 
-Defined in: [src/ui/widgets/toolbar.tsx:1178](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1178)
-
 Moves the buttons that are `inActionsMenu` below a width into the actions menu, or out of it, by the width of
 the toolbar now. The toolbar calls it when its size changes.
 
@@ -1222,8 +1118,6 @@ the toolbar now. The toolbar calls it when its size changes.
 ### updateInterface()
 
 > **updateInterface**(`actions?`): `void`
-
-Defined in: [src/ui/widgets/toolbar.tsx:1338](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/toolbar.tsx#L1338)
 
 Triggers an `updateInterface` event on all buttons so dynamic
 visibility/disabled functions are re-evaluated, and then hides and disables the ones whose action is hidden or
@@ -1247,8 +1141,6 @@ Only updates the buttons of these actions, e.g. when what the others depend on d
 
 > `protected` **useIdPrefix**(): [`IdPrefixType`](../type-aliases/IdPrefixType.md)
 
-Defined in: [src/ui/widgets/widget.ts:525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L525)
-
 Returns an id prefix helper for resolving child element ids.
 
 #### Returns
@@ -1266,8 +1158,6 @@ An [IdPrefixType](../type-aliases/IdPrefixType.md) proxy for this widget's id pr
 ### create()
 
 > `static` **create**\<`TWidget`, `P`\>(`params`): `TWidget`
-
-Defined in: [src/ui/widgets/widget.ts:333](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L333)
 
 Creates a widget instance from the given params, appending its element to
 the container and invoking the init/init callbacks.
@@ -1306,8 +1196,6 @@ The created widget instance.
 
 > `static` **createDefaultElement**(): `HTMLElement`
 
-Defined in: [src/ui/widgets/widget.ts:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L209)
-
 Creates the default DOM element for a widget.
 
 #### Returns
@@ -1325,8 +1213,6 @@ A new `div` element.
 ### getWidgetName()
 
 > `static` **getWidgetName**(`type`): `string`
-
-Defined in: [src/ui/widgets/widget.ts:256](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L256)
 
 Returns the widget name for a type, used for association and unique names.
 
@@ -1353,8 +1239,6 @@ The widget name.
 ### isDeferredInit()
 
 > `static` **isDeferredInit**(`type`, `requested?`): `boolean`
-
-Defined in: [src/ui/widgets/widget.ts:118](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L118)
 
 Gets whether a widget of a type defers its initialization to [deferredInit](#deferredinit), which [init](#init) or
 [initAsync](#initasync) runs once all the constructors are done, and which may wait. It is as the DeferInitAttribute
@@ -1390,8 +1274,6 @@ only for a class whose own attribute says `"optional"`.
 ### registerClass()
 
 > `protected` `static` **registerClass**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`ClassTypeInfo`](../type-aliases/ClassTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L538)
 
 Registers this type as a class with the given type name.
 
@@ -1430,8 +1312,6 @@ The class type info.
 ### registerEditor()
 
 > `protected` `static` **registerEditor**\<`TypeName`\>(`typeName`, `intfAndAttr?`): [`EditorTypeInfo`](../type-aliases/EditorTypeInfo.md)\<`TypeName`\>
-
-Defined in: [src/ui/widgets/widget.ts:553](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/widgets/widget.ts#L553)
 
 Registers this type as an editor with the given type name.
 

@@ -4,7 +4,7 @@
 
 > **getColumnsAsync**(`key`): `Promise`\<[`PropertyItem`](../interfaces/PropertyItem.md)[]\>
 
-Defined in: [src/compat/scriptdata-compat.ts:114](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts#L114)
+Defined in: [src/compat/scriptdata-compat.ts](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/compat/scriptdata-compat.ts)
 
 Asynchronously retrieves column metadata for a row/form key.
 

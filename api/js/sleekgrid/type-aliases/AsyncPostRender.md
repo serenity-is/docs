@@ -4,7 +4,7 @@
 
 > **AsyncPostRender**\<`TItem`\> = (`cellNode`, `row`, `item`, `column`, `reRender`) => `void`
 
-Defined in: [src/core/formatting.ts:152](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts#L152)
+Defined in: [src/core/formatting.ts](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/formatting.ts)
 
 Callback invoked asynchronously after a cell node has been rendered and attached.
 

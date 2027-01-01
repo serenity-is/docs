@@ -91,7 +91,9 @@ FloatCellEdit.format = (value, places) => formatNumber(value, places != null ? "
 
 `EditorLock` ensures only one edit is active at a time. It prevents concurrent edits and validation races — the grid queries the lock before navigating, sorting, or scrolling while an edit is open.
 
-The grid uses the global `GlobalEditorLock` by default. You can access it via `grid.getEditorLock()`.
+Each `DataGrid` has a lock of its own, so a click in another grid doesn't end the edit. You can access it via `grid.sleekGrid.getEditorLock()`. To share
+one, e.g. between the grids of a dialog, return it from `DataGrid.defaultOptions.editorLock`, or set the `editorLock` option in `getSlickOptions`. A
+`SleekGrid` that you create yourself uses the global `GlobalEditorLock` by default.
 
 Key methods:
 

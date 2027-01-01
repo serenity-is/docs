@@ -419,7 +419,11 @@ A [MyAccountLink](../api/dotnet/Serenity.Extensions/Serenity.Extensions/MyAccoun
 icon, a URL and an optional state (e.g. whether two-factor authentication is on, or required and not set up). Without a URL it
 only shows its texts, e.g. for a password that can't be changed here. StartSharp adds
 the links of the two-factor authentication (`AddTwoFactorAuth()`) and of the external logins
-(`AddExternalAuthentication()`), and lists the user's own recent activity on the page.
+(`AddExternalAuthentication()`). The page also has:
+
+- **Preferences**, with the format of dates and numbers, and a button that opens the
+  [notification settings](../startsharp/features/notifications.md#preferences). `~/Account/MyAccount#notifications` opens them directly.
+- **Sessions**, with a button that opens the user's own recent activity.
 
 ## See Also
 

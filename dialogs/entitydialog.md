@@ -204,7 +204,8 @@ bar of a dialog, set the `inActionsMenu` of its button (`CommonActionKeys.Clone`
 button in the footer with `placement: "footer"`. In the Pro theme, header buttons move into the actions menu on a
 narrow title bar unless `inActionsMenu: false` is set. A footer save button shows a hotkey hint when Mousetrap is
 available. It prefers Ctrl+S (Command+S on a Mac), or uses the button's first hotkey if it has no Ctrl+S.
-`getSaveHotkeyHint(hotkey)` can change or remove the hint. It is hidden when saving is unavailable or the
+`getSaveHotkeyHint(hotkey)` can change or remove the hint. By default, the hint has the Save & Keep Open button in it; with a hint of
+your own, that is a normal button of the footer. The hint is hidden when saving is unavailable or the
 unsaved-changes message is shown, and by the Pro theme on narrow or touch screens.
 
 ### Unsaved Changes Guard

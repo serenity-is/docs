@@ -157,12 +157,14 @@ Some options are set globally (in a script init file) or in `getSlickOptions()`:
   can still resize such a column narrower. `setColumnBaseWidth(column, width)` sets the width fitting starts from for
   a column, also when that width is the one the last fitting gave; call `columnsResized` of the grid after setting
   widths. In a Pro.Extensions grid, `AutoColumnWidthMixin.measureColumn(column)` returns the width a column's contents
-  need, e.g. for its `minFitWidth`. With limits, each
+  need, e.g. for its `minFitWidth`. The filter and menu buttons of the headers don't count while they are only shown on
+  hover, unless the `ignoreHoverButtons` option of the mixin is `false`. With limits, each
   fitting starts from the width a column had before it (`getColumnBaseWidth(column)`), a resized column keeps its width
   while the others fit around it, and the header menu of the Pro grids has a *Fit Columns to View* toggle (the `fitColumns`
   option of `HeaderMenuPlugin`), whose choice is saved with the settings of the grid. StartSharp sets
   `gridDefaults.forceFitLimits` for the whole site in `script-init/sleekgrid-init.ts`; a grid that must be exactly as
   wide as its place, e.g. an editor in a dialog, sets `forceFitLimits = "none"` to fit the classic way.
+  See [Which Columns Shrink and Grow First](#which-columns-shrink-and-grow-first) for the order.
 
 ```ts
 protected override getSlickOptions() {
@@ -183,6 +185,44 @@ protected override getSlickOptions() {
 ```ts
 DataGrid.defaultOptions.editLinks = "primary";
 ```
+
+### Which Columns Shrink and Grow First
+
+With `forceFitLimits`, the columns change in turns, so that a long text gives way before a date is cut:
+
+- *Flexible* columns, the texts, shrink first. The widest ones go down to a common width, so the short ones stay as they are
+  while the long ones have room to give. Then the ones whose width is set in code shrink, down to `minExplicitRatio`.
+- *Rigid* columns, which are dates, numbers, check boxes and enums, shrink last, and not below what their values need.
+- To fill a wide grid, the flexible columns grow first, up to `maxRatio`, and then the rigid ones, up to `maxRigidRatio`.
+
+If the columns still don't fit, the grid scrolls. Use the `Width` attribute for a column that should behave differently:
+
+```csharp
+[Width(200, Fit = ColumnFit.Flexible)]  // shrinks with the other texts, though its width is set
+public string? Notes { get; set; }
+
+[Width(0, Fit = ColumnFit.Rigid)]       // 0 keeps the default width
+public string? ProductCode { get; set; }
+
+[Width(300, MinRatio = 0.5, MaxRatio = 4)]  // its own limits, instead of the ones of the grid
+public string? Description { get; set; }
+```
+
+The ratios of a column are for the width that is set with them, also after the column is auto sized. `Description` above shrinks down to 150px
+and grows up to 1200px, whatever its contents are. With `Width(0, ...)`, they are for its current width. The ratios of the grid always are.
+
+`ColumnFit.Manual` keeps the width of the column, also when the columns are sized automatically, but users can still resize it, unlike with `[FixedWidth]`.
+It also works in a grid without `forceFitLimits`, while the other options and the ratios need it.
+
+A `Min` or `Max` also wins over the limits of the grid: a column with `[Width(200, Min = 50, Max = 800)]` can shrink down to
+50px and grow up to 800px. If the column has a ratio of its own too, the stricter of the two applies. Users can't resize a column beyond its `Min` and `Max` either, while the ratios are only for fitting.
+
+For columns defined in TypeScript, set `fit` (`"flexible"`, `"rigid"` or `"manual"`), `minFitRatio` and `maxFitRatio`. Set
+`explicitWidth` to the same value as `width` to have it treated like a `Width` attribute, and `minWidthSet` to `true` for a
+`minWidth` that should be used like its `Min`.
+
+In StartSharp, `AutoColumnWidthMixin` measures the rigid columns once when the rows are loaded, as their default widths may be
+less than they need. Set its `measureRigidColumns` option to `false` to turn that off.
 
 ## Refreshing the Grid
 

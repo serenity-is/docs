@@ -58,8 +58,8 @@ read permission of its own, users without it see the ID instead of the name.
 
 ## Preferences
 
-Users choose what they get, and how, in the **Notification settings** of their My Account page. The gear in the panel opens
-it.
+Users choose what they get, and how, in the **Notification settings**, which a button in the *Preferences* of their My Account page
+opens. The gear in the panel opens them, too.
 
 ![The notification settings of the My Account page, with a switch for the application and one for email](img/notification-settings.png)
 

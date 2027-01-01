@@ -151,7 +151,7 @@ Each language has these settings:
 | Language | The code of the language, e.g. `de` or `pt-BR`. |
 | Name | The name in the language menu. |
 | Fallback language | The language to show when a text has no translation. When empty, `pt-BR` falls back to `pt`, and every language falls back to the base language last. |
-| Formats | The culture of the dates and numbers, e.g. `en-GB` for English with British dates. When empty, it is the usual one for the language, e.g. `en-US` for `en`. |
+| Formats | The culture of the dates and numbers, e.g. `en-GB` for English with British dates. When empty, it is the one of the user's browser or the usual one, see [Date and Number Formats](#date-and-number-formats). |
 | On / Off | Users can choose a language only while it is on. You can translate one that is off, and turn it on when it is ready. |
 
 - *Translate* opens the Translations page for the language.
@@ -165,9 +165,10 @@ You can't delete the default language or the base language, or turn the default 
 
 The first one of these that is on:
 
-1. The language the user chose in the menu. It is kept in the `LanguagePreference` cookie.
-2. The languages of the browser, in their order. A browser that asks for `de-AT` gets `de` if there is no `de-AT`.
-3. The default language, then the base language of the settings:
+1. The language the signed-in user chose in the menu. It is kept in the preferences of the user, so it is the same in every browser.
+2. The language chosen in this browser, e.g. in the menu of the login page. It is kept in the `LanguagePreference` cookie.
+3. The languages of the browser, in their order. A browser that asks for `de-AT` gets `de` if there is no `de-AT`.
+4. The default language, then the base language of the settings:
 
 ```json
 "Localization": {
@@ -178,6 +179,74 @@ The first one of these that is on:
 
 The base language is the one that the texts in your code are written in, see
 [The Base Language](../../framework/localization.md#the-base-language). These two can't be changed on the page.
+
+After signing in, the language of the user comes before one that was just chosen on the login page. A user who has not chosen one yet gets
+the one of the cookie as theirs when they sign in. The cookie then follows the choice of the user, so the login page has the same language after
+signing out. If another user signs in with the same browser, the choice of the one before isn't taken for theirs; the `LanguageOwner` cookie, which
+has no names in it, tells whose choice it was.
+
+An administrator who [signs in as a user](login-as-user.md) keeps their own language, and doesn't change the one of the user.
+
+The choices of the users need this line in `Startup.cs`, after `UseAuthentication`, and after `UseOpenIdServer` if your project has it, so that
+requests with a token have the language of their user too. Without it, only the cookies are used:
+
+```cs
+app.UseAuthentication();
+#if (OpenIddict)
+UseOpenIdServer(app);
+#endif
+app.UseLanguagePreferences();
+```
+
+### Date and Number Formats
+
+The first one of these is used:
+
+1. The *Date and number format* that the user chose on the My Account page, e.g. for English texts with `31/12/2026`.
+2. The *Formats* of the language on the Languages page.
+3. The region of the browser, if it is of the same language. A browser that asks for `en-GB` gets British dates with the texts of `en`. This is
+   only for languages without a region, so `de-DE` always has the German formats.
+4. The usual one for the language, e.g. `en-US` for `en`.
+
+With a format of another language, the names of the months and days are still in the language of the texts.
+
+Users can choose from the formats of all regions that .NET knows, with the common ones first. To offer only some, set their cultures:
+
+```json
+"Localization": {
+  "Formats": ["en-US", "en-GB", "de-DE"]
+}
+```
+
+The emails of the notifications have the language and the formats that the user chose, or else last used. A PDF has the ones of the page it is made
+from, and a scheduled report the ones of its schedule.
+
+To have the same formats for all users of a language, set its *Formats*, or turn the third one off for all languages. Users can still choose another one:
+
+```json
+"Localization": {
+  "UseBrowserRegion": false
+}
+```
+
+### Reading the Language of a User
+
+They are in the `UserPreferences` table with the type `Localization`: `Language` and `Culture`, and `LanguageChosen` and `CultureChosen`, which are `1` when
+the user chose them. Without that, they are the ones the user last used:
+
+```sql
+SELECT u.Username, l.Value AS LanguageId, c.Value AS Culture
+FROM Users u
+LEFT JOIN UserPreferences l ON l.UserId = u.UserId AND l.PreferenceType = 'Localization' AND l.Name = 'Language'
+LEFT JOIN UserPreferences c ON c.UserId = u.UserId AND c.PreferenceType = 'Localization' AND c.Name = 'Culture'
+```
+
+To keep them elsewhere, e.g. in your users table, register your own `IUserLanguageStore` before `AddSiteLocalization`.
+
+### Formats in Your Code
+
+If your code writes a date or number for another system, e.g. in a file or a script, format it with a fixed culture like
+`CultureInfo.InvariantCulture`, as the current one depends on the user.
 
 ## Who Can Use the Pages
 

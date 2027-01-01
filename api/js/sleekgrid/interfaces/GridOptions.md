@@ -2,7 +2,7 @@
 
 # Interface: GridOptions\<TItem\>
 
-Defined in: [src/core/gridoptions.ts:53](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L53)
+Defined in: [src/core/gridoptions.ts:66](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L66)
 
 Configuration options for the SleekGrid component.
 
@@ -20,7 +20,7 @@ The type of items in the grid.
 
 > `optional` **addNewRowCssClass**: `string`
 
-Defined in: [src/core/gridoptions.ts:57](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L57)
+Defined in: [src/core/gridoptions.ts:70](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L70)
 
 CSS class applied to newly added rows for custom styling. Default is `"new-row"`.
 
@@ -30,7 +30,7 @@ CSS class applied to newly added rows for custom styling. Default is `"new-row"`
 
 > `optional` **alwaysAllowHorizontalScroll**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:62](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L62)
+Defined in: [src/core/gridoptions.ts:75](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L75)
 
 Defaults to `false`. If `true`, a horizontal scrollbar is always visible regardless of content width.
 
@@ -40,7 +40,7 @@ Defaults to `false`. If `true`, a horizontal scrollbar is always visible regardl
 
 > `optional` **alwaysShowVerticalScroll**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:67](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L67)
+Defined in: [src/core/gridoptions.ts:80](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L80)
 
 Defaults to `false`. If `true`, a vertical scrollbar is always visible, useful for fixed-height grids or menus.
 
@@ -50,7 +50,7 @@ Defaults to `false`. If `true`, a vertical scrollbar is always visible, useful f
 
 > `optional` **asyncEditorLoadDelay**: `number`
 
-Defined in: [src/core/gridoptions.ts:99](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L99)
+Defined in: [src/core/gridoptions.ts:112](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L112)
 
 Defaults to `100`. Delay in milliseconds before asynchronous loading of editors.
 
@@ -60,7 +60,7 @@ Defaults to `100`. Delay in milliseconds before asynchronous loading of editors.
 
 > `optional` **asyncEditorLoading**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:104](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L104)
+Defined in: [src/core/gridoptions.ts:117](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L117)
 
 Defaults to `false`. If `true`, editors are loaded asynchronously, reducing initial rendering load.
 
@@ -70,7 +70,7 @@ Defaults to `false`. If `true`, editors are loaded asynchronously, reducing init
 
 > `optional` **asyncPostCleanupDelay**: `number`
 
-Defined in: [src/core/gridoptions.ts:109](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L109)
+Defined in: [src/core/gridoptions.ts:122](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L122)
 
 Defaults to `40`. Delay in milliseconds before cleaning up post-rendered elements.
 
@@ -80,7 +80,7 @@ Defaults to `40`. Delay in milliseconds before cleaning up post-rendered element
 
 > `optional` **asyncPostRenderDelay**: `number`
 
-Defined in: [src/core/gridoptions.ts:114](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L114)
+Defined in: [src/core/gridoptions.ts:127](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L127)
 
 Defaults to `-1` which means immediate execution. Delay in milliseconds before starting asynchronous post-rendering.
 
@@ -90,7 +90,7 @@ Defaults to `-1` which means immediate execution. Delay in milliseconds before s
 
 > `optional` **autoEdit**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:119](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L119)
+Defined in: [src/core/gridoptions.ts:132](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L132)
 
 Defaults to `true`. If `true`, automatically opens the cell editor when a cell gains focus.
 
@@ -100,7 +100,7 @@ Defaults to `true`. If `true`, automatically opens the cell editor when a cell g
 
 > `optional` **autoHeight**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:124](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L124)
+Defined in: [src/core/gridoptions.ts:137](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L137)
 
 Defaults to `false`. If `true`, automatically adjusts the grid's height to fit the entire content without scrolling.
 
@@ -110,7 +110,7 @@ Defaults to `false`. If `true`, automatically adjusts the grid's height to fit t
 
 > `optional` **bodyScroller**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:87](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L87)
+Defined in: [src/core/gridoptions.ts:100](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L100)
 
 Defaults to `false`. Experimental: whether the body panes of the grid, the ones of the pinned columns and the
 main one, are inside one element that scrolls them vertically, `div.sg-body-scroller`, so that the browser
@@ -126,7 +126,7 @@ horizontal scrollbar is shown. It is read when the grid is created.
 
 > `optional` **cellFlashingCssClass**: `string`
 
-Defined in: [src/core/gridoptions.ts:129](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L129)
+Defined in: [src/core/gridoptions.ts:142](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L142)
 
 CSS class applied to cells with a flashing effect. Default is `"flashing"`.
 
@@ -136,7 +136,7 @@ CSS class applied to cells with a flashing effect. Default is `"flashing"`.
 
 > `optional` **columns**: [`Column`](Column.md)\<`TItem`\>[]
 
-Defined in: [src/core/gridoptions.ts:139](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L139)
+Defined in: [src/core/gridoptions.ts:152](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L152)
 
 Array of column definitions for the grid.
 
@@ -146,7 +146,7 @@ Array of column definitions for the grid.
 
 > `optional` **createPreHeaderPanel**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:144](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L144)
+Defined in: [src/core/gridoptions.ts:157](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L157)
 
 #### Deprecated
 
@@ -158,7 +158,7 @@ Use showGroupingPanel option instead.
 
 > `optional` **dataItemColumnValueExtractor**: (`item`, `column`) => `void`
 
-Defined in: [src/core/gridoptions.ts:149](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L149)
+Defined in: [src/core/gridoptions.ts:162](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L162)
 
 Function to extract column values from data items, used for custom copy buffer operations. Default is `null`.
 
@@ -182,7 +182,7 @@ Function to extract column values from data items, used for custom copy buffer o
 
 > `optional` **defaultColumnWidth**: `number`
 
-Defined in: [src/core/gridoptions.ts:154](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L154)
+Defined in: [src/core/gridoptions.ts:167](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L167)
 
 Defaults to `80`. Default width of columns in pixels.
 
@@ -192,7 +192,7 @@ Defaults to `80`. Default width of columns in pixels.
 
 > `optional` **defaultFormat**: [`ColumnFormat`](../type-aliases/ColumnFormat.md)\<`TItem`\>
 
-Defined in: [src/core/gridoptions.ts:159](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L159)
+Defined in: [src/core/gridoptions.ts:172](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L172)
 
 Default formatting options for columns. Default is `defaultColumnFormat`.
 
@@ -202,7 +202,7 @@ Default formatting options for columns. Default is `defaultColumnFormat`.
 
 > `optional` **defaultFormatter**: [`CompatFormatter`](../type-aliases/CompatFormatter.md)\<`TItem`\>
 
-Defined in: [src/core/gridoptions.ts:164](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L164)
+Defined in: [src/core/gridoptions.ts:177](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L177)
 
 Default formatter function for cells.
 
@@ -212,7 +212,7 @@ Default formatter function for cells.
 
 > `optional` **editable**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:169](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L169)
+Defined in: [src/core/gridoptions.ts:182](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L182)
 
 Defaults to `false`. If `true`, cells can be edited inline.
 
@@ -222,7 +222,7 @@ Defaults to `false`. If `true`, cells can be edited inline.
 
 > `optional` **editCommandHandler**: (`item`, `column`, `command`) => `void`
 
-Defined in: [src/core/gridoptions.ts:174](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L174)
+Defined in: [src/core/gridoptions.ts:187](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L187)
 
 Function to handle edit commands, useful for implementing custom undo support. Default is `null`.
 
@@ -250,7 +250,7 @@ Function to handle edit commands, useful for implementing custom undo support. D
 
 > `optional` **editorCellNavOnLRKeys**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:179](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L179)
+Defined in: [src/core/gridoptions.ts:192](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L192)
 
 Defaults to `false`. If `true`, enables navigation between cells using left and right arrow keys within the editor.
 
@@ -260,7 +260,7 @@ Defaults to `false`. If `true`, enables navigation between cells using left and 
 
 > `optional` **editorFactory**: [`EditorFactory`](EditorFactory.md)
 
-Defined in: [src/core/gridoptions.ts:184](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L184)
+Defined in: [src/core/gridoptions.ts:197](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L197)
 
 Factory function for creating custom editors. Default is `null`.
 
@@ -270,7 +270,7 @@ Factory function for creating custom editors. Default is `null`.
 
 > `optional` **editorLock**: [`EditorLock`](../classes/EditorLock.md)
 
-Defined in: [src/core/gridoptions.ts:189](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L189)
+Defined in: [src/core/gridoptions.ts:202](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L202)
 
 Global editor lock instance, used for managing concurrent editor access. Default is `GlobalEditorLock`.
 
@@ -280,7 +280,7 @@ Global editor lock instance, used for managing concurrent editor access. Default
 
 > `optional` **emptyNode**: (`node`) => `void`
 
-Defined in: [src/core/gridoptions.ts:134](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L134)
+Defined in: [src/core/gridoptions.ts:147](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L147)
 
 Function to handle clearing a DOM node, used for custom cleanup logic. Default is `null`.
 
@@ -300,7 +300,7 @@ Function to handle clearing a DOM node, used for custom cleanup logic. Default i
 
 > `optional` **enableAddRow**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:194](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L194)
+Defined in: [src/core/gridoptions.ts:207](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L207)
 
 Defaults to `false`. If `true`, enables the ability to add new rows to the grid.
 
@@ -310,7 +310,7 @@ Defaults to `false`. If `true`, enables the ability to add new rows to the grid.
 
 > `optional` **enableAsyncPostRender**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:199](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L199)
+Defined in: [src/core/gridoptions.ts:212](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L212)
 
 Defaults to `false`. If `true`, enables asynchronous post-rendering.
 
@@ -320,7 +320,7 @@ Defaults to `false`. If `true`, enables asynchronous post-rendering.
 
 > `optional` **enableAsyncPostRenderCleanup**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:204](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L204)
+Defined in: [src/core/gridoptions.ts:217](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L217)
 
 Defaults to `false`. If `true`, enables cleanup after asynchronous post-rendering.
 
@@ -330,7 +330,7 @@ Defaults to `false`. If `true`, enables cleanup after asynchronous post-renderin
 
 > `optional` **enableCellNavigation**: `boolean` \| `"row"`
 
-Defined in: [src/core/gridoptions.ts:216](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L216)
+Defined in: [src/core/gridoptions.ts:229](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L229)
 
 Defaults to `true`. If `true`, enables cell navigation with arrow keys: the grid has an active cell, the
 cursor, which the arrow keys, Tab, Home and End move between the cells.
@@ -347,7 +347,7 @@ a selection model that follows it work the same, but its cell is not marked; the
 
 > `optional` **enableCellRangeSelection**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:221](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L221)
+Defined in: [src/core/gridoptions.ts:234](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L234)
 
 Defaults to `false`. If `true`, allows selection of cell ranges.
 
@@ -357,7 +357,7 @@ Defaults to `false`. If `true`, allows selection of cell ranges.
 
 > `optional` **enableColumnReorder**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:226](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L226)
+Defined in: [src/core/gridoptions.ts:239](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L239)
 
 Defaults to `true`. If `true`, enables column reordering.
 
@@ -367,7 +367,7 @@ Defaults to `true`. If `true`, enables column reordering.
 
 > `optional` **enableHtmlRendering**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:232](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L232)
+Defined in: [src/core/gridoptions.ts:245](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L245)
 
 Allow returning raw HTML strings from formatters and use `innerHTML` to render them. Defaults to `false` for tighter security.
 It is recommended to leave this as `false` for better security and to avoid XSS vulnerabilities. In that case, formatters should return plain text or DOM elements.
@@ -378,7 +378,7 @@ It is recommended to leave this as `false` for better security and to avoid XSS 
 
 > `optional` **enableRowReordering**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:237](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L237)
+Defined in: [src/core/gridoptions.ts:250](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L250)
 
 Defaults to `false`. If `true`, enables row reordering.
 
@@ -388,7 +388,7 @@ Defaults to `false`. If `true`, enables row reordering.
 
 > `optional` **enableTabKeyNavigation**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:242](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L242)
+Defined in: [src/core/gridoptions.ts:255](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L255)
 
 Defaults to `true`. If `true`, enables navigation between cells using the Tab key.
 
@@ -398,7 +398,7 @@ Defaults to `true`. If `true`, enables navigation between cells using the Tab ke
 
 > `optional` **enableTextSelectionOnCells**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:247](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L247)
+Defined in: [src/core/gridoptions.ts:260](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L260)
 
 Defaults to `false`. If `true`, enables text selection within cells.
 
@@ -408,7 +408,7 @@ Defaults to `false`. If `true`, enables text selection within cells.
 
 > `optional` **endPaneScrollbar**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:76](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L76)
+Defined in: [src/core/gridoptions.ts:89](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L89)
 
 Defaults to `true`. Whether the vertical scrollbar is shown at the far end of the grid, after the columns that are
 pinned to the end, instead of between them and the scrolling columns. The pane of the pinned columns then has the
@@ -422,7 +422,7 @@ class while it applies.
 
 > `optional` **explicitInitialization**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:252](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L252)
+Defined in: [src/core/gridoptions.ts:265](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L265)
 
 Defaults to `false`. If `true`, requires explicit initialization of the grid.
 
@@ -432,7 +432,7 @@ Defaults to `false`. If `true`, requires explicit initialization of the grid.
 
 > `optional` **fillRows**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:94](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L94)
+Defined in: [src/core/gridoptions.ts:107](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L107)
 
 Defaults to `true`. Whether the rows fill the width of the main pane when the columns are narrower than it, with an
 empty `slick-cell sg-fill` cell after the last column, so that the lines, the stripes and the fills of the rows reach
@@ -444,7 +444,7 @@ the columns that are pinned to the end, or the end of the grid. The container ge
 
 > `optional` **footerRowHeight**: `number`
 
-Defined in: [src/core/gridoptions.ts:257](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L257)
+Defined in: [src/core/gridoptions.ts:270](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L270)
 
 Defaults to null which means the footer row height is calculated based on CSS rules.
 
@@ -454,7 +454,7 @@ Defaults to null which means the footer row height is calculated based on CSS ru
 
 > `optional` **forceFitColumns**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:263](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L263)
+Defined in: [src/core/gridoptions.ts:276](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L276)
 
 Defaults to `false`. If `true`, forces columns to fit the grid width.
 Set `forceFitLimits` to bound how much the columns may shrink or grow while fitting.
@@ -465,7 +465,7 @@ Set `forceFitLimits` to bound how much the columns may shrink or grow while fitt
 
 > `optional` **forceFitLimits**: `"none"` \| [`ForceFitLimits`](ForceFitLimits.md)
 
-Defined in: [src/core/gridoptions.ts:276](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L276)
+Defined in: [src/core/gridoptions.ts:290](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L290)
 
 Defaults to `null`, which, like `"none"`, fits the columns the classic way: they shrink down to their minimum
 width and grow without limit, and the fitted widths replace the widths of the columns. Use `"none"` in a grid
@@ -474,6 +474,7 @@ application sets limits for all grids with `gridDefaults.forceFitLimits`.
 
 When set, fitting with `forceFitColumns` starts each time from the base width of every column, the width
 the column had before fitting, and keeps each column between the floor and the cap these limits give.
+The widest columns shrink first, and `Column.fit` tells which columns shrink or grow before the others.
 When all columns reach their floor the grid scrolls, and when all reach their cap the space after the
 last column stays empty. A column the user resizes keeps that width, and the other columns fit around it.
 
@@ -483,7 +484,7 @@ last column stays empty. A column the user resizes keeps that width, and the oth
 
 > `optional` **forceSyncScrolling**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:281](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L281)
+Defined in: [src/core/gridoptions.ts:295](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L295)
 
 Defaults to `false`. If `true`, synchronizes scrolling between the grid and its container.
 
@@ -493,7 +494,7 @@ Defaults to `false`. If `true`, synchronizes scrolling between the grid and its 
 
 > `optional` **forceSyncScrollInterval**: `number`
 
-Defined in: [src/core/gridoptions.ts:286](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L286)
+Defined in: [src/core/gridoptions.ts:300](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L300)
 
 Defaults to `250`. Interval in milliseconds for synchronizing scrolling when `forceSyncScrolling` is enabled.
 
@@ -503,7 +504,7 @@ Defaults to `250`. Interval in milliseconds for synchronizing scrolling when `fo
 
 > `optional` **formatterFactory**: [`FormatterFactory`](FormatterFactory.md)
 
-Defined in: [src/core/gridoptions.ts:291](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L291)
+Defined in: [src/core/gridoptions.ts:305](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L305)
 
 Factory function for creating custom formatters. Default is `null`.
 
@@ -513,7 +514,7 @@ Factory function for creating custom formatters. Default is `null`.
 
 > `optional` **frozenBottom**: `number` \| `boolean`
 
-Defined in: [src/core/gridoptions.ts:297](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L297)
+Defined in: [src/core/gridoptions.ts:311](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L311)
 
 Defaults to `false`. If `true`, requests frozen rows at the bottom edge of the grid.
 Layouts without bottom-frozen row support leave `frozenRows` unfrozen.
@@ -524,7 +525,7 @@ Layouts without bottom-frozen row support leave `frozenRows` unfrozen.
 
 > `optional` **frozenColumns**: `number`
 
-Defined in: [src/core/gridoptions.ts:303](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L303)
+Defined in: [src/core/gridoptions.ts:317](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L317)
 
 Defaults to `undefined`. If specified, freezes the given number of columns on the left edge of the grid.
 Prefer setting column.frozen = 'true' for individual columns as this is only for compatibility.
@@ -535,7 +536,7 @@ Prefer setting column.frozen = 'true' for individual columns as this is only for
 
 > `optional` **frozenRows**: `number`
 
-Defined in: [src/core/gridoptions.ts:310](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L310)
+Defined in: [src/core/gridoptions.ts:324](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L324)
 
 Defaults to `undefined`. If specified, freezes the given number of rows at the top, or at the
 bottom when `frozenBottom` is `true` and the layout supports bottom-frozen rows. Otherwise,
@@ -547,7 +548,7 @@ those rows are left unfrozen when `frozenBottom` is `true`.
 
 > `optional` **fullWidthRows**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:315](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L315)
+Defined in: [src/core/gridoptions.ts:329](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L329)
 
 Defaults to `false`. If `true`, makes rows take the full width of the grid.
 
@@ -557,7 +558,7 @@ Defaults to `false`. If `true`, makes rows take the full width of the grid.
 
 > `optional` **groupingPanel**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:320](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L320)
+Defined in: [src/core/gridoptions.ts:334](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L334)
 
 Defaults to `false`. If `true`, shows the grouping panel for grouping columns.
 
@@ -567,7 +568,7 @@ Defaults to `false`. If `true`, shows the grouping panel for grouping columns.
 
 > `optional` **groupingPanelHeight**: `number`
 
-Defined in: [src/core/gridoptions.ts:325](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L325)
+Defined in: [src/core/gridoptions.ts:339](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L339)
 
 Defaults to null, e.g. calculated based on CSS. Height of the grouping panel in pixels.
 
@@ -577,7 +578,7 @@ Defaults to null, e.g. calculated based on CSS. Height of the grouping panel in 
 
 > `optional` **groupTotalsFormat**: (`ctx`) => [`FormatterResult`](../type-aliases/FormatterResult.md)
 
-Defined in: [src/core/gridoptions.ts:330](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L330)
+Defined in: [src/core/gridoptions.ts:344](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L344)
 
 Function to format group totals for display in the grouping panel.
 
@@ -597,7 +598,7 @@ Function to format group totals for display in the grouping panel.
 
 > `optional` **groupTotalsFormatter**: (`totals?`, `column?`, `grid?`) => `string`
 
-Defined in: [src/core/gridoptions.ts:336](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L336)
+Defined in: [src/core/gridoptions.ts:350](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L350)
 
 Function to format group totals for display in the grouping panel.
 
@@ -629,7 +630,7 @@ Use `groupTotalsFormat` with `FormatterContext<IGroupTotals>` signature instead.
 
 > `optional` **headerRowHeight**: `number`
 
-Defined in: [src/core/gridoptions.ts:341](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L341)
+Defined in: [src/core/gridoptions.ts:355](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L355)
 
 Defaults to null, e.g. calculated based on CSS. Height of the header row in pixels.
 
@@ -639,7 +640,7 @@ Defaults to null, e.g. calculated based on CSS. Height of the header row in pixe
 
 > `optional` **highlightActiveRow**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:437](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L437)
+Defined in: [src/core/gridoptions.ts:451](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L451)
 
 Defaults to `false`. If `true`, the row of the active cell is highlighted as well as the cell, e.g.
 for a grid that is edited a row at a time, where the row that has the cursor is the one being edited.
@@ -652,7 +653,7 @@ class of the container, which this option sets.
 
 > `optional` **jQuery**: `object`
 
-Defined in: [src/core/gridoptions.ts:346](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L346)
+Defined in: [src/core/gridoptions.ts:360](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L360)
 
 jQuery object for compatibility or custom integration purposes. Default is `undefined` unless jQuery is available in the global object (e.g. window).
 
@@ -670,7 +671,7 @@ jQuery object for compatibility or custom integration purposes. Default is `unde
 
 > `optional` **layoutEngine**: [`LayoutEngine`](LayoutEngine.md) \| () => [`LayoutEngine`](LayoutEngine.md)
 
-Defined in: [src/core/gridoptions.ts:356](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L356)
+Defined in: [src/core/gridoptions.ts:370](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L370)
 
 Layout engine for custom grid layouts. Default is `BasicLayout`. Use FrozenLayout to enable frozen columns / rows.
 
@@ -680,7 +681,7 @@ Layout engine for custom grid layouts. Default is `BasicLayout`. Use FrozenLayou
 
 > `optional` **leaveSpaceForNewRows**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:351](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L351)
+Defined in: [src/core/gridoptions.ts:365](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L365)
 
 Defaults to `false`. If `true`, leaves space for new rows in the DOM visible buffer.
 
@@ -690,7 +691,7 @@ Defaults to `false`. If `true`, leaves space for new rows in the DOM visible buf
 
 > `optional` **minBuffer**: `number`
 
-Defined in: [src/core/gridoptions.ts:361](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L361)
+Defined in: [src/core/gridoptions.ts:375](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L375)
 
 Defaults to `3`. Minimum number of rows to keep in the buffer.
 
@@ -700,7 +701,7 @@ Defaults to `3`. Minimum number of rows to keep in the buffer.
 
 > `optional` **multiColumnSort**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:366](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L366)
+Defined in: [src/core/gridoptions.ts:380](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L380)
 
 Defaults to `false`. If `true`, allows sorting by multiple columns simultaneously.
 
@@ -710,7 +711,7 @@ Defaults to `false`. If `true`, allows sorting by multiple columns simultaneousl
 
 > `optional` **multiSelect**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:371](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L371)
+Defined in: [src/core/gridoptions.ts:385](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L385)
 
 Defaults to `true`. If `true`, enables multiple cell selection.
 
@@ -720,7 +721,7 @@ Defaults to `true`. If `true`, enables multiple cell selection.
 
 > `optional` **preHeaderPanelHeight**: `number`
 
-Defined in: [src/core/gridoptions.ts:376](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L376)
+Defined in: [src/core/gridoptions.ts:390](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L390)
 
 #### Deprecated
 
@@ -732,7 +733,7 @@ Use groupingPanelHeight option instead.
 
 > `optional` **printRowLimit**: `number`
 
-Defined in: [src/core/gridoptions.ts:390](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L390)
+Defined in: [src/core/gridoptions.ts:404](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L404)
 
 The most rows that the grid draws all of while the page is printed, so that the printout has them all and not only
 the ones in the viewport, e.g. the rows of the current page of a pager. A grid with more rows, or with rows that are
@@ -746,7 +747,7 @@ that the container has then.
 
 > `optional` **removeNode**: (`node`) => `void`
 
-Defined in: [src/core/gridoptions.ts:403](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L403)
+Defined in: [src/core/gridoptions.ts:417](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L417)
 
 Function to handle removing a DOM node, used for custom cleanup logic. Default is `null` or jQuery.remove if available.
 
@@ -766,7 +767,7 @@ Function to handle removing a DOM node, used for custom cleanup logic. Default i
 
 > `optional` **renderAllCells**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:381](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L381)
+Defined in: [src/core/gridoptions.ts:395](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L395)
 
 Defaults to `false`. If `true`, renders all cells (row columns) in the viewport, at the cost of higher memory usage and reduced performance.
 
@@ -776,7 +777,7 @@ Defaults to `false`. If `true`, renders all cells (row columns) in the viewport,
 
 > `optional` **renderAllRows**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:398](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L398)
+Defined in: [src/core/gridoptions.ts:412](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L412)
 
 Defaults to `false`. If `true`, renders all rows in the viewport, at the cost of higher memory usage and reduced performance.
 When both renderAllCells and renderAllRows are true, all cells in the grid are rendered (e.g. virtualization is disabled),
@@ -789,7 +790,7 @@ proper tabbing and screen reader support.
 
 > `optional` **rowHeight**: `number`
 
-Defined in: [src/core/gridoptions.ts:408](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L408)
+Defined in: [src/core/gridoptions.ts:422](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L422)
 
 Defaults to `30`. Height of rows in pixels.
 
@@ -799,7 +800,7 @@ Defaults to `30`. Height of rows in pixels.
 
 > `optional` **rtl**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:413](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L413)
+Defined in: [src/core/gridoptions.ts:427](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L427)
 
 Default is based on document element's (`<html/>`) `dir` property.. If `true`, enables right-to-left text direction.
 
@@ -809,7 +810,7 @@ Default is based on document element's (`<html/>`) `dir` property.. If `true`, e
 
 > `optional` **sanitizer**: (`dirtyHtml`) => `string`
 
-Defined in: [src/core/gridoptions.ts:419](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L419)
+Defined in: [src/core/gridoptions.ts:433](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L433)
 
 Optional function for sanitizing HTML strings to avoid XSS attacks.
 Default is `DOMPurify.sanitize` if available globally, otherwise falls back to `basicDOMSanitizer`.
@@ -830,7 +831,7 @@ Default is `DOMPurify.sanitize` if available globally, otherwise falls back to `
 
 > `optional` **selectedCellCssClass**: `string`
 
-Defined in: [src/core/gridoptions.ts:424](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L424)
+Defined in: [src/core/gridoptions.ts:438](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L438)
 
 CSS class applied to selected cells. Default is `"selected"`.
 
@@ -840,7 +841,7 @@ CSS class applied to selected cells. Default is `"selected"`.
 
 > `optional` **showCellSelection**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:429](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L429)
+Defined in: [src/core/gridoptions.ts:443](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L443)
 
 Defaults to `true`. If `true`, shows cell selection indicators.
 
@@ -850,7 +851,7 @@ Defaults to `true`. If `true`, shows cell selection indicators.
 
 > `optional` **showColumnHeader**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:442](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L442)
+Defined in: [src/core/gridoptions.ts:456](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L456)
 
 Defaults to `true`. If `true`, displays the column header.
 
@@ -860,7 +861,7 @@ Defaults to `true`. If `true`, displays the column header.
 
 > `optional` **showFooterRow**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:447](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L447)
+Defined in: [src/core/gridoptions.ts:461](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L461)
 
 Defaults to `false`. If `true`, displays the footer row.
 
@@ -870,7 +871,7 @@ Defaults to `false`. If `true`, displays the footer row.
 
 > `optional` **showGroupingPanel**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:452](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L452)
+Defined in: [src/core/gridoptions.ts:466](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L466)
 
 Defaults to `false`. If `true`, displays the grouping panel.
 
@@ -880,7 +881,7 @@ Defaults to `false`. If `true`, displays the grouping panel.
 
 > `optional` **showHeaderRow**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:457](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L457)
+Defined in: [src/core/gridoptions.ts:471](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L471)
 
 Defaults to `false`. If `true`, displays the header row.
 
@@ -890,7 +891,7 @@ Defaults to `false`. If `true`, displays the header row.
 
 > `optional` **showPreHeaderPanel**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:462](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L462)
+Defined in: [src/core/gridoptions.ts:476](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L476)
 
 #### Deprecated
 
@@ -902,7 +903,7 @@ Use showGroupingPanel option instead.
 
 > `optional` **showTopPanel**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:467](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L467)
+Defined in: [src/core/gridoptions.ts:481](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L481)
 
 Defaults to `false`. If `true`, displays the post-header panel for additional controls or information.
 
@@ -912,7 +913,7 @@ Defaults to `false`. If `true`, displays the post-header panel for additional co
 
 > `optional` **styleNonce**: `string`
 
-Defined in: [src/core/gridoptions.ts:479](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L479)
+Defined in: [src/core/gridoptions.ts:493](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L493)
 
 Nonce value for CSP (Content Security Policy) when `useCssVars` is `false`. Applied to the dynamically
 created `<style>` element to allow inline CSS injection without violating CSP rules.
@@ -924,7 +925,7 @@ If not provided, the grid will attempt to detect a nonce from a meta element wit
 
 > `optional` **suppressActiveCellChangeOnEdit**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:472](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L472)
+Defined in: [src/core/gridoptions.ts:486](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L486)
 
 Defaults to `false`. If `true`, suppresses the activation of cells when they contain an editor and are clicked.
 
@@ -934,7 +935,7 @@ Defaults to `false`. If `true`, suppresses the activation of cells when they con
 
 > `optional` **syncColumnCellResize**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:484](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L484)
+Defined in: [src/core/gridoptions.ts:498](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L498)
 
 Defaults to `false`. If `true`, synchronizes column resizing with cell resizing.
 
@@ -944,7 +945,7 @@ Defaults to `false`. If `true`, synchronizes column resizing with cell resizing.
 
 > `optional` **topPanelHeight**: `number`
 
-Defined in: [src/core/gridoptions.ts:489](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L489)
+Defined in: [src/core/gridoptions.ts:503](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L503)
 
 Defaults to null which means the top panel height is calculated based on CSS rules.
 
@@ -954,7 +955,7 @@ Defaults to null which means the top panel height is calculated based on CSS rul
 
 > `optional` **useCssVars**: `number` \| `boolean`
 
-Defined in: [src/core/gridoptions.ts:506](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L506)
+Defined in: [src/core/gridoptions.ts:520](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L520)
 
 Defaults to `true` which is equivalent to 100. If `true`, uses CSS variables for styling (for up to 100 cols).
 If set to a number, enables CSS variables only if column count is less than or equal to that number.
@@ -970,7 +971,7 @@ for positioning, avoiding inline styles entirely.
 
 > `optional` **useLegacyUI**: `boolean`
 
-Defined in: [src/core/gridoptions.ts:494](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L494)
+Defined in: [src/core/gridoptions.ts:508](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L508)
 
 #### Deprecated
 
@@ -982,6 +983,6 @@ This option has no effect.
 
 > `optional` **viewportClass**: `string`
 
-Defined in: [src/core/gridoptions.ts:511](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L511)
+Defined in: [src/core/gridoptions.ts:525](https://github.com/serenity-is/Serenity/blob/master/packages/sleekgrid/src/core/gridoptions.ts#L525)
 
 CSS class applied to the viewport container. Default is `undefined`.

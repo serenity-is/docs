@@ -90,6 +90,13 @@ are ignored, so a rich text editor can use its own shortcuts. Code reading `hotk
 Several buttons can have the same hotkey. It clicks the one that is shown, and if more than one is, the one that has it
 earlier in its array. This is how Ctrl+S is for Save & Keep Open in a dialog, and for Save when that button is hidden.
 
+Your code can do what a hotkey does. `getHotkeyButton` returns the button that a hotkey is for now, and
+`clickHotkeyButton` clicks it:
+
+```ts
+this.toolbar.clickHotkeyButton("mod+s");
+```
+
 A menu item shows its first usable hotkey at its end when Mousetrap is available. `toolButtonHotkeyText(button)`
 returns that text, or null if no hotkey is usable. `hotkeyNamesOf("mod+shift+s")` returns platform-specific key
 names for your own hints, e.g. `["Ctrl", "Shift", "S"]` outside a Mac.
@@ -125,6 +132,9 @@ Without a reason, `true` hides or disables, `false` overrides the button's own `
 returns control to the button. With a reason, `true` adds that reason and `false` removes it; a button is available
 only when its own state (or the reasonless override) and all reasons allow it. `isActionHidden` and `isActionDisabled`
 report action state. These methods also apply to menu items and buttons placed outside the toolbar.
+
+`updateInterface()` evaluates the `visible` and `disabled` functions of the buttons again. Pass a list of actions to
+update only their buttons, and leave the others as your code set them.
 
 A grid can set `DataGrid.defaultOptions.hideRefreshWithPager = true` (or its `hideRefreshWithPager` option) to hide
 Refresh when the pager has a reload button. StartSharp enables it; the corelib default is false. StartSharp also enables

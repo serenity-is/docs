@@ -4,6 +4,6 @@
 
 > `const` **PromptTitle**: `string`
 
-Defined in: [src/base/dialogs.tsx:956](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L956)
+Defined in: [src/base/dialogs.tsx:960](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L960)
 
 Title for the prompt dialog.

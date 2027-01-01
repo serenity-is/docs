@@ -2,7 +2,7 @@
 
 # Interface: ComboboxSearchQuery
 
-Defined in: [src/ui/editors/combobox.ts:39](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L39)
+Defined in: [src/ui/editors/combobox.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L41)
 
 Query passed to a combobox search callback.
 
@@ -12,7 +12,7 @@ Query passed to a combobox search callback.
 
 > `optional` **checkMore**: `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L49)
+Defined in: [src/ui/editors/combobox.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L51)
 
 Whether to check for more results.
 
@@ -22,7 +22,7 @@ Whether to check for more results.
 
 > `optional` **idList**: `string`[]
 
-Defined in: [src/ui/editors/combobox.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L43)
+Defined in: [src/ui/editors/combobox.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L45)
 
 List of ids to initialize the selection from.
 
@@ -32,7 +32,7 @@ List of ids to initialize the selection from.
 
 > `optional` **initSelection**: `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:51](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L51)
+Defined in: [src/ui/editors/combobox.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L53)
 
 Whether this is an initial selection query.
 
@@ -42,7 +42,7 @@ Whether this is an initial selection query.
 
 > `optional` **searchTerm**: `string`
 
-Defined in: [src/ui/editors/combobox.ts:41](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L41)
+Defined in: [src/ui/editors/combobox.ts:43](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L43)
 
 The search term.
 
@@ -52,7 +52,7 @@ The search term.
 
 > `optional` **signal**: `AbortSignal`
 
-Defined in: [src/ui/editors/combobox.ts:53](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L53)
+Defined in: [src/ui/editors/combobox.ts:55](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L55)
 
 Abort signal for cancelling the query.
 
@@ -62,7 +62,7 @@ Abort signal for cancelling the query.
 
 > `optional` **skip**: `number`
 
-Defined in: [src/ui/editors/combobox.ts:45](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L45)
+Defined in: [src/ui/editors/combobox.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L47)
 
 Number of items to skip.
 
@@ -72,6 +72,6 @@ Number of items to skip.
 
 > `optional` **take**: `number`
 
-Defined in: [src/ui/editors/combobox.ts:47](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L47)
+Defined in: [src/ui/editors/combobox.ts:49](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L49)
 
 Number of items to take.

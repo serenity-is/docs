@@ -88,6 +88,10 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 }
 ```
 
+StartSharp also calls `app.UseLanguagePreferences()` after `app.UseAuthentication()`, and after `UseOpenIdServer(app)` if
+the project has it. It applies the language and formats that the signed-in user chose, see
+[Which Language a User Sees](../startsharp/features/translations-languages.md#which-language-a-user-sees).
+
 The two most important lines for this topic are the ones near the top of `ConfigureServices`:
 
 ```cs

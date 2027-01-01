@@ -4,4 +4,4 @@
 
 > `const` **DataGridTexts**: *typeof* `DataGrid` = `textsProxy.Controls.DataGrid`
 
-Defined in: [src/base/texts/webtexts.ts:337](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L337)
+Defined in: [src/base/texts/webtexts.ts:339](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L339)

@@ -114,7 +114,7 @@ Display format string (e.g. date / number format) consumed by the formatter.
 
 > `optional` **editLink**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:214](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L214)
+Defined in: [src/base/propertyitem.ts:223](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L223)
 
 When true the cell value is rendered as a link that opens the record's edit dialog.
 
@@ -124,7 +124,7 @@ When true the cell value is rendered as a link that opens the record's edit dial
 
 > `optional` **editLinkCssClass**: `string`
 
-Defined in: [src/base/propertyitem.ts:220](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L220)
+Defined in: [src/base/propertyitem.ts:229](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L229)
 
 Extra CSS class for the edit link anchor.
 
@@ -134,7 +134,7 @@ Extra CSS class for the edit link anchor.
 
 > `optional` **editLinkIdField**: `string`
 
-Defined in: [src/base/propertyitem.ts:218](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L218)
+Defined in: [src/base/propertyitem.ts:227](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L227)
 
 Field name that provides the ID for the edit link (defaults to the identity field).
 
@@ -144,7 +144,7 @@ Field name that provides the ID for the edit link (defaults to the identity fiel
 
 > `optional` **editLinkItemType**: `string`
 
-Defined in: [src/base/propertyitem.ts:216](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L216)
+Defined in: [src/base/propertyitem.ts:225](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L225)
 
 Row type key used for the edit link dialog (defaults to the current row type).
 
@@ -154,7 +154,7 @@ Row type key used for the edit link dialog (defaults to the current row type).
 
 > `optional` **editLinkQuiet**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:226](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L226)
+Defined in: [src/base/propertyitem.ts:235](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L235)
 
 Whether the edit link is a quiet one, which looks like the text of its cell until the row is hovered or
 the link has the focus (`true`), a full link (`false`), or as the grid decides (not set), see
@@ -214,7 +214,7 @@ Editor type key (e.g. `"String"`, `"Date"`) or a constructor / lazy import for a
 
 > `optional` **filteringIdField**: `string`
 
-Defined in: [src/base/propertyitem.ts:238](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L238)
+Defined in: [src/base/propertyitem.ts:247](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L247)
 
 Field that provides the ID value for filtering (useful for lookup display fields).
 
@@ -224,7 +224,7 @@ Field that provides the ID value for filtering (useful for lookup display fields
 
 > `optional` **filteringParams**: `any`
 
-Defined in: [src/base/propertyitem.ts:236](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L236)
+Defined in: [src/base/propertyitem.ts:245](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L245)
 
 Options passed to the filtering editor.
 
@@ -234,7 +234,7 @@ Options passed to the filtering editor.
 
 > `optional` **filteringType**: `string`
 
-Defined in: [src/base/propertyitem.ts:234](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L234)
+Defined in: [src/base/propertyitem.ts:243](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L243)
 
 Filter editor type key that determines the filtering UI for this field (e.g. `"String"`, `"Date"`).
 
@@ -244,9 +244,20 @@ Filter editor type key that determines the filtering UI for this field (e.g. `"S
 
 > `optional` **filterOnly**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:242](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L242)
+Defined in: [src/base/propertyitem.ts:251](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L251)
 
 When true the field appears only in filter dialogs / panels and not in the grid itself.
+
+***
+
+### fit?
+
+> `optional` **fit**: `"manual"` \| `"flexible"` \| `"rigid"`
+
+Defined in: [src/base/propertyitem.ts:201](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L201)
+
+How the column takes part when the columns are fit to the width of the grid, see `Column.fit`. By its data type
+when it is empty.
 
 ***
 
@@ -294,7 +305,7 @@ CSS class applied to the form field container (`<div class="field">`).
 
 > `optional` **groupOrder**: `number`
 
-Defined in: [src/base/propertyitem.ts:210](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L210)
+Defined in: [src/base/propertyitem.ts:219](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L219)
 
 Order index for grouping; controls group-by precedence when multiple columns are grouped.
 
@@ -364,7 +375,7 @@ Permission key required to set the field on insert.
 
 > `optional` **labelWidth**: `string`
 
-Defined in: [src/base/propertyitem.ts:198](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L198)
+Defined in: [src/base/propertyitem.ts:207](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L207)
 
 Width of the form label for this field (e.g. `"150px"`).
 
@@ -377,6 +388,16 @@ Width of the form label for this field (e.g. `"150px"`).
 Defined in: [src/base/propertyitem.ts:162](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L162)
 
 Whether the field supports per-language values (requires Localizations).
+
+***
+
+### maxFitRatio?
+
+> `optional` **maxFitRatio**: `number`
+
+Defined in: [src/base/propertyitem.ts:205](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L205)
+
+Ratio of its width that the column grows to at most while it is fit, instead of the limit of the grid.
 
 ***
 
@@ -397,6 +418,16 @@ Maximum string length for validation.
 Defined in: [src/base/propertyitem.ts:196](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L196)
 
 Maximum column width in pixels.
+
+***
+
+### minFitRatio?
+
+> `optional` **minFitRatio**: `number`
+
+Defined in: [src/base/propertyitem.ts:203](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L203)
+
+Ratio of its width that the column shrinks to at most while it is fit, instead of the limit of the grid.
 
 ***
 
@@ -424,7 +455,7 @@ Field / property key (usually the row field name).
 
 > `optional` **notFilterable**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:240](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L240)
+Defined in: [src/base/propertyitem.ts:249](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L249)
 
 When true the column cannot be used as a filter criterion.
 
@@ -466,7 +497,7 @@ Placeholder text for the editor input.
 
 > `optional` **quickFilter**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:244](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L244)
+Defined in: [src/base/propertyitem.ts:253](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L253)
 
 Whether the field appears in the quick-filter bar above the grid.
 
@@ -476,7 +507,7 @@ Whether the field appears in the quick-filter bar above the grid.
 
 > `optional` **quickFilterCssClass**: `string`
 
-Defined in: [src/base/propertyitem.ts:250](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L250)
+Defined in: [src/base/propertyitem.ts:259](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L259)
 
 Extra CSS class for the quick-filter item.
 
@@ -486,7 +517,7 @@ Extra CSS class for the quick-filter item.
 
 > `optional` **quickFilterParams**: `any`
 
-Defined in: [src/base/propertyitem.ts:246](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L246)
+Defined in: [src/base/propertyitem.ts:255](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L255)
 
 Options for the quick-filter editor.
 
@@ -496,7 +527,7 @@ Options for the quick-filter editor.
 
 > `optional` **quickFilterPinned**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:252](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L252)
+Defined in: [src/base/propertyitem.ts:261](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L261)
 
 When true the quick filter stays visible while the bar is collapsed, e.g. on a phone.
 
@@ -506,7 +537,7 @@ When true the quick filter stays visible while the bar is collapsed, e.g. on a p
 
 > `optional` **quickFilterSeparator**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:248](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L248)
+Defined in: [src/base/propertyitem.ts:257](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L257)
 
 When true a separator is rendered before this quick filter in the bar.
 
@@ -546,7 +577,7 @@ Permission key required to read / view the field. Clients may hide the field whe
 
 > `optional` **recordViews**: [`RecordViewInfo`](RecordViewInfo.md)[]
 
-Defined in: [src/base/propertyitem.ts:232](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L232)
+Defined in: [src/base/propertyitem.ts:241](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L241)
 
 The record views of the property, client side components that show something about the record of the property,
 e.g. a hover card of the customer of an order on its customer name, from the `RecordViewTypeAttribute`s of the
@@ -578,7 +609,7 @@ Conditions on other fields that make the field required in forms when they are a
 
 > `optional` **resizable**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:200](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L200)
+Defined in: [src/base/propertyitem.ts:209](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L209)
 
 Whether the column is user-resizable.
 
@@ -588,7 +619,7 @@ Whether the column is user-resizable.
 
 > `optional` **showSelection**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:202](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L202)
+Defined in: [src/base/propertyitem.ts:211](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L211)
 
 Whether to show a selection checkbox column behavior for this column.
 
@@ -618,7 +649,7 @@ When true the field value is not sent back on save.
 
 > `optional` **sortable**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:204](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L204)
+Defined in: [src/base/propertyitem.ts:213](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L213)
 
 Whether the column can be sorted.
 
@@ -628,7 +659,7 @@ Whether the column can be sorted.
 
 > `optional` **sortOrder**: `number`
 
-Defined in: [src/base/propertyitem.ts:206](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L206)
+Defined in: [src/base/propertyitem.ts:215](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L215)
 
 Default sort order index (lower values are sorted first). Negative or undefined means no default sort.
 
@@ -638,7 +669,7 @@ Default sort order index (lower values are sorted first). Negative or undefined 
 
 > `optional` **summaryType**: [`SummaryType`](../enumerations/SummaryType.md)
 
-Defined in: [src/base/propertyitem.ts:212](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L212)
+Defined in: [src/base/propertyitem.ts:221](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L221)
 
 Aggregation used for group / footer summaries. See [SummaryType](../enumerations/SummaryType.md).
 
@@ -658,7 +689,7 @@ Tab name the field belongs to when the form uses tabs.
 
 > `optional` **tabbable**: `boolean`
 
-Defined in: [src/base/propertyitem.ts:208](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L208)
+Defined in: [src/base/propertyitem.ts:217](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/propertyitem.ts#L217)
 
 Whether the column participates in tab-stop navigation.
 

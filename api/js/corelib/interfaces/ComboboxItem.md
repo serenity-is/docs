@@ -84,3 +84,13 @@ Defined in: [src/ui/editors/combobox.ts:27](https://github.com/serenity-is/seren
 
 The local text key of the text of the item, which the editor localizes when it is told which field of an item
 holds it, see `ComboboxCommonOptions.textKeyField`. An item whose text is not given has the text of its key.
+
+***
+
+### unlisted?
+
+> `optional` **unlisted**: `boolean`
+
+Defined in: [src/ui/editors/combobox.ts:35](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L35)
+
+Whether the item only stands for a value that the source doesn't have, see `ComboboxOptions.keepUnlistedValues`.

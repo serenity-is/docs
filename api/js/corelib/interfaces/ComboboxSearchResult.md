@@ -2,7 +2,7 @@
 
 # Interface: ComboboxSearchResult\<TItem\>
 
-Defined in: [src/ui/editors/combobox.ts:60](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L60)
+Defined in: [src/ui/editors/combobox.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L62)
 
 Result of a combobox search.
 
@@ -20,7 +20,7 @@ The item type.
 
 > **items**: `TItem`[]
 
-Defined in: [src/ui/editors/combobox.ts:62](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L62)
+Defined in: [src/ui/editors/combobox.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L64)
 
 The matching items.
 
@@ -30,6 +30,6 @@ The matching items.
 
 > **more**: `boolean`
 
-Defined in: [src/ui/editors/combobox.ts:64](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L64)
+Defined in: [src/ui/editors/combobox.ts:66](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L66)
 
 Whether there are more results.

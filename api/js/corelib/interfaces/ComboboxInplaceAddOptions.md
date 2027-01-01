@@ -2,7 +2,7 @@
 
 # Interface: ComboboxInplaceAddOptions
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:102](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L102)
+Defined in: [src/ui/editors/comboboxeditor.tsx:111](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L111)
 
 Options for in-place add functionality in combobox editors.
 
@@ -16,7 +16,7 @@ Options for in-place add functionality in combobox editors.
 
 > `optional` **dialogType**: `string` \| [`DialogType`](../type-aliases/DialogType.md) \| `PromiseLike`\<[`DialogType`](../type-aliases/DialogType.md)\>
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:108](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L108)
+Defined in: [src/ui/editors/comboboxeditor.tsx:117](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L117)
 
 Dialog type used for in-place add.
 
@@ -26,7 +26,7 @@ Dialog type used for in-place add.
 
 > `optional` **inplaceAdd**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L104)
+Defined in: [src/ui/editors/comboboxeditor.tsx:113](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L113)
 
 Whether in-place add is enabled.
 
@@ -36,7 +36,7 @@ Whether in-place add is enabled.
 
 > `optional` **inplaceAddPermission**: `string`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:106](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L106)
+Defined in: [src/ui/editors/comboboxeditor.tsx:115](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L115)
 
 Permission required for in-place add.
 
@@ -46,6 +46,6 @@ Permission required for in-place add.
 
 > `optional` **openDialogAsPanel**: `boolean`
 
-Defined in: [src/ui/editors/comboboxeditor.tsx:110](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L110)
+Defined in: [src/ui/editors/comboboxeditor.tsx:119](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/comboboxeditor.tsx#L119)
 
 Whether the in-place add dialog opens as a panel.

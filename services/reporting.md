@@ -484,6 +484,9 @@ normally uses in-process requests instead, as described below; it falls back to 
 
 The callback URL is built by [HtmlReportCallbackUrlBuilder](../api/dotnet/Serenity.Extensions/Serenity.Reporting/HtmlReportCallbackUrlBuilder.md) (the default [IHtmlReportRenderUrlBuilder](../api/dotnet/Serenity.Net.Services/Serenity.Reporting/IHtmlReportRenderUrlBuilder.md)), which resolves the site's **internal** URL through `ISiteAbsoluteUrl.GetInternalUrl()`. It also forwards the current user's authentication and language cookies (plus a short-lived report auth cookie) so the callback renders the report with the same permissions.
 
+It also sends the cultures of the current request or job in a `ReportCultures` cookie. An application with the site
+languages of StartSharp renders the report with these, so the PDF has the same language and formats as the page.
+
 ### `ISiteAbsoluteUrl` and `SiteAbsoluteUrl`
 
 [`ISiteAbsoluteUrl`](../api/dotnet/Serenity.Net.Core/Serenity.Abstractions/ISiteAbsoluteUrl.md) provides the absolute base URL of the site (including the path base). It has two methods:

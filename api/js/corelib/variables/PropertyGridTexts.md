@@ -4,4 +4,4 @@
 
 > `const` **PropertyGridTexts**: *typeof* `PropertyGrid` = `textsProxy.Controls.PropertyGrid`
 
-Defined in: [src/base/texts/webtexts.ts:345](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L345)
+Defined in: [src/base/texts/webtexts.ts:347](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L347)

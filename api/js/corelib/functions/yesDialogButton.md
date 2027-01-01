@@ -4,7 +4,7 @@
 
 > **yesDialogButton**(`opt?`): [`DialogButton`](../interfaces/DialogButton.md)
 
-Defined in: [src/base/dialogs.tsx:866](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L866)
+Defined in: [src/base/dialogs.tsx:870](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L870)
 
 Creates a dialog button which, by default, has "Yes" as the caption (localized) and "yes" as the result.
 

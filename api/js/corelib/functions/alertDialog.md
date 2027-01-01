@@ -4,7 +4,7 @@
 
 > **alertDialog**(`message`, `options?`): `Partial`\<[`Dialog`](../classes/Dialog.md)\>
 
-Defined in: [src/base/dialogs.tsx:1392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1392)
+Defined in: [src/base/dialogs.tsx:1396](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L1396)
 
 Displays a modal alert dialog with a single OK button.
 

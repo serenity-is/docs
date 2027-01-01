@@ -36,6 +36,7 @@ public class PropertyItem
 | [FilteringParams](PropertyItem/FilteringParams.md) { get; set; } | Gets or sets the filtering parameters. |
 | [FilteringType](PropertyItem/FilteringType.md) { get; set; } | Gets or sets the type of the filtering for the column. |
 | [FilterOnly](PropertyItem/FilterOnly.md) { get; set; } | Gets or sets the filter only flag, e.g. this property should not be used for forms/grids, it is here only to set filtering options. |
+| [Fit](PropertyItem/Fit.md) { get; set; } | Gets or sets how the column takes part when the columns are fit to the width of the grid, "flexible", "rigid" or "manual", or null to decide by its data type. See [`ColumnFit`](./ColumnFit.md). |
 | [Focusable](PropertyItem/Focusable.md) { get; set; } | Gets or sets the focusable flag of a column. |
 | [FormatterParams](PropertyItem/FormatterParams.md) { get; set; } | Gets or sets the formatter parameters for columns. |
 | [FormatterType](PropertyItem/FormatterType.md) { get; set; } | Gets or sets the type of the formatter for columns. |
@@ -49,8 +50,10 @@ public class PropertyItem
 | [InsertPermission](PropertyItem/InsertPermission.md) { get; set; } | Gets or sets the insert permission. If user doesn't have this permission, field won't be serialized back in new record forms and it will be readonly. |
 | [LabelWidth](PropertyItem/LabelWidth.md) { get; set; } | Gets or sets the width of the label in forms. |
 | [Localizable](PropertyItem/Localizable.md) { get; set; } | Gets or sets the localizable flag of the property. Only fields with this flag are shown in localization tab of entity dialog. |
+| [MaxFitRatio](PropertyItem/MaxFitRatio.md) { get; set; } | Gets or sets the ratio of its width that the column grows to at most while it is fit. |
 | [MaxLength](PropertyItem/MaxLength.md) { get; set; } | Gets or sets the maximum length of the editor in a form. |
 | [MaxWidth](PropertyItem/MaxWidth.md) { get; set; } | Gets or sets the maximum width of a column. |
+| [MinFitRatio](PropertyItem/MinFitRatio.md) { get; set; } | Gets or sets the ratio of its width that the column shrinks to at most while it is fit. |
 | [MinWidth](PropertyItem/MinWidth.md) { get; set; } | Gets or sets the minimum width of a column. |
 | [Name](PropertyItem/Name.md) { get; set; } | Gets or sets the property name. |
 | [NotFilterable](PropertyItem/NotFilterable.md) { get; set; } | Gets or sets the not filterable that disables filtering by the property in advanced filter dialog. |
@@ -94,4 +97,4 @@ public class PropertyItem
 
 ## See Also
 
-* **Source:** *[PropertyItem.cs](https://github.com/serenity-is/Serenity/blob/0d3542c06896e5ab72352b0f7e0a30dcc590f63e/src/core/ComponentModel/PropertyGrid/PropertyItem.cs)*
+* **Source:** *[PropertyItem.cs](https://github.com/serenity-is/Serenity/blob/92b6218abb4bb74b967a112ecbe55392302f30c6/src/core/ComponentModel/PropertyGrid/PropertyItem.cs)*

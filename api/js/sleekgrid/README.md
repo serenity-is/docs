@@ -119,6 +119,7 @@ A modern, lightweight, and highly customizable data grid component for web appli
 - [CellMouseEvent](type-aliases/CellMouseEvent.md)
 - [CellNavigationDirection](type-aliases/CellNavigationDirection.md)
 - [CellStylesHash](type-aliases/CellStylesHash.md)
+- [ColumnFit](type-aliases/ColumnFit.md)
 - [ColumnFormat](type-aliases/ColumnFormat.md)
 - [CompatFormatter](type-aliases/CompatFormatter.md)
 - [createGridSignalsAndRefs](type-aliases/createGridSignalsAndRefs.md)

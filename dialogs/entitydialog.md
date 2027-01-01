@@ -189,13 +189,15 @@ EntityDialog.defaultOptions.saveSplitButton = true;
 EntityDialog.defaultOptions.buttonPlacement = true;
 ```
 
-The split button saves and closes from its main part. Its menu has **Save & Keep Open**, **Save & New** for a new
+The split button saves and closes from its main part. Its menu has **Save & New** for a new
 record, and **Save & Next** when the current record has a next record in its navigation source. Save & New starts with
 the values the dialog was opened with, such as a master ID; override `getSaveAndNewEntity()` to change those values or
 `canSaveAndNew()` to omit it. `GridEditorDialog` omits it. Override `canSaveAndNext()` to omit Save & Next. If the
 saved record leaves the list, Save & Next follows the record that took its place; if no next record can be loaded, it
-reloads the saved record. Override `useSaveSplitButton()` for one dialog. With a split button, Apply Changes is an
-item of Save, not an entry of `getToolbarButtons()`; do not splice an index of -1 when removing it.
+reloads the saved record. Override `useSaveSplitButton()` for one dialog.
+
+Without button placement, the menu also has **Save & Keep Open**. Apply Changes is then an item of Save, not an entry of
+`getToolbarButtons()`, so do not splice an index of -1 when you remove it.
 
 Button placement moves Save and Cancel to the footer and the other buttons into the title bar; Duplicate, when the
 dialog shows it, and Delete go into the actions menu, Delete as the last danger item. To keep Duplicate in the title
@@ -204,9 +206,30 @@ bar of a dialog, set the `inActionsMenu` of its button (`CommonActionKeys.Clone`
 button in the footer with `placement: "footer"`. In the Pro theme, header buttons move into the actions menu on a
 narrow title bar unless `inActionsMenu: false` is set. A footer save button shows a hotkey hint when Mousetrap is
 available. It prefers Ctrl+S (Command+S on a Mac), or uses the button's first hotkey if it has no Ctrl+S.
-`getSaveHotkeyHint(hotkey)` can change or remove the hint. By default, the hint has the Save & Keep Open button in it; with a hint of
-your own, that is a normal button of the footer. The hint is hidden when saving is unavailable or the
+The hint is hidden when saving is unavailable or the
 unsaved-changes message is shown, and by the Pro theme on narrow or touch screens.
+
+#### Where Save & Keep Open Goes
+
+With button placement, Save & Keep Open is a link in the hotkey hint, "Ctrl S to save & keep open". It doesn't close the
+dialog, unlike the buttons in the footer. Where the hint isn't shown, e.g. on a phone, it is a normal footer button.
+
+To have it as the first button of the toolbar instead, as an icon with a tooltip:
+
+```ts
+EntityDialog.defaultOptions.applyChangesPlacement = "toolbar";
+```
+
+Override `getApplyChangesPlacement()` to decide this for one dialog.
+
+#### Changing the Hint
+
+The hint has two texts, `SaveAndKeepOpenHotkeyHint` and `SaveHotkeyHint`. The part in square brackets is the link, e.g.
+`{0} to [save]`, and `{0}` is the hotkey.
+
+Override `getSaveHotkeyHint(hotkey, keepsOpen)` to change or remove the hint. `keepsOpen` tells whether the hotkey keeps
+the dialog open now. If your hint has no link, or you return `null` to have no hint, Save & Keep Open is a normal footer
+button.
 
 ### Unsaved Changes Guard
 

@@ -125,11 +125,35 @@ The combobox based editors (select, enum, lookup and service lookup) share the o
 | `cssClassField` | The field of an item that holds its CSS class, e.g. `text-danger`. |
 | `dropdownAutoWidth` | Sizes the dropdown to its widest item, up to a `max-width` from the styles, instead of the control. On by default for a checklist, and for the comboboxes that quick filters create, so long results are not clipped. |
 | `maxSummaryItems` | How many of the selected items the summary of a checklist names: `-1` names them all with the count after them, a positive number names that many and counts the rest (`A, B, C +2`), and `0` shows only the count (`4 selected`). |
+| `keepUnlistedValues` | Keeps a value that is not one of the items, see [Values That Are Not in the List](#values-that-are-not-in-the-list). |
 | `itemFilter` | Narrows the items an editor with in-place items offers, e.g. by the value of another field (`editor.itemFilter = item => ...`). The current value keeps showing even when it does not pass, and it does not apply to editors that search on the server. |
 
 The defaults for a whole application are in `ComboboxEditor.defaults` (`emptyItemText`, `maxSummaryItems`, ...), which can be
 set once in its script initialization. The empty item of an editor no longer has a text by default, so a select shows only its
 placeholder icon unless the editor or the defaults give it a text.
+
+### Values That Are Not in the List
+
+A record may have a value that is not one of the items of its editor, e.g. a product that is not active anymore. By default, the editor clears
+it when the dialog loads the record. This counts as an unsaved change, and saving then stores an empty field.
+
+The editor can keep the value instead. It shows the value as it is, with an exclamation icon that tells it is not in the list:
+
+```ts
+ComboboxEditor.defaults.keepUnlistedValues = true;
+```
+
+New StartSharp projects have this line in `script-init/comboboxeditor-init.ts`. To turn it on or off for one field, set `KeepUnlistedValues` on
+its lookup, service lookup or enum editor attribute:
+
+```cs
+[LookupEditor(typeof(ProductRow), KeepUnlistedValues = true)]
+public int? ProductID { get; set; }
+```
+
+There is no selected item for such a value, so check for that in code that reads `selectedItem`.
+
+The editor still clears the value when its cascade or filter value changes. Quick filters and dashboard filters never keep such values.
 
 ### Lookup Editors
 

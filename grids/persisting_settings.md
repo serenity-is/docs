@@ -131,6 +131,8 @@ menu, only for a grid with `forceFitLimits` (see [Creating and Configuring Grids
 the saved width of a column is also its base width, the width it had before fitting, rather than the width it was
 fitted to, so a width fitted on a wide screen does not become the width of the column on a narrow one.
 
+A column that the user resizes while the columns are fit keeps that width after the page is reloaded.
+
 `restoreOptions` is restore-only (it is not stored in the snapshot) and contains:
 
 - `newVisibleColumns` — whether newly added default-visible columns are shown, relative to their default neighbors, when a

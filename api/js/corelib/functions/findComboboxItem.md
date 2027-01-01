@@ -4,7 +4,7 @@
 
 > **findComboboxItem**\<`TItem`\>(`items`, `id`): `TItem`
 
-Defined in: [src/ui/editors/combobox.ts:126](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L126)
+Defined in: [src/ui/editors/combobox.ts:133](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/combobox.ts#L133)
 
 Finds an item by its ID, whose case can differ, as it doesn't matter for some databases.
 

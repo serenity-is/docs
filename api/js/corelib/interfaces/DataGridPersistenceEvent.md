@@ -2,7 +2,7 @@
 
 # Interface: DataGridPersistenceEvent
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:536](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L536)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:542](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L542)
 
 Event arguments for grid persistence hooks (before/after persist and restore).
 
@@ -16,7 +16,7 @@ Event arguments for grid persistence hooks (before/after persist and restore).
 
 > **after**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:538](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L538)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:544](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L544)
 
 Whether this is the after phase of the operation.
 
@@ -26,7 +26,7 @@ Whether this is the after phase of the operation.
 
 > `readonly` `optional` **automaticRestore**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:554](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L554)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:560](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L560)
 
 True when restoring the user's personal settings from storage, e.g. on startup, where unset restore options get their defaults after the event.
 
@@ -36,7 +36,7 @@ True when restoring the user's personal settings from storage, e.g. on startup, 
 
 > `optional` **columnLayoutReset**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:556](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L556)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:562](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L562)
 
 True after restoring when a revision mismatch discarded the saved column layout.
 
@@ -46,7 +46,7 @@ True after restoring when a revision mismatch discarded the saved column layout.
 
 > `readonly` `optional` **columnResized**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:552](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L552)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:558](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L558)
 
 True when persistence was triggered by a column resize.
 
@@ -56,7 +56,7 @@ True when persistence was triggered by a column resize.
 
 > `optional` **columnWidthsRestored**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:558](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L558)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:564](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L564)
 
 True after restoring when at least one saved column width was applied.
 
@@ -66,7 +66,7 @@ True after restoring when at least one saved column width was applied.
 
 > **dataGrid**: [`DataGrid`](../classes/DataGrid.md)\<`any`\>
 
-Defined in: [src/ui/datagrid/datagrid.tsx:2521](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2521)
+Defined in: [src/ui/datagrid/datagrid.tsx:2531](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid.tsx#L2531)
 
 The data grid that raised the event.
 
@@ -80,7 +80,7 @@ The data grid that raised the event.
 
 > **flagsArgument**: [`GridPersistenceFlags`](GridPersistenceFlags.md)
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:540](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L540)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:546](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L546)
 
 Flags passed by the caller.
 
@@ -90,7 +90,7 @@ Flags passed by the caller.
 
 > **flagsDefault**: [`GridPersistenceFlags`](GridPersistenceFlags.md)
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:542](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L542)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:548](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L548)
 
 Default flags for the grid type.
 
@@ -100,7 +100,7 @@ Default flags for the grid type.
 
 > **flagsToUse**: [`GridPersistenceFlags`](GridPersistenceFlags.md)
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:544](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L544)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:550](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L550)
 
 Effective flags after merging argument and defaults.
 
@@ -110,7 +110,7 @@ Effective flags after merging argument and defaults.
 
 > `readonly` **persisting**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:550](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L550)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:556](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L556)
 
 True while the grid is persisting settings.
 
@@ -120,7 +120,7 @@ True while the grid is persisting settings.
 
 > `readonly` **restoring**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:548](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L548)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:554](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L554)
 
 True while the grid is restoring settings.
 
@@ -130,6 +130,6 @@ True while the grid is restoring settings.
 
 > **settings**: [`PersistedGridSettings`](PersistedGridSettings.md)
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:546](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L546)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:552](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L552)
 
 Settings being persisted or restored.

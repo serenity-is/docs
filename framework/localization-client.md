@@ -123,6 +123,12 @@ They are `Clear`, `ClearFilters`, `Close`, `CopyLink`, `Delete`, `Discard` (*Dis
 
 ## Formatting Dates and Numbers
 
+The formats come from the culture of the request. Date pickers start the week with `Culture.firstDayOfWeek`, and decimal
+editors use `Culture.groupSeparator` between the thousands, e.g. a space for French.
+
+In StartSharp, each user can also choose the format of dates and numbers apart from the language, see
+[Date and Number Formats](../startsharp/features/translations-languages.md#date-and-number-formats).
+
 The server sends the names of the months and the days (`monthNames`, `shortMonthNames`, `dayNames`, `shortDayNames`,
 `minimizedDayNames`), the AM / PM designators, the time separator and the first day of the week of its current culture in
 `ScriptCulture`. `formatDate` therefore writes localized names for `MMM`, `MMMM`, `ddd` and `dddd` instead of the English

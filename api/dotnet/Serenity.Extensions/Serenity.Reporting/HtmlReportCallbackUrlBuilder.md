@@ -13,6 +13,7 @@ public class HtmlReportCallbackUrlBuilder : IHtmlReportCallbackUrlBuilder
 | --- | --- |
 | [HtmlReportCallbackUrlBuilder](HtmlReportCallbackUrlBuilder/HtmlReportCallbackUrlBuilder.md)(…) | Default implementation for IHtmlReportRenderUrlBuilder |
 | virtual [GetRenderUrl](HtmlReportCallbackUrlBuilder/GetRenderUrl.md)(…) | Gets the render URL for the specified report and options. |
+| const [CulturesCookieName](HtmlReportCallbackUrlBuilder/CulturesCookieName.md) | The cookie with the cultures that the report must have, which are the ones of the current request or job, e.g. "en-GB.en" for the formats and the texts. The language and format cookies are not enough for it, as they come after the choices of the user. It has no effect in an application that doesn't use the languages of the site. |
 
 ## Protected Members
 
@@ -29,4 +30,4 @@ public class HtmlReportCallbackUrlBuilder : IHtmlReportCallbackUrlBuilder
 ## See Also
 
 * interface [IHtmlReportCallbackUrlBuilder](../../Serenity.Net.Services/Serenity.Reporting/IHtmlReportCallbackUrlBuilder.md)
-* **Source:** *[HtmlReportCallbackUrlBuilder.cs](https://github.com/serenity-is/Serenity/blob/8e5d2781e1133d82c161f3ea0b0c7f632db28877/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportCallbackUrlBuilder.cs)*
+* **Source:** *[HtmlReportCallbackUrlBuilder.cs](https://github.com/serenity-is/Serenity/blob/a4a79257bd213fa966f4d093e98e1eac684499f6/common-features/src/extensions/Modules/Reporting/HtmlToPdf/HtmlReportCallbackUrlBuilder.cs)*

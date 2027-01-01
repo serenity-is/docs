@@ -118,6 +118,11 @@ once those texts arrived.
 - `ComboboxOptions.formatResult` receives the result, the container and the `Select2QueryOptions`, like the Select2
   formatter, so a custom result renderer can use the query it belongs to.
 
+## Inactive or Missing Values
+
+A lookup editor clears a value that is not in its list, unless you turn on `KeepUnlistedValues`. See
+[Values That Are Not in the List](readme.md#values-that-are-not-in-the-list).
+
 ## Checklists
 
 A multiple lookup or service lookup can show its results as a **checklist** instead of one choice for each selected item:

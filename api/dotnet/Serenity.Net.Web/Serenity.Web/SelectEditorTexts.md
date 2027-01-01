@@ -30,7 +30,8 @@ public static class SelectEditorTexts
 | static readonly [SelectionTooBig](SelectEditorTexts/SelectionTooBig.md) |  |
 | static readonly [SelectShown](SelectEditorTexts/SelectShown.md) |  |
 | static readonly [SingleMatch](SelectEditorTexts/SingleMatch.md) |  |
+| static readonly [UnlistedValue](SelectEditorTexts/UnlistedValue.md) |  |
 
 ## See Also
 
-* **Source:** *[SelectEditorTexts.cs](https://github.com/serenity-is/Serenity/blob/61b462f9d5344e328f3fcad53ddbad67ffcc0ad0/src/web/texts/SelectEditorTexts.cs)*
+* **Source:** *[SelectEditorTexts.cs](https://github.com/serenity-is/Serenity/blob/7135ca39a667d38dd116efe537a76f27c06ff47c/src/web/texts/SelectEditorTexts.cs)*

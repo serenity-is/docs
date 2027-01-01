@@ -4,4 +4,4 @@
 
 > `const` **FilterPanelTexts**: *typeof* `FilterPanel` = `textsProxy.Controls.FilterPanel`
 
-Defined in: [src/base/texts/webtexts.ts:341](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L341)
+Defined in: [src/base/texts/webtexts.ts:343](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/texts/webtexts.ts#L343)

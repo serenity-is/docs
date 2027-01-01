@@ -4,7 +4,7 @@
 
 > **cancelDialogButton**(`opt?`): [`DialogButton`](../interfaces/DialogButton.md)
 
-Defined in: [src/base/dialogs.tsx:896](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L896)
+Defined in: [src/base/dialogs.tsx:900](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/base/dialogs.tsx#L900)
 
 Creates a dialog button which, by default, has "Cancel" as the caption (localized) and "cancel" as the result.
 

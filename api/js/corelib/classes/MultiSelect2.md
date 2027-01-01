@@ -2,7 +2,7 @@
 
 # Class: MultiSelect2
 
-Defined in: [src/ui/editors/select2.tsx:3382](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3382)
+Defined in: [src/ui/editors/select2.tsx:3383](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3383)
 
 ## Extends
 
@@ -138,7 +138,7 @@ Defined in: [src/ui/editors/select2.tsx:1236](https://github.com/serenity-is/ser
 
 > `protected` **focusser**: `HTMLInputElement`
 
-Defined in: [src/ui/editors/select2.tsx:3392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3392)
+Defined in: [src/ui/editors/select2.tsx:3393](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3393)
 
 The input that has the focus of a checklist while it is closed, see [Select2Options.checkList](../interfaces/Select2Options.md#checklist).
 
@@ -304,7 +304,7 @@ Defined in: [src/ui/editors/select2.tsx:1246](https://github.com/serenity-is/ser
 
 > `protected` **addSelectedChoice**(`data`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4276](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4276)
+Defined in: [src/ui/editors/select2.tsx:4277](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4277)
 
 #### Parameters
 
@@ -322,7 +322,7 @@ Defined in: [src/ui/editors/select2.tsx:4276](https://github.com/serenity-is/ser
 
 > `protected` **blur**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2663](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2663)
+Defined in: [src/ui/editors/select2.tsx:2664](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2664)
 
 #### Returns
 
@@ -338,7 +338,7 @@ Defined in: [src/ui/editors/select2.tsx:2663](https://github.com/serenity-is/ser
 
 > `protected` **buildChangeDetails**(`old`, `current`): `object`
 
-Defined in: [src/ui/editors/select2.tsx:4744](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4744)
+Defined in: [src/ui/editors/select2.tsx:4745](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4745)
 
 #### Parameters
 
@@ -368,7 +368,7 @@ Defined in: [src/ui/editors/select2.tsx:4744](https://github.com/serenity-is/ser
 
 > `protected` **cancel**(`e?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4269](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4269)
+Defined in: [src/ui/editors/select2.tsx:4270](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4270)
 
 #### Parameters
 
@@ -390,7 +390,7 @@ Defined in: [src/ui/editors/select2.tsx:4269](https://github.com/serenity-is/ser
 
 > `protected` **clearCheckList**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3924](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3924)
+Defined in: [src/ui/editors/select2.tsx:3925](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3925)
 
 Clears the selection of a checklist, as its clear button does.
 
@@ -420,7 +420,7 @@ Defined in: [src/ui/editors/select2.tsx:1977](https://github.com/serenity-is/ser
 
 > `protected` **clearPlaceholder**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3998](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3998)
+Defined in: [src/ui/editors/select2.tsx:3999](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3999)
 
 #### Returns
 
@@ -432,7 +432,7 @@ Defined in: [src/ui/editors/select2.tsx:3998](https://github.com/serenity-is/ser
 
 > `protected` **clearSearch**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3968](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3968)
+Defined in: [src/ui/editors/select2.tsx:3969](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3969)
 
 #### Returns
 
@@ -464,7 +464,7 @@ Defined in: [src/ui/editors/select2.tsx:2304](https://github.com/serenity-is/ser
 
 > **close**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4073](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4073)
+Defined in: [src/ui/editors/select2.tsx:4074](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4074)
 
 #### Returns
 
@@ -496,7 +496,7 @@ Defined in: [src/ui/editors/select2.tsx:2308](https://github.com/serenity-is/ser
 
 > `protected` **createContainer**(): `HTMLElement`
 
-Defined in: [src/ui/editors/select2.tsx:3394](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3394)
+Defined in: [src/ui/editors/select2.tsx:3395](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3395)
 
 #### Returns
 
@@ -514,7 +514,7 @@ Defined in: [src/ui/editors/select2.tsx:3394](https://github.com/serenity-is/ser
 
 > **data**(): [`Select2Item`](../interfaces/Select2Item.md)[]
 
-Defined in: [src/ui/editors/select2.tsx:4844](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4844)
+Defined in: [src/ui/editors/select2.tsx:4845](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4845)
 
 ##### Returns
 
@@ -528,7 +528,7 @@ Defined in: [src/ui/editors/select2.tsx:4844](https://github.com/serenity-is/ser
 
 > **data**(`values`, `triggerChange?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4845](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4845)
+Defined in: [src/ui/editors/select2.tsx:4846](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4846)
 
 ##### Parameters
 
@@ -554,7 +554,7 @@ Defined in: [src/ui/editors/select2.tsx:4845](https://github.com/serenity-is/ser
 
 > **destroy**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3507](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3507)
+Defined in: [src/ui/editors/select2.tsx:3508](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3508)
 
 #### Returns
 
@@ -608,7 +608,7 @@ Defined in: [src/ui/editors/select2.tsx:1809](https://github.com/serenity-is/ser
 
 > `protected` **enableInterface**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:3934](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3934)
+Defined in: [src/ui/editors/select2.tsx:3935](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3935)
 
 #### Returns
 
@@ -664,7 +664,7 @@ Opens control, sets input value, and updates results.
 
 > `protected` **findHighlightableChoices**(): `Element`[]
 
-Defined in: [src/ui/editors/select2.tsx:4615](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4615)
+Defined in: [src/ui/editors/select2.tsx:4616](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4616)
 
 The results that can be highlighted: a checklist keeps the ones that are selected, which a click toggles.
 
@@ -682,7 +682,7 @@ The results that can be highlighted: a checklist keeps the ones that are selecte
 
 > **focus**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4091](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4091)
+Defined in: [src/ui/editors/select2.tsx:4092](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4092)
 
 #### Returns
 
@@ -698,7 +698,7 @@ Defined in: [src/ui/editors/select2.tsx:4091](https://github.com/serenity-is/ser
 
 > `protected` **focusSearch**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2675](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2675)
+Defined in: [src/ui/editors/select2.tsx:2676](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2676)
 
 #### Returns
 
@@ -730,7 +730,7 @@ Defined in: [src/ui/editors/select2.tsx:2169](https://github.com/serenity-is/ser
 
 > `protected` **getMaxSearchWidth**(): `number`
 
-Defined in: [src/ui/editors/select2.tsx:4703](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4703)
+Defined in: [src/ui/editors/select2.tsx:4704](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4704)
 
 #### Returns
 
@@ -742,7 +742,7 @@ Defined in: [src/ui/editors/select2.tsx:4703](https://github.com/serenity-is/ser
 
 > `protected` **getPlaceholder**(): `string`
 
-Defined in: [src/ui/editors/select2.tsx:2696](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2696)
+Defined in: [src/ui/editors/select2.tsx:2697](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2697)
 
 #### Returns
 
@@ -758,7 +758,7 @@ Defined in: [src/ui/editors/select2.tsx:2696](https://github.com/serenity-is/ser
 
 > `protected` **getPlaceholderOption**(): `HTMLOptionElement`
 
-Defined in: [src/ui/editors/select2.tsx:2711](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2711)
+Defined in: [src/ui/editors/select2.tsx:2712](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2712)
 
 #### Returns
 
@@ -774,7 +774,7 @@ Defined in: [src/ui/editors/select2.tsx:2711](https://github.com/serenity-is/ser
 
 > `protected` **getVal**(): `string`[]
 
-Defined in: [src/ui/editors/select2.tsx:4717](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4717)
+Defined in: [src/ui/editors/select2.tsx:4718](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4718)
 
 #### Returns
 
@@ -786,7 +786,7 @@ Defined in: [src/ui/editors/select2.tsx:4717](https://github.com/serenity-is/ser
 
 > `protected` **handleDropdownMouseUp**(`e`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4622](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4622)
+Defined in: [src/ui/editors/select2.tsx:4623](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4623)
 
 #### Parameters
 
@@ -808,7 +808,7 @@ Defined in: [src/ui/editors/select2.tsx:4622](https://github.com/serenity-is/ser
 
 > `protected` **handleEnter**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4566](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4566)
+Defined in: [src/ui/editors/select2.tsx:4567](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4567)
 
 Enter accepts the selection of a checklist, which Space and clicks make, and closes it.
 
@@ -826,7 +826,7 @@ Enter accepts the selection of a checklist, which Space and clicks make, and clo
 
 > `protected` **handleRemoveKey**(`key`): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:3903](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3903)
+Defined in: [src/ui/editors/select2.tsx:3904](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3904)
 
 Handles Backspace and Delete on a checklist, which has no choice for each item to remove one by one: Backspace
 unticks the last item that was ticked, and Delete clears them all, as the clear button does, when the select allows
@@ -852,7 +852,7 @@ True when the key was handled.
 
 > `protected` **handleSearchBlur**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2420](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2420)
+Defined in: [src/ui/editors/select2.tsx:2421](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2421)
 
 #### Returns
 
@@ -868,7 +868,7 @@ Defined in: [src/ui/editors/select2.tsx:2420](https://github.com/serenity-is/ser
 
 > `protected` **handleSearchFocus**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2416](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2416)
+Defined in: [src/ui/editors/select2.tsx:2417](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2417)
 
 #### Returns
 
@@ -884,7 +884,7 @@ Defined in: [src/ui/editors/select2.tsx:2416](https://github.com/serenity-is/ser
 
 > `protected` **handleSearchInput**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2412](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2412)
+Defined in: [src/ui/editors/select2.tsx:2413](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2413)
 
 #### Returns
 
@@ -900,7 +900,7 @@ Defined in: [src/ui/editors/select2.tsx:2412](https://github.com/serenity-is/ser
 
 > `protected` **handleSpace**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:4557](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4557)
+Defined in: [src/ui/editors/select2.tsx:4558](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4558)
 
 Space ticks, or unticks, the highlighted result of a checklist, as for a check box, and is typed in the search when
 no result is highlighted, which is the case after something is typed, see postprocessResults, so that a space can
@@ -987,7 +987,7 @@ Defined in: [src/ui/editors/select2.tsx:1292](https://github.com/serenity-is/ser
 
 > `protected` **initContainer**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3525](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3525)
+Defined in: [src/ui/editors/select2.tsx:3526](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3526)
 
 #### Returns
 
@@ -1003,7 +1003,7 @@ Defined in: [src/ui/editors/select2.tsx:3525](https://github.com/serenity-is/ser
 
 > `protected` **initContainerWidth**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2731](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2731)
+Defined in: [src/ui/editors/select2.tsx:2732](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2732)
 
 Get the desired width for the container element.  This is
 derived first from option `width` passed to select2, then
@@ -1024,7 +1024,7 @@ falls back to the jQuery calculated element width.
 
 > `protected` **initSelection**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3944](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3944)
+Defined in: [src/ui/editors/select2.tsx:3945](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3945)
 
 #### Returns
 
@@ -1040,7 +1040,7 @@ Defined in: [src/ui/editors/select2.tsx:3944](https://github.com/serenity-is/ser
 
 > `protected` **isChecklist**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:4610](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4610)
+Defined in: [src/ui/editors/select2.tsx:4611](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4611)
 
 Whether the selection is a checklist, which keeps the selected results in the list, and toggles them, see
 [Select2Options.checkList](../interfaces/Select2Options.md#checklist).
@@ -1055,7 +1055,7 @@ Whether the selection is a checklist, which keeps the selected results in the li
 
 > **isFocused**(): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:4096](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4096)
+Defined in: [src/ui/editors/select2.tsx:4097](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4097)
 
 #### Returns
 
@@ -1087,7 +1087,7 @@ Defined in: [src/ui/editors/select2.tsx:1792](https://github.com/serenity-is/ser
 
 > `protected` **isSelectAllItem**(`item`): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:4530](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4530)
+Defined in: [src/ui/editors/select2.tsx:4531](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4531)
 
 Whether an item is the one that selects all the results that are shown, or clears them, which the select adds
 itself, see [Select2Options.selectAll](../interfaces/Select2Options.md#selectall). Only a multiple select has one.
@@ -1128,7 +1128,7 @@ Defined in: [src/ui/editors/select2.tsx:2328](https://github.com/serenity-is/ser
 
 > **mergeSelection**(`loaded`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4150](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4150)
+Defined in: [src/ui/editors/select2.tsx:4151](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4151)
 
 Shows the items whose names are loaded, after the user selected or removed others while they were loading.
 
@@ -1168,7 +1168,7 @@ Monitor the original element for changes and update select2 accordingly
 
 > `protected` **moveHighlight**(`delta`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4573](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4573)
+Defined in: [src/ui/editors/select2.tsx:4574](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4574)
 
 #### Parameters
 
@@ -1190,7 +1190,7 @@ Defined in: [src/ui/editors/select2.tsx:4573](https://github.com/serenity-is/ser
 
 > `protected` **onSelect**(`data`, `options`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4193](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4193)
+Defined in: [src/ui/editors/select2.tsx:4194](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4194)
 
 #### Parameters
 
@@ -1216,7 +1216,7 @@ Defined in: [src/ui/editors/select2.tsx:4193](https://github.com/serenity-is/ser
 
 > `protected` **onSortEnd**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4823](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4823)
+Defined in: [src/ui/editors/select2.tsx:4824](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4824)
 
 #### Returns
 
@@ -1228,7 +1228,7 @@ Defined in: [src/ui/editors/select2.tsx:4823](https://github.com/serenity-is/ser
 
 > `protected` **onSortStart**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4812](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4812)
+Defined in: [src/ui/editors/select2.tsx:4813](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4813)
 
 #### Returns
 
@@ -1277,7 +1277,7 @@ Defined in: [src/ui/editors/select2.tsx:1831](https://github.com/serenity-is/ser
 
 > `protected` **opening**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4005](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4005)
+Defined in: [src/ui/editors/select2.tsx:4006](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4006)
 
 #### Returns
 
@@ -1331,7 +1331,7 @@ Defined in: [src/ui/editors/select2.tsx:1835](https://github.com/serenity-is/ser
 
 > `protected` **postprocessResults**(`data?`, `initial?`, `noHighlightUpdate?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4392](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4392)
+Defined in: [src/ui/editors/select2.tsx:4393](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4393)
 
 #### Parameters
 
@@ -1361,7 +1361,7 @@ Defined in: [src/ui/editors/select2.tsx:4392](https://github.com/serenity-is/ser
 
 > `protected` **prepareOpts**(`opts`): [`Select2Options`](../interfaces/Select2Options.md)
 
-Defined in: [src/ui/editors/select2.tsx:3434](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3434)
+Defined in: [src/ui/editors/select2.tsx:3435](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3435)
 
 #### Parameters
 
@@ -1421,7 +1421,7 @@ Defined in: [src/ui/editors/select2.tsx:2296](https://github.com/serenity-is/ser
 
 > `protected` **resizeSearch**(): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4713](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4713)
+Defined in: [src/ui/editors/select2.tsx:4714](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4714)
 
 Sizes the search field of the choices, which the styles do: it takes the rest of the line after the choices, and
 goes to a line of its own when too little is left. It used to be given a width in pixels, from the text typed and
@@ -1438,7 +1438,7 @@ user typed, so any width it has is removed.
 
 > `protected` **selectChoice**(`choice`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:3489](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3489)
+Defined in: [src/ui/editors/select2.tsx:3490](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L3490)
 
 #### Parameters
 
@@ -1456,7 +1456,7 @@ Defined in: [src/ui/editors/select2.tsx:3489](https://github.com/serenity-is/ser
 
 > `protected` **selectHighlighted**(`options?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2679](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2679)
+Defined in: [src/ui/editors/select2.tsx:2680](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2680)
 
 #### Parameters
 
@@ -1478,7 +1478,7 @@ Defined in: [src/ui/editors/select2.tsx:2679](https://github.com/serenity-is/ser
 
 > `protected` **setVal**(`val`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4728](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4728)
+Defined in: [src/ui/editors/select2.tsx:4729](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4729)
 
 #### Parameters
 
@@ -1595,7 +1595,7 @@ mouse does not count, as it often rests over the results by chance.
 
 > `protected` **tokenize**(): `string`
 
-Defined in: [src/ui/editors/select2.tsx:4181](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4181)
+Defined in: [src/ui/editors/select2.tsx:4182](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4182)
 
 Default tokenizer function which does nothing
 
@@ -1675,7 +1675,7 @@ Defined in: [src/ui/editors/select2.tsx:1764](https://github.com/serenity-is/ser
 
 > `protected` **unselect**(`selected`): `boolean`
 
-Defined in: [src/ui/editors/select2.tsx:4354](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4354)
+Defined in: [src/ui/editors/select2.tsx:4355](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4355)
 
 #### Parameters
 
@@ -1693,7 +1693,7 @@ Defined in: [src/ui/editors/select2.tsx:4354](https://github.com/serenity-is/ser
 
 > `protected` **unselectById**(`id`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4635](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4635)
+Defined in: [src/ui/editors/select2.tsx:4636](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4636)
 
 Unselects an item by its id, e.g. when the row of a checklist that is checked is clicked again.
 
@@ -1713,7 +1713,7 @@ Unselects an item by its id, e.g. when the row of a checklist that is checked is
 
 > `protected` **updateResults**(`initial?`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:2488](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2488)
+Defined in: [src/ui/editors/select2.tsx:2489](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L2489)
 
 #### Parameters
 
@@ -1737,7 +1737,7 @@ whether or not this is the call to this method right after the dropdown has been
 
 > `protected` **updateSelection**(`data`): `void`
 
-Defined in: [src/ui/editors/select2.tsx:4103](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4103)
+Defined in: [src/ui/editors/select2.tsx:4104](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4104)
 
 #### Parameters
 
@@ -1755,7 +1755,7 @@ Defined in: [src/ui/editors/select2.tsx:4103](https://github.com/serenity-is/ser
 
 > **val**(`val?`, `triggerChange?`): `string`[]
 
-Defined in: [src/ui/editors/select2.tsx:4765](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4765)
+Defined in: [src/ui/editors/select2.tsx:4766](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4766)
 
 #### Parameters
 
@@ -1781,7 +1781,7 @@ Defined in: [src/ui/editors/select2.tsx:4765](https://github.com/serenity-is/ser
 
 > `protected` **withSelectAllItem**(`results`, `more?`): [`Select2Item`](../interfaces/Select2Item.md)[]
 
-Defined in: [src/ui/editors/select2.tsx:4535](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4535)
+Defined in: [src/ui/editors/select2.tsx:4536](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/editors/select2.tsx#L4536)
 
 Returns the first page of results with the item that selects them all, when the select has one, see
 [Select2Options.selectAll](../interfaces/Select2Options.md#selectall). The results are not changed.

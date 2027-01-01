@@ -2,7 +2,7 @@
 
 # Interface: PersistedGridSettings
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:59](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L59)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L61)
 
 Snapshot of grid state that can be persisted and later restored.
 
@@ -12,7 +12,7 @@ Snapshot of grid state that can be persisted and later restored.
 
 > `optional` **columns**: [`PersistedGridColumn`](PersistedGridColumn.md)[]
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L65)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L67)
 
 Column state (order, width, visibility, pinning, sort).
 
@@ -22,7 +22,7 @@ Column state (order, width, visibility, pinning, sort).
 
 > `optional` **columnsRevision**: `number`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L63)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:65](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L65)
 
 Columns revision at the time the snapshot was saved (0 or undefined means no revision).
 
@@ -32,7 +32,7 @@ Columns revision at the time the snapshot was saved (0 or undefined means no rev
 
 > `optional` **filterItems**: [`FilterLine`](FilterLine.md)[]
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:67](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L67)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L69)
 
 Advanced filter panel items.
 
@@ -42,7 +42,7 @@ Advanced filter panel items.
 
 > `optional` **fitColumns**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:83](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L83)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:85](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L85)
 
 Whether the columns are fit to the width of the grid (`forceFitColumns`), e.g. from the Fit Columns to View toggle
 of the header menu. Only stored for a grid with `forceFitLimits`, as turning the classic fitting off does not give
@@ -54,7 +54,7 @@ the columns their widths back.
 
 > `optional` **flags**: `Omit`\<[`GridPersistenceFlags`](GridPersistenceFlags.md), `"restoreOptions"`\>
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:61](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L61)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:63](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L63)
 
 Flags that indicate which parts of the settings were persisted.
 
@@ -64,7 +64,7 @@ Flags that indicate which parts of the settings were persisted.
 
 > `optional` **includeDeleted**: `boolean`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L77)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:79](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L79)
 
 Whether the include-deleted toggle was pressed.
 
@@ -74,7 +74,7 @@ Whether the include-deleted toggle was pressed.
 
 > `optional` **quickFilters**: `object`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:69](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L69)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L71)
 
 Quick filter widget states keyed by field name.
 
@@ -88,7 +88,7 @@ Quick filter widget states keyed by field name.
 
 > `optional` **quickFilterText**: `string`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:71](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L71)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L73)
 
 Concatenated display text for active quick filters.
 
@@ -98,7 +98,7 @@ Concatenated display text for active quick filters.
 
 > `optional` **quickSearchField**: [`QuickSearchField`](QuickSearchField.md)
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:73](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L73)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L75)
 
 Field selected in the quick search input.
 
@@ -108,6 +108,6 @@ Field selected in the quick search input.
 
 > `optional` **quickSearchText**: `string`
 
-Defined in: [src/ui/datagrid/datagrid-persistence.ts:75](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L75)
+Defined in: [src/ui/datagrid/datagrid-persistence.ts:77](https://github.com/serenity-is/serenity/blob/master/packages/corelib/src/ui/datagrid/datagrid-persistence.ts#L77)
 
 Text entered in the quick search input.

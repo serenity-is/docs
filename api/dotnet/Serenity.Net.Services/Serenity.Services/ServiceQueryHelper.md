@@ -22,4 +22,4 @@ public static class ServiceQueryHelper
 
 ## See Also
 
-* **Source:** *[ServiceQueryHelper.cs](https://github.com/serenity-is/Serenity/blob/f70b4fb2e851606d7aa0b48022f2ffc6edb92d90/src/services/RequestHandlers/Helpers/ServiceQueryHelper.cs)*
+* **Source:** *[ServiceQueryHelper.cs](https://github.com/serenity-is/Serenity/blob/a4a79257bd213fa966f4d093e98e1eac684499f6/src/services/RequestHandlers/Helpers/ServiceQueryHelper.cs)*
